@@ -359,6 +359,7 @@ def build_episode(spec, engine, samples):
 
         if shot["character"]:
             bc.ARM.location.z = 0.0
+            dress_character(shot["character"])       # size first: the camera aims at where he really is
             animate_character(shot["character"], town, f0, f1)
 
         camera = make_camera(i, shot["camera"], town, f0, f1)
