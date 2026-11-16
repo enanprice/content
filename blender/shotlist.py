@@ -44,7 +44,11 @@ Format
         "position": [4.8, 2.0],                where he stands (ignored if there is a path)
         "heading": 0,                          degrees: 0 faces -Y, 90 faces +X
         "path": {"points": [[4.8, -4], [4.8, 6]], "speed": 1.4},   he walks it, then takes the pose
-        "look_at": "clock"                     optional: a target name or [x, y, z]
+        "look_at": "clock",                    optional: a target name or [x, y, z]
+        "colour": "#C0392B", "hair": "#888888", optional: recolour the top / hair, so the one model can play
+        "scale": 1.3,                          other townspeople; scale makes them bigger or smaller (standing only)
+        "barbell": 3                           optional: a barbell held overhead with this many plates per side
+                                               (0 = empty bar). Use it with pose "panic" (arms up). Standing only.
       },
       "props": {"show": ["bus"], "hide": ["moon"]},   stays in force for later shots
       "vehicle": {"path": [[5.1, 23.6], [1.75, 14], [1.75, -4]], "speed": 6.0},
@@ -193,7 +197,7 @@ class _Check:
 _SHOT = {"name", "duration", "audio", "narration", "sfx", "lighting", "lights", "clock", "camera", "character",
          "props", "vehicle", "text"}
 _CAMERA = {"move", "target", "position", "amount", "degrees", "lens"}
-_CHARACTER = {"pose", "expression", "position", "heading", "path", "look_at"}
+_CHARACTER = {"pose", "expression", "position", "heading", "path", "look_at", "colour", "hair", "scale", "barbell"}
 
 
 def validate(data, base_dir=".", source="shot list"):
@@ -376,7 +380,26 @@ def validate(data, base_dir=".", source="shot list"):
             else:
                 ck.keys(f"{p}.character", ch, _CHARACTER)
                 c = {"pose": "idle", "eyes": "open", "mouth": "neutral", "position": (4.8, 0.0),
-                     "heading": 0.0, "path": None, "speed": 1.4, "look_at": None}
+                     "heading": 0.0, "path": None, "speed": 1.4, "look_at": None,
+                     "colour": None, "hair": None, "scale": 1.0, "barbell": None}
+                for key in ("colour", "hair"):               # recolour the one model to play other people
+                    if ch.get(key) is not None:
+                        v = ch[key]
+                        if isinstance(v, str) and len(v) == 7 and v[0] == "#" and all(x in "0123456789abcdefABCDEF" for x in v[1:]):
+                            c[key] = v
+                        else:
+                            ck.err(f"{p}.character.{key}", 'must be a colour like "#C0392B".')
+                if "scale" in ch:
+                    c["scale"] = ck.number(f"{p}.character.scale", ch["scale"], 0.5, 2.0) or 1.0
+                    if c["scale"] != 1.0 and (ch.get("path") or ch.get("look_at") is not None):
+                        ck.err(f"{p}.character.scale", "a resized character must stand still: remove path and look_at.")
+                if ch.get("barbell") is not None:
+                    plates = ch["barbell"]
+                    if isinstance(plates, int) and not isinstance(plates, bool) and 0 <= plates <= 5 and not ch.get("path"):
+                        c["barbell"] = plates
+                    else:
+                        ck.err(f"{p}.character.barbell", "must be a whole number of plates per side, 0 to 5 "
+                                                         "(0 = the empty bar), and he must be standing still (no path).")
                 if "pose" in ch:
                     c["pose"] = ck.choice(f"{p}.character.pose", ch["pose"], POSES) or "idle"
                 expr = ch.get("expression")

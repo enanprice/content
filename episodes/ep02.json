@@ -1,0 +1,380 @@
+{
+  "title": "In this town, your bench press is how rich you are",
+  "log": {
+    "structure": "journey",
+    "lead_character": "Gerald",
+    "lead_building": "bakery",
+    "ending": "callback"
+  },
+  "voice": "en-US-ChristopherNeural",
+  "shots": [
+    {
+      "name": "1. The rule",
+      "narration": "In this town, the number you can bench press... is how rich you are.",
+      "lighting": "day",
+      "camera": {
+        "move": "push_in",
+        "target": "clock",
+        "position": [
+          1.9,
+          -9.5,
+          2.3
+        ],
+        "lens": 24,
+        "amount": 0.25
+      }
+    },
+    {
+      "name": "2. The economy",
+      "narration": "One pound. One thousand dollars a year. That's it. That is the whole economy.",
+      "lighting": "day",
+      "camera": {
+        "move": "push_in",
+        "target": "school",
+        "position": [
+          0.0,
+          16.0,
+          2.6
+        ],
+        "lens": 35,
+        "amount": 0.3
+      },
+      "props": {
+        "hide": [
+          "bus"
+        ]
+      }
+    },
+    {
+      "name": "3. Donna",
+      "narration": "Donna runs the bakery. Donna benches three hundred and fifteen. Donna owns the bakery... and the street it's on.",
+      "lighting": "day",
+      "camera": {
+        "move": "push_in",
+        "target": "character",
+        "position": [
+          -1.5,
+          -1.5,
+          1.7
+        ],
+        "lens": 30,
+        "amount": 0.2
+      },
+      "character": {
+        "pose": "panic",
+        "expression": "happy",
+        "position": [
+          -4.6,
+          2.0
+        ],
+        "heading": 42,
+        "colour": "#C0392B",
+        "hair": "#7A3B1E",
+        "scale": 1.3,
+        "barbell": 3
+      }
+    },
+    {
+      "name": "4. Rick",
+      "narration": "Rick drives the bus. Rick benches two twenty-five. Rick is doing fine.",
+      "sfx": [
+        "bus_engine"
+      ],
+      "lighting": "day",
+      "duration": 4.5,
+      "camera": {
+        "move": "handheld_shake",
+        "target": "bus_depot",
+        "position": [
+          -3.8,
+          9.0,
+          1.6
+        ],
+        "lens": 28
+      },
+      "props": {
+        "show": [
+          "bus"
+        ]
+      },
+      "vehicle": {
+        "path": [
+          [
+            5.1,
+            23.6
+          ],
+          [
+            2.6,
+            21.0
+          ],
+          [
+            1.75,
+            14.0
+          ],
+          [
+            1.75,
+            -4.0
+          ]
+        ],
+        "speed": 6.5
+      }
+    },
+    {
+      "name": "5. The principal",
+      "narration": "The principal benches four hundred and five. Nobody has ever seen her blink.",
+      "lighting": "day",
+      "camera": {
+        "move": "push_in",
+        "target": "character",
+        "position": [
+          0.5,
+          33.5,
+          1.8
+        ],
+        "lens": 30,
+        "amount": 0.2
+      },
+      "props": {
+        "hide": [
+          "bus"
+        ]
+      },
+      "character": {
+        "pose": "panic",
+        "expression": "deadpan",
+        "position": [
+          2.5,
+          37.5
+        ],
+        "heading": -27,
+        "colour": "#6C3483",
+        "hair": "#9A9A9A",
+        "scale": 1.35,
+        "barbell": 4
+      }
+    },
+    {
+      "name": "6. The mayor",
+      "narration": "And the mayor? Five. Hundred. Pounds. He lives in the clock tower. He owns... time.",
+      "lighting": "day",
+      "clock": "10:10",
+      "camera": {
+        "move": "orbit",
+        "target": "character",
+        "position": [
+          -0.8,
+          13.8,
+          1.3
+        ],
+        "lens": 24,
+        "degrees": 20
+      },
+      "character": {
+        "pose": "panic",
+        "expression": "pleased",
+        "position": [
+          -4.4,
+          18.0
+        ],
+        "heading": 40,
+        "colour": "#1B2A49",
+        "hair": "#EDEDED",
+        "scale": 1.6,
+        "barbell": 5
+      }
+    },
+    {
+      "name": "7. Gerald",
+      "narration": "And then... there's Gerald.",
+      "lighting": "day",
+      "camera": {
+        "move": "follow",
+        "target": "character",
+        "position": [
+          1.2,
+          -5.5,
+          1.7
+        ],
+        "lens": 32
+      },
+      "character": {
+        "pose": "idle",
+        "expression": "sleepy",
+        "path": {
+          "points": [
+            [
+              4.8,
+              -3.0
+            ],
+            [
+              4.8,
+              4.0
+            ]
+          ],
+          "speed": 1.2
+        }
+      }
+    },
+    {
+      "name": "8. Just the bar",
+      "narration": "Gerald benches... the bar. Just the bar. Forty-five pounds.",
+      "lighting": "day",
+      "camera": {
+        "move": "push_in",
+        "target": "character",
+        "position": [
+          2.6,
+          1.2,
+          1.9
+        ],
+        "lens": 35,
+        "amount": 0.25
+      },
+      "character": {
+        "pose": "panic",
+        "expression": "worried",
+        "position": [
+          4.8,
+          4.0
+        ],
+        "heading": -38,
+        "barbell": 0
+      }
+    },
+    {
+      "name": "9. Weak",
+      "narration": "Gerald has been weak his entire life. He lives behind the bus depot. In a box.",
+      "lighting": "day",
+      "camera": {
+        "move": "pull_back",
+        "target": "character",
+        "position": [
+          2.4,
+          16.0,
+          1.6
+        ],
+        "lens": 32,
+        "amount": 0.3
+      },
+      "character": {
+        "pose": "shrug",
+        "expression": "deadpan",
+        "position": [
+          4.8,
+          19.0
+        ],
+        "heading": -38
+      }
+    },
+    {
+      "name": "10. Midnight",
+      "narration": "But tonight, while the whole town sleeps...",
+      "sfx": [
+        "clock_chime"
+      ],
+      "lighting": "midnight",
+      "lights": "off",
+      "clock": "12:00",
+      "camera": {
+        "move": "push_in",
+        "target": "clock",
+        "position": [
+          1.9,
+          -9.5,
+          2.6
+        ],
+        "lens": 24,
+        "amount": 0.25
+      }
+    },
+    {
+      "name": "11. One more plate",
+      "narration": "Gerald adds one. More. Plate.",
+      "sfx": [
+        {
+          "tag": "whoosh",
+          "at": 0.3
+        }
+      ],
+      "lighting": "midnight",
+      "lights": "off",
+      "camera": {
+        "move": "push_in",
+        "target": "character",
+        "position": [
+          2.6,
+          1.2,
+          1.9
+        ],
+        "lens": 35,
+        "amount": 0.3
+      },
+      "character": {
+        "pose": "panic",
+        "expression": "shocked",
+        "position": [
+          4.8,
+          4.0
+        ],
+        "heading": -38,
+        "barbell": 1
+      }
+    },
+    {
+      "name": "12. Sunrise",
+      "narration": "And by sunrise, Gerald can finally afford... a bagel.",
+      "lighting": "dawn",
+      "clock": "5:40",
+      "camera": {
+        "move": "push_in",
+        "target": "character",
+        "position": [
+          -3.9,
+          -0.6,
+          1.6
+        ],
+        "lens": 40,
+        "amount": 0.2
+      },
+      "character": {
+        "pose": "idle",
+        "expression": "happy",
+        "position": [
+          -4.9,
+          2.4
+        ],
+        "heading": 20,
+        "look_at": [
+          -3.9,
+          -0.6,
+          1.6
+        ]
+      }
+    },
+    {
+      "name": "13. Richer",
+      "narration": "He has never been richer.",
+      "lighting": "dawn",
+      "camera": {
+        "move": "pull_back",
+        "target": "bakery",
+        "position": [
+          3.0,
+          -4.0,
+          2.4
+        ],
+        "lens": 28,
+        "amount": 0.4
+      },
+      "character": {
+        "pose": "idle",
+        "expression": "pleased",
+        "position": [
+          -4.9,
+          2.4
+        ],
+        "heading": -60
+      }
+    }
+  ]
+}

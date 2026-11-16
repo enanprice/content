@@ -202,6 +202,66 @@ def make_text(index, text, camera):
 # ---------------------------------------------------------------------------
 # character
 # ---------------------------------------------------------------------------
+BARBELL = {}
+
+
+def make_barbell(max_plates=5):
+    """A barbell that can be held over the character's head: one bar and up to
+    `max_plates` plates a side. enter_shot() places it and hides spare plates."""
+    root = bpy.data.objects.new("Barbell", None)
+    bpy.context.scene.collection.objects.link(root)
+    steel, iron = town_kit.mat("#B9BEC6", 0.35), town_kit.mat("#23252B", 0.6)
+
+    def cylinder(name, radius, length, x, material):
+        bpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=radius, depth=length, location=(x, 0, 0),
+                                            rotation=(0, math.radians(90), 0))
+        obj = bpy.context.object
+        obj.name = name
+        obj.data.materials.append(material)
+        obj.parent = root
+        return obj
+
+    BARBELL["root"] = root
+    BARBELL["bar"] = cylinder("barbell_bar", 0.022, 2.0, 0, steel)
+    BARBELL["plates"] = []
+    for n in range(max_plates):
+        radius = 0.24 - 0.02 * n
+        BARBELL["plates"].append([cylinder(f"barbell_plate_{n}_{side}", radius, 0.05, side * (0.62 + 0.065 * n), iron)
+                                  for side in (-1, 1)])
+
+
+def place_barbell(ch):
+    """Show the barbell above this shot's character, or hide it."""
+    plates = ch["barbell"] if ch else None
+    town_kit_hidden = plates is None
+    BARBELL["root"].hide_render = BARBELL["bar"].hide_render = town_kit_hidden
+    for n, pair in enumerate(BARBELL["plates"]):
+        for obj in pair:
+            obj.hide_render = obj.hide_viewport = town_kit_hidden or n >= plates
+    if plates is None:
+        return
+    k, heading = ch["scale"], math.radians(ch["heading"])
+    x, y = ch["position"]
+    # a touch in front of him (he faces -Y at heading 0), at the height of his raised hands
+    BARBELL["root"].location = (x + math.sin(heading) * 0.05 * k, y - math.cos(heading) * 0.05 * k, 1.93 * k)
+    BARBELL["root"].rotation_euler = (0, 0, heading)
+    BARBELL["root"].scale = (k, k, k)
+
+
+def dress_character(ch):
+    """Per-shot colours and size, so the one model can play different townspeople."""
+    for name, key in (("hoodie", "colour"), ("hoodie_dark", "colour"), ("hair", "hair")):
+        m = bpy.data.materials.get(name)
+        if not m:
+            continue
+        colour = list(town_kit.srgb((ch and ch[key]) or bc.COLOURS[name]))
+        if name == "hoodie_dark" and ch and ch[key]:
+            colour = [c * 0.75 for c in colour[:3]] + [1.0]
+        town_kit._principled(m).inputs["Base Color"].default_value = colour
+    k = ch["scale"] if ch else 1.0
+    bc.ARM.scale = (k, k, k)
+
+
 def animate_character(ch, town, f0, f1):
     """Key the character for one shot: stand and pose, or walk a path and then pose."""
     bc.set_face(ch["eyes"], ch["mouth"], frame=f0)
@@ -212,8 +272,9 @@ def animate_character(ch, town, f0, f1):
             bc.look_at(resolve(ch["look_at"], town, frame), frame)
 
     if not ch["path"]:
+        k = ch["scale"]                                 # the rig is scaled about the world origin: undo that here
         for frame in (f0, f1):
-            bc.set_root(frame, ch["position"], ch["heading"], "LINEAR")
+            bc.set_root(frame, (ch["position"][0] / k, ch["position"][1] / k), ch["heading"], "LINEAR")
             pose_and_look(frame)
         return
 
@@ -263,6 +324,7 @@ def build_episode(spec, engine, samples):
     scene.render.fps = FPS
     town = town_kit.street_layout()
     bc.build_character()
+    make_barbell()
     default_path = town["bus_path"]
 
     plan, frame = [], 1
@@ -313,6 +375,8 @@ def enter_shot(entry, town, plan, hidden):
     scene.camera = entry["camera"]
     town["bus"].constraints["Follow Path"].target = entry["bus_path"]
     bc.ARM.location.z = 0.0 if shot["character"] else OFFSTAGE_Z
+    dress_character(shot["character"])
+    place_barbell(shot["character"])
 
     hidden.update(shot["hide"])
     hidden.difference_update(shot["show"])
