@@ -2,61 +2,45 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo:wght@400;600;700;800&display=swap">
 <style>
-/* Layout: a fixed time-travel panorama (ancient → modern, left to right) behind one centred column of chunky parchment panels; the dig site is a cross-section of earth the camera descends into. */
+/* Layout: a pulp-adventure field kit. A panorama of eras slides by behind one column of map-paper panels; below the year card is a cross-section of earth that the explorer digs into. */
 :root {
-  --ink: #2b1d12;
-  --ink-soft: #5e4631;
-  --parch: #f5e8cb;
-  --parch-deep: #e7d1a2;
-  --rust: #c8582c;
-  --rust-deep: #8e3818;
-  --moss: #4d7a39;
-  --night: #161930;
-  --cap: #9aa6b0;
-  --watch: #c99a2e;
-  --coin: #e9b52c;
-  --chest: #b8732a;
-  --sword: #4fb8f0;
-  --font-display: "Pixelify Sans", "Courier New", monospace;
-  --font-body: "Karla", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ink: #1f1a14;
+  --ink-soft: #5b4a36;
+  --paper: #efe0bd;
+  --paper-deep: #dcc595;
+  --jungle: #2f5b3a;
+  --jungle-deep: #1c3a24;
+  --blood: #a1301c;
+  --brass: #c9962e;
+  --night: #15171f;
+  --font-display: "Alfa Slab One", Rockwell, "Roboto Slab", Georgia, serif;
+  --font-body: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --ease: cubic-bezier(.22, .9, .3, 1);
   color-scheme: light;
 }
 html, body { height: 100%; }
-body {
-  background: var(--night);
-  color: var(--ink);
-  font: 16px/1.5 var(--font-body);
-  overflow-x: hidden;
-  -webkit-tap-highlight-color: transparent;
-}
+body { background: var(--night); color: var(--ink); font: 16px/1.5 var(--font-body); overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; }
-:focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
 
-/* ---------- the world behind everything ---------- */
+/* the world */
 .world { position: fixed; inset: 0; overflow: hidden; z-index: 0; }
 .strip {
   position: absolute; inset: 0 auto 0 0; width: 500vw; display: flex;
   background: linear-gradient(90deg, #f0a057 0%, #f6c27f 11%, #f8d9a3 17%, #a9d8ef 23%, #8fcbea 36%, #a8d7ee 46%, #bfd9e6 52%, #cdbba6 61%, #a5948a 71%, #4f4a72 80%, #262949 89%, #13152b 100%);
-  transition: transform 1.8s cubic-bezier(.65, 0, .3, 1);
-  will-change: transform;
+  transition: transform 1.8s cubic-bezier(.65, 0, .3, 1); will-change: transform;
 }
 .strip .ground {
   position: absolute; left: 0; right: 0; bottom: 0; height: 15vh;
-  background:
-    repeating-linear-gradient(90deg, rgba(0,0,0,.06) 0 6px, transparent 6px 14px),
+  background: repeating-linear-gradient(90deg, rgba(0,0,0,.06) 0 6px, transparent 6px 14px),
     linear-gradient(90deg, #d39b57 0%, #c98f4d 16%, #6e9a45 22%, #5b8a3d 38%, #6c8f4c 46%, #8a8456 55%, #5c4c42 62%, #4a3e37 76%, #2c2d42 84%, #1d1e30 100%);
-  box-shadow: inset 0 4px 0 rgba(255,255,255,.18);
 }
 .strip .era { flex: none; width: 100vw; height: calc(85vh + 2px); position: relative; }
 .strip .era svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.world::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(10, 8, 20, .35));
-}
+.world::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(10, 8, 20, .4)); }
 @keyframes bob { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(6px) rotate(1.5deg); } }
 @keyframes spin { to { transform: rotate(360deg); } }
 @keyframes puff { 0% { transform: translate(0, 0) scale(.4); opacity: .8; } 100% { transform: translate(40px, -140px) scale(2.2); opacity: 0; } }
@@ -76,282 +60,200 @@ button { cursor: pointer; }
 .w-wave { animation: wave 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: left center; }
 .w-drift { animation: drift 40s ease-in-out infinite alternate; }
 
-/* ---------- app column ---------- */
+/* column + panels */
 .app {
-  position: relative; z-index: 1; min-height: 100%;
-  display: flex; justify-content: center;
+  position: relative; z-index: 1; min-height: 100%; display: flex; justify-content: center;
   padding-block: 14px 40px;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
 }
-.col { width: 100%; max-width: 560px; display: flex; flex-direction: column; gap: 16px; }
-.panel {
-  background: var(--parch);
-  border: 3px solid var(--ink);
-  border-radius: 6px;
-  box-shadow: 0 5px 0 var(--ink), inset 0 0 0 3px rgba(255, 255, 255, .35);
-}
+.col { width: 100%; max-width: 540px; display: flex; flex-direction: column; gap: 16px; }
+.panel { background: var(--paper); border: 3px solid var(--ink); border-radius: 4px; box-shadow: 0 6px 0 rgba(31, 26, 20, .85); }
 .screen { display: flex; flex-direction: column; gap: 16px; }
 .screen[hidden] { display: none !important; }
-.enter { animation: screenIn .55s var(--ease) both; }
-@keyframes screenIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.enter { animation: rise .5s var(--ease) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+.label { font: 800 12px/1 var(--font-body); letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); }
 
 /* top bar */
-.bar { display: flex; align-items: center; gap: 12px; padding: 8px 12px; }
-.logo { font-family: var(--font-display); font-weight: 700; font-size: 20px; letter-spacing: .06em; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
-.logo svg { width: 22px; height: auto; }
+.bar { display: flex; align-items: center; gap: 10px; padding: 8px 12px; }
+.logo { font: 22px/1 var(--font-display); letter-spacing: .02em; color: var(--ink); white-space: nowrap; }
 .pips { display: flex; gap: 5px; margin-left: auto; }
-.pip {
-  width: 24px; height: 24px; border: 2px solid var(--ink); border-radius: 4px; background: var(--parch-deep);
-  display: grid; place-items: center; transition: background .3s, transform .3s var(--ease);
-}
-.pip svg { width: 16px; height: 16px; }
-.pip.now { background: #fff6dc; transform: translateY(-2px); box-shadow: 0 2px 0 var(--ink); animation: pipPulse 1.4s ease-in-out infinite; }
+.pip { width: 22px; height: 22px; border: 2px solid var(--ink); border-radius: 3px; background: var(--paper-deep); display: grid; place-items: center; transition: transform .3s var(--ease), background .3s; }
+.pip svg { width: 15px; height: 15px; }
+.pip.now { background: #fff6dc; transform: translateY(-2px); box-shadow: 0 2px 0 var(--ink); }
 .pip.empty { background: #4a3626; }
-@keyframes pipPulse { 50% { box-shadow: 0 2px 0 var(--ink), 0 0 0 3px rgba(200, 88, 44, .45); } }
-.score { font-family: var(--font-display); font-weight: 600; font-size: 18px; min-width: 3.2em; text-align: right; font-variant-numeric: tabular-nums; }
-.icon-btn { background: none; border: 2px solid var(--ink); border-radius: 4px; width: 32px; height: 32px; display: grid; place-items: center; padding: 0; }
-.icon-btn svg { width: 18px; height: 18px; }
-@media (max-width: 440px) {
-  .logo span { display: none; }
-  .pip { width: 21px; height: 21px; }
-  .pips { gap: 4px; }
-}
+.score { font: 18px var(--font-display); min-width: 2.6em; text-align: right; font-variant-numeric: tabular-nums; }
+.icon-btn { background: none; border: 2px solid var(--ink); border-radius: 3px; width: 32px; height: 32px; display: grid; place-items: center; padding: 0; }
+@media (max-width: 470px) { .bar { gap: 8px; padding: 8px 10px; } .logo { font-size: 16px; } .pip { width: 17px; height: 17px; border-width: 2px; } .pip svg { width: 11px; height: 11px; } .pips { gap: 3px; } .score { font-size: 16px; min-width: 2.2em; } .icon-btn { width: 28px; height: 28px; } }
+@media (max-width: 360px) { .logo { display: none; } .pips { margin-left: 0; } .score { margin-left: auto; } }
 
 /* buttons */
 .btn {
-  font-family: var(--font-display); font-weight: 600; font-size: 20px; letter-spacing: .04em;
-  border: 3px solid var(--ink); border-radius: 6px; padding: 12px 22px;
-  background: var(--rust); color: #fff8ea;
-  box-shadow: 0 5px 0 var(--ink), inset 0 -4px 0 var(--rust-deep), inset 0 3px 0 rgba(255, 255, 255, .25);
-  transition: transform .08s, box-shadow .08s, filter .2s;
-  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  font: 19px/1 var(--font-display); letter-spacing: .02em; border: 3px solid var(--ink); border-radius: 4px; padding: 14px 22px;
+  background: var(--jungle); color: #f6ecd2; box-shadow: 0 5px 0 var(--ink), inset 0 -4px 0 var(--jungle-deep);
+  transition: transform .08s, box-shadow .08s, filter .2s; display: inline-flex; align-items: center; justify-content: center; gap: 10px;
 }
-.btn:hover { filter: brightness(1.06); }
-.btn:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--ink), inset 0 -2px 0 var(--rust-deep); }
-.btn.ghost { background: var(--parch-deep); color: var(--ink); box-shadow: 0 5px 0 var(--ink), inset 0 -4px 0 #cdb27c; }
-.btn.big { font-size: 24px; padding: 16px 28px; width: 100%; }
+.btn:hover { filter: brightness(1.1); }
+.btn:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--ink), inset 0 -2px 0 var(--jungle-deep); }
+.btn.ghost { background: var(--paper-deep); color: var(--ink); box-shadow: 0 5px 0 var(--ink), inset 0 -4px 0 #c3a971; }
+.btn.big { font-size: 22px; padding: 17px 24px; width: 100%; }
 .linkish { background: none; border: 0; padding: 4px 0; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; font-size: 14px; }
 .linkish:hover { color: var(--ink); }
 
-/* start screen */
-.hero { padding: 26px 22px 24px; display: flex; flex-direction: column; gap: 18px; overflow: hidden; }
-.kicker { font-family: var(--font-display); font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--rust-deep); }
-.title {
-  font-family: var(--font-display); font-weight: 700; font-size: clamp(40px, 12.5vw, 80px); line-height: .9; letter-spacing: .02em;
-  color: var(--ink); text-shadow: 4px 4px 0 var(--parch-deep), 5px 5px 0 var(--ink);
-  margin: 0; text-wrap: balance;
-}
+/* start */
+.hero { padding: 24px 20px 22px; display: flex; flex-direction: column; gap: 16px; overflow: hidden; }
+.title { font: clamp(46px, 14vw, 76px)/.95 var(--font-display); margin: 0; color: var(--blood); text-shadow: 3px 3px 0 var(--ink); letter-spacing: .01em; }
 .lede { margin: 0; font-size: 18px; max-width: 34ch; }
-.stage {
-  position: relative; height: 128px; margin: 0 -22px; overflow: hidden;
-  background: linear-gradient(#bfe3f2 0 64%, #6c9a45 64% 70%, #8a5a34 70% 100%);
-  border-block: 3px solid var(--ink);
+.stage { position: relative; height: 140px; margin: 0 -20px; overflow: hidden; background: linear-gradient(#f2c98a 0 66%, #6c8f3f 66% 71%, #7b5130 71% 100%); border-block: 3px solid var(--ink); }
+.stage .sun { position: absolute; right: 18%; top: 18px; width: 56px; height: 56px; border-radius: 50%; background: #fff0c8; opacity: .8; }
+.stage .digger { position: absolute; left: 50%; bottom: 39px; transform: translateX(-50%); }
+.stage .buried { position: absolute; opacity: .85; }
+.modes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.mode {
+  border: 3px solid var(--ink); border-radius: 4px; background: #f7ecd2; padding: 10px 12px; text-align: left;
+  display: flex; flex-direction: column; gap: 2px; transition: background .2s, transform .15s var(--ease);
 }
-.stage .digger { position: absolute; left: 50%; bottom: 36px; transform: translateX(-50%); }
-.stage .cloud { position: absolute; top: 14px; left: 10%; width: 64px; height: 18px; background: #fff; border-radius: 10px; opacity: .85; box-shadow: 30px -8px 0 -2px #fff; }
-.stage .cloud.c2 { left: 70%; top: 30px; transform: scale(.7); }
-.stage .buried { position: absolute; opacity: .9; }
-.steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; counter-reset: step; }
-.steps li { display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; counter-increment: step; }
-.steps li::before {
-  content: counter(step); font-family: var(--font-display); font-weight: 700; width: 28px; height: 28px; border-radius: 4px;
-  background: var(--ink); color: var(--parch); display: grid; place-items: center; font-size: 15px;
-}
+.mode b { font: 19px var(--font-display); }
+.mode span { font-size: 13px; color: var(--ink-soft); }
+.mode[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.mode[aria-pressed="true"] span { color: var(--paper-deep); }
+.mode:active { transform: scale(.98); }
 .legend { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
-.legend > div {
-  background: #fff4dd; border: 2px solid var(--ink); border-radius: 5px; padding: 8px 2px 6px;
-  display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; min-width: 0;
-}
-.legend .art { height: 44px; display: grid; place-items: center; }
-.legend .art svg { max-height: 44px; width: auto; }
-.legend b { font-family: var(--font-display); font-weight: 600; font-size: 12.5px; line-height: 1.1; }
-.legend span { font-family: var(--font-display); font-size: 13px; color: var(--rust-deep); }
+.legend > div { display: flex; flex-direction: column; align-items: center; gap: 3px; text-align: center; min-width: 0; }
+.legend .art { height: 42px; display: grid; place-items: end center; }
+.legend .art svg { max-height: 42px; width: auto; }
+.legend b { font-size: 12px; line-height: 1.15; font-weight: 700; }
+.legend span { font: 13px var(--font-display); color: var(--blood); }
 .fine { font-size: 13px; color: var(--ink-soft); margin: 0; }
 
 /* year card */
-.yearcard { padding: 16px 18px 14px; display: flex; flex-direction: column; gap: 6px; transition: padding .4s var(--ease); }
-.yc-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-family: var(--font-display); font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
-.era-chip { border: 2px solid var(--ink-soft); border-radius: 4px; padding: 0 6px; font-size: 12px; letter-spacing: .06em; white-space: nowrap; }
-.yearwrap { height: clamp(78px, 21vw, 116px); overflow: hidden; position: relative; transition: height .45s var(--ease); }
-.year {
-  font-family: var(--font-display); font-weight: 700; font-size: clamp(78px, 21vw, 116px); line-height: 1; letter-spacing: .02em;
-  color: var(--rust); text-shadow: 4px 4px 0 var(--ink); display: block; font-variant-numeric: tabular-nums;
-}
+.yearcard { padding: 14px 18px; display: flex; flex-direction: column; gap: 6px; }
+.yc-top { display: flex; justify-content: space-between; gap: 8px; }
+.yearwrap { height: clamp(70px, 19vw, 104px); overflow: hidden; transition: height .45s var(--ease); }
+.year { display: block; font: clamp(64px, 18vw, 100px)/1.04 var(--font-display); color: var(--blood); text-shadow: 3px 3px 0 var(--ink); font-variant-numeric: tabular-nums; }
 .year.flip { animation: yearIn .7s var(--ease) both; }
-@keyframes yearIn { from { transform: translateY(70%); opacity: 0; filter: blur(3px); } to { transform: none; opacity: 1; filter: none; } }
+@keyframes yearIn { from { transform: translateY(70%); opacity: 0; } to { transform: none; opacity: 1; } }
 .ask { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .45s var(--ease), opacity .3s; }
 .ask > div { overflow: hidden; display: flex; flex-direction: column; gap: 10px; min-height: 0; }
-.prompt { margin: 0; font-size: 18px; font-weight: 500; }
+.prompt { margin: 0; font-size: 19px; font-weight: 700; }
 .form { display: flex; gap: 10px; }
-.form input {
-  flex: 1; min-width: 0; border: 3px solid var(--ink); border-radius: 6px; background: #fffaf0; padding: 12px 14px; font-size: 18px;
-  box-shadow: inset 0 3px 0 rgba(0, 0, 0, .08); transition: border-color .2s, box-shadow .2s;
-}
-.form input:focus { outline: none; border-color: var(--rust); box-shadow: inset 0 3px 0 rgba(0, 0, 0, .08), 0 0 0 3px rgba(200, 88, 44, .25); }
+.form input { flex: 1; min-width: 0; border: 3px solid var(--ink); border-radius: 4px; background: #fffaf0; padding: 12px 14px; font-size: 18px; transition: box-shadow .2s; }
+.form input:focus { outline: none; box-shadow: 0 0 0 3px var(--brass); }
 .form .btn { padding: 10px 18px; }
 .form.shake { animation: shake .4s; }
 @keyframes shake { 20% { transform: translateX(-8px); } 40% { transform: translateX(7px); } 60% { transform: translateX(-5px); } 80% { transform: translateX(3px); } }
-.feedback { min-height: 1.5em; margin: 0; font-size: 15px; color: var(--rust-deep); font-weight: 500; }
-.feedback.ok { color: var(--moss); }
-.ask-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
-.tip { font-size: 13px; color: var(--ink-soft); }
+.feedback { min-height: 1.5em; margin: 0; font-size: 15px; color: var(--blood); font-weight: 600; }
+.ask-foot { display: flex; justify-content: flex-end; }
 .saying { display: none; margin: 0; font-size: 16px; color: var(--ink-soft); }
 .saying q { color: var(--ink); font-weight: 700; }
-.yearcard.digging { padding-block: 10px 12px; }
-.yearcard.digging .yearwrap { height: clamp(44px, 11vw, 60px); }
-.yearcard.digging .year { font-size: clamp(44px, 11vw, 60px); text-shadow: 3px 3px 0 var(--ink); }
+.yearcard.digging .yearwrap { height: clamp(40px, 10vw, 54px); }
+.yearcard.digging .year { font-size: clamp(36px, 9.5vw, 50px); }
 .yearcard.digging .ask { grid-template-rows: 0fr; opacity: 0; }
-.yearcard.digging .saying { display: block; animation: screenIn .4s var(--ease) both; }
+.yearcard.digging .saying { display: block; animation: rise .4s var(--ease) both; }
 
 /* dig site */
-.site {
-  position: relative; height: 230px; overflow: hidden; border: 3px solid var(--ink); border-radius: 6px;
-  box-shadow: 0 5px 0 var(--ink); background: #2a1a10; transition: height .6s var(--ease);
-  cursor: default; touch-action: manipulation;
-}
-.site.deep { height: min(60vh, 520px); min-height: 330px; cursor: pointer; }
+.site { position: relative; height: 230px; overflow: hidden; border: 3px solid var(--ink); border-radius: 4px; box-shadow: 0 6px 0 rgba(31, 26, 20, .85); background: #2a1a10; transition: height .6s var(--ease); touch-action: manipulation; }
+.site.deep { height: min(58vh, 500px); min-height: 320px; cursor: pointer; }
 .earth { position: absolute; left: 0; top: 0; width: 100%; height: 1420px; will-change: transform; }
 .layer { position: absolute; left: 0; right: 0; }
-.layer .tag {
-  position: absolute; right: 10px; top: 8px; font-family: var(--font-display); font-size: 12px; letter-spacing: .12em;
-  text-transform: uppercase; color: rgba(255, 244, 220, .75); text-shadow: 1px 1px 0 rgba(0, 0, 0, .5);
-}
-.l-sky { top: 0; height: 110px; background: linear-gradient(#a6dcf2, #d7f0f7); }
-.l-sky::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: repeating-linear-gradient(90deg, #5d9a3c 0 8px, #6fae49 8px 16px); }
+.l-sky { top: 0; height: 110px; background: linear-gradient(#f4cf93, #f9e4bb); }
+.l-sky::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: repeating-linear-gradient(90deg, #5b7f33 0 8px, #6c923d 8px 16px); }
 .l-top { top: 110px; height: 190px; background: repeating-linear-gradient(0deg, transparent 0 22px, rgba(0,0,0,.05) 22px 26px), #8b5a33; }
-.l-clay { top: 300px; height: 220px; background: repeating-linear-gradient(-8deg, transparent 0 30px, rgba(0,0,0,.07) 30px 36px), #a4532f; }
+.l-clay { top: 300px; height: 220px; background: repeating-linear-gradient(-8deg, transparent 0 30px, rgba(0,0,0,.07) 30px 36px), #9c4f2d; }
 .l-stone { top: 520px; height: 260px; background: radial-gradient(circle at 20% 30%, #8d8a86 0 10px, transparent 11px) 0 0/90px 70px, radial-gradient(circle at 70% 70%, #6f6c69 0 14px, transparent 15px) 0 0/120px 90px, #5d5a58; }
 .l-ruin { top: 780px; height: 260px; background: repeating-linear-gradient(90deg, rgba(0,0,0,.18) 0 2px, transparent 2px 46px), repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 2px, transparent 2px 22px), #4b3a35; }
 .l-vault { top: 1040px; height: 380px; background: radial-gradient(ellipse at 50% 35%, #3d2a6b, #1a1230 70%); }
 .l-vault::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle, rgba(120, 220, 255, .55) 0 2px, transparent 3px) 0 0/70px 60px; animation: twinkle 3s ease-in-out infinite; }
 .crystal { position: absolute; width: 0; height: 0; border-left: 10px solid transparent; border-right: 10px solid transparent; border-bottom: 34px solid #6fd6ff; filter: drop-shadow(0 0 8px #6fd6ff); opacity: .9; }
-.ruler { position: absolute; left: 0; top: 110px; width: 44px; height: 1310px; pointer-events: none; }
-.ruler i { position: absolute; left: 0; width: 12px; height: 2px; background: rgba(255, 240, 210, .65); }
-.ruler b { position: absolute; left: 15px; font: 600 11px/1 var(--font-display); color: rgba(255, 240, 210, .8); transform: translateY(-5px); }
-.hole {
-  position: absolute; left: 50%; top: 110px; width: 104px; height: 0; transform: translateX(-50%);
-  background: linear-gradient(90deg, #1b100a, #2b1a10 18%, #2b1a10 82%, #1b100a);
-  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, .35);
-}
+.hole { position: absolute; left: 50%; top: 110px; width: 104px; height: 0; transform: translateX(-50%); background: linear-gradient(90deg, #1b100a, #2b1a10 18%, #2b1a10 82%, #1b100a); }
 .hole.empty { visibility: hidden; }
 .hole::after { content: ""; position: absolute; left: -6px; right: -6px; bottom: -6px; height: 10px; background: #1b100a; border-radius: 0 0 50% 50%; }
 .pile { position: absolute; top: 76px; left: calc(50% + 58px); width: 110px; height: 34px; transform-origin: left bottom; transform: scale(.1); }
 .pile::before { content: ""; position: absolute; inset: 0; background: #7a4c2a; clip-path: polygon(0 100%, 18% 40%, 36% 55%, 52% 10%, 70% 45%, 86% 30%, 100% 100%); }
 .dirt { position: absolute; width: 8px; height: 8px; pointer-events: none; }
 .site .digger { position: absolute; left: 50%; transform: translateX(-50%); z-index: 3; }
-.depth-tag {
-  position: absolute; z-index: 4; left: calc(50% + 60px); font: 700 14px/1 var(--font-display); color: #fff1d0; background: rgba(0, 0, 0, .55);
-  border: 2px solid rgba(255, 241, 208, .6); padding: 4px 6px; border-radius: 4px; opacity: 0; transition: opacity .3s; font-variant-numeric: tabular-nums;
-}
+.depth-tag { position: absolute; z-index: 4; left: calc(50% + 60px); font: 14px/1 var(--font-display); color: #fff1d0; background: rgba(0, 0, 0, .55); padding: 5px 7px; border-radius: 3px; opacity: 0; transition: opacity .3s; font-variant-numeric: tabular-nums; }
 .site.deep .depth-tag { opacity: 1; }
-.hint-tap { position: absolute; right: 10px; bottom: 8px; z-index: 5; font: 500 12px var(--font-display); letter-spacing: .08em; color: rgba(255, 241, 208, .7); opacity: 0; transition: opacity .3s; }
-.site.deep.busy .hint-tap { opacity: 1; }
 .flash { position: absolute; inset: 0; z-index: 6; background: #fff; opacity: 0; pointer-events: none; }
 
-/* digger sprite */
-.digger { width: 70px; height: 90px; }
+/* the explorer */
+.digger { width: 48px; height: 81px; }
 .digger .body, .digger .shovel { position: absolute; }
-.digger .body { left: 0; top: 0; }
-.digger .shovel { left: 58px; top: 32px; transform-origin: 8px 6px; transform: rotate(18deg); transition: transform .3s var(--ease); }
-.digger.idle .body { animation: idle 2.4s ease-in-out infinite; }
+.digger .body { left: 0; top: 0; transform-origin: center bottom; }
+.digger .shovel { left: 30px; top: 50px; transform-origin: 7px 5px; transform: rotate(16deg); transition: transform .3s var(--ease); }
+.digger.idle .body { animation: idle 2.6s ease-in-out infinite; }
 @keyframes idle { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
 .digger.digging .body { animation: dbody .46s ease-in-out infinite; }
 .digger.digging .shovel { animation: dshovel .46s ease-in-out infinite; }
 @keyframes dbody { 0%, 100% { transform: translateY(0) scaleY(1); } 35% { transform: translateY(3px) scaleY(.95); } 65% { transform: translateY(-3px); } }
-@keyframes dshovel { 0%, 100% { transform: rotate(18deg) translateY(0); } 35% { transform: rotate(34deg) translateY(12px); } 65% { transform: rotate(-48deg) translateY(-6px); } }
+@keyframes dshovel { 0%, 100% { transform: rotate(16deg) translateY(0); } 35% { transform: rotate(32deg) translateY(12px); } 65% { transform: rotate(-50deg) translateY(-6px); } }
 .digger.cheer .body { animation: cheer .6s var(--ease) both; }
-.digger.cheer .shovel { transform: rotate(-150deg) translate(-4px, 8px); }
-@keyframes cheer { 0% { transform: translateY(0); } 40% { transform: translateY(-16px); } 100% { transform: translateY(0); } }
+.digger.cheer .shovel { transform: rotate(-150deg) translate(-2px, 6px); }
+@keyframes cheer { 40% { transform: translateY(-16px); } }
 .digger.shrug .body { animation: shrug .7s ease both; }
 @keyframes shrug { 30%, 70% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
 
-/* treasure reveal */
+/* treasure */
 .prize { position: absolute; left: 50%; z-index: 5; transform: translateX(-50%); display: grid; place-items: center; pointer-events: none; }
-.prize .rays {
-  position: absolute; width: 260px; height: 260px; border-radius: 50%;
-  background: repeating-conic-gradient(from 0deg, var(--glow) 0 10deg, transparent 10deg 24deg);
-  mask: radial-gradient(circle, #000 18%, transparent 68%); -webkit-mask: radial-gradient(circle, #000 18%, transparent 68%);
-  animation: spin 9s linear infinite; opacity: .85;
-}
+.prize .rays { position: absolute; border-radius: 50%; background: repeating-conic-gradient(var(--glow) 0 10deg, transparent 10deg 24deg); mask: radial-gradient(circle, #000 18%, transparent 68%); -webkit-mask: radial-gradient(circle, #000 18%, transparent 68%); animation: spin 9s linear infinite; }
 .prize .art { position: relative; filter: drop-shadow(0 4px 0 rgba(0, 0, 0, .35)); }
 .prize.t5 .art { filter: drop-shadow(0 0 14px #7fdcff) drop-shadow(0 0 4px #fff); }
 .prize.t4 .art { filter: drop-shadow(0 0 10px #ffd36b); }
 .spark { position: absolute; width: 8px; height: 8px; background: #fff7c2; pointer-events: none; z-index: 6; box-shadow: 0 0 8px #ffe066; }
 
-/* result card */
+/* result */
 .result { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; }
 .result[hidden] { display: none; }
 .r-head { display: flex; align-items: center; gap: 14px; }
-.r-art { width: 64px; height: 64px; display: grid; place-items: center; flex: none; background: #fff4dd; border: 2px solid var(--ink); border-radius: 6px; }
-.r-art svg { max-width: 50px; max-height: 52px; width: auto; height: auto; }
-.r-tier { font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 1.05; }
-.r-pts { font-family: var(--font-display); font-weight: 700; font-size: 34px; margin-left: auto; color: var(--rust); font-variant-numeric: tabular-nums; }
+.r-art { width: 60px; height: 60px; display: grid; place-items: center; flex: none; }
+.r-art svg { max-width: 56px; max-height: 58px; width: auto; height: auto; }
+.r-tier { font: 26px/1.05 var(--font-display); }
+.r-pts { font: 34px var(--font-display); margin-left: auto; color: var(--blood); font-variant-numeric: tabular-nums; }
 .r-name { margin: 0; font-size: 18px; font-weight: 700; text-wrap: balance; }
-.r-read { margin: 0; font-size: 14px; color: var(--ink-soft); }
 .r-story { margin: 0; font-size: 16px; overflow-wrap: anywhere; }
 .r-story:empty { display: none; }
-.rarity { display: flex; gap: 4px; }
-.rarity i { height: 8px; flex: 1; border-radius: 2px; background: #d9c497; border: 1px solid rgba(0, 0, 0, .25); }
-.rarity i.on { background: var(--tier-color, var(--rust)); }
-.result .btn { align-self: flex-end; margin-top: 4px; }
+.result .btn { align-self: flex-end; }
 
-/* results */
-.haul { padding: 22px 20px; display: flex; flex-direction: column; gap: 16px; align-items: stretch; }
+/* end */
+.haul { padding: 22px 20px; display: flex; flex-direction: column; gap: 16px; }
 .total-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
-.total { font-family: var(--font-display); font-weight: 700; font-size: clamp(64px, 18vw, 96px); line-height: .9; color: var(--rust); text-shadow: 4px 4px 0 var(--ink); font-variant-numeric: tabular-nums; }
-.outof { font-family: var(--font-display); font-size: 24px; color: var(--ink-soft); }
-.rank { font-family: var(--font-display); font-weight: 600; font-size: 24px; margin: 0; }
-.shelf { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; background: #4a3020; border: 3px solid var(--ink); border-radius: 6px; padding: 10px 8px 6px; box-shadow: inset 0 -8px 0 #3a2418; }
+.total { font: clamp(64px, 18vw, 92px)/.9 var(--font-display); color: var(--blood); text-shadow: 3px 3px 0 var(--ink); font-variant-numeric: tabular-nums; }
+.outof { font: 22px var(--font-display); color: var(--ink-soft); }
+.rank { font: 22px var(--font-display); margin: 0; }
+.shelf { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; background: #4a3020; border: 3px solid var(--ink); border-radius: 4px; padding: 10px 6px 6px; box-shadow: inset 0 -8px 0 #3a2418; }
 .shelf > div { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 0; }
 .shelf .art { height: 40px; display: grid; place-items: end center; }
 .shelf .art svg { max-height: 40px; max-width: 100%; width: auto; }
-.shelf small { font: 600 12px var(--font-display); color: #f1dcae; }
+.shelf small { font: 700 11px var(--font-body); color: #f1dcae; white-space: nowrap; }
 .actions { display: flex; gap: 12px; flex-wrap: wrap; }
-.actions .btn { flex: 1 1 180px; }
-.sharebox { width: 100%; min-height: 96px; border: 2px dashed var(--ink-soft); border-radius: 6px; background: #fffaf0; padding: 10px; font: 14px/1.5 ui-monospace, Menlo, monospace; resize: vertical; }
-.ledger { padding: 8px; display: flex; flex-direction: column; gap: 8px; }
-.ledger h2 { font-family: var(--font-display); font-size: 20px; margin: 8px 10px 2px; }
-details.round { border: 2px solid var(--ink); border-radius: 6px; background: #fff7e4; overflow: hidden; }
-details.round > summary {
-  list-style: none; display: grid; grid-template-columns: auto 36px minmax(0, 1fr) auto 18px; gap: 10px; align-items: center;
-  padding: 10px 12px; cursor: pointer; transition: background .2s;
-}
-details.round > summary::-webkit-details-marker { display: none; }
-details.round > summary:hover { background: #fdeec9; }
-.s-year { font: 700 20px var(--font-display); }
-.s-art { display: grid; place-items: center; height: 32px; }
-.s-art svg { max-height: 30px; max-width: 34px; width: auto; }
+.actions .btn { flex: 1 1 160px; }
+.sharebox { width: 100%; min-height: 96px; border: 2px dashed var(--ink-soft); border-radius: 4px; background: #fffaf0; padding: 10px; font: 14px/1.5 ui-monospace, Menlo, monospace; resize: vertical; }
+.ledger { padding: 14px 10px 10px; display: flex; flex-direction: column; gap: 8px; }
+.ledger h2 { font: 22px var(--font-display); margin: 0 6px 4px; }
+details.round { border: 2px solid var(--ink); border-radius: 4px; background: #f8eed6; overflow: hidden; }
+details.round > summary { list-style: none; display: grid; grid-template-columns: 64px 34px minmax(0, 1fr) auto 14px; gap: 10px; align-items: center; padding: 10px 12px; cursor: pointer; }
+details > summary::-webkit-details-marker { display: none; }
+details.round > summary:hover { background: #fdf3dc; }
+.s-year { font: 18px var(--font-display); }
+.s-art { display: grid; place-items: center; height: 30px; }
+.s-art svg { max-height: 28px; max-width: 32px; width: auto; }
 .s-ans { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 15px; }
 .s-ans em { color: var(--ink-soft); }
-.s-pts { font: 700 18px var(--font-display); font-variant-numeric: tabular-nums; }
-.chev { width: 12px; height: 12px; border-right: 3px solid var(--ink); border-bottom: 3px solid var(--ink); transform: rotate(45deg) translate(-2px, -2px); transition: transform .3s var(--ease); }
-details[open] .chev { transform: rotate(225deg) translate(-2px, -2px); }
-.key { padding: 4px 14px 14px; display: flex; flex-direction: column; gap: 12px; animation: screenIn .4s var(--ease) both; }
-.you { overflow-wrap: anywhere; margin: 0; padding: 10px 12px; background: var(--parch); border-radius: 5px; border: 2px solid var(--parch-deep); font-size: 15px; }
-.tier-group h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font: 600 16px var(--font-display); }
-.tier-group h3 svg { height: 22px; width: auto; }
-.tier-group h3 span { margin-left: auto; color: var(--rust-deep); }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chip { font-size: 13.5px; background: #fff; border: 1.5px solid #cdb27c; border-radius: 4px; padding: 2px 7px; }
-.chip.mine { background: var(--rust); border-color: var(--rust-deep); color: #fff; font-weight: 700; }
-.legendary { display: flex; flex-direction: column; gap: 8px; }
-.legendary div { background: #13213a; color: #dff4ff; border-radius: 5px; padding: 10px 12px; border: 2px solid #2b4a75; }
-.legendary div.mine { outline: 3px solid var(--rust); }
-.legendary b { display: block; font-size: 15px; margin-bottom: 2px; color: #fff; }
-.legendary p { margin: 0; font-size: 14px; overflow-wrap: anywhere; }
-.more { font-size: 13px; color: var(--ink-soft); margin: 4px 0 0; }
+.s-pts { font: 17px var(--font-display); font-variant-numeric: tabular-nums; }
+.chev { width: 10px; height: 10px; border-right: 3px solid var(--ink); border-bottom: 3px solid var(--ink); transform: rotate(45deg) translate(-2px, -2px); transition: transform .3s var(--ease); }
+details[open] > summary .chev { transform: rotate(225deg) translate(-2px, -2px); }
+.tiers { padding: 2px 10px 10px; display: flex; flex-direction: column; gap: 6px; }
+details.tier { border: 2px solid var(--paper-deep); border-radius: 4px; background: #fffaf0; }
+details.tier > summary { list-style: none; display: grid; grid-template-columns: 28px minmax(0, 1fr) auto 14px; gap: 10px; align-items: center; padding: 8px 10px; cursor: pointer; font-weight: 700; }
+details.tier > summary svg { max-height: 24px; max-width: 26px; width: auto; justify-self: center; }
+details.tier > summary small { font-weight: 600; color: var(--ink-soft); }
+details.tier ul { margin: 0; padding: 4px 14px 12px 34px; display: grid; gap: 3px; font-size: 14.5px; animation: rise .35s var(--ease) both; }
+details.tier li.mine { font-weight: 800; color: var(--blood); }
 
-.toast {
-  position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 20; transform: translate(-50%, 140%);
-  background: var(--ink); color: var(--parch); font: 600 15px var(--font-display); padding: 10px 16px; border-radius: 6px;
-  transition: transform .35s var(--ease), visibility 0s .35s; pointer-events: none; max-width: calc(100% - 32px); visibility: hidden;
-}
+.toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); z-index: 20; transform: translate(-50%, 140%); background: var(--ink); color: var(--paper); font: 15px var(--font-display); padding: 11px 16px; border-radius: 4px; transition: transform .35s var(--ease), visibility 0s .35s; pointer-events: none; max-width: calc(100% - 32px); visibility: hidden; }
 .toast.show { transform: translate(-50%, 0); visibility: visible; transition: transform .35s var(--ease); }
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
 </style>
 
 <div class="world" aria-hidden="true"><div class="strip" id="strip"><div class="ground"></div></div></div>
@@ -359,7 +261,7 @@ details[open] .chev { transform: rotate(225deg) translate(-2px, -2px); }
 <div class="app">
   <div class="col">
     <header class="panel bar">
-      <div class="logo" id="logo"></div>
+      <div class="logo">Unearthed</div>
       <div class="pips" id="pips" aria-label="Progress"></div>
       <div class="score" id="score" aria-label="Score">0</div>
       <button class="icon-btn" id="mute" type="button" aria-label="Sound on"></button>
@@ -367,33 +269,32 @@ details[open] .chev { transform: rotate(225deg) translate(-2px, -2px); }
 
     <section class="screen" id="screen-start">
       <div class="panel hero">
-        <div class="kicker" id="digno">Daily dig</div>
+        <div class="label" id="digno">Daily dig No. 1</div>
         <h1 class="title">Unearthed</h1>
-        <p class="lede">Seven years. One shovel. Name anything that happened in each year, and the rarer it is, the deeper you dig.</p>
-        <div class="stage" id="stage"><div class="cloud"></div><div class="cloud c2"></div></div>
-        <ol class="steps">
-          <li><span>You get a year between 1600 and today. Type any event from it: a battle, a birth, an invention, a scandal.</span></li>
-          <li><span>Common answers barely break the topsoil. Deep cuts dig all the way down.</span></li>
-          <li><span>Typos are fine. Each year has one dig, and you can skip if you're stumped.</span></li>
-        </ol>
+        <p class="lede">History's buried out there. Call out anything that happened, and the less anyone remembers it, the deeper the loot.</p>
+        <div class="stage" id="stage"><div class="sun"></div></div>
+        <div class="modes" role="group" aria-label="Game mode">
+          <button class="mode" type="button" data-mode="years" aria-pressed="true"><b>Years</b><span>Seven single years</span></button>
+          <button class="mode" type="button" data-mode="decades" aria-pressed="false"><b>Decades</b><span>Seven whole decades</span></button>
+        </div>
         <div class="legend" id="legend"></div>
-        <button class="btn big" id="start" type="button">Start digging</button>
-        <p class="fine" id="startnote">Your progress is saved on this device.</p>
+        <button class="btn big" id="start" type="button">Grab the shovel</button>
+        <p class="fine" id="startnote">One dig per year. Bad spelling won't sink you.</p>
       </div>
     </section>
 
     <section class="screen" id="screen-play" hidden>
       <div class="panel yearcard" id="yearcard">
-        <div class="yc-top"><span id="roundlabel">Year 1 of 7</span><span class="era-chip" id="era">Era</span></div>
-        <div class="yearwrap"><span class="year" id="year">1610</span></div>
+        <div class="yc-top"><span class="label" id="roundlabel">Dig 1 of 7</span><span class="label" id="era"></span></div>
+        <div class="yearwrap"><span class="year" id="year"></span></div>
         <div class="ask"><div>
-          <p class="prompt" id="prompt">Name anything that happened in this year.</p>
+          <p class="prompt" id="prompt"></p>
           <form class="form" id="form" autocomplete="off">
-            <input id="answer" name="answer" type="text" aria-label="Your answer" placeholder="Any event, birth or invention" maxlength="120" enterkeyhint="go" spellcheck="false" autocapitalize="off">
-            <button class="btn" type="submit" id="dig">Dig</button>
+            <input id="answer" name="answer" type="text" aria-label="Your answer" placeholder="A battle, a birth, a breakthrough" maxlength="120" enterkeyhint="go" spellcheck="false" autocapitalize="off">
+            <button class="btn" type="submit">Dig</button>
           </form>
           <p class="feedback" id="feedback" aria-live="polite"></p>
-          <div class="ask-foot"><span class="tip">Births and deaths count too.</span><button class="linkish" type="button" id="skip">Skip this year (0 pts)</button></div>
+          <div class="ask-foot"><button class="linkish" type="button" id="skip">Leave it buried (0 pts)</button></div>
         </div></div>
         <p class="saying" id="saying"></p>
       </div>
@@ -401,49 +302,45 @@ details[open] .chev { transform: rotate(225deg) translate(-2px, -2px); }
       <div class="site" id="site" aria-label="Dig site">
         <div class="earth" id="earth">
           <div class="layer l-sky"></div>
-          <div class="layer l-top"><span class="tag">Topsoil</span></div>
-          <div class="layer l-clay"><span class="tag">Clay</span></div>
-          <div class="layer l-stone"><span class="tag">Bedrock</span></div>
-          <div class="layer l-ruin"><span class="tag">Lost ruins</span></div>
-          <div class="layer l-vault"><span class="tag">The vault</span></div>
-          <div class="ruler" id="ruler"></div>
+          <div class="layer l-top"></div>
+          <div class="layer l-clay"></div>
+          <div class="layer l-stone"></div>
+          <div class="layer l-ruin"></div>
+          <div class="layer l-vault"></div>
           <div class="pile" id="pile"></div>
           <div class="hole" id="hole"></div>
         </div>
         <div class="depth-tag" id="depthtag">0 ft</div>
-        <div class="hint-tap">Tap to skip ahead</div>
         <div class="flash" id="flash"></div>
       </div>
 
       <div class="panel result" id="result" hidden aria-live="polite">
         <div class="r-head">
           <div class="r-art" id="r-art"></div>
-          <div><div class="kicker" id="r-kicker">You found</div><div class="r-tier" id="r-tier">Gold Coin</div></div>
-          <div class="r-pts" id="r-pts">+60</div>
+          <div><div class="label" id="r-kicker"></div><div class="r-tier" id="r-tier"></div></div>
+          <div class="r-pts" id="r-pts">+0</div>
         </div>
-        <div class="rarity" id="rarity"></div>
         <p class="r-name" id="r-name"></p>
-        <p class="r-read" id="r-read"></p>
         <p class="r-story" id="r-story"></p>
-        <button class="btn" type="button" id="next">Next year</button>
+        <button class="btn" type="button" id="next">Onward</button>
       </div>
     </section>
 
     <section class="screen" id="screen-end" hidden>
       <div class="panel haul">
-        <div class="kicker" id="end-kicker">Dig complete</div>
+        <div class="label" id="end-kicker">The haul</div>
         <div class="total-row"><span class="total" id="total">0</span><span class="outof">/ 700</span></div>
         <p class="rank" id="rank"></p>
         <div class="shelf" id="shelf"></div>
         <div class="actions">
-          <button class="btn" type="button" id="share">Share result</button>
-          <button class="btn ghost" type="button" id="again">Dig again</button>
+          <button class="btn" type="button" id="share">Brag about it</button>
+          <button class="btn ghost" type="button" id="swap">Try decades</button>
         </div>
+        <button class="linkish" type="button" id="again" style="align-self:flex-start">Wipe this dig and start over</button>
         <textarea class="sharebox" id="sharebox" hidden readonly aria-label="Result to copy"></textarea>
       </div>
       <div class="panel ledger">
-        <h2>The answer key</h2>
-        <p class="fine" style="margin: 0 10px 4px">Open a year to see what each answer was worth.</p>
+        <h2>What was down there</h2>
         <div id="ledger" style="display:flex;flex-direction:column;gap:8px"></div>
       </div>
     </section>
@@ -451,30 +348,30 @@ details[open] .chev { transform: rotate(225deg) translate(-2px, -2px); }
 </div>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="data.js"></script>
 <script src="engine.js"></script>
+<script src="world.js"></script>
+<script src="data-years.js"></script>
 <script>
 (() => {
 "use strict";
 const $ = id => document.getElementById(id);
-const E = window.UnearthedEngine;
-const YEARS = E.compileYears(window.UNEARTHED_YEARS);
+const E = window.UnearthedEngine, W = window.UnearthedWorld;
 const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const TIERS = [
-  { name: "Nothing", pts: 0, color: "#7a6a5a", emoji: "🕳️" },
-  { name: "Bottle Cap", pts: 10, color: "#7d8a94", emoji: "🍾" },
-  { name: "Pocket Watch", pts: 30, color: "#b7861f", emoji: "⌚" },
-  { name: "Gold Coin", pts: 60, color: "#d69e12", emoji: "🪙" },
-  { name: "Treasure Chest", pts: 85, color: "#a8601c", emoji: "💰" },
-  { name: "Enchanted Sword", pts: 100, color: "#2f9bd6", emoji: "🗡️" }
+  { name: "Just dirt", pts: 0, color: "#6b5a48", emoji: "🕳️" },
+  { name: "Bottle Cap", pts: 10, color: "#6f7c86", emoji: "🍾" },
+  { name: "Pocket Watch", pts: 30, color: "#a87a14", emoji: "⌚" },
+  { name: "Gold Coin", pts: 60, color: "#c08a0a", emoji: "🪙" },
+  { name: "Treasure Chest", pts: 85, color: "#8f4f17", emoji: "💰" },
+  { name: "Enchanted Sword", pts: 100, color: "#1f7fb8", emoji: "🗡️" }
 ];
-const DEPTH = [70, 170, 380, 620, 880, 1150]; // px below the surface for each tier
-const SURF = 110;
-const RANKS = [[0, "Tourist with a Trowel"], [120, "Weekend Detectorist"], [220, "Field Hand"], [320, "Seasoned Excavator"], [420, "Relic Hunter"], [520, "Legendary Archaeologist"], [620, "Keeper of the Enchanted Sword"]];
+const DEPTH = [40, 170, 380, 620, 880, 1150];
+const SURF = 110, DIG_H = 81;
+const RANKS = [[0, "Lost Tourist"], [120, "Weekend Detectorist"], [220, "Hired Shovel"], [320, "Seasoned Digger"], [420, "Relic Hunter"], [520, "Legend of the Field"], [620, "Keeper of the Sword"]];
 
-/* ---------- pixel art ---------- */
-function sprite(rows, pal, px, extra) {
+/* pixel art */
+function sprite(rows, pal, px) {
   const h = rows.length, w = rows[0].length;
   let r = "";
   rows.forEach((row, y) => {
@@ -488,250 +385,69 @@ function sprite(rows, pal, px, extra) {
       x = x2;
     }
   });
-  return `<svg viewBox="0 0 ${w} ${h}" width="${w * px}" height="${h * px}" shape-rendering="crispEdges" aria-hidden="true" ${extra || ""}>${r}</svg>`;
+  return `<svg viewBox="0 0 ${w} ${h}" width="${w * px}" height="${h * px}" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`;
 }
 const ART = {
-  digger: [
-    "....HHHHHH....",
-    "...HHHHHHHH...",
-    "...hhhhhhhh...",
-    ".HHHHHHHHHHHH.",
-    "..OOOOOOOOOO..",
-    "..OOOOOOOOOO..",
-    "..OOKOOOOKOO..",
-    "..OOKOOOOKOO..",
-    "..OOOOOOOOOO..",
-    "OOOOOOOOOOOOOO",
-    "OOSOOOOOOOOOOO",
-    "..OSOOOOOOOO..",
-    "..OOSOOOOOOO..",
-    "..OOOSOOOOOO..",
-    "..ooooBBoooo..",
-    "..ooooBBoooo..",
-    "..L.L....L.L..",
-    "..L.L....L.L.."
+  man: [
+    "......HHHH......",
+    ".....HHHHHH.....",
+    "....HHHHHHHH....",
+    "....hhhhhhhh....",
+    "..HHHHHHHHHHHH..",
+    "....nnssssnn....",
+    "....ssessess....",
+    "....ssssssss....",
+    "....sssSSsss....",
+    "....ssbbbbss....",
+    ".....sbbbbs.....",
+    "......ssss......",
+    "...JJJKssKJJJ...",
+    "..JJJJKKKKTJJJ..",
+    "..JJJJKKKTKJJJ..",
+    "..JJjJKKTKKJjJ..",
+    "..JJjJKTKKKJjJ..",
+    "..JJjJTKKKKJjJ..",
+    "..JJAAGGgGGGjJJ.",
+    "..ssAAPPPPPP.ss.",
+    "....AAPPPPPW....",
+    ".....PPpPPPWW...",
+    ".....PPp.PPW....",
+    ".....PPp.PPp....",
+    ".....PPp.PPp....",
+    ".....BBB.BBB....",
+    "....BBBB.BBBB..."
   ],
-  diggerPal: { H: "#5b3a1e", h: "#24160c", O: "#d97757", o: "#b45f3e", K: "#1c130d", S: "#6b4627", B: "#8f5e2e", L: "#9c4a30" },
-  shovel: [
-    ".WWW.", ".W.W.", "..W..", "..W..", "..W..", "..W..", "..W..", "..W..", "..W..", "..W..",
-    ".MmM.", "MMmMM", "MMmMM", "MMMMM", ".MMM.", "..M.."
-  ],
+  manPal: { H: "#7a5230", h: "#2b1b10", n: "#3b2414", s: "#e2ab7f", S: "#c48a5f", e: "#1d1410", b: "#9b6b4a", J: "#6b4226", j: "#4d2e19", K: "#d2bd86", T: "#3a2414", A: "#8a6034", G: "#2a1a0f", g: "#d1a640", P: "#9c8656", p: "#7a6842", W: "#5a3820", B: "#3a2516" },
+  shovel: [".WWW.", ".W.W.", "..W..", "..W..", "..W..", "..W..", "..W..", "..W..", "..W..", "..W..", ".MmM.", "MMmMM", "MMmMM", "MMMMM", ".MMM.", "..M.."],
   shovelPal: { W: "#8b5a2b", M: "#9aa4ae", m: "#d5dde3" },
-  t1: [
-    "..g.gg.g..",
-    ".gSSSSSSg.",
-    "gSRRRRRRSg",
-    ".SRRWWRRS.",
-    "gSRWRRRRSg",
-    "gSRRRRWRSg",
-    ".SRRWWRRS.",
-    "gSRRRRRRSg",
-    ".gSSSSSSg.",
-    "..g.gg.g.."
-  ],
-  t1Pal: { g: "#66717a", S: "#c3ccd3", R: "#c8402f", W: "#f3e6c8" },
-  t2: [
-    ".....GG.....",
-    "....G..G....",
-    "....G..G....",
-    ".....GG.....",
-    "....gGGg....",
-    "..ggGGGGgg..",
-    ".gGwwwwwwGg.",
-    ".GwwwwKwwwG.",
-    "gGwwwwKwwwGg",
-    "gGwwwwKwwwGg",
-    "gGwwwwKKKwGg",
-    "gGwwwwwwwwGg",
-    ".GwwwwwwwwG.",
-    ".gGwwwwwwGg.",
-    "..ggGGGGgg..",
-    "....gggg...."
-  ],
-  t2Pal: { G: "#e2b445", g: "#9a7420", w: "#fbf3dc", K: "#2b2118" },
-  t3: [
-    "....gggg....",
-    "..ggYYYYgg..",
-    ".gYYwwYYYYg.",
-    ".gYwYYdYYYg.",
-    "gYwYYdddYYYg",
-    "gYYYddYddYYg",
-    "gYYYdddddYYg",
-    "gYYYYdYdYYYg",
-    ".gYYYYYYYYg.",
-    ".gdYYYYYYdg.",
-    "..ggddddgg..",
-    "....gggg...."
-  ],
-  t3Pal: { g: "#a8770f", Y: "#f6c945", w: "#fff5c4", d: "#d29a1c" },
-  t4: [
-    "..wwwwwwwwwwwwww..",
-    ".wWWWWWWWWWWWWWWw.",
-    ".bBBBBBBBBBBBBBBb.",
-    "..YYYyYYYYYYYyYY..",
-    ".YYyYYYYRYYYYyYYY.",
-    "YYYYYYyYYYYYYYYYyY",
-    "bBBBBBBBBBBBBBBBBb",
-    "wWWWWWWWBBWWWWWWWw",
-    "wWWWWWWBkkBWWWWWWw",
-    "wWWWWWWBkkBWWWWWWw",
-    "wWWWWWWWBBWWWWWWWw",
-    "wWWWWWWWWWWWWWWWWw",
-    "bBBBBBBBBBBBBBBBBb",
-    "wwwwwwwwwwwwwwwwww"
-  ],
-  t4Pal: { W: "#8b5a2b", w: "#5a3818", B: "#e0b43c", b: "#a67c17", Y: "#f6c945", y: "#fff2a8", R: "#d6334a", k: "#3a2a10" },
-  t5: [
-    "....P....",
-    "...PpP...",
-    "....P....",
-    "....H....",
-    "....H....",
-    "....H....",
-    "....H....",
-    "GGGGGGGGG",
-    ".gGGCGGg.",
-    "...cCc...",
-    "...cCc...",
-    "...cCc...",
-    "...cCc...",
-    "...cCc...",
-    "...cCc...",
-    "...cCc...",
-    "...cCc...",
-    "..sSSSs..",
-    ".sSSSSSs.",
-    "sSSSSSSSs",
-    "SSSSSSSSS"
-  ],
-  t5Pal: { P: "#b46cff", p: "#f2dcff", H: "#5a2d82", G: "#e8c34a", g: "#a8861f", C: "#e9fbff", c: "#6fd0ff", S: "#6b6f7a", s: "#8e939e" },
   t0: ["..rrr...", ".rRRRr..", "rRRRRRr.", "rRRRRRRr", ".rrrrrr."],
   t0Pal: { r: "#5d554d", R: "#8a8077" },
+  t1: ["..g.gg.g..", ".gSSSSSSg.", "gSRRRRRRSg", ".SRRWWRRS.", "gSRWRRRRSg", "gSRRRRWRSg", ".SRRWWRRS.", "gSRRRRRRSg", ".gSSSSSSg.", "..g.gg.g.."],
+  t1Pal: { g: "#66717a", S: "#c3ccd3", R: "#c8402f", W: "#f3e6c8" },
+  t2: [".....GG.....", "....G..G....", "....G..G....", ".....GG.....", "....gGGg....", "..ggGGGGgg..", ".gGwwwwwwGg.", ".GwwwwKwwwG.", "gGwwwwKwwwGg", "gGwwwwKwwwGg", "gGwwwwKKKwGg", "gGwwwwwwwwGg", ".GwwwwwwwwG.", ".gGwwwwwwGg.", "..ggGGGGgg..", "....gggg...."],
+  t2Pal: { G: "#e2b445", g: "#9a7420", w: "#fbf3dc", K: "#2b2118" },
+  t3: ["....gggg....", "..ggYYYYgg..", ".gYYwwYYYYg.", ".gYwYYdYYYg.", "gYwYYdddYYYg", "gYYYddYddYYg", "gYYYdddddYYg", "gYYYYdYdYYYg", ".gYYYYYYYYg.", ".gdYYYYYYdg.", "..ggddddgg..", "....gggg...."],
+  t3Pal: { g: "#a8770f", Y: "#f6c945", w: "#fff5c4", d: "#d29a1c" },
+  t4: ["..wwwwwwwwwwwwww..", ".wWWWWWWWWWWWWWWw.", ".bBBBBBBBBBBBBBBb.", "..YYYyYYYYYYYyYY..", ".YYyYYYYRYYYYyYYY.", "YYYYYYyYYYYYYYYYyY", "bBBBBBBBBBBBBBBBBb", "wWWWWWWWBBWWWWWWWw", "wWWWWWWBkkBWWWWWWw", "wWWWWWWBkkBWWWWWWw", "wWWWWWWWBBWWWWWWWw", "wWWWWWWWWWWWWWWWWw", "bBBBBBBBBBBBBBBBBb", "wwwwwwwwwwwwwwwwww"],
+  t4Pal: { W: "#8b5a2b", w: "#5a3818", B: "#e0b43c", b: "#a67c17", Y: "#f6c945", y: "#fff2a8", R: "#d6334a", k: "#3a2a10" },
+  t5: ["....P....", "...PpP...", "....P....", "....H....", "....H....", "....H....", "....H....", "GGGGGGGGG", ".gGGCGGg.", "...cCc...", "...cCc...", "...cCc...", "...cCc...", "...cCc...", "...cCc...", "...cCc...", "...cCc...", "..sSSSs..", ".sSSSSSs.", "sSSSSSSSs", "SSSSSSSSS"],
+  t5Pal: { P: "#b46cff", p: "#f2dcff", H: "#5a2d82", G: "#e8c34a", g: "#a8861f", C: "#e9fbff", c: "#6fd0ff", S: "#6b6f7a", s: "#8e939e" },
   bone: ["WW....WW", "WWWWWWWW", "WW....WW"],
   shell: [".ttt.", "tTTTt", "tTttT", "tTTtT", ".ttt."],
   pot: [".cc.", "cCCc", "cCCc", ".cc."],
   gear: [".g.g.", "ggGgg", ".GoG.", "ggGgg", ".g.g."]
 };
-const DECO_PAL = { W: "#e9dfc8", t: "#c9b48a", T: "#a89064", c: "#b86b3c", C: "#d98a52", g: "#7c8288", G: "#a5abb0", o: "#3b3b3b" };
-const PX = { 1: 5, 2: 5, 3: 6, 4: 6, 5: 7, 0: 6 };
-const tierArt = (t, px) => sprite(ART["t" + t], ART["t" + t + "Pal"], px || PX[t]);
-
+const DECO = { W: "#e9dfc8", t: "#c9b48a", T: "#a89064", c: "#b86b3c", C: "#d98a52", g: "#7c8288", G: "#a5abb0", o: "#3b3b3b" };
+const PRIZE_PX = { 0: 7, 1: 6, 2: 6, 3: 7, 4: 7, 5: 7 };
+const tierArt = (t, px) => sprite(ART["t" + t], ART["t" + t + "Pal"], px);
 function makeDigger() {
   const d = document.createElement("div");
   d.className = "digger idle";
-  d.innerHTML = `<div class="body">${sprite(ART.digger, ART.diggerPal, 5)}</div><div class="shovel">${sprite(ART.shovel, ART.shovelPal, 3.4)}</div>`;
+  d.innerHTML = `<div class="body">${sprite(ART.man, ART.manPal, 3)}</div><div class="shovel">${sprite(ART.shovel, ART.shovelPal, 3)}</div>`;
   return d;
 }
 
-/* ---------- the world panorama ---------- */
-function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
-function svgWrap(body) { return `<svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">${body}</svg>`; }
-function hills(color, base, amp, seed, step) {
-  const r = rng(seed); let d = `M0 600 L0 ${base}`;
-  for (let x = 0; x <= 1200; x += step) d += ` Q${x + step / 2} ${base - amp * (0.4 + r())} ${x + step} ${base - amp * 0.2 * r()}`;
-  return `<path d="${d} L1200 600Z" fill="${color}"/>`;
-}
-function palm(x, h, c) {
-  return `<g fill="${c}"><path d="M${x} 600 Q${x + 14} ${600 - h / 2} ${x + 6} ${600 - h} l8 0 Q${x + 24} ${600 - h / 2} ${x + 10} 600Z"/>` +
-    [-60, -25, 15, 50].map(a => `<ellipse cx="${x + 10}" cy="${600 - h}" rx="44" ry="10" transform="rotate(${a} ${x + 10} ${600 - h}) translate(30 0)"/>`).join("") + `</g>`;
-}
-function eraAncient() {
-  let s = `<circle cx="880" cy="330" r="120" fill="#ffe2a6" opacity=".55"/><circle cx="880" cy="330" r="80" fill="#fff1c9" opacity=".9"/>`;
-  s += hills("#eab074", 520, 60, 3, 300) + hills("#dfa060", 560, 40, 8, 240);
-  s += `<polygon points="200,600 400,330 600,600" fill="#d38b4c"/><polygon points="400,330 600,600 400,600" fill="#b46f37"/>`;
-  s += `<polygon points="560,600 690,420 820,600" fill="#cd8545"/><polygon points="690,420 820,600 690,600" fill="#ad6833"/>`;
-  s += `<polygon points="90,600 160,505 230,600" fill="#c98243"/>`;
-  s += `<g fill="#9a5a2f"><rect x="905" y="400" width="26" height="200"/><polygon points="905,400 918,370 931,400"/></g>`;
-  s += `<g fill="#c99566"><rect x="990" y="560" width="200" height="12"/><rect x="980" y="572" width="220" height="12"/><rect x="996" y="470" width="188" height="14"/><polygon points="990,470 1090,428 1190,470"/>` +
-    [1004, 1040, 1076, 1112, 1148].map(x => `<rect x="${x}" y="484" width="18" height="76"/>`).join("") + `</g>`;
-  s += palm(30, 150, "#6b5a2a") + palm(1140, 120, "#6b5a2a");
-  return s;
-}
-function eraMedieval() {
-  let s = `<g class="w-drift"><ellipse cx="200" cy="120" rx="70" ry="18" fill="#fff" opacity=".8"/><ellipse cx="880" cy="90" rx="90" ry="20" fill="#fff" opacity=".7"/></g>`;
-  s += hills("#9ccc87", 470, 90, 11, 260) + hills("#7fb46a", 530, 60, 14, 200);
-  const st = "#a39a90", sh = "#857d74", roof = "#8c3b3b";
-  let cren = ""; for (let x = 420; x < 800; x += 24) cren += `<rect x="${x}" y="418" width="14" height="14" fill="${st}"/>`;
-  s += `<rect x="420" y="430" width="380" height="170" fill="${st}"/>${cren}`;
-  s += `<rect x="560" y="360" width="100" height="240" fill="${sh}"/><polygon points="550,360 610,290 670,360" fill="${roof}"/>`;
-  [[380, 380], [790, 380]].forEach(([x, y]) => { s += `<rect x="${x}" y="${y}" width="70" height="${600 - y}" fill="${sh}"/><polygon points="${x - 8},${y} ${x + 35},${y - 70} ${x + 78},${y}" fill="${roof}"/>`; });
-  s += `<path d="M585 600 L585 545 Q610 515 635 545 L635 600Z" fill="#3a2c22"/>`;
-  [[610, 290], [415, 310], [825, 310]].forEach(([x, y]) => { s += `<rect x="${x - 1}" y="${y - 40}" width="3" height="40" fill="#3a2c22"/><polygon class="w-wave" points="${x + 2},${y - 40} ${x + 34},${y - 32} ${x + 2},${y - 24}" fill="#e6b43c"/>`; });
-  [[120, 520], [200, 540], [980, 515], [1080, 535], [1150, 525]].forEach(([x, y]) => { s += `<rect x="${x - 4}" y="${y}" width="8" height="${600 - y}" fill="#5a3d26"/><circle cx="${x}" cy="${y - 10}" r="30" fill="#4f8a3c"/>`; });
-  return s;
-}
-function eraSail() {
-  let s = `<g class="w-drift"><ellipse cx="300" cy="140" rx="80" ry="18" fill="#fff" opacity=".75"/></g>`;
-  s += `<rect x="0" y="500" width="720" height="100" fill="#3f7ea6"/>`;
-  for (let i = 0; i < 9; i++) s += `<rect x="${30 + i * 80}" y="${520 + (i % 3) * 22}" width="34" height="3" fill="#9fd3ee" opacity=".7"/>`;
-  s += `<g class="w-bob"><path d="M150 500 L470 500 L440 548 L190 548Z" fill="#6b3f22"/><rect x="150" y="492" width="320" height="10" fill="#8a5730"/>` +
-    `<rect x="230" y="330" width="7" height="170" fill="#4a2d18"/><rect x="320" y="300" width="8" height="200" fill="#4a2d18"/><rect x="400" y="350" width="6" height="150" fill="#4a2d18"/>` +
-    `<path d="M196 350 Q236 380 276 350 L272 420 Q236 440 200 420Z" fill="#f4ead2"/><path d="M276 318 Q324 352 372 318 L368 404 Q324 428 280 404Z" fill="#fbf3df"/><path d="M370 370 Q404 395 438 370 L434 440 Q404 456 374 440Z" fill="#f4ead2"/>` +
-    `<polygon class="w-wave" points="328,300 360,308 328,316" fill="#c8402f"/></g>`;
-  const hs = [["#c06a4a", 740, 430, 60], ["#d79d5c", 805, 400, 54], ["#9c5b3c", 864, 440, 58], ["#c9844e", 926, 415, 52]];
-  hs.forEach(([c, x, y, w]) => { s += `<rect x="${x}" y="${y}" width="${w}" height="${600 - y}" fill="${c}"/><polygon points="${x},${y} ${x + w / 2},${y - 40} ${x + w},${y}" fill="#5b3a2a"/><rect x="${x + w / 2 - 8}" y="${y + 20}" width="16" height="20" fill="#f6dc8a"/>`; });
-  s += `<rect x="990" y="420" width="90" height="180" fill="#b9a68f"/><ellipse cx="1035" cy="420" rx="46" ry="46" fill="#8aa59a"/><rect x="1031" y="350" width="8" height="30" fill="#5b4a3a"/>`;
-  s += `<polygon points="1112,600 1128,440 1160,440 1176,600" fill="#e2d3b8"/><g transform="translate(1144 440)"><g class="w-spin">` +
-    [0, 90, 180, 270].map(a => `<rect x="-4" y="-80" width="8" height="80" fill="#6b4a2b" transform="rotate(${a})"/><rect x="2" y="-76" width="18" height="60" fill="#f4ead2" transform="rotate(${a})"/>`).join("") + `</g></g>`;
-  return s;
-}
-function eraIndustry() {
-  let s = hills("#8f8378", 500, 30, 21, 150);
-  const r = rng(5);
-  for (let x = 20; x < 1200; x += 90) { const h = 60 + r() * 80; s += `<rect x="${x}" y="${520 - h}" width="70" height="${h + 80}" fill="#7d7068"/>`; }
-  const fac = (x, w, h) => {
-    let t = `<rect x="${x}" y="${600 - h}" width="${w}" height="${h}" fill="#6b4434"/>`;
-    for (let i = 0; i < w; i += 40) t += `<polygon points="${x + i},${600 - h} ${x + i + 40},${600 - h - 26} ${x + i + 40},${600 - h}" fill="#55362a"/>`;
-    for (let i = 14; i < w - 14; i += 34) t += `<rect x="${x + i}" y="${600 - h + 26}" width="16" height="22" fill="#f4c96a" opacity=".85"/>`;
-    return t;
-  };
-  s += fac(60, 240, 120) + fac(520, 200, 100);
-  [[110, 300], [250, 270], [580, 320], [680, 290]].forEach(([x, y], i) => {
-    s += `<rect x="${x}" y="${y}" width="22" height="${600 - y}" fill="#4f3329"/><rect x="${x - 3}" y="${y}" width="28" height="8" fill="#3b261e"/>`;
-    for (let k = 0; k < 3; k++) s += `<circle class="w-puff" style="animation-delay:${-(k * 1.5 + i * .7)}s" cx="${x + 11}" cy="${y - 10}" r="16" fill="#d8d0c8" opacity=".7"/>`;
-  });
-  s += `<g fill="none" stroke="#3f3f48" stroke-width="7"><path d="M940 600 L1000 330 L1040 330 L1100 600"/><path d="M960 520 L1080 520 M975 440 L1065 440 M988 380 L1052 380"/><path d="M952 560 Q1020 470 1088 560"/></g><rect x="1012" y="250" width="16" height="80" fill="#3f3f48"/>`;
-  s += `<rect x="0" y="588" width="1200" height="4" fill="#2e2a28"/>`;
-  s += `<g class="w-train"><rect x="0" y="548" width="90" height="40" fill="#2f2f36"/><rect x="60" y="520" width="34" height="68" fill="#2f2f36"/><rect x="14" y="526" width="16" height="22" fill="#2f2f36"/><circle cx="22" cy="514" r="12" fill="#ddd" opacity=".7"/>` +
-    `<rect x="-130" y="552" width="120" height="34" fill="#7b2e2e"/><rect x="-260" y="552" width="120" height="34" fill="#7b2e2e"/>` +
-    [15, 45, 75, -115, -40, -245, -170].map(x => `<circle cx="${x}" cy="590" r="9" fill="#151518"/>`).join("") + `</g>`;
-  return s;
-}
-function eraModern() {
-  const r = rng(42);
-  let s = "";
-  for (let i = 0; i < 70; i++) s += `<rect class="${i % 4 === 0 ? "w-twinkle" : ""}" style="animation-delay:${-r() * 3}s" x="${r() * 1200}" y="${r() * 330}" width="3" height="3" fill="#fff" opacity=".8"/>`;
-  s += `<circle cx="1040" cy="120" r="46" fill="#f3efd6"/><circle cx="1058" cy="108" r="46" fill="#232647" opacity=".25"/>`;
-  s += `<g class="w-plane"><rect x="0" y="180" width="46" height="6" fill="#9aa0c0"/><rect x="18" y="172" width="8" height="22" fill="#9aa0c0"/><circle class="w-blink" cx="2" cy="183" r="3" fill="#ff5a5a"/></g>`;
-  let x = 240;
-  while (x < 1200) {
-    const w = 50 + r() * 70, h = 160 + r() * 300, top = 600 - h, c = r() > .5 ? "#2b3058" : "#232848";
-    s += `<rect x="${x}" y="${top}" width="${w}" height="${h}" fill="${c}"/>`;
-    for (let wy = top + 12; wy < 590; wy += 18) for (let wx = x + 8; wx < x + w - 10; wx += 14) if (r() > .55) s += `<rect x="${wx}" y="${wy}" width="7" height="9" fill="#ffd97a" opacity="${.5 + r() * .5}"/>`;
-    if (r() > .6) s += `<rect x="${x + w / 2 - 2}" y="${top - 40}" width="4" height="40" fill="${c}"/><circle class="w-blink" style="animation-delay:${-r()}s" cx="${x + w / 2}" cy="${top - 42}" r="4" fill="#ff5a5a"/>`;
-    x += w + 6 + r() * 20;
-  }
-  s += `<g><rect x="60" y="360" width="16" height="240" fill="#55597a"/>` + [400, 450, 500, 550].map(y => `<rect x="60" y="${y}" width="70" height="5" fill="#55597a"/>`).join("") +
-    `<path d="M140 600 L140 380 Q155 330 170 380 L170 600Z" fill="#eef0f6"/><rect x="140" y="430" width="30" height="10" fill="#c8402f"/><polygon points="140,560 122,600 140,600" fill="#c8402f"/><polygon points="170,560 188,600 170,600" fill="#c8402f"/></g>`;
-  return s;
-}
-function buildWorld() {
-  const strip = $("strip");
-  [eraAncient, eraMedieval, eraSail, eraIndustry, eraModern].forEach(f => {
-    const d = document.createElement("div");
-    d.className = "era";
-    d.innerHTML = svgWrap(f());
-    strip.appendChild(d);
-  });
-}
-function panTo(p, instant) {
-  const strip = $("strip");
-  if (instant) { strip.style.transition = "none"; requestAnimationFrame(() => { strip.style.transition = ""; }); }
-  strip.style.transform = `translateX(${-p * 100}vw)`;
-}
-const yearPan = y => 2 + Math.max(0, Math.min(1, (y - 1600) / 370)) * 2;
-
-/* ---------- sound ---------- */
+/* sound */
 const Sound = {
   ctx: null, on: true,
   init() { if (!this.ctx) { try { this.ctx = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { this.on = false; } } if (this.ctx && this.ctx.state === "suspended") this.ctx.resume(); },
@@ -739,12 +455,12 @@ const Sound = {
     if (!this.on || !this.ctx) return;
     const t = this.ctx.currentTime + (when || 0), o = this.ctx.createOscillator(), g = this.ctx.createGain();
     o.type = type || "square"; o.frequency.setValueAtTime(f, t);
-    g.gain.setValueAtTime(v || .06, t); g.gain.exponentialRampToValueAtTime(.0001, t + d);
+    g.gain.setValueAtTime(v || .05, t); g.gain.exponentialRampToValueAtTime(.0001, t + d);
     o.connect(g).connect(this.ctx.destination); o.start(t); o.stop(t + d + .02);
   },
   thud() {
     if (!this.on || !this.ctx) return;
-    const c = this.ctx, len = .12, b = c.createBuffer(1, c.sampleRate * len, c.sampleRate), data = b.getChannelData(0);
+    const c = this.ctx, b = c.createBuffer(1, c.sampleRate * .12, c.sampleRate), data = b.getChannelData(0);
     for (let i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / data.length);
     const s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
     f.type = "lowpass"; f.frequency.value = 700; g.gain.value = .22;
@@ -753,25 +469,48 @@ const Sound = {
   click() { this.tone(660, .05, "square", .03); },
   nope() { this.tone(180, .12, "square", .05); this.tone(140, .16, "square", .05, .1); },
   reveal(t) {
-    const scale = [523, 659, 784, 1046, 1318, 1568];
-    if (t === 0) { this.tone(220, .2, "triangle", .06); this.tone(165, .3, "triangle", .06, .18); return; }
-    const n = 1 + t;
-    for (let i = 0; i < n; i++) this.tone(scale[i], .16 + (i === n - 1 ? .35 : 0), "square", .045, i * .09);
-    if (t >= 4) this.tone(scale[n - 1] * 2, .6, "triangle", .03, n * .09);
+    const sc = [523, 659, 784, 1046, 1318, 1568];
+    if (!t) { this.tone(220, .2, "triangle", .06); this.tone(165, .3, "triangle", .06, .18); return; }
+    for (let i = 0; i <= t; i++) this.tone(sc[i], .16 + (i === t ? .35 : 0), "square", .045, i * .09);
+    if (t >= 4) this.tone(sc[t] * 2, .6, "triangle", .03, (t + 1) * .09);
   }
 };
 
-/* ---------- state ---------- */
-const KEY = "unearthed-dig-1";
+/* modes, data and saved progress */
+const MODES = {
+  years: { file: "data-years.js", prompt: c => `What happened in ${c.label}?`, other: "decades", otherName: "Try decades" },
+  decades: { file: "data-decades.js", prompt: c => `What happened in the ${c.label}?`, other: "years", otherName: "Try single years" }
+};
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+let mode = store.get("unearthed-mode") === "decades" ? "decades" : "years";
+let CATS = null, state = null;
+const compiled = {};
+function loadMode(m) {
+  return new Promise((resolve, reject) => {
+    if (compiled[m]) return resolve(compiled[m]);
+    const ready = () => { compiled[m] = E.compileYears(window.UNEARTHED_SETS[m]); resolve(compiled[m]); };
+    if (window.UNEARTHED_SETS && window.UNEARTHED_SETS[m]) return ready();
+    const s = document.createElement("script");
+    s.src = MODES[m].file; s.onload = ready; s.onerror = reject;
+    document.head.appendChild(s);
+  });
+}
+const KEY = () => "unearthed-" + mode + "-1";
 const blank = () => ({ round: 0, answers: [], done: false });
-let state = blank();
-try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s && Array.isArray(s.answers)) state = s; } catch (e) {}
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
-try { if (localStorage.getItem("unearthed-muted") === "1") Sound.on = false; } catch (e) {}
-const total = () => state.answers.reduce((a, b) => a + b.pts, 0);
+function loadState() {
+  state = blank();
+  try { const s = JSON.parse(store.get(KEY()) || "null"); if (s && Array.isArray(s.answers)) state = s; } catch (e) {}
+}
+const save = () => store.set(KEY(), JSON.stringify(state));
+const total = () => state.answers.reduce((a, b) => a + (b ? b.pts : 0), 0);
+if (store.get("unearthed-muted") === "1") Sound.on = false;
 
-/* ---------- small UI helpers ---------- */
-function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+/* ui helpers */
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
 let toastTimer;
 function toast(msg) { const t = $("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 2200); }
 function show(id) {
@@ -780,41 +519,31 @@ function show(id) {
     if (s === id) { el.hidden = false; el.classList.remove("enter"); void el.offsetWidth; el.classList.add("enter"); } else el.hidden = true;
   }
 }
-function countTo(el, to, ms) {
-  const from = parseInt(el.textContent, 10) || 0, t0 = performance.now();
-  const step = now => { const k = Math.min(1, (now - t0) / ms); el.textContent = Math.round(from + (to - from) * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
+function countTo(el, to, ms, prefix) {
+  const from = parseInt(String(el.textContent).replace(/\D/g, ""), 10) || 0, t0 = performance.now();
+  const step = now => { const k = Math.min(1, (now - t0) / ms); el.textContent = (prefix || "") + Math.round(from + (to - from) * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }
-const sleep = ms => new Promise(r => setTimeout(r, ms));
-const muteIcon = on => sprite(on ? ["..K....", ".KK.K..", "KKK..K.", "KKK..K.", ".KK.K..", "..K...."] : ["..K....", ".KK....", "KKK.K.K", "KKK..K.", ".KK.K.K", "..K...."], { K: "#2b1d12" }, 3);
+const muteIcon = on => sprite(on ? ["..K....", ".KK.K..", "KKK..K.", "KKK..K.", ".KK.K..", "..K...."] : ["..K....", ".KK....", "KKK.K.K", "KKK..K.", ".KK.K.K", "..K...."], { K: "#1f1a14" }, 3);
+const panFor = c => W.yearPan((c.from + c.to) / 2);
 
 function renderPips() {
-  $("pips").innerHTML = YEARS.map((y, i) => {
-    const a = state.answers[i];
-    if (a) return `<div class="pip ${a.tier === 0 ? "empty" : ""}" title="${y.year}: ${TIERS[a.tier].name}">${a.tier ? tierArt(a.tier, 2) : ""}</div>`;
-    return `<div class="pip ${i === state.round && !state.done ? "now" : ""}" title="${y.year}"></div>`;
+  $("pips").innerHTML = (CATS || Array(7).fill(null)).map((c, i) => {
+    const a = state && state.answers[i];
+    if (a) return `<div class="pip ${a.tier ? "" : "empty"}">${a.tier ? tierArt(a.tier, 2) : ""}</div>`;
+    return `<div class="pip ${state && i === state.round && !state.done ? "now" : ""}"></div>`;
   }).join("");
 }
-function renderLegend() {
-  $("legend").innerHTML = [1, 2, 3, 4, 5].map(t => `<div><div class="art">${tierArt(t, t === 5 ? 2 : 3)}</div><b>${TIERS[t].name}</b><span>${TIERS[t].pts} pts</span></div>`).join("");
-}
 
-/* ---------- dig site ---------- */
+/* dig site */
 const site = $("site"), earth = $("earth"), hole = $("hole"), pile = $("pile");
-let digger, prizeEl = null, digging = null;
-
+let digger, prizeEl = null, digging = null, curDepth = 0, cam = 0;
 function buildSite() {
-  const ruler = $("ruler");
-  let r = "";
-  for (let y = 0; y <= 1300; y += 50) r += `<i style="top:${y}px;width:${y % 100 ? 7 : 12}px"></i>` + (y % 100 === 0 && y ? `<b style="top:${y}px">${Math.round(y / 20)} ft</b>` : "");
-  ruler.innerHTML = r;
-  const rr = rng(7);
-  const deco = [["bone", 160, 4], ["shell", 360, 4], ["pot", 420, 5], ["bone", 600, 4], ["gear", 700, 5], ["pot", 860, 6], ["shell", 960, 5], ["bone", 1000, 4]];
-  deco.forEach(([k, y, px]) => {
+  const rr = W.rng(7);
+  [["bone", 160, 4], ["shell", 360, 4], ["pot", 420, 5], ["bone", 600, 4], ["gear", 700, 5], ["pot", 860, 6], ["shell", 960, 5], ["bone", 1000, 4]].forEach(([k, y, px]) => {
     const d = document.createElement("div");
-    d.className = "buried";
     d.style.cssText = `position:absolute;top:${y}px;${rr() > .5 ? "left" : "right"}:${8 + rr() * 22}%;opacity:.75;transform:rotate(${(rr() - .5) * 50}deg)`;
-    d.innerHTML = sprite(ART[k], DECO_PAL, px);
+    d.innerHTML = sprite(ART[k], DECO, px);
     earth.appendChild(d);
   });
   for (let i = 0; i < 9; i++) {
@@ -826,21 +555,20 @@ function buildSite() {
   digger = makeDigger();
   earth.appendChild(digger);
 }
-function siteH() { return site.clientHeight; }
-let curDepth = 0, cam = 0;
+const siteH = () => site.clientHeight;
 function setDepth(d) {
   curDepth = d;
   hole.style.height = d + "px";
   hole.classList.toggle("empty", d < 2);
-  digger.style.top = (SURF + d - 90 + (d > 0 ? 4 : 0)) + "px";
+  digger.style.top = (SURF + d - DIG_H + (d > 0 ? 3 : 0)) + "px";
   pile.style.transform = `scale(${Math.min(1.1, .1 + d / 260)})`;
   $("depthtag").textContent = Math.round(d / 20) + " ft";
-  $("depthtag").style.top = Math.max(8, SURF + d - 70 - cam) + "px";
+  $("depthtag").style.top = Math.max(8, SURF + d - 64 - cam) + "px";
 }
 function setCam(c) {
   cam = Math.max(0, Math.min(c, earth.offsetHeight - siteH()));
   earth.style.transform = `translateY(${-cam}px)`;
-  $("depthtag").style.top = Math.max(8, SURF + curDepth - 70 - cam) + "px";
+  $("depthtag").style.top = Math.max(8, SURF + curDepth - 64 - cam) + "px";
 }
 function resetSite() {
   if (prizeEl) { prizeEl.remove(); prizeEl = null; }
@@ -848,16 +576,14 @@ function resetSite() {
   digger.className = "digger idle";
   setDepth(0); setCam(0);
 }
-const LAYER_COLORS = [[300, "#8b5a33"], [520, "#a4532f"], [780, "#6d6a67"], [1040, "#5b4740"], [9999, "#7b62b8"]];
+const LAYER_COLORS = [[300, "#8b5a33"], [520, "#9c4f2d"], [780, "#6d6a67"], [1040, "#5b4740"], [9999, "#7b62b8"]];
 function dirtBurst(n) {
   if (REDUCED) return;
   const y = SURF + curDepth, col = LAYER_COLORS.find(([lim]) => y < lim)[1];
   for (let i = 0; i < n; i++) {
     const p = document.createElement("div");
-    p.className = "dirt";
-    p.style.background = col;
-    p.style.left = `calc(50% + ${(Math.random() - .3) * 40}px)`;
-    p.style.top = (y - 10) + "px";
+    p.className = "dirt"; p.style.background = col;
+    p.style.left = `calc(50% + ${(Math.random() - .3) * 40}px)`; p.style.top = (y - 10) + "px";
     earth.appendChild(p);
     const dx = (Math.random() > .3 ? 1 : -1) * (40 + Math.random() * 110), up = 60 + Math.random() * 120;
     p.animate([{ transform: "translate(0,0)", opacity: 1 }, { transform: `translate(${dx * .6}px,${-up}px)`, opacity: 1, offset: .45 }, { transform: `translate(${dx}px,${-up * .2}px)`, opacity: 0 }],
@@ -866,20 +592,16 @@ function dirtBurst(n) {
 }
 function digTo(target) {
   return new Promise(resolve => {
-    const dur = REDUCED ? 400 : 1300 + target * 3.1;
-    const t0 = performance.now();
-    let lastBurst = 0, done = false;
+    const dur = REDUCED ? 400 : 1300 + target * 3.1, t0 = performance.now();
+    let last = 0, done = false;
     digger.className = "digger digging";
-    site.classList.add("busy");
-    const finish = () => { if (done) return; done = true; digging = null; site.classList.remove("busy"); setDepth(target); setCam(SURF + target - siteH() * .62); resolve(); };
+    const finish = () => { if (done) return; done = true; digging = null; setDepth(target); setCam(SURF + target - siteH() * .62); resolve(); };
     digging = { skip: finish };
     const frame = now => {
       if (done) return;
-      const k = Math.min(1, (now - t0) / dur);
-      const e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
-      setDepth(target * e);
-      setCam(SURF + target * e - siteH() * .62);
-      if (now - lastBurst > 230) { lastBurst = now; dirtBurst(4); Sound.thud(); }
+      const k = Math.min(1, (now - t0) / dur), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+      setDepth(target * e); setCam(SURF + target * e - siteH() * .62);
+      if (now - last > 230) { last = now; dirtBurst(4); Sound.thud(); }
       if (k < 1) requestAnimationFrame(frame); else finish();
     };
     requestAnimationFrame(frame);
@@ -887,23 +609,20 @@ function digTo(target) {
 }
 async function showPrize(tier) {
   digger.className = tier ? "digger cheer" : "digger shrug";
+  const px = PRIZE_PX[tier], artH = ART["t" + tier].length * px, size = { 0: 50, 1: 60, 2: 84, 3: 90, 4: 120, 5: 150 }[tier];
   prizeEl = document.createElement("div");
   prizeEl.className = "prize t" + tier;
-  const size = { 0: 50, 1: 60, 2: 84, 3: 90, 4: 120, 5: 150 }[tier];
   prizeEl.style.setProperty("--glow", tier === 5 ? "rgba(120,220,255,.75)" : tier === 4 ? "rgba(255,210,100,.7)" : "rgba(255,236,170,.55)");
-  prizeEl.innerHTML = (tier >= 2 ? `<div class="rays" style="width:${size * 2.4}px;height:${size * 2.4}px"></div>` : "") + `<div class="art">${tierArt(tier, { 0: 7, 1: 6, 2: 6, 3: 7, 4: 7, 5: 7 }[tier])}</div>`;
-  const artH = ART["t" + tier].length * { 0: 7, 1: 6, 2: 6, 3: 7, 4: 7, 5: 7 }[tier];
-  prizeEl.style.top = (SURF + curDepth - 90 - artH - 16) + "px";
+  prizeEl.innerHTML = (tier >= 2 ? `<div class="rays" style="width:${size * 2.4}px;height:${size * 2.4}px"></div>` : "") + `<div class="art">${tierArt(tier, px)}</div>`;
+  prizeEl.style.top = (SURF + curDepth - DIG_H - artH - 14) + "px";
   earth.appendChild(prizeEl);
-  setCam(SURF + curDepth - 90 - artH / 2 - siteH() * .45);
-  const art = prizeEl.querySelector(".art");
-  art.animate([{ transform: "translateY(40px) scale(.2)", opacity: 0 }, { transform: "translateY(-10px) scale(1.2)", opacity: 1, offset: .6 }, { transform: "none", opacity: 1 }], { duration: REDUCED ? 1 : 650, easing: "cubic-bezier(.2,.9,.3,1.2)", fill: "both" });
+  setCam(SURF + curDepth - DIG_H - artH / 2 - siteH() * .45);
+  prizeEl.querySelector(".art").animate([{ transform: "translateY(40px) scale(.2)", opacity: 0 }, { transform: "translateY(-10px) scale(1.2)", opacity: 1, offset: .6 }, { transform: "none", opacity: 1 }], { duration: REDUCED ? 1 : 650, easing: "cubic-bezier(.2,.9,.3,1.2)", fill: "both" });
   const rays = prizeEl.querySelector(".rays");
-  if (rays) rays.animate([{ opacity: 0, transform: "scale(.3)" }, { opacity: .85, transform: "scale(1)" }], { duration: 700, fill: "backwards", composite: "add" });
+  if (rays) rays.animate([{ opacity: 0 }, { opacity: .85 }], { duration: 700, fill: "forwards" });
   if (tier === 5 && !REDUCED) $("flash").animate([{ opacity: .9 }, { opacity: 0 }], { duration: 700 });
   if (tier >= 3 && !REDUCED) {
-    const n = tier * 5;
-    for (let i = 0; i < n; i++) {
+    for (let i = 0; i < tier * 5; i++) {
       const s = document.createElement("div");
       s.className = "spark";
       if (tier === 5) { s.style.background = "#dff7ff"; s.style.boxShadow = "0 0 10px #6fd6ff"; }
@@ -919,144 +638,132 @@ async function showPrize(tier) {
 }
 site.addEventListener("click", () => { if (digging) digging.skip(); });
 
-/* ---------- a round ---------- */
+/* a round */
 let busy = false;
-function setupRound(first) {
-  const y = YEARS[state.round];
-  $("roundlabel").textContent = `Year ${state.round + 1} of ${YEARS.length}`;
-  $("era").textContent = y.era;
+function setupRound() {
+  const c = CATS[state.round];
+  $("roundlabel").textContent = `Dig ${state.round + 1} of ${CATS.length}`;
+  $("era").textContent = c.era;
   const yr = $("year");
-  yr.textContent = y.year;
+  yr.textContent = c.label;
   yr.classList.remove("flip"); void yr.offsetWidth; yr.classList.add("flip");
-  $("prompt").textContent = `Name anything that happened in ${y.year}.`;
+  $("prompt").textContent = MODES[mode].prompt(c);
   $("answer").value = "";
   $("feedback").textContent = "";
-  $("feedback").className = "feedback";
   $("yearcard").classList.remove("digging");
   $("result").hidden = true;
   site.classList.remove("deep");
   resetSite();
   renderPips();
-  panTo(yearPan(y.year), false);
+  W.panTo(panFor(c), false);
   busy = false;
-  if (!first && matchMedia("(pointer: fine)").matches) setTimeout(() => $("answer").focus({ preventScroll: true }), 350);
+  if (matchMedia("(pointer: fine)").matches) setTimeout(() => $("answer").focus({ preventScroll: true }), 350);
 }
-
-function nudge(msg, ok) {
-  const f = $("feedback");
-  f.textContent = msg;
-  f.className = "feedback" + (ok ? " ok" : "");
+function nudge(msg) {
+  $("feedback").textContent = msg;
   const form = $("form");
   form.classList.remove("shake"); void form.offsetWidth; form.classList.add("shake");
   Sound.nope();
 }
-
-function describeMiss(r, y) {
+function whyNot(r, c) {
+  const when = mode === "years" ? c.label : "the " + c.label;
   switch (r.kind) {
-    case "empty": return "Type something first. Any event from " + y.year + " counts.";
-    case "decoy": return "Close, but wrong year. " + r.message + " Try another.";
-    case "lifespan": return r.was === "died" ? `Right person, wrong end of their life: they died in ${y.year}. Try again.` : `Right person, but they were born in ${y.year}, not died. Try again.`;
-    case "otheryear": return r.year < y.year ? `That one's from ${r.year}, not ${y.year}. Try another.` : `Not from ${y.year}. Hold that thought, though.`;
-    default: return `No record of that in ${y.year}. Try different words, or another event.`;
+    case "empty": return "Give me something to dig for.";
+    case "decoy": return "Wrong dig site. " + r.message;
+    case "lifespan": return r.was === "died" ? `Right name, wrong end of the story. They died in ${when}.` : `Right name, but they were born in ${when}, not buried.`;
+    case "otheryear": {
+      const idx = CATS.findIndex(x => x.label === r.label);
+      return idx < state.round ? `That one's from ${mode === "years" ? r.label : "the " + r.label}. Different dig.` : "Not this one. Keep it in your pocket.";
+    }
+    default: return `The ground's bare. Nothing like that in ${when}. Try other words.`;
   }
 }
-
 async function submit(text, skipped) {
   if (busy) return;
   Sound.init();
-  const y = YEARS[state.round];
+  const c = CATS[state.round];
   let tier = 0, ev = null;
   if (!skipped) {
-    const r = E.judge(YEARS, state.round, text);
-    if (r.kind !== "hit") { nudge(describeMiss(r, y)); return; }
+    const r = E.judge(CATS, state.round, text);
+    if (r.kind !== "hit") { nudge(whyNot(r, c)); return; }
     ev = r.event; tier = ev.t;
   }
   busy = true;
   Sound.click();
   state.answers[state.round] = { text: skipped ? "" : text.trim(), i: ev ? ev.i : -1, tier, pts: TIERS[tier].pts };
   state.round += 1;
-  if (state.round >= YEARS.length) state.done = true;
+  if (state.round >= CATS.length) state.done = true;
   save();
-
-  $("saying").innerHTML = skipped ? "You skipped this one. Digging anyway…" : `Digging for <q>${esc(text.trim())}</q>`;
+  $("saying").innerHTML = skipped ? "Left buried. Digging anyway…" : `Digging for <q>${esc(text.trim())}</q>`;
   $("yearcard").classList.add("digging");
   site.classList.add("deep");
   document.activeElement && document.activeElement.blur();
   await sleep(REDUCED ? 0 : 450);
   site.scrollIntoView({ behavior: REDUCED ? "auto" : "smooth", block: "nearest" });
-  await digTo(skipped ? 40 : DEPTH[tier]);
+  await digTo(skipped ? DEPTH[0] : DEPTH[tier]);
   await showPrize(tier);
-  showResult(tier, ev, text, skipped);
+  showResult(tier, ev);
 }
-
-function showResult(tier, ev, text, skipped) {
+function showResult(tier, ev) {
   const T = TIERS[tier];
-  $("r-art").innerHTML = tierArt(tier, tier === 5 ? 2.4 : tier === 4 ? 2.7 : 4);
-  $("r-kicker").textContent = tier ? "You found" : "You found";
-  $("r-tier").textContent = tier ? T.name : "Just dirt";
+  $("r-art").innerHTML = tierArt(tier, tier === 5 ? 2.6 : tier === 4 ? 3 : 4);
+  $("r-kicker").textContent = tier ? `Pulled up from ${Math.round(DEPTH[tier] / 20)} ft` : "Nothing down here";
+  $("r-tier").textContent = T.name;
   $("r-tier").style.color = T.color;
   $("r-pts").textContent = "+0";
-  $("rarity").style.setProperty("--tier-color", T.color);
-  $("rarity").innerHTML = [1, 2, 3, 4, 5].map(i => `<i class="${i <= tier ? "on" : ""}"></i>`).join("");
-  $("r-name").textContent = ev ? ev.n : "Nothing down here.";
-  $("r-read").innerHTML = ev ? `You typed <q>${esc(text.trim())}</q>` : "Skipped years score nothing.";
-  $("r-story").textContent = ev && ev.s ? ev.s : "";
-  $("next").textContent = state.done ? "See your haul" : "Next year";
+  $("r-name").textContent = ev ? ev.n : "You left this one in the ground.";
+  $("r-story").textContent = ev && ev.s && !ev.a ? ev.s : "";
+  $("next").textContent = state.done ? "Count the loot" : "Onward";
   const res = $("result");
   res.hidden = false;
   res.classList.remove("enter"); void res.offsetWidth; res.classList.add("enter");
-  countTo($("r-pts"), T.pts, 700);
-  setTimeout(() => { $("r-pts").textContent = "+" + T.pts; }, 760);
+  countTo($("r-pts"), T.pts, 700, "+");
   countTo($("score"), total(), 900);
   renderPips();
-  setTimeout(() => {
-    res.scrollIntoView({ behavior: REDUCED ? "auto" : "smooth", block: "nearest" });
-    $("next").focus({ preventScroll: true });
-  }, 350);
+  setTimeout(() => { res.scrollIntoView({ behavior: REDUCED ? "auto" : "smooth", block: "nearest" }); $("next").focus({ preventScroll: true }); }, 350);
 }
-
-async function nextRound() {
+function nextRound() {
   Sound.click();
   if (state.done) { showEnd(true); return; }
-  $("result").hidden = true;
-  site.classList.remove("deep");
   window.scrollTo({ top: 0, behavior: REDUCED ? "auto" : "smooth" });
-  setupRound(false);
+  setupRound();
 }
 
-/* ---------- end screen ---------- */
-function rankFor(score) { let r = RANKS[0][1]; for (const [min, name] of RANKS) if (score >= min) r = name; return r; }
+/* the end */
+function rankFor(s) { let r = RANKS[0][1]; for (const [min, n] of RANKS) if (s >= min) r = n; return r; }
 function shareText() {
   const s = total();
-  const line = YEARS.map((y, i) => `${y.year} ${TIERS[state.answers[i] ? state.answers[i].tier : 0].emoji}`).join("\n");
-  return `UNEARTHED ⛏️ Dig #1\n${line}\n${s}/700 · ${rankFor(s)}`;
+  const lines = CATS.map((c, i) => `${c.label} ${TIERS[state.answers[i] ? state.answers[i].tier : 0].emoji}`).join("\n");
+  return `UNEARTHED ⛏️ ${mode === "years" ? "Years" : "Decades"} No. 1\n${lines}\n${s}/700 · ${rankFor(s)}`;
 }
 function renderLedger() {
-  $("ledger").innerHTML = YEARS.map((y, i) => {
+  $("ledger").innerHTML = CATS.map((c, i) => {
     const a = state.answers[i] || { text: "", i: -1, tier: 0, pts: 0 };
-    const mine = a.i >= 0 ? y.events[a.i] : null;
-    let body = `<p class="you">${mine ? `You typed <q>${esc(a.text)}</q>, read as <b>${esc(mine.n)}</b>. ${TIERS[a.tier].name}, ${a.pts} pts.${mine.s ? `<br>${esc(mine.s)}` : ""}` : "You skipped this year."}</p>`;
-    for (let t = 5; t >= 1; t--) {
-      const list = y.events.filter(e => e.t === t && !e.a);
-      const autos = y.events.filter(e => e.t === t && e.a).length;
-      if (!list.length && !autos) continue;
-      body += `<div class="tier-group"><h3>${tierArt(t, 2)} ${TIERS[t].name}<span>${TIERS[t].pts} pts</span></h3>`;
-      if (t === 5) body += `<div class="legendary">${list.map(e => `<div class="${mine === e ? "mine" : ""}"><b>${esc(e.n)}</b><p>${esc(e.s || "")}</p></div>`).join("")}</div>`;
-      else body += `<div class="chips">${list.map(e => `<span class="chip ${mine === e ? "mine" : ""}" title="${esc(e.s || "")}">${esc(e.n)}</span>`).join("")}</div>`;
-      if (autos) body += `<p class="more">Plus ${autos} lesser-known births and deaths listed on Wikipedia's ${y.year} page${mine && mine.a && mine.t === t ? `, including yours: <b>${esc(mine.n)}</b>` : ""}.</p>`;
-      body += `</div>`;
-    }
-    return `<details class="round"><summary><span class="s-year">${y.year}</span><span class="s-art">${a.tier ? tierArt(a.tier, 2) : tierArt(0, 3)}</span><span class="s-ans">${a.text ? esc(a.text) : "<em>Skipped</em>"}</span><span class="s-pts">${a.pts}</span><span class="chev"></span></summary><div class="key">${body}</div></details>`;
+    const tiers = [5, 4, 3, 2, 1].map(t => {
+      const n = c.events.filter(e => e.t === t).length;
+      if (!n) return "";
+      return `<details class="tier" data-cat="${i}" data-tier="${t}"><summary>${tierArt(t, 2)}<span>${TIERS[t].name} <small>· ${TIERS[t].pts} pts</small></span><small>${n}</small><span class="chev"></span></summary></details>`;
+    }).join("");
+    return `<details class="round"><summary><span class="s-year">${c.label}</span><span class="s-art">${tierArt(a.tier, a.tier >= 4 ? 2 : 3)}</span><span class="s-ans">${a.text ? esc(a.text) : "<em>Left buried</em>"}</span><span class="s-pts">${a.pts}</span><span class="chev"></span></summary><div class="tiers">${tiers}</div></details>`;
   }).join("");
+  // Fill each tier list only when it's opened; a decade can hold thousands of answers.
+  $("ledger").querySelectorAll("details.tier").forEach(d => d.addEventListener("toggle", () => {
+    if (!d.open || d.querySelector("ul")) return;
+    const ci = +d.dataset.cat, t = +d.dataset.tier, c = CATS[ci], mine = state.answers[ci] && state.answers[ci].i;
+    const items = c.events.filter(e => e.t === t);
+    d.insertAdjacentHTML("beforeend", `<ul>${items.map(e => `<li class="${e.i === mine ? "mine" : ""}">${esc(e.n)}</li>`).join("")}</ul>`);
+  }));
 }
 function showEnd(animate) {
   show("screen-end");
   renderPips();
-  panTo(4, false);
+  W.panTo(4, false);
   const s = total();
   $("score").textContent = s;
+  $("end-kicker").textContent = `The haul · ${mode === "years" ? "Years" : "Decades"} No. 1`;
   $("rank").textContent = rankFor(s);
-  $("shelf").innerHTML = YEARS.map((y, i) => { const t = state.answers[i] ? state.answers[i].tier : 0; return `<div><div class="art">${tierArt(t, t === 5 ? 2 : t === 4 ? 2 : 3)}</div><small>${y.year}</small></div>`; }).join("");
+  $("shelf").innerHTML = CATS.map((c, i) => { const t = state.answers[i] ? state.answers[i].tier : 0; return `<div><div class="art">${tierArt(t, t >= 4 ? 2 : 3)}</div><small>${c.label}</small></div>`; }).join("");
+  $("swap").textContent = MODES[mode].otherName;
   $("sharebox").hidden = true;
   if (animate) { $("total").textContent = "0"; countTo($("total"), s, 1400); Sound.reveal(Math.min(5, Math.max(1, Math.round(s / 140)))); }
   else $("total").textContent = s;
@@ -1064,59 +771,68 @@ function showEnd(animate) {
   window.scrollTo({ top: 0, behavior: "auto" });
 }
 
-/* ---------- wiring ---------- */
-function startGame() {
+/* start screen and wiring */
+function refreshStart() {
+  document.querySelectorAll(".mode").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === mode)));
+  $("digno").textContent = `Daily dig No. 1 · ${mode === "years" ? "Years" : "Decades"}`;
+  const st = $("start"), note = $("startnote");
+  if (state.done) { st.textContent = "See the haul"; note.textContent = "You've already dug this one."; }
+  else if (state.round > 0) { st.textContent = `Back to the dig (${state.round + 1} of 7)`; note.textContent = "Your spot's saved on this device."; }
+  else { st.textContent = "Grab the shovel"; note.textContent = mode === "years" ? "One dig per year. Bad spelling won't sink you." : "Anything from the whole decade counts. Bad spelling won't sink you."; }
+  $("score").textContent = total();
+  renderPips();
+}
+async function setMode(m) {
+  mode = m;
+  store.set("unearthed-mode", m);
+  loadState();
+  refreshStart();
+  try { CATS = await loadMode(m); } catch (e) { toast("Couldn't load that dig. Try again."); return false; }
+  renderPips();
+  return true;
+}
+async function start() {
   Sound.init(); Sound.click();
+  if (!CATS) { const ok = await setMode(mode); if (!ok) return; }
   if (state.done) { showEnd(false); return; }
   show("screen-play");
-  setupRound(false);
+  setupRound();
 }
-$("start").addEventListener("click", startGame);
+document.querySelectorAll(".mode").forEach(b => b.addEventListener("click", () => { Sound.init(); Sound.click(); CATS = null; setMode(b.dataset.mode); }));
+$("start").addEventListener("click", start);
 $("form").addEventListener("submit", e => { e.preventDefault(); submit($("answer").value, false); });
 $("skip").addEventListener("click", () => submit("", true));
 $("next").addEventListener("click", nextRound);
-$("again").addEventListener("click", () => {
-  state = blank(); save();
-  $("score").textContent = "0";
-  show("screen-play");
-  setupRound(false);
-});
+$("again").addEventListener("click", () => { state = blank(); save(); $("score").textContent = "0"; show("screen-play"); setupRound(); });
+$("swap").addEventListener("click", async () => { Sound.click(); CATS = null; if (await setMode(MODES[mode].other)) { if (state.done) showEnd(false); else { show("screen-play"); setupRound(); } } });
 $("share").addEventListener("click", () => {
-  const text = shareText();
-  const box = $("sharebox");
-  const fallback = () => { box.hidden = false; box.value = text; box.focus(); box.select(); toast("Select and copy the text below"); };
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(text).then(() => { toast("Copied! Paste it anywhere."); box.hidden = false; box.value = text; }, fallback);
-  } else fallback();
+  const text = shareText(), box = $("sharebox");
+  const fallback = () => { box.hidden = false; box.value = text; box.focus(); box.select(); toast("Copy the text below"); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => { toast("Copied. Go show off."); box.hidden = false; box.value = text; }, fallback);
+  else fallback();
 });
 $("mute").addEventListener("click", () => {
   Sound.on = !Sound.on;
   if (Sound.on) { Sound.init(); Sound.click(); }
   $("mute").innerHTML = muteIcon(Sound.on);
   $("mute").setAttribute("aria-label", Sound.on ? "Sound on" : "Sound off");
-  try { localStorage.setItem("unearthed-muted", Sound.on ? "0" : "1"); } catch (e) {}
+  store.set("unearthed-muted", Sound.on ? "0" : "1");
 });
 document.addEventListener("keydown", e => {
   if (e.key === "Enter" && !$("result").hidden && !$("screen-play").hidden && document.activeElement !== $("next")) { e.preventDefault(); nextRound(); }
 });
 
-/* ---------- boot ---------- */
-$("logo").innerHTML = sprite(ART.shovel, ART.shovelPal, 1.6, 'style="transform:rotate(30deg)"') + "<span>UNEARTHED</span>";
+/* boot */
 $("mute").innerHTML = muteIcon(Sound.on);
-$("digno").textContent = `Dig #1 · ${YEARS.length} years`;
-buildWorld();
+W.build();
 buildSite();
-renderLegend();
-const stageDigger = makeDigger();
-$("stage").appendChild(stageDigger);
-[["bone", "12%", "14px"], ["pot", "80%", "10px"], ["shell", "30%", "4px"]].forEach(([k, l, b]) => {
-  const d = document.createElement("div"); d.className = "buried"; d.style.left = l; d.style.bottom = b; d.innerHTML = sprite(ART[k], DECO_PAL, 4); $("stage").appendChild(d);
+$("legend").innerHTML = [1, 2, 3, 4, 5].map(t => `<div><div class="art">${tierArt(t, t >= 4 ? 2 : 3)}</div><b>${TIERS[t].name}</b><span>${TIERS[t].pts}</span></div>`).join("");
+const stageMan = makeDigger();
+$("stage").appendChild(stageMan);
+[["bone", "12%", "16px"], ["pot", "80%", "12px"], ["shell", "30%", "6px"]].forEach(([k, l, b]) => {
+  const d = document.createElement("div"); d.className = "buried"; d.style.left = l; d.style.bottom = b; d.innerHTML = sprite(ART[k], DECO, 4); $("stage").appendChild(d);
 });
-renderPips();
-$("score").textContent = total();
-if (state.done) { $("start").textContent = "See your haul"; $("startnote").textContent = "You've finished today's dig."; }
-else if (state.round > 0) { $("start").textContent = `Keep digging (year ${state.round + 1} of ${YEARS.length})`; }
-panTo(0, true);
-if (state.done) showEnd(false);
+W.panTo(0, true);
+setMode(mode).then(() => { if (state.done) showEnd(false); });
 })();
 </script>

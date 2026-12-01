@@ -68,7 +68,7 @@
   const PHRASES = [
     [/\bunited states( of america)?\b/g, "america"], [/\bu s a\b/g, "america"], [/\bu s\b/g, "america"],
     [/\bu k\b/g, "britain"], [/\bgreat britain\b/g, "britain"], [/\bworld war (one|1|i)\b/g, "ww1"],
-    [/\bwwi\b/g, "ww1"], [/\bnew york city\b/g, "new york"], [/\bnyc\b/g, "new york"],
+    [/\bwwi\b/g, "ww1"], [/\bwwii\b/g, "ww2"], [/\bworld war (two|2|ii)\b/g, "ww2"], [/\bsecond world war\b/g, "ww2"], [/\bfirst world war\b/g, "ww1"], [/\bnew york city\b/g, "new york"], [/\bnyc\b/g, "new york"],
     [/\bsoviet union\b/g, "soviet"], [/\bcaught fire\b/g, "fire"], [/\bforty (seventh|seven)\b/g, "47"],
     [/\bforty (eighth|eight)\b/g, "48"]
   ];
@@ -126,9 +126,16 @@
     return prev[lb];
   }
 
+  // Words that carry the grammar of an answer ("born", "war") are never typo-corrected
+  // into something else, or "Kim Philby born" would match the Corn Laws.
+  const EXACT = new Set(["born", "die", "war", "sink", "land", "open", "end", "elect", "crown", "shot", "fire",
+    "flight", "ship", "book", "movie", "tv", "vote", "gay", "first", "saint", "mister", "found", "invent",
+    "publish", "battle", "execute", "marry", "escape", "exile", "riot", "erupt", "assassinate"]);
+
   // How well one typed word stands in for one expected word (0 = not at all).
   function similarity(inp, pat) {
     if (inp === pat) return 1;
+    if (EXACT.has(inp) || EXACT.has(pat)) return 0;
     const num = /^\d+$/;
     if (num.test(inp) || num.test(pat)) return 0;
     const la = inp.length, lb = pat.length, mn = Math.min(la, lb), mx = Math.max(la, lb);
@@ -203,7 +210,8 @@
   function bestEvent(year, all) {
     let best = null;
     for (const e of year.events) {
-      const r = scorePatterns(all, e.pats, e.a ? 0 : 0.05);
+      // On a tie the rarer answer wins: extra specific words usually point at the deeper cut.
+      const r = scorePatterns(all, e.pats, (e.a ? 0 : 0.05) + e.t * 0.002);
       if (r.score > 0 && (!best || r.score > best.score)) best = { ev: e, score: r.score, q: r.q };
     }
     return best;
@@ -222,7 +230,7 @@
       const r = scorePatterns(all, d.pats, 0);
       if (r.score > 0 && (!decoy || r.score > decoy.score)) decoy = { d, score: r.score };
     }
-    if (decoy && (!hit || decoy.score > hit.score)) return { kind: "decoy", year: decoy.d.y, message: decoy.d.m };
+    if (decoy && (!hit || decoy.score >= hit.score)) return { kind: "decoy", year: decoy.d.y, message: decoy.d.m };
 
     if (hit) {
       const saysBorn = toks.includes("born"), saysDied = toks.includes("die");
@@ -237,7 +245,7 @@
       const r = bestEvent(y, all);
       if (r && r.score >= 1.5 && (!other || r.score > other.score)) other = { yi: i, score: r.score };
     });
-    if (other) return { kind: "otheryear", yearIndex: other.yi, year: years[other.yi].year };
+    if (other) return { kind: "otheryear", yearIndex: other.yi, label: years[other.yi].label };
     return { kind: "miss" };
   }
 
