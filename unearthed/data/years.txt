@@ -1,0 +1,625 @@
+# Unearthed answer database
+#
+# Year header:  @ YEAR | era label | auto-tier for Wikipedia births/deaths
+# Entry:        tier | name | patterns | story | b (birth) / d (death), optional
+# Decoy:        x | real year | message | patterns     (common wrong answers)
+#
+# Tiers: 1 Bottle Cap (10)  2 Pocket Watch (30)  3 Gold Coin (60)
+#        4 Treasure Chest (85)  5 Enchanted Sword (100)
+#
+# Patterns are separated by ";". Every word in a pattern must appear in the
+# player's answer (typos allowed). "a|b" means either word works. Plurals,
+# tenses and common synonyms (died/death, US/America, 4th/IV) are folded
+# automatically, so write the plain form.
+
+@ 1610 | Early 17th century | 4
+1 | Galileo discovers the moons of Jupiter | galileo; jupiter; galilean; io; europa; ganymede; callisto; telescope; moon jupiter | Through a homemade 20x telescope, Galileo saw four "stars" circling Jupiter. Proof that not everything orbits the Earth.
+2 | Galileo publishes Sidereus Nuncius | sidereus|siderius nuncius|nuntius; starry messenger; sidereal messenger; galileo publish|book | The "Starry Messenger", the first scientific book built on telescope observations, sold out within a week.
+1 | Henry Hudson sails into Hudson Bay | hudson; hudson bay; northwest passage; hudson strait | Hudson thought he had found the passage to Asia. His crew mutinied the next summer and set him adrift.
+2 | King Henry IV of France is assassinated | henry|henri 4; henry|henri france; king france assassinate; french king; ravaillac; henry assassinate | Stabbed in his carriage during a Paris traffic jam by François Ravaillac, a Catholic zealot.
+4 | Ravaillac is torn apart by horses | ravaillac execute|quarter|quartered|horse|torn|die; regicide execute | Henry IV's assassin was scalded, burned with sulphur, then pulled apart by four horses in the Place de Grève.
+3 | Louis XIII becomes King of France | louis 13; louis king; louis crown; boy king france | He was eight. His mother ran the country as regent.
+3 | Marie de' Medici becomes regent of France | medici; marie medici; regent france; regency france; marie crown | Crowned queen one day, widowed the next, she ran France for her young son.
+2 | Caravaggio dies | caravaggio | He died at 38 while travelling to Rome to collect a pardon for murder. The cause is still argued over. | d
+2 | Jamestown's "Starving Time" | jamestown; starving time; starve|starvation jamestown|virginia; cannibalism | Of roughly 500 colonists in late 1609, only about 60 were alive by spring 1610. Some turned to cannibalism.
+3 | Lord De La Warr saves Jamestown from abandonment | de la warr; delawarr; lord delaware; baron delaware; delaware; jamestown abandon|rescue|save|evacuate | The survivors had already set sail to leave when De La Warr's relief fleet met them on the river.
+5 | Sea Venture survivors reach Jamestown, inspiring The Tempest | sea venture; bermuda; shipwreck bermuda; deliverance patience; tempest; strachey; somers | Wrecked on Bermuda in 1609, the survivors built two boats from the wreck and sailed into Jamestown in May 1610. William Strachey's account of the ordeal is widely thought to have inspired Shakespeare's The Tempest.
+2 | Santa Fe is founded | santa fe; new mexico capital; new mexico found; oldest capital | Now the oldest state capital city in the United States.
+3 | Battle of Klushino | klushino|kluszyn|kluszyno; hussar; winged hussar | Polish winged hussars routed a Russian-Swedish army several times their size.
+3 | Poland occupies Moscow and the Kremlin | poland moscow|kremlin|russia; seven boyars; wladyslaw|vladislav|wladislaw; time trouble; polish russian war; polish muscovite war | Russia's Time of Troubles peaked with a Polish garrison living in the Kremlin.
+4 | Tsar Vasili Shuisky is deposed | shuisky|shuysky|shuiski|szujski; vasili|vasily|basil tsar; tsar depose|overthrow | Forced to become a monk, then handed to the Poles as a trophy.
+4 | False Dmitry II is murdered | false dmitry|dmitri|demetrius; tushino; pretender russia|tsar | The second fake "lost prince" of Russia was shot and beheaded by a drunk Tatar prince.
+5 | Galileo sees Saturn's "ears" and hides it in an anagram | saturn; saturn ear|ring; anagram; smaismrmilmepoetaleumibunenugttauiras | His telescope couldn't resolve the rings, so Saturn seemed to have two companions. To claim credit without revealing it, he sent Kepler the anagram SMAISMRMILMEPOETALEUMIBUNENUGTTAUIRAS. Kepler unscrambled it wrongly, as "Mars has two moons", which turned out to be true anyway.
+4 | Galileo observes the phases of Venus | venus; venus phase | Venus waxes and wanes like the Moon, strong evidence that it circles the Sun.
+4 | Thomas Harriot draws sunspots | sunspot; sun spot; harriot|hariot | The Englishman sketched sunspots in December 1610, ahead of Galileo, but never published.
+4 | First detailed sighting of the Orion Nebula | orion nebula; nebula; peiresc | Nicolas-Claude Fabri de Peiresc picked out the glowing cloud through a telescope.
+4 | Galileo becomes court mathematician in Florence | galileo florence|court|mathematician|cosimo|tuscany|medici; medicean star|planet; cosimo | He named Jupiter's moons the "Medicean Stars" after the Medici and got a job for life out of it.
+4 | Kepler backs Galileo's discoveries | kepler; dissertatio | Kepler published an open letter supporting the Starry Messenger within weeks.
+4 | Monteverdi publishes his Vespers | monteverdi; vespers|vespro | The Vespro della Beata Vergine, a landmark of early Baroque music.
+4 | The Basque witch trials end | basque witch|trial; logrono|zugarramurdi; witch trial|hunt; salazar | Inquisitor Alonso de Salazar Frías found no evidence of witchcraft, which effectively ended witch-burning in Spain.
+4 | Elizabeth Báthory is arrested | bathory; blood countess; countess bathory | The "Blood Countess" was arrested on 29 December 1610 and walled into rooms of her castle until she died.
+3 | Shakespeare's late plays reach the stage | shakespeare; winter tale; winters tale; cymbeline; macbeth; globe theatre|theater | The Winter's Tale and Cymbeline date from around 1610.
+4 | Ben Jonson's The Alchemist premieres | alchemist; ben jonson; jonson | A comedy about con artists in plague-time London.
+5 | Ludolph van Ceulen dies, with pi carved on his tomb | ceulen; ludolph; ludolphine; pi; pi digit|tombstone|grave | He spent much of his life calculating pi to 35 decimal places by hand, using polygons with 2^62 sides. The digits were carved on his tombstone, and Germans called pi "the Ludolphine number" for centuries. | d
+4 | The Nossa Senhora da Graça is blown up off Nagasaki | nossa senhora; senhora graca; madre deus; nagasaki; portuguese ship|carrack; samurai | After four nights fighting off samurai boats, captain André Pessoa set fire to his own powder store and blew up the ship.
+4 | Dr. Bonham's Case | bonham; edward coke; coke common law; coke | Judge Edward Coke suggested courts could strike down Acts of Parliament, an idea later borrowed for judicial review in America.
+4 | The Douay–Rheims Bible is completed | douay|douai|rheims|reims bible; douay rheims; catholic bible english | The first complete Catholic Bible in English, a year before the King James Version.
+4 | Nurhaci breaks with the Ming dynasty | nurhaci|nurhachi; manchu; jurchen | His descendants would conquer China as the Qing dynasty.
+4 | Chief Membertou is baptized | membertou; mikmaq|micmac; native baptism|baptize|baptise | The Grand Chief of the Mi'kmaq became the first Indigenous leader in North America to be baptized.
+3 | The First Anglo-Powhatan War begins | powhatan; anglo powhatan; paspahegh | English colonists attacked the Paspahegh village in August, starting years of war.
+4 | John Guy founds Cuper's Cove in Newfoundland | john guy; cuper cove; cupers cove; newfoundland | One of the first English settlements in what is now Canada.
+4 | Arbella Stuart is jailed for a secret marriage | arbella|arabella stuart|stewart; william seymour | Marrying another claimant to the throne without permission got her locked up for life.
+4 | The War of the Jülich Succession | julich|juelich; julich succession; cleves | A succession crisis that nearly started the Thirty Years' War eight years early.
+4 | Pieter Both becomes the first Governor-General of the Dutch East Indies | pieter both; governor general; east indies; dutch east indies | The start of Dutch colonial rule in Indonesia.
+3 | Matteo Ricci dies in Beijing | ricci; matteo ricci | The Wanli Emperor gave the Jesuit a burial plot in Beijing, an honour no foreigner had received. | d
+4 | Tea arrives in Europe | tea; tea europe|dutch|import | Dutch traders are usually credited with shipping the first tea to Europe around 1610.
+4 | The Great Contract collapses | great contract; james 1 parliament; parliament money|debt | James I's deal to swap feudal dues for a fixed income fell apart.
+4 | Spain takes Larache in Morocco | larache; morocco spain | Handed over by the sultan in exchange for Spanish military help.
+4 | Work begins on Malta's Wignacourt Aqueduct | wignacourt; malta; aqueduct | Built to carry water to the new city of Valletta.
+4 | Henry Frederick becomes Prince of Wales | henry frederick; prince wales | James I's popular eldest son. He died two years later, so his brother became Charles I.
+4 | Honda Tadakatsu dies | honda tadakatsu; tadakatsu | A samurai said to have fought in over 100 battles without a serious wound. | d
+4 | The "Orbis spike" | anthropocene; orbis spike; carbon dioxide dip|drop; co2 | Ice cores show a dip in CO2 around 1610, linked to forests regrowing after tens of millions of Indigenous Americans died. Some scientists propose it as the start of the Age of Humans.
+4 | The Siege of Smolensk | smolensk | Poland's army besieged the city for almost two years.
+4 | Burma retakes Toungoo | toungoo|taungoo; anaukpetlun; burma|myanmar |
+x | 1620 | The Mayflower sailed in 1620. | mayflower; pilgrim; plymouth
+x | 1611 | The King James Bible came out in 1611. | king james bible; kjv; james bible
+x | 1607 | Jamestown was founded in 1607. | jamestown found
+x | 1608 | Quebec City was founded in 1608. | quebec; champlain
+x | 1608 | The telescope was first patented in 1608. | telescope invent
+x | 1618 | The Thirty Years' War began in 1618. | 30 year war
+x | 1616 | Shakespeare died in 1616. | shakespeare die
+x | 1633 | Galileo's trial was in 1633. | galileo trial|arrest|inquisition|church
+x | 1609 | Kepler's first laws of planetary motion appeared in 1609. | kepler law
+
+@ 1666 | Late 17th century | 4
+1 | The Great Fire of London | fire; great fire; london; pudding lane; farriner|farynor; london fire | It started in Thomas Farriner's bakery on Pudding Lane on 2 September and burned for four days, destroying over 13,000 houses and 87 churches.
+2 | Newton, the apple, and gravity | newton; apple; gravity; annus mirabilis; year wonder|miracle | Sheltering from the plague at his family farm, Newton watched an apple fall and started thinking about gravity.
+3 | Newton splits light with a prism | prism; spectrum; rainbow; newton light|color|colour|optic | He showed white light is a mix of every colour, not a "pure" thing as everyone assumed.
+3 | Newton develops calculus | calculus; fluxion; newton math|mathematics | His "method of fluxions" led to a decades-long fight with Leibniz over who got there first.
+2 | The Great Plague of London fades | plague; great plague; bubonic; black death | The royal court returned to London in February as the epidemic that killed around 100,000 Londoners eased.
+5 | The village of Eyam seals itself off from the plague | eyam; plague village; village quarantine|isolate|lockdown; mompesson; quarantine | When plague reached this Derbyshire village, the rector persuaded everyone to stay put so it wouldn't spread. About 260 villagers died. Neighbouring towns were spared. Food was left at boundary stones, paid for with coins dropped in vinegar.
+3 | The Four Days' Battle | 4 day battle; anglo dutch war; dutch war; england dutch war; de ruyter; ruyter | One of the longest naval battles ever fought, between the English and Dutch fleets.
+4 | The St. James's Day Battle | saint james day; james day battle | The English struck back at the Dutch fleet in August.
+4 | Holmes's Bonfire | holmes bonfire; terschelling; vlie; robert holmes | An English raid burned about 150 Dutch merchant ships. The Dutch took revenge at the Medway a year later.
+3 | Molière's The Misanthrope premieres | misanthrope; moliere | Molière played the lead himself.
+4 | Sabbatai Zevi, the "Messiah", converts to Islam | sabbatai|shabbatai|shabtai|sabbetai; zevi|tzvi; false messiah; messiah; sabbatean | Much of the Jewish world believed he was the Messiah, until he converted to Islam rather than face execution by the Ottoman Sultan.
+3 | The French Academy of Sciences is founded | academy science; academie science; french academy; science academy | It first met on 22 December.
+3 | Shah Jahan dies | shah jahan; taj mahal; mumtaz | The builder of the Taj Mahal died a prisoner of his son Aurangzeb, in a fort with a view of the Taj. | d
+4 | Shivaji escapes from Agra | shivaji; agra escape; maratha; sweet basket; aurangzeb | Under house arrest by Aurangzeb, Shivaji is said to have escaped hidden in giant baskets of sweets.
+5 | Samuel Pepys buries his Parmesan cheese | pepys cheese|parmesan|bury|wine; parmesan; parmazan; cheese bury; bury cheese | As the Great Fire closed in, the diarist dug a pit in his garden and buried his wine and his "Parmazan cheese" to save them. A fitting find for a digging game.
+3 | Samuel Pepys writes about the fire in his diary | pepys; samuel pepys; diary | His diary is the best eyewitness account of the fire.
+5 | The Tavernier Blue, the future Hope Diamond, is bought | tavernier; hope diamond; diamond; blue diamond; french blue | Jean-Baptiste Tavernier bought a huge blue diamond in India in 1666. It became the French crown's "French Blue", was stolen in 1792, and resurfaced, recut, as the "cursed" Hope Diamond.
+4 | Robert Hubert is hanged for a fire he couldn't have started | robert hubert; hubert; false confession; fire confess|blame | A Frenchman confessed to starting the Great Fire and was hanged. It later came out that he hadn't reached England until two days after it began.
+3 | Christopher Wren plans a new London | wren; christopher wren; rebuild london; london rebuild|plan | Wren had a grand street plan ready within days. It was never used, but he did get to build the new St Paul's.
+3 | Old St Paul's Cathedral burns | saint paul; paul cathedral | The medieval cathedral's lead roof melted and ran down the streets.
+4 | The first blood transfusion | blood transfusion; transfusion; richard lower | Richard Lower kept a dog alive by transfusing blood from another dog.
+4 | Stradivari's earliest known violin | stradivari|stradivarius; violin | The oldest surviving instrument with Antonio Stradivari's label is dated 1666.
+4 | Roquefort cheese gets legal protection | roquefort; cheese | The Parliament of Toulouse ruled that only cheese aged in the caves of Roquefort-sur-Soulzon could carry the name.
+3 | Guru Gobind Singh is born | gobind singh; guru gobind; 10 guru; sikh guru | The tenth Sikh Guru, who founded the Khalsa. | b
+3 | Frans Hals dies | frans hals; hals | | d
+3 | Anne of Austria dies | anne austria | Mother of Louis XIV and a character in The Three Musketeers. | d
+4 | James Shirley dies after fleeing the fire | james shirley; shirley | The playwright and his wife were driven from home by the Great Fire and died of shock and exposure weeks later. | d
+4 | François Mansart dies | mansart; mansard; mansard roof | The architect whose name lives on in the "mansard roof". | d
+4 | Guercino dies | guercino | | d
+4 | Johann Adam Schall von Bell dies | schall; adam schall | The Jesuit astronomer who had run China's imperial calendar office. | d
+4 | Ivan V of Russia is born | ivan 5 | | b
+4 | Mary Astell is born | mary astell; astell | One of the first English feminist writers. | b
+3 | Vermeer paints The Art of Painting | vermeer; art painting; allegory painting | His largest and most complex picture.
+4 | Bernini's Chair of St. Peter is installed | bernini; cathedra petri; chair peter |
+4 | The first census in North America | census; jean talon; talon; new france census | Jean Talon counted 3,215 people in New France.
+4 | The Pentland Rising and Battle of Rullion Green | rullion green; pentland; covenanter |
+4 | Patriarch Nikon is deposed and the Old Believers split | nikon; old believer; raskol; russian church |
+4 | The Alawi dynasty takes Fez | alawi|alaouite|alawite; rashid; fes|fez; morocco | Morocco is still ruled by the same dynasty.
+4 | Abbas II of Persia dies | abbas 2; abbas; safavid | | d
+4 | The Mughals conquer Chittagong | chittagong |
+4 | The Cestui Que Vie Act | cestui que vie; cestui | A dull property law about missing persons, now a favourite of online conspiracy theories.
+4 | England's strongest tornado hits Lincolnshire | tornado; lincolnshire; twister | The most violent tornado recorded in English history.
+4 | Lubomirski's Rebellion and the Battle of Matwy | lubomirski; matwy |
+4 | Lund University is founded | lund |
+4 | The first printed Armenian Bible | armenian bible; oskan; armenian |
+4 | A hurricane wrecks an English fleet in the Caribbean | hurricane; willoughby; guadeloupe | Governor Francis Willoughby was lost with most of his ships.
+4 | Leibniz publishes De Arte Combinatoria | leibniz; arte|ars combinatoria | His first book sketched a "logic of thought", a distant ancestor of computing.
+4 | Robert Boyle publishes The Origin of Forms and Qualities | boyle; robert boyle |
+4 | Doomsday fears of 1666 | 666; beast; number beast; apocalypse; end world; doomsday | 1666 contained 666, the "number of the Beast", and preachers across Europe predicted the end of the world. A plague and a great fire didn't help.
+4 | The Battle of the Berlengas | berlenga |
+x | 1677 | The Monument to the Great Fire was finished in 1677. | monument
+x | 1687 | Newton's Principia came out in 1687. | principia
+x | 1660 | The Royal Society was founded in 1660. | royal society
+x | 1660 | The Restoration of Charles II was 1660. | restoration; charles 2 restore|return|throne
+x | 1692 | The Salem witch trials were in 1692. | salem
+x | 1688 | The Glorious Revolution was 1688. | glorious revolution
+x | 1664 | The English took New Amsterdam in 1664. | new amsterdam; new york
+x | 1667 | The Dutch raid on the Medway was in 1667. | medway
+x | 1667 | Paradise Lost was published in 1667. | paradise lost; milton
+
+@ 1776 | Late 18th century | 4
+1 | The Declaration of Independence | declaration independence; declaration; independence; july 4; independence day; jefferson; thomas jefferson; john adams; america independence|found|born; declare independence; john hancock; hancock | Approved by Congress on 4 July. Most delegates actually signed it on 2 August.
+1 | The American Revolutionary War | revolution; revolutionary war; american revolution; war independence; america britain war; redcoat; continental army; george washington; washington |
+2 | Washington crosses the Delaware | delaware; cross delaware; crossing; washington cross; christmas | On Christmas night, through sleet and river ice, to surprise the Hessians at Trenton.
+2 | The Battle of Trenton | trenton | Washington's first big win, after months of defeats.
+2 | Thomas Paine publishes Common Sense | common sense; paine; thomas paine; pamphlet | It sold over 100,000 copies in months. Per head of population, one of the best-selling American works ever.
+3 | Paine's The American Crisis | american crisis; crisis; time try men soul; try men soul; summer soldier | "These are the times that try men's souls." Washington had it read to his troops before Trenton.
+2 | Adam Smith publishes The Wealth of Nations | wealth nation; adam smith; smith; invisible hand; capitalism; economics |
+3 | Gibbon's Decline and Fall of the Roman Empire | gibbon; decline fall; roman empire | The first volume came out in February.
+3 | The Battle of Long Island | long island; brooklyn; battle brooklyn | The largest battle of the war, and a heavy defeat. Washington's army escaped across the East River in fog.
+3 | The British evacuate Boston | boston; boston evacuate|evacuation|siege; dorchester; evacuation day; siege boston |
+3 | Henry Knox's "noble train of artillery" | henry knox; knox; ticonderoga; noble train; cannon | He hauled about 60 tons of cannon some 300 miles from Fort Ticonderoga on ox sleds, in winter.
+2 | Nathan Hale is hanged | nathan hale; hale; one life; regret life; spy hang|execute; spy | "I only regret that I have but one life to lose for my country."
+3 | The Great Fire of New York | fire; new york fire; great fire; fire new york|manhattan; manhattan |
+4 | The Turtle makes the first submarine attack | turtle; submarine; bushnell; sub | Sergeant Ezra Lee tried to screw a bomb onto HMS Eagle's hull from a one-man wooden submarine. He couldn't get the screw to bite.
+5 | Patriots melt King George's statue into bullets | statue; george 3 statue; king statue; bowling green; topple statue; pull statue; statue bullet|musket|melt; musket ball | After the Declaration was read in New York, a crowd pulled down the gilded lead statue of George III on Bowling Green. Most of it was melted into 42,088 musket balls, to be fired back at the King's troops.
+3 | The Illuminati is founded | illuminati; weishaupt; bavarian illuminati | Founded on 1 May 1776 by law professor Adam Weishaupt and banned within a decade. Conspiracy theorists disagree.
+4 | Phi Beta Kappa is founded | phi beta kappa; phi beta | America's first Greek-letter society, at the College of William & Mary.
+3 | San Francisco is founded | san francisco; presidio; mission dolores; francisco | Spanish settlers founded the Presidio and Mission San Francisco de Asís.
+3 | Captain Cook sets off on his last voyage | cook; captain cook; james cook; cook voyage | He was killed in Hawaii in 1779.
+3 | The Liberty Bell rings for the Declaration | liberty bell; bell | Tradition says it rang on 8 July for the first public reading.
+3 | The Lee Resolution | lee resolution; richard henry lee; july 2 | Congress actually voted for independence on 2 July. John Adams expected that to be the holiday.
+3 | The Virginia Declaration of Rights | virginia declaration; declaration right; george mason; mason |
+3 | The colonies officially become the "United States" | name america; america name; united colony | On 9 September Congress swapped "United Colonies" for "United States".
+3 | Betsy Ross sews the first flag (according to legend) | betsy ross; flag; star stripe; ross | The story first surfaced in 1870, from her grandson. Historians doubt it.
+4 | The Grand Union Flag is raised | grand union; prospect hill |
+3 | Hessian troops arrive | hessian; mercenary; german soldier |
+3 | Lafayette joins the American cause | lafayette |
+3 | Benjamin Franklin sails to France | franklin; benjamin franklin; ben franklin; franklin france|paris | He arrived in December to win a French alliance. His fur cap made him a Paris celebrity.
+4 | Abigail Adams: "Remember the ladies" | abigail adams; abigail; remember lady | She asked John to "remember the ladies" in the new nation's laws. He wrote back that he could only laugh.
+5 | New Jersey gives women the vote | new jersey woman|vote|constitution; woman vote|suffrage; vote woman | New Jersey's 1776 constitution let "all inhabitants" with £50 of property vote, and women did, for 30 years, until the state took it away in 1807.
+4 | The Battle of Sullivan's Island | sullivan island; sullivan; fort moultrie; moultrie; charleston; palmetto | The fort's spongy palmetto-log walls absorbed British cannonballs. That's why the palmetto is on South Carolina's flag.
+3 | The Battle of Harlem Heights | harlem; harlem heights |
+3 | The Battle of White Plains | white plains |
+4 | The fall of Fort Washington | fort washington |
+4 | The landing at Kip's Bay | kip bay; kips bay |
+4 | The Battle of Valcour Island | valcour; lake champlain; benedict arnold; arnold | Benedict Arnold's improvised navy lost, but held the British up for a year.
+4 | The Battle of Trois-Rivières | trois rivieres; 3 rivers |
+4 | The Battle of Moore's Creek Bridge | moore creek; moores creek |
+4 | The Battle of Nassau, the Marines' first landing | nassau; bahamas; marine landing; first marine |
+4 | The Battle of the Cedars | cedars |
+4 | The Burning of Norfolk | norfolk |
+4 | The Staten Island Peace Conference | staten island; peace conference |
+4 | The Halifax Resolves | halifax |
+4 | Rhode Island renounces King George | rhode island | The first colony to do it.
+4 | Delaware Separation Day | delaware separation; separation day |
+3 | James Watt's steam engine goes to work | watt; james watt; steam engine; steam | The first Boulton & Watt engines were sold in 1776.
+3 | The Bolshoi is founded | bolshoi; ballet |
+4 | The Viceroyalty of the Río de la Plata is created | rio plata; viceroyalty; la plata; buenos aires |
+4 | The Domínguez–Escalante expedition | dominguez; escalante |
+4 | The first St Leger Stakes | saint leger; leger; horse race; horse racing | Britain's oldest Classic horse race.
+3 | David Hume dies | hume; david hume | | d
+4 | John Harrison, who solved longitude, dies | john harrison; harrison; longitude; chronometer; marine clock | A self-taught carpenter whose sea clocks solved the longitude problem. Fitting, if you just dug up a pocket watch. | d
+3 | John Constable is born | constable; john constable | | b
+3 | Amedeo Avogadro is born | avogadro | | b
+4 | Sophie Germain is born | sophie germain; germain | She taught herself mathematics and wrote to Gauss under a man's name. | b
+4 | E.T.A. Hoffmann is born | hoffmann | He wrote the story behind The Nutcracker. | b
+4 | Mission San Juan Capistrano is founded | san juan capistrano; capistrano | Famous for its returning swallows.
+4 | The Great Seal and "E Pluribus Unum" | great seal; pluribus |
+4 | Mozart's Haffner Serenade premieres | mozart; haffner |
+4 | Jeongjo becomes King of Joseon | jeongjo; joseon; korea |
+4 | Kentucky County is created | kentucky |
+4 | General Charles Lee is captured | charles lee |
+4 | The Cherokee War of 1776 | cherokee |
+4 | A hurricane devastates Guadeloupe | hurricane; guadeloupe |
+4 | The Treaty of Purandar | purandar |
+4 | The Albertina is founded in Vienna | albertina |
+x | 1773 | The Boston Tea Party was in 1773. | boston tea party; tea party; tea
+x | 1775 | Lexington and Concord were in 1775. | lexington; concord; shot heard
+x | 1775 | Bunker Hill was in 1775. | bunker hill; bunker
+x | 1775 | Paul Revere's ride was in 1775. | paul revere; revere; midnight ride
+x | 1787 | The Constitution was written in 1787. | constitution
+x | 1781 | Yorktown was in 1781. | yorktown; cornwallis surrender
+x | 1777 | Valley Forge was the winter of 1777–78. | valley forge
+x | 1777 | Saratoga was in 1777. | saratoga
+x | 1789 | The French Revolution began in 1789. | french revolution; bastille; france revolution
+x | 1770 | The Boston Massacre was in 1770. | boston massacre
+x | 1789 | Washington became president in 1789. | washington president
+x | 1783 | The Treaty of Paris ended the war in 1783. | treaty paris; war end
+x | 1791 | The Bill of Rights was ratified in 1791. | bill right
+
+@ 1815 | Early 19th century | 4
+1 | The Battle of Waterloo | battle waterloo; waterloo; napoleon; wellington; blucher; napoleon defeat|lose; abba | Napoleon's final defeat, on 18 June, at the hands of Wellington and Blücher. "The nearest-run thing you ever saw," said Wellington.
+2 | Napoleon escapes Elba: the Hundred Days | elba; 100 day; napoleon escape|return; napoleon elba | He landed in France with about 1,000 men. The troops sent to stop him joined him instead.
+2 | Napoleon is exiled to St Helena | helena; napoleon exile; napoleon island | One of the most remote islands on Earth. He died there in 1821.
+3 | Napoleon surrenders aboard HMS Bellerophon | bellerophon; napoleon surrender |
+3 | Napoleon abdicates a second time | napoleon abdicate; abdicate; napoleon 2 | His four-year-old son "reigned" as Napoleon II for about two weeks.
+2 | The Congress of Vienna | vienna; congress vienna; congress; metternich |
+2 | The Battle of New Orleans | new orleans; andrew jackson; jackson; orleans | Fought two weeks after the peace treaty was signed. The news hadn't crossed the Atlantic yet.
+2 | The War of 1812 officially ends | 1812; war 1812; treaty ghent; ghent |
+3 | Mount Tambora erupts | tambora; volcano; erupt; indonesia; sumbawa | The most powerful eruption in recorded history. Its ash caused 1816's "Year Without a Summer".
+3 | Ada Lovelace is born | lovelace; ada; ada lovelace | Lord Byron's daughter, often called the first computer programmer. | b
+3 | Otto von Bismarck is born | bismarck | | b
+4 | Lord Byron marries Annabella Milbanke | byron; byron marry; milbanke; annabella | The marriage lasted about a year. Their daughter was Ada Lovelace.
+3 | Jane Austen's Emma is published | emma; jane austen; austen | Published in December 1815, though the title page says 1816.
+3 | Humphry Davy invents the miners' safety lamp | davy; davy lamp; safety lamp; miner lamp |
+3 | The Corn Laws are passed | corn law; corn |
+3 | The Holy Alliance | holy alliance |
+3 | Louis XVIII is restored to the throne | louis 18; bourbon restoration; restoration; bourbon; louis |
+3 | Marshal Ney is executed | ney; michel ney; marshal ney | He gave the order to fire himself. | d
+4 | Joachim Murat is executed | murat; joachim murat; neapolitan war; tolentino; naples | "Save my face. Aim for my heart." | d
+3 | The Battle of Ligny | ligny | Napoleon's last victory.
+3 | The Battle of Quatre Bras | quatre bras |
+4 | The Duchess of Richmond's Ball | richmond ball; duchess richmond; ball; brussels ball | Wellington's officers were dancing in Brussels when news came that Napoleon had crossed the border. Some fought at Waterloo still in evening dress.
+5 | Lord Uxbridge loses his leg, and it gets its own grave | uxbridge; leg; lost leg; anglesey; uxbridge leg | Hit by one of the last cannon shots at Waterloo, Uxbridge is said to have remarked, "By God, sir, I've lost my leg!" Wellington: "By God, sir, so you have!" The leg was buried in a Waterloo garden under its own gravestone and became a tourist attraction.
+4 | "Waterloo teeth" | teeth; tooth; denture; waterloo teeth | Teeth pulled from dead soldiers were sold for dentures, so many that they were nicknamed "Waterloo teeth".
+4 | Nathan Rothschild and the Waterloo legend | rothschild; stock market; bond | Legend says Rothschild heard the result first and made a killing on the stock market. Mostly myth, but a durable one.
+5 | William Smith publishes the first geological map of a nation | william smith; geological map; geology map; geologic map; strata; map britain|england; smith map | A canal surveyor spent years walking quarries and cuttings to make a hand-coloured map of the rock layers under England and Wales. His work was plagiarised and he ended up in debtors' prison before he finally got the credit.
+5 | A meteorite from Mars lands in France | chassigny; meteorite; mars rock|meteorite; martian | The Chassigny meteorite fell on 3 October 1815. Nobody knew until the 1980s that it had come from Mars.
+4 | The Second Serbian Uprising | serbia; serbian uprising; obrenovic |
+4 | Ceylon's Kandyan Kingdom falls to Britain | kandy; kandyan; ceylon; sri lanka |
+4 | William I becomes King of the Netherlands | netherlands; william netherlands; king netherlands; dutch king; belgium |
+3 | The German Confederation is formed | german confederation |
+4 | Congress Poland is created | congress poland; poland; kingdom poland |
+4 | Swiss neutrality is recognised | switzerland; neutral; neutrality |
+4 | The Second Barbary War | barbary; algiers; barbary war; pirate; decatur |
+4 | USS President is captured | uss president; president frigate |
+4 | America's first railroad charter | railroad; railway; john stevens |
+4 | Georgetown gets its federal charter | georgetown |
+4 | The first commercial cheese factory | cheese; cheese factory | It opened in Switzerland.
+4 | The wreck of the Arniston | arniston |
+4 | The Great September Gale | hurricane; september gale; gale; new england |
+4 | Robert Adams turns up in London claiming he'd seen Timbuktu | timbuktu; robert adams | An American sailor found begging in London said he'd been enslaved and taken to Timbuktu.
+4 | The Handel and Haydn Society's first concert | handel haydn; handel; haydn |
+4 | The Ionian Islands become British | ionian; corfu |
+3 | The Treaty of Paris (1815) | treaty paris; paris treaty |
+4 | Bolívar writes the Jamaica Letter | bolivar; jamaica letter; jamaica |
+4 | Spain's reconquest of South America | morillo; spanish reconquest; reconquest |
+4 | The Hartford Convention | hartford; hartford convention |
+3 | Robert Fulton dies | fulton; robert fulton; steamboat | | d
+4 | Emma, Lady Hamilton dies | emma hamilton; lady hamilton | Nelson's lover died broke in Calais. | d
+4 | Franz Mesmer dies | mesmer; mesmerism; animal magnetism | His "animal magnetism" gave us the word "mesmerize". | d
+4 | José María Morelos is executed | morelos | A hero of Mexican independence. The state of Morelos is named after him. | d
+4 | John Singleton Copley dies | copley | | d
+4 | Sarah Baartman dies | baartman; saartjie; hottentot venus | | d
+3 | John A. Macdonald is born | john macdonald; macdonald | Canada's first prime minister. | b
+3 | Anthony Trollope is born | trollope | | b
+3 | George Boole is born | boole; boolean; george boole | Boolean logic. Every computer runs on it. | b
+3 | Elizabeth Cady Stanton is born | stanton; cady stanton; elizabeth cady | | b
+3 | John Bosco is born | bosco; don bosco; john bosco | | b
+4 | Karl Weierstrass is born | weierstrass | | b
+4 | Henry Parkes is born | henry parkes; parkes | The "Father of Federation" in Australia. | b
+4 | Horace Wells is born | horace wells | The dentist who pioneered anaesthesia. | b
+4 | George Meade is born | meade; george meade | The Union commander at Gettysburg. | b
+4 | Edward Pakenham is killed at New Orleans | pakenham | Wellington's brother-in-law. His body was shipped home in a cask of rum. | d
+x | 1816 | The "Year Without a Summer" was 1816, but the volcano behind it erupted in 1815. Try that! | year summer; without summer
+x | 1818 | Frankenstein was published in 1818. | frankenstein; mary shelley
+x | 1805 | Trafalgar was in 1805. | trafalgar; nelson
+x | 1804 | Napoleon crowned himself emperor in 1804. | napoleon crown|emperor
+x | 1812 | Napoleon invaded Russia in 1812. | napoleon russia; moscow; invade russia
+x | 1821 | Napoleon died in 1821. | napoleon die
+x | 1769 | Napoleon was born in 1769. | napoleon born
+x | 1814 | The Star-Spangled Banner was written in 1814. | star spangled; national anthem
+x | 1814 | The British burned Washington in 1814. | washington fire; white house
+x | 1813 | Pride and Prejudice came out in 1813. | pride prejudice
+
+@ 1883 | Late 19th century | 4
+1 | Krakatoa erupts | krakatoa|krakatau; volcano; erupt; loud sound; loudest; tsunami | The loudest sound in recorded history, heard some 4,800 km away. Its shock wave circled the globe several times.
+1 | The Brooklyn Bridge opens | brooklyn; brooklyn bridge; bridge; east river | Six days after it opened, a rumour that it was collapsing caused a deadly stampede.
+2 | Treasure Island is published | treasure island; stevenson; robert louis stevenson; long john silver; pirate |
+3 | The Adventures of Pinocchio is published | pinocchio; collodi |
+2 | Karl Marx dies | marx; karl marx | About eleven people came to his funeral. | d
+3 | Richard Wagner dies | wagner | | d
+3 | Édouard Manet dies | manet | | d
+4 | Ivan Turgenev dies | turgenev | | d
+2 | Benito Mussolini is born | mussolini; benito | | b
+3 | Franz Kafka is born | kafka | | b
+3 | Coco Chanel is born | chanel; coco chanel; coco | | b
+3 | John Maynard Keynes is born | keynes | Economists like to point out that Keynes and Schumpeter were born the year Marx died. | b
+3 | Kahlil Gibran is born | gibran; kahlil|khalil gibran; prophet | | b
+3 | Clement Attlee is born | attlee | | b
+4 | Joseph Schumpeter is born | schumpeter; creative destruction | | b
+4 | Walter Gropius is born | gropius; bauhaus | | b
+4 | Jaroslav Hašek is born | hasek; svejk|schweik | Author of The Good Soldier Švejk. | b
+4 | Nikos Kazantzakis is born | kazantzakis; zorba | | b
+4 | Douglas Fairbanks is born | fairbanks; douglas fairbanks | | b
+4 | Lon Chaney is born | lon chaney; chaney | "The Man of a Thousand Faces". | b
+4 | Rube Goldberg is born | rube goldberg; goldberg | | b
+4 | Max Fleischer is born | fleischer; betty boop | | b
+4 | William Carlos Williams is born | william carlos williams | | b
+4 | Anton Webern is born | webern | | b
+2 | Standard time zones are adopted | time zone; standard time; railroad time; railway time; 2 noon | On 18 November, "the day of two noons", US and Canadian railroads swapped hundreds of local times for five zones.
+2 | The Orient Express makes its first run | orient express; orient; express |
+3 | Buffalo Bill's Wild West show debuts | buffalo bill; wild west; cody |
+5 | The last quagga dies | quagga; zebra; extinct; extinction | A half-striped relative of the zebra from South Africa. The last one died in Amsterdam's Artis zoo on 12 August 1883, and nobody realised it was the last of its kind until years later.
+5 | A tornado leads to the Mayo Clinic | mayo; mayo clinic; rochester; tornado | An F5 tornado tore through Rochester, Minnesota. Dr. William Mayo and his sons treated the wounded, and afterwards Mother Alfred Moes of the Sisters of St. Francis offered to build a hospital if the Mayos would run it. It became the Mayo Clinic.
+5 | Captain Matthew Webb dies swimming Niagara's rapids | matthew webb; webb; niagara; channel swimmer; captain webb | The first man to swim the English Channel tried to swim the whirlpool rapids below Niagara Falls for prize money. He was pulled under within minutes. | d
+4 | The Victoria Hall disaster | victoria hall; sunderland | 183 children were crushed rushing for free toys. It's the reason public buildings must have doors that open outwards.
+4 | General Tom Thumb dies | tom thumb; general tom thumb; stratton | P.T. Barnum's star stood 3 ft 4 in. About 10,000 people came to his funeral. | d
+3 | Sojourner Truth dies | sojourner truth; sojourner | | d
+4 | Gustave Doré dies | dore | | d
+4 | John Brown, Queen Victoria's servant, dies | john brown; queen victoria servant | | d
+3 | The Pendleton Civil Service Act | pendleton; civil service | Passed after President Garfield was shot by a disappointed job-seeker.
+3 | The Civil Rights Cases | civil right case; civil right act unconstitutional|strike|struck | The Supreme Court struck down parts of the Civil Rights Act of 1875.
+4 | Ladies' Home Journal is first published | ladies home journal; home journal |
+4 | Life magazine is founded | life magazine |
+4 | The first vaudeville theatre opens | vaudeville |
+4 | Oxygen is liquefied for the first time | oxygen; liquid oxygen |
+4 | The first rodeo | rodeo; pecos |
+4 | The first rugby sevens | rugby; rugby 7; melrose |
+4 | The SS Daphne capsizes at its launch | daphne |
+4 | The first Carnegie library opens | carnegie; library; dunfermline |
+3 | Bismarck creates state health insurance | bismarck; health insurance; welfare; social security|insurance; healthcare; health care |
+4 | The Boys' Brigade is founded | boy brigade |
+4 | The Treaty of Ancón | ancon; war pacific; peru chile; chile |
+4 | Black Bart's last stagecoach robbery | black bart; stagecoach | A gentleman bandit who left poems at his robberies. A laundry mark on his handkerchief gave him away.
+3 | The Metropolitan Opera opens | metropolitan opera; met opera; opera |
+3 | Gaudí takes over the Sagrada Família | sagrada familia; gaudi; sagrada | It is still not quite finished.
+3 | Kroger opens its first store | kroger; grocery |
+4 | Nickel is found at Sudbury | sudbury; nickel |
+4 | ASEA, later ABB, is founded | asea; abb |
+4 | Work begins on Hamburg's Speicherstadt | speicherstadt; hamburg |
+4 | Edison lights a town with overhead wires | edison; roselle; electric light |
+4 | The Northern Pacific's last spike | northern pacific; golden spike; last spike |
+3 | Nietzsche publishes Thus Spoke Zarathustra | zarathustra; nietzsche; ubermensch |
+4 | The Paris Convention on patents | paris convention; patent; trademark |
+4 | The Tonkin Campaign | tonkin; sino french; son tay; vietnam |
+4 | The University of Texas opens | university texas; texas; ut austin |
+4 | The black flag becomes an anarchist symbol | black flag; anarchist; anarchism |
+4 | Robert Koch identifies the cholera bacterium | koch; cholera; robert koch |
+4 | Francis Galton coins the word "eugenics" | eugenics; galton |
+4 | Brahms's Third Symphony premieres | brahms |
+4 | Renoir paints Dance at Bougival | renoir; bougival |
+4 | The Ilbert Bill controversy | ilbert |
+4 | The Bisbee Massacre | bisbee |
+4 | Canada's first government-run residential school opens | residential school; battleford |
+4 | The Newhall Hotel fire | newhall; milwaukee; hotel fire |
+4 | Cetshwayo is attacked as the Zulu civil war begins | cetshwayo; zulu |
+4 | Sarah Winnemucca publishes Life Among the Piutes | winnemucca; piute|paiute |
+4 | The Royal College of Music opens | royal college music |
+4 | The Bombay Natural History Society is founded | bombay natural history |
+4 | The Hong Kong Observatory is founded | hong kong observatory; hong kong |
+4 | The first electric tram with overhead wires | tram; modling |
+4 | Sunsets turn blood-red around the world | sunset; red sky; scream; munch | Krakatoa's ash made skies glow so red that fire engines were called out in New York, people thinking the city was on fire. Some believe it inspired Munch's The Scream.
+x | 1886 | The Statue of Liberty was dedicated in 1886. | statue liberty; liberty
+x | 1889 | The Eiffel Tower opened in 1889. | eiffel
+x | 1888 | The Jack the Ripper murders were in 1888. | jack ripper; ripper; whitechapel
+x | 1881 | The O.K. Corral gunfight was in 1881. | ok corral; corral; wyatt earp; earp
+x | 1881 | Garfield was shot in 1881. | garfield
+x | 1886 | Coca-Cola was invented in 1886. | coca cola; coke
+x | 1887 | Sherlock Holmes first appeared in 1887. | sherlock; holmes
+x | 1879 | Edison's light bulb was in 1879. | light bulb; lightbulb; bulb
+x | 1869 | The transcontinental railroad's golden spike was 1869. | transcontinental railroad
+x | 1885 | The first skyscraper was finished in 1885. | skyscraper
+x | 1882 | Jesse James was killed in 1882. | jesse james
+
+@ 1912 | Early 20th century | 3
+1 | The Titanic sinks | titanic; iceberg; ship sink; sink ship; white star | More than 1,500 people died when the "unsinkable" liner hit an iceberg on its maiden voyage.
+3 | The Carpathia rescues Titanic survivors | carpathia; rostron |
+3 | "Unsinkable" Molly Brown | molly brown; margaret brown; unsinkable molly |
+4 | The Titanic's band plays on | band; wallace hartley; hartley; nearer god | The eight musicians kept playing to the end. None survived. Bandleader Wallace Hartley's violin was found and sold in 2013 for £900,000.
+4 | The Radio Act passes after the Titanic | radio act; sos; radio law | Ships were now required to keep a radio operator on duty around the clock.
+2 | Scott reaches the South Pole and dies on the way back | scott; south pole; robert falcon scott; antarctica; antarctic; pole | Scott reached the Pole on 17 January to find Amundsen's tent already there. None of the five made it home.
+4 | Captain Oates walks out into the blizzard | oates; lawrence oates; some time; walk out blizzard | "I am just going outside and may be some time."
+3 | Amundsen announces he reached the South Pole | amundsen; roald amundsen; norway pole | He got there in December 1911 but couldn't tell the world until he reached Tasmania in March.
+2 | New Mexico becomes a state | new mexico; 47 state |
+2 | Arizona becomes a state | arizona; 48 state; last contiguous state |
+2 | The Republic of China is founded | republic china; china republic; sun yat sen; sun yat; yatsen; china revolution |
+2 | Puyi, the last emperor of China, abdicates | puyi; pu yi; last emperor; qing; china emperor|abdicate; manchu dynasty | He was six. More than 2,000 years of imperial rule ended.
+2 | Woodrow Wilson is elected President | wilson; woodrow wilson; woodrow; election; presidential election; america election |
+3 | Theodore Roosevelt's Bull Moose Party | bull moose; progressive party; roosevelt; teddy roosevelt; theodore roosevelt; 3 party |
+4 | Theodore Roosevelt is shot, then gives his speech anyway | roosevelt shot|assassinate|bullet|speech; teddy|theodore roosevelt shot|assassinate|bullet|speech; schrank | The bullet was slowed by his folded 50-page speech and a glasses case. He spoke for about 90 minutes with it in his chest: "It takes more than that to kill a Bull Moose."
+2 | Fenway Park opens | fenway; fenway park; red sox | Its opening barely made the papers. The Titanic had sunk five days earlier.
+2 | The Stockholm Olympics | olympic; stockholm; jim thorpe; thorpe | Jim Thorpe won the pentathlon and decathlon. Sweden's king reportedly called him "the greatest athlete in the world".
+5 | Shizo Kanakuri goes missing during the Olympic marathon | kanakuri; shizo; japanese marathon|runner; missing marathon|runner; slowest marathon | Overcome by heat, the Japanese runner stopped at a family's house for a drink, then went home without telling anyone. Sweden listed him as missing for 50 years. In 1967 he was invited back to finish, in 54 years, 8 months, 6 days, 5 hours, 32 minutes and 20.3 seconds.
+4 | Francisco Lázaro dies in the marathon | lazaro; francisco lazaro; marathon die | The Portuguese runner had coated himself in wax against sunburn, which stopped him sweating. The first athlete to die at a modern Olympics. | d
+4 | Franz Reichelt jumps from the Eiffel Tower | reichelt; eiffel; eiffel tower; parachute; parachute suit; flying tailor; jump | A tailor tested his home-made parachute suit by jumping off the Eiffel Tower in front of newsreel cameras. It didn't open. The footage still exists.
+4 | The first parachute jump from an airplane | albert berry; berry; parachute plane|airplane |
+3 | The Piltdown Man hoax | piltdown; missing link; hoax | A "missing link" skull fooled scientists for 40 years. It was a human skull with an orangutan's jaw, stained to look old.
+4 | Oreo cookies are introduced | oreo; cookie | Nabisco brought them out in March 1912.
+4 | Life Savers candy is invented | life saver; lifesaver; candy |
+4 | Cracker Jack puts a prize in every box | cracker jack; prize box; toy prize |
+3 | The Girl Scouts are founded | girl scout; juliette gordon low; juliette low; girl guide |
+3 | Alfred Wegener proposes continental drift | wegener; continental drift; pangea|pangaea; plate tectonic; continent | Laughed off for 50 years. Now basic geology.
+3 | Wilbur Wright dies | wilbur wright; wilbur; wright brother | | d
+3 | Bram Stoker dies | stoker; bram stoker; dracula | | d
+3 | Clara Barton dies | clara barton; barton; red cross | Founder of the American Red Cross. | d
+4 | Joseph Lister dies | lister; joseph lister; antiseptic; listerine | | d
+4 | August Strindberg dies | strindberg | | d
+4 | Henri Poincaré dies | poincare | | d
+3 | William Booth dies | william booth; booth; salvation army | Founder of the Salvation Army. | d
+3 | Emperor Meiji dies | meiji; taisho; emperor japan; japan emperor | | d
+4 | Harriet Quimby flies the English Channel | quimby; harriet quimby; first woman fly|channel | The first woman to do it. Her news was buried by the Titanic, which sank the day before.
+4 | John Jacob Astor IV dies on the Titanic | astor; john jacob astor | | d
+4 | Isidor and Ida Straus die together on the Titanic | straus; isidor; ida straus; macy | The co-owner of Macy's. Ida refused a lifeboat seat to stay with him. | d
+4 | Thomas Andrews dies on the Titanic | thomas andrews; andrews | The ship's designer. | d
+4 | Captain Edward Smith goes down with the Titanic | captain smith; edward smith | | d
+2 | Alan Turing is born | turing; alan turing | | b
+3 | Julia Child is born | julia child | | b
+3 | Wernher von Braun is born | von braun; wernher; braun | | b
+4 | Eva Braun is born | eva braun | | b
+3 | Gene Kelly is born | gene kelly; kelly; singin rain | | b
+3 | Woody Guthrie is born | guthrie; woody guthrie; land your land | | b
+3 | Milton Friedman is born | friedman; milton friedman | | b
+3 | Kim Il-sung is born | kim il sung; kim ilsung; north korea | Born on 15 April 1912, the day the Titanic sank. | b
+3 | Jackson Pollock is born | pollock; jackson pollock | | b
+3 | John Cage is born | john cage; cage; 4 33 | | b
+4 | Lady Bird Johnson is born | lady bird; lady bird johnson | | b
+4 | Perry Como is born | perry como; como | | b
+4 | Pat Nixon is born | pat nixon | | b
+4 | Ben Hogan is born | hogan; ben hogan | Hogan, Sam Snead and Byron Nelson, the three best golfers of their era, were all born in 1912. | b
+4 | Sam Snead is born | snead | | b
+4 | Byron Nelson is born | byron nelson | | b
+4 | Raoul Wallenberg is born | wallenberg | | b
+4 | Chuck Jones is born | chuck jones | Creator of Wile E. Coyote and the Road Runner. | b
+4 | Studs Terkel is born | terkel | | b
+4 | Erich Honecker is born | honecker | | b
+4 | Nancy Wake is born | nancy wake | | b
+4 | Sonja Henie is born | henie; sonja henie | | b
+4 | Barbara Tuchman is born | tuchman | | b
+4 | Michelangelo Antonioni is born | antonioni | | b
+4 | Lawrence Durrell is born | durrell | | b
+4 | MDMA is patented | mdma; ecstasy; molly; merck | Merck patented it in passing while chasing a drug to stop bleeding.
+4 | Stainless steel is patented | stainless; steel |
+3 | Casimir Funk coins the word "vitamine" | vitamin; funk; vitamine |
+4 | The Scoville scale is invented | scoville; pepper; chili|chilli; spicy; heat scale |
+4 | Wilfrid Voynich buys his mysterious manuscript | voynich; manuscript | Written in an unknown script that nobody has ever deciphered.
+3 | Universal Pictures is founded | universal; universal studio|picture; laemmle |
+4 | Paramount's forerunner is founded | paramount; famous player; zukor |
+3 | Tarzan first appears | tarzan; edgar rice burroughs; burroughs |
+4 | Fu Manchu first appears | fu manchu; sax rohmer |
+2 | The First Balkan War | balkan; balkan war; balkans |
+3 | Albania declares independence | albania |
+3 | The African National Congress is founded | anc; african national congress |
+4 | The Royal Flying Corps is formed | royal flying corps; rfc; raf |
+4 | The Lena massacre | lena; lena massacre; goldfield massacre |
+4 | Novarupta erupts, the century's biggest eruption | novarupta; katmai; volcano; erupt; alaska volcano; valley smoke |
+4 | Alaska becomes a US territory | alaska |
+4 | The Overseas Railroad reaches Key West | overseas railroad|railway; key west; florida key; flagler |
+4 | Bragg's law | bragg; crystallography |
+4 | W.C. Handy publishes "The Memphis Blues" | memphis blue; wc handy; handy; blue |
+4 | Mahler's Ninth Symphony premieres | mahler |
+4 | The Jungfrau Railway opens | jungfrau; jungfraujoch |
+4 | France makes Morocco a protectorate | morocco; treaty fes|fez |
+4 | US Marines land in Nicaragua | nicaragua |
+4 | The Italo-Turkish War ends | italo turkish; italy ottoman; libya; ouchy |
+4 | Airships drop bombs in war for the first time | airship; dirigible; aerial bomb|bombing |
+3 | Pravda is first published | pravda |
+4 | Lenin's Bolsheviks split off at the Prague Conference | bolshevik; lenin; prague conference |
+4 | The Imperator is launched | imperator |
+4 | Duchamp's Nude Descending a Staircase | duchamp; nude descending; staircase |
+4 | Schoenberg's Pierrot Lunaire | schoenberg|schonberg; pierrot |
+5 | Tokyo gives Washington its cherry trees | cherry; cherry blossom|tree; sakura; tidal basin | Tokyo's first gift of 2,000 trees, in 1910, arrived infested with insects and had to be burned. Instead of taking offence, Tokyo's mayor sent 3,020 healthy trees in 1912. First Lady Helen Taft planted the first one on 27 March.
+4 | The first neon sign | neon; neon sign; georges claude |
+4 | Cadillac introduces the electric self-starter | cadillac; electric starter|ignition; self starter | No more hand-cranking, and no more broken arms.
+4 | A typhoon kills 50,000 in China | typhoon |
+4 | The Regina Cyclone | regina; regina cyclone|tornado | Canada's deadliest tornado.
+4 | Santos FC is founded | santos | The club Pelé would make famous.
+x | 1914 | World War I began in 1914. | world war; ww1; great war; franz ferdinand
+x | 1915 | The Lusitania sank in 1915. | lusitania
+x | 1913 | The Rite of Spring premiered in 1913. | rite spring; stravinsky
+x | 1911 | The Mona Lisa was stolen in 1911. | mona lisa
+x | 1913 | Richard Nixon was born in 1913. | richard nixon; nixon
+x | 1908 | The Model T came out in 1908. | model t; ford model; henry ford
+x | 1917 | The Russian Revolution was in 1917. | russia revolution
+x | 1903 | The Wright brothers' first flight was in 1903. | wright first flight
+
+@ 1969 | Late 20th century | 3
+1 | Apollo 11 lands on the Moon | moon; moon land; apollo; apollo 11; armstrong; neil armstrong; aldrin; buzz aldrin; buzz; michael collins; eagle; small step; giant leap; man moon | "That's one small step for man, one giant leap for mankind."
+1 | The Vietnam War rages on | vietnam; vietnam war; vietnamization; troop withdrawal | 1969 brought Hamburger Hill, the first US troop withdrawals and the biggest protests yet.
+2 | Woodstock | woodstock; music festival; festival; hendrix; jimi hendrix; janis joplin | About 400,000 people turned up to a farm in Bethel, New York.
+2 | The Stonewall riots | stonewall; gay; stonewall inn; pride |
+2 | The Manson Family murders | manson; charles manson; sharon tate; tate; helter skelter; cielo |
+2 | Richard Nixon becomes President | nixon; richard nixon; nixon inaugurate|president|elect | Inaugurated on 20 January.
+2 | The Beatles' rooftop concert | beatles; rooftop; rooftop concert; beatles concert|rooftop|last | Their last public performance, on the roof of Apple Corps in London, until the police shut it down.
+2 | Abbey Road is released | abbey road; zebra crossing; crosswalk |
+3 | Chappaquiddick | chappaquiddick; ted kennedy; edward kennedy; kopechne; mary jo; kennedy crash|car|bridge|accident |
+3 | Concorde's first flight | concorde |
+3 | The Boeing 747's first flight | 747; boeing; jumbo jet; jumbo |
+3 | ARPANET sends the first message | arpanet; internet; first message; lo; ucla | The first message from UCLA to Stanford was meant to be "LOGIN". The system crashed after "LO".
+4 | Unix is created | unix; ken thompson; dennis ritchie |
+2 | Sesame Street premieres | sesame street; sesame; big bird; muppet; cookie monster; oscar grouch; bert ernie |
+3 | Monty Python's Flying Circus premieres | monty python; python; flying circus |
+3 | Scooby-Doo premieres | scooby; scooby doo; mystery machine |
+3 | The Brady Bunch premieres | brady bunch; brady |
+3 | Altamont | altamont; rolling stone concert|altamont; hells angel |
+5 | The Football War | football war; 100 hour war; honduras; el salvador; salvador honduras | El Salvador and Honduras fought a four-day war in July. Tensions over land and migration had been building for years, then riots broke out around their World Cup qualifiers. The deciding match was played less than three weeks before the invasion.
+3 | Gaddafi seizes power in Libya | gaddafi|qaddafi|kadafi|ghaddafi|qadhafi|gadhafi; libya; libya coup |
+3 | Golda Meir becomes Prime Minister of Israel | golda meir; golda; meir; israel prime minister |
+3 | Charles de Gaulle resigns | de gaulle; gaulle |
+4 | Yasser Arafat takes over the PLO | arafat; yasser arafat; plo |
+2 | Dwight D. Eisenhower dies | eisenhower; ike | | d
+3 | Judy Garland dies | judy garland; garland | | d
+3 | Jack Kerouac dies | kerouac | | d
+3 | Ho Chi Minh dies | ho chi minh; chi minh | | d
+3 | Brian Jones dies | brian jones | Founder of the Rolling Stones. | d
+4 | Rocky Marciano dies | marciano | | d
+4 | Boris Karloff dies | karloff | | d
+4 | Ludwig Mies van der Rohe dies | mies; van der rohe; rohe | | d
+4 | Walter Gropius dies | gropius; bauhaus | | d
+4 | Theodor Adorno dies | adorno | | d
+4 | Sonja Henie dies | henie; sonja henie | | d
+4 | Joseph P. Kennedy Sr. dies | joseph kennedy; joe kennedy | | d
+3 | Fred Hampton is killed | fred hampton; hampton; black panther | | d
+4 | Levi Eshkol dies | eshkol | | d
+4 | Coleman Hawkins dies | coleman hawkins | | d
+4 | Tom Mboya is assassinated | mboya | | d
+3 | The My Lai massacre is revealed | my lai; mylai; calley; seymour hersh; hersh | Seymour Hersh broke the story in November.
+3 | The first Vietnam draft lottery | draft; draft lottery; lottery | The first since World War II. Birthdays were drawn from a glass jar on live TV.
+3 | The Vietnam Moratorium protests | moratorium; vietnam protest|march; protest; antiwar; anti war; peace march | The largest protest in US history at the time.
+3 | The Battle of Hamburger Hill | hamburger hill |
+4 | Nixon's "Silent Majority" speech | silent majority |
+3 | The Miracle Mets win the World Series | mets; miracle mets; world series; new york mets |
+3 | Joe Namath's Super Bowl III guarantee | namath; joe namath; super bowl; jets super bowl |
+3 | Pelé scores his 1,000th goal | pele; 1000 goal; goal |
+3 | Led Zeppelin releases its first album | led zeppelin; zeppelin |
+3 | David Bowie releases "Space Oddity" | bowie; space oddity; major tom; david bowie | Rushed out to coincide with the Moon landing.
+3 | The Who release Tommy | tommy; rock opera; pinball wizard |
+3 | John & Yoko's Bed-In for Peace | bed in; bedin; john yoko; lennon yoko; yoko; give peace chance; lennon marry|wedding; john lennon |
+3 | The Cuyahoga River catches fire | cuyahoga; river fire; cleveland | The river had burned before, but this time it helped lead to the EPA and the Clean Water Act.
+3 | The Santa Barbara oil spill | santa barbara; oil spill; oil | It helped inspire the first Earth Day.
+3 | The Zodiac Killer's letters | zodiac; zodiac killer; zodiac cipher |
+3 | Midnight Cowboy is released | midnight cowboy |
+3 | Easy Rider is released | easy rider |
+3 | Butch Cassidy and the Sundance Kid | butch cassidy; sundance |
+3 | Vonnegut's Slaughterhouse-Five | slaughterhouse; vonnegut |
+3 | Mario Puzo's The Godfather | godfather; puzo |
+3 | Hurricane Camille | camille; hurricane |
+4 | Soviet and Chinese troops clash on the border | zhenbao|damansky; sino soviet; china soviet|russia; border clash |
+4 | Jan Palach sets himself on fire | palach; jan palach; self immolation; prague |
+4 | Wendy's is founded | wendy |
+4 | Gap is founded | gap |
+4 | The first ATM in the US | atm; cash machine |
+3 | Prince Charles is invested as Prince of Wales | investiture; prince charles; charles prince wales; prince wales; caernarfon |
+5 | Mister Rogers saves public TV | mister rogers; fred rogers; rogers; rogers senate|testimony; pbs funding; public television|broadcasting|tv | In May, Fred Rogers sat before a Senate subcommittee planning to halve public broadcasting's funding. In six quiet minutes he won over the gruff Senator John Pastore, who replied: "Looks like you just earned the 20 million dollars."
+5 | Buzz Aldrin takes communion on the Moon | communion; aldrin communion; moon communion; bread wine; eucharist | Before stepping outside, Aldrin quietly took communion from a kit his church had given him. NASA kept it off the air because it was already being sued over the Apollo 8 crew reading from Genesis.
+4 | The Moon Museum smuggled onto Apollo 12 | moon museum; warhol; art moon; moon art | A tiny ceramic wafer with drawings by six artists, including Andy Warhol, was reportedly slipped onto the lunar lander by an engineer. If the story's true, it's still up there.
+3 | Apollo 12 lands on the Moon | apollo 12; pete conrad; conrad; lightning; moon 2 | Struck by lightning twice during launch. "Try SCE to AUX" saved the mission.
+4 | Apollo 10's dress rehearsal | apollo 10; snoopy; charlie brown |
+4 | Apollo 9 tests the lunar module | apollo 9; spider; gumdrop |
+4 | "Paul is dead" | paul die; mccartney die | A rumour said McCartney had died in 1966 and been replaced by a lookalike. Fans hunted for clues on the Abbey Road cover.
+4 | Paul McCartney marries Linda Eastman | mccartney; linda mccartney; linda eastman; mccartney marry |
+4 | Thor Heyerdahl's Ra expedition | heyerdahl; ra; papyrus boat |
+4 | Robin Knox-Johnston sails solo, non-stop around the world | knox johnston; solo sail|circumnavigation|voyage; golden globe race; round world |
+4 | Donald Crowhurst vanishes after faking his voyage | crowhurst | His boat was found drifting. His logbooks showed he had been faking his position for months.
+4 | Elvis begins his Las Vegas residency | elvis; presley; vegas; las vegas |
+4 | Johnny Cash At San Quentin | johnny cash; san quentin |
+4 | Bob Dylan headlines the Isle of Wight Festival | isle wight; dylan; bob dylan |
+3 | The Troubles: British troops sent to Northern Ireland | northern ireland; troubles; bogside; operation banner; belfast; derry |
+4 | A human egg is fertilised in vitro for the first time | ivf; vitro; test tube |
+4 | The first artificial heart is implanted | artificial heart; cooley; denton cooley |
+4 | The Murchison meteorite falls | murchison; meteorite |
+3 | The Chicago Seven trial begins | chicago 7; chicago 8; chicago trial; bobby seale |
+4 | The first Nobel Prize in Economics | nobel economics |
+4 | Jim Morrison is arrested in Miami | jim morrison; morrison; doors |
+4 | The Open University is founded | open university |
+4 | The Harrier jump jet enters service | harrier |
+4 | The Biafran war | biafra; nigeria |
+3 | Jennifer Aniston is born | aniston; jennifer aniston | | b
+3 | Jennifer Lopez is born | jennifer lopez; lopez; jlo; j lo | | b
+3 | Jay-Z is born | jay z; jayz; shawn carter | | b
+3 | Gwen Stefani is born | stefani; gwen stefani | | b
+3 | Matthew Perry is born | matthew perry; perry; chandler | | b
+3 | Michael Schumacher is born | schumacher | | b
+3 | Dave Grohl is born | grohl; dave grohl | | b
+3 | Jack Black is born | jack black | | b
+3 | Mariah Carey is born | mariah; mariah carey; carey | | b
+3 | Cate Blanchett is born | blanchett; cate blanchett | | b
+3 | Renée Zellweger is born | zellweger | | b
+3 | Matthew McConaughey is born | mcconaughey | | b
+3 | Sean "Diddy" Combs is born | diddy; puff daddy; sean combs; combs | | b
+3 | Paul Rudd is born | paul rudd; rudd | | b
+4 | Catherine Zeta-Jones is born | zeta jones; catherine zeta | | b
+4 | Steffi Graf is born | steffi graf; graf | | b
+4 | Edward Norton is born | edward norton; norton | | b
+4 | Javier Bardem is born | bardem | | b
+4 | Brett Favre is born | favre; brett favre | | b
+4 | Ken Griffey Jr. is born | griffey | | b
+4 | Jason Bateman is born | bateman; jason bateman | | b
+4 | Gerard Butler is born | gerard butler; butler | | b
+4 | Shane Warne is born | warne; shane warne | | b
+4 | Marilyn Manson is born | marilyn manson | | b
+4 | Ice Cube is born | ice cube | | b
+4 | Peter Dinklage is born | dinklage | | b
+4 | Christian Slater is born | christian slater; slater | | b
+x | 1963 | JFK was assassinated in 1963. | jfk; kennedy assassinate; john kennedy; president kennedy
+x | 1968 | Martin Luther King Jr. was killed in 1968. | martin luther king; mlk; luther king
+x | 1968 | Robert Kennedy was killed in 1968. | rfk; robert kennedy; bobby kennedy
+x | 1970 | The Kent State shootings were in 1970. | kent state
+x | 1970 | The Beatles broke up in 1970. | beatles break|broke|split|breakup|disband
+x | 1972 | Watergate began in 1972. | watergate
+x | 1970 | Jimi Hendrix died in 1970. | hendrix die
+x | 1970 | Janis Joplin died in 1970. | joplin die
+x | 1967 | The Summer of Love was 1967. | summer love
+x | 1968 | Apollo 8 orbited the Moon in 1968. | apollo 8
+x | 1971 | The first email was sent in 1971. | email; e mail
+x | 1970 | Apollo 13 was in 1970. | apollo 13
+x | 1968 | The Tet Offensive was in 1968. | tet
+x | 1957 | Sputnik launched in 1957. | sputnik
+x | 1961 | Yuri Gagarin flew in 1961. | gagarin; first man space
+x | 1970 | The first Earth Day was in 1970. | earth day
