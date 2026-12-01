@@ -16,7 +16,7 @@ A daily history game. Seven digs, each a year (Years mode) or a whole decade (De
 ## Where the answers come from
 
 1. **Hand-rated** (`data/years.txt`, `data/decades.txt`): the well-known answers with their accepted phrasings, every Enchanted Sword and its story, and common wrong-year answers ("The Mayflower sailed in 1620").
-2. **Wikipedia**: every event, birth and death on the Wikipedia page for each year involved (`research/raw/`). Anything not already hand-rated becomes an answer. Its tier comes from the size of its Wikipedia article: long, heavily edited articles are the famous topics, so they score lower. Tiny articles (under 2.5 KB) are left out.
+2. **Wikipedia**: every event, birth and death on the Wikipedia page for each year involved (`research/raw/`). Anything not already hand-rated becomes an answer. Its tier comes from how many language editions of Wikipedia cover it (via Wikidata): something covered in 200 languages is common knowledge, something covered in 3 is a deep cut. Events are only rated by an article about the event itself; lines that just mention a famous person or topic are left out. In Decades mode, births and deaths come from the hand-rated list only (rating the ~20,000 on Wikipedia is opt-in with `--decade-people`, and slow).
 
 ## Files
 
@@ -24,5 +24,5 @@ A daily history game. Seven digs, each a year (Years mode) or a whole decade (De
 - `engine.js`: answer cleanup, typo correction and lookup
 - `world.js`: the background panorama
 - `data-years.js`, `data-decades.js`: generated answer files
-- `tools/build_data.py`: rebuilds the answer files (`--offline` skips the network)
+- `tools/build_data.py`: rebuilds the answer files (`--offline` uses only cached ratings)
 - `tools/import_raw.py`: stores downloaded Wikipedia pages in `research/raw/`

@@ -132,6 +132,10 @@ def parse_year(year):
         text = re.sub(r"^(?:\d+\s*[–-]\s*|\([^)]*\)\s*[;,–-]?\s*)+", "", clean(body))
         if len(text) < 12:
             continue
+        # "Cold War: Korean Air Lines Flight 007 is shot down" -> the subject is after the label.
+        m = re.match(r"^(.{0,80}?):\s", body)
+        if m and "[[" in m.group(1) and len(links(body[m.end():])) > 0:
+            body = body[m.end():]
         cands = []
         for i, (title, _) in enumerate(links(body)):
             nt = name_tokens(title)
@@ -140,11 +144,11 @@ def parse_year(year):
             if len(nt) == 1 and (len(nt[0]) < 6 or title.lower() in COMMON):
                 continue
             score = (3 if set(toks(title)) & EVENT_WORDS else 0) + (1 if len(nt) >= 2 else 0) - i * 0.1
-            cands.append((score, title))
+            cands.append((score, title, i))
         if not cands:
             continue
         cands.sort(key=lambda c: -c[0])
-        events.append({"text": text, "title": cands[0][1]})
+        events.append({"text": text, "title": cands[0][1], "pos": cands[0][2]})
     for kind, lines in (("b", sec["births"]), ("d", sec["deaths"])):
         for line in lines:
             raw = line.lstrip("*").strip()
@@ -271,6 +275,8 @@ def build(mode, refresh):
                 eventish = bool(set(toks(e["title"])) & EVENT_WORDS)
                 if not eventish and v >= 40:
                     continue
+                if v >= 40 and e["pos"] > 0:
+                    continue  # a famous event mentioned in passing, not what the line is about
                 tier = tier_for(v, "event") if eventish else (3 if v >= 15 else 4)
                 seen.add(key)
                 pats = [key]
