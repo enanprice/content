@@ -1,104 +1,103 @@
-/* Unearthed background: a left-to-right panorama from the ancient world to the modern city. */
+/* Unearthed background: the museum's great hall, one gallery per century, 1600s to today, left to right. */
 (function () {
 "use strict";
 const $ = id => document.getElementById(id);
+
 function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
-function svgWrap(body) { return `<svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">${body}</svg>`; }
-function hills(color, base, amp, seed, step) {
-  const r = rng(seed); let d = `M0 600 L0 ${base}`;
-  for (let x = 0; x <= 1200; x += step) d += ` Q${x + step / 2} ${base - amp * (0.4 + r())} ${x + step} ${base - amp * 0.2 * r()}`;
-  return `<path d="${d} L1200 600Z" fill="${color}"/>`;
+const svg = body => `<svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+
+// Shared furniture: lamps, picture frames, plinths, cases, ropes, the gallery sign.
+const lamp = x => `<rect x="${x - 1}" y="0" width="2" height="60" fill="#1b1410"/><path d="M${x - 26} 78 L${x - 14} 58 L${x + 14} 58 L${x + 26} 78Z" fill="#2a211a"/>` +
+  `<path d="M${x - 24} 78 L${x - 120} 600 L${x + 120} 600 L${x + 24} 78Z" fill="#fff6d8" opacity=".07"/>`;
+function frame(x, y, w, h, inner) {
+  return `<rect x="${x - 10}" y="${y - 10}" width="${w + 20}" height="${h + 20}" fill="#b8892c"/><rect x="${x - 5}" y="${y - 5}" width="${w + 10}" height="${h + 10}" fill="#e0b84f"/>` +
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#2b2420"/>` + inner + `<rect x="${x + w / 2 - 22}" y="${y + h + 16}" width="44" height="10" fill="#e8dcc0"/>`;
 }
-function palm(x, h, c) {
-  return `<g fill="${c}"><path d="M${x} 600 Q${x + 14} ${600 - h / 2} ${x + 6} ${600 - h} l8 0 Q${x + 24} ${600 - h / 2} ${x + 10} 600Z"/>` +
-    [-60, -25, 15, 50].map(a => `<ellipse cx="${x + 10}" cy="${600 - h}" rx="44" ry="10" transform="rotate(${a} ${x + 10} ${600 - h}) translate(30 0)"/>`).join("") + `</g>`;
+// A painted face, simple enough to read at a glance from across the hall.
+function portrait(x, y, w, h, c) {
+  const cx = x + w / 2;
+  return frame(x, y, w, h, `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c.bg}"/>` +
+    `<ellipse cx="${cx}" cy="${y + h * .95}" rx="${w * .42}" ry="${h * .3}" fill="${c.coat}"/>` +
+    `<ellipse cx="${cx}" cy="${y + h * .42}" rx="${w * .2}" ry="${h * .19}" fill="${c.skin}"/>` +
+    (c.hair ? `<path d="M${cx - w * .24} ${y + h * .42} Q${cx} ${y + h * .05} ${cx + w * .24} ${y + h * .42} L${cx + w * .27} ${y + h * .62} L${cx + w * .2} ${y + h * .4} Q${cx} ${y + h * .22} ${cx - w * .2} ${y + h * .4} L${cx - w * .27} ${y + h * .62}Z" fill="${c.hair}"/>` : "") +
+    (c.collar ? `<ellipse cx="${cx}" cy="${y + h * .66}" rx="${w * .2}" ry="${h * .06}" fill="${c.collar}"/>` : ""));
 }
-function eraAncient() {
-  let s = `<circle cx="880" cy="330" r="120" fill="#ffe2a6" opacity=".55"/><circle cx="880" cy="330" r="80" fill="#fff1c9" opacity=".9"/>`;
-  s += hills("#eab074", 520, 60, 3, 300) + hills("#dfa060", 560, 40, 8, 240);
-  s += `<polygon points="200,600 400,330 600,600" fill="#d38b4c"/><polygon points="400,330 600,600 400,600" fill="#b46f37"/>`;
-  s += `<polygon points="560,600 690,420 820,600" fill="#cd8545"/><polygon points="690,420 820,600 690,600" fill="#ad6833"/>`;
-  s += `<polygon points="90,600 160,505 230,600" fill="#c98243"/>`;
-  s += `<g fill="#9a5a2f"><rect x="905" y="400" width="26" height="200"/><polygon points="905,400 918,370 931,400"/></g>`;
-  s += `<g fill="#c99566"><rect x="990" y="560" width="200" height="12"/><rect x="980" y="572" width="220" height="12"/><rect x="996" y="470" width="188" height="14"/><polygon points="990,470 1090,428 1190,470"/>` +
-    [1004, 1040, 1076, 1112, 1148].map(x => `<rect x="${x}" y="484" width="18" height="76"/>`).join("") + `</g>`;
-  s += palm(30, 150, "#6b5a2a") + palm(1140, 120, "#6b5a2a");
+function landscape(x, y, w, h, sky, land, extra) {
+  return frame(x, y, w, h, `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${sky}"/><path d="M${x} ${y + h * .65} Q${x + w * .3} ${y + h * .45} ${x + w * .55} ${y + h * .62} T${x + w} ${y + h * .58} L${x + w} ${y + h} L${x} ${y + h}Z" fill="${land}"/>` + (extra || ""));
+}
+const plinth = (x, w, h, top) => `<rect x="${x}" y="${600 - h}" width="${w}" height="${h}" fill="#ece6d8"/><rect x="${x - 6}" y="${600 - h - 8}" width="${w + 12}" height="10" fill="#f6f2e8"/><rect x="${x}" y="${600 - h + 10}" width="${w}" height="4" fill="#d6cfbf"/>` + (top || "");
+function caseBox(x, w, h, inner) {
+  const top = 600 - 120 - h;
+  return `<rect x="${x}" y="${600 - 120}" width="${w}" height="120" fill="#3b2b20"/><rect x="${x}" y="${top}" width="${w}" height="${h}" fill="#bfe3ee" opacity=".25"/>` +
+    `<rect x="${x}" y="${top}" width="${w}" height="${h}" fill="none" stroke="#d9e8ee" stroke-width="3" opacity=".7"/>` + inner + `<path d="M${x + 10} ${top + 10} L${x + 30} ${top + 10} L${x + 10} ${top + 40}Z" fill="#fff" opacity=".35"/>`;
+}
+const rope = (x1, x2) => `<rect x="${x1}" y="540" width="6" height="60" fill="#c9a23a"/><rect x="${x2}" y="540" width="6" height="60" fill="#c9a23a"/><circle cx="${x1 + 3}" cy="538" r="6" fill="#e0b84f"/><circle cx="${x2 + 3}" cy="538" r="6" fill="#e0b84f"/>` +
+  `<path d="M${x1 + 3} 546 Q${(x1 + x2) / 2 + 3} 580 ${x2 + 3} 546" stroke="#8e1f2a" stroke-width="7" fill="none"/>`;
+function sign(text, sub) {
+  return `<rect x="430" y="96" width="340" height="86" rx="6" fill="#1d1712"/><rect x="438" y="104" width="324" height="70" rx="4" fill="none" stroke="#c9a23a" stroke-width="2"/>` +
+    `<text x="600" y="146" text-anchor="middle" font-family="Alfa Slab One, Georgia, serif" font-size="34" fill="#e8cf86" letter-spacing="2">${text}</text>` +
+    `<text x="600" y="166" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="13" fill="#bfae86" letter-spacing="3">${sub}</text>`;
+}
+function wall(color, dark) {
+  return `<rect x="0" y="0" width="1200" height="600" fill="${color}"/><rect x="0" y="470" width="1200" height="130" fill="${dark}"/><rect x="0" y="466" width="1200" height="8" fill="#c9a23a" opacity=".7"/>` +
+    `<rect x="0" y="20" width="1200" height="10" fill="${dark}"/>`;
+}
+
+function g1600() {
+  let s = wall("#6e2b2b", "#4c1d1d") + lamp(220) + lamp(980) + sign("THE 1600s", "GALLERY OF THE GOLDEN AGE");
+  s += portrait(140, 230, 150, 190, { bg: "#2c2420", coat: "#1a1512", skin: "#e0b48c", hair: "#5a3a22", collar: "#f3efe6" });
+  s += landscape(850, 250, 230, 150, "#c9b98a", "#55603a", `<path d="M950 340 l12 -40 l12 40z" fill="#6b4a2a"/>`);
+  // a suit of armour
+  s += `<g transform="translate(560 380)"><rect x="-22" y="0" width="44" height="70" fill="#9aa3ad"/><rect x="-14" y="-40" width="28" height="36" rx="10" fill="#b8c0c8"/><rect x="-10" y="-26" width="20" height="4" fill="#3a3f45"/>` +
+    `<rect x="-34" y="4" width="12" height="58" fill="#8c949e"/><rect x="22" y="4" width="12" height="58" fill="#8c949e"/><rect x="-18" y="70" width="14" height="80" fill="#8c949e"/><rect x="4" y="70" width="14" height="80" fill="#8c949e"/><rect x="40" y="-60" width="4" height="210" fill="#5a4030"/><path d="M36 -60 l6 -26 l6 26z" fill="#b8c0c8"/></g>`;
+  s += plinth(360, 80, 110, `<circle cx="400" cy="440" r="34" fill="#c9b07a"/><path d="M370 440 Q400 410 430 440 Q400 470 370 440" fill="none" stroke="#7a5a2a" stroke-width="3"/><rect x="396" y="472" width="8" height="14" fill="#7a5a2a"/>`);
+  s += rope(700, 820);
   return s;
 }
-function eraMedieval() {
-  let s = `<g class="w-drift"><ellipse cx="200" cy="120" rx="70" ry="18" fill="#fff" opacity=".8"/><ellipse cx="880" cy="90" rx="90" ry="20" fill="#fff" opacity=".7"/></g>`;
-  s += hills("#9ccc87", 470, 90, 11, 260) + hills("#7fb46a", 530, 60, 14, 200);
-  const st = "#a39a90", sh = "#857d74", roof = "#8c3b3b";
-  let cren = ""; for (let x = 420; x < 800; x += 24) cren += `<rect x="${x}" y="418" width="14" height="14" fill="${st}"/>`;
-  s += `<rect x="420" y="430" width="380" height="170" fill="${st}"/>${cren}`;
-  s += `<rect x="560" y="360" width="100" height="240" fill="${sh}"/><polygon points="550,360 610,290 670,360" fill="${roof}"/>`;
-  [[380, 380], [790, 380]].forEach(([x, y]) => { s += `<rect x="${x}" y="${y}" width="70" height="${600 - y}" fill="${sh}"/><polygon points="${x - 8},${y} ${x + 35},${y - 70} ${x + 78},${y}" fill="${roof}"/>`; });
-  s += `<path d="M585 600 L585 545 Q610 515 635 545 L635 600Z" fill="#3a2c22"/>`;
-  [[610, 290], [415, 310], [825, 310]].forEach(([x, y]) => { s += `<rect x="${x - 1}" y="${y - 40}" width="3" height="40" fill="#3a2c22"/><polygon class="w-wave" points="${x + 2},${y - 40} ${x + 34},${y - 32} ${x + 2},${y - 24}" fill="#e6b43c"/>`; });
-  [[120, 520], [200, 540], [980, 515], [1080, 535], [1150, 525]].forEach(([x, y]) => { s += `<rect x="${x - 4}" y="${y}" width="8" height="${600 - y}" fill="#5a3d26"/><circle cx="${x}" cy="${y - 10}" r="30" fill="#4f8a3c"/>`; });
+function g1700() {
+  let s = wall("#2f5a52", "#1f3f39") + lamp(260) + lamp(940) + sign("THE 1700s", "GALLERY OF ENLIGHTENMENT");
+  s += portrait(110, 230, 140, 180, { bg: "#3a3a2e", coat: "#2a3a6a", skin: "#ecc29e", hair: "#efeae0", collar: "#f6f2ea" });
+  s += portrait(300, 260, 110, 140, { bg: "#4a3428", coat: "#7a2a2a", skin: "#e8bc96", hair: "#d9d4c8" });
+  s += caseBox(800, 220, 150, `<path d="M830 440 L990 440 L970 470 L850 470Z" fill="#6b4226"/><rect x="905" y="360" width="5" height="80" fill="#4a2d18"/><path d="M870 380 Q908 400 946 380 L944 430 Q908 444 872 430Z" fill="#f4ead2"/>`);
+  s += plinth(560, 80, 120, `<path d="M570 470 L600 420 L630 470Z" fill="#2a2420"/><ellipse cx="600" cy="420" rx="34" ry="10" fill="#2a2420"/><rect x="590" y="396" width="20" height="24" fill="#ecc29e"/>`);
+  s += rope(640, 760);
   return s;
 }
-function eraSail() {
-  let s = `<g class="w-drift"><ellipse cx="300" cy="140" rx="80" ry="18" fill="#fff" opacity=".75"/></g>`;
-  s += `<rect x="0" y="500" width="720" height="100" fill="#3f7ea6"/>`;
-  for (let i = 0; i < 9; i++) s += `<rect x="${30 + i * 80}" y="${520 + (i % 3) * 22}" width="34" height="3" fill="#9fd3ee" opacity=".7"/>`;
-  s += `<g class="w-bob"><path d="M150 500 L470 500 L440 548 L190 548Z" fill="#6b3f22"/><rect x="150" y="492" width="320" height="10" fill="#8a5730"/>` +
-    `<rect x="230" y="330" width="7" height="170" fill="#4a2d18"/><rect x="320" y="300" width="8" height="200" fill="#4a2d18"/><rect x="400" y="350" width="6" height="150" fill="#4a2d18"/>` +
-    `<path d="M196 350 Q236 380 276 350 L272 420 Q236 440 200 420Z" fill="#f4ead2"/><path d="M276 318 Q324 352 372 318 L368 404 Q324 428 280 404Z" fill="#fbf3df"/><path d="M370 370 Q404 395 438 370 L434 440 Q404 456 374 440Z" fill="#f4ead2"/>` +
-    `<polygon class="w-wave" points="328,300 360,308 328,316" fill="#c8402f"/></g>`;
-  const hs = [["#c06a4a", 740, 430, 60], ["#d79d5c", 805, 400, 54], ["#9c5b3c", 864, 440, 58], ["#c9844e", 926, 415, 52]];
-  hs.forEach(([c, x, y, w]) => { s += `<rect x="${x}" y="${y}" width="${w}" height="${600 - y}" fill="${c}"/><polygon points="${x},${y} ${x + w / 2},${y - 40} ${x + w},${y}" fill="#5b3a2a"/><rect x="${x + w / 2 - 8}" y="${y + 20}" width="16" height="20" fill="#f6dc8a"/>`; });
-  s += `<rect x="990" y="420" width="90" height="180" fill="#b9a68f"/><ellipse cx="1035" cy="420" rx="46" ry="46" fill="#8aa59a"/><rect x="1031" y="350" width="8" height="30" fill="#5b4a3a"/>`;
-  s += `<polygon points="1112,600 1128,440 1160,440 1176,600" fill="#e2d3b8"/><g transform="translate(1144 440)"><g class="w-spin">` +
-    [0, 90, 180, 270].map(a => `<rect x="-4" y="-80" width="8" height="80" fill="#6b4a2b" transform="rotate(${a})"/><rect x="2" y="-76" width="18" height="60" fill="#f4ead2" transform="rotate(${a})"/>`).join("") + `</g></g>`;
+function g1800() {
+  let s = wall("#2b3a5a", "#1b2640") + lamp(240) + lamp(960) + sign("THE 1800s", "GALLERY OF INDUSTRY");
+  s += landscape(110, 230, 240, 160, "#d6c19a", "#5d6b4a", `<rect x="200" y="320" width="12" height="40" fill="#4a3a30"/><circle cx="206" cy="306" r="14" fill="#9a9a9a" opacity=".6"/>`);
+  s += portrait(860, 220, 140, 180, { bg: "#2a2622", coat: "#1c1c22", skin: "#e2b894", hair: "#3a2a22", collar: "#f3efe6" });
+  // a model steam locomotive on a long plinth
+  s += plinth(420, 300, 90, `<g transform="translate(440 455)"><rect x="0" y="-10" width="150" height="40" fill="#2a2a30"/><rect x="110" y="-44" width="44" height="74" fill="#2a2a30"/><rect x="20" y="-36" width="18" height="26" fill="#2a2a30"/><rect x="-6" y="24" width="170" height="6" fill="#8e1f2a"/>` +
+    `<circle cx="30" cy="38" r="12" fill="#151518"/><circle cx="70" cy="38" r="12" fill="#151518"/><circle cx="130" cy="38" r="16" fill="#151518"/><circle cx="196" cy="34" r="10" fill="#151518"/><rect x="160" y="0" width="70" height="30" fill="#7b2e2e"/></g>`);
+  s += plinth(1060, 70, 100, `<rect x="1072" y="446" width="46" height="40" fill="#151515"/><rect x="1064" y="482" width="62" height="8" fill="#151515"/>`);
   return s;
 }
-function eraIndustry() {
-  let s = hills("#8f8378", 500, 30, 21, 150);
-  const r = rng(5);
-  for (let x = 20; x < 1200; x += 90) { const h = 60 + r() * 80; s += `<rect x="${x}" y="${520 - h}" width="70" height="${h + 80}" fill="#7d7068"/>`; }
-  const fac = (x, w, h) => {
-    let t = `<rect x="${x}" y="${600 - h}" width="${w}" height="${h}" fill="#6b4434"/>`;
-    for (let i = 0; i < w; i += 40) t += `<polygon points="${x + i},${600 - h} ${x + i + 40},${600 - h - 26} ${x + i + 40},${600 - h}" fill="#55362a"/>`;
-    for (let i = 14; i < w - 14; i += 34) t += `<rect x="${x + i}" y="${600 - h + 26}" width="16" height="22" fill="#f4c96a" opacity=".85"/>`;
-    return t;
-  };
-  s += fac(60, 240, 120) + fac(520, 200, 100);
-  [[110, 300], [250, 270], [580, 320], [680, 290]].forEach(([x, y], i) => {
-    s += `<rect x="${x}" y="${y}" width="22" height="${600 - y}" fill="#4f3329"/><rect x="${x - 3}" y="${y}" width="28" height="8" fill="#3b261e"/>`;
-    for (let k = 0; k < 3; k++) s += `<circle class="w-puff" style="animation-delay:${-(k * 1.5 + i * .7)}s" cx="${x + 11}" cy="${y - 10}" r="16" fill="#d8d0c8" opacity=".7"/>`;
-  });
-  s += `<g fill="none" stroke="#3f3f48" stroke-width="7"><path d="M940 600 L1000 330 L1040 330 L1100 600"/><path d="M960 520 L1080 520 M975 440 L1065 440 M988 380 L1052 380"/><path d="M952 560 Q1020 470 1088 560"/></g><rect x="1012" y="250" width="16" height="80" fill="#3f3f48"/>`;
-  s += `<rect x="0" y="588" width="1200" height="4" fill="#2e2a28"/>`;
-  s += `<g class="w-train"><rect x="0" y="548" width="90" height="40" fill="#2f2f36"/><rect x="60" y="520" width="34" height="68" fill="#2f2f36"/><rect x="14" y="526" width="16" height="22" fill="#2f2f36"/><circle cx="22" cy="514" r="12" fill="#ddd" opacity=".7"/>` +
-    `<rect x="-130" y="552" width="120" height="34" fill="#7b2e2e"/><rect x="-260" y="552" width="120" height="34" fill="#7b2e2e"/>` +
-    [15, 45, 75, -115, -40, -245, -170].map(x => `<circle cx="${x}" cy="590" r="9" fill="#151518"/>`).join("") + `</g>`;
+function g1900() {
+  let s = wall("#5a5048", "#3c352f") + lamp(250) + lamp(950) + sign("THE 1900s", "GALLERY OF THE MODERN AGE");
+  s += frame(120, 230, 160, 200, `<rect x="120" y="230" width="160" height="200" fill="#e9e2cf"/><rect x="140" y="250" width="60" height="90" fill="#c83a2a"/><rect x="210" y="300" width="50" height="110" fill="#2a4fa0"/><rect x="140" y="360" width="60" height="50" fill="#e8c22a"/>`);
+  s += caseBox(380, 160, 130, `<rect x="410" y="400" width="100" height="70" rx="10" fill="#7a4a2a"/><circle cx="440" cy="432" r="16" fill="#3a2a20"/><rect x="465" y="415" width="34" height="6" fill="#d9c08a"/><rect x="465" y="430" width="34" height="6" fill="#d9c08a"/>`);
+  // a model rocket
+  s += plinth(800, 90, 80, `<path d="M845 300 Q870 340 868 420 L822 420 Q820 340 845 300Z" fill="#f2f2f2"/><rect x="822" y="380" width="46" height="10" fill="#c8402f"/><path d="M822 420 L804 470 L822 460Z" fill="#c8402f"/><path d="M868 420 L886 470 L868 460Z" fill="#c8402f"/><rect x="826" y="420" width="38" height="50" fill="#dcdcdc"/>`);
+  s += portrait(980, 230, 130, 170, { bg: "#d0c7b4", coat: "#2a2a2a", skin: "#e0b894", hair: "#1e1a18" });
+  s += rope(600, 720);
   return s;
 }
-function eraModern() {
-  const r = rng(42);
-  let s = "";
-  for (let i = 0; i < 70; i++) s += `<rect class="${i % 4 === 0 ? "w-twinkle" : ""}" style="animation-delay:${-r() * 3}s" x="${r() * 1200}" y="${r() * 330}" width="3" height="3" fill="#fff" opacity=".8"/>`;
-  s += `<circle cx="1040" cy="120" r="46" fill="#f3efd6"/><circle cx="1058" cy="108" r="46" fill="#232647" opacity=".25"/>`;
-  s += `<g class="w-plane"><rect x="0" y="180" width="46" height="6" fill="#9aa0c0"/><rect x="18" y="172" width="8" height="22" fill="#9aa0c0"/><circle class="w-blink" cx="2" cy="183" r="3" fill="#ff5a5a"/></g>`;
-  let x = 240;
-  while (x < 1200) {
-    const w = 50 + r() * 70, h = 160 + r() * 300, top = 600 - h, c = r() > .5 ? "#2b3058" : "#232848";
-    s += `<rect x="${x}" y="${top}" width="${w}" height="${h}" fill="${c}"/>`;
-    for (let wy = top + 12; wy < 590; wy += 18) for (let wx = x + 8; wx < x + w - 10; wx += 14) if (r() > .55) s += `<rect x="${wx}" y="${wy}" width="7" height="9" fill="#ffd97a" opacity="${.5 + r() * .5}"/>`;
-    if (r() > .6) s += `<rect x="${x + w / 2 - 2}" y="${top - 40}" width="4" height="40" fill="${c}"/><circle class="w-blink" style="animation-delay:${-r()}s" cx="${x + w / 2}" cy="${top - 42}" r="4" fill="#ff5a5a"/>`;
-    x += w + 6 + r() * 20;
-  }
-  s += `<g><rect x="60" y="360" width="16" height="240" fill="#55597a"/>` + [400, 450, 500, 550].map(y => `<rect x="60" y="${y}" width="70" height="5" fill="#55597a"/>`).join("") +
-    `<path d="M140 600 L140 380 Q155 330 170 380 L170 600Z" fill="#eef0f6"/><rect x="140" y="430" width="30" height="10" fill="#c8402f"/><polygon points="140,560 122,600 140,600" fill="#c8402f"/><polygon points="170,560 188,600 170,600" fill="#c8402f"/></g>`;
+function g2000() {
+  let s = wall("#d9d5cc", "#b7b1a4") + lamp(260) + lamp(940) + sign("THE 2000s", "GALLERY OF NOW");
+  s += frame(130, 240, 220, 150, `<rect x="130" y="240" width="220" height="150" fill="#f4f1ea"/><circle cx="200" cy="315" r="40" fill="#2a6fd6"/><rect x="250" y="270" width="70" height="90" fill="#f2c230"/><rect x="160" y="350" width="160" height="10" fill="#1e1e1e"/>`);
+  s += caseBox(440, 120, 120, `<rect x="482" y="390" width="36" height="66" rx="6" fill="#151515"/><rect x="486" y="396" width="28" height="52" rx="3" fill="#4fa6e8"/>`);
+  s += plinth(640, 110, 70, `<rect x="650" y="430" width="90" height="56" fill="#222"/><rect x="656" y="436" width="78" height="42" fill="#6fd0a0"/><rect x="684" y="486" width="22" height="10" fill="#222"/>`);
+  s += portrait(900, 230, 150, 190, { bg: "#ffcf4a", coat: "#1f1f1f", skin: "#c98f62", hair: "#1a1a1a" });
   return s;
 }
+
 function buildWorld() {
   const strip = $("strip");
-  [eraAncient, eraMedieval, eraSail, eraIndustry, eraModern].forEach(f => {
+  [g1600, g1700, g1800, g1900, g2000].forEach(f => {
     const d = document.createElement("div");
     d.className = "era";
-    d.innerHTML = svgWrap(f());
+    d.innerHTML = svg(f());
     strip.appendChild(d);
   });
 }
@@ -107,6 +106,7 @@ function panTo(p, instant) {
   if (instant) { strip.style.transition = "none"; requestAnimationFrame(() => { strip.style.transition = ""; }); }
   strip.style.transform = `translateX(${-p * 100}vw)`;
 }
-const yearPan = y => 2 + Math.max(0, Math.min(1, (y - 1600) / 370)) * 2;
+// Each century has its own gallery: the 1600s on the far left, the 2000s on the far right.
+const yearPan = y => Math.max(0, Math.min(4, Math.floor((y - 1600) / 100) + ((y % 100) / 100) * .2));
 window.UnearthedWorld = { build: buildWorld, panTo, yearPan, rng };
 })();

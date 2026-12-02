@@ -1,0 +1,215 @@
+# Unearthed: "Name someone born in the ___s"
+#
+# Everyone comes from Wikidata (tools/harvest_births.py). This file adds:
+#   @ DECADE                                  start of a decade
+#   5 | Name | year | phrasings | story      an Enchanted Sword: someone with a great story
+#   a | Wikipedia name | phrasings            nicknames for anyone, in any decade
+# Phrasings follow the usual rules: words separated by spaces, alternatives by ";".
+
+a | Martin Luther King Jr. | mlk; martin luther king; luther king
+a | John F. Kennedy | jfk; john kennedy; president kennedy
+a | Robert F. Kennedy | rfk; bobby kennedy; robert kennedy
+a | Franklin D. Roosevelt | fdr; franklin roosevelt
+a | Theodore Roosevelt | teddy roosevelt; theodore roosevelt
+a | Elizabeth II | queen elizabeth; elizabeth 2
+a | Diana, Princess of Wales | princess diana; lady di; diana spencer
+a | Charles III | prince charles; king charles
+a | Queen Victoria | victoria; queen victoria
+a | Sean Combs | diddy; puff daddy; p diddy
+a | Che Guevara | che
+a | Mahatma Gandhi | gandhi; mahatma
+a | Mother Teresa | mother teresa
+a | Napoleon | napoleon bonaparte; bonaparte
+a | Wolfgang Amadeus Mozart | mozart
+a | Ludwig van Beethoven | beethoven
+a | Johann Sebastian Bach | bach; js bach
+a | William Shakespeare | shakespeare
+a | Leonardo DiCaprio | leo dicaprio; dicaprio
+a | Dwayne Johnson | the rock
+a | Marilyn Monroe | marilyn
+a | Elvis Presley | elvis
+a | Michael Jackson | mj; michael jackson
+a | Lionel Messi | messi
+a | Cristiano Ronaldo | cr7; ronaldo
+a | LeBron James | lebron
+a | Abraham Lincoln | abe lincoln; lincoln
+a | George Washington | washington
+a | Adolf Hitler | hitler
+a | Joseph Stalin | stalin
+a | Winston Churchill | churchill
+a | Albert Einstein | einstein
+a | Charles Darwin | darwin
+a | Isaac Newton | newton
+a | Pablo Picasso | picasso
+a | Vincent van Gogh | van gogh
+a | Barack Obama | obama
+a | Donald Trump | trump
+a | Taylor Swift | taylor swift; taylor
+a | Beyoncé | beyonce
+a | Rihanna | rihanna
+a | Muhammad Ali | ali; cassius clay
+a | Bruce Lee | bruce lee
+
+@ 1600s
+5 | Pierre de Fermat | 1607 | fermat; pierre fermat | A lawyer who did maths for fun. He scribbled in a book's margin that he had a "truly marvellous proof" of a theorem that wouldn't fit. It took mathematicians 358 years to prove it.
+5 | Evangelista Torricelli | 1608 | torricelli | He made the first lasting vacuum with a tube of mercury, inventing the barometer, and wrote that "we live submerged at the bottom of an ocean of air".
+
+@ 1610s
+5 | Cyrano de Bergerac | 1619 | cyrano; bergerac | Long before the play about his nose, the real Cyrano was a duellist and writer who wrote a novel about travelling to the Moon, launched by firecrackers.
+5 | John Wilkins | 1614 | john wilkins; wilkins | A bishop and founder of the Royal Society who seriously planned a flying machine to reach the Moon and invented a universal language.
+
+@ 1620s
+5 | Molière | 1622 | moliere | France's greatest comic playwright collapsed on stage in 1673 while playing the title role in The Imaginary Invalid, and died hours later.
+5 | Blaise Pascal | 1623 | pascal; blaise pascal | At 19 he built one of the first mechanical calculators to help his father, a tax collector, add up columns of money.
+
+@ 1630s
+5 | Antonie van Leeuwenhoek | 1632 | leeuwenhoek | A Delft cloth merchant who ground his own lenses and became the first person to see bacteria. Vermeer was baptised in the same church in the same week.
+5 | Samuel Pepys | 1633 | pepys; samuel pepys | The great diarist. As the Great Fire of London closed in, he buried his wine and his Parmesan cheese in the garden to save them.
+
+@ 1640s
+5 | Matsuo Bashō | 1644 | basho; matsuo basho | Japan's most famous haiku poet, author of the one about the old pond and the frog, walked about 1,500 miles through northern Japan for his travel diary.
+5 | Antonio Stradivari | 1644 | stradivari; stradivarius | About 650 of his instruments survive. In 2011 one of his violins sold for nearly 16 million dollars to help Japan after the tsunami.
+
+@ 1650s
+5 | Edmond Halley | 1656 | halley; edmond halley | He paid out of his own pocket to publish Newton's Principia, and correctly predicted the comet that now bears his name would return after his death.
+5 | Henry Every | 1659 | henry every; henry avery; long ben | The "King of Pirates" captured a Mughal treasure ship in 1695 in one of the richest raids in history, then vanished. He was never caught.
+
+@ 1660s
+5 | Hans Sloane | 1660 | hans sloane; sloane | A doctor whose collection founded the British Museum. He's also credited with bringing chocolate mixed with milk back from Jamaica.
+5 | Daniel Defoe | 1660 | defoe; daniel defoe | Before writing Robinson Crusoe, he was put in the pillory for a satire. The crowd threw flowers instead of rotten food.
+
+@ 1670s
+5 | Antonio Vivaldi | 1678 | vivaldi | Known as "the Red Priest" for his hair, he wrote much of his music, including The Four Seasons, for an orchestra of girls at a Venice orphanage.
+5 | Abraham Darby I | 1678 | abraham darby; darby | He worked out how to smelt iron with coke instead of charcoal at Coalbrookdale, a quiet breakthrough that helped launch the Industrial Revolution.
+
+@ 1680s
+5 | Daniel Gabriel Fahrenheit | 1686 | fahrenheit | He invented the mercury thermometer and the scale named after him. Zero was the coldest temperature he could make with ice, water and salt.
+5 | Blackbeard | 1680 | blackbeard; edward teach | The most feared pirate of his age reportedly tucked lit fuses under his hat so smoke curled around his face in battle.
+
+@ 1690s
+5 | John Harrison | 1693 | john harrison; harrison | A self-taught carpenter who built the first clocks accurate enough to find longitude at sea, then spent decades fighting to be paid the prize.
+5 | Anne Bonny | 1697 | anne bonny; bonny | An Irish-born pirate who sailed with Calico Jack. Sentenced to hang in 1720, she announced she was pregnant, and then disappears from history.
+
+@ 1700s
+5 | Carl Linnaeus | 1707 | linnaeus | He gave every living thing a two-part Latin name. He reportedly named an unpleasant little weed after a botanist who had criticised him.
+5 | Émilie du Châtelet | 1706 | du chatelet; emilie chatelet; emilie du chatelet | She translated Newton's Principia into French with her own commentary. Her version is still the standard French translation.
+
+@ 1710s
+5 | Capability Brown | 1716 | capability brown; lancelot brown | England's great landscape gardener got his nickname by telling clients their land had "capability".
+5 | Denis Diderot | 1713 | diderot | Broke, he sold his library to Catherine the Great. She let him keep it and paid him a salary to look after it.
+
+@ 1720s
+5 | Giacomo Casanova | 1725 | casanova | Better known for his love life, he also pulled off a famous escape from the prison in the roof of the Doge's Palace in Venice.
+5 | James Hutton | 1726 | james hutton; hutton | The father of geology looked at layers of rock and concluded the Earth was unimaginably old: "no vestige of a beginning, no prospect of an end".
+
+@ 1730s
+5 | Thomas Paine | 1737 | thomas paine; paine | The author of Common Sense died poor. A former critic dug up his bones to give him a grand memorial in England, and the bones were lost.
+5 | John Hancock | 1737 | john hancock; hancock | His huge signature on the Declaration of Independence made "John Hancock" slang for a signature.
+
+@ 1740s
+5 | Edward Jenner | 1749 | jenner; edward jenner | He tested the first vaccine with cowpox from a milkmaid's hand. The cow it came from, Blossom, has her hide hanging in a London medical school.
+5 | Antoine Lavoisier | 1743 | lavoisier | The father of modern chemistry named oxygen and hydrogen, then was guillotined in the Revolution for his job as a tax collector.
+
+@ 1750s
+5 | Mary Wollstonecraft | 1759 | wollstonecraft | She wrote one of the first great feminist books, A Vindication of the Rights of Woman, and was the mother of Mary Shelley.
+5 | Robert Burns | 1759 | robert burns; burns | Scotland's national poet wrote down Auld Lang Syne, now sung at midnight on New Year's Eve around the world.
+
+@ 1760s
+5 | Deborah Sampson | 1760 | deborah sampson; sampson | She disguised herself as a man to fight in the American Revolution, and reportedly dug a musket ball out of her own thigh so a doctor wouldn't find her out.
+5 | Marie Tussaud | 1761 | tussaud; madame tussaud | Before her waxworks museum, she was made to model death masks from heads freshly cut off by the guillotine.
+
+@ 1770s
+5 | Joseph Grimaldi | 1778 | grimaldi | The original modern clown. Clowns are still called "Joeys" after him.
+5 | Humphry Davy | 1778 | humphry davy; davy | Before inventing the miners' safety lamp, he hosted laughing-gas parties for his poet friends.
+
+@ 1780s
+5 | Sacagawea | 1788 | sacagawea | A Shoshone teenager who guided and translated for Lewis and Clark while carrying her newborn son across the continent.
+5 | John James Audubon | 1785 | audubon | He painted every bird in America life-size, and was one of the first people to tie threads to birds' legs to track their migration.
+
+@ 1790s
+5 | Mary Anning | 1799 | mary anning; anning | A working-class fossil hunter whose finds on the Dorset coast changed science. She's said to be the "she" in "she sells seashells".
+5 | Charles Babbage | 1791 | babbage | He designed the first computer, and spent years campaigning to ban street musicians from London.
+
+@ 1800s
+5 | Louis Braille | 1809 | braille | Blinded at 3 by an accident in his father's workshop, he invented his raised-dot alphabet at 15.
+5 | Isambard Kingdom Brunel | 1806 | brunel | The great engineer swallowed a coin during a magic trick and built a tilting table to shake it out of his lungs.
+
+@ 1810s
+5 | Ada Lovelace | 1815 | lovelace; ada lovelace | Byron's daughter wrote what's often called the first computer program, for a machine that was never built.
+5 | Joseph Bazalgette | 1819 | bazalgette | After the "Great Stink" of 1858 he built London's sewers. He doubled the pipe sizes "just in case", which is why they still work.
+
+@ 1820s
+5 | Phineas Gage | 1823 | phineas gage; gage | A railway foreman who survived an iron rod blasted through his skull in 1848. His changed personality made him the most famous case in brain science.
+5 | Levi Strauss | 1829 | levi strauss; levi | A dry-goods seller who went into business with a tailor to put copper rivets in work trousers. They called them blue jeans.
+
+@ 1830s
+5 | Alfred Nobel | 1833 | nobel; alfred nobel | A newspaper mistakenly printed his obituary calling him "the merchant of death". He changed his will to create the Nobel Prizes.
+5 | Wild Bill Hickok | 1837 | hickok; wild bill | Shot in the back during a poker game. His hand, aces and eights, is still called the dead man's hand.
+
+@ 1840s
+5 | Wyatt Earp | 1848 | wyatt earp; earp | The lawman of the O.K. Corral was never wounded in a gunfight, and lived until 1929, advising Hollywood westerns.
+5 | Ludwig II of Bavaria | 1845 | ludwig 2; mad king ludwig; ludwig bavaria | The "fairy-tale king" who built Neuschwanstein Castle was declared insane and found dead in a lake days later.
+
+@ 1850s
+5 | Calamity Jane | 1852 | calamity jane | A frontierswoman and scout who told so many tall tales about herself that historians still argue over what was true.
+5 | Arthur Conan Doyle | 1859 | conan doyle; arthur conan doyle | The creator of hyper-logical Sherlock Holmes was fooled by two girls' paper cut-out photos of fairies.
+
+@ 1860s
+5 | Annie Oakley | 1860 | annie oakley; oakley | The sharpshooter is said to have shot the ash off a cigarette held in the lips of the future Kaiser Wilhelm II.
+5 | Nellie Bly | 1864 | nellie bly | She faked madness to expose a New York asylum, then raced around the world in 72 days to beat Phileas Fogg.
+
+@ 1870s
+5 | Mata Hari | 1876 | mata hari | An exotic dancer shot by France as a German spy in 1917. Historians now think she was more scapegoat than master spy.
+5 | Harry Houdini | 1874 | houdini | The escape artist spent his last years exposing fake psychics, and died on Halloween.
+
+@ 1880s
+5 | Violet Jessop | 1887 | violet jessop; jessop | "Miss Unsinkable" was aboard the Olympic when it collided with a warship, survived the Titanic, and survived the sinking of the Britannic.
+5 | Charles Ponzi | 1882 | ponzi | His 1920 scheme paid old investors with new investors' money so famously that every scam like it now carries his name.
+
+@ 1890s
+5 | Bessie Coleman | 1892 | bessie coleman | No US flight school would take a Black woman, so she learned French and earned her pilot's licence in France in 1921.
+5 | Gavrilo Princip | 1894 | princip; gavrilo princip | He was 19 when he shot Archduke Franz Ferdinand and helped start World War I. He was too young to be executed.
+
+@ 1900s
+5 | Witold Pilecki | 1901 | pilecki | He volunteered to be captured and sent to Auschwitz to report on it from inside, and later escaped.
+5 | Grace Hopper | 1906 | grace hopper; hopper | A pioneering programmer whose team taped the first actual computer "bug", a moth, into their logbook.
+
+@ 1910s
+5 | Hedy Lamarr | 1914 | hedy lamarr; lamarr | A Hollywood star who co-invented a frequency-hopping system for torpedoes, a forerunner of Wi-Fi and Bluetooth.
+5 | Tsutomu Yamaguchi | 1916 | yamaguchi; tsutomu yamaguchi | He was in Hiroshima on business when the bomb fell, went home to Nagasaki, and survived the second bomb too.
+
+@ 1920s
+5 | Hiroo Onoda | 1922 | onoda; hiroo onoda | A Japanese officer who kept fighting in the Philippine jungle until 1974, because nobody convinced him the war was over.
+5 | Fred Rogers | 1928 | fred rogers; mister rogers | In 1969 he talked a hostile senator into saving public TV's funding in six quiet minutes.
+
+@ 1930s
+5 | Stanislav Petrov | 1939 | petrov; stanislav petrov | In 1983 Soviet satellites reported US missiles incoming. He judged it a false alarm and didn't report it up the chain. He was right.
+5 | Dian Fossey | 1932 | dian fossey; fossey | She lived among mountain gorillas in Rwanda for 18 years, and is buried in the gorilla cemetery she made beside her camp.
+
+@ 1940s
+5 | Frank Abagnale | 1948 | abagnale | The con man from Catch Me If You Can claimed to have posed as an airline pilot, doctor and lawyer. Much of his own story has since been questioned.
+5 | Larry Walters | 1949 | larry walters; lawnchair larry; lawnchair | In 1982 he tied 45 weather balloons to a garden chair and floated to 16,000 feet over Los Angeles, then shot balloons with a pellet gun to come down.
+
+@ 1950s
+5 | Juliane Koepcke | 1954 | koepcke | At 17 she fell about two miles, still strapped in her seat, when her plane broke up over the Amazon, then walked out of the jungle in 11 days.
+5 | Vesna Vulović | 1950 | vulovic; vesna vulovic | A flight attendant who survived a fall of about 10,000 metres when her plane exploded in 1972, a world record.
+
+@ 1960s
+5 | Kevin Mitnick | 1963 | mitnick | Once the FBI's most wanted hacker, he mostly broke in by phoning people and talking them into giving him passwords.
+5 | Felix Baumgartner | 1969 | baumgartner | In 2012 he jumped from a balloon 39 km up and broke the sound barrier in free fall.
+
+@ 1970s
+5 | Aron Ralston | 1975 | ralston; aron ralston | Pinned by a boulder in a Utah canyon for five days, he cut off his own arm to escape. The film 127 Hours tells his story.
+5 | Steven Bradbury | 1973 | bradbury; steven bradbury | So far behind in the 2002 Olympic final that when everyone ahead crashed on the last bend, he glided past to win gold.
+
+@ 1980s
+5 | Alex Honnold | 1985 | honnold | In 2017 he climbed the 900-metre face of El Capitan with no rope at all, filmed for Free Solo.
+5 | Ross Edgley | 1985 | edgley; ross edgley | He swam all the way around Great Britain in 2018, 157 days at sea without setting foot on land. His tongue partly wore away from the salt water.
+
+@ 1990s
+5 | Bethany Hamilton | 1990 | bethany hamilton | A shark took her left arm when she was 13. She was surfing again within a month and went on to compete professionally.
+5 | Laura Dekker | 1995 | laura dekker; dekker | After a court battle with Dutch authorities, she sailed solo around the world and finished in 2012, aged 16.
+
+@ 2000s
+5 | Emma Raducanu | 2002 | raducanu | In 2021 she won the US Open as a qualifier without dropping a single set, a first in tennis history.
+5 | Gukesh Dommaraju | 2006 | gukesh; dommaraju | In 2024, at 18, he became the youngest undisputed world chess champion ever.

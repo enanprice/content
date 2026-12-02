@@ -139,9 +139,9 @@
     const num = /^\d+$/;
     if (num.test(inp) || num.test(pat)) return 0;
     const la = inp.length, lb = pat.length, mn = Math.min(la, lb), mx = Math.max(la, lb);
-    if (mn >= 4 && (inp.startsWith(pat) || pat.startsWith(inp)) && mn / mx >= 0.6) return 0.9;
+    if (la >= 4 && la < lb && pat.startsWith(inp) && la / lb >= 0.75) return 0.9;  // a cut-off name ("tolki"), not extra letters ("random" isn't "rand")
     if (lb <= 3 || la <= 2) return 0;
-    const allowed = lb >= 10 ? 3 : lb >= 7 ? 2 : 1;
+    const allowed = lb >= 10 ? 2 : 1;  // names: one slip, two in long ones ("einstein" must not become "milstein")
     const d = osa(inp, pat, allowed);
     if (d <= allowed) return 1 - 0.12 * d;
     if (la >= 5 && la < lb && la / lb >= 0.6 && osa(inp, pat.slice(0, la), 1) <= 1) return 0.7;
@@ -175,7 +175,9 @@
           if (used.has(i)) continue;
           for (const a of alts) {
             // A run-together phrase ("newyork") must be typed whole, give or take one slip.
-            const s = pat.joined ? (inToks[i] === a ? 1 : osa(inToks[i], a, 1) <= 1 ? 0.88 : 0) : similarity(inToks[i], a);
+            let s = pat.joined ? (inToks[i] === a ? 1 : osa(inToks[i], a, 1) <= 1 ? 0.88 : 0) : similarity(inToks[i], a);
+            if (pat.slots.length === 1 && a.length <= 5 && s < 1) s = 0;  // a short name on its own must be exact: "some" isn't "Home"
+            if (pat.slots.length === 1 && s < 0.85) s = 0;  // and a lone longer name needs the whole word: "random" isn't "Randolph"
             if (s > b) { b = s; bi = i; }
           }
         }
@@ -210,8 +212,8 @@
   function bestEvent(year, all) {
     let best = null;
     for (const e of year.events) {
-      // On a tie the rarer answer wins: extra specific words usually point at the deeper cut.
-      const r = scorePatterns(all, e.pats, (e.a ? 0 : 0.05) + e.t * 0.002);
+      // On a tie the better-known person wins: "Winston Churchill" means the prime minister, not the novelist.
+      const r = scorePatterns(all, e.pats, (e.a ? 0 : 0.05) + (5 - e.t) * 0.002);
       if (r.score > 0 && (!best || r.score > best.score)) best = { ev: e, score: r.score, q: r.q };
     }
     return best;
@@ -249,7 +251,45 @@
     return { kind: "miss" };
   }
 
-  const api = { tokenize, similarity, compileYears, judge, osa };
+  // Ways people type a person's name: "Vincent van Gogh" -> full name and "vincent gogh";
+  // "Charles XI of Sweden" -> also "charles xi"; "Diana, Princess of Wales" -> also "diana princess".
+  const TITLE = new Set(["sir", "saint", "st", "king", "queen", "prince", "princess", "pope", "lord", "lady", "duke",
+    "duchess", "count", "countess", "baron", "emperor", "empress", "tsar", "sultan", "cardinal", "general", "admiral",
+    "captain", "dr", "jr", "sr"]);
+  function personPatterns(name) {
+    const clean = name.replace(/\s*\(.*?\)/g, "").trim();
+    const out = new Set();
+    // Titles come off the front ("Pope Innocent XIII") and Jr/Sr off the end, never from the middle ("Martin Luther King").
+    const strip = s => {
+      // "A. M. Homes" -> "am homes", so initials stay part of the name instead of vanishing as "a".
+      const w = words(s).reduce((acc, x) => {
+        if (x.length === 1 && acc.length && /^[a-z]+$/.test(acc[acc.length - 1]) && acc.single) { acc[acc.length - 1] += x; }
+        else { acc.push(x); }
+        acc.single = x.length === 1;
+        return acc;
+      }, []);
+      let a = 0, b = w.length;
+      while (a < b - 1 && TITLE.has(w[a])) a++;
+      while (b - 1 > a && (w[b - 1] === "jr" || w[b - 1] === "sr")) b--;
+      return w.slice(a, b);
+    };
+    const full = strip(clean);
+    out.add(full.join(" "));
+    const head = clean.split(",")[0];
+    const headT = strip(head);
+    if (headT.length >= 2) out.add(headT.join(" "));
+    const before = strip(head.split(/ of /i)[0]);
+    if (before.length >= 2) out.add(before.join(" "));
+    if (headT.length >= 3) out.add(headT[0] + " " + headT[headT.length - 1]);
+    if (clean.includes(",")) {  // "Diana, Princess of Wales" -> "princess diana"
+      const role = words(clean.split(",")[1] || "").find(x => TITLE.has(x));
+      if (role && headT.length) out.add(role + " " + headT.join(" "));
+    }
+    // A pattern that boils down to one ordinary word ("homes") would match far too much; keep it only for one-word names.
+    return [...out].filter(p => tokenize(p).length >= 2 || full.length === 1);
+  }
+
+  const api = { tokenize, similarity, compileYears, judge, osa, personPatterns };
   root.UnearthedEngine = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof window !== "undefined" ? window : globalThis);

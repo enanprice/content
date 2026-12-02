@@ -30,13 +30,13 @@ button { cursor: pointer; }
 .world { position: fixed; inset: 0; overflow: hidden; z-index: 0; }
 .strip {
   position: absolute; inset: 0 auto 0 0; width: 500vw; display: flex;
-  background: linear-gradient(90deg, #f0a057 0%, #f6c27f 11%, #f8d9a3 17%, #a9d8ef 23%, #8fcbea 36%, #a8d7ee 46%, #bfd9e6 52%, #cdbba6 61%, #a5948a 71%, #4f4a72 80%, #262949 89%, #13152b 100%);
+  background: linear-gradient(90deg, #6e2b2b 0 20%, #2f5a52 20% 40%, #2b3a5a 40% 60%, #5a5048 60% 80%, #d9d5cc 80% 100%);
   transition: transform 1.6s cubic-bezier(.65, 0, .3, 1); will-change: transform;
 }
 .strip .ground {
   position: absolute; left: 0; right: 0; bottom: 0; height: 15vh;
-  background: repeating-linear-gradient(90deg, rgba(0,0,0,.06) 0 6px, transparent 6px 14px),
-    linear-gradient(90deg, #d39b57 0%, #c98f4d 16%, #6e9a45 22%, #5b8a3d 38%, #6c8f4c 46%, #8a8456 55%, #5c4c42 62%, #4a3e37 76%, #2c2d42 84%, #1d1e30 100%);
+  background: repeating-linear-gradient(90deg, rgba(0,0,0,.18) 0 2px, transparent 2px 60px), repeating-linear-gradient(0deg, rgba(0,0,0,.12) 0 2px, transparent 2px 18px), linear-gradient(#8a5a32, #6b4426);
+  box-shadow: inset 0 6px 10px rgba(0,0,0,.35);
 }
 .strip .era { flex: none; width: 100vw; height: calc(85vh + 2px); position: relative; }
 .strip .era svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
@@ -116,8 +116,9 @@ button { cursor: pointer; }
 .hero { padding: 22px 20px; display: flex; flex-direction: column; gap: 16px; overflow: hidden; }
 .title { font: clamp(46px, 14vw, 76px)/.95 var(--font-display); margin: 0; color: var(--blood); text-shadow: 3px 3px 0 var(--ink); }
 .lede { margin: 0; font-size: 18px; max-width: 34ch; }
-.stage { position: relative; height: 132px; margin: 0 -20px; overflow: hidden; background: linear-gradient(#f2c98a 0 64%, #6c8f3f 64% 69%, #7b5130 69% 100%); border-block: 3px solid var(--ink); }
-.stage .sun { position: absolute; right: 18%; top: 16px; width: 54px; height: 54px; border-radius: 50%; background: #fff0c8; opacity: .8; }
+.stage { position: relative; height: 132px; margin: 0 -20px; overflow: hidden; background: linear-gradient(#6e2b2b 0 62%, #c9a23a 62% 64%, #8a5a32 64% 69%, #3a2a20 69% 100%); border-block: 3px solid var(--ink); }
+.stage .sun { position: absolute; right: 14%; top: 14px; width: 54px; height: 64px; background: #2b2420; border: 6px solid #e0b84f; box-shadow: 0 0 0 3px #b8892c; }
+.stage .sun::after { content: ""; position: absolute; left: 50%; top: 14px; width: 22px; height: 26px; border-radius: 50%; background: #e0b48c; transform: translateX(-50%); box-shadow: 0 22px 0 4px #1a1512; }
 .stage .digger { position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); }
 .stage .buried { position: absolute; opacity: .85; }
 .modes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
@@ -164,10 +165,12 @@ button { cursor: pointer; }
 /* dig site: a fixed cross-section, 1 ft dug = 1 point */
 .site { position: relative; height: 336px; overflow: hidden; border: 3px solid var(--ink); border-radius: 4px; box-shadow: 0 6px 0 rgba(31, 26, 20, .85); background: #1a1230; touch-action: manipulation; }
 .site.busy { cursor: pointer; }
-.sky { position: absolute; left: 0; right: 0; top: 0; height: 72px; background: linear-gradient(#f4cf93, #f9e4bb); }
-.sky::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: repeating-linear-gradient(90deg, #5b7f33 0 8px, #6c923d 8px 16px); }
+.sky { position: absolute; left: 0; right: 0; top: 0; height: 72px; background: linear-gradient(#6e2b2b 0 80%, #c9a23a 80% 84%, #4c1d1d 84%); }
+.sky::before { content: ""; position: absolute; right: 22%; top: 8px; width: 38px; height: 34px; background: #2b2420; border: 4px solid #e0b84f; }
+.sky::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: repeating-linear-gradient(90deg, #8a5a32 0 22px, #6b4426 22px 24px); }
 .zone { position: absolute; left: 0; right: 0; }
-.zone::after { content: ""; position: absolute; inset: 0; opacity: .22; background: repeating-linear-gradient(0deg, transparent 0 14px, rgba(0,0,0,.4) 14px 16px); }
+.zone::after { content: ""; position: absolute; inset: 0; opacity: .35; background: var(--pat); }
+.zone .zname { position: absolute; left: 34px; bottom: 3px; font: 700 9px/1 var(--font-body); letter-spacing: .14em; text-transform: uppercase; color: rgba(255, 240, 210, .45); z-index: 1; }
 .mark { position: absolute; left: 0; right: 0; height: 0; border-top: 2px dashed rgba(255, 240, 210, .28); }
 .mark .tag {
   position: absolute; right: 8px; top: 0; transform: translateY(-50%); display: flex; align-items: center; gap: 6px; padding: 3px 7px 3px 5px;
@@ -190,6 +193,7 @@ button { cursor: pointer; }
 .site.busy .depth, .site.done .depth { opacity: 1; }
 .embed { position: absolute; z-index: 2; pointer-events: none; filter: drop-shadow(0 0 4px rgba(255, 230, 150, .6)); }
 .dirt { position: absolute; width: 6px; height: 6px; pointer-events: none; z-index: 3; }
+.dirt.paper { width: 8px; height: 5px; background: #efe6cf !important; filter: none !important; }
 .prize { position: absolute; z-index: 5; left: calc(26% + 34px); display: grid; place-items: center; pointer-events: none; }
 .prize .rays { position: absolute; border-radius: 50%; background: repeating-conic-gradient(var(--glow) 0 10deg, transparent 10deg 24deg); mask: radial-gradient(circle, #000 18%, transparent 68%); -webkit-mask: radial-gradient(circle, #000 18%, transparent 68%); animation: spin 6s linear infinite; }
 .prize .art { position: relative; filter: drop-shadow(0 3px 0 rgba(0, 0, 0, .4)); }
@@ -200,15 +204,15 @@ button { cursor: pointer; }
 /* the explorer */
 .digger .body, .digger .shovel { position: absolute; }
 .digger .body { left: 0; top: 0; transform-origin: center bottom; }
-.digger .shovel { transform: rotate(16deg); transition: transform .25s var(--ease); }
+.digger .shovel { transition: transform .25s var(--ease); }
 .digger.idle .body { animation: idle 2.6s ease-in-out infinite; }
 @keyframes idle { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
-.digger.digging .body { animation: dbody .3s ease-in-out infinite; }
-.digger.digging .shovel { animation: dshovel .3s ease-in-out infinite; }
-@keyframes dbody { 0%, 100% { transform: translateY(0) scaleY(1); } 35% { transform: translateY(2px) scaleY(.95); } 65% { transform: translateY(-2px); } }
-@keyframes dshovel { 0%, 100% { transform: rotate(16deg) translateY(0); } 35% { transform: rotate(32deg) translateY(8px); } 65% { transform: rotate(-50deg) translateY(-4px); } }
+.digger.digging .body { animation: dbody .12s linear infinite; }
+.digger.digging .shovel { animation: dshovel .07s linear infinite; }
+@keyframes dbody { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(1px, 1px); } }
+@keyframes dshovel { 0%, 100% { transform: translate(0, 0); } 25% { transform: translate(-1px, 1px); } 75% { transform: translate(1px, 0); } }
 .digger.cheer .body { animation: cheer .5s var(--ease) both; }
-.digger.cheer .shovel { transform: rotate(-150deg) translate(-2px, 6px); }
+.digger.cheer .shovel { transform: translate(4px, -26px) rotate(-30deg); }
 @keyframes cheer { 40% { transform: translateY(-12px); } }
 .digger.shrug .body { animation: shrug .6s ease both; }
 @keyframes shrug { 30%, 70% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
@@ -286,18 +290,14 @@ details.tier .more-btn { margin: 0 0 10px 34px; }
       <div class="panel hero">
         <div class="label" id="digno">Daily dig</div>
         <h1 class="title">Unearthed</h1>
-        <p class="lede">History's buried out there. Call out anything you know, and the less anyone remembers it, the deeper you dig.</p>
+        <p class="lede">You're the museum's night curator. Somewhere under the galleries, every decade has a drawer of the people born in it. Name one, and the more forgotten they are, the deeper you drill.</p>
         <div class="stage" id="stage"><div class="sun"></div></div>
-        <div class="modes" role="group" aria-label="Game mode">
-          <button class="mode" type="button" data-mode="decades" aria-pressed="true"><b>Decades</b><span>Anything from a whole decade</span></button>
-          <button class="mode" type="button" data-mode="centuries" aria-pressed="false"><b>Centuries</b><span>One topic, one century</span></button>
-        </div>
         <div class="legend" id="legend"></div>
         <div class="start-actions">
           <button class="btn big" id="start" type="button">Grab the shovel</button>
-          <button class="linkish" type="button" id="random-start">Or dig somewhere random from the bank</button>
+          <button class="linkish" type="button" id="random-start">Or open seven random drawers</button>
         </div>
-        <p class="fine" id="startnote">Seven digs a day. Every foot you dig is a point.</p>
+        <p class="fine" id="startnote">Seven decades a night. Every foot you drill is a point.</p>
       </div>
     </section>
 
@@ -310,11 +310,11 @@ details.tier .more-btn { margin: 0 0 10px 34px; }
           <div class="ask-body">
             <p class="prompt" id="prompt"></p>
             <form class="form" id="form" autocomplete="off">
-              <input id="answer" name="answer" type="text" aria-label="Your answer" placeholder="A battle, a birth, a breakthrough" maxlength="120" enterkeyhint="go" spellcheck="false" autocapitalize="off">
+              <input id="answer" name="answer" type="text" aria-label="Your answer" placeholder="Their name" maxlength="120" enterkeyhint="go" spellcheck="false" autocapitalize="off">
               <button class="btn" type="submit">Dig</button>
             </form>
             <p class="feedback" id="feedback" aria-live="polite"></p>
-            <div class="ask-foot"><button class="linkish" type="button" id="skip">Leave it buried (0 pts)</button></div>
+            <div class="ask-foot"><button class="linkish" type="button" id="skip">Leave this drawer shut (0 pts)</button></div>
           </div>
           <p class="saying" id="saying"></p>
         </div>
@@ -344,19 +344,18 @@ details.tier .more-btn { margin: 0 0 10px 34px; }
 
     <section class="screen" id="screen-end" hidden>
       <div class="panel haul">
-        <div class="label" id="end-kicker">The haul</div>
+        <div class="label" id="end-kicker">Tonight's finds</div>
         <div class="total-row"><span class="total" id="total">0</span><span class="outof">/ 700 ft</span></div>
         <p class="rank" id="rank"></p>
         <div class="shelf" id="shelf"></div>
         <div class="actions">
           <button class="btn" type="button" id="share">Brag about it</button>
-          <button class="btn ghost" type="button" id="random">Random dig</button>
+          <button class="btn ghost" type="button" id="random">Seven random drawers</button>
         </div>
-        <button class="linkish" type="button" id="swap" style="align-self:flex-start">Try centuries</button>
         <textarea class="sharebox" id="sharebox" hidden readonly aria-label="Result to copy"></textarea>
       </div>
       <div class="panel ledger">
-        <h2>What was down there</h2>
+        <h2>What's in the archive</h2>
         <div id="ledger" style="display:flex;flex-direction:column;gap:8px"></div>
       </div>
     </section>
@@ -367,6 +366,7 @@ details.tier .more-btn { margin: 0 0 10px 34px; }
 <script src="engine.js"></script>
 <script src="world.js"></script>
 <script src="gen/bank.js"></script>
+<script src="gen/famous.js"></script>
 <script>
 (() => {
 "use strict";
@@ -382,7 +382,7 @@ const TIERS = [
   { name: "Treasure Chest", pts: 85, color: "#8f4f17", emoji: "💰" },
   { name: "Enchanted Sword", pts: 100, color: "#1f7fb8", emoji: "🗡️" }
 ];
-const RANKS = [[0, "Lost Tourist"], [120, "Weekend Detectorist"], [220, "Hired Shovel"], [320, "Seasoned Digger"], [420, "Relic Hunter"], [520, "Legend of the Field"], [620, "Keeper of the Sword"]];
+const RANKS = [[0, "Gift Shop Volunteer"], [120, "Tour Guide"], [220, "Junior Archivist"], [320, "Assistant Curator"], [420, "Senior Curator"], [520, "Keeper of Collections"], [620, "Museum Director"]];
 // The dig site: the surface sits at SURF px and every foot is FT px further down.
 const SURF = 72, FT = 2.4;
 const ftY = ft => SURF + ft * FT;
@@ -405,10 +405,10 @@ function sprite(rows, pal, px) {
   return `<svg viewBox="0 0 ${w} ${h}" width="${w * px}" height="${h * px}" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`;
 }
 const ART = {
-  man: ["......HHHH......", ".....HHHHHH.....", "....HHHHHHHH....", "....hhhhhhhh....", "..HHHHHHHHHHHH..", "....nnssssnn....", "....ssessess....", "....ssssssss....", "....sssSSsss....", "....ssbbbbss....", ".....sbbbbs.....", "......ssss......", "...JJJKssKJJJ...", "..JJJJKKKKTJJJ..", "..JJJJKKKTKJJJ..", "..JJjJKKTKKJjJ..", "..JJjJKTKKKJjJ..", "..JJjJTKKKKJjJ..", "..JJAAGGgGGGjJJ.", "..ssAAPPPPPP.ss.", "....AAPPPPPW....", ".....PPpPPPWW...", ".....PPp.PPW....", ".....PPp.PPp....", ".....PPp.PPp....", ".....BBB.BBB....", "....BBBB.BBBB..."],
-  manPal: { H: "#7a5230", h: "#2b1b10", n: "#3b2414", s: "#e2ab7f", S: "#c48a5f", e: "#1d1410", b: "#9b6b4a", J: "#6b4226", j: "#4d2e19", K: "#d2bd86", T: "#3a2414", A: "#8a6034", G: "#2a1a0f", g: "#d1a640", P: "#9c8656", p: "#7a6842", W: "#5a3820", B: "#3a2516" },
-  shovel: [".WWW.", ".W.W.", "..W..", "..W..", "..W..", "..W..", "..W..", "..W..", "..W..", "..W..", ".MmM.", "MMmMM", "MMmMM", "MMMMM", ".MMM.", "..M.."],
-  shovelPal: { W: "#8b5a2b", M: "#9aa4ae", m: "#d5dde3" },
+  man: ["......hhhh......", ".....hhhhhh.....", "....hhhhhhhh....", "....hssssssh....", "....ssssssss....", "....kekkkekk....", "....ssssssss....", "....sssSSsss....", "....sssmmsss....", ".....ssssss.....", "......ssss......", "...TTTwrrwTTT...", "..TTTTwrrwTTTT..", "..TTTTwwwwTTTT..", "..TTtTwwLwTtTT..", "..TTtTwwLwTtTT..", "..TTtTwwCwTtTT..", "..TTtTTTTTTtTT..", "..WWTTTTTTTTWW..", "..WW.PPPPPP.WW..", ".....PPPPPP.....", ".....PPP.PPP....", ".....PPP.PPP....", ".....PPP.PPP....", ".....PPP.PPP....", ".....OOO.OOO....", "....OOOO.OOOO..."],
+  manPal: { h: "#d8d4cc", s: "#e2ab7f", S: "#c48a5f", k: "#1d1d22", e: "#1d1410", m: "#a0524a", w: "#f4f1ea", r: "#b0302a", T: "#7a6a4a", t: "#5e5038", L: "#2f5b8a", C: "#f4f1ea", W: "#ffffff", P: "#3b3f4a", O: "#2a1f18" },
+  shovel: [".YYYY.", "YYYYYY", "YYYYYY", "..KK..", "..KK..", "..KK..", ".GGGG.", "..GG..", "..gg..", "..gg..", "..gg..", "...g.."],
+  shovelPal: { Y: "#e8b923", K: "#222", G: "#888", g: "#cdd3da" },
   t0: ["..rrr...", ".rRRRr..", "rRRRRRr.", "rRRRRRRr", ".rrrrrr."],
   t0Pal: { r: "#5d554d", R: "#8a8077" },
   t1: ["..g.gg.g..", ".gSSSSSSg.", "gSRRRRRRSg", ".SRRWWRRS.", "gSRWRRRRSg", "gSRRRRWRSg", ".SRRWWRRS.", "gSRRRRRRSg", ".gSSSSSSg.", "..g.gg.g.."],
@@ -452,7 +452,7 @@ function makeDigger(px) {
   const d = document.createElement("div");
   d.className = "digger idle";
   d.style.cssText = `width:${16 * px}px;height:${27 * px}px;position:absolute`;
-  d.innerHTML = `<div class="body">${sprite(ART.man, ART.manPal, px)}</div><div class="shovel" style="left:${10 * px}px;top:${16.7 * px}px;transform-origin:${2.4 * px}px ${1.7 * px}px">${sprite(ART.shovel, ART.shovelPal, px)}</div>`;
+  d.innerHTML = `<div class="body">${sprite(ART.man, ART.manPal, px)}</div><div class="shovel" style="left:${10.5 * px}px;top:${17 * px}px">${sprite(ART.shovel, ART.shovelPal, px)}</div>`;
   return d;
 }
 
@@ -487,10 +487,8 @@ const Sound = {
 };
 
 /* the bank, today's dig and saved progress */
-const MODES = {
-  decades: { name: "Decades", other: "centuries", otherName: "Try centuries", prompt: c => c.q || `What happened in the ${c.label}?`, place: "A battle, a birth, a breakthrough" },
-  centuries: { name: "Centuries", other: "decades", otherName: "Try decades", prompt: c => c.q, place: "Anything that fits the topic" }
-};
+const MODES = { decades: { name: "Born in the decade" } };
+const promptFor = c => `Name someone born in the ${c.label} (${c.from}–${c.to}).`;
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -517,9 +515,9 @@ function pickSet(m, seed) {
   const order = id => bank.find(q => q.id === id);
   return out.sort((a, b) => order(a).from - order(b).from || order(a).era.localeCompare(order(b).era));
 }
-let mode = store.get("unearthed-mode") === "centuries" ? "centuries" : "decades";
+let mode = "decades";
 let state = null, CATS = null;
-const KEY = (m, kind) => `unearthed3-${m}-${kind === "daily" ? "day" + DAY : "random"}`;
+const KEY = (m, kind) => `unearthed-born-${kind === "daily" ? "day" + DAY : "random"}`;
 const fresh = (m, kind, seed) => ({ kind, seed, ids: pickSet(m, seed), round: 0, answers: [], done: false });
 function loadState(m, kind) {
   let s = null;
@@ -532,18 +530,31 @@ const total = () => state.answers.reduce((a, b) => a + (b ? b.pts : 0), 0);
 if (store.get("unearthed-muted") === "1") Sound.on = false;
 
 const loaded = {};
+// A row is [name, tier, year within the decade, description or story, extra phrasings, hand-picked?].
+function personAnswer(r, from) {
+  const [name, t, dy, desc, extra, hand] = r, year = from + dy;
+  const pats = E.personPatterns(name).concat(extra ? [extra] : []);
+  const shown = name.replace(/\s*\(.*?\)/g, "");
+  return { n: `${shown}, born ${year}`, t, p: pats.join("; "), s: hand ? desc : (desc ? desc[0].toUpperCase() + desc.slice(1) + "." : ""), y: year, a: hand ? 0 : 1 };
+}
+// The best-known people of every decade, to say "close, wrong decade" instead of "never heard of them".
+let FAMOUS = null;
+function famousIndex() {
+  if (!FAMOUS) FAMOUS = E.compileYears([{ label: "famous", events: (window.UNEARTHED_FAMOUS || []).map(([name, y, extra]) => ({ n: name.replace(/\s*\(.*?\)/g, ""), t: 1, y, p: E.personPatterns(name).concat(extra ? [extra] : []).join("; ") })), decoys: [] }]);
+  return FAMOUS;
+}
 function loadCats(m, ids) {
   return Promise.all(ids.map(id => new Promise((resolve, reject) => {
     const key = m + "/" + id;
     if (loaded[key]) return resolve();
     const done = () => {
-      const meta = BANK[m].find(q => q.id === id), body = window.UNEARTHED_CATS[key];
-      loaded[key] = E.compileYears([Object.assign({}, meta, body)])[0];
+      const meta = BANK[m].find(q => q.id === id), body = window.UNEARTHED_CATS["born/" + id];
+      loaded[key] = E.compileYears([Object.assign({}, meta, { events: body.rows.map(r => personAnswer(r, body.from)), decoys: [] })])[0];
       resolve();
     };
-    if (window.UNEARTHED_CATS && window.UNEARTHED_CATS[key]) return done();
+    if (window.UNEARTHED_CATS && window.UNEARTHED_CATS["born/" + id]) return done();
     const s = document.createElement("script");
-    s.src = `gen/${m}-${id}.js`; s.onload = done; s.onerror = reject;
+    s.src = `gen/born-${id}.js`; s.onload = done; s.onerror = reject;
     document.head.appendChild(s);
   }))).then(() => ids.map(id => loaded[m + "/" + id]));
 }
@@ -565,7 +576,7 @@ function countTo(el, to, ms, prefix, suffix) {
   requestAnimationFrame(step);
 }
 const muteIcon = on => sprite(on ? ["..K....", ".KK.K..", "KKK..K.", "KKK..K.", ".KK.K..", "..K...."] : ["..K....", ".KK....", "KKK.K.K", "KKK..K.", ".KK.K.K", "..K...."], { K: "#1f1a14" }, 3);
-const labelOf = c => mode === "centuries" ? `${c.label} · ${c.era}` : c.label;
+const labelOf = c => c.label;
 
 function renderPips() {
   const ids = state ? state.ids : Array(7).fill(0);
@@ -599,10 +610,17 @@ function makeItRain(tier) {
 /* dig site */
 const site = $("site"), shaft = $("shaft"), pile = $("pile");
 let digger, prizeEl = null, digging = null, curFt = 0;
-const ZONES = [[0, 20, "#8b5a33"], [20, 45, "#9c4f2d"], [45, 72, "#5d5a58"], [72, 92, "#4b3a35"], [92, 120, "#2c1d52"]];
+// The museum basement, level by level: crates, archive shelves, drawers of records, old catacombs, the secret vault.
+const ZONES = [
+  [0, 20, "#6b4a2e", "Storage", "repeating-linear-gradient(90deg, transparent 0 34px, rgba(0,0,0,.55) 34px 37px), repeating-linear-gradient(0deg, transparent 0 22px, rgba(0,0,0,.45) 22px 24px)"],
+  [20, 45, "#3a3f52", "Archive shelves", "repeating-linear-gradient(0deg, rgba(0,0,0,.6) 0 3px, transparent 3px 20px), repeating-linear-gradient(90deg, rgba(230,215,180,.35) 0 9px, transparent 9px 13px)"],
+  [45, 72, "#4a3b2a", "Records vault", "repeating-linear-gradient(90deg, rgba(0,0,0,.5) 0 2px, transparent 2px 30px), repeating-linear-gradient(0deg, rgba(0,0,0,.5) 0 2px, transparent 2px 16px), radial-gradient(circle at 15px 8px, rgba(230,200,120,.6) 0 2px, transparent 3px) 0 0/30px 16px"],
+  [72, 92, "#4b4b4f", "Catacombs", "repeating-linear-gradient(0deg, rgba(0,0,0,.4) 0 2px, transparent 2px 14px), repeating-linear-gradient(90deg, rgba(0,0,0,.35) 0 2px, transparent 2px 26px)"],
+  [92, 120, "#2c1d52", "The secret vault", "radial-gradient(circle, rgba(120,220,255,.6) 0 2px, transparent 3px) 0 0/40px 30px"]
+];
 function buildSite() {
   $("zones").innerHTML =
-    ZONES.map(([a, b, c]) => `<div class="zone" style="top:${ftY(a)}px;height:${(b - a) * FT}px;background:${c}"></div>`).join("") +
+    ZONES.map(([a, b, c, name, pat]) => `<div class="zone" style="top:${ftY(a)}px;height:${(b - a) * FT}px;background:${c};--pat:${pat}"><span class="zname">${name}</span></div>`).join("") +
     [1, 2, 3, 4, 5].map(t => `<div class="mark" id="mark${t}" style="top:${ftY(TIERS[t].pts)}px"><span class="tag">${tierArt(t, t >= 4 ? 1 : 1.5)}${TIERS[t].name} <i>${TIERS[t].pts} ft</i></span></div>`).join("");
   let r = "";
   for (let f = 0; f <= 100; f += 10) r += `<i style="top:${f * FT}px;width:${f % 50 ? 6 : 10}px"></i>` + (f % 20 === 0 && f ? `<b style="top:${f * FT}px">${f}</b>` : "");
@@ -640,7 +658,7 @@ function dirtBurst(n) {
   const y = SURF + curFt * FT, zone = ZONES.find(([a, b]) => curFt < b) || ZONES[4];
   for (let i = 0; i < n; i++) {
     const p = document.createElement("div");
-    p.className = "dirt"; p.style.background = zone[2]; p.style.filter = "brightness(1.3)";
+    p.className = Math.random() < .35 ? "dirt paper" : "dirt"; p.style.background = zone[2]; p.style.filter = "brightness(1.4)";
     p.style.left = `calc(26% + ${(Math.random() - .5) * 26}px)`; p.style.top = (y - 6) + "px";
     site.appendChild(p);
     const up = y - SURF + 20 + Math.random() * 20;
@@ -710,15 +728,14 @@ site.addEventListener("click", () => { if (digging) digging.skip(); });
 let busy = false;
 function setupRound() {
   const c = CATS[state.round];
-  $("roundlabel").textContent = `Dig ${state.round + 1} of ${CATS.length}`;
-  $("era").textContent = mode === "decades" ? c.era : (state.kind === "daily" ? `Daily dig No. ${DAY}` : "Random dig");
-  $("topic").textContent = mode === "centuries" ? c.era : "";
+  $("roundlabel").textContent = `Drawer ${state.round + 1} of ${CATS.length}`;
+  $("era").textContent = c.era;
+  $("topic").textContent = "";
   const yr = $("year");
   yr.textContent = c.label;
   yr.classList.remove("flip"); void yr.offsetWidth; yr.classList.add("flip");
-  $("prompt").textContent = MODES[mode].prompt(c);
+  $("prompt").textContent = promptFor(c);
   $("answer").value = "";
-  $("answer").placeholder = MODES[mode].place;
   $("feedback").textContent = "";
   $("yearcard").classList.remove("digging");
   $("result").hidden = true;
@@ -744,7 +761,7 @@ function whyNot(r, c) {
       const idx = CATS.findIndex(x => x.label === r.label);
       return idx >= 0 && idx < state.round ? `That belongs to an earlier dig. Try something else.` : "That's for another dig today. Keep it in your pocket.";
     }
-    default: return `The ground's bare. Nothing like that in ${where} that I know of. Try other words.`;
+    default: return `Nobody by that name born in the ${c.label} that I know of. Try their full name, or someone else.`;
   }
 }
 async function submit(text, skipped) {
@@ -753,8 +770,17 @@ async function submit(text, skipped) {
   const c = CATS[state.round];
   let tier = 0, ev = null;
   if (!skipped) {
-    const r = E.judge(CATS, state.round, text);
-    if (r.kind !== "hit") { nudge(whyNot(r, c)); return; }
+    let r = E.judge([c], 0, text);
+    // A sloppy match in this decade loses to an exact match on someone famous from another decade.
+    if (r.kind === "hit" && r.quality < 1) {
+      const f = E.judge(famousIndex(), 0, text);
+      if (f.kind === "hit" && f.quality === 1 && f.event.y !== r.event.y) r = { kind: "miss" };
+    }
+    if (r.kind !== "hit") {
+      const f = r.kind === "empty" ? null : E.judge(famousIndex(), 0, text);
+      if (f && f.kind === "hit") { nudge(`Close, but ${f.event.n} was born in ${f.event.y}. Not the ${c.label}.`); return; }
+      nudge(whyNot(r, c)); return;
+    }
     ev = r.event; tier = ev.t;
   }
   busy = true;
@@ -763,7 +789,7 @@ async function submit(text, skipped) {
   state.round += 1;
   if (state.round >= CATS.length) state.done = true;
   save();
-  $("saying").innerHTML = skipped ? "<span>Left buried.</span>" : `<span>Digging for <q>${esc(text.trim())}</q></span>`;
+  $("saying").innerHTML = skipped ? "<span>Drawer left shut.</span>" : `<span>Drilling down for <q>${esc(text.trim())}</q></span>`;
   $("yearcard").classList.add("digging");
   document.activeElement && document.activeElement.blur();
   const r = site.getBoundingClientRect();
@@ -775,13 +801,13 @@ async function submit(text, skipped) {
 function showResult(tier, ev) {
   const T = TIERS[tier];
   $("r-art").innerHTML = tierArt(tier, tier === 5 ? 2.6 : tier === 4 ? 3 : 4);
-  $("r-kicker").textContent = tier ? `Dug ${T.pts} ft` : "Nothing down here";
+  $("r-kicker").textContent = tier ? `Found ${T.pts} ft down` : "Nothing in the drawer";
   $("r-tier").textContent = T.name;
   $("r-tier").style.color = T.color;
   $("r-pts").textContent = "+0";
-  $("r-name").textContent = ev ? ev.n : "You left this one in the ground.";
-  $("r-story").textContent = ev && ev.s && !ev.a ? ev.s : "";
-  $("next").textContent = state.done ? "Count the loot" : "Onward";
+  $("r-name").textContent = ev ? ev.n : "You left this drawer shut.";
+  $("r-story").textContent = ev && ev.s ? ev.s : "";
+  $("next").textContent = state.done ? "Catalogue the finds" : "Next drawer";
   const res = $("result");
   res.hidden = false;
   res.classList.remove("enter"); void res.offsetWidth; res.classList.add("enter");
@@ -807,8 +833,8 @@ function rankFor(s) { let r = RANKS[0][1]; for (const [min, n] of RANKS) if (s >
 function shareText() {
   const s = total();
   const lines = CATS.map((c, i) => `${labelOf(c)} ${TIERS[state.answers[i] ? state.answers[i].tier : 0].emoji}`).join("\n");
-  const title = state.kind === "daily" ? `${MODES[mode].name} No. ${DAY}` : `${MODES[mode].name}, random dig`;
-  return `UNEARTHED ⛏️ ${title}\n${lines}\n${s} ft dug · ${rankFor(s)}`;
+  const title = state.kind === "daily" ? `Night shift No. ${DAY}` : `Seven random drawers`;
+  return `UNEARTHED 🏛️ ${title}\n${lines}\n${s} ft drilled · ${rankFor(s)}`;
 }
 function renderLedger() {
   $("ledger").innerHTML = CATS.map((c, i) => {
@@ -818,8 +844,8 @@ function renderLedger() {
       if (!n) return "";
       return `<details class="tier" data-cat="${i}" data-tier="${t}"><summary>${tierArt(t, 2)}<span>${TIERS[t].name} <small>· ${TIERS[t].pts} pts</small></span><small>${n.toLocaleString()}</small><span class="chev"></span></summary></details>`;
     }).join("");
-    const head = mode === "centuries" ? `${c.label}<small>${esc(c.era)}</small>` : c.label;
-    return `<details class="round"><summary><span class="s-year">${head}</span><span class="s-art">${tierArt(a.tier, a.tier >= 4 ? 2 : 3)}</span><span class="s-ans">${a.text ? esc(a.text) : "<em>Left buried</em>"}</span><span class="s-pts">${a.pts}</span><span class="chev"></span></summary><div class="tiers">${tiers}</div></details>`;
+    const head = c.label;
+    return `<details class="round"><summary><span class="s-year">${head}</span><span class="s-art">${tierArt(a.tier, a.tier >= 4 ? 2 : 3)}</span><span class="s-ans">${a.text ? esc(a.text) : "<em>Left shut</em>"}</span><span class="s-pts">${a.pts}</span><span class="chev"></span></summary><div class="tiers">${tiers}</div></details>`;
   }).join("");
   // Fill each tier only when it's opened, 300 names at a time: a decade can hold thousands.
   $("ledger").querySelectorAll("details.tier").forEach(d => d.addEventListener("toggle", () => {
@@ -849,10 +875,9 @@ function showEnd(animate) {
   W.panTo(4, false);
   const s = total();
   $("score").textContent = s;
-  $("end-kicker").textContent = state.kind === "daily" ? `The haul · ${MODES[mode].name} No. ${DAY}` : `The haul · ${MODES[mode].name}, random dig`;
+  $("end-kicker").textContent = state.kind === "daily" ? `Tonight's finds · Night shift No. ${DAY}` : "Tonight's finds · Random drawers";
   $("rank").textContent = rankFor(s);
   $("shelf").innerHTML = CATS.map((c, i) => { const t = state.answers[i] ? state.answers[i].tier : 0; return `<div title="${esc(labelOf(c))}"><div class="art">${tierArt(t, t >= 4 ? 2 : 3)}</div><small>${c.label}</small></div>`; }).join("");
-  $("swap").textContent = MODES[mode].otherName;
   $("sharebox").hidden = true;
   if (animate) { $("total").textContent = "0"; countTo($("total"), s, 1200); const best = Math.max(0, ...state.answers.map(a => a ? a.tier : 0)); makeItRain(best); Sound.reveal(best); }
   else $("total").textContent = s;
@@ -862,12 +887,11 @@ function showEnd(animate) {
 
 /* start screen and wiring */
 function refreshStart() {
-  document.querySelectorAll(".mode").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === mode)));
-  $("digno").textContent = `Daily dig No. ${DAY} · ${MODES[mode].name}`;
+  $("digno").textContent = `Night shift No. ${DAY}`;
   const st = $("start"), note = $("startnote");
-  if (state.done) { st.textContent = "See today's haul"; note.textContent = "Today's dig is done. Try a random one from the bank."; }
-  else if (state.round > 0) { st.textContent = `Back to the dig (${state.round + 1} of 7)`; note.textContent = "Your spot's saved on this device."; }
-  else { st.textContent = "Grab the shovel"; note.textContent = `${BANK[mode].length} ${mode === "decades" ? "decades" : "topics"} in the bank, seven a day. Every foot you dig is a point.`; }
+  if (state.done) { st.textContent = "See tonight's finds"; note.textContent = "Tonight's shift is done. Open some random drawers instead."; }
+  else if (state.round > 0) { st.textContent = `Back to drawer ${state.round + 1} of 7`; note.textContent = "Your place is saved on this device."; }
+  else { st.textContent = "Start the night shift"; note.textContent = `${BANK.decades.length} decades in the archive, seven a night. Every foot you drill is a point.`; }
   $("score").textContent = total();
   renderPips();
 }
@@ -882,15 +906,12 @@ async function play(kind, newRandom) {
 }
 function setMode(m) {
   mode = m;
-  store.set("unearthed-mode", m);
   state = loadState(m, "daily");
   refreshStart();
 }
-document.querySelectorAll(".mode").forEach(b => b.addEventListener("click", () => { Sound.init(); Sound.click(); setMode(b.dataset.mode); }));
 $("start").addEventListener("click", () => play("daily"));
 $("random-start").addEventListener("click", () => play("random", true));
 $("random").addEventListener("click", () => play("random", true));
-$("swap").addEventListener("click", () => { setMode(MODES[mode].other); play("daily"); });
 $("form").addEventListener("submit", e => { e.preventDefault(); submit($("answer").value, false); });
 $("skip").addEventListener("click", () => submit("", true));
 $("next").addEventListener("click", nextRound);
