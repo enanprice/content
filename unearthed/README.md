@@ -1,28 +1,36 @@
 # Unearthed
 
-A daily history game. Seven digs, each a year (Years mode) or a whole decade (Decades mode). Name anything that happened. The less anyone remembers it, the deeper the explorer digs and the better the loot:
+A daily history game. Each day draws seven questions from a bank. Name anything that fits. The less anyone remembers it, the deeper the explorer digs, and every foot dug is a point:
 
-| Find | Points |
+| Find | Depth = points |
 |---|---|
-| Bottle Cap | 10 |
-| Pocket Watch | 30 |
-| Gold Coin | 60 |
-| Treasure Chest | 85 |
-| Enchanted Sword | 100 |
+| Bottle Cap | 10 ft |
+| Pocket Watch | 30 ft |
+| Gold Coin | 60 ft |
+| Treasure Chest | 85 ft |
+| Enchanted Sword | 100 ft |
 
-- Years: 1610, 1666, 1776, 1815, 1883, 1912, 1969
-- Decades: 1620s, 1690s, 1780s, 1860s, 1920s, 1940s, 1980s
+## Modes
+
+- **Decades**: "What happened in the 1920s?" A bank of 14 decades, about 42,000 answers.
+- **Centuries**: a topic and a century, e.g. "Medicine in the 1800s" or "The World Cup since 2000". A bank of 32 questions, about 51,000 answers.
+
+Each mode gives a different seven questions every day (numbered from 1 December 2026). "Random dig" plays any seven from the bank.
 
 ## Where the answers come from
 
-1. **Hand-rated** (`data/years.txt`, `data/decades.txt`): the well-known answers with their accepted phrasings, every Enchanted Sword and its story, and common wrong-year answers ("The Mayflower sailed in 1620").
-2. **Wikipedia**: every event, birth and death on the Wikipedia page for each year involved (`research/raw/`). Anything not already hand-rated becomes an answer. Its tier comes from how many language editions of Wikipedia cover it (via Wikidata): something covered in 200 languages is common knowledge, something covered in 3 is a deep cut. Events are only rated by an article about the event itself; lines that just mention a famous person or topic are left out. In Decades mode, births and deaths come from the hand-rated list only (rating the ~20,000 on Wikipedia is opt-in with `--decade-people`, and slow).
+1. **Hand-rated** (`data/decades.txt`, `data/centuries.txt`): the famous answers and the ways people phrase them, every Enchanted Sword and its story, and wrong-date traps ("Wrong dig site. The Mayflower sailed in 1620.").
+2. **Wikipedia year pages** (Decades): every event, birth and death on the pages for each year in the decade (`research/raw/`).
+3. **Wikidata** (Centuries): everything of the right kind in that century, e.g. every battle and siege for War, every physician and epidemic for Medicine, every World Cup player for the World Cup (`tools/topic_harvest.py`, saved in `research/topics/`).
+
+Rarity for everything outside the hand-rated list comes from how many language editions of Wikipedia cover it: covered in 200 languages means common knowledge, covered in 3 means a deep cut.
 
 ## Files
 
 - `index.html`: the game; open it in a browser
 - `engine.js`: answer cleanup, typo correction and lookup
 - `world.js`: the background panorama
-- `data-years.js`, `data-decades.js`: generated answer files
-- `tools/build_data.py`: rebuilds the answer files (`--offline` uses only cached ratings)
+- `gen/`: generated question bank and one answer file per question (loaded only when played)
+- `tools/build_data.py`: rebuilds `gen/` (`--offline` uses only cached ratings)
+- `tools/topic_harvest.py`: pulls Centuries answers from Wikidata
 - `tools/import_raw.py`: stores downloaded Wikipedia pages in `research/raw/`

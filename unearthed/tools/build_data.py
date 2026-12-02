@@ -4,15 +4,15 @@
     python3 unearthed/tools/build_data.py            # uses cached language counts
     python3 unearthed/tools/build_data.py --refresh  # re-download language counts
     python3 unearthed/tools/build_data.py --offline  # no network; skips unrated Wikipedia answers
-    python3 unearthed/tools/build_data.py --decade-people  # also rate every birth/death in Decades (slow)
 
 Inputs
-  data/years.txt, data/decades.txt   hand-rated answers, phrasings, stories, wrong-year traps
+  data/decades.txt, data/centuries.txt  hand-rated answers, phrasings, stories, wrong-year traps
   research/raw/<year>.wikitext.gz    Wikipedia year pages (wikitext from the parse API)
   research/language_counts.json      how many Wikipedia languages cover each article (cached)
 
 Outputs
-  data-years.js, data-decades.js
+  gen/bank.js                        the question bank (one entry per question)
+  gen/<mode>-<question>.js           the answers for one question, loaded only when it's played
 
 Every event, birth and death on the Wikipedia year pages that isn't already
 hand-rated becomes an extra answer. Its tier comes from how many language
@@ -167,35 +167,36 @@ def parse_year(year):
 
 
 def fetch_views(titles, cache):
-    """How many Wikipedia language editions cover each article (Wikidata sitelinks), cached on disk."""
+    """How many Wikipedia language editions cover each article, from the Wikidata query
+    service (a few hundred titles per query), cached on disk."""
     todo = [t for t in titles if t not in cache]
     print(f"fame lookup: {len(titles)} articles, {len(todo)} to fetch", flush=True)
-    for i in range(0, len(todo), 50):
-        batch = todo[i:i + 50]
-        q = urllib.parse.urlencode({"action": "wbgetentities", "sites": "enwiki", "titles": "|".join(batch),
-                                    "props": "sitelinks", "format": "json"})
-        data = None
-        for attempt in range(8):
+    for i in range(0, len(todo), 300):
+        batch = todo[i:i + 300]
+        vals = " ".join(json.dumps(t) + "@en" for t in batch)
+        q = ("SELECT ?name ?links WHERE { VALUES ?name { " + vals + " } ?art schema:name ?name; "
+             "schema:isPartOf <https://en.wikipedia.org/>; schema:about ?item. ?item wikibase:sitelinks ?links. }")
+        rows = None
+        for attempt in range(6):
             try:
-                req = urllib.request.Request("https://www.wikidata.org/w/api.php?" + q, headers={"User-Agent": UA})
-                data = json.loads(urllib.request.urlopen(req, timeout=60).read())
+                req = urllib.request.Request("https://query.wikidata.org/sparql",
+                                             data=urllib.parse.urlencode({"query": q}).encode(),
+                                             headers={"User-Agent": UA, "Accept": "application/sparql-results+json"})
+                rows = json.loads(urllib.request.urlopen(req, timeout=120).read())["results"]["bindings"]
                 break
-            except Exception:  # rate limited: back off and retry
+            except Exception:  # busy or rate limited: back off and retry
                 time.sleep(5 * (attempt + 1))
-        if data is None:
+        if rows is None:
             print("  gave up on a batch", flush=True)
             continue
-        for ent in data.get("entities", {}).values():
-            links = ent.get("sitelinks") or {}
-            en = links.get("enwiki", {}).get("title")
-            if en:
-                cache[en] = len(links)
+        for r in rows:
+            cache[r["name"]["value"]] = int(r["links"]["value"])
         for t in batch:
             cache.setdefault(t, 0)
-        if (i // 50) % 20 == 0:
+        if (i // 300) % 10 == 0:
             print(f"  {i + len(batch)}/{len(todo)}", flush=True)
             VIEWS.write_text(json.dumps(cache))
-        time.sleep(0.5)
+        time.sleep(0.3)
     VIEWS.write_text(json.dumps(cache))
     return cache
 
@@ -217,6 +218,8 @@ def parse_curated(path):
         if line.startswith("@"):
             a, b = parts[1].split("-")
             cur = {"label": parts[0][1:].strip(), "from": int(a), "to": int(b), "era": parts[2], "events": [], "decoys": []}
+            if len(parts) > 3:
+                cur["q"] = parts[3]
             cats.append(cur)
         elif parts[0] == "x":
             cur["decoys"].append({"y": parts[1], "m": parts[2], "p": parts[3]})
@@ -236,9 +239,7 @@ def build(mode, refresh):
     titles = set()
     for c in cats:
         for y in range(c["from"], c["to"] + 1):
-            ev, pe = parse_year(y)
-            if mode == "decades" and "--decade-people" not in sys.argv:
-                pe = []  # tens of thousands of lookups; opt in with --decade-people
+            ev, pe = parse_year(y) if mode == "decades" else ([], [])  # topic questions are hand-rated only
             parsed[y] = (ev, pe)
             titles.update(e["title"] for e in ev)
             titles.update(p["title"] for p in pe)
@@ -305,32 +306,70 @@ def build(mode, refresh):
                 pats = [key]
                 if len(nt) >= 3:
                     pats.append(f"{nt[0]} {last}")
-                if len(nt) >= 2 and len(last) >= 5 and last not in COMMON and people_last.get(last, 0) == 1:
-                    pats.append(last)
                 verb = "is born" if p["kind"] == "b" else "dies"
                 when = f" ({y})" if c["from"] != c["to"] else ""
                 ev = {"t": tier_for(v, "person"), "n": f'{p["name"]} {verb}{when}', "p": "; ".join(pats), "k": p["kind"], "a": 1, "v": v}
                 extra.append(ev)
+        if mode == "centuries":
+            cid = re.sub(r"[^a-z0-9]+", "-", f'{c["label"]}-{c["era"]}'.lower()).strip("-")
+            f = ROOT / "research" / "topics" / f"{cid}.json"
+            for r in json.loads(f.read_text()) if f.exists() else []:
+                shown = re.sub(r"\s*\(.*?\)", "", r["name"]).strip()
+                nt = name_tokens(shown)
+                if not nt or (len(nt) == 1 and len(nt[0]) < 5):
+                    continue
+                key = " ".join(nt)
+                if key in seen:
+                    continue
+                if r["kind"] == "person":
+                    if nt[-1] in curated:
+                        continue
+                    pats = [key] + ([f"{nt[0]} {nt[-1]}"] if len(nt) >= 3 else [])
+                    name = f'{shown} ({r["role"]})' if r.get("role") else shown
+                else:
+                    distinctive = {t for t in nt if len(t) >= 5 and t not in EVENT_WORDS}
+                    if set(nt) <= curated or distinctive & curated:
+                        continue
+                    pats = [key]
+                    m = re.match(r"^(\w+) of (.+)$", shown)
+                    if m and m.group(1).lower() in EVENT_WORDS:
+                        rest = name_tokens(m.group(2))
+                        if rest and max(len(t) for t in rest) >= 5:
+                            pats.append(" ".join(rest))
+                    name = f'{shown} ({r["role"]})' if r.get("role") else shown
+                seen.add(key)
+                extra.append({"t": tier_for(r["links"], r["kind"]), "n": name, "p": "; ".join(pats), "a": 1, "v": r["links"]})
         extra.sort(key=lambda e: -e["v"])
         for e in extra:
             del e["v"]
         c["events"].extend(extra)
 
-    out = ROOT / f"data-{mode}.js"
-    js = "// Generated by tools/build_data.py. Edit data/*.txt, then rebuild.\n"
-    js += f"(window.UNEARTHED_SETS = window.UNEARTHED_SETS || {{}})[{json.dumps(mode)}] = "
-    js += json.dumps(cats, ensure_ascii=False, separators=(",", ":")) + ";\n"
-    out.write_text(js)
-    total = 0
+    gen = ROOT / "gen"
+    gen.mkdir(exist_ok=True)
+    for old in gen.glob(f"{mode}-*.js"):
+        old.unlink()
+    index, total, size = [], 0, 0
     for c in cats:
+        cid = re.sub(r"[^a-z0-9]+", "-", (c["label"] + "-" + c["era"] if mode == "centuries" else c["label"]).lower()).strip("-")
+        meta = {"id": cid, "label": c["label"], "from": c["from"], "to": c["to"], "era": c["era"], "n": len(c["events"])}
+        if c.get("q"):
+            meta["q"] = c["q"]
+        index.append(meta)
+        body = {"events": c["events"], "decoys": c["decoys"]}
+        f = gen / f"{mode}-{cid}.js"
+        f.write_text(f"(window.UNEARTHED_CATS = window.UNEARTHED_CATS || {{}})[{json.dumps(mode + '/' + cid)}] = "
+                     + json.dumps(body, ensure_ascii=False, separators=(",", ":")) + ";\n")
+        size += f.stat().st_size
         hand = sum(1 for e in c["events"] if not e.get("a"))
         tiers = [sum(1 for e in c["events"] if e["t"] == t) for t in range(1, 6)]
         total += len(c["events"])
-        print(f'  {c["label"]}: {hand} hand-rated + {len(c["events"]) - hand} from Wikipedia, tiers {tiers}')
-    print(f"{mode}: {total} answers, wrote {out.name} ({out.stat().st_size // 1024} KB)")
+        print(f'  {c["label"]} {c["era"] if mode == "centuries" else ""}: {hand} hand-rated + {len(c["events"]) - hand} from Wikipedia, tiers {tiers}')
+    print(f"{mode}: {len(cats)} questions, {total} answers, {size // 1024} KB")
+    return index
 
 
 if __name__ == "__main__":
     refresh = "--refresh" in sys.argv
-    for mode in ("years", "decades"):
-        build(mode, refresh)
+    bank = {mode: build(mode, refresh) for mode in ("decades", "centuries")}
+    (ROOT / "gen" / "bank.js").write_text("// Generated by tools/build_data.py\nwindow.UNEARTHED_BANK = "
+                                         + json.dumps(bank, ensure_ascii=False, separators=(",", ":")) + ";\n")
