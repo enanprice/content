@@ -1,0 +1,546 @@
+// SPIKEWALL client: one state machine drives the page, the scene and the sound.
+//
+//   LOADING -> INTRO -> COUNTDOWN -> QUESTION_ACTIVE -> ANSWER_PENDING
+//        -> ANSWER_CORRECT_TRANSITION -> QUESTION_ACTIVE ...      (19 times)
+//        -> CRUSHED | ESCAPED -> RESULTS
+//
+// The server owns the clock. The countdown on screen is only a display of the server's
+// remaining time; when it hits zero we ask the server what happened.
+import { GAME_NAME, GAME_TAGLINE, CONFIG } from "../shared/config.js";
+import { connect, practice as makePractice } from "./api.js";
+import { createScene } from "./scene.js";
+import { createAudio } from "./audio.js";
+
+export const S = Object.freeze({
+  LOADING: "LOADING", INTRO: "INTRO", COUNTDOWN: "COUNTDOWN", QUESTION_ACTIVE: "QUESTION_ACTIVE",
+  ANSWER_PENDING: "ANSWER_PENDING", ANSWER_CORRECT_TRANSITION: "ANSWER_CORRECT_TRANSITION",
+  CRUSHED: "CRUSHED", ESCAPED: "ESCAPED", RESULTS: "RESULTS"
+});
+
+const $ = id => document.getElementById(id);
+const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const plates = [...document.querySelectorAll(".plate")];
+const KEYS = { 1: 0, 2: 1, 3: 2, 4: 3, a: 0, b: 1, c: 2, d: 3 };
+
+const audio = createAudio();
+const scene = createScene($("scene"), { reduced: REDUCED });
+let state = S.LOADING;
+const game = {
+  daily: null, api: null, mode: "daily", session: null, run: null, q: null,
+  deadline: 0, limit: 10000, warned: {}, nextAt: 0, expiring: false, offline: false
+};
+
+// Exposed for tests and debugging (read-only view of the machine).
+window.__spikewall = { get state() { return state; }, get game() { return game; }, scene };
+
+function setState(next) {
+  state = next;
+  document.body.dataset.state = next;
+  document.body.classList.toggle("playing", [S.COUNTDOWN, S.QUESTION_ACTIVE, S.ANSWER_PENDING, S.ANSWER_CORRECT_TRANSITION, S.CRUSHED, S.ESCAPED].includes(next));
+}
+
+// ---------- small UI helpers ----------
+let toastTimer;
+function toast(msg, ms = 2400) {
+  const t = $("toast"); t.textContent = msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), ms);
+}
+function say(msg, urgent = false) {
+  const el = $(urgent ? "alert" : "live");
+  el.textContent = ""; requestAnimationFrame(() => { el.textContent = msg; });
+}
+const secs = ms => (ms / 1000).toFixed(1) + " s";
+function hms(ms) {
+  const s = Math.max(0, Math.ceil(ms / 1000)), h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60;
+  return [h, m, s % 60].map(v => String(v).padStart(2, "0")).join(":");
+}
+function niceDate(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+}
+
+function applyBranding() {
+  // The HTML ships with %GAME_NAME% placeholders the server fills in; this covers any it missed.
+  document.title = GAME_NAME;
+  for (const el of document.querySelectorAll(".logo, .fatal-screen h2")) el.textContent = GAME_NAME;
+  document.querySelector(".tagline").textContent = GAME_TAGLINE;
+  $("rules").textContent = `Chambers 1–${CONFIG.LATE_ROUND_START - 1}: ${CONFIG.TIMER_EARLY} seconds each. ` +
+    `${CONFIG.LATE_ROUND_START}–${CONFIG.ROUNDS}: ${CONFIG.TIMER_LATE}. Keys 1–4 or A–D.`;
+}
+
+function setMute() {
+  const on = audio.on;
+  $("mute").setAttribute("aria-pressed", on ? "false" : "true");
+  $("mute").setAttribute("aria-label", on ? "Sound is on. Mute (M)" : "Sound is off. Turn sound on (M)");
+}
+
+// ---------- the torn map in the corner ----------
+function drawTrail(round, doneCount) {
+  const svg = $("trail");
+  const pts = Array.from({ length: CONFIG.ROUNDS }, (_, i) => [4 + i * 5.9, 9 + Math.sin(i * 1.3) * 4.5]);
+  let html = `<path class="route" d="M${pts.map(p => p.join(",")).join(" L")}"/>`;
+  pts.forEach(([x, y], i) => {
+    if (i === round - 1 && doneCount < CONFIG.ROUNDS) html += `<path class="x" d="M${x - 2.6},${y - 2.6} l5.2,5.2 M${x + 2.6},${y - 2.6} l-5.2,5.2"/>`;
+    else html += `<circle cx="${x}" cy="${y}" r="1.9" class="${i < doneCount ? "done" : ""}"/>`;
+  });
+  svg.innerHTML = html;
+}
+function setChamber(round, done, animate = false) {
+  $("chamber").textContent = round;
+  $("map").setAttribute("aria-label", `Chamber ${round} of ${CONFIG.ROUNDS}`);
+  drawTrail(round, done);
+  if (animate && !REDUCED) { const m = $("map"); m.classList.remove("advance"); void m.offsetWidth; m.classList.add("advance"); }
+  document.body.classList.toggle("late", round >= CONFIG.LATE_ROUND_START);
+}
+
+// ---------- stage measurement: the canvas puts the runner where the layout left room ----------
+function measureStage() {
+  const r = $("runner-space").getBoundingClientRect();
+  scene.setStage({ floor: r.bottom - 6, height: Math.min(r.height * 0.78, 190) });
+}
+function onResize() { scene.resize(); measureStage(); }
+
+// ---------- views ----------
+function showPlay(on) {
+  $("play").classList.toggle("show", on);
+  $("play").setAttribute("aria-hidden", on ? "false" : "true");
+  $("timer").classList.toggle("show", on);
+}
+function resetPlates() {
+  for (const p of plates) { p.classList.remove("picked", "right", "wrong", "dim"); p.removeAttribute("aria-disabled"); }
+}
+function lockPlates() { for (const p of plates) p.setAttribute("aria-disabled", "true"); }
+
+function toIntro(kind, round = 1) {
+  setState(S.INTRO);
+  showPlay(false);
+  $("results").hidden = true;
+  $("intro").hidden = false;
+  scene.jumpTo(round);
+  scene.intro({ slam: kind === "new" });
+  $("intro").classList.toggle("slam", kind === "new");
+  setChamber(round, round - 1);
+  const start = $("start");
+  start.disabled = false;
+  if (kind === "new") {
+    start.textContent = "Start";
+    $("intro-note").textContent = game.mode === "practice" ? "Practice run: nothing is saved." : `Maze of ${niceDate(game.session.date)}`;
+  } else {
+    start.textContent = `Continue: chamber ${round}`;
+    $("intro-note").textContent = "Your run is still going. The clock starts when the next chamber opens.";
+  }
+  $("practice-start").hidden = game.mode !== "daily";
+  start.focus({ preventScroll: true });
+}
+
+// ---------- the run ----------
+async function onStart() {
+  if (state !== S.INTRO) return;
+  audio.unlock(); setMute();
+  $("start").disabled = true;
+  let r;
+  try { r = await game.api.start(); } catch { return connectionLost(); }
+  if (!r.run) return fatal("The maze didn't open. Refresh to try again.");
+  game.run = r.run;
+  if (r.run.status === "crushed" || r.run.status === "escaped") return route(r.run);
+  if (r.run.question) { $("intro").hidden = true; return beginQuestion(r.run, {}); }
+  $("intro").hidden = true;
+  setState(S.COUNTDOWN);
+  scene.countdown();
+  const cd = $("countdown");
+  showPlay(true); $("play").classList.add("away");
+  for (const n of ["3", "2", "1"]) {
+    cd.textContent = n; cd.classList.remove("pop"); void cd.offsetWidth; cd.classList.add("pop");
+    say(n); audio.play("tick");
+    await sleep(REDUCED ? 500 : 720);
+  }
+  cd.textContent = ""; audio.play("go");
+  await serveNext();
+}
+
+async function serveNext() {
+  const t0 = performance.now();
+  let r;
+  try { r = await game.api.serve(); } catch { return connectionLost(); }
+  const rtt = performance.now() - t0;
+  if (!r.run) return resync();
+  game.run = r.run;
+  if (r.run.question) return beginQuestion(r.run, { rtt });
+  return route(r.run);
+}
+
+function beginQuestion(run, { rtt = 0, resumed = false }) {
+  const q = run.question;
+  setState(S.QUESTION_ACTIVE);
+  game.q = q; game.run = run; game.limit = run.timeLimitMs; game.expiring = false; game.warned = {};
+  // Half the round trip had already passed on the server's clock when the reply left.
+  game.deadline = performance.now() + run.remainingMs - rtt / 2;
+  $("intro").hidden = true; $("results").hidden = true;
+  showPlay(true);
+  $("q-text").textContent = q.text;
+  $("q-tier").textContent = q.difficulty;
+  $("q-cat").textContent = q.category;
+  q.options.forEach((o, i) => { plates[i].querySelector(".txt").textContent = o; plates[i].setAttribute("aria-label", `${i + 1}, ${o}`); });
+  resetPlates();
+  $("play").classList.remove("away");
+  setChamber(q.round, q.round - 1);
+  scene.setRound(q.round);
+  const rem = Math.max(0, game.deadline - performance.now());
+  scene.question(rem / game.limit, rem);
+  audio.grindStart();
+  const seconds = Math.round(rem / 1000);
+  say(`Chamber ${q.round} of ${CONFIG.ROUNDS}. ${seconds} seconds. ${q.text} ` + q.options.map((o, i) => `${i + 1}: ${o}.`).join(" "));
+  if (resumed) toast(`Back in chamber ${q.round}. The walls kept moving.`, 3000);
+  // Keyboard players keep focus on the plates; otherwise put it on the first plate.
+  if (!document.activeElement || !document.activeElement.classList.contains("plate")) plates[0].focus({ preventScroll: true });
+}
+
+async function pick(slot) {
+  if (state !== S.QUESTION_ACTIVE || game.expiring) return;
+  setState(S.ANSWER_PENDING);
+  audio.unlock(); setMute();
+  lockPlates();
+  plates[slot].classList.add("picked");
+  const round = game.q.round;
+  let res;
+  try { res = await game.api.answer({ round, slot }); } catch { return connectionLost(); }
+  if (res.error) return resync(res.run);
+  game.run = res.run;
+  if (res.outcome === "correct") return onCorrect(res, slot);
+  return onCrushed(res, slot);
+}
+
+async function onCorrect(res, slot) {
+  setState(S.ANSWER_CORRECT_TRANSITION);
+  $("timer").classList.remove("show");
+  plates[slot].classList.remove("picked"); plates[slot].classList.add("right");
+  plates.forEach((p, i) => { if (i !== slot) p.classList.add("dim"); });
+  audio.play("chime"); audio.grindStop();
+  const run = res.run;
+  if (run.status === "escaped") {
+    say("Correct. That was the last chamber.");
+    await sleep(400);
+    $("play").classList.add("away");
+    setState(S.ESCAPED);
+    setChamber(CONFIG.ROUNDS, CONFIG.ROUNDS, true);
+    await scene.escape();
+    audio.play("fanfare");
+    return showResults(run);
+  }
+  say(`Correct. On to chamber ${run.round}.`);
+  setTimeout(() => $("play").classList.add("away"), 380);
+  await scene.correct(run.round);
+  setChamber(run.round, run.round - 1, true);
+  if (state !== S.ANSWER_CORRECT_TRANSITION) return;   // something else (a resync) took over
+  await serveNext();
+}
+
+async function onCrushed(res, slot) {
+  setState(S.CRUSHED);
+  $("timer").classList.remove("show");
+  audio.grindStop();
+  if (slot != null && res.outcome !== "late") { plates[slot].classList.remove("picked"); plates[slot].classList.add("wrong"); }
+  if (res.correctSlot != null) plates[res.correctSlot].classList.add("right");
+  const last = res.run.last;
+  say(res.outcome === "late" || (last && last.reason === "timeout") ? "Out of time. The walls closed." : `Wrong. The answer was ${last ? last.answer : "different"}.`, true);
+  await sleep(REDUCED ? 300 : 650);
+  await scene.crush();
+  showResults(res.run);
+}
+
+/** The display clock ran out. The server has the final word (it allows a little network grace). */
+async function expire() {
+  if (game.expiring) return;
+  game.expiring = true;
+  lockPlates();
+  await sleep(CONFIG.NETWORK_GRACE_MS + 120);
+  let s;
+  try { s = await game.api.state(); } catch { return connectionLost(); }
+  if (state !== S.QUESTION_ACTIVE) return;
+  if (s.run && (s.run.status === "crushed" || s.run.status === "escaped")) {
+    game.run = s.run;
+    return onCrushed({ run: s.run, outcome: "late", correctSlot: null }, null);
+  }
+  if (s.run && s.run.question) {             // our clock ran fast: trust the server's
+    game.expiring = false;
+    resetPlates();
+    game.deadline = performance.now() + s.run.remainingMs;
+    if (s.run.remainingMs <= 0) setTimeout(expire, 200);
+    return;
+  }
+  resync();
+}
+
+/** Ask the server where we are and go there (after errors, reconnects and tab switches). */
+async function resync(run) {
+  let r = run;
+  if (!r) {
+    try { r = (await game.api.state()).run; } catch { return connectionLost(); }
+  }
+  game.run = r;
+  if (!r) return toIntro("new");
+  const active = [S.QUESTION_ACTIVE, S.ANSWER_PENDING, S.ANSWER_CORRECT_TRANSITION, S.COUNTDOWN].includes(state);
+  if (r.status === "crushed") {
+    if (active) return onCrushed({ run: r, outcome: "late", correctSlot: null }, null);
+    return route(r);
+  }
+  if (r.status === "escaped") return route(r);
+  if (r.question) {
+    if (game.q && game.q.round === r.question.round && (state === S.QUESTION_ACTIVE || state === S.ANSWER_PENDING)) {
+      game.deadline = performance.now() + r.remainingMs;
+      if (state === S.ANSWER_PENDING) { setState(S.QUESTION_ACTIVE); resetPlates(); }
+      return;
+    }
+    scene.jumpTo(r.question.round);
+    return beginQuestion(r, {});
+  }
+  return serveNext();
+}
+
+function route(run) {
+  if (!run) return toIntro("new");
+  if (run.status === "crushed" || run.status === "escaped") {
+    scene.aftermath(run.status, Math.max(1, run.round));
+    setChamber(run.status === "escaped" ? CONFIG.ROUNDS : run.round, run.score);
+    return showResults(run);
+  }
+  if (run.question) { scene.jumpTo(run.round); return beginQuestion(run, { resumed: true }); }
+  return toIntro(run.round > 1 ? "continue" : "new", run.round);
+}
+
+async function connectionLost() {
+  if (game.offline) return;
+  game.offline = true;
+  toast("Lost the connection. The walls don't wait, so reconnect quickly.", 4000);
+  for (let i = 0; i < 60; i++) {
+    await sleep(2000);
+    try {
+      const s = await game.api.state();
+      game.offline = false;
+      toast("Reconnected.");
+      return resync(s.run);
+    } catch { /* still offline */ }
+  }
+  fatal("Still can't reach the maze. Refresh when you're back online.");
+}
+
+function fatal(msg) {
+  $("fatal-msg").textContent = msg;
+  $("fatal-screen").hidden = false;
+}
+
+// ---------- results ----------
+function shareText(run) {
+  const squares = Array.from({ length: CONFIG.ROUNDS }, (_, i) => {
+    const r = run.results[i];
+    return !r ? "⬛" : r.correct ? "🟩" : "🟥";
+  }).join("");
+  const lines = [`${GAME_NAME} ${run.date}`, `${run.score}/${CONFIG.ROUNDS} ${squares}`];
+  lines.push(run.status === "escaped" ? `Escaped. ${secs(run.totalMs)} total` : run.averageMs ? `${secs(run.averageMs)} average answer` : "Crushed in the first chamber");
+  if (game.api.mode === "remote") lines.push(location.origin + location.pathname);
+  return lines.join("\n");
+}
+
+async function showResults(run) {
+  setState(S.RESULTS);
+  audio.grindStop();
+  showPlay(false);
+  $("intro").hidden = true;
+  const box = $("results");
+  box.hidden = false;
+  box.classList.toggle("escaped", run.status === "escaped");
+  const practice = game.mode === "practice";
+  $("r-kicker").textContent = practice ? "Practice run" : `Maze of ${niceDate(run.date)}`;
+  const reason = run.last && run.last.reason;
+  $("r-title").textContent = run.status === "escaped" ? `You escaped ${GAME_NAME}`
+    : reason === "timeout" || reason === "late" ? `The walls caught you in chamber ${run.last.round}`
+    : reason === "abandoned" ? `You left the maze in chamber ${run.round}`
+    : `Crushed in chamber ${run.last ? run.last.round : run.round}`;
+  $("r-score").textContent = run.score;
+  $("r-avg").textContent = run.averageMs ? secs(run.averageMs) : "–";
+  const fatalBox = $("fatal");
+  if (run.last) {
+    fatalBox.hidden = false;
+    $("fatal-q").textContent = `Chamber ${run.last.round}: ${run.last.text}`;
+    $("fatal-a").textContent = `Answer: ${run.last.answer}`;
+    $("fatal-you").textContent = run.last.yourAnswer && reason === "wrong" ? `✗ You picked: ${run.last.yourAnswer}` : reason === "abandoned" ? "" : "✗ You ran out of time.";
+    $("fatal-why").textContent = run.last.explanation;
+  } else fatalBox.hidden = true;
+
+  // On screen the squares go in two rows of ten; the copied text keeps them on one line.
+  const [head, scoreLine, tail] = shareText(run).split("\n");
+  const squares = [...scoreLine.split(" ")[1]];
+  $("grid").textContent = [head, `${run.score}/${CONFIG.ROUNDS}`, squares.slice(0, 10).join(""), squares.slice(10).join(""), tail].join("\n");
+  $("share-block").hidden = practice;
+  $("sharebox").hidden = true;
+  $("stats-block").hidden = practice;
+  $("board-block").hidden = practice;
+  $("practice").hidden = practice;
+  $("back-daily").hidden = !practice;
+  $("next").hidden = practice;
+  $("new-day").hidden = true;
+  $("r-streak").parentElement.hidden = practice;
+  box.scrollTop = 0;
+  box.focus({ preventScroll: true });
+
+  const summary = run.status === "escaped" ? `You escaped! ${run.score} of ${CONFIG.ROUNDS}.` : `${$("r-title").textContent}. ${run.score} of ${CONFIG.ROUNDS} chambers survived.`;
+  say(summary + (run.last ? ` The answer was ${run.last.answer}.` : ""));
+  if (practice) return;
+
+  const [stats, board] = await Promise.all([game.api.stats().catch(() => null), game.api.leaderboard().catch(() => null)]);
+  if (stats) {
+    $("r-streak").textContent = stats.currentStreak;
+    const rows = [
+      ["Played", stats.played], ["Best", stats.bestScore != null ? `${stats.bestScore}/20` : "–"],
+      ["Average", stats.averageScore != null ? stats.averageScore : "–"], ["Escapes", stats.escapes],
+      ["Streak", stats.currentStreak], ["Longest", stats.longestStreak],
+      ["Fastest avg", stats.fastestAverageMs ? secs(stats.fastestAverageMs) : "–"]
+    ];
+    $("stats").innerHTML = rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
+  }
+  if (board) {
+    const list = $("board");
+    list.innerHTML = "";
+    const rows = board.top.slice(0, 10);
+    if (board.you && !rows.some(r => r.you)) rows.push(board.you);
+    for (const r of rows) {
+      const li = document.createElement("li");
+      if (r.you) li.className = "you";
+      li.innerHTML = `<span class="rank">${r.rank}</span><span class="who"></span><span class="sc">${r.escaped ? "Escaped" : r.score + "/20"}</span><span class="tm">${secs(r.totalMs)}</span>`;
+      li.querySelector(".who").textContent = r.name;
+      if (r.you) li.querySelector(".who").insertAdjacentHTML("beforeend", "<b>You</b>");
+      list.append(li);
+    }
+    $("board-note").textContent = game.api.mode === "demo"
+      ? "Demo build: only runs from this device are listed."
+      : `${board.total} runner${board.total === 1 ? "" : "s"} so far today. Ties go to the faster total time.`;
+  }
+}
+
+function copyShare() {
+  const text = shareText(game.run);
+  const box = $("sharebox");
+  const fallback = () => { box.hidden = false; box.value = text; box.focus(); box.select(); toast("Copy the text below"); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => toast("Copied. Go and show off."), fallback);
+  else fallback();
+}
+
+async function startPractice() {
+  audio.unlock(); setMute();
+  let pool;
+  try { pool = await game.daily.practicePool(); } catch { return toast("Couldn't load practice questions."); }
+  game.api = makePractice(pool);
+  game.mode = "practice";
+  $("mode-badge").hidden = false; $("mode-badge").textContent = "Practice";
+  scene.clearFade();
+  toIntro("new");
+}
+
+async function backToDaily() {
+  game.api = game.daily; game.mode = "daily";
+  $("mode-badge").hidden = game.daily.mode !== "demo";
+  $("mode-badge").textContent = "Demo";
+  scene.clearFade();
+  await loadSession();
+}
+
+async function loadSession() {
+  let s;
+  try { s = await game.api.session(); } catch { return fatal("Can't reach the maze. Check your connection and try again."); }
+  game.session = s;
+  game.nextAt = performance.now() + s.msToNext;
+  route(s.run);
+}
+
+// ---------- frame loop ----------
+let last = performance.now(), nextTick = 0, slow = 0, frames = 0;
+function frame(now) {
+  const raw = (now - last) / 1000;
+  const dt = Math.min(0.05, raw);
+  last = now;
+  // If the phone can't keep up (most frames over ~22 ms), render at 1x instead of 1.5x.
+  if (document.visibilityState === "visible" && raw < 0.2) { frames++; if (raw > 0.022) slow++; }
+  if (frames >= 120) { if (slow > 80 && scene.degrade()) measureStage(); frames = slow = 0; }
+  if (state === S.QUESTION_ACTIVE || state === S.ANSWER_PENDING) {
+    const rem = Math.max(0, game.deadline - now);
+    const frac = rem / game.limit;
+    scene.setTimer(frac, rem);
+    const shown = Math.ceil(rem / 1000);
+    const num = $("timer-num");
+    if (num.textContent !== String(shown)) {
+      num.textContent = shown;
+      if (shown <= 3 && shown > 0 && state === S.QUESTION_ACTIVE) audio.play("tick");
+    }
+    $("timer").classList.toggle("urgent", rem <= 3000);
+    audio.grindSet(1 - frac, game.q && game.q.round >= CONFIG.LATE_ROUND_START);
+    if (state === S.QUESTION_ACTIVE) {
+      if (rem <= 5000 && game.limit > 5000 && !game.warned[5]) { game.warned[5] = true; say("5 seconds", true); }
+      if (rem <= 3000 && !game.warned[3]) { game.warned[3] = true; say("3 seconds", true); }
+      if (rem <= 0) expire();
+    }
+  } else if ($("timer").classList.contains("urgent")) $("timer").classList.remove("urgent");
+
+  if (state === S.RESULTS && game.mode === "daily" && now > nextTick) {
+    nextTick = now + 250;
+    const left = game.nextAt - now;
+    if (left > 0) $("next").innerHTML = `Next maze in <b>${hms(left)}</b>`;
+    else { $("next").textContent = "The next maze is open."; $("new-day").hidden = false; }
+  }
+  scene.update(dt);
+  scene.draw();
+  audio.ambient(state === S.RESULTS ? 0 : dt);
+  requestAnimationFrame(frame);
+}
+
+// ---------- events ----------
+scene.onEvent = (name, arg) => {
+  if (name === "step") audio.play("step", arg);
+  else if (name === "slam") audio.play("crush");
+  else if (name === "gate") audio.play("gate");
+  else if (name === "retreat") audio.play("retreat");
+  else if (name === "daylight") audio.play("daylight");
+};
+$("start").addEventListener("click", onStart);
+$("practice-start").addEventListener("click", startPractice);
+$("practice").addEventListener("click", startPractice);
+$("back-daily").addEventListener("click", backToDaily);
+$("share").addEventListener("click", copyShare);
+$("new-day").addEventListener("click", () => { scene.clearFade(); loadSession(); });
+$("mute").addEventListener("click", () => { audio.toggle(); setMute(); });
+plates.forEach((p, i) => p.addEventListener("click", () => pick(i)));
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+  const k = e.key.toLowerCase();
+  if (k in KEYS && (state === S.QUESTION_ACTIVE)) { e.preventDefault(); pick(KEYS[k]); return; }
+  if (k === "m" && !(e.target instanceof HTMLTextAreaElement)) { audio.toggle(); setMute(); }
+});
+// First tap or key anywhere turns the sound on (unless muted before).
+for (const ev of ["pointerdown", "keydown"]) window.addEventListener(ev, () => { audio.unlock(); setMute(); }, { once: true });
+// A hidden tab still loses time: when it comes back, ask the server what happened.
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState !== "visible") return;
+  last = performance.now();
+  if ([S.QUESTION_ACTIVE, S.ANSWER_PENDING].includes(state)) resync();
+});
+window.addEventListener("online", () => { if (game.offline) toast("Back online. Reconnecting…"); });
+addEventListener("resize", onResize);
+if (window.ResizeObserver) new ResizeObserver(measureStage).observe($("runner-space"));
+
+// ---------- boot: nothing is clickable until the scene, sounds and fonts are ready ----------
+async function boot() {
+  applyBranding();
+  setMute();
+  setState(S.LOADING);
+  $("intro").hidden = false;
+  scene.resize(); measureStage();
+  requestAnimationFrame(frame);
+  const fonts = document.fonts ? Promise.race([document.fonts.ready, sleep(2500)]) : Promise.resolve();
+  const [api] = await Promise.all([connect(), scene.prepare().then(measureStage), audio.preload(), fonts]);
+  measureStage();
+  if (!api) return fatal("Can't reach the maze server. Check your connection and refresh.");
+  game.daily = game.api = api;
+  if (api.mode === "demo") { $("demo-ribbon").hidden = false; $("mode-badge").hidden = false; $("mode-badge").textContent = "Demo"; }
+  await loadSession();
+}
+boot();

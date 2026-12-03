@@ -1,0 +1,101 @@
+// SPIKEWALL server: serves the game and its API. No dependencies beyond Node itself.
+//   node server/server.js   (optional env vars: PORT, SPIKEWALL_SECRET, SPIKEWALL_DATA, SPIKEWALL_CLOCK_OFFSET_MS)
+import { createServer } from "node:http";
+import { readFileSync, existsSync, writeFileSync, mkdirSync } from "node:fs";
+import { join, normalize, extname, dirname } from "node:path";
+import { randomBytes } from "node:crypto";
+import { fileURLToPath } from "node:url";
+import { CONFIG, GAME_NAME, GAME_TAGLINE } from "../shared/config.js";
+import { londonDate } from "../shared/date.js";
+import { makeService } from "../shared/service.js";
+import { makeStore } from "./store.js";
+import { makeQuestionSource } from "./questions-store.js";
+import { makeLimiter } from "./ratelimit.js";
+import { makeIdentity, readCookie } from "./identity.js";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const COOKIE = "sw_pid";
+// Only these folders are public. data/ (with the answers) is never served.
+const PUBLIC = ["index.html", "client/", "shared/", "favicon.svg"];
+const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".json": "application/json" };
+
+export const brand = html => html.replaceAll("%GAME_NAME%", GAME_NAME).replaceAll("%GAME_TAGLINE%", GAME_TAGLINE);
+
+// SPIKEWALL_CLOCK_OFFSET_MS shifts the server clock, for testing midnight and the BST switch by hand.
+const OFFSET = Number(process.env.SPIKEWALL_CLOCK_OFFSET_MS) || 0;
+
+export function createApp({ dataDir = process.env.SPIKEWALL_DATA || join(ROOT, "data"), clock = () => Date.now() + OFFSET, secret } = {}) {
+  mkdirSync(join(dataDir, "state"), { recursive: true });
+  const secretFile = join(dataDir, "state", ".secret");
+  if (!secret) {
+    secret = process.env.SPIKEWALL_SECRET || (existsSync(secretFile) ? readFileSync(secretFile, "utf8") : null);
+    if (!secret) { secret = randomBytes(32).toString("hex"); writeFileSync(secretFile, secret); }
+  }
+  const store = makeStore(join(dataDir, "state", "runs.json"));
+  const questions = makeQuestionSource(join(dataDir, "questions"));
+  const service = makeService({ store, questions, clock });
+  const identity = makeIdentity(secret);
+  const answerLimit = makeLimiter(CONFIG.ANSWER_RATE), apiLimit = makeLimiter(CONFIG.API_RATE);
+
+  function send(res, status, body, headers = {}) {
+    res.writeHead(status, { "Content-Type": "application/json", "Cache-Control": "no-store", ...headers });
+    res.end(JSON.stringify(body));
+  }
+  function readBody(req) {
+    return new Promise(resolve => {
+      let raw = "";
+      req.on("data", c => { raw += c; if (raw.length > 2000) req.destroy(); });
+      req.on("end", () => { try { resolve(JSON.parse(raw || "{}")); } catch { resolve({}); } });
+    });
+  }
+  function serveStatic(req, res) {
+    let path = decodeURIComponent(new URL(req.url, "http://x").pathname).replace(/^\/+/, "") || "index.html";
+    path = normalize(path).replace(/^(\.\.[/\\])+/, "");
+    if (!PUBLIC.some(p => p.endsWith("/") ? path.startsWith(p) : path === p)) { res.writeHead(404); return res.end("Not found"); }
+    const file = join(ROOT, path);
+    if (!existsSync(file)) { res.writeHead(404); return res.end("Not found"); }
+    res.writeHead(200, { "Content-Type": TYPES[extname(file)] || "application/octet-stream", "Cache-Control": path === "index.html" ? "no-cache" : "public, max-age=300" });
+    // The game's name lives in shared/config.js only; the page is filled in on the way out.
+    if (path === "index.html") return res.end(brand(readFileSync(file, "utf8")));
+    res.end(readFileSync(file));
+  }
+
+  const server = createServer(async (req, res) => {
+    const url = new URL(req.url, "http://x");
+    if (!url.pathname.startsWith("/api/")) return serveStatic(req, res);
+    const ip = req.socket.remoteAddress || "?";
+    if (!apiLimit(ip)) return send(res, 429, { error: "slow-down" });
+    if (url.pathname === "/api/health") return send(res, 200, { ok: true, name: GAME_NAME });
+    // Practice questions are already public (finished days and the practice set), answers included.
+    if (url.pathname === "/api/practice") return send(res, 200, { questions: questions.practice(londonDate(clock())) });
+
+    // Who is this? Issue a signed anonymous ID on first contact.
+    let playerId = identity.verify(readCookie(req.headers.cookie, COOKIE));
+    const headers = {};
+    if (!playerId) {
+      const fresh = identity.issue();
+      playerId = fresh.id;
+      headers["Set-Cookie"] = `${COOKIE}=${encodeURIComponent(fresh.cookie)}; Path=/; Max-Age=${60 * 60 * 24 * 400}; HttpOnly; SameSite=Lax`;
+    }
+    const reply = (out) => send(res, out.status || (out.error ? 400 : 200), out, headers);
+
+    if (req.method === "GET" && url.pathname === "/api/session") return reply(service.session(playerId));
+    if (req.method === "GET" && url.pathname === "/api/run/state") return reply(service.state(playerId));
+    if (req.method === "GET" && url.pathname === "/api/leaderboard") return reply(service.leaderboard(url.searchParams.get("date"), playerId));
+    if (req.method === "GET" && url.pathname === "/api/stats") return reply(service.stats(playerId));
+    if (req.method === "POST" && url.pathname === "/api/run/start") return reply(service.start(playerId));
+    if (req.method === "POST" && url.pathname === "/api/run/serve") return reply(service.serve(playerId));
+    if (req.method === "POST" && url.pathname === "/api/run/answer") {
+      if (!answerLimit(playerId) || !answerLimit("ip:" + ip)) return send(res, 429, { error: "slow-down" }, headers);
+      return reply(service.answer(playerId, await readBody(req)));
+    }
+    return send(res, 404, { error: "not-found" }, headers);
+  });
+  return { server, service, store };
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  const { server } = createApp();
+  const port = Number(process.env.PORT) || 8080;
+  server.listen(port, () => console.log(`${GAME_NAME} running at http://localhost:${port}`));
+}

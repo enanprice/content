@@ -1,0 +1,72 @@
+# CHANGES: Unearthed → SPIKEWALL
+
+The old game (Unearthed: name someone born in a given decade, dig for points) has been replaced by SPIKEWALL, a daily 20-question trivia run between closing spike walls. This file records what existed before, what happened to each piece, every judgement call I made where the brief was ambiguous, and what's still missing.
+
+## 1. Audit of the old site
+
+Unearthed was a single static page (`unearthed/index.html`, about 1,000 lines of vanilla JS, no build step, no server) plus a 47 MB generated answer bank and the Python scripts that harvested it from Wikidata.
+
+| Old feature | Where it lived | What it is now |
+|---|---|---|
+| Daily numbered set, the same for everyone | `DAY` counter from 1 Dec 2026, seeded draw | The daily maze: 20 questions per Europe/London date, from `data/questions/YYYY-MM-DD.json` |
+| "Seven random drawers": unranked replay any time | `play("random", true)` | **Practice run**: 20 questions from the practice set plus finished days, same rules, never saved. On the start screen and the results screen |
+| Resume after refresh | localStorage per day | Server-side run; a refresh mid-question resumes with the **server's** remaining time |
+| Question timer (25 s, client-side) | `setInterval` | 10 s for chambers 1–10, 5 s for 11–20, enforced on the server (`shared/engine.js`) |
+| Sound effects with a mute button, choice remembered | `Sound` object, `unearthed-muted` key | `client/audio.js`: same pattern (`spikewall-muted` key), muted until the first tap, Web Audio synth with hooks for real files |
+| Share: clipboard, textarea fallback, toast | `#share`, `#sharebox`, `toast()` | Same code path (`copyShare()` in `client/main.js`) with the emoji grid |
+| Results: total, rank tier, per-answer ledger | `#screen-end` | Results sheet: score, average time, the question that ended the run with its answer and explanation, stats, leaderboard, countdown |
+| Reduced-motion support | CSS media query + `REDUCED` flag | Kept in CSS and extended into the canvas (no shake, no camera glide, fewer particles, gentler flicker) |
+| Keyboard play (Enter to submit) | form submit | Keys 1–4 and A–D answer, Enter starts, M mutes, full Tab order with visible focus |
+| Toast messages | `.toast` | Kept, restyled as parchment |
+
+**Not in the old site, so nothing to preserve:** accounts, a leaderboard, streaks, stats, settings, ads, analytics, legal pages. The brief asked for a leaderboard, streaks and stats, so those are new. There are still no accounts, ads, analytics or legal pages.
+
+## 2. Decisions and assumptions
+
+**Added a small Node server.** "Keep the existing stack" and "never send answers to the client" conflict: a static page can't hide answers or own a clock. I kept the stack (vanilla JS, ES modules, no framework, no build step) and added a dependency-free server using only Node's `http` module (`server/`). The game rules live in `shared/` and run unchanged on the server, in the tests and in the browser demo.
+
+**Identity is an anonymous signed cookie.** There were no accounts. Each browser gets an HMAC-signed, HttpOnly `sw_pid` cookie (400 days). The obvious hole: clearing cookies or switching browser gives a new player and a second run. Closing it needs real accounts, which is out of scope.
+
+**Storage is a JSON file** (`data/state/runs.json`, written atomically via rename). Fine for one server process. To scale out, replace `server/store.js`. Its interface is four functions: `get`, `put`, `forDate`, `forPlayer`.
+
+**When the clock runs.** The server stamps `servedAt` when it hands out a question and accepts an answer up to the limit plus 300 ms of network grace. A correct answer that arrives late is treated as wrong (crushed), as the brief says. Questions are served only after the 3-2-1 countdown and after each sprint between chambers, so the animations are never on the clock. Time between chambers is unlimited, but the next question isn't visible yet, so waiting gains nothing.
+
+**Display clock vs real clock.** The on-screen number is computed from the server's `remainingMs` minus half the request's round trip. When it reaches zero, the client waits out the grace period, then asks the server what happened. The device's clock is never used in the real game, so changing it does nothing.
+
+**Midnight.** A run belongs to the London date it started on. A run started at 23:59 keeps its own questions after midnight. A run left untouched between chambers for 10 minutes past the date change ends where it stood (reason `abandoned`, score kept).
+
+**Scoring and tie-breaks.** Score = chambers survived (0–20), derived on the server; the client never reports a score. Average answer time = the mean over correct answers only, because a wrong answer's time isn't survival time. Leaderboard order: score, then lower total time over correct answers, then whoever finished first.
+
+**Streak** = consecutive London days on which you started a run. Starting counts, since starting uses up the day's attempt.
+
+**Option shuffle.** Each player's option order for each round is seeded by `date|player|round`. The client sends the slot it pressed (0–3), and the server maps it back. Two players comparing screens won't see the same positions.
+
+**Missing days.** If a date has no file, the server builds a stand-in from questions that are already public (finished days and the practice set), seeded by the date, so everyone still gets the same 20. It never borrows from a future day; an earlier draft did, and that would have leaked tomorrow's questions. There's a test for this.
+
+**Practice.** Practice draws only on public questions, so `/api/practice` sends them with answers and the browser judges the run. That's harmless because those answers are already public. Practice never touches stats or the leaderboard.
+
+**Demo build for static hosting.** The shared preview link can't run a server, so `npm run build-demo` produces `dist/demo/`, which bundles the questions and runs the same rules in the browser. It's labelled as a demo on screen, and it is not cheat-proof. The real server never serves `dist/`, so the answers can't leak from a normal deployment.
+
+**Score migration.** Old scores were "feet dug", 0 to about 700 a night, stored only in each player's browser (`unearthed-born2-*` keys). They're a different game in a different unit and nothing was stored server-side, so there is nothing meaningful to convert. New scores are 0–20 and start fresh. The old keys are left in place, unused, and are harmless.
+
+**The runner is a procedural canvas skeleton, not a sprite sheet.** One rig of about 12 joint angles drives all six states (idle, run, panic, sprint, crushed, escape), plus a "ready" crouch for the countdown. States cross-fade, so nothing pops. The run cycle is continuous (infinitely many frames, not 8), and the scarf is a 10-point verlet chain that streams back at speed. There are no frame assets to draw or preload, and it stays crisp at any size. The cost: it has less hand-drawn character than a good sprite sheet. To swap one in later, replace `runner.draw()`; the state machine doesn't care.
+
+**The crush stays non-graphic.** The walls slam, dust billows, a strip of scarf tears off and flutters down, the runner fades to a flat silhouette, and the screen goes to black. No blood and no squashing. The wall rust was redrawn as vertical run-off streaks after the first version looked like splatter under the red late-round grade.
+
+**Flashing.** The red pulse in the last 3 seconds is a 1 Hz sine on a vignette, not a flash. Torch flicker is small-area and low-amplitude. Nothing alternates more than 3 times a second.
+
+**Sound** is synthesised with Web Audio. Every effect is a named hook in `SOUND_FILES` (`client/audio.js`); give it a URL and the file plays instead.
+
+**The name is one constant.** `GAME_NAME` in `shared/config.js`. The HTML contains `%GAME_NAME%` placeholders that the server and the demo build fill in, and the client also sets the title and logo from the constant. README and CHANGES name the game in prose; edit those by hand if it's ever renamed.
+
+**Question quality.** All 80 questions (60 daily, 20 practice) are new. Two are flagged with a `_check` note for a human fact-check, and `validate-questions` prints them. While testing I found and fixed one of my own errors: "Frankly, my dear…" is not the last line of *Gone with the Wind* ("Tomorrow is another day" is), so the question now asks which film the line is from.
+
+## 3. Removed
+
+- `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in git history (last commit `f9b52f1`) if anyone wants it back.
+
+## 4. Known limits
+
+- No real accounts, so the one-run-a-day rule is per browser, not per person.
+- Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.
+- The demo build and practice runs judge answers in the browser. That's fine for what they are, and both are labelled.

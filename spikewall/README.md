@@ -1,0 +1,134 @@
+# SPIKEWALL
+
+**20 chambers. One run a day.**
+
+You're a runner trapped in a stone maze. In every chamber two spike walls grind in from the sides, and the only way to push them back is to answer the trivia question before they meet. Get it wrong, or run out of time, and they close. Get all 20 and you escape.
+
+- Same 20 questions for everyone each day; the day turns over at midnight UK time.
+- Chambers 1–5 are easy, 6–10 medium, 11–15 hard, 16–20 brutal.
+- 10 seconds per question for chambers 1–10, then 5 seconds.
+- Score = chambers survived (0–20). Ties go to the lower total answer time.
+- One run per player per day. Refreshing or going offline doesn't buy you another go.
+
+## Run it
+
+Needs Node 20 or newer. There's nothing to install.
+
+```bash
+npm start
+```
+
+Then open http://localhost:8080.
+
+| Command | What it does |
+|---|---|
+| `npm start` | Serves the game and its API on `PORT` (default 8080) |
+| `npm test` | Unit and HTTP tests (`node --test`) |
+| `npm run validate-questions` | Checks every question file. Run it before every deploy |
+| `npm run build-demo` | Builds a static, serverless copy in `dist/demo/` (see below) |
+
+Optional environment variables:
+
+- `PORT`: the port to listen on.
+- `SPIKEWALL_SECRET`: signs player cookies. If unset, one is generated into `data/state/.secret`; keep it stable or everyone gets a new identity.
+- `SPIKEWALL_DATA`: where `questions/`, `practice.json` and `state/` live (default `data/`).
+- `SPIKEWALL_CLOCK_OFFSET_MS`: shifts the server clock, for testing midnight by hand.
+
+Runs are saved in `data/state/runs.json`, which is gitignored.
+
+### The demo build
+
+`npm run build-demo` writes a static copy to `dist/demo/` for hosting with no server, such as a preview link. It bundles the questions and their answers and runs the same rules in the browser, so it says "Demo" on screen and is **not cheat-proof**. Never deploy `dist/` as the real game. The real server doesn't serve it.
+
+## How it fits together
+
+```
+shared/     rules used everywhere: config, London dates, seeded RNG, question validation, the run engine, the service API
+server/     Node http server: static files, JSON API, signed cookie identity, rate limits, JSON file store
+client/     the page: state machine (main.js), canvas scene, procedural runner, Web Audio, API client
+data/       questions/YYYY-MM-DD.json (one file per day), practice.json, TEMPLATE.json
+scripts/    validate-questions.js, build-demo.js
+test/       node:test suites
+```
+
+The server is the only thing that knows the answers. It stamps the time it serves each question, judges each answer against that stamp, and works out the score itself. The client sends which button you pressed and draws whatever the server says happened. The countdown on screen is only a display.
+
+API (all JSON, identity via the `sw_pid` cookie): `GET /api/session`, `POST /api/run/start`, `POST /api/run/serve`, `POST /api/run/answer {round, slot}`, `GET /api/run/state`, `GET /api/leaderboard`, `GET /api/stats`, `GET /api/practice`, `GET /api/health`.
+
+## Adding tomorrow's maze
+
+1. Copy `data/TEMPLATE.json` to `data/questions/YYYY-MM-DD.json`, using the UK date it should run.
+2. Fill in exactly 20 questions, one per round, in this shape:
+
+```json
+[
+  {
+    "id": "2026-12-06-r01",
+    "date": "2026-12-06",
+    "round": 1,
+    "difficulty": "easy",
+    "category": "geography",
+    "question": "What is the capital of Canada?",
+    "options": ["Toronto", "Ottawa", "Vancouver", "Montreal"],
+    "answerIndex": 1,
+    "explanation": "Ottawa was chosen in 1857, partly as a compromise between Toronto and Montreal.",
+    "source": "https://en.wikipedia.org/wiki/Ottawa"
+  }
+]
+```
+
+| Field | Rule |
+|---|---|
+| `id` | Unique. Convention: `DATE-rNN` |
+| `date` | Must match the file name |
+| `round` | 1–20, each exactly once |
+| `difficulty` | Must match the round: 1–5 `easy`, 6–10 `medium`, 11–15 `hard`, 16–20 `brutal` |
+| `options` | Exactly 4, no duplicates (case and punctuation are ignored when comparing) |
+| `answerIndex` | 0–3, the position in `options` as written. Players see the options shuffled, so put the answer anywhere |
+| `explanation` | One line, shown after a crush |
+| `source` | Optional link |
+| `_check` | Optional note that a fact needs checking; the validator lists these |
+
+3. Run `npm run validate-questions`. It checks the count, rounds, tiers, options and answer index, and rejects any question used in the previous 60 days.
+4. Deploy, or just drop the file in: the server rereads the folder every minute.
+
+If a day has no file, the game builds a stand-in from finished days and the practice set, so it never breaks. But write the file.
+
+## Tuning timers and difficulty
+
+Everything lives in `shared/config.js`:
+
+```js
+TIMER_EARLY: 10,        // seconds per question before LATE_ROUND_START
+TIMER_LATE: 5,          // seconds per question from LATE_ROUND_START
+LATE_ROUND_START: 11,   // also when the red grade and frantic runner kick in
+NETWORK_GRACE_MS: 300,  // how late an answer may arrive and still count
+TIERS: [...]            // which rounds are easy / medium / hard / brutal
+ANSWER_RATE, API_RATE   // rate limits (token buckets: capacity, refills per second)
+```
+
+The server, the client and the validator all read this file, so a change applies everywhere. Changing the tiers invalidates existing question files, and the validator will tell you which ones.
+
+## Manual QA checklist
+
+Run through these before a release. DevTools device mode on a phone size is fine for most.
+
+- [ ] **Slow network.** DevTools → Network → "Slow 3G". Start a run and answer with about 1 second left. It should count; the display subtracts half the round trip and the server allows 300 ms. Answer right at 0: crushed, with the right answer shown.
+- [ ] **Tab backgrounding.** Mid-question, switch tabs for longer than the time left, then come back. You should be crushed immediately, not handed a fresh timer.
+- [ ] **Double-tap.** Tap two answers as fast as you can. Only the first counts; the second plate doesn't react.
+- [ ] **Refresh mid-question.** Refresh with about 6 seconds left. The same question comes back with about 6 seconds, not 10, and a "the walls kept moving" toast.
+- [ ] **Refresh between chambers.** Refresh during the sprint. You get "Continue: chamber N", and the clock only starts after the countdown.
+- [ ] **Close and reopen after finishing.** The results come back. No new run until tomorrow.
+- [ ] **Device clock change.** Move the phone's clock forward an hour mid-run. Nothing changes, because the game only uses the server's clock.
+- [ ] **First visit at 23:59:55.** Start the server with `SPIKEWALL_CLOCK_OFFSET_MS` set to put it just before midnight, e.g. `SPIKEWALL_CLOCK_OFFSET_MS=$(node -e 'console.log(Date.parse("2026-12-03T23:59:55Z")-Date.now())') npm start`. Start a run. It keeps 3 December's questions after midnight. The results then say "The next maze is open", and the button takes you to 4 December. In summer, use 22:59:55Z, because London is on BST.
+- [ ] **Offline mid-run.** Turn on airplane mode, answer, turn it back off. You see "Lost the connection", then "Reconnected", and the server's verdict stands.
+- [ ] **Keyboard only.** Tab to Start, press Enter, answer with 1–4 or A–D, press M to mute, and Tab through the results. Focus is always visible.
+- [ ] **Screen reader.** Each question and its options are announced, then "5 seconds" and "3 seconds" warnings, then the result.
+- [ ] **Reduced motion.** Turn on "reduce motion" in the OS. No shake, no camera glide; the walls still close, because they're the timer.
+- [ ] **Sound.** Silent until the first tap, then on. Mute, reload: still muted.
+- [ ] **Share.** Copy the result and paste it somewhere. It reads `SPIKEWALL YYYY-MM-DD`, then `N/20` with 20 squares, then the time line.
+- [ ] **Landscape tablet and desktop.** The layout centres, and the walls still start at the screen edges.
+
+## Accessibility notes
+
+Answers are real buttons with keyboard shortcuts. Right and wrong are marked with ✓/✗ and words, never colour alone. Text meets WCAG AA contrast. Live regions announce questions, warnings and results. The last-3-seconds pulse is 1 Hz, well under the 3-flashes-a-second limit. See CHANGES.md for the reasoning behind every design and anti-cheat decision.

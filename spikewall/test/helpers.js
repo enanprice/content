@@ -1,0 +1,34 @@
+import { loadAllDays, loadPractice } from "../server/questions-store.js";
+import { questionsForDate } from "../shared/questions.js";
+import { makeService } from "../shared/service.js";
+import { optionOrder } from "../shared/rng.js";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const DATA = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
+export const DAYS = loadAllDays(join(DATA, "questions"));
+export const PRACTICE = loadPractice(join(DATA, "practice.json"));
+
+export function memoryStore() {
+  const runs = {};
+  return {
+    get: (d, p) => runs[`${d}|${p}`] || null,
+    put: r => (runs[`${r.date}|${r.playerId}`] = r),
+    forDate: d => Object.values(runs).filter(r => r.date === d),
+    forPlayer: p => Object.values(runs).filter(r => r.playerId === p)
+  };
+}
+
+/** A service on a fake clock you can move with `clock.t`. */
+export function testService(startIso = "2026-12-03T12:00:00Z") {
+  const clock = { t: Date.parse(startIso) };
+  const store = memoryStore();
+  const service = makeService({ store, questions: { forDate: d => questionsForDate(d, DAYS, PRACTICE) }, clock: () => clock.t });
+  return { clock, store, service };
+}
+
+/** The button a given player should press to answer the current round correctly. */
+export function rightSlot(date, playerId, round) {
+  const q = questionsForDate(date, DAYS, PRACTICE)[round - 1];
+  return optionOrder(date, playerId, round).indexOf(q.answerIndex);
+}

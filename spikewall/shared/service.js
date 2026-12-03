@@ -1,0 +1,75 @@
+// The game's API, independent of HTTP. The Node server wraps it; the offline demo runs it in the browser.
+// `store` keeps runs, `questions.forDate(date)` returns the day's 20 questions, `clock()` returns ms.
+import { CONFIG } from "./config.js";
+import { londonDate, msUntilNextLondonMidnight, addDays } from "./date.js";
+import { createRun, serveRound, settleTimeout, submitAnswer, publicView, compareRuns, playerStats, isOver, averageMs, abandonRun } from "./engine.js";
+
+// A run belongs to the UK date it started on. One started at 23:59 keeps its own questions after
+// midnight, as long as the player is still at it; a run left untouched this long is over.
+const CARRY_OVER_MS = 10 * 60 * 1000;
+
+export function makeService({ store, questions, clock = Date.now }) {
+  const today = () => londonDate(clock());
+  const tag = id => "Runner " + String(id).slice(0, 4).toUpperCase();
+
+  function load(playerId) {
+    const now = clock(), date = today();
+    let run = store.get(date, playerId);
+    if (!run) {
+      const prev = store.get(addDays(date, -1), playerId);
+      if (prev && !isOver(prev)) {
+        if (settleTimeout(prev, now)) store.put(prev);
+        if (!isOver(prev) && now - (prev.updatedAt || prev.createdAt) > CARRY_OVER_MS) { abandonRun(prev, now); store.put(prev); }
+        if (!isOver(prev)) run = prev;
+      }
+    }
+    if (run && settleTimeout(run, now)) store.put(run);  // the walls closed while they were away
+    return { date, run, qs: questions.forDate(run ? run.date : date) };
+  }
+  const view = (run, qs) => publicView(run, qs, clock());
+
+  return {
+    /** Everything the page needs on load: today's date, time to the next maze, and any run in progress. */
+    session(playerId) {
+      const { date, run, qs } = load(playerId);
+      return { date, msToNext: msUntilNextLondonMidnight(clock()), you: tag(playerId), config: CONFIG, run: run ? view(run, qs) : null };
+    },
+    /** Begin today's run. Starting counts as the attempt: calling it again returns the same run. */
+    start(playerId) {
+      const { date, run, qs } = load(playerId);
+      if (run) return { run: view(run, qs) };
+      return { run: view(store.put(createRun(date, playerId, clock())), qs) };
+    },
+    /** Show the current question and start its clock (only once; asking again never resets it). */
+    serve(playerId) {
+      const { run, qs } = load(playerId);
+      if (!run) return { error: "no-run", status: 409 };
+      if (!isOver(run)) { serveRound(run, clock()); run.updatedAt = clock(); store.put(run); }
+      return { run: view(run, qs) };
+    },
+    answer(playerId, body) {
+      const { run, qs } = load(playerId);
+      if (!run) return { error: "no-run", status: 409 };
+      const round = Number(body && body.round), slot = Number(body && body.slot);
+      const result = submitAnswer(run, { round, slot }, qs, clock());
+      if (!result.ok) return { error: result.error, status: 409, run: view(run, qs) };
+      run.updatedAt = clock();
+      store.put(run);
+      const q = qs[round - 1];
+      return { outcome: result.outcome, correctSlot: result.correctSlot, explanation: q.explanation, run: view(run, qs) };
+    },
+    state(playerId) {
+      const { run, qs } = load(playerId);
+      return { run: run ? view(run, qs) : null, msToNext: msUntilNextLondonMidnight(clock()) };
+    },
+    leaderboard(date, playerId, limit = 20) {
+      const runs = store.forDate(date || today()).filter(isOver).sort(compareRuns);
+      const rows = runs.map((r, i) => ({ rank: i + 1, name: tag(r.playerId), score: r.score, totalMs: r.totalMs,
+                                         averageMs: averageMs(r), escaped: r.status === "escaped", you: r.playerId === playerId }));
+      return { date: date || today(), total: rows.length, top: rows.slice(0, limit), you: rows.find(r => r.you) || null };
+    },
+    stats(playerId) {
+      return playerStats(store.forPlayer(playerId), today());
+    }
+  };
+}
