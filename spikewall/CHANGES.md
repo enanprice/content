@@ -83,7 +83,7 @@ Multiple choice was replaced with typed answers, at the owner's request. Notes o
 
 ## 4. Removed
 
-- `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in git history (last commit `f9b52f1`) if anyone wants it back.
+- `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
 ## 5. Known limits
 
