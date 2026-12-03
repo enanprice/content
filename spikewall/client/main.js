@@ -20,8 +20,8 @@ export const S = Object.freeze({
 const $ = id => document.getElementById(id);
 const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const plates = [...document.querySelectorAll(".plate")];
-const KEYS = { 1: 0, 2: 1, 3: 2, 4: 3, a: 0, b: 1, c: 2, d: 3 };
+const form = $("answer-form"), input = $("answer"), note = $("answer-note");
+const HINT = note.textContent;
 
 const audio = createAudio();
 const scene = createScene($("scene"), { reduced: REDUCED });
@@ -66,7 +66,7 @@ function applyBranding() {
   for (const el of document.querySelectorAll(".logo, .fatal-screen h2")) el.textContent = GAME_NAME;
   document.querySelector(".tagline").textContent = GAME_TAGLINE;
   $("rules").textContent = `Chambers 1–${CONFIG.LATE_ROUND_START - 1}: ${CONFIG.TIMER_EARLY} seconds each. ` +
-    `${CONFIG.LATE_ROUND_START}–${CONFIG.ROUNDS}: ${CONFIG.TIMER_LATE}. Keys 1–4 or A–D.`;
+    `${CONFIG.LATE_ROUND_START}–${CONFIG.ROUNDS}: ${CONFIG.TIMER_LATE}. Type the answer; small typos are forgiven.`;
 }
 
 function setMute() {
@@ -107,10 +107,18 @@ function showPlay(on) {
   $("play").setAttribute("aria-hidden", on ? "false" : "true");
   $("timer").classList.toggle("show", on);
 }
-function resetPlates() {
-  for (const p of plates) { p.classList.remove("picked", "right", "wrong", "dim"); p.removeAttribute("aria-disabled"); }
+// The input is never disabled while you play: on phones that would drop the keyboard between
+// chambers. Instead the form is marked locked and submissions are ignored outside a live question.
+function resetAnswer() {
+  form.classList.remove("pending", "right", "wrong", "locked");
+  input.value = ""; note.textContent = HINT;
 }
-function lockPlates() { for (const p of plates) p.setAttribute("aria-disabled", "true"); }
+function lockAnswer() { form.classList.add("locked"); }
+function verdict(kind, text) {
+  form.classList.remove("pending");
+  form.classList.add(kind);
+  note.textContent = text;
+}
 
 function toIntro(kind, round = 1) {
   setState(S.INTRO);
@@ -139,6 +147,10 @@ async function onStart() {
   if (state !== S.INTRO) return;
   audio.unlock(); setMute();
   $("start").disabled = true;
+  // Focus the answer box inside the tap itself: phones only open the keyboard for a user gesture.
+  showPlay(true); resetAnswer(); lockAnswer();
+  input.placeholder = "Get ready…";
+  input.focus({ preventScroll: true });
   let r;
   try { r = await game.api.start(); } catch { return connectionLost(); }
   if (!r.run) return fatal("The maze didn't open. Refresh to try again.");
@@ -181,8 +193,8 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   $("q-text").textContent = q.text;
   $("q-tier").textContent = q.difficulty;
   $("q-cat").textContent = q.category;
-  q.options.forEach((o, i) => { plates[i].querySelector(".txt").textContent = o; plates[i].setAttribute("aria-label", `${i + 1}, ${o}`); });
-  resetPlates();
+  resetAnswer();
+  input.placeholder = "Type your answer";
   $("play").classList.remove("away");
   setChamber(q.round, q.round - 1);
   scene.setRound(q.round);
@@ -190,32 +202,33 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   scene.question(rem / game.limit, rem);
   audio.grindStart();
   const seconds = Math.round(rem / 1000);
-  say(`Chamber ${q.round} of ${CONFIG.ROUNDS}. ${seconds} seconds. ${q.text} ` + q.options.map((o, i) => `${i + 1}: ${o}.`).join(" "));
+  say(`Chamber ${q.round} of ${CONFIG.ROUNDS}. ${seconds} seconds. ${q.text}`);
   if (resumed) toast(`Back in chamber ${q.round}. The walls kept moving.`, 3000);
-  // Keyboard players keep focus on the plates; otherwise put it on the first plate.
-  if (!document.activeElement || !document.activeElement.classList.contains("plate")) plates[0].focus({ preventScroll: true });
+  if (document.activeElement !== input) input.focus({ preventScroll: true });
 }
 
-async function pick(slot) {
+async function submit() {
   if (state !== S.QUESTION_ACTIVE || game.expiring) return;
+  const text = input.value.trim();
+  if (!text) { note.textContent = "Type an answer first."; return; }
   setState(S.ANSWER_PENDING);
   audio.unlock(); setMute();
-  lockPlates();
-  plates[slot].classList.add("picked");
+  form.classList.add("pending", "locked");
   const round = game.q.round;
   let res;
-  try { res = await game.api.answer({ round, slot }); } catch { return connectionLost(); }
+  try { res = await game.api.answer({ round, text }); } catch { return connectionLost(); }
+  if (res.error === "empty-answer") { setState(S.QUESTION_ACTIVE); form.classList.remove("pending", "locked"); return; }
   if (res.error) return resync(res.run);
   game.run = res.run;
-  if (res.outcome === "correct") return onCorrect(res, slot);
-  return onCrushed(res, slot);
+  if (res.outcome === "correct") return onCorrect(res);
+  return onCrushed(res);
 }
 
-async function onCorrect(res, slot) {
+async function onCorrect(res) {
   setState(S.ANSWER_CORRECT_TRANSITION);
   $("timer").classList.remove("show");
-  plates[slot].classList.remove("picked"); plates[slot].classList.add("right");
-  plates.forEach((p, i) => { if (i !== slot) p.classList.add("dim"); });
+  // Say when a typo was forgiven, so nobody wonders whether the game is being generous to others.
+  verdict("right", res.fuzzy ? `✓ Counted as ${res.answer} (typo forgiven)` : `✓ ${res.answer}`);
   audio.play("chime"); audio.grindStop();
   const run = res.run;
   if (run.status === "escaped") {
@@ -228,7 +241,7 @@ async function onCorrect(res, slot) {
     audio.play("fanfare");
     return showResults(run);
   }
-  say(`Correct. On to chamber ${run.round}.`);
+  say(`Correct${res.fuzzy ? `, counted as ${res.answer}` : ""}. On to chamber ${run.round}.`);
   setTimeout(() => $("play").classList.add("away"), 380);
   await scene.correct(run.round);
   setChamber(run.round, run.round - 1, true);
@@ -236,13 +249,14 @@ async function onCorrect(res, slot) {
   await serveNext();
 }
 
-async function onCrushed(res, slot) {
+async function onCrushed(res) {
   setState(S.CRUSHED);
   $("timer").classList.remove("show");
   audio.grindStop();
-  if (slot != null && res.outcome !== "late") { plates[slot].classList.remove("picked"); plates[slot].classList.add("wrong"); }
-  if (res.correctSlot != null) plates[res.correctSlot].classList.add("right");
   const last = res.run.last;
+  const answer = res.answer || (last && last.answer) || "";
+  const timedOut = res.outcome === "late" || (last && (last.reason === "timeout" || last.reason === "late"));
+  verdict("wrong", timedOut ? `✗ Out of time. It was ${answer}` : `✗ It was ${answer}`);
   say(res.outcome === "late" || (last && last.reason === "timeout") ? "Out of time. The walls closed." : `Wrong. The answer was ${last ? last.answer : "different"}.`, true);
   await sleep(REDUCED ? 300 : 650);
   await scene.crush();
@@ -253,18 +267,18 @@ async function onCrushed(res, slot) {
 async function expire() {
   if (game.expiring) return;
   game.expiring = true;
-  lockPlates();
+  lockAnswer();
   await sleep(CONFIG.NETWORK_GRACE_MS + 120);
   let s;
   try { s = await game.api.state(); } catch { return connectionLost(); }
   if (state !== S.QUESTION_ACTIVE) return;
   if (s.run && (s.run.status === "crushed" || s.run.status === "escaped")) {
     game.run = s.run;
-    return onCrushed({ run: s.run, outcome: "late", correctSlot: null }, null);
+    return onCrushed({ run: s.run, outcome: "late" });
   }
   if (s.run && s.run.question) {             // our clock ran fast: trust the server's
     game.expiring = false;
-    resetPlates();
+    form.classList.remove("locked", "pending");
     game.deadline = performance.now() + s.run.remainingMs;
     if (s.run.remainingMs <= 0) setTimeout(expire, 200);
     return;
@@ -282,14 +296,14 @@ async function resync(run) {
   if (!r) return toIntro("new");
   const active = [S.QUESTION_ACTIVE, S.ANSWER_PENDING, S.ANSWER_CORRECT_TRANSITION, S.COUNTDOWN].includes(state);
   if (r.status === "crushed") {
-    if (active) return onCrushed({ run: r, outcome: "late", correctSlot: null }, null);
+    if (active) return onCrushed({ run: r, outcome: "late" });
     return route(r);
   }
   if (r.status === "escaped") return route(r);
   if (r.question) {
     if (game.q && game.q.round === r.question.round && (state === S.QUESTION_ACTIVE || state === S.ANSWER_PENDING)) {
       game.deadline = performance.now() + r.remainingMs;
-      if (state === S.ANSWER_PENDING) { setState(S.QUESTION_ACTIVE); resetPlates(); }
+      if (state === S.ANSWER_PENDING) { setState(S.QUESTION_ACTIVE); form.classList.remove("locked", "pending"); }
       return;
     }
     scene.jumpTo(r.question.round);
@@ -344,6 +358,7 @@ function shareText(run) {
 
 async function showResults(run) {
   setState(S.RESULTS);
+  input.blur();                                   // let the phone keyboard go
   audio.grindStop();
   showPlay(false);
   $("intro").hidden = true;
@@ -364,7 +379,9 @@ async function showResults(run) {
     fatalBox.hidden = false;
     $("fatal-q").textContent = `Chamber ${run.last.round}: ${run.last.text}`;
     $("fatal-a").textContent = `Answer: ${run.last.answer}`;
-    $("fatal-you").textContent = run.last.yourAnswer && reason === "wrong" ? `✗ You picked: ${run.last.yourAnswer}` : reason === "abandoned" ? "" : "✗ You ran out of time.";
+    $("fatal-you").textContent = run.last.yourAnswer && reason === "wrong" ? `✗ You typed: ${run.last.yourAnswer}` : reason === "abandoned" ? "" : "✗ You ran out of time.";
+    const also = (run.last.accept || []).filter(a => /[a-z]/i.test(a));
+    $("fatal-also").textContent = also.length ? `Also accepted: ${also.join(", ")}` : "";
     $("fatal-why").textContent = run.last.explanation;
   } else fatalBox.hidden = true;
 
@@ -508,12 +525,12 @@ $("back-daily").addEventListener("click", backToDaily);
 $("share").addEventListener("click", copyShare);
 $("new-day").addEventListener("click", () => { scene.clearFade(); loadSession(); });
 $("mute").addEventListener("click", () => { audio.toggle(); setMute(); });
-plates.forEach((p, i) => p.addEventListener("click", () => pick(i)));
+form.addEventListener("submit", e => { e.preventDefault(); submit(); });
 document.addEventListener("keydown", e => {
   if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
   const k = e.key.toLowerCase();
-  if (k in KEYS && (state === S.QUESTION_ACTIVE)) { e.preventDefault(); pick(KEYS[k]); return; }
-  if (k === "m" && !(e.target instanceof HTMLTextAreaElement)) { audio.toggle(); setMute(); }
+  const typing = e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement;
+  if (k === "m" && !typing) { audio.toggle(); setMute(); }
 });
 // First tap or key anywhere turns the sound on (unless muted before).
 for (const ev of ["pointerdown", "keydown"]) window.addEventListener(ev, () => { audio.unlock(); setMute(); }, { once: true });
@@ -525,6 +542,15 @@ document.addEventListener("visibilitychange", () => {
 });
 window.addEventListener("online", () => { if (game.offline) toast("Back online. Reconnecting…"); });
 addEventListener("resize", onResize);
+// Keep the answer box above the on-screen keyboard: size the page to the visible area.
+function fitViewport() {
+  const vv = window.visualViewport; if (!vv) return;
+  const root = document.documentElement.style;
+  root.setProperty("--app-h", vv.height + "px");
+  root.setProperty("--app-top", vv.offsetTop + "px");
+  document.body.classList.toggle("tight", vv.height < 600);
+}
+if (window.visualViewport) { visualViewport.addEventListener("resize", fitViewport); visualViewport.addEventListener("scroll", fitViewport); fitViewport(); }
 if (window.ResizeObserver) new ResizeObserver(measureStage).observe($("runner-space"));
 
 // ---------- boot: nothing is clickable until the scene, sounds and fonts are ready ----------

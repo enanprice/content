@@ -25,8 +25,3 @@ export function seededShuffle(items, seed) {
   }
   return out;
 }
-
-/** The order a given player sees the 4 options of a given round in: display slot -> original index. */
-export function optionOrder(date, playerId, round) {
-  return seededShuffle([0, 1, 2, 3], `${date}|${playerId}|${round}`);
-}

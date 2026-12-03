@@ -1,7 +1,6 @@
 import { loadAllDays, loadPractice } from "../server/questions-store.js";
 import { questionsForDate } from "../shared/questions.js";
 import { makeService } from "../shared/service.js";
-import { optionOrder } from "../shared/rng.js";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -27,8 +26,8 @@ export function testService(startIso = "2026-12-03T12:00:00Z") {
   return { clock, store, service };
 }
 
-/** The button a given player should press to answer the current round correctly. */
-export function rightSlot(date, playerId, round) {
-  const q = questionsForDate(date, DAYS, PRACTICE)[round - 1];
-  return optionOrder(date, playerId, round).indexOf(q.answerIndex);
+/** What to type to answer a round correctly. */
+export function rightText(date, round) {
+  return questionsForDate(date, DAYS, PRACTICE)[round - 1].answer;
 }
+export const WRONG = "definitely not this";

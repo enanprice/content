@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <title>%GAME_NAME%</title>
 <meta name="description" content="%GAME_NAME%: %GAME_TAGLINE% Answer trivia to hold back the spike walls. Wrong or too slow and they close.">
 <meta property="og:title" content="%GAME_NAME%">
@@ -43,12 +43,17 @@
       <div class="runner-space" id="runner-space">
         <div class="countdown" id="countdown" aria-hidden="true"></div>
       </div>
-      <div class="plates" id="plates" role="group" aria-label="Answers. Press 1 to 4, or A to D.">
-        <button class="plate" type="button" data-slot="0"><span class="rune" aria-hidden="true">ᚠ</span><span class="key" aria-hidden="true">1·A</span><span class="txt"></span><span class="mark" aria-hidden="true"></span></button>
-        <button class="plate" type="button" data-slot="1"><span class="rune" aria-hidden="true">ᚢ</span><span class="key" aria-hidden="true">2·B</span><span class="txt"></span><span class="mark" aria-hidden="true"></span></button>
-        <button class="plate" type="button" data-slot="2"><span class="rune" aria-hidden="true">ᚦ</span><span class="key" aria-hidden="true">3·C</span><span class="txt"></span><span class="mark" aria-hidden="true"></span></button>
-        <button class="plate" type="button" data-slot="3"><span class="rune" aria-hidden="true">ᚨ</span><span class="key" aria-hidden="true">4·D</span><span class="txt"></span><span class="mark" aria-hidden="true"></span></button>
-      </div>
+      <!-- The phone's own autocorrect is off on purpose: everyone gets the same, fairer matching (shared/match.js). -->
+      <form class="answer" id="answer-form" autocomplete="off" novalidate>
+        <label class="sr-only" for="answer">Your answer</label>
+        <div class="answer-row">
+          <input class="answer-input" id="answer" type="text" inputmode="text" enterkeyhint="go" maxlength="60"
+                 autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
+                 placeholder="Type your answer" aria-describedby="answer-note">
+          <button class="answer-go" id="answer-go" type="submit">Go</button>
+        </div>
+        <p class="answer-note" id="answer-note">Enter to answer. Small typos are forgiven; numbers can be digits or words.</p>
+      </form>
     </section>
 
     <section class="intro" id="intro" hidden aria-labelledby="logo">
@@ -79,6 +84,7 @@
           <p class="fatal-a"><span class="tick" aria-hidden="true">✓</span> <span id="fatal-a"></span></p>
           <p class="fatal-you" id="fatal-you"></p>
           <p class="fatal-why" id="fatal-why"></p>
+          <p class="fatal-also" id="fatal-also"></p>
         </div>
         <div class="share-block" id="share-block">
           <pre class="grid" id="grid" aria-label="Your result as emoji squares"></pre>

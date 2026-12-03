@@ -6,13 +6,7 @@
     "difficulty": "easy",
     "category": "general knowledge",
     "question": "How many days are there in a leap year?",
-    "options": [
-      "364",
-      "365",
-      "366",
-      "367"
-    ],
-    "answerIndex": 2,
+    "answer": "366",
     "explanation": "Leap years add 29 February."
   },
   {
@@ -22,13 +16,12 @@
     "difficulty": "easy",
     "category": "science",
     "question": "What is the largest planet in our Solar System?",
-    "options": [
+    "answer": "Jupiter",
+    "reject": [
       "Saturn",
-      "Jupiter",
       "Neptune",
       "Earth"
     ],
-    "answerIndex": 1,
     "explanation": "Jupiter is more than twice as massive as all the other planets combined."
   },
   {
@@ -38,13 +31,12 @@
     "difficulty": "easy",
     "category": "geography",
     "question": "Which country is shaped like a boot?",
-    "options": [
-      "Italy",
+    "answer": "Italy",
+    "reject": [
       "Spain",
       "Greece",
       "Portugal"
     ],
-    "answerIndex": 0,
     "explanation": "Italy's peninsula looks like a boot kicking Sicily."
   },
   {
@@ -54,13 +46,15 @@
     "difficulty": "easy",
     "category": "food & nature",
     "question": "Which bird is the symbol of peace?",
-    "options": [
-      "The dove",
+    "answer": "The dove",
+    "accept": [
+      "White dove"
+    ],
+    "reject": [
       "The eagle",
       "The swan",
       "The robin"
     ],
-    "answerIndex": 0,
     "explanation": "A dove with an olive branch is an old symbol of peace."
   },
   {
@@ -70,13 +64,12 @@
     "difficulty": "easy",
     "category": "sport",
     "question": "In tennis, what is a score of zero called?",
-    "options": [
-      "Love",
+    "answer": "Love",
+    "reject": [
       "Nil",
       "Duck",
       "Blank"
     ],
-    "answerIndex": 0,
     "explanation": "Tennis scores go love, 15, 30, 40."
   },
   {
@@ -86,13 +79,16 @@
     "difficulty": "medium",
     "category": "history",
     "question": "Who painted the 'Mona Lisa'?",
-    "options": [
+    "answer": "Leonardo da Vinci",
+    "accept": [
+      "Da Vinci",
+      "Leonardo"
+    ],
+    "reject": [
       "Michelangelo",
-      "Leonardo da Vinci",
       "Raphael",
       "Botticelli"
     ],
-    "answerIndex": 1,
     "explanation": "Leonardo worked on the Mona Lisa from about 1503."
   },
   {
@@ -102,13 +98,16 @@
     "difficulty": "medium",
     "category": "science",
     "question": "Which gas do plants take in from the air to make food?",
-    "options": [
+    "answer": "Carbon dioxide",
+    "accept": [
+      "CO2"
+    ],
+    "reject": [
       "Oxygen",
       "Nitrogen",
-      "Carbon dioxide",
-      "Hydrogen"
+      "Hydrogen",
+      "Carbon monoxide"
     ],
-    "answerIndex": 2,
     "explanation": "Photosynthesis turns carbon dioxide and water into sugar using sunlight."
   },
   {
@@ -118,13 +117,15 @@
     "difficulty": "medium",
     "category": "geography",
     "question": "What is the longest river in South America?",
-    "options": [
-      "Amazon",
+    "answer": "Amazon",
+    "accept": [
+      "Amazon River"
+    ],
+    "reject": [
       "Paraná",
       "Orinoco",
       "Magdalena"
     ],
-    "answerIndex": 0,
     "explanation": "The Amazon runs about 6,400 km to the Atlantic."
   },
   {
@@ -134,13 +135,15 @@
     "difficulty": "medium",
     "category": "film & music",
     "question": "Which instrument is Jimi Hendrix famous for playing?",
-    "options": [
+    "answer": "Guitar",
+    "accept": [
+      "Electric guitar"
+    ],
+    "reject": [
       "Drums",
       "Saxophone",
-      "Electric guitar",
       "Piano"
     ],
-    "answerIndex": 2,
     "explanation": "Hendrix is widely seen as one of the greatest electric guitarists."
   },
   {
@@ -150,13 +153,13 @@
     "difficulty": "medium",
     "category": "language & words",
     "question": "What is the Latin plural of 'cactus'?",
-    "options": [
-      "Cacti",
+    "answer": "Cacti",
+    "reject": [
       "Cactae",
       "Cactuses",
-      "Cactum"
+      "Cactum",
+      "Cactus"
     ],
-    "answerIndex": 0,
     "explanation": "English allows 'cactuses' too, but the Latin plural is 'cacti'.",
     "_check": "Asks for the Latin form specifically, because 'cactuses' is also correct English."
   },
@@ -167,13 +170,17 @@
     "difficulty": "hard",
     "category": "history",
     "question": "Which people carved the city of Petra in Jordan?",
-    "options": [
-      "The Nabataeans",
+    "answer": "The Nabataeans",
+    "accept": [
+      "Nabateans",
+      "Nabataean",
+      "Nabatean"
+    ],
+    "reject": [
       "The Romans",
       "The Phoenicians",
       "The Hittites"
     ],
-    "answerIndex": 0,
     "explanation": "Petra was the Nabataean capital, cut into rose-red sandstone."
   },
   {
@@ -183,13 +190,21 @@
     "difficulty": "hard",
     "category": "science",
     "question": "Which blood type is the universal donor for red blood cells?",
-    "options": [
-      "AB positive",
-      "O negative",
-      "A negative",
-      "B positive"
+    "answer": "O negative",
+    "accept": [
+      "O neg",
+      "O minus",
+      "Type O negative",
+      "O Rh negative"
     ],
-    "answerIndex": 1,
+    "reject": [
+      "O positive",
+      "AB positive",
+      "A negative",
+      "B positive",
+      "AB negative",
+      "B negative"
+    ],
     "explanation": "O negative red cells can be given to almost anyone in an emergency."
   },
   {
@@ -199,13 +214,15 @@
     "difficulty": "hard",
     "category": "geography",
     "question": "What is the largest hot desert in the world?",
-    "options": [
+    "answer": "Sahara",
+    "accept": [
+      "Sahara Desert"
+    ],
+    "reject": [
       "Arabian",
       "Kalahari",
-      "Gobi",
-      "Sahara"
+      "Gobi"
     ],
-    "answerIndex": 3,
     "explanation": "The Sahara covers about 9 million square kilometres."
   },
   {
@@ -215,13 +232,12 @@
     "difficulty": "hard",
     "category": "sport",
     "question": "The Ryder Cup is contested in which sport?",
-    "options": [
-      "Golf",
+    "answer": "Golf",
+    "reject": [
       "Tennis",
       "Sailing",
       "Cricket"
     ],
-    "answerIndex": 0,
     "explanation": "The Ryder Cup is a golf match between Europe and the USA."
   },
   {
@@ -230,14 +246,20 @@
     "round": 15,
     "difficulty": "hard",
     "category": "food & nature",
-    "question": "Saffron comes from which part of a plant?",
-    "options": [
-      "The root",
-      "The bark",
-      "The stigma of a crocus",
-      "The seed pod"
+    "question": "Saffron comes from which part of the crocus flower?",
+    "answer": "The stigma",
+    "accept": [
+      "Stigmas",
+      "Stigmata",
+      "Crocus stigma"
     ],
-    "answerIndex": 2,
+    "reject": [
+      "Root",
+      "Bark",
+      "Seed pod",
+      "Stamen",
+      "Petal"
+    ],
     "explanation": "Each crocus flower gives just three stigmas, which is why saffron is so dear."
   },
   {
@@ -247,13 +269,17 @@
     "difficulty": "brutal",
     "category": "history",
     "question": "Who was the first Roman emperor?",
-    "options": [
+    "answer": "Augustus",
+    "accept": [
+      "Octavian",
+      "Caesar Augustus",
+      "Octavius"
+    ],
+    "reject": [
       "Julius Caesar",
-      "Augustus",
       "Nero",
       "Tiberius"
     ],
-    "answerIndex": 1,
     "explanation": "Augustus became emperor in 27 BC; Julius Caesar was dictator, never emperor."
   },
   {
@@ -263,13 +289,7 @@
     "difficulty": "brutal",
     "category": "science",
     "question": "What is the atomic number of carbon?",
-    "options": [
-      "4",
-      "6",
-      "8",
-      "12"
-    ],
-    "answerIndex": 1,
+    "answer": "6",
     "explanation": "Carbon has six protons."
   },
   {
@@ -279,13 +299,12 @@
     "difficulty": "brutal",
     "category": "film & music",
     "question": "In which 1939 film is the line 'Frankly, my dear, I don't give a damn' spoken?",
-    "options": [
-      "Gone with the Wind",
+    "answer": "Gone with the Wind",
+    "reject": [
       "The Wizard of Oz",
       "Casablanca",
       "Citizen Kane"
     ],
-    "answerIndex": 0,
     "explanation": "Rhett Butler says it to Scarlett O'Hara at the end of Gone with the Wind."
   },
   {
@@ -295,13 +314,15 @@
     "difficulty": "brutal",
     "category": "geography",
     "question": "Which is the only sea with no coastline?",
-    "options": [
-      "The Sargasso Sea",
+    "answer": "The Sargasso Sea",
+    "accept": [
+      "Sargasso"
+    ],
+    "reject": [
       "The Dead Sea",
       "The Caspian Sea",
       "The Aral Sea"
     ],
-    "answerIndex": 0,
     "explanation": "The Sargasso Sea is bounded only by ocean currents in the North Atlantic."
   },
   {
@@ -311,13 +332,12 @@
     "difficulty": "brutal",
     "category": "language & words",
     "question": "What is a word made from initials and said as a word, like 'NASA', called?",
-    "options": [
+    "answer": "An acronym",
+    "reject": [
       "An initialism",
-      "An acronym",
       "A portmanteau",
       "An abbreviation"
     ],
-    "answerIndex": 1,
     "explanation": "Initials said letter by letter, like 'BBC', are an initialism."
   }
 ]

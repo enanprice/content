@@ -1,0 +1,130 @@
+// Judging typed answers fairly. The same rules apply on every device: the page turns the phone's
+// own autocorrect off, and this decides instead.
+//
+//   - Case, accents, punctuation and a leading "the/a/an" never matter.
+//   - A trailing plural "s" never matters ("Incas" = "Inca").
+//   - Numbers can be digits or words, with or without units: "8", "eight", "8 legs",
+//     "300,000", "300 thousand", "fourteen ninety-two". Numbers must be exact (no typo slack).
+//   - Typos are forgiven in proportion to length: none up to 3 letters, 1 up to 6, 2 up to 11,
+//     3 beyond. A fuzzy match must start with the right letter. Swapped neighbours count as one.
+//   - Each question can list `accept` (other right answers) and `reject` (near misses that are
+//     wrong). If what you typed is at least as close to a rejected answer as to a right one, it's wrong.
+
+export const MAX_ANSWER_LENGTH = 60;
+
+const SMALL = { zero: 0, nought: 0, oh: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9,
+  ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19 };
+const TENS = { twenty: 20, thirty: 30, forty: 40, fourty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
+const SCALES = { hundred: 100, thousand: 1e3, million: 1e6, billion: 1e9 };
+const NUMBER_WORD = w => w in SMALL || w in TENS || w in SCALES || w === "and" || w === "a";
+
+/** Lower-case, strip accents and punctuation, drop a leading article. */
+export function normalize(s) {
+  let t = String(s ?? "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  t = t.replace(/&/g, " and ").replace(/\+/g, " plus ").replace(/(\w)\s*-\s*$/, "$1 minus");
+  t = t.replace(/['’`]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  return t.replace(/^(the|a|an) /, "");
+}
+const stem = w => (w.length > 3 && w.endsWith("s") && !w.endsWith("ss") ? w.slice(0, -1) : w);
+const squash = t => t.split(" ").map(stem).join("");
+
+/** Parse number words and digits. Returns null unless every token is part of one number. */
+function parseTokens(tokens) {
+  let total = 0, current = 0, last = null, seen = false;
+  for (const tok of tokens) {
+    if (tok === "and") continue;
+    if (/^\d+(\.\d+)?$/.test(tok)) {
+      if (last === "num" || last === "small" || last === "tens") return null;
+      current += Number(tok); last = "num"; seen = true;
+    } else if (tok in SMALL) {
+      if (last === "num" || last === "small" || (last === "tens" && SMALL[tok] >= 10)) return null;
+      current += SMALL[tok]; last = "small"; seen = true;
+    } else if (tok in TENS) {
+      if (last === "num" || last === "small" || last === "tens") return null;
+      current += TENS[tok]; last = "tens"; seen = true;
+    } else if (tok === "a" && last === null) {
+      current = 1; last = "small"; seen = true;      // "a hundred"
+    } else if (tok === "hundred") {
+      current = (current || 1) * 100; last = "scale"; seen = true;
+    } else if (tok in SCALES) {
+      total += (current || 1) * SCALES[tok]; current = 0; last = "scale"; seen = true;
+    } else return null;
+  }
+  return seen ? total + current : null;
+}
+
+/** "1989", "nineteen eighty-nine", "fourteen ninety two", "300,000", "300 thousand", "eight". */
+export function parseNumber(s, { strict = false } = {}) {
+  let t = String(s ?? "").toLowerCase().replace(/(\d)[,\s](?=\d{3}(\D|$))/g, "$1").replace(/-/g, " ");
+  let tokens = t.match(/\d+(?:\.\d+)?|[a-z]+/g) || [];
+  if (strict && tokens.some(w => !/^\d/.test(w) && !NUMBER_WORD(w))) return null;
+  // Keep only number words; "a" only counts in "a hundred", "a thousand"...
+  tokens = tokens.filter((w, i, all) => /^\d/.test(w) || (w === "a" ? all[i + 1] in SCALES : NUMBER_WORD(w)));
+  const whole = parseTokens(tokens);
+  if (whole != null) return whole;
+  // Years said in two halves: "nineteen eighty nine", "fourteen ninety two", "nineteen oh five".
+  for (let k = 1; k < tokens.length; k++) {
+    const a = parseTokens(tokens.slice(0, k));
+    let rest = tokens.slice(k), oh = rest[0] === "oh" || rest[0] === "o";
+    if (oh) rest = rest.slice(1);
+    const b = parseTokens(rest);
+    if (a != null && b != null && a >= 10 && a <= 99 && b >= 0 && b <= (oh ? 9 : 99) && !rest.includes("hundred")) return a * 100 + b;
+  }
+  return null;
+}
+
+/** Optimal string alignment distance (Levenshtein plus adjacent swaps). */
+export function distance(a, b) {
+  const m = a.length, n = b.length;
+  if (!m) return n; if (!n) return m;
+  let prev2 = null, prev = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) {
+    const cur = [i];
+    for (let j = 1; j <= n; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      let v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, prev2[j - 2] + 1);
+      cur.push(v);
+    }
+    prev2 = prev; prev = cur;
+  }
+  return prev[n];
+}
+
+export const tolerance = len => (len <= 3 ? 0 : len <= 6 ? 1 : len <= 11 ? 2 : 3);
+
+/** Is this question's answer a number? (Its main answer reads as nothing but a number.) */
+export const numericAnswer = q => parseNumber(q.answer, { strict: true });
+
+/**
+ * Judge a typed answer. Returns { correct, exact, matched } where `matched` is the accepted form
+ * it was counted as (useful for "Counted as Tokyo" feedback).
+ */
+export function judge(input, q) {
+  const raw = String(input ?? "").slice(0, MAX_ANSWER_LENGTH);
+  const goods = [q.answer, ...(q.accept || [])], bads = q.reject || [];
+  const target = numericAnswer(q);
+  if (target != null) {
+    const got = parseNumber(raw);
+    const nums = goods.map(g => parseNumber(g, { strict: true })).filter(v => v != null);
+    const hit = got != null && nums.some(v => Math.abs(v - got) < 1e-9);
+    return { correct: hit, exact: hit, matched: hit ? q.answer : null };
+  }
+  const t = squash(normalize(raw));
+  if (!t) return { correct: false, exact: false, matched: null };
+  const goodForms = goods.map(g => ({ g, s: squash(normalize(g)) })).filter(x => x.s);
+  const badForms = bads.map(b => squash(normalize(b))).filter(Boolean);
+  const exact = goodForms.find(x => x.s === t);
+  if (exact) return { correct: true, exact: true, matched: q.answer };
+  if (badForms.includes(t)) return { correct: false, exact: true, matched: null };
+  let best = null;
+  for (const x of goodForms) {
+    if (x.s[0] !== t[0]) continue;
+    const d = distance(t, x.s);
+    if (d <= tolerance(x.s.length) && (!best || d < best.d)) best = { d, g: x.g };
+  }
+  if (!best) return { correct: false, exact: false, matched: null };
+  // A near miss that is just as close to a known wrong answer doesn't get the benefit of the doubt.
+  if (badForms.some(b => distance(t, b) <= best.d)) return { correct: false, exact: false, matched: null };
+  return { correct: true, exact: false, matched: q.answer };
+}

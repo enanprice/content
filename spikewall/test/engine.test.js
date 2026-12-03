@@ -1,16 +1,18 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { testService, rightSlot } from "./helpers.js";
+import { testService, rightText, WRONG } from "./helpers.js";
 import { compareRuns, playerStats } from "../shared/engine.js";
+import { CONFIG } from "../shared/config.js";
+
+const EARLY = CONFIG.TIMER_EARLY * 1000, LATE = CONFIG.TIMER_LATE * 1000, GRACE = CONFIG.NETWORK_GRACE_MS;
 
 const P = "player-1";
-const wrongSlot = (round) => (rightSlot("2026-12-03", P, round) + 1) % 4;
 
 function play(svc, clock, rounds, msEach = 1000) {
   for (let r = 1; r <= rounds; r++) {
     svc.serve(P);
     clock.t += msEach;
-    const out = svc.answer(P, { round: r, slot: rightSlot("2026-12-03", P, r) });
+    const out = svc.answer(P, { round: r, text: rightText("2026-12-03", r) });
     assert.equal(out.outcome, "correct", `round ${r}`);
     clock.t += 800;  // the walk to the next chamber isn't timed
   }
@@ -21,11 +23,12 @@ test("an on-time right answer moves you to the next chamber; the answer is never
   service.start(P);
   const served = service.serve(P).run;
   assert.equal(served.question.round, 1);
-  assert.equal(served.question.options.length, 4);
-  assert.equal(JSON.stringify(served).includes("answerIndex"), false);
+  // Nothing about the answer reaches the player before they've answered.
+  const wire = JSON.stringify(served);
+  for (const leak of ["Tokyo", "answer", "accept", "reject"]) assert.equal(wire.includes(leak), false, leak);
   assert.equal(served.last, null);
-  clock.t += 9000;
-  const out = service.answer(P, { round: 1, slot: rightSlot("2026-12-03", P, 1) });
+  clock.t += EARLY - 1000;
+  const out = service.answer(P, { round: 1, text: rightText("2026-12-03", 1) });
   assert.equal(out.outcome, "correct");
   assert.equal(out.run.score, 1);
   assert.equal(out.run.round, 2);
@@ -33,29 +36,29 @@ test("an on-time right answer moves you to the next chamber; the answer is never
 
 test("an answer within the 300 ms network grace still counts; one later is crushed", () => {
   const a = testService();
-  a.service.start(P); a.service.serve(P); a.clock.t += 10_300;
-  assert.equal(a.service.answer(P, { round: 1, slot: rightSlot("2026-12-03", P, 1) }).outcome, "correct");
+  a.service.start(P); a.service.serve(P); a.clock.t += EARLY + GRACE;
+  assert.equal(a.service.answer(P, { round: 1, text: rightText("2026-12-03", 1) }).outcome, "correct");
   const b = testService();
-  b.service.start(P); b.service.serve(P); b.clock.t += 10_301;
-  const late = b.service.answer(P, { round: 1, slot: rightSlot("2026-12-03", P, 1) });
+  b.service.start(P); b.service.serve(P); b.clock.t += EARLY + GRACE + 1;
+  const late = b.service.answer(P, { round: 1, text: rightText("2026-12-03", 1) });
   assert.equal(late.run.status, "crushed");
   assert.ok(["late", undefined].includes(late.outcome) || late.error);
 });
 
-test("from round 11 the limit is 5 seconds", () => {
+test("from round 11 the limit drops to TIMER_LATE", () => {
   const { service, clock } = testService();
   service.start(P);
   play(service, clock, 10);
   const r11 = service.serve(P).run;
-  assert.equal(r11.timeLimitMs, 5000);
-  clock.t += 5400;
+  assert.equal(r11.timeLimitMs, LATE);
+  clock.t += LATE + GRACE + 100;
   assert.equal(service.state(P).run.status, "crushed");
 });
 
 test("a wrong answer crushes you and reveals the right answer and explanation", () => {
   const { service, clock } = testService();
   service.start(P); service.serve(P); clock.t += 2000;
-  const out = service.answer(P, { round: 1, slot: wrongSlot(1) });
+  const out = service.answer(P, { round: 1, text: WRONG });
   assert.equal(out.outcome, "wrong");
   assert.equal(out.run.status, "crushed");
   assert.equal(out.run.last.answer, "Tokyo");
@@ -65,22 +68,22 @@ test("a wrong answer crushes you and reveals the right answer and explanation", 
 test("replayed and out-of-turn answers are rejected", () => {
   const { service, clock } = testService();
   service.start(P); service.serve(P); clock.t += 1000;
-  assert.equal(service.answer(P, { round: 1, slot: rightSlot("2026-12-03", P, 1) }).outcome, "correct");
+  assert.equal(service.answer(P, { round: 1, text: rightText("2026-12-03", 1) }).outcome, "correct");
   // Replaying round 1 (double tap, or a resend) doesn't count again.
-  const replay = service.answer(P, { round: 1, slot: rightSlot("2026-12-03", P, 1) });
+  const replay = service.answer(P, { round: 1, text: rightText("2026-12-03", 1) });
   assert.equal(replay.error, "not-current-round");
   assert.equal(replay.run.score, 1);
   // Answering round 2 before it's been served isn't allowed either.
-  assert.equal(service.answer(P, { round: 2, slot: 0 }).error, "not-served");
+  assert.equal(service.answer(P, { round: 2, text: "x" }).error, "not-served");
   // Nor is jumping ahead.
   service.serve(P);
-  assert.equal(service.answer(P, { round: 5, slot: 0 }).error, "not-current-round");
+  assert.equal(service.answer(P, { round: 5, text: "x" }).error, "not-current-round");
 });
 
 test("timing out crushes you even if no answer ever arrives", () => {
   const { service, clock } = testService();
   service.start(P); service.serve(P);
-  clock.t += 10_400;
+  clock.t += EARLY + GRACE + 100;
   const s = service.state(P).run;
   assert.equal(s.status, "crushed");
   assert.equal(s.endReason, "timeout");
@@ -101,7 +104,7 @@ test("answering all 20 escapes with a score of 20", () => {
 test("one run per player per UK day; a new day brings a new run", () => {
   const { service, clock } = testService("2026-12-03T23:59:50Z");
   service.start(P); service.serve(P); clock.t += 1000;
-  service.answer(P, { round: 1, slot: wrongSlot(1) });
+  service.answer(P, { round: 1, text: WRONG });
   // Starting again the same day returns the finished run, not a fresh one.
   const again = service.start(P).run;
   assert.equal(again.status, "crushed");
@@ -116,7 +119,7 @@ test("one run per player per UK day; a new day brings a new run", () => {
 test("refreshing mid-question resumes with the server's remaining time, not a fresh timer", () => {
   const { service, clock } = testService();
   service.start(P); service.serve(P);
-  clock.t += 6500;
+  clock.t += EARLY - 3500;
   // The page reloads: it asks for the session and for the question again.
   const resumed = service.session(P).run;
   assert.equal(resumed.question.round, 1);
@@ -134,8 +137,7 @@ test("leaderboard ranks by chambers, then by total time", () => {
     service.start(id);
     for (let r = 1; r <= rounds + 1; r++) {
       service.serve(id); clock.t += ms;
-      const slot = rightSlot("2026-12-03", id, r);
-      service.answer(id, { round: r, slot: r <= rounds ? slot : (slot + 1) % 4 });
+      service.answer(id, { round: r, text: r <= rounds ? rightText("2026-12-03", r) : WRONG });
     }
   };
   mk("fast", 5, 900); mk("slow", 5, 3000); mk("far", 8, 4000);
@@ -164,7 +166,7 @@ test("a run started at 23:59:57 keeps its own day's questions after UK midnight"
   service.start(P);
   const q1 = service.serve(P).run.question;
   clock.t += 4000;                                  // now 00:00:01 on the 4th
-  const out = service.answer(P, { round: 1, slot: rightSlot("2026-12-03", P, 1) });
+  const out = service.answer(P, { round: 1, text: rightText("2026-12-03", 1) });
   assert.equal(out.outcome, "correct");
   const q2 = service.serve(P).run;
   assert.equal(q2.date, "2026-12-03");
@@ -175,11 +177,30 @@ test("a run started at 23:59:57 keeps its own day's questions after UK midnight"
 test("yesterday's run left alone between chambers is ended, and today's maze opens", () => {
   const { service, clock } = testService("2026-12-03T23:58:00Z");
   service.start(P); service.serve(P); clock.t += 1000;
-  service.answer(P, { round: 1, slot: rightSlot("2026-12-03", P, 1) });
+  service.answer(P, { round: 1, text: rightText("2026-12-03", 1) });
   clock.t = Date.parse("2026-12-04T00:30:00Z");
   const s = service.session(P);
   assert.equal(s.date, "2026-12-04");
   assert.equal(s.run, null);
   const board = service.leaderboard("2026-12-03", P);
   assert.equal(board.you.score, 1);
+});
+
+test("typed answers: typos are forgiven and flagged, empty answers aren't judged, near misses are wrong", () => {
+  const { service, clock } = testService();
+  service.start(P); service.serve(P); clock.t += 1000;
+  assert.equal(service.answer(P, { round: 1, text: "   " }).error, "empty-answer");
+  const typo = service.answer(P, { round: 1, text: "tokio" });
+  assert.equal(typo.outcome, "correct");
+  assert.equal(typo.fuzzy, true);
+  assert.equal(typo.answer, "Tokyo");
+  service.serve(P); clock.t += 1000;
+  const words = service.answer(P, { round: 2, text: "eight legs" });
+  assert.equal(words.outcome, "correct");
+  assert.equal(words.fuzzy, false);
+  service.serve(P); clock.t += 1000;
+  const miss = service.answer(P, { round: 3, text: "lime" });
+  assert.equal(miss.outcome, "wrong");
+  assert.equal(miss.run.last.yourAnswer, "lime");
+  assert.equal(miss.run.last.answer, "Avocado");
 });

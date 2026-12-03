@@ -50,13 +50,13 @@ export function makeService({ store, questions, clock = Date.now }) {
     answer(playerId, body) {
       const { run, qs } = load(playerId);
       if (!run) return { error: "no-run", status: 409 };
-      const round = Number(body && body.round), slot = Number(body && body.slot);
-      const result = submitAnswer(run, { round, slot }, qs, clock());
-      if (!result.ok) return { error: result.error, status: 409, run: view(run, qs) };
+      const round = Number(body && body.round), text = body && typeof body.text === "string" ? body.text : "";
+      const result = submitAnswer(run, { round, text }, qs, clock());
+      if (!result.ok) return { error: result.error, status: result.error === "empty-answer" ? 400 : 409, run: view(run, qs) };
       run.updatedAt = clock();
       store.put(run);
       const q = qs[round - 1];
-      return { outcome: result.outcome, correctSlot: result.correctSlot, explanation: q.explanation, run: view(run, qs) };
+      return { outcome: result.outcome, answer: result.answer, fuzzy: result.fuzzy, explanation: q.explanation, run: view(run, qs) };
     },
     state(playerId) {
       const { run, qs } = load(playerId);

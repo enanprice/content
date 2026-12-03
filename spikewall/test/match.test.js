@@ -1,0 +1,52 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { judge, parseNumber, normalize } from "../shared/match.js";
+
+const ok = (q, ...inputs) => inputs.forEach(i => assert.equal(judge(i, q).correct, true, `"${i}" should count for ${q.answer}`));
+const no = (q, ...inputs) => inputs.forEach(i => assert.equal(judge(i, q).correct, false, `"${i}" should not count for ${q.answer}`));
+
+test("case, accents, punctuation and a leading article never matter", () => {
+  ok({ answer: "The Beatles" }, "the beatles", "Beatles", "BEATLES!", "  beatles  ");
+  ok({ answer: "Paraná" }, "parana", "Paraná");
+  assert.equal(normalize("The  Peace of Westphalia."), "peace of westphalia");
+});
+
+test("plurals and listed alternatives count", () => {
+  ok({ answer: "The Inca", accept: ["Inca Empire"] }, "Incas", "inca empire");
+  ok({ answer: "Leonardo da Vinci", accept: ["Da Vinci"] }, "da vinci", "Leonardo da Vinci", "davinci");
+});
+
+test("typos are forgiven in proportion to length, and must start with the right letter", () => {
+  ok({ answer: "Tokyo" }, "Tokio", "Tokoy");
+  no({ answer: "Tokyo" }, "Tky", "Okyo");             // 2 edits on a 5-letter word; wrong first letter
+  ok({ answer: "Canberra" }, "Canbera", "Camberra");
+  no({ answer: "Na" }, "Ne", "N");                    // 3 letters or fewer: exact only
+  ok({ answer: "Ulaanbaatar", accept: ["Ulan Bator"] }, "Ulan-Bator", "ulaanbatar");
+});
+
+test("a near miss that is as close to a known wrong answer is wrong", () => {
+  const nigeria = { answer: "Nigeria", reject: ["Niger"] };
+  no(nigeria, "Niger", "Nigr");
+  ok(nigeria, "Nigeria", "Nigerai");
+  const co2 = { answer: "Carbon dioxide", reject: ["Carbon monoxide"] };
+  no(co2, "carbon monoxide", "carbon monoxid");
+  const richard = { answer: "Richard III", accept: ["Richard 3"], reject: ["Richard II"] };
+  no(richard, "Richard II", "richard ii");
+  ok(richard, "richard iii", "Richard 3");
+});
+
+test("numbers: digits or words, units ignored, no typo slack, one number only", () => {
+  const eight = { answer: "8" };
+  ok(eight, "8", "eight", "Eight legs", "8 legs");
+  no(eight, "9", "18", "8 or 9", "eighty");
+  ok({ answer: "1492" }, "1492", "fourteen ninety-two", "in 1492");
+  ok({ answer: "300,000", accept: ["299,792"] }, "300000", "300 000", "300 thousand", "three hundred thousand", "299,792 km/s");
+  ok({ answer: "147" }, "one hundred and forty-seven");
+  assert.equal(parseNumber("nineteen oh five"), 1905);
+  assert.equal(parseNumber("a hundred"), 100);
+  assert.equal(parseNumber("no idea"), null);
+});
+
+test("you can't hedge by typing several answers", () => {
+  no({ answer: "Tokyo", reject: ["Kyoto", "Osaka"] }, "Tokyo Kyoto Osaka", "tokyo or kyoto");
+});

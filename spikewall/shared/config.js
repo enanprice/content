@@ -4,8 +4,8 @@ export const GAME_TAGLINE = "20 chambers. One run a day.";
 
 export const CONFIG = Object.freeze({
   ROUNDS: 20,
-  TIMER_EARLY: 10,        // seconds per question for rounds 1 .. LATE_ROUND_START - 1
-  TIMER_LATE: 5,          // seconds per question from LATE_ROUND_START on
+  TIMER_EARLY: 15,        // seconds per question for rounds 1 .. LATE_ROUND_START - 1
+  TIMER_LATE: 10,          // seconds per question from LATE_ROUND_START on
   LATE_ROUND_START: 11,
   NETWORK_GRACE_MS: 300,  // an answer may arrive this late and still count
   TIME_ZONE: "Europe/London",

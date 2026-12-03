@@ -11,12 +11,12 @@ Unearthed was a single static page (`unearthed/index.html`, about 1,000 lines of
 | Daily numbered set, the same for everyone | `DAY` counter from 1 Dec 2026, seeded draw | The daily maze: 20 questions per Europe/London date, from `data/questions/YYYY-MM-DD.json` |
 | "Seven random drawers": unranked replay any time | `play("random", true)` | **Practice run**: 20 questions from the practice set plus finished days, same rules, never saved. On the start screen and the results screen |
 | Resume after refresh | localStorage per day | Server-side run; a refresh mid-question resumes with the **server's** remaining time |
-| Question timer (25 s, client-side) | `setInterval` | 10 s for chambers 1–10, 5 s for 11–20, enforced on the server (`shared/engine.js`) |
+| Question timer (25 s, client-side) | `setInterval` | 15 s for chambers 1–10, 10 s for 11–20, enforced on the server (`shared/engine.js`) |
 | Sound effects with a mute button, choice remembered | `Sound` object, `unearthed-muted` key | `client/audio.js`: same pattern (`spikewall-muted` key), muted until the first tap, Web Audio synth with hooks for real files |
 | Share: clipboard, textarea fallback, toast | `#share`, `#sharebox`, `toast()` | Same code path (`copyShare()` in `client/main.js`) with the emoji grid |
 | Results: total, rank tier, per-answer ledger | `#screen-end` | Results sheet: score, average time, the question that ended the run with its answer and explanation, stats, leaderboard, countdown |
 | Reduced-motion support | CSS media query + `REDUCED` flag | Kept in CSS and extended into the canvas (no shake, no camera glide, fewer particles, gentler flicker) |
-| Keyboard play (Enter to submit) | form submit | Keys 1–4 and A–D answer, Enter starts, M mutes, full Tab order with visible focus |
+| Keyboard play (Enter to submit) | form submit | Type the answer and press Enter (or Go). Enter starts, M mutes when you're not typing, full Tab order with visible focus |
 | Toast messages | `.toast` | Kept, restyled as parchment |
 
 **Not in the old site, so nothing to preserve:** accounts, a leaderboard, streaks, stats, settings, ads, analytics, legal pages. The brief asked for a leaderboard, streaks and stats, so those are new. There are still no accounts, ads, analytics or legal pages.
@@ -39,8 +39,6 @@ Unearthed was a single static page (`unearthed/index.html`, about 1,000 lines of
 
 **Streak** = consecutive London days on which you started a run. Starting counts, since starting uses up the day's attempt.
 
-**Option shuffle.** Each player's option order for each round is seeded by `date|player|round`. The client sends the slot it pressed (0–3), and the server maps it back. Two players comparing screens won't see the same positions.
-
 **Missing days.** If a date has no file, the server builds a stand-in from questions that are already public (finished days and the practice set), seeded by the date, so everyone still gets the same 20. It never borrows from a future day; an earlier draft did, and that would have leaked tomorrow's questions. There's a test for this.
 
 **Practice.** Practice draws only on public questions, so `/api/practice` sends them with answers and the browser judges the run. That's harmless because those answers are already public. Practice never touches stats or the leaderboard.
@@ -61,12 +59,36 @@ Unearthed was a single static page (`unearthed/index.html`, about 1,000 lines of
 
 **Question quality.** All 80 questions (60 daily, 20 practice) are new. Two are flagged with a `_check` note for a human fact-check, and `validate-questions` prints them. While testing I found and fixed one of my own errors: "Frankly, my dear…" is not the last line of *Gone with the Wind* ("Tomorrow is another day" is), so the question now asks which film the line is from.
 
-## 3. Removed
+## 3. Typed answers (second pass)
+
+Multiple choice was replaced with typed answers, at the owner's request. Notes on how and why:
+
+**How answers are judged** (`shared/match.js`, used by the server, the tests and the demo):
+
+- Case, accents, punctuation and a leading "the/a/an" are ignored. So is a trailing plural "s" ("Incas" = "Inca").
+- Numbers can be digits or words, with or without units: "8", "eight", "8 legs", "300,000", "300 thousand", "fourteen ninety-two", "nineteen oh five". Numbers get no typo slack. "1493" for 1492 is wrong, not a typo.
+- Typos are forgiven by length: none up to 3 letters, 1 edit up to 6, 2 up to 11, 3 beyond. Swapped neighbours count as one edit. A fuzzy match must start with the right letter, which stops most "different word that happens to be close" accidents.
+- Each question can list `accept` (other right answers: "Dutch" for the Netherlands, "Gold" for Au) and `reject` (near misses that are wrong). If what you typed is at least as close to a rejected answer as to a right one, it's wrong. Writing the converted questions turned up real cases where plain fuzzy matching would have wrongly passed an answer: Niger for Nigeria, carbon monoxide for carbon dioxide, Richard II for Richard III.
+- The validator now judges every question's own answers against itself. Every `answer` and `accept` must pass and every `reject` must fail, so a bad `reject` list can't ship.
+
+**Fairness over cleverness.** The input turns off the phone's own autocorrect, autocapitalise and spellcheck. Otherwise iPhone and Android players would get different "help", and autocorrect sometimes turns a right answer into a wrong one. Everyone gets the same matcher instead. A forgiven typo is labelled "Counted as X (typo forgiven)", so players can see what happened and nobody wonders whether they were robbed.
+
+**The timer went up to 15 s / 10 s** (was 10 s / 5 s), the owner's choice. Five seconds is fine for tapping one of four buttons but not for typing "Mitochondria" on a phone.
+
+**Option shuffle removed.** It only existed so that two players couldn't compare button positions. There are no buttons now. The client sends `{round, text}` and the answer still never leaves the server before you've answered.
+
+**Mobile keyboard.** The input is focused inside the Start tap (iOS only opens the keyboard from a user gesture) and is never disabled between chambers, only locked, so the keyboard stays up for the whole run. The page sizes itself to `visualViewport` and squeezes the HUD and plaque when the visible height drops under 600 px, so the question, the runner and the answer box all stay on screen above the keyboard.
+
+**Questions were rewritten where typing broke them.** Anything that only made sense with options in front of you ("Which of these…") was reworded. Two needed real changes: the speed of light now asks "roughly how many km/s" and accepts 300,000 or 299,792, and saffron now asks which part of the crocus it comes from.
+
+## 4. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in git history (last commit `f9b52f1`) if anyone wants it back.
 
-## 4. Known limits
+## 5. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.
 - The demo build and practice runs judge answers in the browser. That's fine for what they are, and both are labelled.
+- Typed answers are harder than multiple choice. Expect fewer escapes and more "I knew that!" moments. If players feel cheated, the first things to tune are the `accept` lists and the brutal-tier questions, not the matcher's tolerance.
+- The matcher is English-only: number words, plurals and articles are English rules.

@@ -6,13 +6,7 @@
     "difficulty": "easy",
     "category": "general knowledge",
     "question": "How many sides does a hexagon have?",
-    "options": [
-      "Five",
-      "Six",
-      "Seven",
-      "Eight"
-    ],
-    "answerIndex": 1,
+    "answer": "6",
     "explanation": "Hex- is Greek for six."
   },
   {
@@ -22,13 +16,12 @@
     "difficulty": "easy",
     "category": "science",
     "question": "What do bees make from flower nectar?",
-    "options": [
-      "Honey",
+    "answer": "Honey",
+    "reject": [
       "Silk",
       "Milk",
       "Resin"
     ],
-    "answerIndex": 0,
     "explanation": "Bees evaporate and enzyme-treat nectar into honey."
   },
   {
@@ -38,13 +31,12 @@
     "difficulty": "easy",
     "category": "food & nature",
     "question": "Which vegetable is famous for making people cry when it's chopped?",
-    "options": [
+    "answer": "Onion",
+    "reject": [
       "Carrot",
-      "Onion",
       "Potato",
       "Cucumber"
     ],
-    "answerIndex": 1,
     "explanation": "Cutting an onion releases a sulphur gas that stings the eyes."
   },
   {
@@ -54,13 +46,12 @@
     "difficulty": "easy",
     "category": "film & music",
     "question": "Which animated film follows a lost clownfish called Nemo?",
-    "options": [
+    "answer": "Finding Nemo",
+    "reject": [
       "Shark Tale",
-      "Finding Nemo",
       "The Little Mermaid",
       "Moana"
     ],
-    "answerIndex": 1,
     "explanation": "Pixar's Finding Nemo came out in 2003."
   },
   {
@@ -70,13 +61,7 @@
     "difficulty": "easy",
     "category": "sport",
     "question": "How many rings are on the Olympic flag?",
-    "options": [
-      "Four",
-      "Five",
-      "Six",
-      "Seven"
-    ],
-    "answerIndex": 1,
+    "answer": "5",
     "explanation": "Five interlocking rings, one for each group of inhabited continents."
   },
   {
@@ -86,13 +71,12 @@
     "difficulty": "medium",
     "category": "geography",
     "question": "What is the capital of Australia?",
-    "options": [
+    "answer": "Canberra",
+    "reject": [
       "Sydney",
       "Melbourne",
-      "Canberra",
       "Perth"
     ],
-    "answerIndex": 2,
     "explanation": "Canberra was built as a compromise between rivals Sydney and Melbourne."
   },
   {
@@ -102,13 +86,15 @@
     "difficulty": "medium",
     "category": "history",
     "question": "Which ocean liner sank on its maiden voyage in 1912?",
-    "options": [
+    "answer": "Titanic",
+    "accept": [
+      "RMS Titanic"
+    ],
+    "reject": [
       "Lusitania",
-      "Titanic",
       "Britannic",
       "Mary Rose"
     ],
-    "answerIndex": 1,
     "explanation": "RMS Titanic struck an iceberg on the night of 14 April 1912."
   },
   {
@@ -118,13 +104,17 @@
     "difficulty": "medium",
     "category": "language & words",
     "question": "What does the prefix 'sub-' mean, as in 'submarine'?",
-    "options": [
+    "answer": "Under",
+    "accept": [
+      "Below",
+      "Beneath",
+      "Underneath"
+    ],
+    "reject": [
       "Over",
-      "Under",
       "Across",
       "Against"
     ],
-    "answerIndex": 1,
     "explanation": "Latin sub means under or below."
   },
   {
@@ -134,13 +124,12 @@
     "difficulty": "medium",
     "category": "science",
     "question": "Which organ in the human body produces insulin?",
-    "options": [
+    "answer": "Pancreas",
+    "reject": [
       "Liver",
-      "Pancreas",
       "Kidney",
       "Spleen"
     ],
-    "answerIndex": 1,
     "explanation": "Beta cells in the pancreas release insulin."
   },
   {
@@ -150,13 +139,12 @@
     "difficulty": "medium",
     "category": "food & nature",
     "question": "Marzipan is made mainly from sugar and which nut?",
-    "options": [
+    "answer": "Almond",
+    "reject": [
       "Hazelnut",
       "Walnut",
-      "Almond",
       "Cashew"
     ],
-    "answerIndex": 2,
     "explanation": "Marzipan is ground almonds bound with sugar."
   },
   {
@@ -166,13 +154,18 @@
     "difficulty": "hard",
     "category": "history",
     "question": "Which empire was ruled from Constantinople until the city fell in 1453?",
-    "options": [
+    "answer": "Byzantine",
+    "accept": [
+      "Byzantine Empire",
+      "Byzantium",
+      "Eastern Roman Empire",
+      "Eastern Roman"
+    ],
+    "reject": [
       "Ottoman",
-      "Byzantine",
       "Persian",
       "Holy Roman"
     ],
-    "answerIndex": 1,
     "explanation": "The Ottoman conquest of 1453 ended the Byzantine Empire."
   },
   {
@@ -182,13 +175,15 @@
     "difficulty": "hard",
     "category": "film & music",
     "question": "Who composed 'The Four Seasons'?",
-    "options": [
+    "answer": "Vivaldi",
+    "accept": [
+      "Antonio Vivaldi"
+    ],
+    "reject": [
       "Bach",
-      "Vivaldi",
       "Handel",
       "Mozart"
     ],
-    "answerIndex": 1,
     "explanation": "Antonio Vivaldi published the four violin concertos in 1725."
   },
   {
@@ -198,13 +193,13 @@
     "difficulty": "hard",
     "category": "geography",
     "question": "Which African country has the largest population?",
-    "options": [
+    "answer": "Nigeria",
+    "reject": [
+      "Niger",
       "Egypt",
       "Ethiopia",
-      "Nigeria",
       "South Africa"
     ],
-    "answerIndex": 2,
     "explanation": "Nigeria has over 200 million people, the most in Africa."
   },
   {
@@ -214,13 +209,12 @@
     "difficulty": "hard",
     "category": "sport",
     "question": "Which country has won the most men's FIFA World Cups?",
-    "options": [
+    "answer": "Brazil",
+    "reject": [
       "Germany",
       "Italy",
-      "Argentina",
-      "Brazil"
+      "Argentina"
     ],
-    "answerIndex": 3,
     "explanation": "Brazil has five titles: 1958, 1962, 1970, 1994 and 2002."
   },
   {
@@ -230,13 +224,12 @@
     "difficulty": "hard",
     "category": "language & words",
     "question": "What is the study of where words come from called?",
-    "options": [
-      "Etymology",
+    "answer": "Etymology",
+    "reject": [
       "Entomology",
       "Phonetics",
       "Semantics"
     ],
-    "answerIndex": 0,
     "explanation": "Etymology traces word origins; entomology is the study of insects."
   },
   {
@@ -246,13 +239,13 @@
     "difficulty": "brutal",
     "category": "science",
     "question": "Which is the only metal that is liquid at room temperature?",
-    "options": [
+    "answer": "Mercury",
+    "reject": [
       "Gallium",
       "Caesium",
-      "Mercury",
-      "Lead"
+      "Lead",
+      "Bromine"
     ],
-    "answerIndex": 2,
     "explanation": "Gallium and caesium melt just above room temperature; mercury is liquid down to about -39 °C."
   },
   {
@@ -262,13 +255,15 @@
     "difficulty": "brutal",
     "category": "history",
     "question": "Which 1494 treaty split newly found lands between Spain and Portugal?",
-    "options": [
-      "Treaty of Tordesillas",
+    "answer": "Treaty of Tordesillas",
+    "accept": [
+      "Tordesillas"
+    ],
+    "reject": [
       "Treaty of Utrecht",
       "Treaty of Paris",
       "Treaty of Zaragoza"
     ],
-    "answerIndex": 0,
     "explanation": "Tordesillas drew a north-south line west of the Cape Verde islands."
   },
   {
@@ -278,13 +273,16 @@
     "difficulty": "brutal",
     "category": "geography",
     "question": "What is the capital of Mongolia?",
-    "options": [
+    "answer": "Ulaanbaatar",
+    "accept": [
+      "Ulan Bator",
+      "Ulaan Baatar"
+    ],
+    "reject": [
       "Astana",
-      "Ulaanbaatar",
       "Bishkek",
       "Hohhot"
     ],
-    "answerIndex": 1,
     "explanation": "Ulaanbaatar is also the coldest national capital on Earth."
   },
   {
@@ -294,13 +292,17 @@
     "difficulty": "brutal",
     "category": "food & nature",
     "question": "What are the closest living relatives of the hippopotamus?",
-    "options": [
+    "answer": "Whales and dolphins",
+    "accept": [
+      "Whales",
+      "Dolphins",
+      "Cetaceans"
+    ],
+    "reject": [
       "Pigs",
       "Elephants",
-      "Whales and dolphins",
       "Rhinos"
     ],
-    "answerIndex": 2,
     "explanation": "DNA shows hippos and cetaceans share a common ancestor."
   },
   {
@@ -310,13 +312,12 @@
     "difficulty": "brutal",
     "category": "film & music",
     "question": "Which opera contains the aria 'Nessun dorma'?",
-    "options": [
+    "answer": "Turandot",
+    "reject": [
       "La Bohème",
       "Tosca",
-      "Turandot",
       "Aida"
     ],
-    "answerIndex": 2,
     "explanation": "Puccini's Turandot premiered in 1926; Pavarotti made the aria famous in 1990."
   }
 ]

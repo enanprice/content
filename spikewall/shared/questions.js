@@ -2,9 +2,28 @@
 import { CONFIG, tierFor } from "./config.js";
 import { seededShuffle } from "./rng.js";
 import { addDays } from "./date.js";
+import { judge } from "./match.js";
 
 const DIFFICULTIES = CONFIG.TIERS.map(t => t.name);
 const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+
+const isStringList = v => Array.isArray(v) && v.every(x => typeof x === "string" && x.trim());
+
+/**
+ * Answers are typed, so every question needs an `answer`, optionally more `accept`able forms and
+ * `reject`ed near misses. Each one is run through the real judge, so a bad list can't go live.
+ */
+export function checkAnswer(q) {
+  const out = [];
+  if ("options" in q || "answerIndex" in q) out.push("uses the old multiple-choice fields (options, answerIndex); use answer, accept and reject");
+  if (typeof q.answer !== "string" || !q.answer.trim()) { out.push("needs an answer"); return out; }
+  if (q.accept !== undefined && !isStringList(q.accept)) out.push("accept must be a list of non-empty strings");
+  if (q.reject !== undefined && !isStringList(q.reject)) out.push("reject must be a list of non-empty strings");
+  if (out.length) return out;
+  for (const good of [q.answer, ...(q.accept || [])]) if (!judge(good, q).correct) out.push(`"${good}" is listed as right but the judge marks it wrong`);
+  for (const bad of q.reject || []) if (judge(bad, q).correct) out.push(`"${bad}" is listed as wrong but the judge would accept it`);
+  return out;
+}
 
 /**
  * Check one day's questions. Returns a list of human-readable problems (empty means valid).
@@ -29,12 +48,7 @@ export function validateDay(date, questions, recent = new Map()) {
     else if (Number.isInteger(q.round) && tierFor(q.round) !== q.difficulty) say(q, `difficulty "${q.difficulty}" doesn't match the round (should be "${tierFor(q.round)}")`);
     if (!q.category) say(q, "is missing a category");
     if (!q.question || String(q.question).trim().length < 8) say(q, "question text is missing or too short");
-    if (!Array.isArray(q.options) || q.options.length !== 4) say(q, "needs exactly 4 options");
-    else {
-      if (q.options.some(o => !String(o || "").trim())) say(q, "has an empty option");
-      if (new Set(q.options.map(norm)).size !== 4) say(q, "has duplicate options");
-    }
-    if (!Number.isInteger(q.answerIndex) || q.answerIndex < 0 || q.answerIndex > 3) say(q, "answerIndex must be 0, 1, 2 or 3");
+    for (const problem of checkAnswer(q)) say(q, problem);
     if (!q.explanation) say(q, "is missing a one-line explanation");
     const key = norm(q.question || "");
     if (key && recent.has(key) && recent.get(key) !== date) say(q, `repeats a question already used on ${recent.get(key)}`);

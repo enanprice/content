@@ -2,7 +2,7 @@
 // answers, stamps when each question was served, and decides whether an answer was right and on time.
 // Everything takes `now` as an argument so it can be tested without waiting.
 import { CONFIG, timeLimitMs, tierFor } from "./config.js";
-import { optionOrder } from "./rng.js";
+import { judge, MAX_ANSWER_LENGTH } from "./match.js";
 import { addDays } from "./date.js";
 
 export const STATUS = Object.freeze({ READY: "ready", PLAYING: "playing", CRUSHED: "crushed", ESCAPED: "escaped" });
@@ -57,32 +57,33 @@ export function remainingMs(run, now) {
 }
 
 /**
- * Judge an answer. `slot` is the button the player pressed (0-3) in their own shuffled order.
+ * Judge a typed answer (see shared/match.js for what counts).
  * Returns { ok: false, error } for requests that can't be judged (wrong round, nothing served,
- * run already over), otherwise { ok: true, outcome: "correct" | "wrong" | "late", correctSlot }.
+ * run already over, empty text), otherwise { ok: true, outcome: "correct" | "wrong" | "late",
+ * answer, fuzzy }. `fuzzy` is true when a typo was forgiven.
  */
-export function submitAnswer(run, { round, slot }, questions, now) {
+export function submitAnswer(run, { round, text }, questions, now) {
   if (isOver(run)) return { ok: false, error: "run-over" };
   if (round !== run.round) return { ok: false, error: "not-current-round" };
   if (run.servedAt == null) return { ok: false, error: "not-served" };
-  if (!Number.isInteger(slot) || slot < 0 || slot > 3) return { ok: false, error: "bad-slot" };
+  if (typeof text !== "string" || !text.trim()) return { ok: false, error: "empty-answer" };
+  const typed = text.trim().slice(0, MAX_ANSWER_LENGTH);
   const q = questions[run.round - 1];
-  const order = optionOrder(run.date, run.playerId, run.round);
-  const correctSlot = order.indexOf(q.answerIndex);
   const elapsed = now - run.servedAt;
   const limit = timeLimitMs(run.round);
   if (elapsed > limit + CONFIG.NETWORK_GRACE_MS) {
-    run.answers.push({ round: run.round, slot, correct: false, ms: elapsed, reason: "late" });
+    run.answers.push({ round: run.round, text: typed, correct: false, ms: elapsed, reason: "late" });
     end(run, STATUS.CRUSHED, "late", now);
-    return { ok: true, outcome: "late", correctSlot };
+    return { ok: true, outcome: "late", answer: q.answer, fuzzy: false };
   }
   const ms = Math.min(elapsed, limit);
-  if (order[slot] !== q.answerIndex) {
-    run.answers.push({ round: run.round, slot, correct: false, ms, reason: "wrong" });
+  const verdict = judge(typed, q);
+  if (!verdict.correct) {
+    run.answers.push({ round: run.round, text: typed, correct: false, ms, reason: "wrong" });
     end(run, STATUS.CRUSHED, "wrong", now);
-    return { ok: true, outcome: "wrong", correctSlot };
+    return { ok: true, outcome: "wrong", answer: q.answer, fuzzy: false };
   }
-  run.answers.push({ round: run.round, slot, correct: true, ms });
+  run.answers.push({ round: run.round, text: typed, correct: true, ms, fuzzy: !verdict.exact });
   run.score += 1;
   run.totalMs += ms;
   run.round += 1;
@@ -91,7 +92,7 @@ export function submitAnswer(run, { round, slot }, questions, now) {
     run.round = CONFIG.ROUNDS;
     end(run, STATUS.ESCAPED, "escaped", now);
   }
-  return { ok: true, outcome: "correct", correctSlot };
+  return { ok: true, outcome: "correct", answer: q.answer, fuzzy: !verdict.exact };
 }
 
 export const averageMs = run => (run.score ? Math.round(run.totalMs / run.score) : null);
@@ -107,16 +108,12 @@ export function publicView(run, questions, now) {
     date: run.date, status: run.status, round: run.round, score: run.score,
     totalMs: run.totalMs, averageMs: averageMs(run), endReason: run.endReason,
     rounds: CONFIG.ROUNDS,
-    results: run.answers.map(a => ({ round: a.round, correct: a.correct, ms: a.ms, reason: a.reason || null })),
+    results: run.answers.map(a => ({ round: a.round, correct: a.correct, ms: a.ms, reason: a.reason || null, fuzzy: !!a.fuzzy })),
     question: null, remainingMs: null, timeLimitMs: timeLimitMs(run.round), last: null
   };
   if (run.status === STATUS.PLAYING && run.servedAt != null) {
     const q = questions[run.round - 1];
-    const order = optionOrder(run.date, run.playerId, run.round);
-    view.question = {
-      round: run.round, category: q.category, difficulty: tierFor(run.round), text: q.question,
-      options: order.map(i => q.options[i])
-    };
+    view.question = { round: run.round, category: q.category, difficulty: tierFor(run.round), text: q.question };
     view.remainingMs = remainingMs(run, now);
   }
   if (isOver(run)) {
@@ -124,9 +121,8 @@ export function publicView(run, questions, now) {
     const lastRound = run.status === STATUS.ESCAPED ? null : run.answers[run.answers.length - 1];
     if (lastRound) {
       const q = questions[lastRound.round - 1];
-      view.last = { round: lastRound.round, text: q.question, answer: q.options[q.answerIndex], explanation: q.explanation,
-                    yourAnswer: lastRound.slot == null ? null : q.options[optionOrder(run.date, run.playerId, lastRound.round)[lastRound.slot]],
-                    reason: lastRound.reason };
+      view.last = { round: lastRound.round, text: q.question, answer: q.answer, accept: q.accept || [],
+                    explanation: q.explanation, yourAnswer: lastRound.text ?? null, reason: lastRound.reason };
     }
   }
   return view;

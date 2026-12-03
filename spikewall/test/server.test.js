@@ -24,7 +24,7 @@ test("HTTP: cookie identity, no answers in responses, data folder not served, an
     await call("/api/run/start", {});
     const served = await call("/api/run/serve", {});
     assert.equal(served.json.run.question.round, 1);
-    assert.equal(JSON.stringify(served.json).includes("answerIndex"), false);
+    assert.equal(JSON.stringify(served.json).includes("Tokyo"), false);
     // Practice hands out only public questions: nothing from today or later.
     const practice = await call("/api/practice");
     assert.ok(practice.json.questions.length >= 20);
@@ -37,7 +37,7 @@ test("HTTP: cookie identity, no answers in responses, data folder not served, an
     assert.ok(forged.headers.get("set-cookie"));
     // Hammering the answer endpoint gets rate limited.
     const statuses = [];
-    for (let i = 0; i < 8; i++) statuses.push((await call("/api/run/answer", { round: 7, slot: 0 })).status);
+    for (let i = 0; i < 8; i++) statuses.push((await call("/api/run/answer", { round: 7, text: "x" })).status);
     assert.ok(statuses.includes(429), `expected a 429 in ${statuses}`);
     assert.ok(statuses.slice(0, 4).every(s => s === 409), "out-of-turn answers are rejected");
   } finally {

@@ -6,7 +6,8 @@ You're a runner trapped in a stone maze. In every chamber two spike walls grind 
 
 - Same 20 questions for everyone each day; the day turns over at midnight UK time.
 - Chambers 1–5 are easy, 6–10 medium, 11–15 hard, 16–20 brutal.
-- 10 seconds per question for chambers 1–10, then 5 seconds.
+- Type the answer. 15 seconds per question for chambers 1–10, then 10 seconds.
+- Small typos are forgiven, and numbers can be digits or words (see *How answers are judged*).
 - Score = chambers survived (0–20). Ties go to the lower total answer time.
 - One run per player per day. Refreshing or going offline doesn't buy you another go.
 
@@ -51,9 +52,21 @@ scripts/    validate-questions.js, build-demo.js
 test/       node:test suites
 ```
 
-The server is the only thing that knows the answers. It stamps the time it serves each question, judges each answer against that stamp, and works out the score itself. The client sends which button you pressed and draws whatever the server says happened. The countdown on screen is only a display.
+The server is the only thing that knows the answers. It stamps the time it serves each question, judges each answer against that stamp, and works out the score itself. The client sends what you typed and draws whatever the server says happened. The countdown on screen is only a display.
 
-API (all JSON, identity via the `sw_pid` cookie): `GET /api/session`, `POST /api/run/start`, `POST /api/run/serve`, `POST /api/run/answer {round, slot}`, `GET /api/run/state`, `GET /api/leaderboard`, `GET /api/stats`, `GET /api/practice`, `GET /api/health`.
+API (all JSON, identity via the `sw_pid` cookie): `GET /api/session`, `POST /api/run/start`, `POST /api/run/serve`, `POST /api/run/answer {round, text}`, `GET /api/run/state`, `GET /api/leaderboard`, `GET /api/stats`, `GET /api/practice`, `GET /api/health`.
+
+## How answers are judged
+
+`shared/match.js`, the same code on the server, in the tests and in the demo:
+
+- Case, accents, punctuation, a leading "the/a/an" and a trailing plural "s" don't matter.
+- Numbers can be digits or words, with or without units ("8", "eight", "8 legs", "fourteen ninety-two"), but must be exact.
+- Typos: none allowed up to 3 letters, 1 up to 6, 2 up to 11, 3 beyond. Swapped neighbours count as one. The first letter must be right.
+- If what you typed is at least as close to a `reject` entry as to the answer, it's wrong.
+- The phone's own autocorrect is turned off so everyone gets the same rules.
+
+To check a tricky case: `node -e 'import("./shared/match.js").then(m => console.log(m.judge("Nigerai", {answer: "Nigeria", reject: ["Niger"]})))'`
 
 ## Adding tomorrow's maze
 
@@ -69,8 +82,9 @@ API (all JSON, identity via the `sw_pid` cookie): `GET /api/session`, `POST /api
     "difficulty": "easy",
     "category": "geography",
     "question": "What is the capital of Canada?",
-    "options": ["Toronto", "Ottawa", "Vancouver", "Montreal"],
-    "answerIndex": 1,
+    "answer": "Ottawa",
+    "accept": [],
+    "reject": ["Toronto", "Montreal"],
     "explanation": "Ottawa was chosen in 1857, partly as a compromise between Toronto and Montreal.",
     "source": "https://en.wikipedia.org/wiki/Ottawa"
   }
@@ -83,13 +97,14 @@ API (all JSON, identity via the `sw_pid` cookie): `GET /api/session`, `POST /api
 | `date` | Must match the file name |
 | `round` | 1–20, each exactly once |
 | `difficulty` | Must match the round: 1–5 `easy`, 6–10 `medium`, 11–15 `hard`, 16–20 `brutal` |
-| `options` | Exactly 4, no duplicates (case and punctuation are ignored when comparing) |
-| `answerIndex` | 0–3, the position in `options` as written. Players see the options shuffled, so put the answer anywhere |
+| `answer` | The answer as it should be shown to players. If it reads as a number ("8", "1492", "300,000"), the question is judged numerically |
+| `accept` | Optional. Other spellings or names that count: `["Holland", "The Netherlands"]`, `["Au"]` |
+| `reject` | Optional. Near misses that must be wrong: `["Niger"]` for Nigeria. Add one whenever a wrong answer is within a typo or two of the right one |
 | `explanation` | One line, shown after a crush |
 | `source` | Optional link |
 | `_check` | Optional note that a fact needs checking; the validator lists these |
 
-3. Run `npm run validate-questions`. It checks the count, rounds, tiers, options and answer index, and rejects any question used in the previous 60 days.
+3. Run `npm run validate-questions`. It checks the count, rounds and tiers, runs every `answer` and `accept` through the matcher (each must pass) and every `reject` (each must fail), and rejects any question used in the previous 60 days.
 4. Deploy, or just drop the file in: the server rereads the folder every minute.
 
 If a day has no file, the game builds a stand-in from finished days and the practice set, so it never breaks. But write the file.
@@ -99,8 +114,8 @@ If a day has no file, the game builds a stand-in from finished days and the prac
 Everything lives in `shared/config.js`:
 
 ```js
-TIMER_EARLY: 10,        // seconds per question before LATE_ROUND_START
-TIMER_LATE: 5,          // seconds per question from LATE_ROUND_START
+TIMER_EARLY: 15,        // seconds per question before LATE_ROUND_START
+TIMER_LATE: 10,         // seconds per question from LATE_ROUND_START
 LATE_ROUND_START: 11,   // also when the red grade and frantic runner kick in
 NETWORK_GRACE_MS: 300,  // how late an answer may arrive and still count
 TIERS: [...]            // which rounds are easy / medium / hard / brutal
@@ -115,15 +130,17 @@ Run through these before a release. DevTools device mode on a phone size is fine
 
 - [ ] **Slow network.** DevTools → Network → "Slow 3G". Start a run and answer with about 1 second left. It should count; the display subtracts half the round trip and the server allows 300 ms. Answer right at 0: crushed, with the right answer shown.
 - [ ] **Tab backgrounding.** Mid-question, switch tabs for longer than the time left, then come back. You should be crushed immediately, not handed a fresh timer.
-- [ ] **Double-tap.** Tap two answers as fast as you can. Only the first counts; the second plate doesn't react.
-- [ ] **Refresh mid-question.** Refresh with about 6 seconds left. The same question comes back with about 6 seconds, not 10, and a "the walls kept moving" toast.
+- [ ] **Double submit.** Type an answer and hit Enter twice fast, or Enter then Go. Only the first counts.
+- [ ] **Phone keyboard.** On a real phone, tap Start: the keyboard opens straight away, the question and answer box stay visible above it, and it stays open between chambers. Autocorrect doesn't touch what you type.
+- [ ] **Typos.** Answer a long one with two letters swapped. It counts and says "Counted as … (typo forgiven)". A number off by one digit is wrong.
+- [ ] **Refresh mid-question.** Refresh with about 6 seconds left. The same question comes back with about 6 seconds, not 15, and a "the walls kept moving" toast.
 - [ ] **Refresh between chambers.** Refresh during the sprint. You get "Continue: chamber N", and the clock only starts after the countdown.
 - [ ] **Close and reopen after finishing.** The results come back. No new run until tomorrow.
 - [ ] **Device clock change.** Move the phone's clock forward an hour mid-run. Nothing changes, because the game only uses the server's clock.
 - [ ] **First visit at 23:59:55.** Start the server with `SPIKEWALL_CLOCK_OFFSET_MS` set to put it just before midnight, e.g. `SPIKEWALL_CLOCK_OFFSET_MS=$(node -e 'console.log(Date.parse("2026-12-03T23:59:55Z")-Date.now())') npm start`. Start a run. It keeps 3 December's questions after midnight. The results then say "The next maze is open", and the button takes you to 4 December. In summer, use 22:59:55Z, because London is on BST.
 - [ ] **Offline mid-run.** Turn on airplane mode, answer, turn it back off. You see "Lost the connection", then "Reconnected", and the server's verdict stands.
-- [ ] **Keyboard only.** Tab to Start, press Enter, answer with 1–4 or A–D, press M to mute, and Tab through the results. Focus is always visible.
-- [ ] **Screen reader.** Each question and its options are announced, then "5 seconds" and "3 seconds" warnings, then the result.
+- [ ] **Keyboard only.** Tab to Start, press Enter, type answers and press Enter, and Tab through the results. M mutes only when you're not in the answer box. Focus is always visible.
+- [ ] **Screen reader.** Each question is announced and focus lands in the labelled answer box, then "5 seconds" and "3 seconds" warnings, then the result.
 - [ ] **Reduced motion.** Turn on "reduce motion" in the OS. No shake, no camera glide; the walls still close, because they're the timer.
 - [ ] **Sound.** Silent until the first tap, then on. Mute, reload: still muted.
 - [ ] **Share.** Copy the result and paste it somewhere. It reads `SPIKEWALL YYYY-MM-DD`, then `N/20` with 20 squares, then the time line.
@@ -131,4 +148,4 @@ Run through these before a release. DevTools device mode on a phone size is fine
 
 ## Accessibility notes
 
-Answers are real buttons with keyboard shortcuts. Right and wrong are marked with ✓/✗ and words, never colour alone. Text meets WCAG AA contrast. Live regions announce questions, warnings and results. The last-3-seconds pulse is 1 Hz, well under the 3-flashes-a-second limit. See CHANGES.md for the reasoning behind every design and anti-cheat decision.
+The answer is a labelled text field with a real submit button. Right and wrong are marked with ✓/✗ and words, never colour alone. Text meets WCAG AA contrast. Live regions announce questions, warnings and results. The last-3-seconds pulse is 1 Hz, well under the 3-flashes-a-second limit. See CHANGES.md for the reasoning behind every design and anti-cheat decision.
