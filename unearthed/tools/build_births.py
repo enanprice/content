@@ -4,7 +4,8 @@
     python3 unearthed/tools/build_births.py
 
 Inputs:  research/births/<year>.json (from tools/harvest_births.py) and data/births.txt
-Outputs: gen/bank.js            the 41 decades
+Outputs: gen/bank.js            every question: 41 decades, plus decade x niche ("a painter born in the 1880s")
+         gen/niches-<decade>.js the people in each niche, as positions in the decade file
          gen/born-<decade>.js   everyone in that decade, loaded only when the decade is played
          gen/famous.js          the best-known people of every decade, for "close, wrong decade"
 
@@ -56,6 +57,62 @@ def era(y):
     c = y // 100 + 1
     part = "Early" if y % 100 < 34 else "Mid" if y % 100 < 67 else "Late"
     return f"{part} {c}{'th' if c not in (21,) else 'st'} century"
+
+
+# Niches: (key, shown as, "Name ___ born in the 1880s", occupation words). Occupation labels come from Wikidata.
+NICHES = [
+    ("painters", "Painters", "a painter", ["painter"]),
+    ("sculptors", "Sculptors", "a sculptor", ["sculptor"]),
+    ("architects", "Architects", "an architect", ["architect"]),
+    ("photographers", "Photographers", "a photographer", ["photographer"]),
+    ("composers", "Composers", "a composer", ["composer"]),
+    ("singers", "Singers", "a singer", ["singer", "rapper", "vocalist"]),
+    ("musicians", "Musicians", "a musician", ["musician", "guitarist", "pianist", "drummer", "violinist", "bassist"]),
+    ("writers", "Writers", "a writer", ["writer", "novelist", "playwright", "essayist", "author"]),
+    ("poets", "Poets", "a poet", ["poet"]),
+    ("philosophers", "Philosophers", "a philosopher", ["philosopher"]),
+    ("scientists", "Scientists", "a scientist", ["physicist", "chemist", "mathematician", "astronomer", "biologist", "botanist",
+                                                   "zoologist", "geologist", "naturalist", "physiologist", "geneticist", "scientist"]),
+    ("inventors", "Inventors & engineers", "an inventor or engineer", ["inventor", "engineer"]),
+    ("doctors", "Doctors & nurses", "a doctor or nurse", ["physician", "surgeon", "nurse"]),
+    ("explorers", "Explorers", "an explorer", ["explorer", "navigator"]),
+    ("royals", "Royalty", "a king, queen or royal", ["monarch", "sovereign", "king", "queen", "emperor", "empress", "prince", "princess"]),
+    ("military", "Soldiers & commanders", "a soldier or military commander", ["military officer", "military leader", "military commander",
+                                                                              "army officer", "naval officer", "admiral", "soldier", "military personnel"]),
+    ("politicians", "Politicians", "a politician", ["politician", "statesperson"]),
+    ("business", "Business people", "a businessperson", ["businessperson", "entrepreneur", "industrialist", "banker", "business executive"]),
+    ("actors", "Actors", "an actor or actress", ["actor", "actress"]),
+    ("directors", "Film directors", "a film director", ["film director"]),
+    ("comedians", "Comedians", "a comedian", ["comedian"]),
+    ("footballers", "Footballers", "a footballer", ["association football player"]),
+    ("nfl", "American football players", "an American football player", ["american football player"]),
+    ("basketball", "Basketball players", "a basketball player", ["basketball player"]),
+    ("baseball", "Baseball players", "a baseball player", ["baseball player"]),
+    ("tennis", "Tennis players", "a tennis player", ["tennis player"]),
+    ("cricketers", "Cricketers", "a cricketer", ["cricketer"]),
+    ("boxers", "Boxers", "a boxer", ["boxer"]),
+    ("racing", "Racing drivers", "a racing driver", ["racing driver", "racing automobile driver", "formula one driver"]),
+    ("athletics", "Track and field athletes", "a track and field athlete", ["athletics competitor", "sprinter", "middle-distance runner",
+                                                                          "long-distance runner", "marathon runner", "hurdler"]),
+    ("chess", "Chess players", "a chess player", ["chess player"]),
+    ("astronauts", "Astronauts", "an astronaut", ["astronaut", "cosmonaut"]),
+    ("women", "Women", "a woman", None),
+]
+NICHE_MIN = 40
+OCC = ROOT / "research" / "occupations"
+
+
+def niche_match(occs, words):
+    """Whole-word match against Wikidata occupation labels, e.g. "painter" in "landscape painter"."""
+    return any(re.search(r"(^|[ -])" + re.escape(w) + r"($|[ ])", o) for o in occs for w in words)
+
+
+def niche_tiers(n):
+    """Tier cut-offs inside a niche, scaled to its size: (bottle caps, + pocket watches, + gold coins)."""
+    c1 = min(5, max(2, round(n * .04)))
+    c2 = c1 + min(25, max(4, round(n * .12)))
+    c3 = c2 + min(125, max(8, round(n * .3)))
+    return c1, c2, c3
 
 
 def parse_curated():
@@ -123,18 +180,42 @@ def main():
                 famous.append([name, y] + (["; ".join(extra)] if extra else []))
         for s in mine:
             rows.append([s["name"], 5, s["year"] - d, s["s"], s["p"], 1])
+        # Niche questions for this decade: everyone in the decade with a matching occupation.
+        occ_file = OCC / f"{label}.json"
+        occ = json.loads(occ_file.read_text()) if occ_file.exists() else {}
+        niches = {}
+        for key, shown, who, words in NICHES:
+            picked = []
+            for i, r in enumerate(rows):
+                info = occ.get(r[0])
+                if not info:
+                    continue
+                occs = [o.lower() for o in info[0].split("|") if o]
+                if (info[1] == 1) if words is None else niche_match(occs, words):
+                    picked.append(i)
+            plain = [i for i in picked if rows[i][1] != 5]
+            if len(plain) < NICHE_MIN:
+                continue
+            c1, c2, c3 = niche_tiers(len(plain))
+            items = [[i, 1 if k < c1 else 2 if k < c2 else 3 if k < c3 else 4] for k, i in enumerate(plain)]
+            items += [[i, 5] for i in picked if rows[i][1] == 5]
+            niches[key] = items
+            bank.append({"id": f"{label}-{key}", "decade": label, "label": label, "from": d, "to": d + 9, "era": era(d),
+                         "niche": shown, "who": who, "key": key, "n": len(items)})
+        (GEN / f"niches-{label}.js").write_text(f"(window.UNEARTHED_NICHES = window.UNEARTHED_NICHES || {{}})[{json.dumps(label)}] = "
+                                               + json.dumps(niches, separators=(",", ":")) + ";\n")
         body = {"from": d, "rows": rows}
         (GEN / f"born-{label}.js").write_text(f"(window.UNEARTHED_CATS = window.UNEARTHED_CATS || {{}})[{json.dumps('born/' + label)}] = "
                                              + json.dumps(body, ensure_ascii=False, separators=(",", ":")) + ";\n")
-        bank.append({"id": label, "label": label, "from": d, "to": d + 9, "era": era(d), "n": len(rows)})
+        bank.append({"id": label, "decade": label, "label": label, "from": d, "to": d + 9, "era": era(d), "n": len(rows)})
         grand += len(rows)
-        print(f"{label}: {len(rows):6d} people  top: {', '.join(r[0] for r in rows[:4])}")
+        print(f"{label}: {len(rows):6d} people, {len(niches)} niches: {', '.join(f'{k} {len(v)}' for k, v in niches.items())}")
     (GEN / "bank.js").write_text("// Generated by tools/build_births.py\nwindow.UNEARTHED_BANK = "
                                  + json.dumps({"decades": bank}, ensure_ascii=False, separators=(",", ":")) + ";\n")
     (GEN / "famous.js").write_text("// Generated by tools/build_births.py\nwindow.UNEARTHED_FAMOUS = "
                                    + json.dumps(famous, ensure_ascii=False, separators=(",", ":")) + ";\n")
     size = sum(f.stat().st_size for f in GEN.glob("*.js"))
-    print(f"{len(bank)} decades, {grand} people, famous index {len(famous)}, {size // 1024} KB")
+    print(f"{len(bank)} questions in the bank, {grand} people, famous index {len(famous)}, {size // 1024} KB")
 
 
 if __name__ == "__main__":

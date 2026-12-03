@@ -140,6 +140,13 @@ button { cursor: pointer; }
 
 /* question card */
 .yearcard { padding: 14px 18px; display: flex; flex-direction: column; gap: 6px; }
+.timer { position: relative; height: 22px; border: 2px solid var(--ink); border-radius: 3px; background: #f6ecd4; overflow: hidden; }
+.timer-fill { position: absolute; inset: 0 auto 0 0; width: 100%; background: linear-gradient(90deg, #2f5b3a, #4d8a58); transform-origin: left; }
+.timer-val { position: absolute; inset: 0; display: grid; place-items: center; font: 13px/1 var(--font-display); color: var(--ink); font-variant-numeric: tabular-nums; }
+.timer.urgent { animation: urgent .5s ease-in-out infinite alternate; }
+.timer.urgent .timer-fill { background: linear-gradient(90deg, #a1301c, #d8502e); }
+@keyframes urgent { to { box-shadow: 0 0 0 3px rgba(161, 48, 28, .35); } }
+.yearcard.digging .timer { opacity: .45; }
 .yc-top { display: flex; justify-content: space-between; gap: 8px; }
 .topic { font: 22px/1.1 var(--font-display); color: var(--jungle); margin: 2px 0 0; }
 .topic:empty { display: none; }
@@ -297,13 +304,14 @@ details.tier .more-btn { margin: 0 0 10px 34px; }
           <button class="btn big" id="start" type="button">Grab the shovel</button>
           <button class="linkish" type="button" id="random-start">Or open seven random drawers</button>
         </div>
-        <p class="fine" id="startnote">Seven decades a night. Every foot you drill is a point.</p>
+        <p class="fine" id="startnote">Seven drawers a night, 25 seconds each. Every foot you drill is a point.</p>
       </div>
     </section>
 
     <section class="screen" id="screen-play" hidden>
       <div class="panel yearcard" id="yearcard">
         <div class="yc-top"><span class="label" id="roundlabel">Dig 1 of 7</span><span class="label" id="era"></span></div>
+        <div class="timer" id="timer" aria-label="Time left"><div class="timer-fill" id="timerfill"></div><span class="timer-val" id="timerval">25s</span></div>
         <p class="topic" id="topic"></p>
         <span class="year" id="year"></span>
         <div class="ask">
@@ -488,7 +496,7 @@ const Sound = {
 
 /* the bank, today's dig and saved progress */
 const MODES = { decades: { name: "Born in the decade" } };
-const promptFor = c => `Name someone born in the ${c.label} (${c.from}–${c.to}).`;
+const promptFor = c => `Name ${c.who || "someone"} born in the ${c.label} (${c.from}–${c.to}).`;
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -502,22 +510,23 @@ const DAY = today();
 function pickSet(m, seed) {
   const bank = BANK[m], rand = W.rng(seed), idx = bank.map((_, i) => i);
   for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
-  const out = [], topics = new Set(), centuries = {};
+  // Seven different decades, seven different niches, and at most two "anyone" questions.
+  const out = [], decades = new Set(), niches = new Set();
+  let plain = 0;
   for (const i of idx) {
     const q = bank[i];
-    if (m === "centuries") {
-      if (topics.has(q.era) || (centuries[q.label] || 0) >= 2) continue;
-      topics.add(q.era); centuries[q.label] = (centuries[q.label] || 0) + 1;
-    }
+    if (decades.has(q.decade) || (q.niche ? niches.has(q.niche) : plain >= 2)) continue;
+    decades.add(q.decade);
+    if (q.niche) niches.add(q.niche); else plain++;
     out.push(q.id);
     if (out.length === 7) break;
   }
   const order = id => bank.find(q => q.id === id);
-  return out.sort((a, b) => order(a).from - order(b).from || order(a).era.localeCompare(order(b).era));
+  return out.sort((a, b) => order(a).from - order(b).from);
 }
 let mode = "decades";
 let state = null, CATS = null;
-const KEY = (m, kind) => `unearthed-born-${kind === "daily" ? "day" + DAY : "random"}`;
+const KEY = (m, kind) => `unearthed-born2-${kind === "daily" ? "day" + DAY : "random"}`;
 const fresh = (m, kind, seed) => ({ kind, seed, ids: pickSet(m, seed), round: 0, answers: [], done: false });
 function loadState(m, kind) {
   let s = null;
@@ -543,20 +552,40 @@ function famousIndex() {
   if (!FAMOUS) FAMOUS = E.compileYears([{ label: "famous", events: (window.UNEARTHED_FAMOUS || []).map(([name, y, extra]) => ({ n: name.replace(/\s*\(.*?\)/g, ""), t: 1, y, p: E.personPatterns(name).concat(extra ? [extra] : []).join("; ") })), decoys: [] }]);
   return FAMOUS;
 }
-function loadCats(m, ids) {
-  return Promise.all(ids.map(id => new Promise((resolve, reject) => {
-    const key = m + "/" + id;
-    if (loaded[key]) return resolve();
-    const done = () => {
-      const meta = BANK[m].find(q => q.id === id), body = window.UNEARTHED_CATS["born/" + id];
-      loaded[key] = E.compileYears([Object.assign({}, meta, { events: body.rows.map(r => personAnswer(r, body.from)), decoys: [] })])[0];
-      resolve();
-    };
-    if (window.UNEARTHED_CATS && window.UNEARTHED_CATS["born/" + id]) return done();
+const scripts = {};
+function loadScript(src) {
+  return scripts[src] || (scripts[src] = new Promise((resolve, reject) => {
     const s = document.createElement("script");
-    s.src = `gen/born-${id}.js`; s.onload = done; s.onerror = reject;
+    s.src = src; s.onload = resolve; s.onerror = () => { delete scripts[src]; reject(); };
     document.head.appendChild(s);
-  }))).then(() => ids.map(id => loaded[m + "/" + id]));
+  }));
+}
+// Everyone born in a decade, compiled once; used for "right decade, wrong niche".
+const fullDecades = {};
+function fullDecade(d) {
+  if (!fullDecades[d]) {
+    const body = window.UNEARTHED_CATS["born/" + d];
+    fullDecades[d] = E.compileYears([{ label: d, events: body.rows.map(r => personAnswer(r, body.from)), decoys: [] }])[0];
+  }
+  return fullDecades[d];
+}
+function loadCats(m, ids) {
+  return Promise.all(ids.map(async id => {
+    const key = m + "/" + id;
+    if (loaded[key]) return;
+    const q = BANK[m].find(x => x.id === id);
+    await loadScript(`gen/born-${q.decade}.js`);
+    const body = window.UNEARTHED_CATS["born/" + q.decade];
+    let events;
+    if (q.niche) {
+      await loadScript(`gen/niches-${q.decade}.js`);
+      // A niche lists people by their place in the decade file, with tiers ranked inside the niche.
+      events = window.UNEARTHED_NICHES[q.decade][q.key].map(([i, t]) => Object.assign(personAnswer(body.rows[i], body.from), { t }));
+    } else {
+      events = body.rows.map(r => personAnswer(r, body.from));
+    }
+    loaded[key] = E.compileYears([Object.assign({}, q, { events, decoys: [] })])[0];
+  })).then(() => ids.map(id => loaded[m + "/" + id]));
 }
 
 /* ui helpers */
@@ -724,13 +753,39 @@ async function showPrize(tier) {
 }
 site.addEventListener("click", () => { if (digging) digging.skip(); });
 
+/* the 25-second clock: it runs while you think and stops the moment you dig */
+const LIMIT = 25000;
+let timerEnd = 0, timerRaf = 0, lastTick = 0;
+function drawTimer(ms) {
+  const left = Math.max(0, ms);
+  $("timerfill").style.transform = `scaleX(${left / LIMIT})`;
+  $("timerval").textContent = Math.ceil(left / 1000) + "s";
+  $("timer").classList.toggle("urgent", left <= 5000 && left > 0);
+}
+function startTimer() {
+  stopTimer();
+  timerEnd = performance.now() + LIMIT;
+  lastTick = 6;
+  drawTimer(LIMIT);
+  const frame = now => {
+    const left = timerEnd - now;
+    drawTimer(left);
+    const sec = Math.ceil(left / 1000);
+    if (sec <= 5 && sec < lastTick && sec > 0) { lastTick = sec; Sound.tone(1200, .05, "square", .025); }
+    if (left <= 0) { timerRaf = 0; submit("", true, true); return; }
+    timerRaf = requestAnimationFrame(frame);
+  };
+  timerRaf = requestAnimationFrame(frame);
+}
+function stopTimer() { if (timerRaf) cancelAnimationFrame(timerRaf); timerRaf = 0; $("timer").classList.remove("urgent"); }
+
 /* a round */
 let busy = false;
 function setupRound() {
   const c = CATS[state.round];
   $("roundlabel").textContent = `Drawer ${state.round + 1} of ${CATS.length}`;
   $("era").textContent = c.era;
-  $("topic").textContent = "";
+  $("topic").textContent = c.niche || "";
   const yr = $("year");
   yr.textContent = c.label;
   yr.classList.remove("flip"); void yr.offsetWidth; yr.classList.add("flip");
@@ -743,6 +798,7 @@ function setupRound() {
   renderPips();
   W.panTo(W.yearPan((c.from + c.to) / 2), false);
   busy = false;
+  startTimer();
   if (matchMedia("(pointer: fine)").matches) setTimeout(() => $("answer").focus({ preventScroll: true }), 200);
 }
 function nudge(msg) {
@@ -761,10 +817,10 @@ function whyNot(r, c) {
       const idx = CATS.findIndex(x => x.label === r.label);
       return idx >= 0 && idx < state.round ? `That belongs to an earlier dig. Try something else.` : "That's for another dig today. Keep it in your pocket.";
     }
-    default: return `Nobody by that name born in the ${c.label} that I know of. Try their full name, or someone else.`;
+    default: return `No ${c.niche ? c.who.replace(/^an? /, "") : "one"} by that name born in the ${c.label} that I know of. Try their full name, or someone else.`;
   }
 }
-async function submit(text, skipped) {
+async function submit(text, skipped, timedOut) {
   if (busy) return;
   Sound.init();
   const c = CATS[state.round];
@@ -777,6 +833,10 @@ async function submit(text, skipped) {
       if (f.kind === "hit" && f.quality === 1 && f.event.y !== r.event.y) r = { kind: "miss" };
     }
     if (r.kind !== "hit") {
+      if (c.niche && r.kind !== "empty") {
+        const w = E.judge([fullDecade(c.decade)], 0, text);
+        if (w.kind === "hit") { nudge(`Right decade: ${w.event.n}. But I don't have them down as ${c.who}. Try again.`); return; }
+      }
       const f = r.kind === "empty" ? null : E.judge(famousIndex(), 0, text);
       if (f && f.kind === "hit") { nudge(`Close, but ${f.event.n} was born in ${f.event.y}. Not the ${c.label}.`); return; }
       nudge(whyNot(r, c)); return;
@@ -784,28 +844,29 @@ async function submit(text, skipped) {
     ev = r.event; tier = ev.t;
   }
   busy = true;
+  stopTimer();
   Sound.click();
-  state.answers[state.round] = { text: skipped ? "" : text.trim(), i: ev ? ev.i : -1, tier, pts: TIERS[tier].pts };
+  state.answers[state.round] = { text: skipped ? "" : text.trim(), i: ev ? ev.i : -1, tier, pts: TIERS[tier].pts, late: !!timedOut };
   state.round += 1;
   if (state.round >= CATS.length) state.done = true;
   save();
-  $("saying").innerHTML = skipped ? "<span>Drawer left shut.</span>" : `<span>Drilling down for <q>${esc(text.trim())}</q></span>`;
+  $("saying").innerHTML = timedOut ? "<span>Time's up. The drawer stays shut.</span>" : skipped ? "<span>Drawer left shut.</span>" : `<span>Drilling down for <q>${esc(text.trim())}</q></span>`;
   $("yearcard").classList.add("digging");
   document.activeElement && document.activeElement.blur();
   const r = site.getBoundingClientRect();
   if (r.bottom > innerHeight || r.top < 0) site.scrollIntoView({ behavior: REDUCED ? "auto" : "smooth", block: "center" });
   await digTo(skipped ? 4 : TIERS[tier].pts, tier);
   await showPrize(tier);
-  showResult(tier, ev);
+  showResult(tier, ev, timedOut);
 }
-function showResult(tier, ev) {
+function showResult(tier, ev, timedOut) {
   const T = TIERS[tier];
   $("r-art").innerHTML = tierArt(tier, tier === 5 ? 2.6 : tier === 4 ? 3 : 4);
-  $("r-kicker").textContent = tier ? `Found ${T.pts} ft down` : "Nothing in the drawer";
+  $("r-kicker").textContent = tier ? `Found ${T.pts} ft down` : timedOut ? "Time's up" : "Nothing in the drawer";
   $("r-tier").textContent = T.name;
   $("r-tier").style.color = T.color;
   $("r-pts").textContent = "+0";
-  $("r-name").textContent = ev ? ev.n : "You left this drawer shut.";
+  $("r-name").textContent = ev ? ev.n : timedOut ? "The 25 seconds ran out." : "You left this drawer shut.";
   $("r-story").textContent = ev && ev.s ? ev.s : "";
   $("next").textContent = state.done ? "Catalogue the finds" : "Next drawer";
   const res = $("result");
@@ -845,7 +906,7 @@ function renderLedger() {
       return `<details class="tier" data-cat="${i}" data-tier="${t}"><summary>${tierArt(t, 2)}<span>${TIERS[t].name} <small>· ${TIERS[t].pts} pts</small></span><small>${n.toLocaleString()}</small><span class="chev"></span></summary></details>`;
     }).join("");
     const head = c.label;
-    return `<details class="round"><summary><span class="s-year">${head}</span><span class="s-art">${tierArt(a.tier, a.tier >= 4 ? 2 : 3)}</span><span class="s-ans">${a.text ? esc(a.text) : "<em>Left shut</em>"}</span><span class="s-pts">${a.pts}</span><span class="chev"></span></summary><div class="tiers">${tiers}</div></details>`;
+    return `<details class="round"><summary><span class="s-year">${head}${c.niche ? `<small>${esc(c.niche)}</small>` : ""}</span><span class="s-art">${tierArt(a.tier, a.tier >= 4 ? 2 : 3)}</span><span class="s-ans">${a.text ? esc(a.text) : "<em>Left shut</em>"}</span><span class="s-pts">${a.pts}</span><span class="chev"></span></summary><div class="tiers">${tiers}</div></details>`;
   }).join("");
   // Fill each tier only when it's opened, 300 names at a time: a decade can hold thousands.
   $("ledger").querySelectorAll("details.tier").forEach(d => d.addEventListener("toggle", () => {
@@ -891,7 +952,7 @@ function refreshStart() {
   const st = $("start"), note = $("startnote");
   if (state.done) { st.textContent = "See tonight's finds"; note.textContent = "Tonight's shift is done. Open some random drawers instead."; }
   else if (state.round > 0) { st.textContent = `Back to drawer ${state.round + 1} of 7`; note.textContent = "Your place is saved on this device."; }
-  else { st.textContent = "Start the night shift"; note.textContent = `${BANK.decades.length} decades in the archive, seven a night. Every foot you drill is a point.`; }
+  else { st.textContent = "Start the night shift"; note.textContent = `${BANK.decades.length} drawers in the archive, seven a night, 25 seconds each. Every foot you drill is a point.`; }
   $("score").textContent = total();
   renderPips();
 }
