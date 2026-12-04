@@ -5,7 +5,7 @@
 You're a runner trapped in a stone maze. In every chamber two spike walls grind in from the sides, and the only way to push them back is to answer the trivia question before they meet. Guess as many times as you like: a wrong guess costs nothing but time. When the clock runs out, they close. Get all 20 and you escape.
 
 - Same 20 questions for everyone each day; the day turns over at midnight UK time.
-- Chambers 1–5 are easy, 6–10 medium, 11–15 hard, 16–20 brutal. Every topic is niche (named effects, odd words, origins and oddities, never capitals and planets); what gets harder is the answer, from everyday words to specialist terms. The order is measured, not guessed (see *How difficulty is set*).
+- Chambers 1–5 are easy, 6–10 medium, 11–15 hard, 16–20 brutal. It's general knowledge throughout, from things nearly everyone knows to things only keen quizzers know, asked from angles people haven't heard a hundred times. Every question is checked against half a million existing trivia questions (see *How difficulty is set*).
 - Type the answer. 15 seconds per chamber for 1–10, then 10 seconds.
 - Wrong guesses are free; keep going until you're right or the walls meet. The answer stays hidden until then.
 - Small typos are forgiven, and numbers can be digits or words (see *How answers are judged*).
@@ -27,7 +27,7 @@ Then open http://localhost:8080.
 | `npm start` | Serves the game and its API on `PORT` (default 8080) |
 | `npm test` | Unit and HTTP tests (`node --test`) |
 | `npm run validate-questions` | Checks every question file. Run it before every deploy |
-| `npm run research-questions` | Fact-checks every answer against its Wikipedia source and measures how familiar each answer is (needs the network) |
+| `npm run research-questions` | Fact-checks every answer against its Wikipedia source, checks it isn't a worn-out quiz question, and scores how familiar it is (needs the network; the first run downloads about 80 MB) |
 | `npm run question-stats` | After launch: how hard each question really played, from real runs |
 | `npm run build-demo` | Builds a static, serverless copy in `dist/demo/` (see below) |
 
@@ -76,13 +76,13 @@ To check a tricky case: `node -e 'import("./shared/match.js").then(m => console.
 
 Read `data/WRITING.md` before writing questions. In short:
 
-1. Every topic is niche. Chamber 1 is easy because its answer is an everyday word you can reason your way to ("hot water can sometimes do what faster than cold?" → *freeze*), not because the topic is common.
+1. General knowledge throughout, from "what colour are 'black box' recorders?" (*orange*) to "which country is entirely surrounded by South Africa?" (*Lesotho*). Specialist trivia doesn't belong, even in chamber 20.
 2. Every question cites the English Wikipedia article that states its fact. `npm run research-questions` checks the answer actually appears there and prints the sentence as evidence.
-3. The same script measures how familiar each answer is as a word (Zipf frequency in film and TV subtitles) and how widely read the topic is (Wikipedia pageviews), and records both in `data/research.json`. Rounds go from the most familiar answers to the rarest (`shared/difficulty.js`).
-4. Where those measures are fooled (*New College* is two everyday words; *seahorse* is rare but the question points straight at it), the question is placed by hand and its `tierNote` says why.
+3. The same script checks each question hasn't been asked to death, by matching it against about 540,000 Jeopardy! clues and all of Open Trivia DB (`shared/freshness.js`). Five or more matches and it's WORN; the tests fail.
+4. It also scores familiarity: how common the answer is as a word (subtitle frequency) plus how widely read the topic is (Wikipedia pageviews). Tier by tier the scores must fall, and no question may be a whole tier out of place unless its `tierNote` says why (`shared/difficulty.js`). It's a guard rail: it tells *orange* from *aphelion*, but not a famous fact from an obscure one about the same everyday word.
 5. After launch, `npm run question-stats` fits a Rasch model to real runs and flags questions that played out of their tier. That's the real measure; the rest is the best guess before anyone has played.
 
-`npm test` fails if any shipped question is unsourced, unconfirmed in its source, or out of order.
+`npm test` fails if any shipped question is unsourced, unconfirmed in its source, worn out, or out of order.
 
 ## Adding tomorrow's maze
 
@@ -118,10 +118,10 @@ Read `data/WRITING.md` before writing questions. In short:
 | `reject` | Optional. Near misses that must be wrong: `["Niger"]` for Nigeria. Add one whenever a wrong answer is within a typo or two of the right one |
 | `explanation` | One line, shown after a crush |
 | `source` | The English Wikipedia article that states the fact. Required by the tests |
-| `tierNote` | Optional. Why this question is placed against its measures (e.g. the answer is jargon made of everyday words) |
+| `tierNote` | Optional. Why this question is placed against its measures (e.g. an everyday-word answer to a little-known fact) |
 | `_check` | Optional note that a fact needs checking; the validator lists these |
 
-3. Run `npm run research-questions -- data/questions/YYYY-MM-DD.json` and read every evidence line. Order by the answer familiarity it reports.
+3. Run `npm run research-questions -- data/questions/YYYY-MM-DD.json` and read every evidence line. Check the familiarity and freshness it reports.
 4. Run `npm run validate-questions`. It checks the count, rounds and tiers, runs every `answer` and `accept` through the matcher (each must pass) and every `reject` (each must fail), and rejects any question used in the previous 60 days.
 5. Commit `data/research.json` with the file, then deploy, or just drop the file in: the server rereads the folder every minute.
 

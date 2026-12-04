@@ -130,11 +130,23 @@ The owner clarified what "niche" meant: start easy, but with unusual topics rath
   - "Xenon means stranger" had only been "confirmed" by a paper titled *Will xenon be a stranger or a friend?*. The article's real etymology ("foreign(er), strange(r) or guest") is now the evidence, and all three are accepted.
 - **Two bugs in the checker itself**, both of which hid real evidence. A stray `<` made the tag stripper swallow paragraphs. A section wrapped in a template was deleted as markup. Both are fixed.
 
-## 7. Removed
+## 7. General knowledge, asked freshly (sixth pass)
+
+The owner played the fifth pass and found it far too hard. They wanted general knowledge, starting easy, just not the questions everyone has heard a thousand times. I'd misread "niche" twice: first as obscure topics, then as obscure topics with easy answers. Chamber 1 asked about the Mpemba effect and chamber 19 about emirps. Neither is general knowledge.
+
+**What changed:**
+
+- **All 80 questions rewritten or re-placed.** It runs from things nearly everyone knows (*orange* black boxes, Velcro's *dog*) to hard general knowledge (*Laika*, *aphelion*, *MacGuffin*). Specialist answers (*tittle*, *emirp*, *botrytis*, *foehn*, *bottarga*, *neoteny*) are gone entirely. 25 questions from earlier passes survive, moved to where they belong.
+- **A freshness check** (`shared/freshness.js`). Every question is matched against about 540,000 Jeopardy! clues and all 5,250 Open Trivia DB questions; five or more matches fails the tests. It flagged a third of my candidates, including ones I'd have sworn were fresh (Thor → *Thursday*, *Lesotho*, horse height in *hands*, anchovies in Caesar dressing).
+- **Difficulty as familiarity of the answer *and* the topic.** Answer word frequency is now added to topic pageviews, rather than pageviews only breaking ties, since general knowledge means knowing the thing as well as the word. Compounds are read by their parts (*crossbones*), and the easiest accepted form counts (*Clue* for *Cluedo*).
+- **A looser ordering test, deliberately.** The measure tells *orange* from *aphelion*, but not a famous fact from an obscure one about an everyday word: numismatist → *coins* looks easy. So the tests now require only falling tier medians and nothing a whole tier out of place. Six questions are placed by hand with a `tierNote`.
+- **The fact-checker earned its keep again.** Spain's anthem isn't the only one without words (Bosnia and Herzegovina's and Kosovo's have none either); the Emu War "loss" isn't in the source; Madagascar shares the vanilla lead with Indonesia; Percy Spencer's chocolate was a "candy bar"; and one "confirmation" of Bluetooth's Denmark was a sentence about burial mounds.
+
+## 8. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 8. Known limits
+## 9. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.
@@ -142,4 +154,4 @@ The owner clarified what "niche" meant: start easy, but with unusual topics rath
 - Free retries make the easy chambers trivially survivable by guessing ("Which planet is the Red Planet?" has about eight possible answers). If that turns out to be a problem, the fix is a time penalty per wrong guess, not a guess limit. It would be one config value and a few lines in `submitAnswer`.
 - Typed answers are harder than multiple choice. Expect fewer escapes and more "I knew that!" moments. If players feel cheated, the first things to tune are the `accept` lists and the brutal-tier questions, not the matcher's tolerance.
 - The matcher is English-only: number words, plurals and articles are English rules.
-- Question difficulty before launch rests on two proxies (answer word frequency and topic pageviews) plus my judgement. Until a few hundred people have played, the order of chambers 6–15 especially is an educated guess.
+- Question difficulty before launch rests on two loose proxies (answer word frequency and topic pageviews) plus my judgement, and the freshness check only catches clichés that reuse the same answer and some of the same words. Until a few hundred people have played, the order of chambers 6–15 especially is an educated guess.

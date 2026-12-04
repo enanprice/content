@@ -4,61 +4,59 @@
     "date": "practice",
     "round": 1,
     "difficulty": "easy",
-    "category": "maths & logic",
-    "question": "The Greek scholar Eratosthenes made a remarkably good estimate of the circumference of what?",
-    "answer": "The Earth",
-    "accept": [
-      "Earth",
-      "The world",
-      "World",
-      "The planet",
-      "Planet Earth"
-    ],
-    "explanation": "He compared shadows at Syene and Alexandria. He also gave us the 'sieve' for finding primes.",
-    "source": "https://en.wikipedia.org/wiki/Eratosthenes"
+    "category": "nature",
+    "question": "Which colour is a polar bear's skin?",
+    "answer": "Black",
+    "explanation": "Under the white-looking fur, a polar bear's skin is black.",
+    "source": "https://en.wikipedia.org/wiki/Polar_bear"
   },
   {
     "id": "practice-r02",
     "date": "practice",
     "round": 2,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "How many notes per octave does a pentatonic scale have?",
-    "answer": "5",
-    "explanation": "Penta is Greek for five. The black keys of a piano form one.",
-    "source": "https://en.wikipedia.org/wiki/Pentatonic_scale"
+    "category": "history",
+    "question": "Which animal is on the Ferrari badge?",
+    "answer": "Horse",
+    "accept": [
+      "A horse",
+      "Prancing horse",
+      "Stallion"
+    ],
+    "explanation": "Ferrari's badge is a black prancing horse.",
+    "source": "https://en.wikipedia.org/wiki/Ferrari"
   },
   {
     "id": "practice-r03",
     "date": "practice",
     "round": 3,
     "difficulty": "easy",
-    "category": "science",
-    "question": "Petrichor is the earthy smell of what falling on dry ground?",
-    "answer": "Rain",
+    "category": "sport & games",
+    "question": "Tetris was created in 1984 in which country?",
+    "answer": "Soviet Union",
     "accept": [
-      "Rainfall",
-      "Rainwater",
-      "Raindrops",
-      "Water"
+      "USSR",
+      "Russia",
+      "The Soviet Union"
     ],
-    "explanation": "Coined in 1964 from the Greek petra (stone) and ichor, the fluid in the veins of the gods.",
-    "source": "https://en.wikipedia.org/wiki/Petrichor"
+    "explanation": "Alexey Pajitnov designed it; the Tetris Company dates its creation to 6 June 1984.",
+    "source": "https://en.wikipedia.org/wiki/Tetris"
   },
   {
     "id": "practice-r04",
     "date": "practice",
     "round": 4,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "Pareidolia most often makes people see what in clouds, plug sockets and burnt toast?",
-    "answer": "Faces",
+    "category": "history",
+    "question": "On the pirate flag, the Jolly Roger, the skull sits above what?",
+    "answer": "Crossbones",
     "accept": [
-      "Face",
-      "Human faces"
+      "Cross bones",
+      "Bones",
+      "Two bones"
     ],
-    "explanation": "A special case of apophenia, seeing patterns in randomness generally.",
-    "source": "https://en.wikipedia.org/wiki/Pareidolia"
+    "explanation": "The skull and crossbones on a black flag dates from the pirates of the 1710s.",
+    "source": "https://en.wikipedia.org/wiki/Jolly_Roger"
   },
   {
     "id": "practice-r05",
@@ -66,77 +64,73 @@
     "round": 5,
     "difficulty": "easy",
     "category": "science",
-    "question": "The Mpemba effect is the claim that hot water can sometimes do what faster than cold water?",
-    "answer": "Freeze",
+    "question": "The Post-it Note came from a failed attempt to make a super-strong what?",
+    "answer": "Glue",
     "accept": [
-      "Freezing",
-      "Freezes",
-      "Turn to ice",
-      "Freeze faster"
+      "Adhesive"
     ],
-    "explanation": "Named after Erasto Mpemba, a Tanzanian schoolboy who noticed it with ice cream mix in 1963. Whether it's real is still argued over.",
-    "source": "https://en.wikipedia.org/wiki/Mpemba_effect"
+    "tierNote": "Post-it notes are everyday objects even if few people read the article, and 'glue' is easy to guess.",
+    "explanation": "In 1968 Spencer Silver at 3M tried for a super-strong adhesive and made a low-tack, reusable one instead.",
+    "source": "https://en.wikipedia.org/wiki/Post-it_note"
   },
   {
     "id": "practice-r06",
     "date": "practice",
     "round": 6,
     "difficulty": "medium",
-    "category": "science",
-    "question": "The brain's hippocampus is named after the Greek for which animal?",
-    "answer": "Seahorse",
-    "accept": [
-      "Sea horse",
-      "Sea-horse"
-    ],
-    "explanation": "Its curled shape resembles one. People with it damaged can struggle to form new memories.",
-    "source": "https://en.wikipedia.org/wiki/Hippocampus",
-    "tierNote": "Easier than its word frequency: rare in conversation, but 'Greek for which animal' points straight at it."
+    "category": "sport & games",
+    "question": "In darts, what is the highest score you can make with three darts?",
+    "answer": "180",
+    "explanation": "Three darts in the treble 20 make 180, called a 'ton 80'.",
+    "source": "https://en.wikipedia.org/wiki/Darts"
   },
   {
     "id": "practice-r07",
     "date": "practice",
     "round": 7,
     "difficulty": "medium",
-    "category": "nature",
-    "question": "A brainless slime mould, Physarum, famously recreated an efficient version of which city's rail network?",
-    "answer": "Tokyo",
-    "explanation": "Researchers placed oat flakes where Tokyo's cities are; the slime mould linked them with a network much like the real railway.",
-    "source": "https://en.wikipedia.org/wiki/Physarum_polycephalum"
+    "category": "history",
+    "question": "The Great Fire of London started in 1666 in a shop that made what?",
+    "answer": "Bread",
+    "accept": [
+      "Bakery",
+      "Bakehouse",
+      "A bakery",
+      "Loaves"
+    ],
+    "explanation": "It started in a bakery on Pudding Lane just after midnight on 2 September.",
+    "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London"
   },
   {
     "id": "practice-r08",
     "date": "practice",
     "round": 8,
     "difficulty": "medium",
-    "category": "history",
-    "question": "Besides hieroglyphs and Demotic, the Rosetta Stone is inscribed in which ancient language?",
-    "answer": "Greek",
+    "category": "art & design",
+    "question": "In Botticelli's 'The Birth of Venus', Venus stands on what?",
+    "answer": "A shell",
     "accept": [
-      "Ancient Greek"
+      "Shell",
+      "Scallop shell",
+      "Scallop",
+      "A scallop shell"
     ],
-    "reject": [
-      "Latin"
-    ],
-    "explanation": "The Greek text, which scholars could read, was the key that let Champollion decipher the hieroglyphs.",
-    "source": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+    "explanation": "Venus stands in a giant scallop shell.",
+    "source": "https://en.wikipedia.org/wiki/The_Birth_of_Venus"
   },
   {
     "id": "practice-r09",
     "date": "practice",
     "round": 9,
     "difficulty": "medium",
-    "category": "art & design",
-    "question": "The art movement Dada may be named after French baby talk for which toy?",
-    "answer": "Hobby horse",
+    "category": "food & drink",
+    "question": "Fortune cookies are a fixture of Chinese restaurants in the US, but most likely come from which country?",
+    "answer": "Japan",
     "accept": [
-      "Hobbyhorse",
-      "Hobby-horse",
-      "Rocking horse",
-      "Horse"
+      "Japanese"
     ],
-    "explanation": "The founders liked that it meant nothing. The movement began in Zurich during the First World War.",
-    "source": "https://en.wikipedia.org/wiki/Dada"
+    "explanation": "They most likely began as cookies made by Japanese immigrants to the US around 1900.",
+    "source": "https://en.wikipedia.org/wiki/Fortune_cookie"
   },
   {
     "id": "practice-r10",
@@ -144,161 +138,140 @@
     "round": 10,
     "difficulty": "medium",
     "category": "history",
-    "question": "Mount Tambora, whose 1815 eruption caused the 'Year Without a Summer', is in which country?",
-    "answer": "Indonesia",
-    "explanation": "On the island of Sumbawa. It was the most powerful eruption in recorded history.",
-    "source": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora"
+    "question": "Play-Doh was first sold in the 1930s as a cleaner for what?",
+    "answer": "Wallpaper",
+    "explanation": "It was first made in Cincinnati in the 1930s as a wallpaper cleaner.",
+    "source": "https://en.wikipedia.org/wiki/Play-Doh"
   },
   {
     "id": "practice-r11",
     "date": "practice",
     "round": 11,
     "difficulty": "hard",
-    "category": "ideas & mind",
-    "question": "Which effect says the least skilled people tend to overrate their own ability?",
-    "answer": "Dunning–Kruger effect",
-    "accept": [
-      "Dunning-Kruger",
-      "Dunning Kruger",
-      "Dunning-Kruger effect"
-    ],
-    "explanation": "From a 1999 paper by David Dunning and Justin Kruger. How strong the effect is remains disputed.",
-    "source": "https://en.wikipedia.org/wiki/Dunning–Kruger_effect"
+    "category": "food & drink",
+    "question": "The kiwifruit is named after New Zealand's bird, but it is native to which country?",
+    "answer": "China",
+    "tierNote": "'China' is an everyday answer, but the fact surprises most people, who guess New Zealand.",
+    "explanation": "It's native to China; growers took it to New Zealand in the early 20th century.",
+    "source": "https://en.wikipedia.org/wiki/Kiwifruit"
   },
   {
     "id": "practice-r12",
     "date": "practice",
     "round": 12,
     "difficulty": "hard",
-    "category": "history",
-    "question": "Which Babylonian king's law code, carved on a basalt stele, includes 'an eye for an eye'?",
-    "answer": "Hammurabi",
-    "accept": [
-      "Hammurapi"
-    ],
-    "explanation": "Hammurabi ruled Babylon from around 1792 to 1750 BC. The stele is now in the Louvre.",
-    "source": "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+    "category": "music & film",
+    "question": "Which major European country's national anthem has no official words?",
+    "answer": "Spain",
+    "explanation": "Spain's Marcha Real has none; the only other anthems without official lyrics are Bosnia and Herzegovina's and Kosovo's.",
+    "source": "https://en.wikipedia.org/wiki/Marcha_Real"
   },
   {
     "id": "practice-r13",
     "date": "practice",
     "round": 13,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "Which South American desert is the driest non-polar place on Earth?",
-    "answer": "Atacama",
+    "category": "words",
+    "question": "What is a sentence that uses every letter of the alphabet called?",
+    "answer": "Pangram",
     "accept": [
-      "Atacama Desert"
+      "Holoalphabetic sentence",
+      "Pangrams"
     ],
-    "explanation": "Some weather stations there have never recorded rain. NASA tests Mars rovers there.",
-    "source": "https://en.wikipedia.org/wiki/Atacama_Desert"
+    "explanation": "'The quick brown fox jumps over the lazy dog' is the best-known one in English.",
+    "source": "https://en.wikipedia.org/wiki/Pangram"
   },
   {
     "id": "practice-r14",
     "date": "practice",
     "round": 14,
     "difficulty": "hard",
-    "category": "words",
-    "question": "Which Latin phrase names the fallacy of attacking the person, not their argument?",
-    "answer": "Ad hominem",
-    "explanation": "Latin for 'to the person'.",
-    "source": "https://en.wikipedia.org/wiki/Ad_hominem"
+    "category": "food & drink",
+    "question": "Which drink was first called 'Brad's Drink'?",
+    "answer": "Pepsi",
+    "accept": [
+      "Pepsi-Cola",
+      "Pepsi Cola"
+    ],
+    "explanation": "Caleb Bradham created it in 1893 and sold it in his drugstore in North Carolina.",
+    "source": "https://en.wikipedia.org/wiki/Pepsi"
   },
   {
     "id": "practice-r15",
     "date": "practice",
     "round": 15,
     "difficulty": "hard",
-    "category": "science",
-    "question": "What is the point in a planet's orbit where it is farthest from the Sun called?",
-    "answer": "Aphelion",
-    "reject": [
-      "Perihelion"
-    ],
-    "explanation": "Earth reaches aphelion in early July, which surprises northern-hemisphere summers.",
-    "source": "https://en.wikipedia.org/wiki/Apsis"
+    "category": "sport & games",
+    "question": "Which board game grew out of 'The Landlord's Game', patented in 1904?",
+    "answer": "Monopoly",
+    "explanation": "Lizzie Magie's game was patented in 1904, decades before Monopoly.",
+    "source": "https://en.wikipedia.org/wiki/The_Landlord's_Game"
   },
   {
     "id": "practice-r16",
     "date": "practice",
     "round": 16,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "What is a misheard song lyric, like 'Excuse me while I kiss this guy', called?",
-    "answer": "Mondegreen",
-    "explanation": "Coined in 1954 by Sylvia Wright, who heard 'and laid him on the green' as 'and Lady Mondegreen'.",
-    "source": "https://en.wikipedia.org/wiki/Mondegreen"
+    "category": "sport & games",
+    "question": "Which backwards high-jump technique is named after a 1968 Olympic champion?",
+    "answer": "Fosbury flop",
+    "accept": [
+      "Fosbury",
+      "The Fosbury flop"
+    ],
+    "explanation": "Dick Fosbury won gold with it at the 1968 Mexico City Olympics.",
+    "source": "https://en.wikipedia.org/wiki/Fosbury_flop"
   },
   {
     "id": "practice-r17",
     "date": "practice",
     "round": 17,
     "difficulty": "brutal",
-    "category": "nature",
-    "question": "What is a relationship where one species benefits and the other is unaffected?",
-    "answer": "Commensalism",
-    "reject": [
-      "Mutualism",
-      "Parasitism"
+    "category": "geography",
+    "question": "Mount Everest is named after George Everest. What was his job?",
+    "answer": "Surveyor",
+    "accept": [
+      "Surveyor General",
+      "Surveyor General of India",
+      "Geographer"
     ],
-    "explanation": "From the Medieval Latin commensalis, 'sharing a table': one species eats the other's leftovers.",
-    "source": "https://en.wikipedia.org/wiki/Commensalism"
+    "explanation": "He was Surveyor General of India from 1830 to 1843.",
+    "source": "https://en.wikipedia.org/wiki/George_Everest"
   },
   {
     "id": "practice-r18",
     "date": "practice",
     "round": 18,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "What is the term for a word with two opposite meanings, such as 'sanction' or 'cleave'?",
-    "answer": "Contronym",
-    "accept": [
-      "Auto-antonym",
-      "Autoantonym",
-      "Antagonym",
-      "Janus word",
-      "Contranym"
-    ],
-    "reject": [
-      "Antonym",
-      "Synonym",
-      "Homonym"
-    ],
-    "explanation": "'Cleave' means both to split apart and to cling together.",
-    "source": "https://en.wikipedia.org/wiki/Auto-antonym"
+    "category": "art & design",
+    "question": "Which Italian term means strong light-and-dark contrast in painting, as in Caravaggio?",
+    "answer": "Chiaroscuro",
+    "explanation": "It's Italian for 'light-dark'.",
+    "source": "https://en.wikipedia.org/wiki/Chiaroscuro"
   },
   {
     "id": "practice-r19",
     "date": "practice",
     "round": 19,
     "difficulty": "brutal",
-    "category": "food & drink",
-    "question": "Chicle, the original base of chewing gum, is the sap of which tropical tree?",
-    "answer": "Sapodilla",
-    "accept": [
-      "Manilkara zapota",
-      "Chicozapote",
-      "Sapote"
-    ],
-    "explanation": "The Maya chewed it centuries before it became the base of commercial chewing gum.",
-    "source": "https://en.wikipedia.org/wiki/Chicle"
+    "category": "music & film",
+    "question": "Which electronic instrument is played without being touched?",
+    "answer": "Theremin",
+    "explanation": "The player moves their hands near two antennas: one for pitch, one for volume.",
+    "source": "https://en.wikipedia.org/wiki/Theremin"
   },
   {
     "id": "practice-r20",
     "date": "practice",
     "round": 20,
     "difficulty": "brutal",
-    "category": "sport & games",
-    "question": "In cricket, what is a batter dismissed first ball without scoring said to have made?",
-    "answer": "A golden duck",
+    "category": "words",
+    "question": "What is a misheard song lyric, like 'Excuse me while I kiss this guy', called?",
+    "answer": "Mondegreen",
     "accept": [
-      "Golden duck"
+      "Mondegreens"
     ],
-    "reject": [
-      "Duck"
-    ],
-    "explanation": "A duck is out for nought; golden means off the very first ball faced.",
-    "source": "https://en.wikipedia.org/wiki/Duck_(cricket)",
-    "tierNote": "Harder than its answer's words: everyday words, but cricket jargon most people won't know."
+    "explanation": "Hendrix actually sang 'kiss the sky'.",
+    "source": "https://en.wikipedia.org/wiki/Mondegreen"
   }
 ]

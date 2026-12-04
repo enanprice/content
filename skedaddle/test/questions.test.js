@@ -6,6 +6,7 @@ import { seededShuffle } from "../shared/rng.js";
 import { londonDate } from "../shared/date.js";
 import { CONFIG } from "../shared/config.js";
 import { tierFit } from "../shared/difficulty.js";
+import { WORN } from "../shared/freshness.js";
 import { loadAllDays, loadPractice } from "../server/questions-store.js";
 import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -17,7 +18,7 @@ test("the seeded question files are valid", () => {
   assert.deepEqual(validateAll(DAYS), []);
 });
 
-test("the real question files are valid, sourced, fact-checked and get harder chamber by chamber", () => {
+test("the real question files are valid, sourced, fact-checked, fresh, and get harder chamber by chamber", () => {
   const dir = join(ROOT, "data");
   const days = loadAllDays(join(dir, "questions")), practice = loadPractice(join(dir, "practice.json"));
   assert.deepEqual(validateAll(days), []);
@@ -28,10 +29,11 @@ test("the real question files are valid, sourced, fact-checked and get harder ch
       assert.match(q.source || "", /^https:\/\/en\.wikipedia\.org\/wiki\//, `${q.id} needs a Wikipedia source`);
       assert.ok(research[q.id] && research[q.id].found, `${q.id}: answer not confirmed in its source (run npm run research-questions)`);
       assert.equal(research[q.id].source, q.source, `${q.id}: source changed since the research run`);
+      assert.ok(research[q.id].timesSeen < WORN, `${q.id}: asked ${research[q.id].timesSeen} times before in Jeopardy!/Open Trivia DB`);
     }
-    // Answers get less familiar tier by tier (see shared/difficulty.js); hand-placed ones aside.
+    // Questions get less familiar tier by tier (see shared/difficulty.js); hand-placed ones aside.
     const fit = tierFit(qs, research, tiers);
-    for (let i = 1; i < fit.medians.length; i++) assert.ok(fit.medians[i] > fit.medians[i - 1], `${qs[0].id}: tier medians ${fit.medians}`);
+    for (let i = 1; i < fit.medians.length; i++) assert.ok(fit.medians[i] < fit.medians[i - 1], `${qs[0].id}: tier medians ${fit.medians}`);
     assert.deepEqual(fit.misfits.map(m => m.q.id), [], `${qs[0].id}: questions outside their tier`);
   }
 });

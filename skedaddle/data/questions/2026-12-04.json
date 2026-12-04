@@ -15,11 +15,15 @@
     "date": "2026-12-04",
     "round": 2,
     "difficulty": "easy",
-    "category": "maths & logic",
-    "question": "How many sides does a Möbius strip have?",
-    "answer": "1",
-    "explanation": "Give a strip a half-twist and join the ends: an ant could walk both 'sides' without crossing an edge.",
-    "source": "https://en.wikipedia.org/wiki/Möbius_strip"
+    "category": "science",
+    "question": "Velcro was inspired by burrs that stuck to the fur of its inventor's what?",
+    "answer": "Dog",
+    "accept": [
+      "His dog",
+      "A dog"
+    ],
+    "explanation": "George de Mestral looked closely at the burrs stuck to his clothes and his dog's fur.",
+    "source": "https://en.wikipedia.org/wiki/Velcro"
   },
   {
     "id": "2026-12-04-r03",
@@ -27,32 +31,24 @@
     "round": 3,
     "difficulty": "easy",
     "category": "art & design",
-    "question": "Kintsugi repairs broken pottery with lacquer mixed with which precious metal?",
-    "answer": "Gold",
-    "accept": [
-      "Powdered gold",
-      "Gold dust",
-      "Golden"
-    ],
-    "explanation": "Literally 'golden joinery'. The cracks become a feature of the object, not something to hide.",
-    "source": "https://en.wikipedia.org/wiki/Kintsugi"
+    "question": "The Statue of Liberty is green because it is covered in which weathered metal?",
+    "answer": "Copper",
+    "explanation": "It was dull copper at first; the green patina formed after 1900 and protects the metal.",
+    "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
   },
   {
     "id": "2026-12-04-r04",
     "date": "2026-12-04",
     "round": 4,
     "difficulty": "easy",
-    "category": "nature",
-    "question": "The leaves of Mimosa pudica, the 'sensitive plant', fold up when they are what?",
-    "answer": "Touched",
+    "category": "sport & games",
+    "question": "Which board game has you work out the murderer, the weapon and the room?",
+    "answer": "Cluedo",
     "accept": [
-      "Touch",
-      "Touching",
-      "Disturbed",
-      "Shaken"
+      "Clue"
     ],
-    "explanation": "It's also called touch-me-not and shy plant. The leaves reopen a few minutes later.",
-    "source": "https://en.wikipedia.org/wiki/Mimosa_pudica"
+    "explanation": "It's called Clue in North America, and was devised in 1943 by a British designer.",
+    "source": "https://en.wikipedia.org/wiki/Cluedo"
   },
   {
     "id": "2026-12-04-r05",
@@ -60,33 +56,33 @@
     "round": 5,
     "difficulty": "easy",
     "category": "science",
-    "question": "Xenon's name comes from a Greek word meaning 'foreigner', 'guest' or what?",
-    "answer": "Stranger",
+    "question": "Percy Spencer got the idea for the microwave oven when radar waves melted what in his pocket?",
+    "answer": "Candy bar",
     "accept": [
-      "A stranger",
-      "Strange",
-      "Foreigner",
-      "Foreign",
-      "Guest",
-      "A guest"
+      "Chocolate bar",
+      "Chocolate",
+      "Candy",
+      "Sweets",
+      "A chocolate bar",
+      "A candy bar"
     ],
-    "explanation": "Ramsay named it in 1898 from the Greek xénos: foreign(er), strange(r) or guest.",
-    "source": "https://en.wikipedia.org/wiki/Xenon"
+    "explanation": "As the story goes, a candy bar in his pocket melted while he stood by an active radar set.",
+    "source": "https://en.wikipedia.org/wiki/Percy_Spencer"
   },
   {
     "id": "2026-12-04-r06",
     "date": "2026-12-04",
     "round": 6,
     "difficulty": "medium",
-    "category": "food & drink",
-    "question": "The spice clove takes its name from the Latin for which everyday object, because of its shape?",
-    "answer": "Nail",
+    "category": "history",
+    "question": "The Defenestrations of Prague involved people being thrown out of what?",
+    "answer": "Windows",
     "accept": [
-      "A nail",
-      "Nails"
+      "Window",
+      "A window"
     ],
-    "explanation": "From clavus, nail. Cloves are dried flower buds from the Maluku Islands in Indonesia.",
-    "source": "https://en.wikipedia.org/wiki/Clove"
+    "explanation": "Defenestration means throwing someone out of a window, and Prague had three of them.",
+    "source": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague"
   },
   {
     "id": "2026-12-04-r07",
@@ -94,65 +90,69 @@
     "round": 7,
     "difficulty": "medium",
     "category": "history",
-    "question": "Which US city was hit by the Great Molasses Flood of 1919?",
-    "answer": "Boston",
-    "explanation": "A storage tank burst in the North End. 21 people died, and locals said it smelled of molasses for decades.",
-    "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+    "question": "In 1932, which country's army was sent to fight a 'war' against emus?",
+    "answer": "Australia",
+    "explanation": "The Australian Army ran it as a wildlife-control operation in late 1932.",
+    "source": "https://en.wikipedia.org/wiki/Emu_War"
   },
   {
     "id": "2026-12-04-r08",
     "date": "2026-12-04",
     "round": 8,
     "difficulty": "medium",
-    "category": "history",
-    "question": "Hannibal crossed the Alps in 218 BC with an army that included which animals?",
-    "answer": "Elephants",
+    "category": "nature",
+    "question": "Flamingos are pink because of their food. What colour are their chicks?",
+    "answer": "Grey",
     "accept": [
-      "Elephant",
-      "War elephants"
+      "Gray",
+      "Greyish",
+      "Grayish"
     ],
-    "explanation": "He started with 37 elephants. Almost all died within a year.",
-    "source": "https://en.wikipedia.org/wiki/Hannibal"
+    "explanation": "Chicks hatch greyish; the pink comes later, from pigments in their food.",
+    "source": "https://en.wikipedia.org/wiki/Flamingo"
   },
   {
     "id": "2026-12-04-r09",
     "date": "2026-12-04",
     "round": 9,
     "difficulty": "medium",
-    "category": "ideas & mind",
-    "question": "In Zeno's paradox, the swift Achilles races which slow animal?",
-    "answer": "A tortoise",
+    "category": "nature",
+    "question": "Which animal's milk is used to make Roquefort cheese?",
+    "answer": "Sheep",
     "accept": [
-      "Tortoise",
-      "Turtle"
+      "Ewe",
+      "Ewes"
     ],
-    "explanation": "Achilles can never catch it, Zeno argued, because he must first reach where it was.",
-    "source": "https://en.wikipedia.org/wiki/Zeno's_paradoxes"
+    "explanation": "Roquefort is a sheep's-milk blue cheese from southern France.",
+    "source": "https://en.wikipedia.org/wiki/Roquefort"
   },
   {
     "id": "2026-12-04-r10",
     "date": "2026-12-04",
     "round": 10,
     "difficulty": "medium",
-    "category": "nature",
-    "question": "Martha, the last passenger pigeon, died in 1914 at the zoo of which US city?",
-    "answer": "Cincinnati",
-    "explanation": "Flocks of billions had been hunted to nothing in a few decades.",
-    "source": "https://en.wikipedia.org/wiki/Passenger_pigeon"
+    "category": "food & drink",
+    "question": "Hawaiian pizza, with pineapple, was invented in which country?",
+    "answer": "Canada",
+    "explanation": "Despite the name, it was invented in Canada.",
+    "source": "https://en.wikipedia.org/wiki/Hawaiian_pizza"
   },
   {
     "id": "2026-12-04-r11",
     "date": "2026-12-04",
     "round": 11,
     "difficulty": "hard",
-    "category": "words",
-    "question": "What is the name for the & symbol?",
-    "answer": "Ampersand",
+    "category": "science",
+    "question": "Which blood type can be given to almost anyone, the 'universal donor'?",
+    "answer": "O negative",
     "accept": [
-      "Ampersand sign"
+      "O-",
+      "O neg",
+      "Type O negative"
     ],
-    "explanation": "A slurring of 'and per se and', recited at the end of the alphabet in old schoolrooms.",
-    "source": "https://en.wikipedia.org/wiki/Ampersand"
+    "tierNote": "Everyday words, but you have to know which blood group is the universal donor.",
+    "explanation": "In an emergency, O-negative blood can be given before the patient's type is known.",
+    "source": "https://en.wikipedia.org/wiki/Blood_type"
   },
   {
     "id": "2026-12-04-r12",
@@ -160,19 +160,102 @@
     "round": 12,
     "difficulty": "hard",
     "category": "art & design",
-    "question": "Which Italian term means strong light-dark contrast in painting, as in Caravaggio?",
-    "answer": "Chiaroscuro",
+    "question": "The typeface Helvetica takes its name from the Latin word for the people of which country?",
+    "answer": "Switzerland",
     "accept": [
-      "Tenebrism"
+      "Swiss",
+      "Helvetia",
+      "Swiss Confederation"
     ],
-    "explanation": "Literally 'light-dark'. Caravaggio's extreme version is called tenebrism.",
-    "source": "https://en.wikipedia.org/wiki/Chiaroscuro"
+    "explanation": "'Helvetica' is Latin for 'Swiss'; the typeface got the name in 1959.",
+    "source": "https://en.wikipedia.org/wiki/Helvetica"
   },
   {
     "id": "2026-12-04-r13",
     "date": "2026-12-04",
     "round": 13,
     "difficulty": "hard",
+    "category": "history",
+    "question": "The ancient Olympic Games were held in honour of which god?",
+    "answer": "Zeus",
+    "explanation": "The games honoured Zeus, and 100 oxen were sacrificed to him on the middle day.",
+    "source": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games"
+  },
+  {
+    "id": "2026-12-04-r14",
+    "date": "2026-12-04",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "ideas & mind",
+    "question": "Which effect says the least skilled people tend to overrate their own ability?",
+    "answer": "Dunning–Kruger effect",
+    "accept": [
+      "Dunning-Kruger",
+      "Dunning Kruger",
+      "Dunning–Kruger"
+    ],
+    "explanation": "People with low ability in an area tend to overrate their own skill in it.",
+    "source": "https://en.wikipedia.org/wiki/Dunning–Kruger_effect"
+  },
+  {
+    "id": "2026-12-04-r15",
+    "date": "2026-12-04",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "ideas & mind",
+    "question": "Which paradox asks if a ship with every part replaced is still the same ship?",
+    "answer": "Ship of Theseus",
+    "accept": [
+      "Theseus",
+      "Theseus's ship",
+      "Theseus' paradox"
+    ],
+    "explanation": "It asks whether an object stays the same when all its parts are replaced.",
+    "source": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+  },
+  {
+    "id": "2026-12-04-r16",
+    "date": "2026-12-04",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "nature",
+    "question": "The Venus flytrap grows wild only in North Carolina and which other US state?",
+    "answer": "South Carolina",
+    "accept": [
+      "SC",
+      "The Carolinas",
+      "Carolina"
+    ],
+    "explanation": "It's native only to wetlands in North and South Carolina.",
+    "source": "https://en.wikipedia.org/wiki/Venus_flytrap"
+  },
+  {
+    "id": "2026-12-04-r17",
+    "date": "2026-12-04",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "science",
+    "question": "Which dog became the first animal to orbit the Earth, in 1957?",
+    "answer": "Laika",
+    "explanation": "She was a Soviet space dog, and didn't survive the flight.",
+    "source": "https://en.wikipedia.org/wiki/Laika"
+  },
+  {
+    "id": "2026-12-04-r18",
+    "date": "2026-12-04",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "words",
+    "question": "What is the & symbol called?",
+    "answer": "Ampersand",
+    "explanation": "It began as a ligature of 'et', Latin for 'and'.",
+    "source": "https://en.wikipedia.org/wiki/Ampersand"
+  },
+  {
+    "id": "2026-12-04-r19",
+    "date": "2026-12-04",
+    "round": 19,
+    "difficulty": "brutal",
     "category": "music & film",
     "question": "Which Hitchcock-popularised term means a plot device that matters little in itself?",
     "answer": "MacGuffin",
@@ -180,105 +263,22 @@
       "McGuffin",
       "Maguffin"
     ],
-    "explanation": "The briefcase in Pulp Fiction is a classic one.",
+    "explanation": "Angus MacPhail coined it; Hitchcock made it famous.",
     "source": "https://en.wikipedia.org/wiki/MacGuffin"
-  },
-  {
-    "id": "2026-12-04-r14",
-    "date": "2026-12-04",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "science",
-    "question": "Which one-atom-thick carbon sheet won Geim and Novoselov the 2010 Nobel Prize?",
-    "answer": "Graphene",
-    "reject": [
-      "Graphite"
-    ],
-    "explanation": "They first isolated it in 2004 by peeling graphite apart with sticky tape.",
-    "source": "https://en.wikipedia.org/wiki/Graphene"
-  },
-  {
-    "id": "2026-12-04-r15",
-    "date": "2026-12-04",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "history",
-    "question": "Which incendiary weapon, whose recipe is now lost, did the Byzantine navy spray at enemy ships?",
-    "answer": "Greek fire",
-    "explanation": "It reportedly kept burning on water. The secret was so well kept that it was lost entirely.",
-    "source": "https://en.wikipedia.org/wiki/Greek_fire",
-    "tierNote": "Harder than its answer's words: 'Greek' and 'fire' are everyday, but the weapon is a specialist term."
-  },
-  {
-    "id": "2026-12-04-r16",
-    "date": "2026-12-04",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "words",
-    "question": "The word 'serendipity' comes from a Persian fairy tale about three princes of which place?",
-    "answer": "Serendip",
-    "accept": [
-      "Sri Lanka",
-      "Ceylon",
-      "Sarandib"
-    ],
-    "explanation": "Horace Walpole coined the word in 1754. Serendip is an old Persian name for Sri Lanka.",
-    "source": "https://en.wikipedia.org/wiki/Serendipity"
-  },
-  {
-    "id": "2026-12-04-r17",
-    "date": "2026-12-04",
-    "round": 17,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "What is a persistently repeated musical phrase called, from the Italian for 'stubborn'?",
-    "answer": "Ostinato",
-    "explanation": "Ravel's Boléro is built on one.",
-    "source": "https://en.wikipedia.org/wiki/Ostinato"
-  },
-  {
-    "id": "2026-12-04-r18",
-    "date": "2026-12-04",
-    "round": 18,
-    "difficulty": "brutal",
-    "category": "sport & games",
-    "question": "Which backwards high-jump technique is named after a 1968 Olympic champion?",
-    "answer": "Fosbury flop",
-    "accept": [
-      "Fosbury",
-      "Flop"
-    ],
-    "explanation": "Dick Fosbury in Mexico City. Within a decade nearly everyone jumped that way.",
-    "source": "https://en.wikipedia.org/wiki/Fosbury_flop"
-  },
-  {
-    "id": "2026-12-04-r19",
-    "date": "2026-12-04",
-    "round": 19,
-    "difficulty": "brutal",
-    "category": "maths & logic",
-    "question": "What is a prime called that becomes a different prime when reversed, like 13 and 31?",
-    "answer": "Emirp",
-    "reject": [
-      "Prime"
-    ],
-    "explanation": "'Prime' spelled backwards.",
-    "source": "https://en.wikipedia.org/wiki/Emirp"
   },
   {
     "id": "2026-12-04-r20",
     "date": "2026-12-04",
     "round": 20,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "Spoonerisms are named after a warden of which Oxford college?",
-    "answer": "New College",
+    "category": "science",
+    "question": "Which scale ranks minerals by hardness, from talc to diamond?",
+    "answer": "Mohs",
     "accept": [
-      "New",
-      "New College, Oxford"
+      "Mohs scale",
+      "Mohs scale of mineral hardness"
     ],
-    "explanation": "William Archibald Spooner was Warden of New College from 1903 to 1924. Most of his famous slips were probably invented by students.",
-    "source": "https://en.wikipedia.org/wiki/William_Archibald_Spooner",
-    "tierNote": "Harder than its answer's words: 'new' and 'college' are everyday words, but knowing which Oxford college is specialist."
+    "explanation": "Talc is 1 on the scale and diamond is 10.",
+    "source": "https://en.wikipedia.org/wiki/Mohs_scale"
   }
 ]

@@ -13,18 +13,24 @@
 //      monthly pageviews of the article over the last 12 full months). Topics should all be
 //      niche; the answers are what should get harder. Once real players have played,
 //      `npm run question-stats` measures difficulty properly.
-//   3. Ordering: within each file, flags questions that sit outside their tier by those
+//   3. Freshness (see shared/freshness.js): how many times the question has already been asked,
+//      by matching it against every Jeopardy! clue (42 seasons) and every Open Trivia DB question.
+//      WORN means it turns up so often that regular quiz players will have heard it before.
+//   4. Ordering: within each file, flags questions that are a whole tier out of place by those
 //      measures. A question with a `tierNote` was placed by hand on purpose; the note is shown
 //      instead of a warning.
 //
 // Results go to data/research.json (commit it: it's the evidence for each question), and fetched
-// pages are cached in .cache/research/ so reruns are quick and polite.
+// pages are cached in .cache/research/ so reruns are quick and polite. The first run downloads
+// the trivia archives (about 80 MB, and Open Trivia DB's API allows one request every 5 seconds,
+// so allow ten minutes); later runs use the cache.
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from "node:fs";
 import { join, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import { normalize, numericAnswer } from "../shared/match.js";
 import { CONFIG } from "../shared/config.js";
-import { makeZipf, answerZipf, tierFit } from "../shared/difficulty.js";
+import { makeZipf, answerZipf, familiarity, tierFit } from "../shared/difficulty.js";
+import { buildIndex, timesSeen, WORN } from "../shared/freshness.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = process.env.SKEDADDLE_DATA || join(ROOT, "data");
@@ -56,6 +62,38 @@ async function wordFrequencies() {
   const text = await get(FREQ_URL, "en_50k.txt");
   if (!text) throw new Error("couldn't fetch the word frequency list");
   return makeZipf(text);
+}
+
+// Existing trivia, to check questions against (never shipped, only cached).
+// Jeopardy! clues, seasons 1-42, compiled by jwolle1 from the J! Archive.
+const JEOPARDY_URL = "https://raw.githubusercontent.com/jwolle1/jeopardy_clue_dataset/main/combined_season1-42.tsv";
+async function openTriviaDb() {
+  const file = join(CACHE, "opentdb.json");
+  if (existsSync(file)) return JSON.parse(readFileSync(file, "utf8"));
+  console.log("Downloading Open Trivia DB (one request every 5 seconds, about ten minutes)...");
+  const token = (await (await fetch("https://opentdb.com/api_token.php?command=request")).json()).token;
+  const all = [];
+  for (;;) {
+    const r = await (await fetch(`https://opentdb.com/api.php?amount=50&token=${token}&encode=url3986`, { headers: { "user-agent": UA } })).json();
+    if (r.response_code === 0) all.push(...r.results.map(q => ({ q: decodeURIComponent(q.question), a: decodeURIComponent(q.correct_answer) })));
+    else if (r.response_code === 4) break;            // token exhausted: we have every question
+    else if (r.response_code !== 5) throw new Error(`Open Trivia DB error ${r.response_code}`);
+    await sleep(5200);
+  }
+  writeFileSync(file, JSON.stringify(all));
+  return all;
+}
+async function triviaArchive() {
+  const clues = [];
+  const tsv = await get(JEOPARDY_URL, "jeopardy-s1-42.tsv");
+  if (!tsv) throw new Error("couldn't fetch the Jeopardy! archive");
+  for (const line of tsv.split("\n").slice(1)) {
+    const c = line.split("\t");            // round, value, dd, category, comments, clue, response, ...
+    if (c.length > 6) clues.push({ clue: c[3] + " " + c[5], answer: c[6] });
+  }
+  const jeopardy = clues.length;
+  for (const q of await openTriviaDb()) clues.push({ clue: q.q, answer: q.a });
+  return { index: buildIndex(clues), jeopardy, opentdb: clues.length - jeopardy };
 }
 
 const titleOf = url => { const m = /^https:\/\/en\.wikipedia\.org\/wiki\/([^#?]+)/.exec(url || ""); return m ? decodeURIComponent(m[1]) : null; };
@@ -126,8 +164,10 @@ async function main() {
   ];
   const outFile = join(DATA, "research.json");
   const out = existsSync(outFile) ? JSON.parse(readFileSync(outFile, "utf8")) : {};
-  let missing = 0, unsourced = 0, misplaced = 0;
+  let missing = 0, unsourced = 0, misplaced = 0, worn = 0;
   const zipfOf = await wordFrequencies();
+  const archive = await triviaArchive();
+  console.log(`Checking against ${archive.jeopardy} Jeopardy! clues and ${archive.opentdb} Open Trivia DB questions.`);
   for (const file of files) {
     const qs = JSON.parse(readFileSync(file, "utf8"));
     console.log(`\n== ${basename(file)}`);
@@ -138,20 +178,23 @@ async function main() {
       const v = page ? await views(page.title) : null;
       const ev = page ? evidence(q, page.text) : null;
       if (!ev) missing++;
-      const z = answerZipf(q.answer, zipfOf, numericAnswer(q) != null);
-      out[q.id] = { source: q.source, article: page ? page.title : null, answerZipf: z, monthlyViews: v, found: !!ev, evidence: ev ? ev.sentence : null };
-      console.log(`  r${String(q.round).padStart(2, "0")} ${q.difficulty.padEnd(6)} answer ${z == null ? "rare" : z.toFixed(2)}  topic ${String(v ?? "?").padStart(7)}/mo  ${ev ? "found    " : "NOT FOUND"}  ${q.question}  → ${q.answer}`);
+      const z = answerZipf([q.answer, ...(q.accept || [])], zipfOf, numericAnswer(q) != null);
+      const seen = timesSeen(q, archive.index, zipfOf);
+      if (seen >= WORN) worn++;
+      out[q.id] = { source: q.source, article: page ? page.title : null, answerZipf: z, monthlyViews: v, timesSeen: seen, found: !!ev, evidence: ev ? ev.sentence : null };
+      const fam = familiarity(out[q.id]).toFixed(1);
+      console.log(`  r${String(q.round).padStart(2, "0")} ${q.difficulty.padEnd(6)} familiarity ${fam.padStart(4)} (answer ${z == null ? "rare" : z.toFixed(2)}, topic ${String(v ?? "?")}/mo)  seen ${seen}${seen >= WORN ? " WORN" : ""}  ${ev ? "found    " : "NOT FOUND"}  ${q.question}  → ${q.answer}`);
       if (ev) console.log(`        “${ev.sentence}”`);
     }
-    // Tier fit: answers should get less familiar tier by tier.
+    // Tier fit: questions should get less familiar tier by tier.
     const fit = tierFit(qs, out, CONFIG.TIERS.map(t => t.name));
-    console.log(`  median rank by tier (0 = easiest): ${CONFIG.TIERS.map((t, i) => `${t.name} ${fit.medians[i]}`).join(", ")}`);
+    console.log(`  median familiarity by tier (higher = easier): ${CONFIG.TIERS.map((t, i) => `${t.name} ${fit.medians[i]}`).join(", ")}`);
     for (const n of fit.noted) console.log(`  · r${n.q.round} placed by hand: ${n.q.tierNote}`);
-    for (const m of fit.misfits) { misplaced++; console.log(`  ! r${m.q.round} measures ${m.way} than its tier (${m.q.difficulty}, rank ${m.rank})`); }
+    for (const m of fit.misfits) { misplaced++; console.log(`  ! r${m.q.round} measures a whole tier ${m.way} than ${m.q.difficulty} (familiarity ${m.familiarity})`); }
   }
   writeFileSync(outFile, JSON.stringify(out, null, 2) + "\n");
-  console.log(`\n${missing} answer(s) not found in their source, ${unsourced} without a Wikipedia source, ${misplaced} tier warning(s). Wrote ${outFile}.`);
-  process.exitCode = missing || unsourced ? 1 : 0;
+  console.log(`\n${missing} answer(s) not found in their source, ${unsourced} without a Wikipedia source, ${worn} worn out (asked ${WORN}+ times before), ${misplaced} tier warning(s). Wrote ${outFile}.`);
+  process.exitCode = missing || unsourced || worn ? 1 : 0;
 }
 
 main().catch(e => { console.error(e.message); process.exit(2); });
