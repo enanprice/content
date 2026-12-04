@@ -10,8 +10,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 test("HTTP: cookie identity, no answers in responses, data folder not served, answer rate limit", async () => {
   const dataDir = mkdtempSync(join(tmpdir(), "skedaddle-"));
-  cpSync(join(ROOT, "data", "questions"), join(dataDir, "questions"), { recursive: true });
-  cpSync(join(ROOT, "data", "practice.json"), join(dataDir, "practice.json"));
+  cpSync(join(ROOT, "test", "fixtures", "questions"), join(dataDir, "questions"), { recursive: true });
+  cpSync(join(ROOT, "test", "fixtures", "practice.json"), join(dataDir, "practice.json"));
   const clock = { t: Date.parse("2026-12-03T12:00:00Z") };
   const { server, store } = createApp({ dataDir, clock: () => clock.t, secret: "test" });
   await new Promise(r => server.listen(0, r));

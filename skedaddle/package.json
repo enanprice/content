@@ -9,6 +9,8 @@
     "start": "node server/server.js",
     "test": "node --test \"test/*.test.js\"",
     "validate-questions": "node scripts/validate-questions.js",
+    "research-questions": "node scripts/research-questions.js",
+    "question-stats": "node scripts/question-stats.js",
     "build-demo": "node scripts/build-demo.js"
   }
 }

@@ -4,7 +4,10 @@ import { makeService } from "../shared/service.js";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const DATA = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
+// Tests use a fixed set of simple questions (test/fixtures), so editing the real ones in data/
+// never breaks them. A separate test checks that the real data files are valid.
+export const FIXTURES = join(dirname(fileURLToPath(import.meta.url)), "fixtures");
+const DATA = FIXTURES;
 export const DAYS = loadAllDays(join(DATA, "questions"));
 export const PRACTICE = loadPractice(join(DATA, "practice.json"));
 

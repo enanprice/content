@@ -5,7 +5,7 @@
 You're a runner trapped in a stone maze. In every chamber two spike walls grind in from the sides, and the only way to push them back is to answer the trivia question before they meet. Guess as many times as you like: a wrong guess costs nothing but time. When the clock runs out, they close. Get all 20 and you escape.
 
 - Same 20 questions for everyone each day; the day turns over at midnight UK time.
-- Chambers 1–5 are easy, 6–10 medium, 11–15 hard, 16–20 brutal.
+- Chambers 1–5 are easy, 6–10 medium, 11–15 hard, 16–20 brutal, and the order is measured, not guessed (see *How difficulty is set*). The questions are deliberately niche: named effects, odd words, origins and oddities, not capitals and planets.
 - Type the answer. 15 seconds per chamber for 1–10, then 10 seconds.
 - Wrong guesses are free; keep going until you're right or the walls meet. The answer stays hidden until then.
 - Small typos are forgiven, and numbers can be digits or words (see *How answers are judged*).
@@ -27,6 +27,8 @@ Then open http://localhost:8080.
 | `npm start` | Serves the game and its API on `PORT` (default 8080) |
 | `npm test` | Unit and HTTP tests (`node --test`) |
 | `npm run validate-questions` | Checks every question file. Run it before every deploy |
+| `npm run research-questions` | Fact-checks every answer against its Wikipedia source and measures how obscure each topic is (needs the network) |
+| `npm run question-stats` | After launch: how hard each question really played, from real runs |
 | `npm run build-demo` | Builds a static, serverless copy in `dist/demo/` (see below) |
 
 Optional environment variables:
@@ -48,9 +50,10 @@ Runs are saved in `data/state/runs.json`, which is gitignored.
 shared/     rules used everywhere: config, London dates, seeded RNG, question validation, the run engine, the service API
 server/     Node http server: static files, JSON API, signed cookie identity, rate limits, JSON file store
 client/     the page: state machine (main.js), canvas scene, procedural runner, Web Audio, API client
-data/       questions/YYYY-MM-DD.json (one file per day), practice.json, TEMPLATE.json
-scripts/    validate-questions.js, build-demo.js
-test/       node:test suites
+data/       questions/YYYY-MM-DD.json (one file per day), practice.json, TEMPLATE.json,
+            research.json (the fact-check evidence), WRITING.md (how to write questions)
+scripts/    validate-questions.js, research-questions.js, question-stats.js, build-demo.js
+test/       node:test suites; fixtures/ holds a fixed question set so content edits never break tests
 ```
 
 The server is the only thing that knows the answers. It stamps the time it serves each question, judges each answer against that stamp, and works out the score itself. The client sends what you typed and draws whatever the server says happened. The countdown on screen is only a display.
@@ -68,6 +71,17 @@ API (all JSON, identity via the `sk_pid` cookie): `GET /api/session`, `POST /api
 - The phone's own autocorrect is turned off so everyone gets the same rules.
 
 To check a tricky case: `node -e 'import("./shared/match.js").then(m => console.log(m.judge("Nigerai", {answer: "Nigeria", reject: ["Niger"]})))'`
+
+## How difficulty is set
+
+Read `data/WRITING.md` before writing questions. In short:
+
+1. Every question cites the English Wikipedia article that states its fact.
+2. `npm run research-questions` checks the answer actually appears in that article and prints the sentence as evidence. It also records the article's average monthly pageviews in `data/research.json`. Fewer readers means a more obscure fact.
+3. Rounds are ordered by those pageviews: the most-read topics in chambers 1–5, the least-read in 16–20. Where a question's wording makes it much easier or harder than its topic, it's placed by hand and its `tierNote` says why.
+4. After launch, `npm run question-stats` fits a Rasch model to real runs and flags questions that played out of their tier. That's the real measure; pageviews are only the best guess before anyone has played.
+
+`npm test` fails if any shipped question is unsourced, unconfirmed in its source, or out of obscurity order.
 
 ## Adding tomorrow's maze
 
@@ -102,11 +116,13 @@ To check a tricky case: `node -e 'import("./shared/match.js").then(m => console.
 | `accept` | Optional. Other spellings or names that count: `["Holland", "The Netherlands"]`, `["Au"]` |
 | `reject` | Optional. Near misses that must be wrong: `["Niger"]` for Nigeria. Add one whenever a wrong answer is within a typo or two of the right one |
 | `explanation` | One line, shown after a crush |
-| `source` | Optional link |
+| `source` | The English Wikipedia article that states the fact. Required by the tests |
+| `tierNote` | Optional. Why this question is placed against its pageviews (e.g. the wording gives the answer away) |
 | `_check` | Optional note that a fact needs checking; the validator lists these |
 
-3. Run `npm run validate-questions`. It checks the count, rounds and tiers, runs every `answer` and `accept` through the matcher (each must pass) and every `reject` (each must fail), and rejects any question used in the previous 60 days.
-4. Deploy, or just drop the file in: the server rereads the folder every minute.
+3. Run `npm run research-questions -- data/questions/YYYY-MM-DD.json` and read every evidence line. Reorder by the pageviews it reports.
+4. Run `npm run validate-questions`. It checks the count, rounds and tiers, runs every `answer` and `accept` through the matcher (each must pass) and every `reject` (each must fail), and rejects any question used in the previous 60 days.
+5. Commit `data/research.json` with the file, then deploy, or just drop the file in: the server rereads the folder every minute.
 
 If a day has no file, the game builds a stand-in from finished days and the practice set, so it never breaks. But write the file.
 

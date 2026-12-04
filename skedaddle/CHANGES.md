@@ -57,7 +57,7 @@ Unearthed was a single static page (`unearthed/index.html`, about 1,000 lines of
 
 **The name is one constant.** `GAME_NAME` in `shared/config.js`. The HTML contains `%GAME_NAME%` placeholders that the server and the demo build fill in, and the client also sets the title and logo from the constant. README and CHANGES name the game in prose; edit those by hand if it's ever renamed.
 
-**Question quality.** All 80 questions (60 daily, 20 practice) are new. Two are flagged with a `_check` note for a human fact-check, and `validate-questions` prints them. While testing I found and fixed one of my own errors: "Frankly, my dear…" is not the last line of *Gone with the Wind* ("Tomorrow is another day" is), so the question now asks which film the line is from.
+**Question quality.** The first 80 questions were replaced in the fourth pass (section 5). For the record, testing that first set caught one error of mine: "Frankly, my dear…" is not the last line of *Gone with the Wind*. Section 5 describes the fact-checking that now runs on every question.
 
 ## 3. Typed answers (second pass)
 
@@ -95,11 +95,31 @@ Multiple choice was replaced with typed answers, at the owner's request. Notes o
 
 **Renamed to SKEDADDLE.** That covers the game name, the folder, the package, the env vars (`SKEDADDLE_SECRET`, `SKEDADDLE_DATA`, `SKEDADDLE_CLOCK_OFFSET_MS`), the cookie (`sk_pid`) and the browser storage keys. Nothing had been deployed, so nobody loses an identity or a setting. If it ever had been, changing the cookie name would have given every player a new identity and a second run that day.
 
-## 5. Removed
+## 5. Harder, researched questions (fourth pass)
+
+The owner asked for questions that get progressively harder on evidence, and that are niche and abstract rather than general knowledge ("not the one about the Eiffel Tower"). That was fair: the first 80 were pub-quiz basics, and the tiers were my guesses. The "brutal" tier included the atomic number of carbon, what an acronym is, and which country Kilimanjaro is in.
+
+**All 80 questions are new.** They're about named effects, words, ideas, origins and oddities: the Mpemba effect, the tittle, eggcorns, Goodhart's law, the Zeigarnik effect, Greek fire, chicle, zugzwang. The old set now lives in `test/fixtures/`, so tests no longer break when content changes.
+
+**How they were made:**
+
+- I wrote 103 candidates, each citing the Wikipedia article that states its fact.
+- A new script, `scripts/research-questions.js`, fetched every article. It confirmed each answer appears in its source and printed the sentence as evidence; I read all of them. Checking the *explanations* the same way turned up five claims of mine the sources didn't support (an anatomist's name, a barnacle example, an etymology, an inventor, a nickname), so those were rewritten or cut.
+- 23 candidates were dropped. Some had small answer spaces that free guesses would make trivial (a "Himalayan country", golf scores, a two-option calendar question). Others were school-level basics.
+- The remaining 80 were ordered by the average monthly pageviews of their topic, over the last 12 months. Each day takes five questions from each quarter of that ranking, with categories mixed. In every set, each tier's median readership is below the last; across the four sets the tier medians are roughly 49k, 28k, 14k and 5k views a month.
+- Six questions were moved against the measure because their wording changes the difficulty. Each has a `tierNote` saying why. For example, "the Defenestrations of Prague threw people out of what?" is an obscure topic but an easy question.
+
+**Real calibration comes after launch.** Pageviews measure how familiar a topic is, not how hard a question is. `npm run question-stats` fits a Rasch model to real runs. It estimates question difficulty and player ability together, because raw "% solved" is fooled by the fact that only strong players reach chamber 18. A test simulates 1,500 players under the game's real stopping rule and checks that the model recovers the true difficulty order and catches a misplaced question.
+
+**A matcher fix this turned up.** "panagram", the commonest misspelling of "pangram", was being judged wrong because it was as close to the decoy "anagram". Decoys now only compete with typos that share their first letter, the same rule typos already follow.
+
+The reasoning and sources (general-knowledge norms studies, PopQA's use of pageviews, the Rasch model) are in `data/WRITING.md`.
+
+## 6. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 6. Known limits
+## 7. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.
@@ -107,3 +127,4 @@ Multiple choice was replaced with typed answers, at the owner's request. Notes o
 - Free retries make the easy chambers trivially survivable by guessing ("Which planet is the Red Planet?" has about eight possible answers). If that turns out to be a problem, the fix is a time penalty per wrong guess, not a guess limit. It would be one config value and a few lines in `submitAnswer`.
 - Typed answers are harder than multiple choice. Expect fewer escapes and more "I knew that!" moments. If players feel cheated, the first things to tune are the `accept` lists and the brutal-tier questions, not the matcher's tolerance.
 - The matcher is English-only: number words, plurals and articles are English rules.
+- Question difficulty before launch rests on one proxy (Wikipedia pageviews) plus my judgement. Until a few hundred people have played, the order of chambers 6–15 especially is an educated guess.

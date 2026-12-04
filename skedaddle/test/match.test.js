@@ -50,3 +50,11 @@ test("numbers: digits or words, units ignored, no typo slack, one number only", 
 test("you can't hedge by typing several answers", () => {
   no({ answer: "Tokyo", reject: ["Kyoto", "Osaka"] }, "Tokyo Kyoto Osaka", "tokyo or kyoto");
 });
+
+test("a decoy only competes with typos that share its first letter", () => {
+  const q = { answer: "Pangram", reject: ["Anagram"] };
+  assert.equal(judge("panagram", q).correct, true);     // misspelt pangram, not anagram
+  assert.equal(judge("anagram", q).correct, false);
+  const n = { answer: "Nigeria", reject: ["Niger"] };
+  assert.equal(judge("Nigre", n).correct, false);       // still as close to Niger: wrong
+});

@@ -4,9 +4,34 @@ import { DAYS, PRACTICE } from "./helpers.js";
 import { questionsForDate, validateAll, validateDay, publicPool } from "../shared/questions.js";
 import { seededShuffle } from "../shared/rng.js";
 import { londonDate } from "../shared/date.js";
+import { CONFIG } from "../shared/config.js";
+import { loadAllDays, loadPractice } from "../server/questions-store.js";
+import { readFileSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 test("the seeded question files are valid", () => {
   assert.deepEqual(validateAll(DAYS), []);
+});
+
+test("the real question files are valid, sourced, fact-checked and ordered by obscurity", () => {
+  const dir = join(ROOT, "data");
+  const days = loadAllDays(join(dir, "questions")), practice = loadPractice(join(dir, "practice.json"));
+  assert.deepEqual(validateAll(days), []);
+  const research = JSON.parse(readFileSync(join(dir, "research.json"), "utf8"));
+  const median = xs => { const s = [...xs].sort((a, b) => a - b); return s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2; };
+  for (const qs of [...Object.values(days), practice]) {
+    for (const q of qs) {
+      assert.match(q.source || "", /^https:\/\/en\.wikipedia\.org\/wiki\//, `${q.id} needs a Wikipedia source`);
+      assert.ok(research[q.id] && research[q.id].found, `${q.id}: answer not confirmed in its source (run npm run research-questions)`);
+      assert.equal(research[q.id].source, q.source, `${q.id}: source changed since the research run`);
+    }
+    // Each tier's topics must be less read than the tier before (hand-placed questions aside).
+    const meds = CONFIG.TIERS.map(t => median(qs.filter(q => q.difficulty === t.name && !q.tierNote).map(q => research[q.id].monthlyViews)));
+    for (let i = 1; i < meds.length; i++) assert.ok(meds[i] < meds[i - 1], `${qs[0].id}: ${CONFIG.TIERS[i].name} median ${meds[i]} isn't below ${CONFIG.TIERS[i - 1].name} ${meds[i - 1]}`);
+  }
 });
 
 test("today's questions come from today's file, in round order", () => {

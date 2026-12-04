@@ -4,320 +4,287 @@
     "date": "practice",
     "round": 1,
     "difficulty": "easy",
-    "category": "general knowledge",
-    "question": "How many sides does a hexagon have?",
-    "answer": "6",
-    "explanation": "Hex- is Greek for six."
+    "category": "ideas & mind",
+    "question": "Which principle says the explanation with the fewest assumptions is usually best, and is named after a 14th-century friar?",
+    "answer": "Occam's razor",
+    "accept": [
+      "Ockham's razor",
+      "Occam",
+      "Ockham"
+    ],
+    "explanation": "William of Ockham. The 'razor' shaves away unnecessary assumptions.",
+    "source": "https://en.wikipedia.org/wiki/Occam's_razor"
   },
   {
     "id": "practice-r02",
     "date": "practice",
     "round": 2,
     "difficulty": "easy",
-    "category": "science",
-    "question": "What do bees make from flower nectar?",
-    "answer": "Honey",
-    "reject": [
-      "Silk",
-      "Milk",
-      "Resin"
+    "category": "history",
+    "question": "In 1919, a burst storage tank flooded Boston's North End with a wave of which sticky liquid?",
+    "answer": "Molasses",
+    "accept": [
+      "Treacle"
     ],
-    "explanation": "Bees evaporate and enzyme-treat nectar into honey."
+    "explanation": "The Great Molasses Flood killed 21 people. Locals said the area smelled of molasses for decades.",
+    "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
   },
   {
     "id": "practice-r03",
     "date": "practice",
     "round": 3,
     "difficulty": "easy",
-    "category": "food & nature",
-    "question": "Which vegetable is famous for making people cry when it's chopped?",
-    "answer": "Onion",
+    "category": "ideas & mind",
+    "question": "What word describes seeing meaningful images, especially faces, in random things like clouds or plug sockets?",
+    "answer": "Pareidolia",
     "reject": [
-      "Carrot",
-      "Potato",
-      "Cucumber"
+      "Apophenia"
     ],
-    "explanation": "Cutting an onion releases a sulphur gas that stings the eyes."
+    "explanation": "A special case of apophenia, seeing patterns in randomness generally.",
+    "source": "https://en.wikipedia.org/wiki/Pareidolia"
   },
   {
     "id": "practice-r04",
     "date": "practice",
     "round": 4,
     "difficulty": "easy",
-    "category": "film & music",
-    "question": "Which animated film follows a lost clownfish called Nemo?",
-    "answer": "Finding Nemo",
-    "reject": [
-      "Shark Tale",
-      "The Little Mermaid",
-      "Moana"
+    "category": "maths & logic",
+    "question": "In a room of just 23 people, the odds are better than even that two of them share what?",
+    "answer": "A birthday",
+    "accept": [
+      "Birthday",
+      "Birthdays",
+      "The same birthday"
     ],
-    "explanation": "Pixar's Finding Nemo came out in 2003."
+    "explanation": "With 23 people there are 253 pairs, which is why it's so likely.",
+    "source": "https://en.wikipedia.org/wiki/Birthday_problem"
   },
   {
     "id": "practice-r05",
     "date": "practice",
     "round": 5,
     "difficulty": "easy",
-    "category": "sport",
-    "question": "How many rings are on the Olympic flag?",
-    "answer": "5",
-    "explanation": "Five interlocking rings, one for each group of inhabited continents."
+    "category": "nature",
+    "question": "Which North American bird, once probably the most numerous on the continent, went extinct when the last one died in 1914?",
+    "answer": "Passenger pigeon",
+    "reject": [
+      "Carrier pigeon"
+    ],
+    "explanation": "The last one, Martha, died at Cincinnati Zoo. Flocks of billions had been hunted to nothing in a few decades.",
+    "source": "https://en.wikipedia.org/wiki/Passenger_pigeon"
   },
   {
     "id": "practice-r06",
     "date": "practice",
     "round": 6,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "What is the capital of Australia?",
-    "answer": "Canberra",
-    "reject": [
-      "Sydney",
-      "Melbourne",
-      "Perth"
+    "category": "art & design",
+    "question": "Which Japanese world view finds beauty in imperfection and transience?",
+    "answer": "Wabi-sabi",
+    "accept": [
+      "Wabi sabi",
+      "Wabisabi"
     ],
-    "explanation": "Canberra was built as a compromise between rivals Sydney and Melbourne."
+    "explanation": "Linked to Zen Buddhism and the tea ceremony.",
+    "source": "https://en.wikipedia.org/wiki/Wabi-sabi"
   },
   {
     "id": "practice-r07",
     "date": "practice",
     "round": 7,
     "difficulty": "medium",
-    "category": "history",
-    "question": "Which ocean liner sank on its maiden voyage in 1912?",
-    "answer": "Titanic",
+    "category": "science",
+    "question": "The Kessler syndrome is a runaway cascade of collisions between what?",
+    "answer": "Space debris",
     "accept": [
-      "RMS Titanic"
+      "Satellites",
+      "Space junk",
+      "Orbital debris",
+      "Debris"
     ],
-    "reject": [
-      "Lusitania",
-      "Britannic",
-      "Mary Rose"
-    ],
-    "explanation": "RMS Titanic struck an iceberg on the night of 14 April 1912."
+    "explanation": "Proposed by NASA scientist Donald Kessler in 1978: each crash makes more fragments, which cause more crashes.",
+    "source": "https://en.wikipedia.org/wiki/Kessler_syndrome"
   },
   {
     "id": "practice-r08",
     "date": "practice",
     "round": 8,
     "difficulty": "medium",
-    "category": "language & words",
-    "question": "What does the prefix 'sub-' mean, as in 'submarine'?",
-    "answer": "Under",
+    "category": "history",
+    "question": "What were the knotted cords that the Inca used to keep records called?",
+    "answer": "Quipu",
     "accept": [
-      "Below",
-      "Beneath",
-      "Underneath"
+      "Khipu",
+      "Quipus",
+      "Khipus"
     ],
-    "reject": [
-      "Over",
-      "Across",
-      "Against"
-    ],
-    "explanation": "Latin sub means under or below."
+    "explanation": "Knot types and positions recorded numbers in base ten. Whether they also recorded language is still debated.",
+    "source": "https://en.wikipedia.org/wiki/Quipu"
   },
   {
     "id": "practice-r09",
     "date": "practice",
     "round": 9,
     "difficulty": "medium",
-    "category": "science",
-    "question": "Which organ in the human body produces insulin?",
-    "answer": "Pancreas",
-    "reject": [
-      "Liver",
-      "Kidney",
-      "Spleen"
+    "category": "geography",
+    "question": "Which South American desert is the driest non-polar place on Earth?",
+    "answer": "Atacama",
+    "accept": [
+      "Atacama Desert"
     ],
-    "explanation": "Beta cells in the pancreas release insulin."
+    "explanation": "Some weather stations there have never recorded rain. NASA tests Mars rovers there.",
+    "source": "https://en.wikipedia.org/wiki/Atacama_Desert"
   },
   {
     "id": "practice-r10",
     "date": "practice",
     "round": 10,
     "difficulty": "medium",
-    "category": "food & nature",
-    "question": "Marzipan is made mainly from sugar and which nut?",
-    "answer": "Almond",
-    "reject": [
-      "Hazelnut",
-      "Walnut",
-      "Cashew"
-    ],
-    "explanation": "Marzipan is ground almonds bound with sugar."
+    "category": "words",
+    "question": "What is the fear of the number 13 called?",
+    "answer": "Triskaidekaphobia",
+    "explanation": "Greek treiskaideka, thirteen, plus phobia. Many buildings skip a 13th floor because of it.",
+    "source": "https://en.wikipedia.org/wiki/Triskaidekaphobia"
   },
   {
     "id": "practice-r11",
     "date": "practice",
     "round": 11,
     "difficulty": "hard",
-    "category": "history",
-    "question": "Which empire was ruled from Constantinople until the city fell in 1453?",
-    "answer": "Byzantine",
-    "accept": [
-      "Byzantine Empire",
-      "Byzantium",
-      "Eastern Roman Empire",
-      "Eastern Roman"
-    ],
-    "reject": [
-      "Ottoman",
-      "Persian",
-      "Holy Roman"
-    ],
-    "explanation": "The Ottoman conquest of 1453 ended the Byzantine Empire."
+    "category": "art & design",
+    "question": "Which typeface was designed in Switzerland in 1957 under the name Neue Haas Grotesk?",
+    "answer": "Helvetica",
+    "explanation": "Renamed in 1960 after Helvetia, the Latin name for Switzerland.",
+    "source": "https://en.wikipedia.org/wiki/Helvetica"
   },
   {
     "id": "practice-r12",
     "date": "practice",
     "round": 12,
     "difficulty": "hard",
-    "category": "film & music",
-    "question": "Who composed 'The Four Seasons'?",
-    "answer": "Vivaldi",
-    "accept": [
-      "Antonio Vivaldi"
-    ],
+    "category": "science",
+    "question": "Which one-atom-thick carbon sheet won Geim and Novoselov the 2010 Nobel Prize?",
+    "answer": "Graphene",
     "reject": [
-      "Bach",
-      "Handel",
-      "Mozart"
+      "Graphite"
     ],
-    "explanation": "Antonio Vivaldi published the four violin concertos in 1725."
+    "explanation": "They first isolated it in 2004 by peeling graphite apart with sticky tape.",
+    "source": "https://en.wikipedia.org/wiki/Graphene"
   },
   {
     "id": "practice-r13",
     "date": "practice",
     "round": 13,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "Which African country has the largest population?",
-    "answer": "Nigeria",
-    "reject": [
-      "Niger",
-      "Egypt",
-      "Ethiopia",
-      "South Africa"
-    ],
-    "explanation": "Nigeria has over 200 million people, the most in Africa."
+    "category": "words",
+    "question": "What is a misheard song lyric, like 'Excuse me while I kiss this guy', called?",
+    "answer": "Mondegreen",
+    "explanation": "Coined in 1954 by Sylvia Wright, who heard 'and laid him on the green' as 'and Lady Mondegreen'.",
+    "source": "https://en.wikipedia.org/wiki/Mondegreen"
   },
   {
     "id": "practice-r14",
     "date": "practice",
     "round": 14,
     "difficulty": "hard",
-    "category": "sport",
-    "question": "Which country has won the most men's FIFA World Cups?",
-    "answer": "Brazil",
-    "reject": [
-      "Germany",
-      "Italy",
-      "Argentina"
+    "category": "history",
+    "question": "Which archaeologist dug at Hisarlik in the 1870s, sure it was Homer's Troy?",
+    "answer": "Heinrich Schliemann",
+    "accept": [
+      "Schliemann"
     ],
-    "explanation": "Brazil has five titles: 1958, 1962, 1970, 1994 and 2002."
+    "explanation": "He was broadly right, but his trenches destroyed much of the layer he was looking for.",
+    "source": "https://en.wikipedia.org/wiki/Heinrich_Schliemann"
   },
   {
     "id": "practice-r15",
     "date": "practice",
     "round": 15,
     "difficulty": "hard",
-    "category": "language & words",
-    "question": "What is the study of where words come from called?",
-    "answer": "Etymology",
-    "reject": [
-      "Entomology",
-      "Phonetics",
-      "Semantics"
+    "category": "music & film",
+    "question": "Which French term means everything placed in front of the camera?",
+    "answer": "Mise-en-scène",
+    "accept": [
+      "Mise en scene",
+      "Mise-en-scene"
     ],
-    "explanation": "Etymology traces word origins; entomology is the study of insects."
+    "explanation": "Literally 'placing on stage'.",
+    "source": "https://en.wikipedia.org/wiki/Mise-en-scène"
   },
   {
     "id": "practice-r16",
     "date": "practice",
     "round": 16,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "Which is the only metal that is liquid at room temperature?",
-    "answer": "Mercury",
+    "category": "nature",
+    "question": "What is a relationship where one species benefits and the other is unaffected?",
+    "answer": "Commensalism",
     "reject": [
-      "Gallium",
-      "Caesium",
-      "Lead",
-      "Bromine"
+      "Mutualism",
+      "Parasitism"
     ],
-    "explanation": "Gallium and caesium melt just above room temperature; mercury is liquid down to about -39 °C."
+    "explanation": "From the Medieval Latin commensalis, 'sharing a table': one species eats the other's leftovers.",
+    "source": "https://en.wikipedia.org/wiki/Commensalism"
   },
   {
     "id": "practice-r17",
     "date": "practice",
     "round": 17,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "Which 1494 treaty split newly found lands between Spain and Portugal?",
-    "answer": "Treaty of Tordesillas",
-    "accept": [
-      "Tordesillas"
-    ],
-    "reject": [
-      "Treaty of Utrecht",
-      "Treaty of Paris",
-      "Treaty of Zaragoza"
-    ],
-    "explanation": "Tordesillas drew a north-south line west of the Cape Verde islands."
+    "category": "food & drink",
+    "question": "Which salted, cured roe of grey mullet or tuna is used in Italian pasta dishes?",
+    "answer": "Bottarga",
+    "explanation": "The roe is cured in sea salt and dried for a few weeks into a hard slab, which is sliced or used in pasta.",
+    "source": "https://en.wikipedia.org/wiki/Bottarga"
   },
   {
     "id": "practice-r18",
     "date": "practice",
     "round": 18,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "What is the capital of Mongolia?",
-    "answer": "Ulaanbaatar",
+    "category": "history",
+    "question": "Which German cipher machine was attacked at Bletchley Park with the Colossus computer?",
+    "answer": "Lorenz",
     "accept": [
-      "Ulan Bator",
-      "Ulaan Baatar"
+      "Lorenz cipher",
+      "Lorenz SZ40",
+      "Lorenz SZ42",
+      "Tunny"
     ],
     "reject": [
-      "Astana",
-      "Bishkek",
-      "Hohhot"
+      "Enigma"
     ],
-    "explanation": "Ulaanbaatar is also the coldest national capital on Earth."
+    "explanation": "Codenamed Tunny by the British. Colossus, built to break it, was one of the first electronic computers.",
+    "source": "https://en.wikipedia.org/wiki/Lorenz_cipher"
   },
   {
     "id": "practice-r19",
     "date": "practice",
     "round": 19,
     "difficulty": "brutal",
-    "category": "food & nature",
-    "question": "What are the closest living relatives of the hippopotamus?",
-    "answer": "Whales and dolphins",
+    "category": "sport & games",
+    "question": "Which backwards high-jump technique is named after a 1968 Olympic champion?",
+    "answer": "Fosbury flop",
     "accept": [
-      "Whales",
-      "Dolphins",
-      "Cetaceans"
+      "Fosbury",
+      "Flop"
     ],
-    "reject": [
-      "Pigs",
-      "Elephants",
-      "Rhinos"
-    ],
-    "explanation": "DNA shows hippos and cetaceans share a common ancestor."
+    "explanation": "Dick Fosbury in Mexico City. Within a decade nearly everyone jumped that way.",
+    "source": "https://en.wikipedia.org/wiki/Fosbury_flop"
   },
   {
     "id": "practice-r20",
     "date": "practice",
     "round": 20,
     "difficulty": "brutal",
-    "category": "film & music",
-    "question": "Which opera contains the aria 'Nessun dorma'?",
-    "answer": "Turandot",
+    "category": "words",
+    "question": "What is the small dot over a lowercase i or j called?",
+    "answer": "Tittle",
     "reject": [
-      "La Bohème",
-      "Tosca",
-      "Aida"
+      "Title",
+      "Little"
     ],
-    "explanation": "Puccini's Turandot premiered in 1926; Pavarotti made the aria famous in 1990."
+    "explanation": "The source of 'to a T': to a tittle, to the last tiny detail.",
+    "source": "https://en.wikipedia.org/wiki/Tittle"
   }
 ]

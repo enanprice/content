@@ -4,15 +4,16 @@
     "date": "2026-12-03",
     "round": 1,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "What is the capital of Japan?",
-    "answer": "Tokyo",
-    "reject": [
-      "Kyoto",
-      "Osaka",
-      "Seoul"
+    "category": "ideas & mind",
+    "question": "Which effect describes people with little skill in an area overestimating their own ability in it?",
+    "answer": "Dunning–Kruger effect",
+    "accept": [
+      "Dunning-Kruger",
+      "Dunning Kruger",
+      "Dunning-Kruger effect"
     ],
-    "explanation": "Tokyo has been Japan's capital since 1868."
+    "explanation": "From a 1999 paper by David Dunning and Justin Kruger. How strong the effect is remains disputed.",
+    "source": "https://en.wikipedia.org/wiki/Dunning–Kruger_effect"
   },
   {
     "id": "2026-12-03-r02",
@@ -20,59 +21,62 @@
     "round": 2,
     "difficulty": "easy",
     "category": "science",
-    "question": "How many legs does a spider have?",
-    "answer": "8",
-    "explanation": "Spiders are arachnids, which have eight legs."
+    "question": "Which microscopic animals, nicknamed water bears, have survived exposure to the vacuum of space?",
+    "answer": "Tardigrades",
+    "accept": [
+      "Tardigrada",
+      "Water bears"
+    ],
+    "explanation": "In 2007 tardigrades flew on the outside of a satellite (FOTON-M3) and some survived.",
+    "source": "https://en.wikipedia.org/wiki/Tardigrade"
   },
   {
     "id": "2026-12-03-r03",
     "date": "2026-12-03",
     "round": 3,
     "difficulty": "easy",
-    "category": "food & nature",
-    "question": "Which fruit is the main ingredient of guacamole?",
-    "answer": "Avocado",
-    "reject": [
-      "Lime",
-      "Mango",
-      "Kiwi"
+    "category": "history",
+    "question": "In 1518, the city of Strasbourg was gripped by a 'plague' in which hundreds of people compulsively did what for days?",
+    "answer": "Danced",
+    "accept": [
+      "Dance",
+      "Dancing",
+      "They danced"
     ],
-    "explanation": "Guacamole is a Mexican dip made from mashed avocado."
+    "explanation": "The dancing plague of 1518. Authorities first thought more dancing would cure it, and hired musicians.",
+    "source": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
   },
   {
     "id": "2026-12-03-r04",
     "date": "2026-12-03",
     "round": 4,
     "difficulty": "easy",
-    "category": "film & music",
-    "question": "Which band recorded the album 'Abbey Road'?",
-    "answer": "The Beatles",
-    "reject": [
-      "The Rolling Stones",
-      "Queen",
-      "The Who"
+    "category": "art & design",
+    "question": "Which Japanese art repairs broken pottery with lacquer mixed with gold, making the cracks a feature?",
+    "answer": "Kintsugi",
+    "accept": [
+      "Kintsukuroi"
     ],
-    "explanation": "Abbey Road was released by the Beatles in 1969."
+    "explanation": "Literally 'golden joinery'. The repair becomes part of the object's history.",
+    "source": "https://en.wikipedia.org/wiki/Kintsugi"
   },
   {
     "id": "2026-12-03-r05",
     "date": "2026-12-03",
     "round": 5,
     "difficulty": "easy",
-    "category": "language & words",
-    "question": "What is the opposite of 'ancient'?",
-    "answer": "Modern",
+    "category": "maths & logic",
+    "question": "What is the one-sided surface made by giving a strip of paper a half-twist and joining its ends called?",
+    "answer": "Möbius strip",
     "accept": [
-      "New",
-      "Contemporary",
-      "Recent"
+      "Mobius strip",
+      "Mobius band",
+      "Möbius band",
+      "Mobius",
+      "Moebius strip"
     ],
-    "reject": [
-      "Antique",
-      "Elderly",
-      "Historic"
-    ],
-    "explanation": "Ancient means very old; modern means of the present day."
+    "explanation": "An ant could walk its whole length, both 'sides', without crossing an edge.",
+    "source": "https://en.wikipedia.org/wiki/Möbius_strip"
   },
   {
     "id": "2026-12-03-r06",
@@ -80,9 +84,10 @@
     "round": 6,
     "difficulty": "medium",
     "category": "history",
-    "question": "In which year did the Berlin Wall fall?",
-    "answer": "1989",
-    "explanation": "The Berlin Wall was opened on 9 November 1989."
+    "question": "Which incendiary weapon, whose recipe is now lost, did the Byzantine navy spray at enemy ships?",
+    "answer": "Greek fire",
+    "explanation": "It reportedly kept burning on water. The secret was so well kept that it was lost entirely.",
+    "source": "https://en.wikipedia.org/wiki/Greek_fire"
   },
   {
     "id": "2026-12-03-r07",
@@ -90,67 +95,71 @@
     "round": 7,
     "difficulty": "medium",
     "category": "science",
-    "question": "What is the chemical symbol for sodium?",
-    "answer": "Na",
+    "question": "Which noble gas takes its name from the Greek word for 'stranger'?",
+    "answer": "Xenon",
     "reject": [
-      "So",
-      "Sd",
-      "Sn"
+      "Neon"
     ],
-    "explanation": "Na comes from natrium, the Latin name for sodium."
+    "explanation": "From xenos, stranger or foreigner. Ramsay and Travers found it in 1898 in the residue of evaporated liquid air.",
+    "source": "https://en.wikipedia.org/wiki/Xenon"
   },
   {
     "id": "2026-12-03-r08",
     "date": "2026-12-03",
     "round": 8,
     "difficulty": "medium",
-    "category": "sport",
-    "question": "How many players does a rugby union team have on the pitch?",
-    "answer": "15",
-    "explanation": "Rugby union is played fifteen-a-side; rugby league uses thirteen."
+    "category": "words",
+    "question": "Besides 'hash' and 'pound sign', what is the more unusual name for the # symbol, coined at Bell Labs?",
+    "answer": "Octothorpe",
+    "accept": [
+      "Octothorp"
+    ],
+    "explanation": "Coined by Bell Labs engineers in the 1960s for the telephone keypad. The 'thorpe' part is disputed.",
+    "source": "https://en.wikipedia.org/wiki/Number_sign"
   },
   {
     "id": "2026-12-03-r09",
     "date": "2026-12-03",
     "round": 9,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "Which river flows through Budapest?",
-    "answer": "Danube",
-    "reject": [
-      "Rhine",
-      "Vistula",
-      "Elbe"
-    ],
-    "explanation": "The Danube divides Buda from Pest."
+    "category": "music & film",
+    "question": "Which electronic instrument, played without being touched, was patented by its Russian inventor in 1928?",
+    "answer": "Theremin",
+    "explanation": "Léon Theremin's hands-free instrument gives the eerie wail of 1950s sci-fi soundtracks.",
+    "source": "https://en.wikipedia.org/wiki/Theremin"
   },
   {
     "id": "2026-12-03-r10",
     "date": "2026-12-03",
     "round": 10,
     "difficulty": "medium",
-    "category": "general knowledge",
-    "question": "How many squares are on a standard chessboard?",
-    "answer": "64",
-    "explanation": "A chessboard is an 8 by 8 grid of 64 squares."
+    "category": "history",
+    "question": "Which Danish astronomer lost part of his nose in a duel and wore a metal replacement?",
+    "answer": "Tycho Brahe",
+    "accept": [
+      "Tycho",
+      "Brahe"
+    ],
+    "explanation": "He lost it in a sword duel in 1566 at the age of 20. The prosthesis was probably brass.",
+    "source": "https://en.wikipedia.org/wiki/Tycho_Brahe"
   },
   {
     "id": "2026-12-03-r11",
     "date": "2026-12-03",
     "round": 11,
     "difficulty": "hard",
-    "category": "history",
-    "question": "Which Wonder of the Ancient World stood at the harbour of Rhodes?",
-    "answer": "The Colossus",
+    "category": "ideas & mind",
+    "question": "The 'frequency illusion' is nicknamed the what phenomenon, after a German militant group?",
+    "answer": "Baader-Meinhof",
     "accept": [
-      "Colossus of Rhodes"
+      "Baader Meinhof",
+      "Baader-Meinhof Group",
+      "Red Army Faction",
+      "RAF",
+      "Baader-Meinhof phenomenon"
     ],
-    "reject": [
-      "The Lighthouse",
-      "The Mausoleum",
-      "The Hanging Gardens"
-    ],
-    "explanation": "The Colossus of Rhodes was a giant bronze statue of the sun god Helios."
+    "explanation": "Coined in 1994 by a reader of the St. Paul Pioneer Press, who heard the group's name twice in a day.",
+    "source": "https://en.wikipedia.org/wiki/Frequency_illusion"
   },
   {
     "id": "2026-12-03-r12",
@@ -158,148 +167,123 @@
     "round": 12,
     "difficulty": "hard",
     "category": "science",
-    "question": "What is the most abundant gas in Earth's atmosphere?",
-    "answer": "Nitrogen",
-    "reject": [
-      "Oxygen",
-      "Argon",
-      "Carbon dioxide"
-    ],
-    "explanation": "Nitrogen makes up about 78 percent of the air."
+    "question": "Which brain region, Greek for 'seahorse', is key to forming new memories?",
+    "answer": "Hippocampus",
+    "explanation": "Hippocampus is Greek for seahorse, which its curled shape resembles. People with it damaged can struggle to form new memories.",
+    "source": "https://en.wikipedia.org/wiki/Hippocampus"
   },
   {
     "id": "2026-12-03-r13",
     "date": "2026-12-03",
     "round": 13,
     "difficulty": "hard",
-    "category": "film & music",
-    "question": "Who composed the music for the 1975 film 'Jaws'?",
-    "answer": "John Williams",
-    "accept": [
-      "Williams"
-    ],
-    "reject": [
-      "Hans Zimmer",
-      "Ennio Morricone",
-      "Jerry Goldsmith"
-    ],
-    "explanation": "John Williams won an Oscar for the Jaws score."
+    "category": "words",
+    "question": "Which punctuation mark, ‽, combines a question mark and an exclamation mark?",
+    "answer": "Interrobang",
+    "explanation": "Invented by the advertising executive Martin Speckter in 1962.",
+    "source": "https://en.wikipedia.org/wiki/Interrobang"
   },
   {
     "id": "2026-12-03-r14",
     "date": "2026-12-03",
     "round": 14,
     "difficulty": "hard",
-    "category": "language & words",
-    "question": "What does the Latin phrase 'carpe diem' mean?",
-    "answer": "Seize the day",
+    "category": "nature",
+    "question": "What term describes an animal, like the axolotl, keeping juvenile features into adulthood?",
+    "answer": "Neoteny",
     "accept": [
-      "Pluck the day",
-      "Seize today",
-      "Seize the moment"
+      "Paedomorphosis",
+      "Pedomorphosis"
     ],
-    "reject": [
-      "Love conquers all",
-      "Know thyself",
-      "Remember death"
-    ],
-    "explanation": "Carpe diem comes from a poem by Horace."
+    "explanation": "Axolotls stay aquatic with external gills their whole lives. Some scientists argue humans are neotenous apes.",
+    "source": "https://en.wikipedia.org/wiki/Neoteny"
   },
   {
     "id": "2026-12-03-r15",
     "date": "2026-12-03",
     "round": 15,
     "difficulty": "hard",
-    "category": "food & nature",
-    "question": "What is the largest living species of bird?",
-    "answer": "Ostrich",
-    "accept": [
-      "Common ostrich"
-    ],
-    "reject": [
-      "Emu",
-      "Cassowary",
-      "Albatross"
-    ],
-    "explanation": "The common ostrich can stand over 2.5 metres tall."
+    "category": "sport & games",
+    "question": "Which German chess term means being forced to move when every move worsens your position?",
+    "answer": "Zugzwang",
+    "explanation": "German for 'compulsion to move'. Common in endgames.",
+    "source": "https://en.wikipedia.org/wiki/Zugzwang"
   },
   {
     "id": "2026-12-03-r16",
     "date": "2026-12-03",
     "round": 16,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "Which peace treaties ended the Thirty Years' War in 1648?",
-    "answer": "The Peace of Westphalia",
+    "category": "ideas & mind",
+    "question": "Which effect says people remember unfinished or interrupted tasks better than completed ones?",
+    "answer": "Zeigarnik effect",
     "accept": [
-      "Westphalia",
-      "Treaty of Westphalia",
-      "Treaties of Westphalia"
+      "Zeigarnik"
     ],
-    "reject": [
-      "The Treaty of Utrecht",
-      "The Treaty of Tordesillas",
-      "The Peace of Augsburg"
-    ],
-    "explanation": "The Peace of Westphalia was signed in Osnabrück and Münster."
+    "explanation": "Bluma Zeigarnik noticed waiters remembered unpaid orders better than paid ones.",
+    "source": "https://en.wikipedia.org/wiki/Zeigarnik_effect"
   },
   {
     "id": "2026-12-03-r17",
     "date": "2026-12-03",
     "round": 17,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "Which planet has the shortest day in the Solar System?",
-    "answer": "Jupiter",
-    "reject": [
-      "Saturn",
-      "Mercury",
-      "Neptune"
+    "category": "words",
+    "question": "The word 'serendipity' comes from a Persian fairy tale about three princes of which place?",
+    "answer": "Serendip",
+    "accept": [
+      "Sri Lanka",
+      "Ceylon",
+      "Sarandib"
     ],
-    "explanation": "Jupiter spins once in just under 10 hours."
+    "explanation": "Horace Walpole coined the word in 1754. Serendip is an old Persian name for Sri Lanka.",
+    "source": "https://en.wikipedia.org/wiki/Serendipity"
   },
   {
     "id": "2026-12-03-r18",
     "date": "2026-12-03",
     "round": 18,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "What is the deepest lake in the world?",
-    "answer": "Lake Baikal",
+    "category": "nature",
+    "question": "Which single-celled slime mould famously recreated a version of Tokyo's rail network?",
+    "answer": "Physarum polycephalum",
     "accept": [
-      "Baikal"
+      "Physarum",
+      "Slime mould",
+      "Slime mold"
     ],
-    "reject": [
-      "Lake Tanganyika",
-      "Tanganyika",
-      "Caspian Sea",
-      "Lake Superior"
-    ],
-    "explanation": "Lake Baikal in Siberia is about 1,640 metres deep."
+    "explanation": "Researchers placed oat flakes where Tokyo's cities are; the slime mould linked them with a network much like the real railway.",
+    "source": "https://en.wikipedia.org/wiki/Physarum_polycephalum"
   },
   {
     "id": "2026-12-03-r19",
     "date": "2026-12-03",
     "round": 19,
     "difficulty": "brutal",
-    "category": "sport",
-    "question": "What is the maximum break in snooker without fouls or free balls?",
-    "answer": "147",
-    "explanation": "Fifteen reds with fifteen blacks, then all the colours, makes 147."
+    "category": "food & drink",
+    "question": "Chicle, the original base of chewing gum, is the sap of which tropical tree?",
+    "answer": "Sapodilla",
+    "accept": [
+      "Manilkara zapota",
+      "Chicozapote",
+      "Sapote"
+    ],
+    "explanation": "The Maya chewed it centuries before it became the base of commercial chewing gum.",
+    "source": "https://en.wikipedia.org/wiki/Chicle"
   },
   {
     "id": "2026-12-03-r20",
     "date": "2026-12-03",
     "round": 20,
     "difficulty": "brutal",
-    "category": "language & words",
-    "question": "What is a group of crows traditionally called?",
-    "answer": "A murder",
-    "reject": [
-      "A parliament",
-      "A conspiracy",
-      "A pride"
+    "category": "words",
+    "question": "Spoonerisms are named after a warden of which Oxford college?",
+    "answer": "New College",
+    "accept": [
+      "New",
+      "New College, Oxford"
     ],
-    "explanation": "'A parliament' is the collective noun for owls."
+    "explanation": "William Archibald Spooner was Warden of New College from 1903 to 1924. Most of his famous slips were probably invented by students.",
+    "source": "https://en.wikipedia.org/wiki/William_Archibald_Spooner"
   }
 ]

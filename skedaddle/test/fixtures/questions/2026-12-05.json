@@ -1,0 +1,343 @@
+[
+  {
+    "id": "2026-12-05-r01",
+    "date": "2026-12-05",
+    "round": 1,
+    "difficulty": "easy",
+    "category": "general knowledge",
+    "question": "How many days are there in a leap year?",
+    "answer": "366",
+    "explanation": "Leap years add 29 February."
+  },
+  {
+    "id": "2026-12-05-r02",
+    "date": "2026-12-05",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "What is the largest planet in our Solar System?",
+    "answer": "Jupiter",
+    "reject": [
+      "Saturn",
+      "Neptune",
+      "Earth"
+    ],
+    "explanation": "Jupiter is more than twice as massive as all the other planets combined."
+  },
+  {
+    "id": "2026-12-05-r03",
+    "date": "2026-12-05",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "geography",
+    "question": "Which country is shaped like a boot?",
+    "answer": "Italy",
+    "reject": [
+      "Spain",
+      "Greece",
+      "Portugal"
+    ],
+    "explanation": "Italy's peninsula looks like a boot kicking Sicily."
+  },
+  {
+    "id": "2026-12-05-r04",
+    "date": "2026-12-05",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "food & nature",
+    "question": "Which bird is the symbol of peace?",
+    "answer": "The dove",
+    "accept": [
+      "White dove"
+    ],
+    "reject": [
+      "The eagle",
+      "The swan",
+      "The robin"
+    ],
+    "explanation": "A dove with an olive branch is an old symbol of peace."
+  },
+  {
+    "id": "2026-12-05-r05",
+    "date": "2026-12-05",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "sport",
+    "question": "In tennis, what is a score of zero called?",
+    "answer": "Love",
+    "reject": [
+      "Nil",
+      "Duck",
+      "Blank"
+    ],
+    "explanation": "Tennis scores go love, 15, 30, 40."
+  },
+  {
+    "id": "2026-12-05-r06",
+    "date": "2026-12-05",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "history",
+    "question": "Who painted the 'Mona Lisa'?",
+    "answer": "Leonardo da Vinci",
+    "accept": [
+      "Da Vinci",
+      "Leonardo"
+    ],
+    "reject": [
+      "Michelangelo",
+      "Raphael",
+      "Botticelli"
+    ],
+    "explanation": "Leonardo worked on the Mona Lisa from about 1503."
+  },
+  {
+    "id": "2026-12-05-r07",
+    "date": "2026-12-05",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "Which gas do plants take in from the air to make food?",
+    "answer": "Carbon dioxide",
+    "accept": [
+      "CO2"
+    ],
+    "reject": [
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen",
+      "Carbon monoxide"
+    ],
+    "explanation": "Photosynthesis turns carbon dioxide and water into sugar using sunlight."
+  },
+  {
+    "id": "2026-12-05-r08",
+    "date": "2026-12-05",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "geography",
+    "question": "What is the longest river in South America?",
+    "answer": "Amazon",
+    "accept": [
+      "Amazon River"
+    ],
+    "reject": [
+      "Paraná",
+      "Orinoco",
+      "Magdalena"
+    ],
+    "explanation": "The Amazon runs about 6,400 km to the Atlantic."
+  },
+  {
+    "id": "2026-12-05-r09",
+    "date": "2026-12-05",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "film & music",
+    "question": "Which instrument is Jimi Hendrix famous for playing?",
+    "answer": "Guitar",
+    "accept": [
+      "Electric guitar"
+    ],
+    "reject": [
+      "Drums",
+      "Saxophone",
+      "Piano"
+    ],
+    "explanation": "Hendrix is widely seen as one of the greatest electric guitarists."
+  },
+  {
+    "id": "2026-12-05-r10",
+    "date": "2026-12-05",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "language & words",
+    "question": "What is the Latin plural of 'cactus'?",
+    "answer": "Cacti",
+    "reject": [
+      "Cactae",
+      "Cactuses",
+      "Cactum",
+      "Cactus"
+    ],
+    "explanation": "English allows 'cactuses' too, but the Latin plural is 'cacti'.",
+    "_check": "Asks for the Latin form specifically, because 'cactuses' is also correct English."
+  },
+  {
+    "id": "2026-12-05-r11",
+    "date": "2026-12-05",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "history",
+    "question": "Which people carved the city of Petra in Jordan?",
+    "answer": "The Nabataeans",
+    "accept": [
+      "Nabateans",
+      "Nabataean",
+      "Nabatean"
+    ],
+    "reject": [
+      "The Romans",
+      "The Phoenicians",
+      "The Hittites"
+    ],
+    "explanation": "Petra was the Nabataean capital, cut into rose-red sandstone."
+  },
+  {
+    "id": "2026-12-05-r12",
+    "date": "2026-12-05",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "science",
+    "question": "Which blood type is the universal donor for red blood cells?",
+    "answer": "O negative",
+    "accept": [
+      "O neg",
+      "O minus",
+      "Type O negative",
+      "O Rh negative"
+    ],
+    "reject": [
+      "O positive",
+      "AB positive",
+      "A negative",
+      "B positive",
+      "AB negative",
+      "B negative"
+    ],
+    "explanation": "O negative red cells can be given to almost anyone in an emergency."
+  },
+  {
+    "id": "2026-12-05-r13",
+    "date": "2026-12-05",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "What is the largest hot desert in the world?",
+    "answer": "Sahara",
+    "accept": [
+      "Sahara Desert"
+    ],
+    "reject": [
+      "Arabian",
+      "Kalahari",
+      "Gobi"
+    ],
+    "explanation": "The Sahara covers about 9 million square kilometres."
+  },
+  {
+    "id": "2026-12-05-r14",
+    "date": "2026-12-05",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "sport",
+    "question": "The Ryder Cup is contested in which sport?",
+    "answer": "Golf",
+    "reject": [
+      "Tennis",
+      "Sailing",
+      "Cricket"
+    ],
+    "explanation": "The Ryder Cup is a golf match between Europe and the USA."
+  },
+  {
+    "id": "2026-12-05-r15",
+    "date": "2026-12-05",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "food & nature",
+    "question": "Saffron comes from which part of the crocus flower?",
+    "answer": "The stigma",
+    "accept": [
+      "Stigmas",
+      "Stigmata",
+      "Crocus stigma"
+    ],
+    "reject": [
+      "Root",
+      "Bark",
+      "Seed pod",
+      "Stamen",
+      "Petal"
+    ],
+    "explanation": "Each crocus flower gives just three stigmas, which is why saffron is so dear."
+  },
+  {
+    "id": "2026-12-05-r16",
+    "date": "2026-12-05",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "history",
+    "question": "Who was the first Roman emperor?",
+    "answer": "Augustus",
+    "accept": [
+      "Octavian",
+      "Caesar Augustus",
+      "Octavius"
+    ],
+    "reject": [
+      "Julius Caesar",
+      "Nero",
+      "Tiberius"
+    ],
+    "explanation": "Augustus became emperor in 27 BC; Julius Caesar was dictator, never emperor."
+  },
+  {
+    "id": "2026-12-05-r17",
+    "date": "2026-12-05",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "science",
+    "question": "What is the atomic number of carbon?",
+    "answer": "6",
+    "explanation": "Carbon has six protons."
+  },
+  {
+    "id": "2026-12-05-r18",
+    "date": "2026-12-05",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "film & music",
+    "question": "In which 1939 film is the line 'Frankly, my dear, I don't give a damn' spoken?",
+    "answer": "Gone with the Wind",
+    "reject": [
+      "The Wizard of Oz",
+      "Casablanca",
+      "Citizen Kane"
+    ],
+    "explanation": "Rhett Butler says it to Scarlett O'Hara at the end of Gone with the Wind."
+  },
+  {
+    "id": "2026-12-05-r19",
+    "date": "2026-12-05",
+    "round": 19,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "Which is the only sea with no coastline?",
+    "answer": "The Sargasso Sea",
+    "accept": [
+      "Sargasso"
+    ],
+    "reject": [
+      "The Dead Sea",
+      "The Caspian Sea",
+      "The Aral Sea"
+    ],
+    "explanation": "The Sargasso Sea is bounded only by ocean currents in the North Atlantic."
+  },
+  {
+    "id": "2026-12-05-r20",
+    "date": "2026-12-05",
+    "round": 20,
+    "difficulty": "brutal",
+    "category": "language & words",
+    "question": "What is a word made from initials and said as a word, like 'NASA', called?",
+    "answer": "An acronym",
+    "reject": [
+      "An initialism",
+      "A portmanteau",
+      "An abbreviation"
+    ],
+    "explanation": "Initials said letter by letter, like 'BBC', are an initialism."
+  }
+]

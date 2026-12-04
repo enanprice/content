@@ -4,301 +4,295 @@
     "date": "2026-12-04",
     "round": 1,
     "difficulty": "easy",
-    "category": "science",
-    "question": "Which planet is known as the Red Planet?",
-    "answer": "Mars",
-    "reject": [
-      "Venus",
-      "Jupiter",
-      "Mercury"
+    "category": "history",
+    "question": "Which Carthaginian general crossed the Alps with war elephants to invade Italy in 218 BC?",
+    "answer": "Hannibal",
+    "accept": [
+      "Hannibal Barca"
     ],
-    "explanation": "Iron oxide dust gives Mars its red colour."
+    "explanation": "He started with 37 elephants; almost all died within a year.",
+    "source": "https://en.wikipedia.org/wiki/Hannibal"
   },
   {
     "id": "2026-12-04-r02",
     "date": "2026-12-04",
     "round": 2,
     "difficulty": "easy",
-    "category": "general knowledge",
-    "question": "What colour do you get by mixing blue and yellow paint?",
-    "answer": "Green",
-    "reject": [
-      "Purple",
-      "Orange",
-      "Brown"
+    "category": "ideas & mind",
+    "question": "Which paradox asks whether something with every part replaced is still the same thing? It's named after a hero's ship.",
+    "answer": "Ship of Theseus",
+    "accept": [
+      "Theseus",
+      "Theseus's ship",
+      "Theseus' ship",
+      "Theseus paradox"
     ],
-    "explanation": "Blue and yellow are mixed to make green in paint."
+    "explanation": "Plutarch tells it about the ship the Athenians kept, replacing rotten planks one by one.",
+    "source": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
   },
   {
     "id": "2026-12-04-r03",
     "date": "2026-12-04",
     "round": 3,
     "difficulty": "easy",
-    "category": "food & nature",
-    "question": "Which animal is a baby kangaroo called?",
-    "answer": "A joey",
-    "reject": [
-      "A kit",
-      "A cub",
-      "A calf"
-    ],
-    "explanation": "Joeys grow in their mother's pouch."
+    "category": "food & drink",
+    "question": "What Japanese name is given to the savoury 'fifth taste'?",
+    "answer": "Umami",
+    "explanation": "Identified by Kikunae Ikeda in 1908 in kombu broth. It comes from glutamate.",
+    "source": "https://en.wikipedia.org/wiki/Umami"
   },
   {
     "id": "2026-12-04-r04",
     "date": "2026-12-04",
     "round": 4,
     "difficulty": "easy",
-    "category": "sport",
-    "question": "In which sport would you perform a slam dunk?",
-    "answer": "Basketball",
-    "reject": [
-      "Volleyball",
-      "Tennis",
-      "Netball"
+    "category": "history",
+    "question": "The Defenestrations of Prague involved people being thrown out of what?",
+    "answer": "Windows",
+    "accept": [
+      "A window",
+      "Window",
+      "Out of a window",
+      "Out of windows",
+      "Out the window"
     ],
-    "explanation": "A slam dunk is forcing the ball down through the basketball hoop."
+    "explanation": "From the Latin fenestra, window. The 1618 one helped start the Thirty Years' War; its victims survived.",
+    "source": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague",
+    "tierNote": "Easier than its pageviews: the question all but says it ('thrown out of what?')."
   },
   {
     "id": "2026-12-04-r05",
     "date": "2026-12-04",
     "round": 5,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "In which country is the Eiffel Tower?",
-    "answer": "France",
-    "reject": [
-      "Italy",
-      "Belgium",
-      "Spain"
+    "category": "science",
+    "question": "The Mpemba effect is the claim that hot water can sometimes do what faster than cold water?",
+    "answer": "Freeze",
+    "accept": [
+      "Freezing",
+      "Freezes",
+      "Turn to ice",
+      "Freeze faster"
     ],
-    "explanation": "The Eiffel Tower was built in Paris for the 1889 World's Fair."
+    "explanation": "Named after Erasto Mpemba, a Tanzanian schoolboy who noticed it with ice cream mix in 1963. Whether it's real is still argued over.",
+    "source": "https://en.wikipedia.org/wiki/Mpemba_effect",
+    "tierNote": "Easier than its pageviews: 'hot water does what faster' has few sensible answers."
   },
   {
     "id": "2026-12-04-r06",
     "date": "2026-12-04",
     "round": 6,
     "difficulty": "medium",
-    "category": "history",
-    "question": "Which civilisation built Machu Picchu?",
-    "answer": "The Inca",
+    "category": "science",
+    "question": "What is the name of the vast, theorised shell of icy bodies thought to surround the Solar System at its outer edge?",
+    "answer": "Oort cloud",
     "accept": [
-      "Incas",
-      "Inca Empire",
-      "Inca civilisation",
-      "Incans"
+      "Oort"
     ],
     "reject": [
-      "The Aztecs",
-      "The Maya",
-      "The Olmecs"
+      "Kuiper belt"
     ],
-    "explanation": "Machu Picchu was built in the 15th century for the Inca emperor Pachacuti."
+    "explanation": "Named after Jan Oort. No object in it has been directly observed; long-period comets are the evidence.",
+    "source": "https://en.wikipedia.org/wiki/Oort_cloud"
   },
   {
     "id": "2026-12-04-r07",
     "date": "2026-12-04",
     "round": 7,
     "difficulty": "medium",
-    "category": "science",
-    "question": "What is the hardest natural material?",
-    "answer": "Diamond",
-    "reject": [
-      "Quartz",
-      "Granite",
-      "Topaz"
+    "category": "history",
+    "question": "Which Indonesian volcano's 1815 eruption caused 1816's 'Year Without a Summer'?",
+    "answer": "Mount Tambora",
+    "accept": [
+      "Tambora"
     ],
-    "explanation": "Diamond scores 10, the top of the Mohs hardness scale."
+    "reject": [
+      "Krakatoa",
+      "Krakatau"
+    ],
+    "explanation": "The largest eruption in recorded history. Crops failed across Europe and North America the next year.",
+    "source": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora"
   },
   {
     "id": "2026-12-04-r08",
     "date": "2026-12-04",
     "round": 8,
     "difficulty": "medium",
-    "category": "film & music",
-    "question": "How many keys does a standard modern piano have?",
-    "answer": "88",
-    "explanation": "A standard piano has 52 white keys and 36 black keys."
+    "category": "art & design",
+    "question": "What Italian term describes the strong contrast of light and dark in paintings, as used by Caravaggio?",
+    "answer": "Chiaroscuro",
+    "accept": [
+      "Tenebrism"
+    ],
+    "explanation": "Literally 'light-dark'. Caravaggio's extreme version is called tenebrism.",
+    "source": "https://en.wikipedia.org/wiki/Chiaroscuro"
   },
   {
     "id": "2026-12-04-r09",
     "date": "2026-12-04",
     "round": 9,
     "difficulty": "medium",
-    "category": "language & words",
-    "question": "What is a word that reads the same forwards and backwards called?",
-    "answer": "A palindrome",
-    "reject": [
-      "An anagram",
-      "A homophone",
-      "An acronym"
+    "category": "ideas & mind",
+    "question": "Which Greek philosopher posed the paradox of Achilles and the tortoise?",
+    "answer": "Zeno",
+    "accept": [
+      "Zeno of Elea"
     ],
-    "explanation": "'Level' and 'racecar' are palindromes."
+    "explanation": "Achilles can never catch the tortoise, Zeno argued, because he must first reach where it was.",
+    "source": "https://en.wikipedia.org/wiki/Zeno's_paradoxes"
   },
   {
     "id": "2026-12-04-r10",
     "date": "2026-12-04",
     "round": 10,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "What is the largest ocean on Earth?",
-    "answer": "Pacific",
+    "category": "music & film",
+    "question": "What name is given to a plot device that drives the story but matters little itself, a term popularised by Alfred Hitchcock?",
+    "answer": "MacGuffin",
     "accept": [
-      "Pacific Ocean"
+      "McGuffin",
+      "Maguffin"
     ],
-    "reject": [
-      "Atlantic",
-      "Indian",
-      "Arctic"
-    ],
-    "explanation": "The Pacific covers about a third of Earth's surface."
+    "explanation": "The briefcase in Pulp Fiction is a classic one.",
+    "source": "https://en.wikipedia.org/wiki/MacGuffin"
   },
   {
     "id": "2026-12-04-r11",
     "date": "2026-12-04",
     "round": 11,
     "difficulty": "hard",
-    "category": "history",
-    "question": "In which year did Columbus first reach the Americas?",
-    "answer": "1492",
-    "explanation": "Columbus landed in the Bahamas in October 1492."
+    "category": "art & design",
+    "question": "Which art movement, its name picked at random from a dictionary, began in wartime Zurich?",
+    "answer": "Dada",
+    "accept": [
+      "Dadaism"
+    ],
+    "explanation": "Dada is French baby talk for a hobby horse. The founders liked that it meant nothing.",
+    "source": "https://en.wikipedia.org/wiki/Dada",
+    "tierNote": "Harder than its pageviews: a popular topic, but few know where the name came from."
   },
   {
     "id": "2026-12-04-r12",
     "date": "2026-12-04",
     "round": 12,
     "difficulty": "hard",
-    "category": "food & nature",
-    "question": "Gouda cheese originally comes from which country?",
-    "answer": "The Netherlands",
-    "accept": [
-      "Holland"
-    ],
-    "reject": [
-      "Belgium",
-      "Switzerland",
-      "Denmark"
-    ],
-    "explanation": "Gouda is named after the Dutch city of Gouda."
+    "category": "science",
+    "question": "Which unit of distance in astronomy is equal to about 3.26 light years?",
+    "answer": "Parsec",
+    "explanation": "PARallax SECond. Han Solo's 'Kessel Run in less than 12 parsecs' boasts about a distance, not a time.",
+    "source": "https://en.wikipedia.org/wiki/Parsec",
+    "tierNote": "Harder than its pageviews: many know the word from Star Wars, few the definition."
   },
   {
     "id": "2026-12-04-r13",
     "date": "2026-12-04",
     "round": 13,
     "difficulty": "hard",
-    "category": "science",
-    "question": "Roughly how many kilometres per second does light travel in a vacuum?",
-    "answer": "300,000",
-    "accept": [
-      "299,792",
-      "299,792.458"
-    ],
-    "explanation": "The exact figure is 299,792 km per second."
+    "category": "words",
+    "question": "Which Latin phrase names the fallacy of attacking the person, not their argument?",
+    "answer": "Ad hominem",
+    "explanation": "Latin for 'to the person'.",
+    "source": "https://en.wikipedia.org/wiki/Ad_hominem"
   },
   {
     "id": "2026-12-04-r14",
     "date": "2026-12-04",
     "round": 14,
     "difficulty": "hard",
-    "category": "film & music",
-    "question": "Which film won the first Academy Award for Best Picture?",
-    "answer": "Wings",
-    "reject": [
-      "Sunrise",
-      "The Jazz Singer",
-      "All Quiet on the Western Front"
+    "category": "nature",
+    "question": "Which parasitic fungus takes over carpenter ants before sprouting from their heads?",
+    "answer": "Ophiocordyceps",
+    "accept": [
+      "Ophiocordyceps unilateralis",
+      "Cordyceps",
+      "Zombie-ant fungus",
+      "Zombie ant fungus"
     ],
-    "explanation": "Wings won the top award at the first Oscars in 1929."
+    "explanation": "The ant clamps onto a leaf vein in a 'death grip'; the fruiting body then rains spores on the ants below.",
+    "source": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis"
   },
   {
     "id": "2026-12-04-r15",
     "date": "2026-12-04",
     "round": 15,
     "difficulty": "hard",
-    "category": "sport",
-    "question": "How long is a marathon, to the nearest kilometre?",
-    "answer": "42",
-    "accept": [
-      "42.2",
-      "42.195"
+    "category": "words",
+    "question": "What is a sensible-sounding mishearing like 'for all intensive purposes' called?",
+    "answer": "Eggcorn",
+    "reject": [
+      "Acorn"
     ],
-    "explanation": "A marathon is 42.195 km, or 26.2 miles."
+    "explanation": "Named in 2003 after someone who wrote 'eggcorn' for acorn: it's egg-shaped and has a corn-like seed.",
+    "source": "https://en.wikipedia.org/wiki/Eggcorn"
   },
   {
     "id": "2026-12-04-r16",
     "date": "2026-12-04",
     "round": 16,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "Who was the last English king to die in battle?",
-    "answer": "Richard III",
+    "category": "words",
+    "question": "The word 'robot' was introduced in a 1920 play by which Czech writer?",
+    "answer": "Karel Čapek",
     "accept": [
-      "Richard the Third",
-      "Richard 3",
-      "King Richard III"
+      "Capek",
+      "Karel Capek"
     ],
-    "reject": [
-      "Richard II",
-      "Richard I",
-      "Harold II",
-      "Harold",
-      "Henry V",
-      "Edward II"
-    ],
-    "explanation": "Richard III was killed at the Battle of Bosworth in 1485."
+    "explanation": "The play was R.U.R. Karel credited his brother Josef with the word, from robota, forced labour.",
+    "source": "https://en.wikipedia.org/wiki/R.U.R."
   },
   {
     "id": "2026-12-04-r17",
     "date": "2026-12-04",
     "round": 17,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "How many bones are in the typical adult human body?",
-    "answer": "206",
-    "explanation": "Babies have around 300 bones, many of which fuse as they grow."
+    "category": "music & film",
+    "question": "What is a persistently repeated musical phrase called, from the Italian for 'stubborn'?",
+    "answer": "Ostinato",
+    "explanation": "Ravel's Boléro is built on one.",
+    "source": "https://en.wikipedia.org/wiki/Ostinato"
   },
   {
     "id": "2026-12-04-r18",
     "date": "2026-12-04",
     "round": 18,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "Mount Kilimanjaro is in which country?",
-    "answer": "Tanzania",
-    "reject": [
-      "Kenya",
-      "Uganda",
-      "Ethiopia"
+    "category": "ideas & mind",
+    "question": "Which British naval historian's 'law' states that work expands to fill the time available?",
+    "answer": "Parkinson",
+    "accept": [
+      "Parkinson's law",
+      "Cyril Northcote Parkinson",
+      "C. Northcote Parkinson"
     ],
-    "explanation": "Kilimanjaro, Africa's highest mountain, is in north-east Tanzania."
+    "explanation": "Cyril Northcote Parkinson, in a 1955 essay in The Economist.",
+    "source": "https://en.wikipedia.org/wiki/Parkinson's_law"
   },
   {
     "id": "2026-12-04-r19",
     "date": "2026-12-04",
     "round": 19,
     "difficulty": "brutal",
-    "category": "film & music",
-    "question": "How many symphonies did Beethoven complete?",
-    "answer": "Nine",
-    "explanation": "His Ninth, with the Ode to Joy, was his last completed symphony."
+    "category": "maths & logic",
+    "question": "Which number is the smallest sum of two cubes in two different ways: the 'taxicab number'?",
+    "answer": "1729",
+    "explanation": "Ramanujan told Hardy that the dull number of his taxi was very interesting: 1³ + 12³ = 9³ + 10³.",
+    "source": "https://en.wikipedia.org/wiki/1729_(number)"
   },
   {
     "id": "2026-12-04-r20",
     "date": "2026-12-04",
     "round": 20,
     "difficulty": "brutal",
-    "category": "language & words",
-    "question": "Which letter is used most often in written English?",
-    "answer": "E",
+    "category": "sport & games",
+    "question": "In cricket, what is a batter dismissed first ball without scoring said to have made?",
+    "answer": "A golden duck",
     "accept": [
-      "The letter E"
+      "Golden duck"
     ],
     "reject": [
-      "T",
-      "A",
-      "S"
+      "Duck"
     ],
-    "explanation": "E is the most frequent letter in almost every count of English text.",
-    "_check": "Frequency depends on the text counted; E tops every major survey."
+    "explanation": "A duck is out for nought; golden means off the very first ball faced.",
+    "source": "https://en.wikipedia.org/wiki/Duck_(cricket)"
   }
 ]

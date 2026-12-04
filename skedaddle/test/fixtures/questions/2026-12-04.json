@@ -1,0 +1,304 @@
+[
+  {
+    "id": "2026-12-04-r01",
+    "date": "2026-12-04",
+    "round": 1,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "Which planet is known as the Red Planet?",
+    "answer": "Mars",
+    "reject": [
+      "Venus",
+      "Jupiter",
+      "Mercury"
+    ],
+    "explanation": "Iron oxide dust gives Mars its red colour."
+  },
+  {
+    "id": "2026-12-04-r02",
+    "date": "2026-12-04",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "general knowledge",
+    "question": "What colour do you get by mixing blue and yellow paint?",
+    "answer": "Green",
+    "reject": [
+      "Purple",
+      "Orange",
+      "Brown"
+    ],
+    "explanation": "Blue and yellow are mixed to make green in paint."
+  },
+  {
+    "id": "2026-12-04-r03",
+    "date": "2026-12-04",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "food & nature",
+    "question": "Which animal is a baby kangaroo called?",
+    "answer": "A joey",
+    "reject": [
+      "A kit",
+      "A cub",
+      "A calf"
+    ],
+    "explanation": "Joeys grow in their mother's pouch."
+  },
+  {
+    "id": "2026-12-04-r04",
+    "date": "2026-12-04",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "sport",
+    "question": "In which sport would you perform a slam dunk?",
+    "answer": "Basketball",
+    "reject": [
+      "Volleyball",
+      "Tennis",
+      "Netball"
+    ],
+    "explanation": "A slam dunk is forcing the ball down through the basketball hoop."
+  },
+  {
+    "id": "2026-12-04-r05",
+    "date": "2026-12-04",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "geography",
+    "question": "In which country is the Eiffel Tower?",
+    "answer": "France",
+    "reject": [
+      "Italy",
+      "Belgium",
+      "Spain"
+    ],
+    "explanation": "The Eiffel Tower was built in Paris for the 1889 World's Fair."
+  },
+  {
+    "id": "2026-12-04-r06",
+    "date": "2026-12-04",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "history",
+    "question": "Which civilisation built Machu Picchu?",
+    "answer": "The Inca",
+    "accept": [
+      "Incas",
+      "Inca Empire",
+      "Inca civilisation",
+      "Incans"
+    ],
+    "reject": [
+      "The Aztecs",
+      "The Maya",
+      "The Olmecs"
+    ],
+    "explanation": "Machu Picchu was built in the 15th century for the Inca emperor Pachacuti."
+  },
+  {
+    "id": "2026-12-04-r07",
+    "date": "2026-12-04",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "What is the hardest natural material?",
+    "answer": "Diamond",
+    "reject": [
+      "Quartz",
+      "Granite",
+      "Topaz"
+    ],
+    "explanation": "Diamond scores 10, the top of the Mohs hardness scale."
+  },
+  {
+    "id": "2026-12-04-r08",
+    "date": "2026-12-04",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "film & music",
+    "question": "How many keys does a standard modern piano have?",
+    "answer": "88",
+    "explanation": "A standard piano has 52 white keys and 36 black keys."
+  },
+  {
+    "id": "2026-12-04-r09",
+    "date": "2026-12-04",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "language & words",
+    "question": "What is a word that reads the same forwards and backwards called?",
+    "answer": "A palindrome",
+    "reject": [
+      "An anagram",
+      "A homophone",
+      "An acronym"
+    ],
+    "explanation": "'Level' and 'racecar' are palindromes."
+  },
+  {
+    "id": "2026-12-04-r10",
+    "date": "2026-12-04",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "geography",
+    "question": "What is the largest ocean on Earth?",
+    "answer": "Pacific",
+    "accept": [
+      "Pacific Ocean"
+    ],
+    "reject": [
+      "Atlantic",
+      "Indian",
+      "Arctic"
+    ],
+    "explanation": "The Pacific covers about a third of Earth's surface."
+  },
+  {
+    "id": "2026-12-04-r11",
+    "date": "2026-12-04",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "history",
+    "question": "In which year did Columbus first reach the Americas?",
+    "answer": "1492",
+    "explanation": "Columbus landed in the Bahamas in October 1492."
+  },
+  {
+    "id": "2026-12-04-r12",
+    "date": "2026-12-04",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "food & nature",
+    "question": "Gouda cheese originally comes from which country?",
+    "answer": "The Netherlands",
+    "accept": [
+      "Holland"
+    ],
+    "reject": [
+      "Belgium",
+      "Switzerland",
+      "Denmark"
+    ],
+    "explanation": "Gouda is named after the Dutch city of Gouda."
+  },
+  {
+    "id": "2026-12-04-r13",
+    "date": "2026-12-04",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "science",
+    "question": "Roughly how many kilometres per second does light travel in a vacuum?",
+    "answer": "300,000",
+    "accept": [
+      "299,792",
+      "299,792.458"
+    ],
+    "explanation": "The exact figure is 299,792 km per second."
+  },
+  {
+    "id": "2026-12-04-r14",
+    "date": "2026-12-04",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "film & music",
+    "question": "Which film won the first Academy Award for Best Picture?",
+    "answer": "Wings",
+    "reject": [
+      "Sunrise",
+      "The Jazz Singer",
+      "All Quiet on the Western Front"
+    ],
+    "explanation": "Wings won the top award at the first Oscars in 1929."
+  },
+  {
+    "id": "2026-12-04-r15",
+    "date": "2026-12-04",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "sport",
+    "question": "How long is a marathon, to the nearest kilometre?",
+    "answer": "42",
+    "accept": [
+      "42.2",
+      "42.195"
+    ],
+    "explanation": "A marathon is 42.195 km, or 26.2 miles."
+  },
+  {
+    "id": "2026-12-04-r16",
+    "date": "2026-12-04",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "history",
+    "question": "Who was the last English king to die in battle?",
+    "answer": "Richard III",
+    "accept": [
+      "Richard the Third",
+      "Richard 3",
+      "King Richard III"
+    ],
+    "reject": [
+      "Richard II",
+      "Richard I",
+      "Harold II",
+      "Harold",
+      "Henry V",
+      "Edward II"
+    ],
+    "explanation": "Richard III was killed at the Battle of Bosworth in 1485."
+  },
+  {
+    "id": "2026-12-04-r17",
+    "date": "2026-12-04",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "science",
+    "question": "How many bones are in the typical adult human body?",
+    "answer": "206",
+    "explanation": "Babies have around 300 bones, many of which fuse as they grow."
+  },
+  {
+    "id": "2026-12-04-r18",
+    "date": "2026-12-04",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "Mount Kilimanjaro is in which country?",
+    "answer": "Tanzania",
+    "reject": [
+      "Kenya",
+      "Uganda",
+      "Ethiopia"
+    ],
+    "explanation": "Kilimanjaro, Africa's highest mountain, is in north-east Tanzania."
+  },
+  {
+    "id": "2026-12-04-r19",
+    "date": "2026-12-04",
+    "round": 19,
+    "difficulty": "brutal",
+    "category": "film & music",
+    "question": "How many symphonies did Beethoven complete?",
+    "answer": "Nine",
+    "explanation": "His Ninth, with the Ode to Joy, was his last completed symphony."
+  },
+  {
+    "id": "2026-12-04-r20",
+    "date": "2026-12-04",
+    "round": 20,
+    "difficulty": "brutal",
+    "category": "language & words",
+    "question": "Which letter is used most often in written English?",
+    "answer": "E",
+    "accept": [
+      "The letter E"
+    ],
+    "reject": [
+      "T",
+      "A",
+      "S"
+    ],
+    "explanation": "E is the most frequent letter in almost every count of English text.",
+    "_check": "Frequency depends on the text counted; E tops every major survey."
+  }
+]

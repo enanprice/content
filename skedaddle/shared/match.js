@@ -125,6 +125,8 @@ export function judge(input, q) {
   }
   if (!best) return { correct: false, exact: false, matched: null };
   // A near miss that is just as close to a known wrong answer doesn't get the benefit of the doubt.
-  if (badForms.some(b => distance(t, b) <= best.d)) return { correct: false, exact: false, matched: null };
+  // Only wrong answers sharing the first letter compete, by the same rule as typos: "panagram" is
+  // a misspelt "pangram", not a misspelt "anagram".
+  if (badForms.some(b => b[0] === t[0] && distance(t, b) <= best.d)) return { correct: false, exact: false, matched: null };
   return { correct: true, exact: false, matched: q.answer };
 }
