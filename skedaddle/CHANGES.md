@@ -115,11 +115,26 @@ The owner asked for questions that get progressively harder on evidence, and tha
 
 The reasoning and sources (general-knowledge norms studies, PopQA's use of pageviews, the Rasch model) are in `data/WRITING.md`.
 
-## 6. Removed
+## 6. Easy answers first, niche topics throughout (fifth pass)
+
+The owner clarified what "niche" meant: start easy, but with unusual topics rather than pub-quiz ones, and make the *answers* get harder. The fourth pass had made the topic the difficulty instead, so chamber 1 was about Dunning–Kruger and chamber 20 about emirps, with specialist answers all the way down.
+
+**What changed:**
+
+- **The measure.** Difficulty is now ranked mainly by how familiar the answer is as a word: its Zipf frequency in film and TV subtitles (`shared/difficulty.js`). Topic pageviews only break ties, mostly among the rare specialist answers at the end. Subtitle frequencies were chosen because the SUBTLEX studies found they predict word familiarity better than book corpora.
+- **40 new easy and medium questions.** Each has a niche topic and an everyday answer: the Mpemba effect → *freeze*, kintsugi → *gold*, Tycho Brahe's duel → *his nose*, Goodhart's law → *target*, the Great Molasses Flood → *Boston*. 40 of the fourth pass's specialist-answer questions stay on as chambers 11–20. One question per topic.
+- **Four hand placements**, each with a `tierNote`. *New College*, *golden duck* and *Greek fire* are jargon made of everyday words, so they're harder than their word frequency says. *Seahorse* is rare in subtitles but easy when the question says "Greek for which animal".
+- **The fact-checker found more of my errors.**
+  - "Colossus was one of the first programmable computers" is wrong: the source says it was *not fully* programmable.
+  - "Hummingbirds are the only birds that fly backwards" appeared only in a citation title, not the article, so that question was dropped.
+  - "Xenon means stranger" had only been "confirmed" by a paper titled *Will xenon be a stranger or a friend?*. The article's real etymology ("foreign(er), strange(r) or guest") is now the evidence, and all three are accepted.
+- **Two bugs in the checker itself**, both of which hid real evidence. A stray `<` made the tag stripper swallow paragraphs. A section wrapped in a template was deleted as markup. Both are fixed.
+
+## 7. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 7. Known limits
+## 8. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.
@@ -127,4 +142,4 @@ The reasoning and sources (general-knowledge norms studies, PopQA's use of pagev
 - Free retries make the easy chambers trivially survivable by guessing ("Which planet is the Red Planet?" has about eight possible answers). If that turns out to be a problem, the fix is a time penalty per wrong guess, not a guess limit. It would be one config value and a few lines in `submitAnswer`.
 - Typed answers are harder than multiple choice. Expect fewer escapes and more "I knew that!" moments. If players feel cheated, the first things to tune are the `accept` lists and the brutal-tier questions, not the matcher's tolerance.
 - The matcher is English-only: number words, plurals and articles are English rules.
-- Question difficulty before launch rests on one proxy (Wikipedia pageviews) plus my judgement. Until a few hundred people have played, the order of chambers 6–15 especially is an educated guess.
+- Question difficulty before launch rests on two proxies (answer word frequency and topic pageviews) plus my judgement. Until a few hundred people have played, the order of chambers 6–15 especially is an educated guess.

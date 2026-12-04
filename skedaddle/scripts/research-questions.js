@@ -8,13 +8,14 @@
 //   1. Fact check: fetches the article's wikitext and looks for the answer (or an accepted form),
 //      printing the sentence that best matches the question as evidence. NOT FOUND means a human
 //      must check it, or the source is wrong.
-//   2. Obscurity: average monthly pageviews of that article over the last 12 full months. Fewer
-//      readers = fewer people likely to know the fact. It's a proxy, not the truth: a question
-//      with a strong clue in it is easier than its topic's pageviews suggest. Once real players
-//      have played, `npm run question-stats` measures difficulty properly.
-//   3. Ordering: within each file, flags questions whose pageviews don't fit their tier (more
-//      readers than the tier before's median, or fewer than the tier after's). A question with a
-//      `tierNote` was placed by hand on purpose; the note is shown instead of a warning.
+//   2. Difficulty measures (see shared/difficulty.js): how common the ANSWER is as a word
+//      (Zipf frequency, from a subtitle word list) and how widely read the TOPIC is (average
+//      monthly pageviews of the article over the last 12 full months). Topics should all be
+//      niche; the answers are what should get harder. Once real players have played,
+//      `npm run question-stats` measures difficulty properly.
+//   3. Ordering: within each file, flags questions that sit outside their tier by those
+//      measures. A question with a `tierNote` was placed by hand on purpose; the note is shown
+//      instead of a warning.
 //
 // Results go to data/research.json (commit it: it's the evidence for each question), and fetched
 // pages are cached in .cache/research/ so reruns are quick and polite.
@@ -23,6 +24,7 @@ import { join, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import { normalize, numericAnswer } from "../shared/match.js";
 import { CONFIG } from "../shared/config.js";
+import { makeZipf, answerZipf, tierFit } from "../shared/difficulty.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = process.env.SKEDADDLE_DATA || join(ROOT, "data");
@@ -31,7 +33,6 @@ const UA = "skedaddle-question-research/1.0 (trivia fact-checking script)";
 mkdirSync(CACHE, { recursive: true });
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const median = xs => { const s = [...xs].sort((a, b) => a - b); return s.length ? (s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2) : null; };
 
 async function get(url, cacheName) {
   const file = join(CACHE, cacheName.replace(/[^\w.-]+/g, "_").slice(0, 180));
@@ -47,6 +48,14 @@ async function get(url, cacheName) {
     return text;
   }
   throw new Error(`rate limited: ${url}`);
+}
+
+// Word frequencies from OpenSubtitles 2018 (top 50,000 English words), by Hermit Dave.
+const FREQ_URL = "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt";
+async function wordFrequencies() {
+  const text = await get(FREQ_URL, "en_50k.txt");
+  if (!text) throw new Error("couldn't fetch the word frequency list");
+  return makeZipf(text);
 }
 
 const titleOf = url => { const m = /^https:\/\/en\.wikipedia\.org\/wiki\/([^#?]+)/.exec(url || ""); return m ? decodeURIComponent(m[1]) : null; };
@@ -81,8 +90,10 @@ function sentences(wikitext) {
   let t = wikitext.replace(/<!--[\s\S]*?-->/g, " ").replace(/<ref[^>]*\/>/g, " ").replace(/<ref[\s\S]*?<\/ref>/g, " ");
   // Keep the text of language tags ({{lang|la|ad hominem}}, {{lang-fr|...}}); drop other templates.
   t = t.replace(/\{\{(?:lang\|[\w-]+|lang-[\w-]+|wikt-lang\|[\w-]+)\|([^{}|]*)[^{}]*\}\}/gi, "$1");
-  for (let i = 0; i < 6; i++) t = t.replace(/\{\{[^{}]*\}\}/g, " ");
-  t = t.replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1").replace(/\[https?:\S+ ([^\]]*)\]/g, "$1").replace(/'{2,}/g, "").replace(/<[^>]+>/g, " ");
+  // Some articles wrap whole sections in a template ({{#invoke:transcludable section|...|text=...}}):
+  // keep that text. Then drop templates from the inside out.
+  for (let i = 0; i < 6; i++) t = t.replace(/\{\{[^{}]*?\|\s*text\s*=([^{}]*)\}\}/g, "$1").replace(/\{\{[^{}]*\}\}/g, " ");
+  t = t.replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1").replace(/\[https?:\S+ ([^\]]*)\]/g, "$1").replace(/'{2,}/g, "").replace(/<\/?[a-z][^<>\n]{0,200}>/gi, " ");
   return t.split(/(?<=[.!?])\s+|\n+/).map(s => s.trim()).filter(s => s.length > 20 && !/^[|!{}=*#]/.test(s));
 }
 
@@ -116,6 +127,7 @@ async function main() {
   const outFile = join(DATA, "research.json");
   const out = existsSync(outFile) ? JSON.parse(readFileSync(outFile, "utf8")) : {};
   let missing = 0, unsourced = 0, misplaced = 0;
+  const zipfOf = await wordFrequencies();
   for (const file of files) {
     const qs = JSON.parse(readFileSync(file, "utf8"));
     console.log(`\n== ${basename(file)}`);
@@ -126,22 +138,16 @@ async function main() {
       const v = page ? await views(page.title) : null;
       const ev = page ? evidence(q, page.text) : null;
       if (!ev) missing++;
-      out[q.id] = { source: q.source, article: page ? page.title : null, monthlyViews: v, found: !!ev, evidence: ev ? ev.sentence : null };
-      console.log(`  r${String(q.round).padStart(2, "0")} ${q.difficulty.padEnd(6)} ${String(v ?? "?").padStart(7)}/mo  ${ev ? "found    " : "NOT FOUND"}  ${q.question}  → ${q.answer}`);
+      const z = answerZipf(q.answer, zipfOf, numericAnswer(q) != null);
+      out[q.id] = { source: q.source, article: page ? page.title : null, answerZipf: z, monthlyViews: v, found: !!ev, evidence: ev ? ev.sentence : null };
+      console.log(`  r${String(q.round).padStart(2, "0")} ${q.difficulty.padEnd(6)} answer ${z == null ? "rare" : z.toFixed(2)}  topic ${String(v ?? "?").padStart(7)}/mo  ${ev ? "found    " : "NOT FOUND"}  ${q.question}  → ${q.answer}`);
       if (ev) console.log(`        “${ev.sentence}”`);
     }
-    // Tier fit: each tier's topics should be less read than the tier before.
-    const byTier = CONFIG.TIERS.map(t => qs.filter(q => q.difficulty === t.name && !q.tierNote).map(q => out[q.id] && out[q.id].monthlyViews).filter(v => v != null));
-    const meds = byTier.map(median);
-    console.log(`  tier medians (views/mo): ${CONFIG.TIERS.map((t, i) => `${t.name} ${meds[i] ?? "?"}`).join(", ")}`);
-    for (const q of qs) {
-      const i = CONFIG.TIERS.findIndex(t => t.name === q.difficulty), v = out[q.id] && out[q.id].monthlyViews;
-      if (v == null) continue;
-      const off = (i > 0 && meds[i - 1] != null && v > meds[i - 1]) || (i < meds.length - 1 && meds[i + 1] != null && v < meds[i + 1]);
-      if (off && q.tierNote) { console.log(`  · r${q.round} placed by hand: ${q.tierNote}`); continue; }
-      if (i > 0 && meds[i - 1] != null && v > meds[i - 1]) { misplaced++; console.log(`  ! r${q.round} reads as easier than its tier (${v}/mo > ${CONFIG.TIERS[i - 1].name} median ${meds[i - 1]})`); }
-      if (i < meds.length - 1 && meds[i + 1] != null && v < meds[i + 1]) { misplaced++; console.log(`  ! r${q.round} reads as harder than its tier (${v}/mo < ${CONFIG.TIERS[i + 1].name} median ${meds[i + 1]})`); }
-    }
+    // Tier fit: answers should get less familiar tier by tier.
+    const fit = tierFit(qs, out, CONFIG.TIERS.map(t => t.name));
+    console.log(`  median rank by tier (0 = easiest): ${CONFIG.TIERS.map((t, i) => `${t.name} ${fit.medians[i]}`).join(", ")}`);
+    for (const n of fit.noted) console.log(`  · r${n.q.round} placed by hand: ${n.q.tierNote}`);
+    for (const m of fit.misfits) { misplaced++; console.log(`  ! r${m.q.round} measures ${m.way} than its tier (${m.q.difficulty}, rank ${m.rank})`); }
   }
   writeFileSync(outFile, JSON.stringify(out, null, 2) + "\n");
   console.log(`\n${missing} answer(s) not found in their source, ${unsourced} without a Wikipedia source, ${misplaced} tier warning(s). Wrote ${outFile}.`);
