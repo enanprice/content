@@ -1,4 +1,4 @@
-/* SPIKEWALL: stone, iron, parchment and torchlight. Mobile-first, portrait. */
+/* SKEDADDLE: stone, iron, parchment and torchlight. Mobile-first, portrait. */
 :root {
   --bg: #0b0908;
   --stone-hi: #4c463f;
@@ -110,6 +110,8 @@ button { font: inherit; color: inherit; }
 .answer-note { margin: 0; min-height: 1.3em; text-align: center; font-size: 14px; color: var(--muted); text-shadow: 0 1px 4px #000; }
 .answer.right .answer-note { color: #d9ffd3; font-weight: 800; font-size: 16px; }
 .answer.wrong .answer-note { color: #ffd9cf; font-weight: 800; font-size: 16px; }
+.answer.nope .answer-row { animation: nope .32s ease-out; }
+@keyframes nope { 20% { transform: translateX(-7px); } 45% { transform: translateX(6px); } 70% { transform: translateX(-3px); } 100% { transform: none; } }
 
 body.late .plaque { background: linear-gradient(180deg, #5a463f, #42322c 55%, #33261f); }
 body.late .q-meta { color: #f0b6a4; }

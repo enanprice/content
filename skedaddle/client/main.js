@@ -1,4 +1,4 @@
-// SPIKEWALL client: one state machine drives the page, the scene and the sound.
+// SKEDADDLE client: one state machine drives the page, the scene and the sound.
 //
 //   LOADING -> INTRO -> COUNTDOWN -> QUESTION_ACTIVE -> ANSWER_PENDING
 //        -> ANSWER_CORRECT_TRANSITION -> QUESTION_ACTIVE ...      (19 times)
@@ -7,6 +7,7 @@
 // The server owns the clock. The countdown on screen is only a display of the server's
 // remaining time; when it hits zero we ask the server what happened.
 import { GAME_NAME, GAME_TAGLINE, CONFIG } from "../shared/config.js";
+import { normalize } from "../shared/match.js";
 import { connect, practice as makePractice } from "./api.js";
 import { createScene } from "./scene.js";
 import { createAudio } from "./audio.js";
@@ -32,7 +33,7 @@ const game = {
 };
 
 // Exposed for tests and debugging (read-only view of the machine).
-window.__spikewall = { get state() { return state; }, get game() { return game; }, scene };
+window.__skedaddle = { get state() { return state; }, get game() { return game; }, scene };
 
 function setState(next) {
   state = next;
@@ -66,7 +67,7 @@ function applyBranding() {
   for (const el of document.querySelectorAll(".logo, .fatal-screen h2")) el.textContent = GAME_NAME;
   document.querySelector(".tagline").textContent = GAME_TAGLINE;
   $("rules").textContent = `Chambers 1–${CONFIG.LATE_ROUND_START - 1}: ${CONFIG.TIMER_EARLY} seconds each. ` +
-    `${CONFIG.LATE_ROUND_START}–${CONFIG.ROUNDS}: ${CONFIG.TIMER_LATE}. Type the answer; small typos are forgiven.`;
+    `${CONFIG.LATE_ROUND_START}–${CONFIG.ROUNDS}: ${CONFIG.TIMER_LATE}. Wrong guesses are free, so keep guessing; only the clock kills you.`;
 }
 
 function setMute() {
@@ -110,7 +111,7 @@ function showPlay(on) {
 // The input is never disabled while you play: on phones that would drop the keyboard between
 // chambers. Instead the form is marked locked and submissions are ignored outside a live question.
 function resetAnswer() {
-  form.classList.remove("pending", "right", "wrong", "locked");
+  form.classList.remove("pending", "right", "wrong", "nope", "locked");
   input.value = ""; note.textContent = HINT;
 }
 function lockAnswer() { form.classList.add("locked"); }
@@ -186,6 +187,7 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   const q = run.question;
   setState(S.QUESTION_ACTIVE);
   game.q = q; game.run = run; game.limit = run.timeLimitMs; game.expiring = false; game.warned = {};
+  game.tried = new Set((run.tries || []).map(normalize)); game.lastSent = 0;
   // Half the round trip had already passed on the server's clock when the reply left.
   game.deadline = performance.now() + run.remainingMs - rtt / 2;
   $("intro").hidden = true; $("results").hidden = true;
@@ -204,6 +206,7 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   const seconds = Math.round(rem / 1000);
   say(`Chamber ${q.round} of ${CONFIG.ROUNDS}. ${seconds} seconds. ${q.text}`);
   if (resumed) toast(`Back in chamber ${q.round}. The walls kept moving.`, 3000);
+  if (resumed && run.tries && run.tries.length) note.textContent = `Already tried: ${run.tries.join(", ")}`;
   if (document.activeElement !== input) input.focus({ preventScroll: true });
 }
 
@@ -211,17 +214,50 @@ async function submit() {
   if (state !== S.QUESTION_ACTIVE || game.expiring) return;
   const text = input.value.trim();
   if (!text) { note.textContent = "Type an answer first."; return; }
+  // Repeating a wrong guess can't help, so don't spend a request on it.
+  if (game.tried.has(normalize(text))) { nope(`Already tried “${text}”. Something else?`, false); return; }
   setState(S.ANSWER_PENDING);
   audio.unlock(); setMute();
+  form.classList.remove("wrong", "nope");
   form.classList.add("pending", "locked");
   const round = game.q.round;
   let res;
-  try { res = await game.api.answer({ round, text }); } catch { return connectionLost(); }
-  if (res.error === "empty-answer") { setState(S.QUESTION_ACTIVE); form.classList.remove("pending", "locked"); return; }
+  try {
+    // The server ignores guesses closer together than GUESS_GAP_MS; wait out the gap instead.
+    for (let attempt = 0; ; attempt++) {
+      const wait = game.lastSent + CONFIG.GUESS_GAP_MS + 20 - performance.now();
+      if (wait > 0) await sleep(wait);
+      game.lastSent = performance.now();
+      res = await game.api.answer({ round, text });
+      if (res.error !== "too-fast" || attempt >= 2) break;
+    }
+  } catch { return connectionLost(); }
+  if (state !== S.ANSWER_PENDING) return;              // the clock ran out while we waited
+  if (res.error === "empty-answer" || res.error === "too-fast") { setState(S.QUESTION_ACTIVE); form.classList.remove("pending", "locked"); return; }
   if (res.error) return resync(res.run);
   game.run = res.run;
   if (res.outcome === "correct") return onCorrect(res);
+  if (res.outcome === "wrong") return onWrongGuess(res, text);
   return onCrushed(res);
+}
+
+/** A wrong guess costs nothing but time: the walls keep coming and you go again. */
+function onWrongGuess(res, text) {
+  game.tried.add(normalize(text));
+  setState(S.QUESTION_ACTIVE);
+  form.classList.remove("pending", "locked");
+  if (input.value.trim() === text) input.value = "";   // keep anything typed while we waited
+  nope(`✗ Not “${text}”. Keep guessing.`, true);
+  say(`Not ${text}. Keep guessing.`);
+  if (performance.now() >= game.deadline) expire();
+}
+function nope(text, real) {
+  form.classList.remove("nope", "pending");
+  void form.offsetWidth;                                 // restart the shake animation
+  form.classList.add("wrong", "nope");
+  note.textContent = text;
+  if (real) { audio.play("nope"); scene.jolt(); }
+  input.focus({ preventScroll: true });
 }
 
 async function onCorrect(res) {
@@ -257,7 +293,7 @@ async function onCrushed(res) {
   const answer = res.answer || (last && last.answer) || "";
   const timedOut = res.outcome === "late" || (last && (last.reason === "timeout" || last.reason === "late"));
   verdict("wrong", timedOut ? `✗ Out of time. It was ${answer}` : `✗ It was ${answer}`);
-  say(res.outcome === "late" || (last && last.reason === "timeout") ? "Out of time. The walls closed." : `Wrong. The answer was ${last ? last.answer : "different"}.`, true);
+  say(`Out of time. The walls closed. The answer was ${answer}.`, true);
   await sleep(REDUCED ? 300 : 650);
   await scene.crush();
   showResults(res.run);
@@ -348,7 +384,8 @@ function fatal(msg) {
 function shareText(run) {
   const squares = Array.from({ length: CONFIG.ROUNDS }, (_, i) => {
     const r = run.results[i];
-    return !r ? "⬛" : r.correct ? "🟩" : "🟥";
+    // Green: first guess. Yellow: got there after wrong guesses. Red: the walls won.
+    return !r ? "⬛" : !r.correct ? "🟥" : r.misses ? "🟨" : "🟩";
   }).join("");
   const lines = [`${GAME_NAME} ${run.date}`, `${run.score}/${CONFIG.ROUNDS} ${squares}`];
   lines.push(run.status === "escaped" ? `Escaped. ${secs(run.totalMs)} total` : run.averageMs ? `${secs(run.averageMs)} average answer` : "Crushed in the first chamber");
@@ -379,7 +416,10 @@ async function showResults(run) {
     fatalBox.hidden = false;
     $("fatal-q").textContent = `Chamber ${run.last.round}: ${run.last.text}`;
     $("fatal-a").textContent = `Answer: ${run.last.answer}`;
-    $("fatal-you").textContent = run.last.yourAnswer && reason === "wrong" ? `✗ You typed: ${run.last.yourAnswer}` : reason === "abandoned" ? "" : "✗ You ran out of time.";
+    const guesses = run.last.guesses && run.last.guesses.length ? run.last.guesses : run.last.yourAnswer ? [run.last.yourAnswer] : [];
+    $("fatal-you").textContent = reason === "abandoned" ? ""
+      : guesses.length ? `✗ Out of time. Your guess${guesses.length > 1 ? "es" : ""}: ${guesses.join(", ")}`
+      : "✗ You ran out of time without a guess.";
     const also = (run.last.accept || []).filter(a => /[a-z]/i.test(a));
     $("fatal-also").textContent = also.length ? `Also accepted: ${also.join(", ")}` : "";
     $("fatal-why").textContent = run.last.explanation;
@@ -526,6 +566,7 @@ $("share").addEventListener("click", copyShare);
 $("new-day").addEventListener("click", () => { scene.clearFade(); loadSession(); });
 $("mute").addEventListener("click", () => { audio.toggle(); setMute(); });
 form.addEventListener("submit", e => { e.preventDefault(); submit(); });
+input.addEventListener("input", () => form.classList.remove("wrong", "nope"));   // the note stays, the red goes
 document.addEventListener("keydown", e => {
   if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
   const k = e.key.toLowerCase();

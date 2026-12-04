@@ -1,8 +1,9 @@
 // The rules of a run. The server is the only thing that calls these with real data: it holds the
 // answers, stamps when each question was served, and decides whether an answer was right and on time.
+// A wrong guess costs nothing but time: you keep guessing until you're right or the walls meet.
 // Everything takes `now` as an argument so it can be tested without waiting.
 import { CONFIG, timeLimitMs, tierFor } from "./config.js";
-import { judge, MAX_ANSWER_LENGTH } from "./match.js";
+import { judge, normalize, MAX_ANSWER_LENGTH } from "./match.js";
 import { addDays } from "./date.js";
 
 export const STATUS = Object.freeze({ READY: "ready", PLAYING: "playing", CRUSHED: "crushed", ESCAPED: "escaped" });
@@ -11,6 +12,7 @@ export function createRun(date, playerId, now) {
   return {
     date, playerId, createdAt: now, status: STATUS.READY,
     round: 1, servedAt: null, answers: [], score: 0, totalMs: 0,
+    tries: [], lastGuessAt: null,      // wrong guesses in the current chamber
     endReason: null, endedAt: null
   };
 }
@@ -45,9 +47,17 @@ export function settleTimeout(run, now) {
   if (run.status !== STATUS.PLAYING || run.servedAt == null) return false;
   const limit = timeLimitMs(run.round);
   if (now - run.servedAt <= limit + CONFIG.NETWORK_GRACE_MS) return false;
-  run.answers.push({ round: run.round, slot: null, correct: false, ms: limit, reason: "timeout" });
+  run.answers.push(missed(run, limit, "timeout"));
   end(run, STATUS.CRUSHED, "timeout", run.servedAt + limit);
   return true;
+}
+
+/** The record of a chamber that ended you, with every wrong guess you made in it. */
+function missed(run, ms, reason) {
+  const tries = run.tries || [];
+  const out = { round: run.round, text: tries.length ? tries[tries.length - 1] : null, guesses: tries.slice(), correct: false, ms, reason };
+  run.tries = [];
+  return out;
 }
 
 /** Time left on the current question, as the server sees it. */
@@ -57,33 +67,44 @@ export function remainingMs(run, now) {
 }
 
 /**
- * Judge a typed answer (see shared/match.js for what counts).
+ * Judge a typed guess (see shared/match.js for what counts).
  * Returns { ok: false, error } for requests that can't be judged (wrong round, nothing served,
- * run already over, empty text), otherwise { ok: true, outcome: "correct" | "wrong" | "late",
- * answer, fuzzy }. `fuzzy` is true when a typo was forgiven.
+ * run already over, empty text, guessing faster than GUESS_GAP_MS), otherwise
+ * { ok: true, outcome: "correct" | "wrong" | "late", ... }:
+ *   correct: { answer, fuzzy, misses }   `fuzzy` is true when a typo was forgiven
+ *   wrong:   { misses, repeat }          the run carries on; the answer is NOT revealed
+ *   late:    { answer }                  the walls had already met
  */
 export function submitAnswer(run, { round, text }, questions, now) {
   if (isOver(run)) return { ok: false, error: "run-over" };
   if (round !== run.round) return { ok: false, error: "not-current-round" };
   if (run.servedAt == null) return { ok: false, error: "not-served" };
   if (typeof text !== "string" || !text.trim()) return { ok: false, error: "empty-answer" };
+  if (!run.tries) run.tries = [];
+  // A person can't retype faster than this; a script trying every number can.
+  if (run.lastGuessAt != null && now - run.lastGuessAt < CONFIG.GUESS_GAP_MS) return { ok: false, error: "too-fast" };
   const typed = text.trim().slice(0, MAX_ANSWER_LENGTH);
   const q = questions[run.round - 1];
   const elapsed = now - run.servedAt;
   const limit = timeLimitMs(run.round);
   if (elapsed > limit + CONFIG.NETWORK_GRACE_MS) {
-    run.answers.push({ round: run.round, text: typed, correct: false, ms: elapsed, reason: "late" });
+    run.tries.push(typed);
+    run.answers.push(missed(run, elapsed, "late"));
     end(run, STATUS.CRUSHED, "late", now);
-    return { ok: true, outcome: "late", answer: q.answer, fuzzy: false };
+    return { ok: true, outcome: "late", answer: q.answer };
   }
   const ms = Math.min(elapsed, limit);
   const verdict = judge(typed, q);
+  run.lastGuessAt = now;
   if (!verdict.correct) {
-    run.answers.push({ round: run.round, text: typed, correct: false, ms, reason: "wrong" });
-    end(run, STATUS.CRUSHED, "wrong", now);
-    return { ok: true, outcome: "wrong", answer: q.answer, fuzzy: false };
+    // Typing the same wrong thing twice doesn't count twice.
+    const repeat = run.tries.some(t => normalize(t) === normalize(typed));
+    if (!repeat && run.tries.length < CONFIG.MAX_TRIES_KEPT) run.tries.push(typed);
+    return { ok: true, outcome: "wrong", misses: run.tries.length, repeat };
   }
-  run.answers.push({ round: run.round, text: typed, correct: true, ms, fuzzy: !verdict.exact });
+  const misses = run.tries.length;
+  run.tries = [];
+  run.answers.push({ round: run.round, text: typed, correct: true, ms, fuzzy: !verdict.exact, misses });
   run.score += 1;
   run.totalMs += ms;
   run.round += 1;
@@ -92,7 +113,7 @@ export function submitAnswer(run, { round, text }, questions, now) {
     run.round = CONFIG.ROUNDS;
     end(run, STATUS.ESCAPED, "escaped", now);
   }
-  return { ok: true, outcome: "correct", answer: q.answer, fuzzy: !verdict.exact };
+  return { ok: true, outcome: "correct", answer: q.answer, fuzzy: !verdict.exact, misses };
 }
 
 export const averageMs = run => (run.score ? Math.round(run.totalMs / run.score) : null);
@@ -108,13 +129,14 @@ export function publicView(run, questions, now) {
     date: run.date, status: run.status, round: run.round, score: run.score,
     totalMs: run.totalMs, averageMs: averageMs(run), endReason: run.endReason,
     rounds: CONFIG.ROUNDS,
-    results: run.answers.map(a => ({ round: a.round, correct: a.correct, ms: a.ms, reason: a.reason || null, fuzzy: !!a.fuzzy })),
+    results: run.answers.map(a => ({ round: a.round, correct: a.correct, ms: a.ms, reason: a.reason || null, fuzzy: !!a.fuzzy, misses: a.misses || 0 })),
     question: null, remainingMs: null, timeLimitMs: timeLimitMs(run.round), last: null
   };
   if (run.status === STATUS.PLAYING && run.servedAt != null) {
     const q = questions[run.round - 1];
     view.question = { round: run.round, category: q.category, difficulty: tierFor(run.round), text: q.question };
     view.remainingMs = remainingMs(run, now);
+    view.tries = (run.tries || []).slice();     // your own wrong guesses, so a refresh can show them
   }
   if (isOver(run)) {
     // Once the run is over it is safe to show the question that ended it, and its answer.
@@ -122,7 +144,8 @@ export function publicView(run, questions, now) {
     if (lastRound) {
       const q = questions[lastRound.round - 1];
       view.last = { round: lastRound.round, text: q.question, answer: q.answer, accept: q.accept || [],
-                    explanation: q.explanation, yourAnswer: lastRound.text ?? null, reason: lastRound.reason };
+                    explanation: q.explanation, yourAnswer: lastRound.text ?? null, guesses: lastRound.guesses || [],
+                    reason: lastRound.reason };
     }
   }
   return view;

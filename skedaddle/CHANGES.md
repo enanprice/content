@@ -1,6 +1,6 @@
-# CHANGES: Unearthed → SPIKEWALL
+# CHANGES: Unearthed → SKEDADDLE
 
-The old game (Unearthed: name someone born in a given decade, dig for points) has been replaced by SPIKEWALL, a daily 20-question trivia run between closing spike walls. This file records what existed before, what happened to each piece, every judgement call I made where the brief was ambiguous, and what's still missing.
+The old game (Unearthed: name someone born in a given decade, dig for points) has been replaced by SKEDADDLE, a daily 20-question trivia run between closing spike walls. This file records what existed before, what happened to each piece, every judgement call I made where the brief was ambiguous, and what's still missing.
 
 ## 1. Audit of the old site
 
@@ -12,7 +12,7 @@ Unearthed was a single static page (`unearthed/index.html`, about 1,000 lines of
 | "Seven random drawers": unranked replay any time | `play("random", true)` | **Practice run**: 20 questions from the practice set plus finished days, same rules, never saved. On the start screen and the results screen |
 | Resume after refresh | localStorage per day | Server-side run; a refresh mid-question resumes with the **server's** remaining time |
 | Question timer (25 s, client-side) | `setInterval` | 15 s for chambers 1–10, 10 s for 11–20, enforced on the server (`shared/engine.js`) |
-| Sound effects with a mute button, choice remembered | `Sound` object, `unearthed-muted` key | `client/audio.js`: same pattern (`spikewall-muted` key), muted until the first tap, Web Audio synth with hooks for real files |
+| Sound effects with a mute button, choice remembered | `Sound` object, `unearthed-muted` key | `client/audio.js`: same pattern (`skedaddle-muted` key), muted until the first tap, Web Audio synth with hooks for real files |
 | Share: clipboard, textarea fallback, toast | `#share`, `#sharebox`, `toast()` | Same code path (`copyShare()` in `client/main.js`) with the emoji grid |
 | Results: total, rank tier, per-answer ledger | `#screen-end` | Results sheet: score, average time, the question that ended the run with its answer and explanation, stats, leaderboard, countdown |
 | Reduced-motion support | CSS media query + `REDUCED` flag | Kept in CSS and extended into the canvas (no shake, no camera glide, fewer particles, gentler flicker) |
@@ -25,17 +25,17 @@ Unearthed was a single static page (`unearthed/index.html`, about 1,000 lines of
 
 **Added a small Node server.** "Keep the existing stack" and "never send answers to the client" conflict: a static page can't hide answers or own a clock. I kept the stack (vanilla JS, ES modules, no framework, no build step) and added a dependency-free server using only Node's `http` module (`server/`). The game rules live in `shared/` and run unchanged on the server, in the tests and in the browser demo.
 
-**Identity is an anonymous signed cookie.** There were no accounts. Each browser gets an HMAC-signed, HttpOnly `sw_pid` cookie (400 days). The obvious hole: clearing cookies or switching browser gives a new player and a second run. Closing it needs real accounts, which is out of scope.
+**Identity is an anonymous signed cookie.** There were no accounts. Each browser gets an HMAC-signed, HttpOnly `sk_pid` cookie (400 days). The obvious hole: clearing cookies or switching browser gives a new player and a second run. Closing it needs real accounts, which is out of scope.
 
 **Storage is a JSON file** (`data/state/runs.json`, written atomically via rename). Fine for one server process. To scale out, replace `server/store.js`. Its interface is four functions: `get`, `put`, `forDate`, `forPlayer`.
 
-**When the clock runs.** The server stamps `servedAt` when it hands out a question and accepts an answer up to the limit plus 300 ms of network grace. A correct answer that arrives late is treated as wrong (crushed), as the brief says. Questions are served only after the 3-2-1 countdown and after each sprint between chambers, so the animations are never on the clock. Time between chambers is unlimited, but the next question isn't visible yet, so waiting gains nothing.
+**When the clock runs.** The server stamps `servedAt` when it hands out a question and accepts an answer up to the limit plus 300 ms of network grace. A correct answer that arrives late doesn't count: you're crushed. Questions are served only after the 3-2-1 countdown and after each sprint between chambers, so the animations are never on the clock. Time between chambers is unlimited, but the next question isn't visible yet, so waiting gains nothing.
 
 **Display clock vs real clock.** The on-screen number is computed from the server's `remainingMs` minus half the request's round trip. When it reaches zero, the client waits out the grace period, then asks the server what happened. The device's clock is never used in the real game, so changing it does nothing.
 
 **Midnight.** A run belongs to the London date it started on. A run started at 23:59 keeps its own questions after midnight. A run left untouched between chambers for 10 minutes past the date change ends where it stood (reason `abandoned`, score kept).
 
-**Scoring and tie-breaks.** Score = chambers survived (0–20), derived on the server; the client never reports a score. Average answer time = the mean over correct answers only, because a wrong answer's time isn't survival time. Leaderboard order: score, then lower total time over correct answers, then whoever finished first.
+**Scoring and tie-breaks.** Score = chambers survived (0–20), derived on the server; the client never reports a score. Average answer time = the mean time to the right answer, wrong guesses included, so guessing wildly costs you on the tie-break. Leaderboard order: score, then lower total time over correct answers, then whoever finished first.
 
 **Streak** = consecutive London days on which you started a run. Starting counts, since starting uses up the day's attempt.
 
@@ -81,14 +81,29 @@ Multiple choice was replaced with typed answers, at the owner's request. Notes o
 
 **Questions were rewritten where typing broke them.** Anything that only made sense with options in front of you ("Which of these…") was reworded. Two needed real changes: the speed of light now asks "roughly how many km/s" and accepts 300,000 or 299,792, and saffron now asks which part of the crocus it comes from.
 
-## 4. Removed
+## 4. Wrong guesses are free, and the name is SKEDADDLE (third pass)
+
+**Wrong guesses no longer kill you**, at the owner's request. You keep guessing until you're right or the clock runs out. The trivia part needed a few rules to survive that:
+
+- **The answer stays secret until the run is over.** A wrong guess gets back "wrong" and a count, nothing else. The answer and explanation only appear when the walls close. There's a test for this.
+- **Time is the cost.** Your time for a chamber runs from serving to the right answer, misses included, and ties are broken on total time. So spraying guesses still loses to knowing.
+- **No machine-gunning.** The server refuses guesses closer together than `GUESS_GAP_MS` (400 ms). No person types that fast, but it stops a script trying every number from 1 to 40 in a 15-second window. The page waits out the gap itself, so nobody sees an error.
+- **Repeats don't count.** Typing the same wrong thing twice (after normalising) is caught on the page ("Already tried") and not counted twice on the server.
+- **The share grid shows it.** 🟩 first guess, 🟨 got there after wrong guesses, 🟥 the walls won. Without this, a lucky spammer's 20/20 would look identical to a clean one.
+- **Results list your guesses**, so the screen explains what happened: "Out of time. Your guesses: seven, nine".
+- A wrong guess gives a small wall jolt, a dull thud and a shake of the answer box (no shake with reduced motion). The walls don't jump closer; only the clock moves them.
+
+**Renamed to SKEDADDLE.** That covers the game name, the folder, the package, the env vars (`SKEDADDLE_SECRET`, `SKEDADDLE_DATA`, `SKEDADDLE_CLOCK_OFFSET_MS`), the cookie (`sk_pid`) and the browser storage keys. Nothing had been deployed, so nobody loses an identity or a setting. If it ever had been, changing the cookie name would have given every player a new identity and a second run that day.
+
+## 5. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 5. Known limits
+## 6. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.
 - The demo build and practice runs judge answers in the browser. That's fine for what they are, and both are labelled.
+- Free retries make the easy chambers trivially survivable by guessing ("Which planet is the Red Planet?" has about eight possible answers). If that turns out to be a problem, the fix is a time penalty per wrong guess, not a guess limit. It would be one config value and a few lines in `submitAnswer`.
 - Typed answers are harder than multiple choice. Expect fewer escapes and more "I knew that!" moments. If players feel cheated, the first things to tune are the `accept` lists and the brutal-tier questions, not the matcher's tolerance.
 - The matcher is English-only: number words, plurals and articles are English rules.

@@ -55,14 +55,50 @@ test("from round 11 the limit drops to TIMER_LATE", () => {
   assert.equal(service.state(P).run.status, "crushed");
 });
 
-test("a wrong answer crushes you and reveals the right answer and explanation", () => {
+test("a wrong guess doesn't crush you or reveal anything; you keep guessing until time runs out", () => {
   const { service, clock } = testService();
   service.start(P); service.serve(P); clock.t += 2000;
   const out = service.answer(P, { round: 1, text: WRONG });
   assert.equal(out.outcome, "wrong");
-  assert.equal(out.run.status, "crushed");
-  assert.equal(out.run.last.answer, "Tokyo");
-  assert.ok(out.run.last.explanation.length > 5);
+  assert.equal(out.run.status, "playing");
+  assert.equal(out.run.question.round, 1);
+  assert.equal(out.misses, 1);
+  for (const leak of ["Tokyo", "explanation", "accept"]) assert.equal(JSON.stringify(out).includes(leak), false, leak);
+  clock.t += 1000;
+  assert.equal(service.answer(P, { round: 1, text: "Kyoto" }).misses, 2);
+  // Then the clock runs out: crushed, and the results list every guess.
+  clock.t += EARLY;
+  const s = service.state(P).run;
+  assert.equal(s.status, "crushed");
+  assert.equal(s.endReason, "timeout");
+  assert.deepEqual(s.last.guesses, [WRONG, "Kyoto"]);
+  assert.equal(s.last.answer, "Tokyo");
+  assert.ok(s.last.explanation.length > 5);
+});
+
+test("after wrong guesses a right one still counts, and its time includes the misses", () => {
+  const { service, clock } = testService();
+  service.start(P); service.serve(P);
+  clock.t += 1000; service.answer(P, { round: 1, text: "Kyoto" });
+  clock.t += 1000; service.answer(P, { round: 1, text: "kyoto" });   // a repeat isn't counted twice
+  clock.t += 1000;
+  const out = service.answer(P, { round: 1, text: "Tokyo" });
+  assert.equal(out.outcome, "correct");
+  assert.equal(out.misses, 1);
+  assert.equal(out.run.results[0].misses, 1);
+  assert.equal(out.run.totalMs, 3000);
+});
+
+test("guesses closer together than GUESS_GAP_MS are refused, not judged", () => {
+  const { service, clock } = testService();
+  service.start(P); service.serve(P); clock.t += 1000;
+  service.answer(P, { round: 1, text: "1" });
+  clock.t += CONFIG.GUESS_GAP_MS - 1;
+  const fast = service.answer(P, { round: 1, text: "Tokyo" });
+  assert.equal(fast.error, "too-fast");
+  assert.equal(fast.status, 429);
+  clock.t += 1;
+  assert.equal(service.answer(P, { round: 1, text: "Tokyo" }).outcome, "correct");
 });
 
 test("replayed and out-of-turn answers are rejected", () => {
@@ -102,9 +138,8 @@ test("answering all 20 escapes with a score of 20", () => {
 });
 
 test("one run per player per UK day; a new day brings a new run", () => {
-  const { service, clock } = testService("2026-12-03T23:59:50Z");
-  service.start(P); service.serve(P); clock.t += 1000;
-  service.answer(P, { round: 1, text: WRONG });
+  const { service, clock } = testService("2026-12-03T23:59:30Z");
+  service.start(P); service.serve(P); clock.t += EARLY + GRACE + 1;   // time runs out
   // Starting again the same day returns the finished run, not a fresh one.
   const again = service.start(P).run;
   assert.equal(again.status, "crushed");
@@ -136,8 +171,10 @@ test("leaderboard ranks by chambers, then by total time", () => {
   const mk = (id, rounds, ms) => {
     service.start(id);
     for (let r = 1; r <= rounds + 1; r++) {
-      service.serve(id); clock.t += ms;
-      service.answer(id, { round: r, text: r <= rounds ? rightText("2026-12-03", r) : WRONG });
+      service.serve(id);
+      if (r > rounds) { clock.t += EARLY + GRACE + 1; service.state(id); break; }   // crushed by the clock
+      clock.t += ms;
+      service.answer(id, { round: r, text: rightText("2026-12-03", r) });
     }
   };
   mk("fast", 5, 900); mk("slow", 5, 3000); mk("far", 8, 4000);
@@ -201,6 +238,5 @@ test("typed answers: typos are forgiven and flagged, empty answers aren't judged
   service.serve(P); clock.t += 1000;
   const miss = service.answer(P, { round: 3, text: "lime" });
   assert.equal(miss.outcome, "wrong");
-  assert.equal(miss.run.last.yourAnswer, "lime");
-  assert.equal(miss.run.last.answer, "Avocado");
+  assert.equal(miss.run.status, "playing");
 });

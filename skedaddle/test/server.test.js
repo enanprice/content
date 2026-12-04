@@ -9,7 +9,7 @@ import { createApp } from "../server/server.js";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 test("HTTP: cookie identity, no answers in responses, data folder not served, answer rate limit", async () => {
-  const dataDir = mkdtempSync(join(tmpdir(), "spikewall-"));
+  const dataDir = mkdtempSync(join(tmpdir(), "skedaddle-"));
   cpSync(join(ROOT, "data", "questions"), join(dataDir, "questions"), { recursive: true });
   cpSync(join(ROOT, "data", "practice.json"), join(dataDir, "practice.json"));
   const clock = { t: Date.parse("2026-12-03T12:00:00Z") };
@@ -19,7 +19,7 @@ test("HTTP: cookie identity, no answers in responses, data folder not served, an
   try {
     const s = await fetch(base + "/api/session");
     const cookie = s.headers.get("set-cookie").split(";")[0];
-    assert.match(cookie, /^sw_pid=/);
+    assert.match(cookie, /^sk_pid=/);
     const call = (path, body) => fetch(base + path, { method: body ? "POST" : "GET", headers: { cookie, "content-type": "application/json" }, body: body && JSON.stringify(body) }).then(async r => ({ status: r.status, json: await r.json() }));
     await call("/api/run/start", {});
     const served = await call("/api/run/serve", {});
@@ -33,7 +33,7 @@ test("HTTP: cookie identity, no answers in responses, data folder not served, an
     assert.equal((await fetch(base + "/data/questions/2026-12-03.json")).status, 404);
     assert.equal((await fetch(base + "/server/server.js")).status, 404);
     // A forged cookie is ignored and a new player is issued instead.
-    const forged = await fetch(base + "/api/session", { headers: { cookie: "sw_pid=someoneelse.bad" } });
+    const forged = await fetch(base + "/api/session", { headers: { cookie: "sk_pid=someoneelse.bad" } });
     assert.ok(forged.headers.get("set-cookie"));
     // Hammering the answer endpoint gets rate limited.
     const statuses = [];

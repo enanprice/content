@@ -783,6 +783,8 @@ export function createScene(canvas, { reduced = false } = {}) {
       st.frac = frac; st.remaining = remainingMs;
       if (st.walls === "enter") st.halfTo = halfFor(frac);
     },
+    /** Wrong guess: a small jolt in the walls. They don't move closer; only the clock does that. */
+    jolt() { st.impulse = reduced ? 0 : 4; },
     /** Answer sent: the walls keep grinding while we wait for the server. */
     hold() { /* walls continue in "timer" mode; nothing to change */ },
 

@@ -57,7 +57,7 @@ function local(service, playerId, extra) {
 }
 
 function demo({ DAYS, PRACTICE }) {
-  const KEY = "spikewall-demo-runs";
+  const KEY = "skedaddle-demo-runs";
   let runs = {};
   try { runs = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch { runs = {}; }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(runs)); } catch { /* private mode */ } };
@@ -68,8 +68,8 @@ function demo({ DAYS, PRACTICE }) {
     forPlayer: p => Object.values(runs).filter(r => r.playerId === p)
   };
   let id = null;
-  try { id = localStorage.getItem("spikewall-demo-player"); } catch { /* ignore */ }
-  if (!id) { id = Math.random().toString(36).slice(2, 10); try { localStorage.setItem("spikewall-demo-player", id); } catch { /* ignore */ } }
+  try { id = localStorage.getItem("skedaddle-demo-player"); } catch { /* ignore */ }
+  if (!id) { id = Math.random().toString(36).slice(2, 10); try { localStorage.setItem("skedaddle-demo-player", id); } catch { /* ignore */ } }
   const service = makeService({ store, questions: { forDate: d => questionsForDate(d, DAYS, PRACTICE) } });
   return local(service, id, {
     mode: "demo",

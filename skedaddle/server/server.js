@@ -1,5 +1,5 @@
-// SPIKEWALL server: serves the game and its API. No dependencies beyond Node itself.
-//   node server/server.js   (optional env vars: PORT, SPIKEWALL_SECRET, SPIKEWALL_DATA, SPIKEWALL_CLOCK_OFFSET_MS)
+// SKEDADDLE server: serves the game and its API. No dependencies beyond Node itself.
+//   node server/server.js   (optional env vars: PORT, SKEDADDLE_SECRET, SKEDADDLE_DATA, SKEDADDLE_CLOCK_OFFSET_MS)
 import { createServer } from "node:http";
 import { readFileSync, existsSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, normalize, extname, dirname } from "node:path";
@@ -14,21 +14,21 @@ import { makeLimiter } from "./ratelimit.js";
 import { makeIdentity, readCookie } from "./identity.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const COOKIE = "sw_pid";
+const COOKIE = "sk_pid";
 // Only these folders are public. data/ (with the answers) is never served.
 const PUBLIC = ["index.html", "client/", "shared/", "favicon.svg"];
 const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".json": "application/json" };
 
 export const brand = html => html.replaceAll("%GAME_NAME%", GAME_NAME).replaceAll("%GAME_TAGLINE%", GAME_TAGLINE);
 
-// SPIKEWALL_CLOCK_OFFSET_MS shifts the server clock, for testing midnight and the BST switch by hand.
-const OFFSET = Number(process.env.SPIKEWALL_CLOCK_OFFSET_MS) || 0;
+// SKEDADDLE_CLOCK_OFFSET_MS shifts the server clock, for testing midnight and the BST switch by hand.
+const OFFSET = Number(process.env.SKEDADDLE_CLOCK_OFFSET_MS) || 0;
 
-export function createApp({ dataDir = process.env.SPIKEWALL_DATA || join(ROOT, "data"), clock = () => Date.now() + OFFSET, secret } = {}) {
+export function createApp({ dataDir = process.env.SKEDADDLE_DATA || join(ROOT, "data"), clock = () => Date.now() + OFFSET, secret } = {}) {
   mkdirSync(join(dataDir, "state"), { recursive: true });
   const secretFile = join(dataDir, "state", ".secret");
   if (!secret) {
-    secret = process.env.SPIKEWALL_SECRET || (existsSync(secretFile) ? readFileSync(secretFile, "utf8") : null);
+    secret = process.env.SKEDADDLE_SECRET || (existsSync(secretFile) ? readFileSync(secretFile, "utf8") : null);
     if (!secret) { secret = randomBytes(32).toString("hex"); writeFileSync(secretFile, secret); }
   }
   const store = makeStore(join(dataDir, "state", "runs.json"));

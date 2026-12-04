@@ -4,10 +4,10 @@
 
 /** Drop real recordings in here, e.g. { crush: "client/sfx/crush.mp3" }. Loaded during preload. */
 export const SOUND_FILES = {
-  grind: null, step: null, crackle: null, chime: null, crush: null, fanfare: null, gate: null, tick: null, go: null
+  grind: null, step: null, crackle: null, chime: null, crush: null, fanfare: null, gate: null, tick: null, go: null, nope: null
 };
 
-const MUTE_KEY = "spikewall-muted";
+const MUTE_KEY = "skedaddle-muted";
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch { /* private mode: fine */ } }
@@ -69,6 +69,7 @@ export function createAudio() {
     },
     gate() { tone(70, 0.6, "sine", 0.4, 0, 40); burst(0.5, 0.35, "lowpass", 1200, 100); tone(220, 0.3, "square", 0.05, 0.02, 180); },
     tick() { tone(660, 0.09, "square", 0.05); },
+    nope() { tone(150, 0.16, "square", 0.06, 0, 95); burst(0.08, 0.12, "lowpass", 500); },
     go() { tone(990, 0.22, "square", 0.06); },
     retreat() { burst(0.45, 0.16, "bandpass", 260, 140, 0, 2); },
     daylight() { burst(1.6, 0.08, "highpass", 1800, 6000); }

@@ -52,11 +52,16 @@ export function makeService({ store, questions, clock = Date.now }) {
       if (!run) return { error: "no-run", status: 409 };
       const round = Number(body && body.round), text = body && typeof body.text === "string" ? body.text : "";
       const result = submitAnswer(run, { round, text }, qs, clock());
-      if (!result.ok) return { error: result.error, status: result.error === "empty-answer" ? 400 : 409, run: view(run, qs) };
+      if (!result.ok) {
+        const status = result.error === "empty-answer" ? 400 : result.error === "too-fast" ? 429 : 409;
+        return { error: result.error, status, run: view(run, qs) };
+      }
       run.updatedAt = clock();
       store.put(run);
+      // A wrong guess must not leak the answer: the run is still going.
+      if (result.outcome === "wrong") return { outcome: "wrong", misses: result.misses, repeat: result.repeat, run: view(run, qs) };
       const q = qs[round - 1];
-      return { outcome: result.outcome, answer: result.answer, fuzzy: result.fuzzy, explanation: q.explanation, run: view(run, qs) };
+      return { outcome: result.outcome, answer: result.answer, fuzzy: !!result.fuzzy, misses: result.misses || 0, explanation: q.explanation, run: view(run, qs) };
     },
     state(playerId) {
       const { run, qs } = load(playerId);

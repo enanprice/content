@@ -1,12 +1,13 @@
-# SPIKEWALL
+# SKEDADDLE
 
 **20 chambers. One run a day.**
 
-You're a runner trapped in a stone maze. In every chamber two spike walls grind in from the sides, and the only way to push them back is to answer the trivia question before they meet. Get it wrong, or run out of time, and they close. Get all 20 and you escape.
+You're a runner trapped in a stone maze. In every chamber two spike walls grind in from the sides, and the only way to push them back is to answer the trivia question before they meet. Guess as many times as you like: a wrong guess costs nothing but time. When the clock runs out, they close. Get all 20 and you escape.
 
 - Same 20 questions for everyone each day; the day turns over at midnight UK time.
 - Chambers 1–5 are easy, 6–10 medium, 11–15 hard, 16–20 brutal.
-- Type the answer. 15 seconds per question for chambers 1–10, then 10 seconds.
+- Type the answer. 15 seconds per chamber for 1–10, then 10 seconds.
+- Wrong guesses are free; keep going until you're right or the walls meet. The answer stays hidden until then.
 - Small typos are forgiven, and numbers can be digits or words (see *How answers are judged*).
 - Score = chambers survived (0–20). Ties go to the lower total answer time.
 - One run per player per day. Refreshing or going offline doesn't buy you another go.
@@ -31,9 +32,9 @@ Then open http://localhost:8080.
 Optional environment variables:
 
 - `PORT`: the port to listen on.
-- `SPIKEWALL_SECRET`: signs player cookies. If unset, one is generated into `data/state/.secret`; keep it stable or everyone gets a new identity.
-- `SPIKEWALL_DATA`: where `questions/`, `practice.json` and `state/` live (default `data/`).
-- `SPIKEWALL_CLOCK_OFFSET_MS`: shifts the server clock, for testing midnight by hand.
+- `SKEDADDLE_SECRET`: signs player cookies. If unset, one is generated into `data/state/.secret`; keep it stable or everyone gets a new identity.
+- `SKEDADDLE_DATA`: where `questions/`, `practice.json` and `state/` live (default `data/`).
+- `SKEDADDLE_CLOCK_OFFSET_MS`: shifts the server clock, for testing midnight by hand.
 
 Runs are saved in `data/state/runs.json`, which is gitignored.
 
@@ -54,7 +55,7 @@ test/       node:test suites
 
 The server is the only thing that knows the answers. It stamps the time it serves each question, judges each answer against that stamp, and works out the score itself. The client sends what you typed and draws whatever the server says happened. The countdown on screen is only a display.
 
-API (all JSON, identity via the `sw_pid` cookie): `GET /api/session`, `POST /api/run/start`, `POST /api/run/serve`, `POST /api/run/answer {round, text}`, `GET /api/run/state`, `GET /api/leaderboard`, `GET /api/stats`, `GET /api/practice`, `GET /api/health`.
+API (all JSON, identity via the `sk_pid` cookie): `GET /api/session`, `POST /api/run/start`, `POST /api/run/serve`, `POST /api/run/answer {round, text}`, `GET /api/run/state`, `GET /api/leaderboard`, `GET /api/stats`, `GET /api/practice`, `GET /api/health`.
 
 ## How answers are judged
 
@@ -118,6 +119,7 @@ TIMER_EARLY: 15,        // seconds per question before LATE_ROUND_START
 TIMER_LATE: 10,         // seconds per question from LATE_ROUND_START
 LATE_ROUND_START: 11,   // also when the red grade and frantic runner kick in
 NETWORK_GRACE_MS: 300,  // how late an answer may arrive and still count
+GUESS_GAP_MS: 400,      // the fastest anyone may guess again (stops scripts cycling through numbers)
 TIERS: [...]            // which rounds are easy / medium / hard / brutal
 ANSWER_RATE, API_RATE   // rate limits (token buckets: capacity, refills per second)
 ```
@@ -132,18 +134,19 @@ Run through these before a release. DevTools device mode on a phone size is fine
 - [ ] **Tab backgrounding.** Mid-question, switch tabs for longer than the time left, then come back. You should be crushed immediately, not handed a fresh timer.
 - [ ] **Double submit.** Type an answer and hit Enter twice fast, or Enter then Go. Only the first counts.
 - [ ] **Phone keyboard.** On a real phone, tap Start: the keyboard opens straight away, the question and answer box stay visible above it, and it stays open between chambers. Autocorrect doesn't touch what you type.
+- [ ] **Wrong guesses.** Guess wrong: the box shakes, says "Not …", clears and keeps focus, and the clock keeps going. Type the same wrong thing again: "Already tried". Guess right after a miss: that chamber shows 🟨 in the share grid. Let the clock run out after guessing: the results list your guesses.
 - [ ] **Typos.** Answer a long one with two letters swapped. It counts and says "Counted as … (typo forgiven)". A number off by one digit is wrong.
 - [ ] **Refresh mid-question.** Refresh with about 6 seconds left. The same question comes back with about 6 seconds, not 15, and a "the walls kept moving" toast.
 - [ ] **Refresh between chambers.** Refresh during the sprint. You get "Continue: chamber N", and the clock only starts after the countdown.
 - [ ] **Close and reopen after finishing.** The results come back. No new run until tomorrow.
 - [ ] **Device clock change.** Move the phone's clock forward an hour mid-run. Nothing changes, because the game only uses the server's clock.
-- [ ] **First visit at 23:59:55.** Start the server with `SPIKEWALL_CLOCK_OFFSET_MS` set to put it just before midnight, e.g. `SPIKEWALL_CLOCK_OFFSET_MS=$(node -e 'console.log(Date.parse("2026-12-03T23:59:55Z")-Date.now())') npm start`. Start a run. It keeps 3 December's questions after midnight. The results then say "The next maze is open", and the button takes you to 4 December. In summer, use 22:59:55Z, because London is on BST.
+- [ ] **First visit at 23:59:55.** Start the server with `SKEDADDLE_CLOCK_OFFSET_MS` set to put it just before midnight, e.g. `SKEDADDLE_CLOCK_OFFSET_MS=$(node -e 'console.log(Date.parse("2026-12-03T23:59:55Z")-Date.now())') npm start`. Start a run. It keeps 3 December's questions after midnight. The results then say "The next maze is open", and the button takes you to 4 December. In summer, use 22:59:55Z, because London is on BST.
 - [ ] **Offline mid-run.** Turn on airplane mode, answer, turn it back off. You see "Lost the connection", then "Reconnected", and the server's verdict stands.
 - [ ] **Keyboard only.** Tab to Start, press Enter, type answers and press Enter, and Tab through the results. M mutes only when you're not in the answer box. Focus is always visible.
 - [ ] **Screen reader.** Each question is announced and focus lands in the labelled answer box, then "5 seconds" and "3 seconds" warnings, then the result.
 - [ ] **Reduced motion.** Turn on "reduce motion" in the OS. No shake, no camera glide; the walls still close, because they're the timer.
 - [ ] **Sound.** Silent until the first tap, then on. Mute, reload: still muted.
-- [ ] **Share.** Copy the result and paste it somewhere. It reads `SPIKEWALL YYYY-MM-DD`, then `N/20` with 20 squares, then the time line.
+- [ ] **Share.** Copy the result and paste it somewhere. It reads `SKEDADDLE YYYY-MM-DD`, then `N/20` with 20 squares (🟩 first guess, 🟨 after wrong guesses, 🟥 the walls won, ⬛ not reached), then the time line.
 - [ ] **Landscape tablet and desktop.** The layout centres, and the walls still start at the screen edges.
 
 ## Accessibility notes
