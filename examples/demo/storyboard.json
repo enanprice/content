@@ -1,0 +1,12 @@
+{
+  "voiceover": "audio/voiceover.wav",
+  "ambient": "audio/ambient.mp3",
+  "loop": true,
+  "shots": [
+    {"id": "S1", "image": "stills/s1.png", "start": 0,  "end": 3,  "camera": "push_in",   "text": "Desk. Blank page. Nothing."},
+    {"id": "S2", "image": "stills/s2.png", "start": 3,  "end": 8,  "camera": "pan_right", "text": "Ten minutes later..."},
+    {"id": "S3", "image": "stills/s3.png", "start": 8,  "end": 17, "camera": "none",      "text": "Stanford, 2014 - one experiment"},
+    {"id": "S4", "image": "stills/s4.png", "start": 17, "end": 24, "camera": "pull_out"},
+    {"id": "S5", "image": "stills/s5.png", "start": 24, "end": 28, "camera": "none",      "text": "Catch it before it dries."}
+  ]
+}

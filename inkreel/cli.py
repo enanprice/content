@@ -3,15 +3,91 @@
 import argparse
 
 from inkreel import __version__
-from inkreel.tools import MissingFFmpeg, eprint, find_ffmpeg
+from inkreel.storyboard import check_audio, load
+from inkreel.tools import MissingFFmpeg, audio_duration, eprint, find_ffmpeg
 
 
-def cmd_check(args):
-    print(f"(check not built yet) storyboard: {args.storyboard}")
-    return 0
+def _validate(path, ffprobe):
+    """Load the storyboard and also measure its audio. Returns (sb, report, durations)."""
+    sb, report = load(path)
+    durations = {}
+    if sb is None:
+        return sb, report, durations
+    for label, audio in (("voiceover", sb.voiceover), ("ambient", sb.ambient)):
+        if audio is None or not audio.is_file():
+            continue
+        try:
+            durations[audio] = audio_duration(audio, ffprobe)
+        except ValueError as err:
+            report.errors.append(f"{label}: {err}")
+    check_audio(sb, report, durations)
+    return sb, report, durations
 
 
-def cmd_build(args):
+def _fmt_text(shot):
+    if shot.text is None:
+        return "(no text)"
+    shown = " / ".join(shot.lines) if shot.lines else shot.text.replace("\n", " / ")
+    out = f'"{shown}"'
+    if (shot.text_start, shot.text_end) != (shot.start, shot.end):
+        out += f"  [text {shot.text_start:g}-{shot.text_end:g} s]"
+    return out
+
+
+def print_timeline(sb, durations):
+    print(f"\nTimeline: {sb.path}\n")
+    print(f"  {'id':<6}{'time (s)':<14}{'length':<9}{'camera':<11}text")
+    print(f"  {'-' * 6}{'-' * 14}{'-' * 9}{'-' * 11}{'-' * 30}")
+    for s in sb.shots:
+        when = f"{s.start:g}-{s.end:g}"
+        print(f"  {s.id:<6}{when:<14}{s.duration:<9.1f}{s.camera:<11}{_fmt_text(s)}")
+
+    st = sb.settings
+    print(f"\n  Length:    {sb.duration:g} s = {sb.total_frames} frames at 30 fps "
+          f"(target about {st.target_seconds:g} s, warning above {st.max_seconds:g} s)")
+    if sb.voiceover:
+        vo = durations.get(sb.voiceover)
+        length = f"{vo:.1f} s" if vo is not None else "?"
+        print(f"  Voiceover: {sb.voiceover}  ({length}, full level)")
+    if sb.ambient:
+        amb = durations.get(sb.ambient)
+        note = ""
+        if amb is not None:
+            note = ", loops to fill" if amb < sb.duration else ", trimmed to video length"
+        print(f"  Ambient:   {sb.ambient}  ({st.ambient_db:g} dB{note})")
+    else:
+        print("  Ambient:   none")
+    if sb.loop:
+        print(f"  Loop:      on, the last {st.loop_fade:g} s fades into the first frame")
+    else:
+        print("  Loop:      off")
+
+
+def print_report(report):
+    if report.warnings:
+        print(f"\nWarnings ({len(report.warnings)}):")
+        for w in report.warnings:
+            print(f"  ! {w}")
+    if report.errors:
+        print(f"\nErrors ({len(report.errors)}), fix these before building:")
+        for e in report.errors:
+            print(f"  x {e}")
+    print()
+
+
+def cmd_check(args, ffmpeg, ffprobe):
+    sb, report, durations = _validate(args.storyboard, ffprobe)
+    if sb is not None and sb.shots:
+        print_timeline(sb, durations)
+    print_report(report)
+    if report.ok:
+        print("OK: storyboard is valid. Build it with:  inkreel build", args.storyboard)
+        return 0
+    print("Storyboard has errors.")
+    return 1
+
+
+def cmd_build(args, ffmpeg, ffprobe):
     print(f"(build not built yet) storyboard: {args.storyboard}")
     return 0
 
@@ -37,8 +113,8 @@ def make_parser():
 def main(argv=None):
     args = make_parser().parse_args(argv)
     try:
-        find_ffmpeg()
+        ffmpeg, ffprobe = find_ffmpeg()
     except MissingFFmpeg as err:
         eprint(err)
         return 2
-    return args.func(args)
+    return args.func(args, ffmpeg, ffprobe)
