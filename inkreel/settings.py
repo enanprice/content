@@ -16,7 +16,7 @@ WIDTH = 1080
 HEIGHT = 1920
 FPS = 30
 
-CAMERAS = ("push_in", "pull_out", "pan_left", "pan_right", "none")
+CAMERAS = ("push_in", "pull_out", "punch_in", "pan_left", "pan_right", "none")
 
 
 @dataclass
@@ -40,9 +40,17 @@ class Settings:
     zoom: float = 1.12
     pan_zoom: float = 1.15
     pan_max_travel: float = 0.30
+    # punch_in: snaps this close in the first `punch_time` seconds, then drifts.
+    punch: float = 1.10
+    punch_time: float = 0.25
 
     ambient_db: float = -20.0
+    sfx_db: float = -8.0  # sound effects, relative to their files
     loop_fade: float = 0.5  # seconds the last shot takes to fade into frame 1
+
+    # Reading speed `check` assumes for text. If your text is a caption of the
+    # voiceover (people hear it as they read), 5 is reasonable.
+    words_per_second: float = 3.5
 
     target_seconds: float = 28.0
     max_seconds: float = 45.0

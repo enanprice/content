@@ -32,6 +32,19 @@ class Shot:
     text_start: float = None
     text_end: float = None
     lines: list = field(default_factory=list)
+    images: list = field(default_factory=list)  # 2+ images = flipbook
+    fps: float = 8.0                            # flipbook drawings per second
+    flip: str = "loop"                          # "loop" or "once" (then holds the last)
+    sfx: Path = None                            # sound played as the shot starts
+
+    def image_at(self, f):
+        """Which image is on screen at frame f (flipbooks cycle through theirs)."""
+        if len(self.images) < 2:
+            return self.image
+        k = int((f - self.first_frame) * self.fps / FPS)
+        if self.flip == "once":
+            return self.images[min(k, len(self.images) - 1)]
+        return self.images[k % len(self.images)]
 
     @property
     def duration(self):
@@ -89,9 +102,9 @@ def _resolve(base_dir, value):
     return p if p.is_absolute() else base_dir / p
 
 
-def reading_time(text):
-    """Seconds a viewer needs to read `text` comfortably (~3.5 words/sec + half a second)."""
-    return 0.5 + len(text.split()) / 3.5
+def reading_time(text, words_per_second=3.5):
+    """Seconds a viewer needs to read `text` comfortably (plus half a second)."""
+    return 0.5 + len(text.split()) / words_per_second
 
 
 # --------------------------------------------------------------------------
@@ -159,7 +172,8 @@ def _load_shot(i, raw, base_dir, report):
     if not isinstance(sid, str) or not sid.strip():
         report.errors.append(f'{label}: needs an "id" (text, like "S1")')
 
-    known = {"id", "image", "start", "end", "camera", "text", "text_start", "text_end"}
+    known = {"id", "image", "start", "end", "camera", "text", "text_start", "text_end",
+             "fps", "flip", "sfx"}
     for key in raw:
         if key not in known:
             report.errors.append(f'{label}: unknown field "{key}" (typo?)')
@@ -189,11 +203,16 @@ def _load_shot(i, raw, base_dir, report):
         )
 
     image = raw.get("image")
-    if not isinstance(image, str) or not image:
-        report.errors.append(f'{label}: needs an "image" path')
-        image_path = None
+    images = []
+    if isinstance(image, str) and image:
+        images = [_resolve(base_dir, image)]
+    elif isinstance(image, list) and image and all(isinstance(x, str) and x for x in image):
+        images = [_resolve(base_dir, x) for x in image]
     else:
-        image_path = _resolve(base_dir, image)
+        report.errors.append(
+            f'{label}: "image" must be a path, or a list of paths for a flipbook'
+        )
+    image_path = images[0] if images else None
 
     text = raw.get("text")
     if text is not None and not isinstance(text, str):
@@ -202,7 +221,27 @@ def _load_shot(i, raw, base_dir, report):
     if text is not None and not text.strip():
         text = None
 
-    shot = Shot(label, image_path, start, end, camera, text)
+    shot = Shot(label, image_path, start, end, camera, text, images=images)
+    if "fps" in raw:
+        if not _is_number(raw["fps"]) or not 1 <= raw["fps"] <= FPS:
+            report.errors.append(f'{label}: "fps" must be a number from 1 to {FPS}')
+        else:
+            shot.fps = float(raw["fps"])
+    if "flip" in raw:
+        if raw["flip"] not in ("loop", "once"):
+            report.errors.append(f'{label}: "flip" must be "loop" or "once"')
+        else:
+            shot.flip = raw["flip"]
+    if ("fps" in raw or "flip" in raw) and len(images) < 2:
+        report.warnings.append(f'{label}: "fps"/"flip" only matter for a list of images')
+    if "sfx" in raw:
+        sfx = raw["sfx"]
+        if not isinstance(sfx, str) or not sfx:
+            report.errors.append(f'{label}: "sfx" must be a sound file path')
+        else:
+            shot.sfx = _resolve(base_dir, sfx)
+            if not shot.sfx.is_file():
+                report.errors.append(f"{label}: sfx not found: {shot.sfx}")
     for key in ("text_start", "text_end"):
         if key in raw:
             if text is None:
@@ -217,22 +256,33 @@ def _load_shot(i, raw, base_dir, report):
     return shot
 
 
-def _check_image(shot, settings, report):
-    if shot.image is None:
-        return
-    if not shot.image.is_file():
-        report.errors.append(f"{shot.id}: image not found: {shot.image}")
-        return
+def _image_size(path, shot, report):
+    if not path.is_file():
+        report.errors.append(f"{shot.id}: image not found: {path}")
+        return None
     try:
-        with Image.open(shot.image) as im:
+        with Image.open(path) as im:
             im.verify()
-        with Image.open(shot.image) as im:
-            w, h = im.size
+        with Image.open(path) as im:
+            return im.size
     except (UnidentifiedImageError, OSError) as err:
-        report.errors.append(f"{shot.id}: can't read image {shot.image} ({err})")
+        report.errors.append(f"{shot.id}: can't read image {path} ({err})")
+        return None
+
+
+def _check_image(shot, settings, report):
+    sizes = {_image_size(p, shot, report) for p in dict.fromkeys(shot.images)}
+    sizes.discard(None)
+    if not sizes:
         return
+    if len(sizes) > 1:
+        report.warnings.append(
+            f"{shot.id}: flipbook images are different sizes; the picture will jump"
+        )
+    w, h = min(sizes)
     # How much the picture gets enlarged at the tightest point of its move.
     zoom = {"push_in": settings.zoom, "pull_out": settings.zoom,
+            "punch_in": settings.punch + 0.03,
             "pan_left": settings.pan_zoom, "pan_right": settings.pan_zoom}.get(shot.camera, 1.0)
     enlarge = max(WIDTH / w, HEIGHT / h) * zoom
     if enlarge > 1.25:
@@ -271,10 +321,11 @@ def _check_text(shot, settings, report):
         )
     elif te <= ts:
         report.errors.append(f"{shot.id}: text_end must be after text_start")
-    elif te - ts < reading_time(shot.text):
+    elif te - ts < reading_time(shot.text, settings.words_per_second):
+        need = reading_time(shot.text, settings.words_per_second)
         report.warnings.append(
             f"{shot.id}: text is on screen {te - ts:.1f} s but needs about "
-            f"{reading_time(shot.text):.1f} s to read. Shorten it or give it more time."
+            f"{need:.1f} s to read. Shorten it or give it more time."
         )
 
 

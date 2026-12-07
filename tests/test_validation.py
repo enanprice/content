@@ -171,3 +171,36 @@ def test_voiceover_longer_than_video_warns(project):
     report = Report()
     check_audio(sb, report, {sb.voiceover: 31.0})
     assert has(report.warnings, "cut off")
+
+
+# ---- flipbooks and sound effects ----
+
+
+def test_flipbook_list_of_images(project):
+    sb, report = load(project(shots(_0={"image": ["stills/s1.png", "stills/s2.png"],
+                                         "fps": 10, "flip": "once"})))
+    assert report.errors == []
+    s1 = sb.shots[0]
+    assert len(s1.images) == 2 and s1.fps == 10 and s1.flip == "once"
+
+
+def test_flipbook_missing_frame(project):
+    _, report = load(project(shots(_0={"image": ["stills/s1.png", "stills/nope.png"]})))
+    assert has(report.errors, "S1", "nope.png")
+
+
+def test_flipbook_bad_options(project):
+    _, report = load(project(shots(_0={"image": ["stills/s1.png", "stills/s2.png"],
+                                        "fps": 0, "flip": "bounce"})))
+    assert has(report.errors, "S1", "fps")
+    assert has(report.errors, "S1", "flip")
+
+
+def test_missing_sfx(project):
+    _, report = load(project(shots(_1={"sfx": "audio/whoosh.wav"})))
+    assert has(report.errors, "S2", "sfx not found")
+
+
+def test_punch_in_is_a_camera(project):
+    _, report = load(project(shots(_0={"camera": "punch_in"})))
+    assert report.errors == []

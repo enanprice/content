@@ -49,7 +49,7 @@ class Still:
         # Shrink big images once, with a high-quality filter, to about the
         # detail the tightest zoom needs. Per-frame resampling is then always
         # a small change in size, which keeps edges clean.
-        max_zoom = max(settings.zoom, settings.pan_zoom)
+        max_zoom = max(settings.zoom, settings.pan_zoom, settings.punch + 0.03)
         pre = min(1.0, self.cover * max_zoom)
         if pre < 1.0:
             im = im.resize((max(1, round(w * pre)), max(1, round(h * pre))), Image.LANCZOS)
@@ -67,10 +67,26 @@ class Still:
         return self.image.transform((WIDTH, HEIGHT), Image.AFFINE, data, Image.BICUBIC)
 
 
-def view_at(camera, p, still, settings):
-    """Camera window at progress p (0 = first frame of the shot, 1 = last)."""
+def ease_out(p):
+    p = min(1.0, max(0.0, p))
+    return 1 - (1 - p) ** 3
+
+
+def view_at(camera, p, still, settings, duration=1.0):
+    """Camera window at progress p (0 = first frame of the shot, 1 = last).
+
+    duration (seconds) only matters for punch_in, whose snap has a fixed length.
+    """
     e = ease_in_out(p)
     cx, cy = still.cover_w / 2, still.cover_h / 2
+    if camera == "punch_in":
+        # Snap in fast (ease-out), then keep creeping closer so it never freezes.
+        t = p * duration
+        snap = min(settings.punch_time, duration / 2)
+        if t < snap:
+            return View(1 + (settings.punch - 1) * ease_out(t / snap), cx, cy)
+        rest = (t - snap) / max(1e-9, duration - snap)
+        return View(settings.punch + 0.03 * rest, cx, cy)
     if camera == "push_in":
         return View(1 + (settings.zoom - 1) * e, cx, cy)
     if camera == "pull_out":

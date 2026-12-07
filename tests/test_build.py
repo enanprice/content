@@ -99,3 +99,15 @@ def test_voiceover_stays_at_full_level(tiny, tmp_path):
     source_db = 20 * math.log10(0.5 / math.sqrt(2))
     measured = rms_db(tmp_path / "out" / "video.mp4", 0.2, 1.5)
     assert abs(measured - source_db) < 0.5  # ambient adds well under 0.1 dB
+
+
+def test_sound_effect_plays_when_its_shot_starts(tiny, tmp_path):
+    write_wav(tmp_path / "audio" / "pop.wav", 0.4, amplitude=0.8, freq=900)
+    text = tiny.read_text().replace('"camera": "pan_left"',
+                                    '"camera": "pan_left", "sfx": "audio/pop.wav"')
+    tiny.write_text(text)
+    assert main(["build", str(tiny)]) == 0
+    out = tmp_path / "out" / "video.mp4"
+    before = rms_db(out, 0.55, 0.95)  # only the quiet ambient
+    during = rms_db(out, 1.05, 1.35)  # shot B started at 1.0 s with the pop
+    assert during > before + 10

@@ -108,22 +108,26 @@ def _compose(frame, card, state):
 
 def _shot_frames(sb):
     """Yield (picture without text, text card or None, text state or None) per frame."""
-    stills = {}
     for shot in sb.shots:
-        if shot.image not in stills:
-            stills[shot.image] = Still(shot.image, sb.settings, sb.settings.paper)
-        still = stills[shot.image]
+        stills = {}  # only this shot's images stay in memory
         card = render_card(shot.text, sb.settings) if shot.text else None
         n = shot.end_frame - shot.first_frame
-        static = None
+        static = {}  # camera "none": one rendered picture per image
         for i in range(n):
+            f = shot.first_frame + i
+            path = shot.image_at(f)
+            if path not in stills:
+                stills[path] = Still(path, sb.settings, sb.settings.paper)
+            still = stills[path]
             if shot.camera == "none":
-                static = static or still.render(view_at("none", 0, still, sb.settings))
-                bare = static
+                if path not in static:
+                    static[path] = still.render(view_at("none", 0, still, sb.settings))
+                bare = static[path]
             else:
                 p = i / (n - 1) if n > 1 else 0.0  # first frame = start pose, last = end pose
-                bare = still.render(view_at(shot.camera, p, still, sb.settings))
-            yield bare, card, text_state(shot, shot.first_frame + i)
+                view = view_at(shot.camera, p, still, sb.settings, shot.duration)
+                bare = still.render(view)
+            yield bare, card, text_state(shot, f)
 
 
 def _to_stereo(path):
@@ -149,12 +153,27 @@ def audio_filter(sb):
     d = f"{sb.total_frames / FPS:.6f}"
     vo = _to_stereo(sb.voiceover)
     parts = [f"[1:a]{vo},apad,atrim=end={d},asetpts=N/SR/TB[vo]"]
+    layers = ["[vo]"]
+    index = 2
     if sb.ambient:
         amb = _to_stereo(sb.ambient)
         parts.append(
             f"[2:a]{amb},volume={sb.settings.ambient_db}dB,atrim=end={d},asetpts=N/SR/TB[amb]"
         )
-        parts.append("[vo][amb]amix=inputs=2:duration=first:normalize=0[mix]")
+        layers.append("[amb]")
+        index = 3
+    for n, shot in enumerate(s for s in sb.shots if s.sfx):
+        ms = round(shot.first_frame / FPS * 1000)
+        parts.append(
+            f"[{index + n}:a]{_to_stereo(shot.sfx)},volume={sb.settings.sfx_db}dB,"
+            f"adelay={ms}:all=1[fx{n}]"
+        )
+        layers.append(f"[fx{n}]")
+    if len(layers) > 1:
+        # duration=first: the voiceover (already padded/cut to the video) sets the length
+        parts.append(
+            f"{''.join(layers)}amix=inputs={len(layers)}:duration=first:normalize=0[mix]"
+        )
     else:
         parts.append("[vo]anull[mix]")
     fade_at = max(0.0, sb.total_frames / FPS - 0.3)
@@ -172,6 +191,9 @@ def encode_command(ffmpeg, sb, partial):
     audio_in = ["-i", str(sb.voiceover)]
     if sb.ambient:
         audio_in += ["-stream_loop", "-1", "-i", str(sb.ambient)]
+    for shot in sb.shots:
+        if shot.sfx:
+            audio_in += ["-i", str(shot.sfx)]
     audio_out = ["-filter_complex", audio_filter(sb), "-map", "[a]",
                  "-c:a", "aac", "-b:a", "192k", "-ar", "48000"]
     video_out = [
@@ -194,7 +216,8 @@ def _safe_output(sb):
     OUT_DIR.mkdir(exist_ok=True)
     out = OUT_FILE.resolve()
     inputs = {p.resolve() for p in [sb.path, sb.voiceover, sb.ambient,
-                                    *(s.image for s in sb.shots)] if p}
+                                    *(i for s in sb.shots for i in s.images),
+                                    *(s.sfx for s in sb.shots)] if p}
     if out in inputs or OUT_FILE.with_suffix(".partial.mp4").resolve() in inputs:
         raise BuildError(f"refusing to build: {OUT_FILE} is one of your input files")
     return OUT_FILE.with_suffix(".partial.mp4")

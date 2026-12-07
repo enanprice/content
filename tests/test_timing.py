@@ -118,3 +118,24 @@ def test_no_loop_ends_on_last_shot(project):
     from inkreel.render import frames
     all_frames = list(frames(_tiny(project, loop=False)))
     assert all_frames[-1].tobytes() != all_frames[0].tobytes()
+
+
+# ---- flipbooks ----
+
+
+def test_flipbook_loops_at_its_own_speed(project):
+    imgs = ["stills/s1.png", "stills/s2.png", "stills/s3.png"]
+    shots = [{"id": "A", "image": imgs, "start": 0, "end": 2, "fps": 6}]
+    sb, report = load(project(shots))
+    assert report.errors == []
+    a = sb.shots[0]
+    names = [a.image_at(f).name for f in range(0, 60, 5)]  # every 5 frames = 1/6 s
+    assert names == ["s1.png", "s2.png", "s3.png"] * 4
+
+
+def test_flipbook_once_holds_last_drawing(project):
+    imgs = ["stills/s1.png", "stills/s2.png"]
+    shots = [{"id": "A", "image": imgs, "start": 0, "end": 2, "fps": 10, "flip": "once"}]
+    sb, _ = load(project(shots))
+    assert sb.shots[0].image_at(0).name == "s1.png"
+    assert sb.shots[0].image_at(59).name == "s2.png"

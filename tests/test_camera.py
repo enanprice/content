@@ -61,3 +61,12 @@ def test_render_is_full_frame(tmp_path):
     s = still(tmp_path, (1242, 2208))
     frame = s.render(view_at("push_in", 0.5, s, Settings()))
     assert frame.size == (1080, 1920)
+
+
+def test_punch_in_snaps_fast_then_creeps(tmp_path):
+    s, st = still(tmp_path, (1242, 2208)), Settings()
+    dur = 2.0
+    at = lambda t: view_at("punch_in", t / dur, s, st, dur).zoom  # noqa: E731
+    assert at(0) == 1.0
+    assert at(st.punch_time) >= st.punch - 1e-9   # fully punched in after the snap
+    assert at(dur) > at(1.0) > at(st.punch_time)  # keeps creeping, never freezes
