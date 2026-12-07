@@ -89,3 +89,32 @@ def test_text_ending_early_fades_out_and_is_gone(project):
     assert text_state(s3, 8 * 30) is None          # before text_start
     assert text_state(s3, 15 * 30 - 1)[0] < 1      # fading
     assert text_state(s3, 15 * 30) is None         # gone at text_end
+
+
+# ---- loop ----
+
+
+def _tiny(project, loop):
+    shots = [
+        {"id": "A", "image": "stills/s1.png", "start": 0, "end": 1, "camera": "push_in",
+         "text": "Start"},
+        {"id": "B", "image": "stills/s2.png", "start": 1, "end": 2, "camera": "pan_right",
+         "text": "End"},
+    ]
+    sb, report = load(project(shots, loop=loop))
+    assert report.errors == []
+    return sb
+
+
+def test_loop_last_frame_is_first_frame(project):
+    from inkreel.render import frames
+    all_frames = list(frames(_tiny(project, loop=True)))
+    assert len(all_frames) == 60
+    assert all_frames[-1].tobytes() == all_frames[0].tobytes()
+    assert all_frames[-16].tobytes() != all_frames[0].tobytes()  # before the fade: different
+
+
+def test_no_loop_ends_on_last_shot(project):
+    from inkreel.render import frames
+    all_frames = list(frames(_tiny(project, loop=False)))
+    assert all_frames[-1].tobytes() != all_frames[0].tobytes()

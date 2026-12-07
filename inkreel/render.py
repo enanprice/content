@@ -12,7 +12,9 @@ import sys
 import time
 from pathlib import Path
 
-from inkreel.camera import Still, view_at
+from PIL import Image
+
+from inkreel.camera import Still, ease_in_out, view_at
 from inkreel.settings import FPS, HEIGHT, WIDTH
 from inkreel.storyboard import frame_at
 from inkreel.text import render_card
@@ -68,7 +70,44 @@ def _with_text(frame, card, state):
 
 
 def frames(sb):
-    """Yield every frame of the video, in order, as an RGB Pillow image."""
+    """Yield every frame of the video, in order, as an RGB Pillow image.
+
+    With loop on, the last `loop_fade` seconds blend into the very first
+    frame, so the final frame IS the first frame and the replay is seamless.
+    The pictures cross-fade; the texts take turns (old fades out over the
+    first half, new fades in over the second) so they never overlap as mush.
+    """
+    total = sb.total_frames
+    fade_n = min(round(sb.settings.loop_fade * FPS), total - 1) if sb.loop else 0
+    fade_from = total - fade_n
+    first = first_bare = first_card = None
+    for f, (bare, card, state) in enumerate(_shot_frames(sb)):
+        if f == 0:
+            first_bare, first_card = bare, card
+            first = _compose(bare, card, state)
+        if f < fade_from or fade_n <= 0:
+            yield first if f == 0 else _compose(bare, card, state)
+            continue
+        k = (f - fade_from + 1) / fade_n  # reaches exactly 1 on the last frame
+        if k >= 1:
+            yield first
+            continue
+        frame = Image.blend(bare, first_bare, ease_in_out(k))
+        if state is not None:
+            frame = _compose(frame, card, (state[0] * max(0.0, 1 - 2 * k), state[1]))
+        if first_card is not None:
+            frame = _compose(frame, first_card, (max(0.0, 2 * k - 1), 0))
+        yield frame
+
+
+def _compose(frame, card, state):
+    if card is None or state is None or state[0] <= 0:
+        return frame
+    return _with_text(frame, card, state)
+
+
+def _shot_frames(sb):
+    """Yield (picture without text, text card or None, text state or None) per frame."""
     stills = {}
     for shot in sb.shots:
         if shot.image not in stills:
@@ -76,23 +115,15 @@ def frames(sb):
         still = stills[shot.image]
         card = render_card(shot.text, sb.settings) if shot.text else None
         n = shot.end_frame - shot.first_frame
-        static = cached = None
+        static = None
         for i in range(n):
-            f = shot.first_frame + i
             if shot.camera == "none":
                 static = static or still.render(view_at("none", 0, still, sb.settings))
-                frame = static
+                bare = static
             else:
                 p = i / (n - 1) if n > 1 else 0.0  # first frame = start pose, last = end pose
-                frame = still.render(view_at(shot.camera, p, still, sb.settings))
-            state = text_state(shot, f)
-            if state is None:
-                yield frame
-            elif shot.camera == "none" and state == (1.0, 0):
-                cached = cached or _with_text(frame, card, state)  # same picture every frame
-                yield cached
-            else:
-                yield _with_text(frame, card, state)
+                bare = still.render(view_at(shot.camera, p, still, sb.settings))
+            yield bare, card, text_state(shot, shot.first_frame + i)
 
 
 def _to_stereo(path):
