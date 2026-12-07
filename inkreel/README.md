@@ -31,7 +31,42 @@ pip install -e .         # run from the repo root; gives you the `inkreel` comma
 If you'd rather not install anything, `pip install Pillow` and use
 `python -m inkreel` everywhere this README says `inkreel`.
 
-## 2. Try the demo
+## 2. Try it
+
+### The real example: "take a walk" (32 s, 22 cuts, voiceover)
+
+`examples/walk/` is a complete short. It opens "Why can't you think at your
+desk?", shows the Stanford 2014 walking study happening, uses Steve Jobs,
+Darwin and Beethoven as examples, and ends "...take a walk." Four steps:
+
+```bash
+pip install edge-tts                          # only for the voiceover step
+python examples/walk/make_art.py              # draws ~140 frames + sound effects (offline, ~1 min)
+python examples/walk/make_voiceover.py        # speaks the script, records word timings (online)
+python examples/walk/make_storyboard.py       # script + timings -> storyboard.json (offline)
+inkreel build examples/walk/storyboard.json   # about 2.5 minutes
+```
+
+To change the video, edit **`examples/walk/script.json`** and re-run the last
+three steps. Each line has:
+
+- `say`: the words
+- `tone`: the delivery. Options: `hook`, `flat`, `deadpan`, `excited`,
+  `punchy`, `brisk`, `amazed`, `emphatic`, `story`, `warm`, `closer`. They're
+  defined at the top of `make_voiceover.py`.
+- `shots`: what's on screen while it's said. A shot's `"at": "some words"`
+  cuts to it on those words. Its caption is whatever's spoken during it,
+  unless you give `"text"`.
+
+Lines are spoken one at a time so each gets its own delivery, and cuts land on
+the audible word. The voice is loudness-normalised to about -14 LUFS, the
+level short-video apps play at.
+
+Honest caveat: it's a good synthetic voice, not a person. Your own voice,
+recorded on a phone in a quiet room, will beat it. Music isn't included
+either: add a trending sound inside TikTok/Reels/Shorts at low volume.
+
+### The minimal demo
 
 ```bash
 python examples/demo/make_assets.py           # placeholder stills + audio
@@ -69,14 +104,18 @@ File paths are relative to the storyboard file, not to where you run the command
 | `ambient` | no | background sound. Plays 20 dB under the voice, repeats if short, cut to the video length |
 | `loop` | no (`false`) | `true` fades the last 0.5 s into the first frame |
 | `shots[].id` | yes | a name for error messages, like `"S1"` |
-| `shots[].image` | yes | png/jpg. Best at **1242x2208 or larger** (9:16) |
+| `shots[].image` | yes | png/jpg. Best at **1242x2208 or larger** (9:16). A **list** of images makes a flipbook (hand-drawn animation) |
+| `shots[].fps` | no (8) | flipbook drawings per second |
+| `shots[].flip` | no (`loop`) | `loop` cycles the drawings; `once` plays them once and holds the last (counters, things being drawn) |
+| `shots[].sfx` | no | a sound file that plays as the shot starts (whoosh, pop...) |
 | `shots[].start`, `end` | yes | seconds. Shots must run back to back from 0, with no gaps and no overlaps |
-| `shots[].camera` | no (`none`) | `push_in`, `pull_out`, `pan_left`, `pan_right`, `none` |
+| `shots[].camera` | no (`none`) | `push_in`, `pull_out`, `punch_in`, `pan_left`, `pan_right`, `none` |
 | `shots[].text` | no | at most 2 lines on screen. Wrapped for you; `\n` forces a break |
 | `shots[].text_start`, `text_end` | no | seconds (same clock as `start`/`end`). Show the text for only part of the shot. Must sit inside the shot |
 | `settings` | no | override any setting below |
 
-**Camera moves.** `push_in` moves 12% closer. `pull_out` is the reverse.
+**Camera moves.** `punch_in` snaps 10% closer in a quarter second, then keeps
+creeping in; use it for emphasis. `push_in` moves 12% closer. `pull_out` is the reverse.
 `pan_right` slides the view to the right, revealing what's on the right of the
 picture; `pan_left` the opposite. Every move starts and stops gently (eased),
 so cuts land on a still moment. Images that aren't 9:16 are cropped to fill the
@@ -97,6 +136,10 @@ Put any of these in a `"settings"` block in your storyboard. For example,
 | `zoom` | 1.12 | how far push_in/pull_out travel |
 | `pan_zoom`, `pan_max_travel` | 1.15, 0.30 | zoom used while panning, and the longest pan (fraction of width) |
 | `ambient_db` | -20 | ambient level relative to its file |
+| `sfx_db` | -12 | sound-effect level relative to their files (keep them under the voice) |
+| `punch`, `punch_time` | 1.10, 0.25 | how far and how fast `punch_in` snaps |
+| `words_per_second` | 3.5 | reading speed `check` assumes for text |
+| `captions` | false | `true` if your text is the voiceover's words (people hear it as they read): skips the reading-speed warning |
 | `loop_fade` | 0.5 | seconds of the loop cross-fade |
 | `target_seconds`, `max_seconds` | 28, 45 | `check` warns above `max_seconds` |
 
@@ -135,9 +178,11 @@ Exit code: 0 = OK, 1 = errors, 2 = ffmpeg missing.
 - **Frame 1 is your thumbnail and your hook.** inkreel shows the first text
   fully on frame 1, with no fade-in. Make that image and line the strongest
   you have.
-- **Don't hold a frozen frame.** The starter's S3 is 9 s with `camera: none`,
-  the longest and most static shot in the video. That's where people scroll
-  away. Give it a `push_in`, or split it into two shots.
+- **Cut often, and keep something moving.** The walk example averages 1.5 s
+  a shot, and every shot has either a camera move or a flipbook. A still
+  held for 9 s is where people scroll away.
+- **One point per video.** Open on the question, close on the instruction,
+  and make everything in between evidence for it.
 - **Match the voiceover to the timeline.** Record first, then set shot times
   to where the words actually land. `check` prints the voiceover length next
   to the video length.
@@ -150,6 +195,7 @@ Exit code: 0 = OK, 1 = errors, 2 = ffmpeg missing.
 ## 7. How it works (short version)
 
 1. `storyboard.py` reads the JSON and collects every error and warning.
+   Flipbooks are just lists of images, picked by time.
 2. `camera.py` treats each still as a picture under a moving window (zoom and
    centre). Pillow draws each frame with sub-pixel accuracy, so slow moves
    glide. ffmpeg's own `zoompan` filter moves in whole pixels and visibly

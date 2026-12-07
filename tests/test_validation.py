@@ -204,3 +204,11 @@ def test_missing_sfx(project):
 def test_punch_in_is_a_camera(project):
     _, report = load(project(shots(_0={"camera": "punch_in"})))
     assert report.errors == []
+
+
+def test_captions_setting_skips_reading_speed_warning(project):
+    fast = shots(_2={"text_start": 8, "text_end": 8.8})
+    _, report = load(project(fast, settings={"captions": True}))
+    assert not has(report.warnings, "to read")
+    _, report = load(project(fast, settings={"captions": "yes"}))
+    assert has(report.errors, "captions", "true or false")

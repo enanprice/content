@@ -50,7 +50,7 @@ def print_timeline(sb, durations):
     print(f"  {'id':<6}{'time (s)':<14}{'length':<9}{'camera':<11}text")
     print(f"  {'-' * 6}{'-' * 14}{'-' * 9}{'-' * 11}{'-' * 30}")
     for s in sb.shots:
-        when = f"{s.start:g}-{s.end:g}"
+        when = f"{s.start:.2f}-{s.end:.2f}"
         print(f"  {s.id:<6}{when:<14}{s.duration:<9.1f}{s.camera:<11}{_fmt_text(s)}"
               f"{_fmt_extras(s)}")
 

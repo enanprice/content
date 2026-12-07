@@ -1,0 +1,386 @@
+{
+ "voiceover": "audio/voiceover.wav",
+ "loop": true,
+ "settings": {
+  "captions": true,
+  "loop_fade": 0.4,
+  "target_seconds": 35,
+  "sfx_db": -14
+ },
+ "shots": [
+  {
+   "id": "S01",
+   "image": [
+    "stills/desk_stuck/00.png",
+    "stills/desk_stuck/01.png"
+   ],
+   "start": 0.0,
+   "end": 1.333,
+   "camera": "push_in",
+   "text": "Why can't you think at your desk?",
+   "fps": 3
+  },
+  {
+   "id": "S02",
+   "image": [
+    "stills/stare/00.png",
+    "stills/stare/01.png",
+    "stills/stare/02.png",
+    "stills/stare/03.png",
+    "stills/stare/04.png",
+    "stills/stare/05.png",
+    "stills/stare/06.png"
+   ],
+   "start": 1.333,
+   "end": 2.067,
+   "camera": "push_in",
+   "text": "You stare.",
+   "fps": 10
+  },
+  {
+   "id": "S03",
+   "image": [
+    "stills/scroll/00.png",
+    "stills/scroll/01.png",
+    "stills/scroll/02.png",
+    "stills/scroll/03.png"
+   ],
+   "start": 2.067,
+   "end": 2.8,
+   "camera": "none",
+   "text": "You scroll.",
+   "fps": 10
+  },
+  {
+   "id": "S04",
+   "image": [
+    "stills/nothing/00.png",
+    "stills/nothing/01.png",
+    "stills/nothing/02.png",
+    "stills/nothing/03.png"
+   ],
+   "start": 2.8,
+   "end": 3.567,
+   "camera": "pull_out",
+   "text": "Nothing.",
+   "fps": 3,
+   "sfx": "sfx/tick.wav"
+  },
+  {
+   "id": "S05",
+   "image": [
+    "stills/stand_up/00.png",
+    "stills/stand_up/01.png",
+    "stills/stand_up/02.png",
+    "stills/stand_up/03.png"
+   ],
+   "start": 3.567,
+   "end": 4.133,
+   "camera": "none",
+   "text": "Now stand up",
+   "fps": 8,
+   "flip": "once",
+   "sfx": "sfx/whoosh.wav"
+  },
+  {
+   "id": "S06",
+   "image": [
+    "stills/walk_out/00.png",
+    "stills/walk_out/01.png",
+    "stills/walk_out/02.png",
+    "stills/walk_out/03.png",
+    "stills/walk_out/04.png",
+    "stills/walk_out/05.png",
+    "stills/walk_out/06.png",
+    "stills/walk_out/07.png"
+   ],
+   "start": 4.133,
+   "end": 4.8,
+   "camera": "pan_right",
+   "text": "and walk,",
+   "fps": 12
+  },
+  {
+   "id": "S07",
+   "image": [
+    "stills/ideas/00.png",
+    "stills/ideas/01.png",
+    "stills/ideas/02.png",
+    "stills/ideas/03.png",
+    "stills/ideas/04.png",
+    "stills/ideas/05.png",
+    "stills/ideas/06.png",
+    "stills/ideas/07.png",
+    "stills/ideas/08.png",
+    "stills/ideas/09.png",
+    "stills/ideas/10.png",
+    "stills/ideas/11.png",
+    "stills/ideas/12.png",
+    "stills/ideas/13.png"
+   ],
+   "start": 4.8,
+   "end": 6.333,
+   "camera": "none",
+   "text": "and the ideas start pouring in.",
+   "fps": 10,
+   "flip": "once",
+   "sfx": "sfx/pop.wav"
+  },
+  {
+   "id": "S08",
+   "image": "stills/stanford.png",
+   "start": 6.333,
+   "end": 8.3,
+   "camera": "punch_in",
+   "text": "Stanford tested this in 2014.",
+   "sfx": "sfx/whoosh.wav"
+  },
+  {
+   "id": "S09",
+   "image": [
+    "stills/task/00.png",
+    "stills/task/01.png",
+    "stills/task/02.png",
+    "stills/task/03.png"
+   ],
+   "start": 8.3,
+   "end": 10.9,
+   "camera": "push_in",
+   "text": "People had to invent new uses for everyday objects.",
+   "fps": 4
+  },
+  {
+   "id": "S10",
+   "image": [
+    "stills/sit_count/00.png",
+    "stills/sit_count/01.png",
+    "stills/sit_count/02.png",
+    "stills/sit_count/03.png",
+    "stills/sit_count/04.png"
+   ],
+   "start": 10.9,
+   "end": 12.867,
+   "camera": "none",
+   "fps": 3,
+   "flip": "once"
+  },
+  {
+   "id": "S11",
+   "image": [
+    "stills/walk_count/00.png",
+    "stills/walk_count/01.png",
+    "stills/walk_count/02.png",
+    "stills/walk_count/03.png",
+    "stills/walk_count/04.png",
+    "stills/walk_count/05.png",
+    "stills/walk_count/06.png",
+    "stills/walk_count/07.png",
+    "stills/walk_count/08.png",
+    "stills/walk_count/09.png",
+    "stills/walk_count/10.png",
+    "stills/walk_count/11.png",
+    "stills/walk_count/12.png",
+    "stills/walk_count/13.png",
+    "stills/walk_count/14.png",
+    "stills/walk_count/15.png",
+    "stills/walk_count/16.png",
+    "stills/walk_count/17.png",
+    "stills/walk_count/18.png",
+    "stills/walk_count/19.png",
+    "stills/walk_count/20.png",
+    "stills/walk_count/21.png",
+    "stills/walk_count/22.png",
+    "stills/walk_count/23.png"
+   ],
+   "start": 12.867,
+   "end": 14.567,
+   "camera": "none",
+   "fps": 12,
+   "flip": "once",
+   "sfx": "sfx/pop.wav"
+  },
+  {
+   "id": "S12",
+   "image": [
+    "stills/chart/00.png",
+    "stills/chart/01.png",
+    "stills/chart/02.png",
+    "stills/chart/03.png",
+    "stills/chart/04.png",
+    "stills/chart/05.png",
+    "stills/chart/06.png",
+    "stills/chart/07.png"
+   ],
+   "start": 14.567,
+   "end": 15.633,
+   "camera": "none",
+   "text": "Creative output jumped by",
+   "fps": 14,
+   "flip": "once"
+  },
+  {
+   "id": "S13",
+   "image": "stills/plus60.png",
+   "start": 15.633,
+   "end": 16.867,
+   "camera": "punch_in",
+   "text": "about 60%",
+   "sfx": "sfx/ding.wav"
+  },
+  {
+   "id": "S14",
+   "image": [
+    "stills/treadmill/00.png",
+    "stills/treadmill/01.png",
+    "stills/treadmill/02.png",
+    "stills/treadmill/03.png",
+    "stills/treadmill/04.png",
+    "stills/treadmill/05.png",
+    "stills/treadmill/06.png",
+    "stills/treadmill/07.png"
+   ],
+   "start": 16.867,
+   "end": 17.9,
+   "camera": "none",
+   "text": "Even on a treadmill,",
+   "fps": 12
+  },
+  {
+   "id": "S15",
+   "image": [
+    "stills/blank_wall/00.png",
+    "stills/blank_wall/01.png",
+    "stills/blank_wall/02.png",
+    "stills/blank_wall/03.png",
+    "stills/blank_wall/04.png",
+    "stills/blank_wall/05.png",
+    "stills/blank_wall/06.png",
+    "stills/blank_wall/07.png"
+   ],
+   "start": 17.9,
+   "end": 19.033,
+   "camera": "pull_out",
+   "text": "facing a blank wall.",
+   "fps": 12
+  },
+  {
+   "id": "S16",
+   "image": [
+    "stills/view_crossed/00.png",
+    "stills/view_crossed/01.png",
+    "stills/view_crossed/02.png"
+   ],
+   "start": 19.033,
+   "end": 19.9,
+   "camera": "none",
+   "text": "It's not the view.",
+   "fps": 6,
+   "flip": "once",
+   "sfx": "sfx/scribble.wav"
+  },
+  {
+   "id": "S17",
+   "image": [
+    "stills/feet/00.png",
+    "stills/feet/01.png",
+    "stills/feet/02.png",
+    "stills/feet/03.png",
+    "stills/feet/04.png",
+    "stills/feet/05.png",
+    "stills/feet/06.png",
+    "stills/feet/07.png"
+   ],
+   "start": 19.9,
+   "end": 20.733,
+   "camera": "punch_in",
+   "text": "It's the walking.",
+   "fps": 12
+  },
+  {
+   "id": "S18",
+   "image": [
+    "stills/jobs/00.png",
+    "stills/jobs/01.png",
+    "stills/jobs/02.png",
+    "stills/jobs/03.png",
+    "stills/jobs/04.png",
+    "stills/jobs/05.png",
+    "stills/jobs/06.png",
+    "stills/jobs/07.png"
+   ],
+   "start": 20.733,
+   "end": 23.733,
+   "camera": "pan_right",
+   "text": "Serious talks? Long walks.",
+   "fps": 12,
+   "sfx": "sfx/whoosh.wav"
+  },
+  {
+   "id": "S19",
+   "image": [
+    "stills/darwin/00.png",
+    "stills/darwin/01.png",
+    "stills/darwin/02.png",
+    "stills/darwin/03.png",
+    "stills/darwin/04.png",
+    "stills/darwin/05.png",
+    "stills/darwin/06.png",
+    "stills/darwin/07.png"
+   ],
+   "start": 23.733,
+   "end": 26.0,
+   "camera": "pan_left",
+   "text": "Every single day.",
+   "fps": 10
+  },
+  {
+   "id": "S20",
+   "image": [
+    "stills/beethoven/00.png",
+    "stills/beethoven/01.png",
+    "stills/beethoven/02.png",
+    "stills/beethoven/03.png",
+    "stills/beethoven/04.png",
+    "stills/beethoven/05.png",
+    "stills/beethoven/06.png",
+    "stills/beethoven/07.png"
+   ],
+   "start": 26.0,
+   "end": 29.0,
+   "camera": "push_in",
+   "text": "Every afternoon, paper in pocket.",
+   "fps": 12
+  },
+  {
+   "id": "S21",
+   "image": [
+    "stills/desk_stuck/00.png",
+    "stills/desk_stuck/01.png"
+   ],
+   "start": 29.0,
+   "end": 31.0,
+   "camera": "pull_out",
+   "text": "So next time you're out of ideas...",
+   "fps": 3
+  },
+  {
+   "id": "S22",
+   "image": [
+    "stills/door/00.png",
+    "stills/door/01.png",
+    "stills/door/02.png",
+    "stills/door/03.png",
+    "stills/door/04.png",
+    "stills/door/05.png",
+    "stills/door/06.png",
+    "stills/door/07.png"
+   ],
+   "start": 31.0,
+   "end": 32.667,
+   "camera": "punch_in",
+   "text": "Take a walk.",
+   "fps": 12,
+   "sfx": "sfx/whoosh.wav"
+  }
+ ]
+}

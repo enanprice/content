@@ -45,12 +45,14 @@ class Settings:
     punch_time: float = 0.25
 
     ambient_db: float = -20.0
-    sfx_db: float = -8.0  # sound effects, relative to their files
+    sfx_db: float = -12.0  # sound effects, relative to their files (keep under the voice)
     loop_fade: float = 0.5  # seconds the last shot takes to fade into frame 1
 
-    # Reading speed `check` assumes for text. If your text is a caption of the
-    # voiceover (people hear it as they read), 5 is reasonable.
+    # Reading speed `check` assumes for text cards (words per second).
     words_per_second: float = 3.5
+    # true = your text is a caption of the voiceover (viewers hear it while
+    # they read), so `check` skips the reading-speed warning.
+    captions: bool = False
 
     target_seconds: float = 28.0
     max_seconds: float = 45.0

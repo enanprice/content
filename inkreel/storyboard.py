@@ -127,7 +127,11 @@ def _load_settings(raw, report):
                 f'settings: unknown setting "{key}". Valid ones: {", ".join(known)}'
             )
             continue
-        if isinstance(defaults[key], str):
+        if isinstance(defaults[key], bool):
+            if not isinstance(value, bool):
+                report.errors.append(f"settings.{key} must be true or false")
+                continue
+        elif isinstance(defaults[key], str):
             if not isinstance(value, str):
                 report.errors.append(f"settings.{key} must be text")
                 continue
@@ -321,7 +325,7 @@ def _check_text(shot, settings, report):
         )
     elif te <= ts:
         report.errors.append(f"{shot.id}: text_end must be after text_start")
-    elif te - ts < reading_time(shot.text, settings.words_per_second):
+    elif not settings.captions and te - ts < reading_time(shot.text, settings.words_per_second):
         need = reading_time(shot.text, settings.words_per_second)
         report.warnings.append(
             f"{shot.id}: text is on screen {te - ts:.1f} s but needs about "

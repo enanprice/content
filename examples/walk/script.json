@@ -1,0 +1,77 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "gap": 0.08,
+  "lead": 0.06,
+  "tail": 0.9,
+  "lines": [
+    {"say": "Why can't you think at your desk?", "tone": "hook",
+     "shots": [{"image": "desk_stuck", "fps": 3, "camera": "push_in"}]},
+
+    {"say": "You stare.", "tone": "flat",
+     "shots": [{"image": "stare", "fps": 10, "camera": "push_in"}]},
+
+    {"say": "You scroll.", "tone": "flat",
+     "shots": [{"image": "scroll", "fps": 10}]},
+
+    {"say": "Nothing.", "tone": "deadpan", "pause_after": 0.25,
+     "shots": [{"image": "nothing", "fps": 3, "camera": "pull_out", "sfx": "tick"}]},
+
+    {"say": "Now stand up and walk, and the ideas start pouring in.", "tone": "excited",
+     "shots": [
+       {"image": "stand_up", "flip": "once", "fps": 8, "sfx": "whoosh"},
+       {"at": "and walk", "image": "walk_out", "fps": 12, "camera": "pan_right"},
+       {"at": "and the ideas", "image": "ideas", "flip": "once", "fps": 10, "sfx": "pop"}
+     ]},
+
+    {"say": "Stanford tested this in twenty fourteen.", "tone": "punchy",
+     "shots": [{"image": "stanford", "camera": "punch_in", "sfx": "whoosh",
+                "text": "Stanford tested this in 2014."}]},
+
+    {"say": "People had to invent new uses for everyday objects.", "tone": "brisk",
+     "shots": [{"image": "task", "fps": 4, "camera": "push_in"}]},
+
+    {"say": "Sitting? A few ideas.", "tone": "flat",
+     "shots": [{"image": "sit_count", "flip": "once", "fps": 3, "text": ""}]},
+
+    {"say": "Walking? They just kept coming.", "tone": "excited",
+     "shots": [{"image": "walk_count", "flip": "once", "fps": 12, "text": "", "sfx": "pop"}]},
+
+    {"say": "Creative output jumped by about sixty percent.", "tone": "punchy",
+     "shots": [
+       {"image": "chart", "flip": "once", "fps": 14},
+       {"at": "about sixty", "image": "plus60", "camera": "punch_in", "sfx": "ding",
+        "text": "about 60%"}
+     ]},
+
+    {"say": "Even on a treadmill, facing a blank wall.", "tone": "amazed",
+     "shots": [
+       {"image": "treadmill", "fps": 12},
+       {"at": "facing", "image": "blank_wall", "fps": 12, "camera": "pull_out"}
+     ]},
+
+    {"say": "It's not the view.", "tone": "punchy",
+     "shots": [{"image": "view_crossed", "flip": "once", "fps": 6, "sfx": "scribble"}]},
+
+    {"say": "It's the walking.", "tone": "emphatic",
+     "shots": [{"image": "feet", "fps": 12, "camera": "punch_in"}]},
+
+    {"say": "Steve Jobs held his serious conversations on long walks.", "tone": "story",
+     "shots": [{"image": "jobs", "fps": 12, "camera": "pan_right", "sfx": "whoosh",
+                "text": "Serious talks? Long walks."}]},
+
+    {"say": "Darwin paced his thinking path every single day.", "tone": "story",
+     "shots": [{"image": "darwin", "fps": 10, "camera": "pan_left",
+                "text": "Every single day."}]},
+
+    {"say": "Beethoven walked every afternoon, music paper in his pocket.", "tone": "story",
+     "shots": [{"image": "beethoven", "fps": 12, "camera": "push_in",
+                "text": "Every afternoon, paper in pocket."}]},
+
+    {"say": "So next time you're out of ideas...", "tone": "warm", "pause_after": 0.2,
+     "shots": [{"image": "desk_stuck", "fps": 3, "camera": "pull_out"}]},
+
+    {"say": "take a walk.", "tone": "closer",
+     "shots": [{"image": "door", "fps": 12, "camera": "punch_in", "sfx": "whoosh",
+                "text": "Take a walk."}]}
+  ]
+}
