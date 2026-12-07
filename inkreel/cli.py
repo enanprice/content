@@ -3,6 +3,7 @@
 import argparse
 
 from inkreel import __version__
+from inkreel.render import BuildError, build
 from inkreel.storyboard import check_audio, load
 from inkreel.tools import MissingFFmpeg, audio_duration, eprint, find_ffmpeg
 
@@ -88,7 +89,21 @@ def cmd_check(args, ffmpeg, ffprobe):
 
 
 def cmd_build(args, ffmpeg, ffprobe):
-    print(f"(build not built yet) storyboard: {args.storyboard}")
+    sb, report, durations = _validate(args.storyboard, ffprobe)
+    if not report.ok:
+        print_report(report)
+        print("Not building: fix the errors above first (inkreel check shows the full timeline).")
+        return 1
+    for w in report.warnings:
+        print(f"  ! {w}")
+    print(f"Building {sb.duration:g} s video from {args.storyboard} ...")
+    try:
+        out, seconds = build(sb, ffmpeg)
+    except BuildError as err:
+        eprint(f"\nBuild failed: {err}")
+        return 1
+    size_mb = out.stat().st_size / 1e6
+    print(f"Done in {seconds:.0f} s: {out}  ({size_mb:.1f} MB)")
     return 0
 
 
