@@ -16,6 +16,7 @@ from inkreel.camera import Still, view_at
 from inkreel.settings import FPS, HEIGHT, WIDTH
 from inkreel.storyboard import frame_at
 from inkreel.text import render_card
+from inkreel.tools import probe
 
 OUT_DIR = Path("out")
 OUT_FILE = OUT_DIR / "video.mp4"
@@ -94,9 +95,54 @@ def frames(sb):
                 yield _with_text(frame, card, state)
 
 
+def _to_stereo(path):
+    """Filter that makes `path`'s audio 48 kHz stereo WITHOUT changing its level.
+
+    ffmpeg's automatic mono->stereo conversion lowers each side by 3 dB, which
+    would quietly break "voiceover at full level". A mono file is copied to
+    both sides at full strength instead.
+    """
+    streams = [st for st in probe(path)["streams"] if st.get("codec_type") == "audio"]
+    channels = int(streams[0].get("channels", 2)) if streams else 2
+    if channels == 1:
+        return "aresample=48000,pan=stereo|c0=c0|c1=c0"
+    return "aresample=48000,aformat=channel_layouts=stereo"  # surround: standard downmix
+
+
+def audio_filter(sb):
+    """The ffmpeg filter that mixes voiceover and ambient, cut to the video's length.
+
+    Input 1 is the voiceover, input 2 (if any) the ambient track, which ffmpeg
+    is told to repeat forever; atrim then cuts both to the exact video length.
+    """
+    d = f"{sb.total_frames / FPS:.6f}"
+    vo = _to_stereo(sb.voiceover)
+    parts = [f"[1:a]{vo},apad,atrim=end={d},asetpts=N/SR/TB[vo]"]
+    if sb.ambient:
+        amb = _to_stereo(sb.ambient)
+        parts.append(
+            f"[2:a]{amb},volume={sb.settings.ambient_db}dB,atrim=end={d},asetpts=N/SR/TB[amb]"
+        )
+        parts.append("[vo][amb]amix=inputs=2:duration=first:normalize=0[mix]")
+    else:
+        parts.append("[vo]anull[mix]")
+    fade_at = max(0.0, sb.total_frames / FPS - 0.3)
+    parts.append(
+        # limiter = safety net against clipping; quiet audio passes untouched
+        f"[mix]alimiter=limit=0.97:level=false:latency=true,"
+        f"afade=t=out:st={fade_at:.6f}:d=0.3[a]"
+    )
+    return ";".join(parts)
+
+
 def encode_command(ffmpeg, sb, partial):
     video_in = ["-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{WIDTH}x{HEIGHT}",
                 "-r", str(FPS), "-i", "pipe:0"]
+    audio_in = ["-i", str(sb.voiceover)]
+    if sb.ambient:
+        audio_in += ["-stream_loop", "-1", "-i", str(sb.ambient)]
+    audio_out = ["-filter_complex", audio_filter(sb), "-map", "[a]",
+                 "-c:a", "aac", "-b:a", "192k", "-ar", "48000"]
     video_out = [
         "-map", "0:v",
         # RGB -> YUV with the BT.709 matrix phones expect (avoids washed-out colour)
@@ -107,7 +153,7 @@ def encode_command(ffmpeg, sb, partial):
         "-color_range", "tv", "-r", str(FPS),
     ]
     return [ffmpeg, "-hide_banner", "-loglevel", "error", "-y",
-            *video_in, *video_out,
+            *video_in, *audio_in, *video_out, *audio_out,
             "-t", f"{sb.total_frames / FPS:.6f}",
             "-movflags", "+faststart", str(partial)]
 
