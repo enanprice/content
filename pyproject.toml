@@ -1,0 +1,27 @@
+# Packaging for inkreel only, so `pip install -e .` gives you an `inkreel`
+# command. stickvid (make.py) doesn't use this file and is unaffected.
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inkreel"
+version = "0.1.0"
+description = "Assemble a vertical short video from stills, a voiceover and a storyboard."
+requires-python = ">=3.9"
+dependencies = ["Pillow>=10.1"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+inkreel = "inkreel.cli:main"
+
+[tool.setuptools]
+packages = ["inkreel"]
+
+[tool.setuptools.package-data]
+inkreel = ["fonts/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
