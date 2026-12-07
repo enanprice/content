@@ -190,7 +190,7 @@ export async function music() {
 export async function books() {
   const out = [];
   for (const [t, as] of await bySubject(S.AUTHORS, `?item wdt:P50 ?group; wdt:P31/wdt:P279* wd:Q7725634. FILTER NOT EXISTS { ?item wdt:P629 [] }`, "work", { chunk: 6 }))
-    if (as.length >= 3) out.push(draft("author", t, "words", `A book by ${strip(t)}`, t, as, "Wikidata: author (P50) of a literary work", t + " bibliography"));
+    if (as.length >= 3) out.push(draft("author", t, "books", `A book by ${strip(t)}`, t, as, "Wikidata: author (P50) of a literary work", t + " bibliography"));
   return out;
 }
 

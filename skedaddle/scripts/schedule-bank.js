@@ -24,17 +24,28 @@ import { CONFIG } from "../shared/config.js";
 import { addDays } from "../shared/date.js";
 import { seededShuffle } from "../shared/rng.js";
 import { validateAll, validateDay } from "../shared/questions.js";
-import { PLACE, PROMPT } from "./bank/fixes.js";
+import { PLACE, PROMPT, FAMILIAR_COUNTRIES } from "./bank/fixes.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data");
 const TIERS = CONFIG.TIERS.map(t => t.name);
-const PER_TIER = 5, PRACTICE_PER_TIER = 5, MAX_PER_CATEGORY = 8, MAX_PER_FAMILY = 2;
+const PER_TIER = 5, PRACTICE_PER_TIER = 5, MAX_PER_FAMILY = 2;
+// At most this many questions a day from one category: films, music, books and art would otherwise
+// take over, because they're the easiest lists to generate.
+const CATEGORY_CAP = { "music & film": 5, books: 1, "art & design": 1 };
+const MAX_PER_CATEGORY = c => CATEGORY_CAP[c] ?? 6;
+// Films, music, books and art only about names most people would recognise: at least this many
+// English Wikipedia readers a month (Hemingway 188,000; Cézanne 24,000, left out).
+const ARTS = new Set(["director", "actor", "studio", "album", "band", "opera", "author", "painter", "architect"]);
+const FAME_FLOOR = 100000;
 
 // How many of a generated family the bank may use, where one family would otherwise crowd the days
 // (there are 136 countries with two or more neighbours). The kept ones are spread across the
 // familiarity range so the family still has easy and hard ones.
 const CAPS = { borders: 90 };
+// Oscar decades: only since 1990, and only the best known (earlier ones are a roll call of names
+// few remember).
+const TOP = { oscar: 14 };
 
 // By default, start the day after the last day that has a file, so a rerun after adding questions
 // carries on where the schedule ends.
@@ -101,25 +112,38 @@ function spread(xs, n) {
 const byFamily = new Map();
 for (const q of bank) { if (!byFamily.has(q.family)) byFamily.set(q.family, []); byFamily.get(q.family).push(q); }
 let chosen = [];
-for (const [fam, qs] of byFamily) {
+for (let [fam, qs] of byFamily) {
   qs.sort((a, b) => b.familiarity - a.familiarity);
-  chosen.push(...(fam === "hand" ? qs : spread(qs, CAPS[fam] ?? qs.length)));
+  if (ARTS.has(fam)) qs = qs.filter(q => (q.topicViews || 0) >= FAME_FLOOR);
+  if (fam === "borders") qs = qs.filter(q => FAMILIAR_COUNTRIES.has(q.question.replace(/^A country that borders /, "")));
+  if (fam === "oscar") qs = qs.filter(q => Number((q.id.match(/-(\d{4})$/) || [])[1]) >= 1990);
+  chosen.push(...(fam === "hand" ? qs : TOP[fam] ? qs.slice(0, TOP[fam]) : spread(qs, CAPS[fam] ?? qs.length)));
+}
+
+// ---------- how many days the bank can fill ----------
+// A family can't put more than MAX_PER_FAMILY questions on a day, nor a category more than its cap,
+// so trim each to what the days can take (keeping a spread from best to least known), then recount.
+const practiceNeed = keepPractice ? 0 : TIERS.length * PRACTICE_PER_TIER;
+let days = Infinity;
+for (let i = 0; i < 20; i++) {
+  days = Math.min(Number(process.argv[3]) || Infinity, Math.floor((chosen.length - practiceNeed) / (TIERS.length * PER_TIER)));
+  const d = Math.max(days, 1);
+  let trimmed = [];
+  for (const fam of byFamily.keys()) {
+    const mine = chosen.filter(q => q.family === fam);
+    trimmed.push(...(fam === "hand" ? mine : spread(mine, MAX_PER_FAMILY * d + PRACTICE_PER_TIER)));
+  }
+  const byCat = new Map();
+  for (const q of trimmed) { if (!byCat.has(q.category)) byCat.set(q.category, []); byCat.get(q.category).push(q); }
+  trimmed = [];
+  for (const [c, qs] of byCat) trimmed.push(...spread(qs.sort((a, b) => b.familiarity - a.familiarity), MAX_PER_CATEGORY(c) * d + 2));
+  if (trimmed.length === chosen.length) break;
+  chosen = trimmed;
 }
 
 // ---------- tiers ----------
 const hand = chosen.filter(q => q.tier), gen = chosen.filter(q => !q.tier).sort((a, b) => b.familiarity - a.familiarity);
 const handCount = Object.fromEntries(TIERS.map(t => [t, hand.filter(q => q.tier === t).length]));
-// A family can't fill more than MAX_PER_FAMILY questions a day, so trim each to what the days can take.
-const practiceNeed = keepPractice ? 0 : TIERS.length * PRACTICE_PER_TIER;
-let days = Infinity;
-for (let i = 0; i < 5; i++) {
-  days = Math.min(Number(process.argv[3]) || Infinity, Math.floor((chosen.length - practiceNeed) / (TIERS.length * PER_TIER)));
-  const limit = MAX_PER_FAMILY * Math.max(days, 1) + PRACTICE_PER_TIER;
-  const trimmed = [];
-  for (const [fam, qs] of byFamily) { const mine = chosen.filter(q => q.family === fam); trimmed.push(...(fam === "hand" ? mine : spread(mine, limit))); }
-  if (trimmed.length === chosen.length) break;
-  chosen = trimmed;
-}
 if (days < 1) { console.log(`Not enough unused questions in the bank for another day (${chosen.length}). Add some and run npm run build-bank.`); process.exit(0); }
 const need = days * PER_TIER + (keepPractice ? 0 : PRACTICE_PER_TIER);
 const tiers = Object.fromEntries(TIERS.map(t => [t, []]));
@@ -158,7 +182,7 @@ for (const t of TIERS) {
     for (const d of seededShuffle([...Array(days).keys()], `${first}|${t}|${b}|days`)) {
       const day = plan[d];
       const ok = q => (q.family === "hand" || day.filter(x => x.family === q.family).length < MAX_PER_FAMILY) &&
-        day.filter(x => x.category === q.category).length < MAX_PER_CATEGORY && !day.some(x => subject(x) === subject(q));
+        day.filter(x => x.category === q.category).length < MAX_PER_CATEGORY(q.category) && !day.some(x => subject(x) === subject(q));
       let i = band.findIndex(ok);
       if (i < 0) {
         // Swap with an earlier day's pick from this band that fits here, if that day can take one we have left.
@@ -167,7 +191,7 @@ for (const t of TIERS) {
           if (e === d || !other[k] || other[k].band !== `${t}${b}` || !ok(other[k])) continue;
           const rest = other.slice(0, -1);
           const j = band.findIndex(q => (q.family === "hand" || rest.filter(x => x.family === q.family).length < MAX_PER_FAMILY) &&
-            rest.filter(x => x.category === q.category).length < MAX_PER_CATEGORY && !rest.some(x => subject(x) === subject(q)));
+            rest.filter(x => x.category === q.category).length < MAX_PER_CATEGORY(q.category) && !rest.some(x => subject(x) === subject(q)));
           if (j >= 0) { const mine = other[k]; other[k] = { ...band[j], band: `${t}${b}` }; band.splice(j, 1); band.push(mine); i = band.length - 1; }
         }
       }
@@ -175,7 +199,7 @@ for (const t of TIERS) {
         // Nothing fits every rule: break the mildest one. A crowded category is better than a
         // third question of one family, which is better than the same subject twice.
         const cost = q => (q.family !== "hand" && day.filter(x => x.family === q.family).length >= MAX_PER_FAMILY ? 10 : 0) +
-          Math.max(0, day.filter(x => x.category === q.category).length + 1 - MAX_PER_CATEGORY) + (day.some(x => subject(x) === subject(q)) ? 100 : 0);
+          Math.max(0, day.filter(x => x.category === q.category).length + 1 - MAX_PER_CATEGORY(q.category)) + (day.some(x => subject(x) === subject(q)) ? 100 : 0);
         i = band.reduce((best, q, k) => cost(q) < cost(band[best]) ? k : best, 0);
         relaxed++;
       }

@@ -6,10 +6,12 @@ The game is 20 typed answers against a clock, with unlimited wrong guesses. That
 
 Every question is a bare prompt, and anything that fits it counts: **"A country that borders Germany"**, **"A film directed by Steven Spielberg"**, **"A moon of Uranus"**. No "Name a…": the prompt is the whole question. Difficulty comes from how hard it is to think of even one.
 
-- **Chambers 1–5: you know several straight away.** A planet in our Solar System, a country in Europe, a film starring Tom Hanks, a member of the Beatles.
-- **Chambers 6–10: you know the subject, and have to dig a little.** A country that borders Austria, an album by Radiohead, a US state that borders Texas.
-- **Chambers 11–15: a subject you've heard of, answers you have to reach for.** A film directed by Michael Haneke, a country the Zambezi flows through, Best Actress winners in the 1950s.
-- **Chambers 16–20: niche, but doable.** You'll know the subject's name, and one answer is a real achievement: a member of Sonic Youth, a building designed by Oscar Niemeyer, a moon of Neptune.
+- **Chambers 1–5: you know several straight away.** A planet in our Solar System, a club in the Old Firm derby, a film starring Tom Hanks, an astronaut on Apollo 11.
+- **Chambers 6–10: you know the subject, and have to dig a little.** A country that borders Austria, a base in DNA, a leader of the Soviet Union.
+- **Chambers 11–15: a subject you've heard of, answers you have to reach for.** A President of Russia, a golfer who has won the career Grand Slam, an album by Guns N' Roses.
+- **Chambers 16–20: hard, but everyone knows the subject.** A country that borders Kenya, a noble gas heavier than argon, a US state that borders Vermont.
+
+The subject must always be famous. Late chambers get hard because the *answers* are hard to reach, never because the subject is obscure: "A film directed by Jordan Peele" works in chamber 18, "a film directed by Andrea Arnold" doesn't belong at all.
 
 If nobody could reason or remember their way to any answer, the question doesn't belong, even in chamber 20.
 
@@ -29,7 +31,7 @@ npm run schedule-bank
 
 Questions come from two places.
 
-**Generated from Wikidata** (`scripts/bank/families.js`). A *family* is one prompt shape run over many subjects: countries bordering X, films by a director, members of a band, albums by an artist, books by an author, Oscar winners by decade, holders of an office, moons of a planet, rivers, languages, organisations. The subjects are hand-picked in `scripts/bank/subjects.js`, from household names to cult figures. The answers are the query results, so a list is exactly as complete as Wikidata, which is very good but not perfect.
+**Generated from Wikidata** (`scripts/bank/families.js`). A *family* is one prompt shape run over many subjects: countries bordering X, films by a director, members of a band, albums by an artist, books by an author, Oscar winners by decade, holders of an office, moons of a planet, rivers, languages, organisations. The subjects are hand-picked in `scripts/bank/subjects.js`. The answers are the query results, so a list is exactly as complete as Wikidata, which is very good but not perfect.
 
 - Where Wikidata is wrong, the fix goes in `scripts/bank/fixes.js` with the source checked. It had Australia in ASEAN, Mexico in Mercosur and the Rhine skipping the Netherlands; those lists are now written out by hand there.
 - Answers that just repeat the subject are dropped (the album *Queen* on "An album by Queen").
@@ -60,7 +62,9 @@ Before anyone has played, each question gets a **familiarity** score (higher is 
 - **Placement by hand** (`PLACE` in `scripts/bank/fixes.js`): after every rebuild, read the easy tier. Anything you wouldn't put in chambers 1 to 5 (Hemingway's books, Paul Thomas Anderson's films, members of the Eagles) goes in `PLACE` with the tier it belongs in. Language prompts that give the answer away ("A country where Swedish is…") go to easy automatically.
 - **Letter prompts** ("A country whose name begins with Z") have no subject, so they rank by how many answers there are.
 
-`schedule-bank` turns that into tiers. Hand-written questions keep the tier they were written for; the generated ones fill the rest of each tier in order of familiarity, best known first. Each tier is then cut into five bands, and every day takes one question from each band in order, so every day has the same steady slope from chamber 1 to chamber 20. No day gets two questions from the same family, more than six from one category, or two about the same subject.
+`schedule-bank` turns that into tiers. Hand-written questions keep the tier they were written for; the generated ones fill the rest of each tier in order of familiarity, best known first. Each tier is then cut into five bands, and every day takes one question from each band in order, so every day has the same steady slope from chamber 1 to chamber 20. No day gets more than two questions from the same family, two about the same subject, more than five from film and music, more than one book or art question, or more than six from any other category.
+
+Three filters keep names familiar: arts subjects (directors, actors, bands, albums, authors, painters, architects) need 100,000 monthly readers to be used at all; "A country that borders X" is only asked about countries in `FAMILIAR_COUNTRIES` (`scripts/bank/fixes.js`); and Oscar questions start in 1990. The arts are capped because they generate easily and would otherwise crowd everything out. **The bank runs out of days when it runs out of questions that aren't about film, music or geography**, so that's where new hand-written lists help most.
 
 **It's a proxy, not a ruler.** Pageviews measure how many people look something up, which tracks fame but also tracks news. A director with a film out this year is temporarily "easier". Real difficulty comes from players (below).
 

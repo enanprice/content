@@ -110,5 +110,22 @@ export const PROMPT = {
   "band-sex-pistols": "A member of the Sex Pistols",
   "band-bee-gees": "A member of the Bee Gees",
   "band-spice-girls": "A member of the Spice Girls",
-  "band-kiss-band": "A member of Kiss"
+  "band-kiss-band": "A member of Kiss",
+  "office-a-leader-of-the-labour-party-uk": "A leader of the British Labour Party"
 };
+
+// "A country that borders X" only for countries most players could place on a map. Readership
+// doesn't measure this (the Netherlands' article gets fewer readers than Togo's), so it's a list.
+export const FAMILIAR_COUNTRIES = new Set([
+  "Albania", "Austria", "Belarus", "Belgium", "Bosnia and Herzegovina", "Bulgaria", "Croatia", "Czech Republic", "Denmark", "Estonia",
+  "Finland", "France", "Germany", "Greece", "Hungary", "Ireland", "Italy", "Latvia", "Lithuania", "Luxembourg", "Moldova", "Montenegro",
+  "Netherlands", "North Macedonia", "Norway", "Poland", "Portugal", "Romania", "Russia", "Serbia", "Slovakia", "Slovenia", "Spain",
+  "Sweden", "Switzerland", "Ukraine", "United Kingdom", "Turkey",
+  "United States", "Canada", "Mexico", "Guatemala", "Panama", "Brazil", "Argentina", "Chile", "Peru", "Colombia", "Venezuela", "Bolivia",
+  "Ecuador", "Paraguay", "Uruguay",
+  "China", "India", "Pakistan", "Afghanistan", "Iran", "Iraq", "Israel", "Syria", "Lebanon", "Jordan", "Saudi Arabia", "Yemen", "Oman",
+  "Georgia", "Armenia", "Azerbaijan", "Kazakhstan", "Mongolia", "Nepal", "Bangladesh", "Myanmar", "Thailand", "Vietnam", "Cambodia",
+  "Laos", "Malaysia", "North Korea", "South Korea",
+  "Egypt", "Libya", "Tunisia", "Algeria", "Morocco", "Sudan", "Ethiopia", "Kenya", "Somalia", "Nigeria", "Ghana", "South Africa",
+  "DR Congo", "Tanzania", "Uganda", "Zimbabwe", "Zambia", "Namibia", "Botswana", "Mozambique"
+]);

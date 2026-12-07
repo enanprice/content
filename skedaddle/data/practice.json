@@ -4,102 +4,329 @@
     "date": "practice",
     "round": 1,
     "difficulty": "easy",
+    "category": "history",
+    "question": "A US president of the 19th century",
+    "answers": [
+      [
+        "Abraham Lincoln",
+        "A. Lincoln",
+        "Lincoln",
+        "President Lincoln",
+        "Uncle Abe",
+        "Abe Lincoln",
+        "Honest Abe"
+      ],
+      [
+        "Thomas Jefferson",
+        "President Jefferson",
+        "T. Jefferson",
+        "Jefferson"
+      ],
+      [
+        "John Adams",
+        "J. Adams",
+        "Adams"
+      ],
+      [
+        "James Madison",
+        "James Madison Jr.",
+        "President James Madison",
+        "President Madison",
+        "Madison"
+      ],
+      [
+        "John Quincy Adams",
+        "John Adams",
+        "J. Adams",
+        "John Q. Adams",
+        "J. Q. Adams",
+        "Adams"
+      ],
+      [
+        "Andrew Jackson",
+        "A. Jackson",
+        "Old Hickory",
+        "Jackson"
+      ],
+      [
+        "Ulysses S. Grant",
+        "Hiram Ulysses Grant",
+        "U. S. Grant",
+        "U.S. Grant",
+        "Ulysses Hiram Grant",
+        "Ulysses S Grant",
+        "Ulysses Simpson Grant",
+        "General Grant",
+        "Ulysses Grant",
+        "President Grant",
+        "Grant"
+      ],
+      [
+        "James Monroe",
+        "J. Monroe",
+        "President Monroe",
+        "Monroe"
+      ],
+      [
+        "James A. Garfield",
+        "James Garfield",
+        "J. A. Garfield",
+        "J. Garfield",
+        "President Garfield",
+        "Garfield"
+      ],
+      [
+        "Martin Van Buren",
+        "M. van Buren",
+        "Old Kinderhook",
+        "President Martin Van Buren",
+        "President van Buren",
+        "Martin van Ruin",
+        "The Mistletoe Politician",
+        "The Red Fox of Kinderhook",
+        "Maarten van Buren",
+        "Buren",
+        "President Van Buren",
+        "Van Buren"
+      ],
+      [
+        "James K. Polk",
+        "J. Polk",
+        "J. K. Polk",
+        "James Knox Polk",
+        "James Polk",
+        "President Polk",
+        "Polk"
+      ],
+      [
+        "Grover Cleveland",
+        "Grover Cleveland Jr.",
+        "President Cleveland",
+        "S. Grover Cleveland",
+        "Stephen G. Cleveland",
+        "Stephen Grover Cleveland",
+        "Stephen Grover Cleveland Jr.",
+        "Cleveland"
+      ],
+      [
+        "Andrew Johnson",
+        "A. Johnson",
+        "President Johnson",
+        "President Andrew Johnson",
+        "Johnson"
+      ],
+      [
+        "John Tyler",
+        "J. Tyler",
+        "John Tyler Jr",
+        "John Tyler Jr.",
+        "President Tyler",
+        "Tyler"
+      ],
+      [
+        "Zachary Taylor",
+        "President Taylor",
+        "Old Rough and Ready",
+        "POTUS 12",
+        "President Zachary Taylor",
+        "Z. Taylor",
+        "Taylor"
+      ],
+      [
+        "James Buchanan",
+        "J. Buchanan",
+        "President Buchanan",
+        "Buchanan"
+      ],
+      [
+        "William McKinley",
+        "President McKinley",
+        "President William McKinley",
+        "W. McKinley",
+        "William M'Kinley",
+        "McKinley"
+      ],
+      [
+        "William Henry Harrison",
+        "President Harrison",
+        "Old Tippecanoe",
+        "W. H. Harrison",
+        "William H. Harrison",
+        "Harrison"
+      ],
+      [
+        "Millard Fillmore",
+        "M. Fillmore",
+        "President Fillmore",
+        "Fillmore"
+      ],
+      [
+        "Rutherford B. Hayes",
+        "Rutherford Birchard Hayes",
+        "President Hayes",
+        "R. B. Hayes",
+        "Rutherford Hayes",
+        "Hayes"
+      ],
+      [
+        "Franklin Pierce",
+        "F. Pierce",
+        "President Pierce",
+        "Pierce"
+      ],
+      [
+        "Benjamin Harrison",
+        "President Harrison",
+        "B. Harrison",
+        "Harrison"
+      ],
+      [
+        "Chester A. Arthur",
+        "Chester Arthur",
+        "C. A. Arthur",
+        "C. Arthur",
+        "President Arthur",
+        "Chester Alan Arthur",
+        "Arthur"
+      ]
+    ],
+    "explanation": "23 answers, including Abraham Lincoln, Thomas Jefferson, John Adams, James Madison, John Quincy Adams, Andrew Jackson.",
+    "source": "https://en.wikipedia.org/wiki/President_of_the_United_States",
+    "bankId": "office-a-us-president-of-the-19th-century"
+  },
+  {
+    "id": "practice-02",
+    "date": "practice",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "geography",
+    "question": "A national capital city beginning with W",
+    "answers": [
+      [
+        "Washington",
+        "Washington, D.C.",
+        "The District",
+        "D.C.",
+        "DC",
+        "District of Columbia",
+        "D.C. Washington",
+        "D. C.",
+        "US-DC",
+        "WDC"
+      ],
+      [
+        "Warsaw",
+        "Warszawa"
+      ],
+      [
+        "Wellington",
+        "Pōneke",
+        "Port Nicholson",
+        "Te Whanga-nui-a-Tara",
+        "Te Whanganui-a-Tara",
+        "Wellington metropolitan area",
+        "Port Nick"
+      ],
+      [
+        "Windhoek",
+        "Windhuk",
+        "Otjomuise",
+        "Windhök",
+        "ǀAi-ǁGams"
+      ]
+    ],
+    "explanation": "Washington, Warsaw, Wellington and Windhoek.",
+    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
+    "bankId": "capital-letter-w"
+  },
+  {
+    "id": "practice-03",
+    "date": "practice",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "geography",
+    "question": "A capital city of one of the UK's four nations",
+    "answers": [
+      "London",
+      "Edinburgh",
+      "Cardiff",
+      "Belfast"
+    ],
+    "reject": [
+      "Glasgow",
+      "Dublin"
+    ],
+    "explanation": "London, Edinburgh, Cardiff and Belfast.",
+    "source": "https://en.wikipedia.org/wiki/Countries_of_the_United_Kingdom",
+    "bankId": "hand-capital-city-of-one-of-the-uks-four-nations"
+  },
+  {
+    "id": "practice-04",
+    "date": "practice",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A card colour in Uno",
+    "answers": [
+      "Red",
+      "Green",
+      "Yellow",
+      "Blue"
+    ],
+    "reject": [
+      "Black",
+      "Orange"
+    ],
+    "explanation": "Red, yellow, green and blue.",
+    "source": "https://en.wikipedia.org/wiki/Uno_(card_game)",
+    "bankId": "hand-card-colour-in-uno"
+  },
+  {
+    "id": "practice-05",
+    "date": "practice",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "A layer of the Earth",
+    "answers": [
+      "Crust",
+      "Mantle",
+      [
+        "Outer core",
+        "Core"
+      ],
+      "Inner core"
+    ],
+    "explanation": "Crust, mantle, outer core and inner core.",
+    "source": "https://en.wikipedia.org/wiki/Structure_of_Earth",
+    "bankId": "hand-layer-of-the-earth"
+  },
+  {
+    "id": "practice-06",
+    "date": "practice",
+    "round": 6,
+    "difficulty": "medium",
     "category": "music & film",
-    "question": "A film starring Samuel L. Jackson",
+    "question": "A film directed by Quentin Tarantino",
     "answers": [
       "Pulp Fiction",
-      "Jurassic Park",
-      [
-        "The Avengers",
-        "Avengers",
-        "Avengers Assemble",
-        "Marvel Avengers Assemble",
-        "Marvel's The Avengers"
-      ],
-      [
-        "Star Wars: Episode I – The Phantom Menace",
-        "Star Wars Episode I",
-        "Star Wars Episode I - The Phantom Menace",
-        "Star Wars: Episode I -- The Phantom Menace",
-        "Star Wars Episode I: The Phantom Menace",
-        "Star Wars: Episode I - The Phantom Menace",
-        "The Phantom Menace",
-        "Star Wars",
-        "Episode I – The Phantom Menace"
-      ],
-      [
-        "Avengers: Endgame",
-        "Endgame",
-        "Avengers 4"
-      ],
-      [
-        "Star Wars: Episode III – Revenge of the Sith",
-        "Star Wars: Episode III -- Revenge of the Sith",
-        "Star Wars Episode III",
-        "Star Wars: Revenge of the Sith",
-        "Star Wars Episode III: Revenge of the Sith",
-        "Revenge of the Sith",
-        "Star Wars: Episode III - Revenge of the Sith",
-        "Star Wars",
-        "Episode III – Revenge of the Sith"
-      ],
-      [
-        "Avengers: Infinity War",
-        "Avengers 3",
-        "Avengers Infinity War",
-        "Avengers Infinity War - Part-I",
-        "Avengers Infinity War Part 1",
-        "Avengers: Infinity War - Part-I",
-        "Avengers: Infinity War Part 1",
-        "Infinity War"
-      ],
-      "Iron Man",
-      [
-        "Star Wars: Episode II – Attack of the Clones",
-        "Attack of the Clones",
-        "Star Wars Episode II: Attack of the Clones",
-        "Star Wars: Episode II - Attack of the Clones",
-        "Star Wars: Episode II -- Attack of the Clones",
-        "Star Wars",
-        "Episode II – Attack of the Clones"
-      ],
-      [
-        "Avengers: Age of Ultron",
-        "Age of Ultron",
-        "The Avengers 2",
-        "The Avengers: Age of Ultron",
-        "The Avengers2"
-      ],
       [
         "Inglourious Basterds",
         "Inglorious Basterds"
       ],
-      [
-        "Captain America: The First Avenger",
-        "Captain America 1",
-        "First Avenger",
-        "The First Avenger",
-        "Captain America"
-      ],
-      "Thor",
-      "Iron Man 2",
       "Django Unchained",
+      "Reservoir Dogs",
       [
-        "Goodfellas",
-        "GoodFellas",
-        "Wise Guy"
+        "Once Upon a Time in Hollywood",
+        "Once In Hollywood",
+        "Once Upon a Time in ... Hollywood",
+        "Once Upon a Time... In Hollywood",
+        "OUATIH"
       ],
       [
-        "Captain America: The Winter Soldier",
-        "Captain America 2",
-        "Captain America",
-        "The Winter Soldier"
+        "Sin City",
+        "Frank Miller's Sin City"
       ],
-      [
-        "Spider-Man: Far From Home",
-        "Far From Home"
-      ],
-      "Captain Marvel",
       [
         "The Hateful Eight",
         "Hateful 8",
@@ -107,18 +334,10 @@
         "The Hateful 8"
       ],
       [
-        "Die Hard with a Vengeance",
-        "Die Hard 3"
-      ],
-      [
-        "Kingsman: The Secret Service",
-        "Kingsman 1",
-        "Kingsman 1: The Secret Service",
-        "Kingsman I",
-        "Kingsman I: The Secret Service",
-        "Kingsman the secret service",
-        "Kingsmen: The Secret Service",
-        "The Secret Service"
+        "Kill Bill: Volume 1",
+        "Kill Bill: Vol. 1",
+        "Kill Bill",
+        "Volume 1"
       ],
       [
         "Kill Bill: Volume 2",
@@ -128,1026 +347,230 @@
       ],
       "Jackie Brown",
       [
-        "Kong: Skull Island",
-        "Skull Island",
-        "Kong: Skull Island 3D",
-        "Kong：Skull Island"
+        "Death Proof",
+        "Grindhouse Presents: Death Proof",
+        "Grindhouse"
       ],
+      "Four Rooms",
       [
-        "The Marvels",
-        "Captain Marvel 2"
+        "Grindhouse",
+        "Grindhouse: Planet Terror and Death Proof"
       ],
-      "Unbreakable",
+      "My Best Friend's Birthday",
       [
-        "Kingsman: The Golden Circle",
-        "Kingsman 2",
-        "Kingsman 2: The Golden Circle",
-        "Kingsman II",
-        "Kingsman II: The Golden Circle",
-        "Kingsman: Golden Circle",
-        "Kingsman: The Secret Service 2",
-        "Kingsmen 2",
-        "Kingsmen: The Golden Circle",
-        "The Golden Circle"
+        "Kill Bill: The Whole Bloody Affair",
+        "Kill Bill",
+        "The Whole Bloody Affair"
       ],
-      "True Romance",
-      [
-        "The Legend of Tarzan",
-        "Legend of Tarzan"
-      ],
-      "Coming to America",
-      "1408",
-      "Jumper",
-      "RoboCop",
-      "Miss Peregrine's Home for Peculiar Children",
-      "Glass",
-      [
-        "A Time to Kill",
-        "Time to Kill"
-      ],
-      "S.W.A.T.",
-      "Snakes on a Plane",
-      [
-        "XXX: Return of Xander Cage",
-        "xXx Return of Xander Cage",
-        "Return of Xander Cage",
-        "xXx Reactivated",
-        "xXx: Reactivated",
-        "xxx:The Return of Xander Cage"
-      ],
-      [
-        "The Other Guys",
-        "Other Guys"
-      ],
-      [
-        "XXX",
-        "xXx",
-        "Triple X"
-      ],
-      [
-        "The Hitman's Bodyguard",
-        "Hitman's Bodyguard"
-      ],
-      "Sphere",
-      [
-        "The Long Kiss Goodnight",
-        "Long Kiss Goodnight"
-      ],
-      "Deep Blue Sea",
-      "Coach Carter",
-      "Do the Right Thing",
-      "Patriot Games",
-      [
-        "The Negotiator",
-        "Negotiator"
-      ],
-      "Argylle",
-      [
-        "Spiral",
-        "Spiral: From the Book of Saw",
-        "Saw 9",
-        "Saw IX"
-      ],
-      [
-        "XXX: State of the Union",
-        "XXX: State of Emergency",
-        "XXX2: The Next Leve",
-        "State of the Union"
-      ],
-      "Out of Sight",
-      "Sea of Love",
-      [
-        "Shaft",
-        "Son of Shaft"
-      ],
-      "Changing Lanes",
-      "Basic",
-      [
-        "Hitman's Wife's Bodyguard",
-        "The Hitman's Wife's Bodyguard"
-      ],
-      [
-        "The Exorcist III",
-        "Exorcist III"
-      ],
-      "Rules of Engagement",
-      [
-        "Loaded Weapon 1",
-        "National Lampoon's Loaded Weapon 1"
-      ],
-      [
-        "The Red Violin",
-        "Le Violon rouge",
-        "Red Violin"
-      ],
-      "Cleaner",
-      "Jungle Fever",
-      "Barely Lethal",
-      "Black Snake Moan",
-      "Hard Eight",
-      [
-        "The 51st State",
-        "51st State",
-        "M Plus 11",
-        "Formula 51"
-      ],
-      [
-        "The Spirit",
-        "Spirit"
-      ],
-      "Oldboy",
-      "Menace II Society",
-      "Kiss of Death",
-      [
-        "One Eight Seven",
-        "187"
-      ],
-      "Freedomland",
-      "Ragtime",
-      "Big Game",
-      [
-        "I Am Not Your Negro",
-        "I'm Not Your Negro"
-      ],
-      "Amos & Andrew",
-      "Fluke",
-      "Lakeview Terrace",
-      "Juice",
-      "Twisted",
-      "Mo' Better Blues",
-      "The Piano Lesson",
-      [
-        "No Good Deed",
-        "The House on Turk Street"
-      ],
-      [
-        "The Man",
-        "Man"
-      ],
-      "Unthinkable",
-      "White Sands",
-      "Cell",
-      [
-        "Unicorn Store",
-        "The Unicorn Store"
-      ],
-      "Mother and Child",
-      "The Banker",
-      "Betsy's Wedding",
-      [
-        "The Exterminator",
-        "Exterminator"
-      ],
-      [
-        "The Caveman's Valentine",
-        "Caveman's Valentine"
-      ],
-      "Against the Wall",
-      "Home of the Brave",
-      [
-        "The Protégé",
-        "The Asset"
-      ],
-      "Johnny Suede",
-      "Farce of the Penguins",
-      "Reasonable Doubt",
-      "Soul Men",
-      [
-        "Chi-Raq",
-        "Chiraq"
-      ],
-      [
-        "A Shock to the System",
-        "Shock to the System"
-      ],
-      [
-        "In My Country",
-        "Country of My Skull"
-      ],
-      [
-        "The Sunset Limited",
-        "Sunset Limited"
-      ],
-      [
-        "The Last Full Measure",
-        "Last Full Measure"
-      ],
-      "Fresh",
-      "Losing Isaiah",
-      "The Kill Room",
-      "Afterburn",
-      "Trees Lounge",
-      "Eve's Bayou",
-      [
-        "Eddie Murphy Raw",
-        "Eddie Murphy: Raw"
-      ],
-      [
-        "The Great White Hype",
-        "Great White Hype"
-      ],
-      "Arena",
-      "The Great Beyond",
-      "Meeting Evil",
-      "Kite",
-      "Resurrecting the Champ",
-      "School Daze",
-      "My Date with Drew",
-      "Hail Caesar",
-      [
-        "The Samaritan",
-        "Samaritan"
-      ],
-      [
-        "The New Age",
-        "New Age"
-      ],
-      [
-        "Quantum Quest: A Cassini Space Odyssey",
-        "Quantum Quest",
-        "A Cassini Space Odyssey"
-      ],
-      "Jumpin' at the Boneyard",
-      [
-        "The Unholy Trinity",
-        "Unholy Trinity"
-      ],
-      "Death to 2020",
-      "Def by Temptation",
-      "Prohibition",
-      "Strictly Business",
-      "Just Play Dead",
-      [
-        "The Search for One-eye Jimmy",
-        "Search for One-eye Jimmy"
-      ],
-      [
-        "The Return of Superfly",
-        "Return of Superfly"
-      ],
-      [
-        "Assault at West Point: The Court-Martial of Johnson Whittaker",
-        "Assault at West Point",
-        "The Court-Martial of Johnson Whittaker"
-      ],
-      [
-        "Fathers & Sons",
-        "Fathers and Sons"
-      ],
-      [
-        "Unforgivable Blackness: The Rise and Fall of Jack Johnson",
-        "Unforgivable Blackness",
-        "The Rise and Fall of Jack Johnson"
-      ],
-      "Magic Sticks",
-      "The Beast",
-      "BaadAsssss Cinema",
-      "Jazz"
+      "The Movie Critic"
     ],
-    "reject": [
-      "Ender's Game",
-      "Triple 9",
-      "Bangers",
-      "The Swap",
-      "Die Hard",
-      "Die Hard 2",
-      "In Country",
-      "Coming 2 America",
-      "The Bunker",
-      "Twist"
-    ],
-    "explanation": "144 answers, including Pulp Fiction, Jurassic Park, The Avengers, Star Wars: Episode I – The Phantom Menace, Avengers: Endgame, Star Wars: Episode III – Revenge of the Sith.",
-    "source": "https://en.wikipedia.org/wiki/Samuel_L._Jackson",
-    "bankId": "actor-samuel-l-jackson"
-  },
-  {
-    "id": "practice-02",
-    "date": "practice",
-    "round": 2,
-    "difficulty": "easy",
-    "category": "geography",
-    "question": "A country whose name begins with V",
-    "answers": [
-      [
-        "Vietnam",
-        "Viet Nam",
-        "VNM",
-        "SRV",
-        "VN",
-        "VIE",
-        "Socialist Republic of Viet Nam",
-        "Cộng hòa Xã hội chủ nghĩa Việt Nam",
-        "Socialist Republic of Vietnam",
-        "Việt Nam"
-      ],
-      [
-        "Venezuela",
-        "Republic of Venezuela",
-        "Bolivarian Republic of Venezuela",
-        "BR Venezuela",
-        "VE",
-        "VEN",
-        "Vzla"
-      ],
-      [
-        "Vatican City",
-        "Vatican",
-        "Holy See",
-        "VA",
-        "VAT",
-        "Civitas Vaticana",
-        "The Vatican",
-        "Papal State",
-        "Città del Vaticano",
-        "State of Vatican City",
-        "Stato della Città del Vaticano",
-        "Status Civitatis Vaticanae",
-        "Vatican City State"
-      ],
-      [
-        "Vanuatu",
-        "VAN",
-        "Republic of Vanuatu",
-        "VU"
-      ]
-    ],
-    "reject": [
-      "Vienna"
-    ],
-    "explanation": "Vietnam, Venezuela, Vatican City and Vanuatu.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-v"
-  },
-  {
-    "id": "practice-03",
-    "date": "practice",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film starring Judi Dench",
-    "answers": [
-      "Skyfall",
-      [
-        "Pirates of the Caribbean: On Stranger Tides",
-        "On Stranger Tides",
-        "PotC 4",
-        "POTC4",
-        "Pirates of the Caribbean"
-      ],
-      "Shakespeare in Love",
-      [
-        "Spectre",
-        "SPECTRE"
-      ],
-      "Casino Royale",
-      [
-        "Quantum of Solace",
-        "Bond 22"
-      ],
-      "GoldenEye",
-      [
-        "The World Is Not Enough",
-        "World Is Not Enough"
-      ],
-      "Die Another Day",
-      "Tomorrow Never Dies",
-      [
-        "Pride & Prejudice",
-        "Pride and Prejudice"
-      ],
-      [
-        "Chocolat",
-        "Le Chocolat"
-      ],
-      [
-        "J. Edgar",
-        "'' J. Edgar ''"
-      ],
-      "Murder on the Orient Express",
-      "My Week with Marilyn",
-      "Miss Peregrine's Home for Peculiar Children",
-      "Philomena",
-      [
-        "The Chronicles of Riddick",
-        "Chronicles of Riddick"
-      ],
-      "Belfast",
-      [
-        "The Best Exotic Marigold Hotel",
-        "Best Exotic Marigold Hotel"
-      ],
-      [
-        "A Room with a View",
-        "Room with a View"
-      ],
-      [
-        "Victoria & Abdul",
-        "Victoria and Abdul"
-      ],
-      "Iris",
-      "Cats",
-      "Nine",
-      "Jane Eyre",
-      "Henry V",
-      "Notes on a Scandal",
-      [
-        "The Shipping News",
-        "Shipping News"
-      ],
-      "Artemis Fowl",
-      [
-        "Mrs Henderson Presents",
-        "Mrs. Henderson Presents"
-      ],
-      "Hamlet",
-      [
-        "The Second Best Exotic Marigold Hotel",
-        "Best Exotic Marigold Hotel 2",
-        "Second Best Exotic Marigold Hotel",
-        "The Best Exotic Marigold Hotel 2"
-      ],
-      [
-        "Mrs Brown",
-        "Mrs. Brown"
-      ],
-      "Tea with Mussolini",
-      "Tulip Fever",
-      [
-        "The Importance of Being Earnest",
-        "Importance of Being Earnest"
-      ],
-      "Ladies in Lavender",
-      [
-        "Into the Arms of Strangers: Stories of the Kindertransport",
-        "Into the Arms of Strangers",
-        "Stories of the Kindertransport"
-      ],
-      "Red Joan",
-      "84 Charing Cross Road",
-      "Wetherby",
-      "Blithe Spirit",
-      [
-        "Six Minutes to Midnight",
-        "Six Minutes To Midnight"
-      ],
-      [
-        "A Study in Terror",
-        "Study in Terror"
-      ],
-      [
-        "A Handful of Dust",
-        "Handful of Dust"
-      ],
-      "All Is True",
-      [
-        "Jack and Sarah",
-        "Jack & Sarah"
-      ],
-      [
-        "The Third Secret",
-        "Third Secret"
-      ],
-      "Four in the Morning",
-      [
-        "The Angelic Conversation",
-        "Angelic Conversation"
-      ],
-      "Rage",
-      [
-        "The Cherry Orchard",
-        "Cherry Orchard"
-      ],
-      "Dead Cert",
-      "Macbeth",
-      "Luther",
-      "He Who Rides a Tiger",
-      [
-        "The Last of the Blonde Bombshells",
-        "Last of the Blonde Bombshells"
-      ],
-      "Stars in Shorts",
-      "Friend Request Pending",
-      "Henry VI, Part 1",
-      "Richard III",
-      "Off the Rails",
-      [
-        "Saigon: Year of the Cat",
-        "Year of the Cat"
-      ]
-    ],
-    "reject": [
-      "Machete",
-      "The Beast"
-    ],
-    "explanation": "64 answers, including Skyfall, Pirates of the Caribbean: On Stranger Tides, Shakespeare in Love, Spectre, Casino Royale, Quantum of Solace.",
-    "source": "https://en.wikipedia.org/wiki/Judi_Dench",
-    "bankId": "actor-judi-dench"
-  },
-  {
-    "id": "practice-04",
-    "date": "practice",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "geography",
-    "question": "A country that uses the euro",
-    "answers": [
-      [
-        "France",
-        "FR",
-        "FRA",
-        "French Republic",
-        "Francia",
-        "République française"
-      ],
-      [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
-      ],
-      [
-        "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
-      ],
-      [
-        "Finland",
-        "Suomi",
-        "Finnia",
-        "Land of Thousand Lakes",
-        "Republic of Finland",
-        "Republiken Finland",
-        "Suomen tasavalta",
-        "FI",
-        "FIN"
-      ],
-      [
-        "Spain",
-        "ES",
-        "Kingdom of Spain",
-        "ESP"
-      ],
-      [
-        "Belgium",
-        "BEL",
-        "BE",
-        "Kingdom of Belgium"
-      ],
-      [
-        "Greece",
-        "GR",
-        "Hellas",
-        "Hellenic Republic",
-        "Greek Republic",
-        "GRC",
-        "GRE",
-        "Ellada"
-      ],
-      [
-        "Portugal",
-        "República Portuguesa",
-        "POR",
-        "Portuguese Republic",
-        "PT",
-        "PRT"
-      ],
-      [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
-      ],
-      [
-        "Bulgaria",
-        "Republic of Bulgaria",
-        "BG",
-        "BGR",
-        "BUL",
-        "Bulgarian Republic"
-      ],
-      [
-        "Croatia",
-        "RH",
-        "HR",
-        "Republic of Croatia",
-        "CRO",
-        "HRV"
-      ],
-      [
-        "Estonia",
-        "Estland",
-        "Eesti Vabariik",
-        "Republic of Estonia",
-        "EE",
-        "EST",
-        "Eesti"
-      ],
-      [
-        "Lithuania",
-        "LT",
-        "LTU",
-        "Lietuvos Respublika",
-        "LR",
-        "Republic of Lithuania"
-      ],
-      [
-        "Vatican City",
-        "Vatican",
-        "Holy See",
-        "VA",
-        "VAT",
-        "Civitas Vaticana",
-        "The Vatican",
-        "Papal State",
-        "Città del Vaticano",
-        "State of Vatican City",
-        "Stato della Città del Vaticano",
-        "Status Civitatis Vaticanae",
-        "Vatican City State"
-      ],
-      [
-        "Ireland",
-        "Republic of Ireland",
-        "IR",
-        "Southern Ireland",
-        "IRL",
-        "Irish Republic",
-        "IE",
-        "Hibernia",
-        "Irlandia",
-        "Irlanda",
-        "Éire"
-      ],
-      [
-        "Slovakia",
-        "SVK",
-        "SK",
-        "SR",
-        "Slovak Republic"
-      ],
-      [
-        "Latvia",
-        "LAT",
-        "LV",
-        "Latveja",
-        "Latvejas Republika",
-        "Latvian Republic",
-        "Latvija",
-        "Latvijas Republika",
-        "Leţmо̄",
-        "Leţmо̄ Vabāmо̄",
-        "Republic of Latvia",
-        "LVA"
-      ],
-      [
-        "Luxembourg",
-        "LU",
-        "LUX",
-        "Grand Duchy of Luxembourg",
-        "Luxemburg"
-      ],
-      [
-        "Andorra",
-        "AND",
-        "AD",
-        "Principality of Andorra",
-        "Principality of the Valleys of Andorra"
-      ],
-      [
-        "Slovenia",
-        "SI",
-        "Slovenija",
-        "Republika Slovenija",
-        "Republic of Slovenia",
-        "SLO",
-        "SVN"
-      ],
-      [
-        "Cyprus",
-        "Republic of Cyprus",
-        "Greek Administration of Southern Cyprus",
-        "Greek Cypriot State",
-        "CY",
-        "CYP"
-      ],
-      [
-        "Malta",
-        "Republic of Malta",
-        "MLT",
-        "MT"
-      ],
-      [
-        "Montenegro",
-        "Republic of Montenegro",
-        "ME",
-        "MNE",
-        "Cernogoria"
-      ],
-      [
-        "Monaco",
-        "MC",
-        "MCO",
-        "Fort-Hercule",
-        "Mùnegu",
-        "Principality and Diocese of Monaco",
-        "Principality of Monaco",
-        "Principato di Monaco",
-        "Principatu de Mu̍negu",
-        "Prinçipatu de Mùnegu",
-        "Principauté de Monaco",
-        "MON"
-      ],
-      [
-        "San Marino",
-        "SM",
-        "Most Serene Republic of San Marino",
-        "SMR"
-      ],
-      [
-        "Kosovo",
-        "Republic of Kosovo",
-        "RKS",
-        "Kosova",
-        "KOS",
-        "KV",
-        "XK",
-        "XKX"
-      ],
-      [
-        "Netherlands",
-        "Kingdom of the Netherlands",
-        "Holland",
-        "The Netherlands",
-        "Koninkrijk der Nederlanden",
-        "Reino Hulandes",
-        "the Netherlands",
-        "NL",
-        "Nederlanden",
-        "NED",
-        "Kingdom of Netherlands"
-      ]
-    ],
-    "reject": [
-      "Australia",
-      "Iceland",
-      "Erie"
-    ],
-    "explanation": "27 answers, including France, Italy, Germany, Finland, Spain, Belgium.",
-    "source": "https://en.wikipedia.org/wiki/Euro",
-    "bankId": "org-a-country-that-uses-the-euro"
-  },
-  {
-    "id": "practice-05",
-    "date": "practice",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film directed by Hayao Miyazaki",
-    "answers": [
-      [
-        "Spirited Away",
-        "Sen to Chihiro no Kamikakushi"
-      ],
-      [
-        "Princess Mononoke",
-        "Mononoke-hime"
-      ],
-      [
-        "My Neighbor Totoro",
-        "Tonari no Totoro"
-      ],
-      [
-        "Howl's Moving Castle",
-        "Howl no Ugoku Shiro"
-      ],
-      [
-        "Castle in the Sky",
-        "Laputa",
-        "Laputa: Castle in the Sky",
-        "Tenkū no Shiro Laputa",
-        "Tenkuu no Shiro Laputa"
-      ],
-      [
-        "Ponyo",
-        "Gake no ue no Ponyo",
-        "Ponyo on the Cliff by the Sea"
-      ],
-      "Nausicaä of the Valley of the Wind",
-      [
-        "Porco Rosso",
-        "Kurenai no Buta"
-      ],
-      [
-        "Kiki's Delivery Service",
-        "Kiki the Little Witch",
-        "Majo no Takkyūbin",
-        "Majo no Takkyuubin",
-        "Witch Delivery Service"
-      ],
-      [
-        "The Wind Rises",
-        "Kaze Tachinu",
-        "Wind Rises"
-      ],
-      [
-        "The Boy and the Heron",
-        "How Do You Live?",
-        "Kimitachi wa Do Ikiru ka"
-      ],
-      [
-        "The Castle of Cagliostro",
-        "Cliff Hanger",
-        "Castle of Cagliostro",
-        "Lupin III: The Castle of Cagliostro",
-        "Lupin the 3rd: The Castle of Cagliostro",
-        "Lupin the Third: The Castle of Cagliostro"
-      ],
-      "On Your Mark",
-      [
-        "Boro the Caterpillar",
-        "Kemushi no Boro"
-      ],
-      "Mizugumo Monmon",
-      [
-        "Kūsō no Sora Tobu Kikaitachi",
-        "Kuusou no Sora Tobu Kikaitachi"
-      ],
-      [
-        "Looking for a Home",
-        "Yadosagashi"
-      ],
-      [
-        "The Whale Hunt",
-        "Kujiratori"
-      ],
-      [
-        "Koro's Big Day Out",
-        "Koro no Daisanpo"
-      ],
-      "Hoshi o Katta Hi",
-      [
-        "Nandarō",
-        "Nandarou"
-      ],
-      [
-        "Yuki's Sun",
-        "Yuki no Taiyō"
-      ]
-    ],
-    "explanation": "22 answers, including Spirited Away, Princess Mononoke, My Neighbor Totoro, Howl's Moving Castle, Castle in the Sky, Ponyo.",
-    "source": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
-    "bankId": "director-hayao-miyazaki"
-  },
-  {
-    "id": "practice-06",
-    "date": "practice",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "music & film",
-    "question": "A member of the Doors",
-    "answers": [
-      [
-        "Jim Morrison",
-        "James Morrison",
-        "Jimbo",
-        "Lizard King",
-        "The Lizard King",
-        "James Douglas Morrison",
-        "James Douglas \"Jim\" Morrison",
-        "Mojo Risin",
-        "Mr. Mojo Risin'",
-        "Morrison",
-        "Jim"
-      ],
-      [
-        "Ray Manzarek",
-        "Raymond Daniel Manczarek",
-        "Raymond Daniel Manzarek",
-        "Raymond Manzarek",
-        "Manzarek",
-        "Ray"
-      ],
-      [
-        "John Densmore",
-        "John Paul Densmore",
-        "Densmore",
-        "John"
-      ],
-      [
-        "Robby Krieger",
-        "Robert Alan Krieger",
-        "Krieger",
-        "Robby"
-      ]
-    ],
-    "explanation": "Jim Morrison, Ray Manzarek, John Densmore and Robby Krieger.",
-    "source": "https://en.wikipedia.org/wiki/The_Doors",
-    "bankId": "band-the-doors"
+    "explanation": "16 answers, including Pulp Fiction, Inglourious Basterds, Django Unchained, Reservoir Dogs, Once Upon a Time in Hollywood, Sin City.",
+    "source": "https://en.wikipedia.org/wiki/Quentin_Tarantino",
+    "bankId": "director-quentin-tarantino"
   },
   {
     "id": "practice-07",
     "date": "practice",
     "round": 7,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "An Indiana Jones film",
+    "category": "geography",
+    "question": "An Australian state or territory capital",
     "answers": [
-      "Raiders of the Lost Ark",
-      [
-        "Indiana Jones and the Temple of Doom",
-        "Temple of Doom"
-      ],
-      [
-        "Indiana Jones and the Last Crusade",
-        "Last Crusade"
-      ],
-      [
-        "Indiana Jones and the Kingdom of the Crystal Skull",
-        "Kingdom of the Crystal Skull",
-        "Crystal Skull"
-      ],
-      [
-        "Indiana Jones and the Dial of Destiny",
-        "Dial of Destiny"
-      ]
+      "Sydney",
+      "Canberra",
+      "Melbourne",
+      "Perth",
+      "Brisbane",
+      "Adelaide",
+      "Hobart",
+      "Darwin"
     ],
-    "explanation": "Five, from Raiders of the Lost Ark (1981) to Dial of Destiny (2023).",
-    "source": "https://en.wikipedia.org/wiki/Indiana_Jones",
-    "bankId": "hand-indiana-jones-film"
+    "reject": [
+      "Auckland",
+      "Cairns",
+      "Alice Springs",
+      "Cabrera"
+    ],
+    "explanation": "Sydney, Melbourne, Brisbane, Perth, Adelaide, Hobart, Darwin and Canberra.",
+    "source": "https://en.wikipedia.org/wiki/States_and_territories_of_Australia",
+    "bankId": "hand-australian-state-or-territory-capital"
   },
   {
     "id": "practice-08",
     "date": "practice",
     "round": 8,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A film directed by Gore Verbinski",
+    "category": "history",
+    "question": "An American winner of the Nobel Peace Prize",
     "answers": [
       [
-        "Pirates of the Caribbean: The Curse of the Black Pearl",
-        "Curse of the Black Pearl",
-        "PotC 1",
-        "POTC1",
-        "The Curse of the Black Pearl",
-        "Pirates of the Caribbean"
+        "Barack Obama",
+        "Barack H Obama",
+        "Barack H. Obama",
+        "Barack Hussein Obama",
+        "Barak Obama",
+        "Barry Obama",
+        "Barack Obama II",
+        "B. H. Obama",
+        "B. H. Obama II",
+        "Barakat-ul-Husayn Obama",
+        "Barry Soetoro",
+        "Barack Hussein Obama II",
+        "Obama"
       ],
       [
-        "Pirates of the Caribbean: At World's End",
-        "At World's End",
-        "Pirates of the Caribbean 3: At World's End",
-        "PotC 3",
-        "POTC3",
-        "Pirates of the Caribbean"
+        "Martin Luther King Jr.",
+        "Michael King",
+        "Dr. King",
+        "M. L. King",
+        "M.L. King",
+        "Martin Luther King",
+        "Martin Luther King Junior",
+        "Michael King Jr.",
+        "Michael King Junior",
+        "ML King",
+        "MLK",
+        "Rev. Dr. Martin Luther King Jr.",
+        "The Rev. Dr. Martin Luther King Jr.",
+        "King"
       ],
       [
-        "Pirates of the Caribbean: Dead Man's Chest",
-        "Dead Man's Chest",
-        "PotC 2",
-        "POTC2",
-        "Pirates of the Caribbean"
-      ],
-      "Rango",
-      [
-        "The Ring",
-        "Ring"
+        "Jimmy Carter",
+        "James E. Carter",
+        "James E. Carter Jr.",
+        "James Earl Carter",
+        "James Earl Carter Jr.",
+        "James Carter",
+        "39th President of the United States",
+        "Carter"
       ],
       [
-        "The Lone Ranger",
-        "Lone Ranger"
+        "Theodore Roosevelt",
+        "Teddy Roosevelt",
+        "Theodore Roosevelt Jr.",
+        "T. Roosevelt",
+        "Roosevelt"
       ],
       [
-        "The Mexican",
-        "Mexican"
+        "Woodrow Wilson",
+        "T. Wilson",
+        "President Wilson",
+        "Thomas Woodrow Wilson",
+        "T. W. Wilson",
+        "T. Woodrow Wilson",
+        "Thomas W. Wilson",
+        "Wilson"
       ],
       [
-        "A Cure for Wellness",
-        "Cure for Wellness",
-        "The Cure for Wellness"
+        "Henry Kissinger",
+        "Henry A. Kissinger",
+        "Kissinger",
+        "Heinz Alfred Kissinger",
+        "Heinz Kissinger",
+        "Henry Alfred Kissinger"
       ],
       [
-        "Mouse Hunt",
-        "MouseHunt",
-        "Mousehunt"
+        "Al Gore",
+        "Gore",
+        "Albert Gore",
+        "Al Gore Jr.",
+        "Albert Arnold \"Al\" Gore Jr.",
+        "Albert Arnold Gore",
+        "Albert Arnold Gore Jr.",
+        "Albert Gore Jr."
       ],
       [
-        "The Weather Man",
-        "Weather Man"
+        "Linus Pauling",
+        "Linus C. Pauling",
+        "Linus Carl Pauling",
+        "Pauling"
       ],
-      "Good Luck, Have Fun, Don't Die",
       [
-        "Sadako 3D",
-        "Sadako"
+        "Elie Wiesel",
+        "A-7713",
+        "Élie Wiesel",
+        "Eliezer Wiesel",
+        "Wiesel"
+      ],
+      [
+        "George C. Marshall",
+        "George Marshall",
+        "George Catlett Marshall",
+        "Marshall"
+      ],
+      [
+        "Jane Addams",
+        "Jane Laura Addams",
+        "Laura Jane Addams",
+        "Addams"
+      ],
+      [
+        "Emily Greene Balch",
+        "Emily Balch",
+        "Emily G. Balch",
+        "Balch"
+      ],
+      [
+        "Norman Borlaug",
+        "Norman E. Borlaug",
+        "Norman Ernest Borlaug",
+        "Borlaug"
+      ],
+      [
+        "Jody Williams",
+        "Williams"
+      ],
+      [
+        "Maria Ressa",
+        "Maria A. Ressa",
+        "Maria Angelita Aycardo Ressa",
+        "Maria Angelita Ressa",
+        "Ressa"
+      ],
+      [
+        "Charles G. Dawes",
+        "C. G. Dawes",
+        "Charles Dawes",
+        "Charles Gates Dawes",
+        "Chas. G. Dawes",
+        "Dawes"
+      ],
+      [
+        "Ralph Bunche",
+        "Ralph J. Bunche",
+        "Ralph Johnson Bunche",
+        "Bunche"
+      ],
+      [
+        "Cordell Hull",
+        "Hull"
+      ],
+      [
+        "Elihu Root",
+        "Hon. Elihu Root",
+        "Root"
+      ],
+      [
+        "Frank B. Kellogg",
+        "Frank Billings Kellogg",
+        "Frank Kellogg",
+        "Kellogg"
+      ],
+      [
+        "Nicholas Murray Butler",
+        "Nicholas Butler",
+        "Nicholas M. Butler",
+        "Butler"
+      ],
+      [
+        "John Mott",
+        "John Raleigh Mott",
+        "Mott"
       ]
     ],
-    "explanation": "12 answers, including Pirates of the Caribbean: The Curse of the Black Pearl, Pirates of the Caribbean: At World's End, Pirates of the Caribbean: Dead Man's Chest, Rango, The Ring, The Lone Ranger.",
-    "source": "https://en.wikipedia.org/wiki/Gore_Verbinski",
-    "bankId": "director-gore-verbinski"
+    "explanation": "22 answers, including Barack Obama, Martin Luther King Jr., Jimmy Carter, Theodore Roosevelt, Woodrow Wilson, Henry Kissinger.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates",
+    "bankId": "nobel-an-american-winner-of-the-nobel-peace-prize"
   },
   {
     "id": "practice-09",
@@ -1155,108 +578,103 @@
     "round": 9,
     "difficulty": "medium",
     "category": "sport & games",
-    "question": "A club that won the Premier League in the 2010s",
+    "question": "An Italian car maker",
     "answers": [
-      "Chelsea",
-      [
-        "Manchester United",
-        "Man United",
-        "Man Utd"
-      ],
-      [
-        "Manchester City",
-        "Man City"
-      ],
-      [
-        "Leicester City",
-        "Leicester"
-      ]
+      "Ferrari",
+      "Fiat",
+      "Lamborghini",
+      "Alfa Romeo",
+      "Maserati",
+      "Lancia",
+      "Iveco",
+      "Abarth",
+      "De Tomaso",
+      "Pagani"
     ],
     "reject": [
-      "Liverpool",
-      "Arsenal"
+      "Porsche"
     ],
-    "explanation": "Man City (four), Chelsea (three), Man United (two) and Leicester (2016).",
-    "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
-    "bankId": "hand-club-that-won-the-premier-league-in-the-2010s"
+    "explanation": "10 answers, including Ferrari, Fiat, Lamborghini, Alfa Romeo, Maserati, Lancia.",
+    "source": "https://en.wikipedia.org/wiki/Automotive_industry_in_Italy",
+    "bankId": "hand-italian-car-maker"
   },
   {
     "id": "practice-10",
     "date": "practice",
     "round": 10,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A US state that borders North Carolina",
+    "category": "music & film",
+    "question": "An actor who has played the Joker on screen",
     "answers": [
       [
-        "Virginia",
-        "VA",
-        "Old Dominion",
-        "Commonwealth of Virginia",
-        "State of Virginia",
-        "US-VA",
-        "Va."
+        "Jack Nicholson",
+        "Nicholson"
       ],
       [
-        "Georgia",
-        "State of Georgia",
-        "The Empire State of the South",
-        "The Goober State",
-        "The Peach State",
-        "GA",
-        "US-GA"
+        "Heath Ledger",
+        "Ledger"
       ],
       [
-        "Tennessee",
-        "TN",
-        "State of Tennessee",
-        "Tenn.",
-        "The Volunteer State",
-        "US-TN",
-        "Volunteer State"
+        "Joaquin Phoenix",
+        "Phoenix"
       ],
       [
-        "South Carolina",
-        "S.C.",
-        "SC",
-        "S. C.",
-        "Palmetto State",
-        "State of South Carolina",
-        "US-SC"
-      ]
+        "Jared Leto",
+        "Leto"
+      ],
+      [
+        "Mark Hamill",
+        "Hamill"
+      ],
+      [
+        "Cesar Romero",
+        "Romero"
+      ],
+      [
+        "Barry Keoghan",
+        "Keoghan"
+      ],
+      "Cameron Monaghan"
     ],
-    "explanation": "Virginia, Georgia, Tennessee and South Carolina.",
-    "source": "https://en.wikipedia.org/wiki/North_Carolina",
-    "bankId": "us-border-north-carolina"
+    "reject": [
+      "Christian Bale"
+    ],
+    "explanation": "Romero, Nicholson, Ledger, Leto, Phoenix and Keoghan, and Mark Hamill's voice.",
+    "source": "https://en.wikipedia.org/wiki/Joker_in_other_media",
+    "bankId": "hand-actor-who-has-played-the-joker-on-screen"
   },
   {
     "id": "practice-11",
     "date": "practice",
     "round": 11,
     "difficulty": "hard",
-    "category": "words",
-    "question": "A book by Charlotte Brontë",
+    "category": "geography",
+    "question": "A country that borders Finland",
     "answers": [
       [
-        "Jane Eyre",
-        "Jane Eyre: An Autobiography"
-      ],
-      "Villette",
-      [
-        "Shirley",
-        "Shirley: A Tale"
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
       ],
       [
-        "The Professor",
-        "The Professor: A Tale"
+        "Norway",
+        "NOR",
+        "NO",
+        "Kingdom of Norway"
       ],
-      "Poems by Currer, Ellis, and Acton Bell",
-      "Emma Brown",
-      "A Book of Ryhmes"
+      [
+        "Sweden",
+        "Kingdom of Sweden",
+        "SE",
+        "Swedish Kingdom",
+        "SWE"
+      ]
     ],
-    "explanation": "Jane Eyre, Villette, Shirley, The Professor, Poems by Currer, Ellis, and Acton Bell, Emma Brown and A Book of Ryhmes.",
-    "source": "https://en.wikipedia.org/wiki/Charlotte_Bront%C3%AB",
-    "bankId": "author-charlotte-bronte"
+    "explanation": "3 neighbours: Russia, Norway and Sweden.",
+    "source": "https://en.wikipedia.org/wiki/Finland",
+    "bankId": "borders-finland"
   },
   {
     "id": "practice-12",
@@ -1264,178 +682,82 @@
     "round": 12,
     "difficulty": "hard",
     "category": "music & film",
-    "question": "A Best Supporting Actress Oscar winner in the 2000s",
+    "question": "An album by Radiohead",
     "answers": [
+      "OK Computer",
+      "Kid A",
+      "In Rainbows",
+      "Pablo Honey",
+      "The Bends",
+      "Amnesiac",
       [
-        "Angelina Jolie",
-        "Angelina Jolie Pitt",
-        "Angelina Jolie Voight",
-        "Jolie"
+        "Hail to the Thief",
+        "Hail to the Thief (Live Recordings 2003—2009)"
+      ],
+      "The King of Limbs",
+      "A Moon Shaped Pool",
+      "Airbag / How Am I Driving?",
+      [
+        "I Might Be Wrong: Live Recordings",
+        "I Might Be Wrong - Live Recordings",
+        "I Might Be Wrong",
+        "Live Recordings"
       ],
       [
-        "Cate Blanchett",
-        "Catherine Blanchett",
-        "Catherine Élise Blanchett",
-        "Blanchett"
+        "Com Lag",
+        "COM LAG"
       ],
+      "Itch",
+      "No Surprises/Running from Demons",
       [
-        "Penélope Cruz",
-        "Penelope Cruz",
-        "Penelope Cruz Sanchez",
-        "Penélope Cruz Sánchez",
-        "Cruz"
+        "OK Computer OKNOTOK 1997 2017",
+        "OK Computer OKNOTOK 1997-2017",
+        "OKNOTOK",
+        "OKNOTOK 1997 2017"
       ],
+      "TKOL RMX 1234567",
       [
-        "Catherine Zeta-Jones",
-        "Catherine Jones",
-        "Catherine Douglas",
-        "Catherine Zeta Jones",
-        "Catherine Zeta-Jones Douglas",
-        "Katherine Zeta-Jones Douglas",
-        "Zeta-Jones"
+        "MiniDiscs",
+        "MiniDiscs (Hacked)"
       ],
+      "In Rainbows – From the Basement",
+      "Kid A Mnesia",
+      "7 Television Commercials",
+      "Live at the Astoria",
       [
-        "Judi Dench",
-        "Dame Judi Dench",
-        "Dame Judith Olivia Dench",
-        "Judith Olivia Dench",
-        "Dench"
+        "The King of Limbs: Live from the Basement",
+        "The King of Limbs",
+        "Live from the Basement"
       ],
-      [
-        "Renée Zellweger",
-        "Renee Kathleen Zellweger",
-        "Renée Kathleen Zellweiger",
-        "Renée Kathleen Zellweger",
-        "Renee Zellweger",
-        "Zellweger"
-      ],
-      [
-        "Rachel Weisz",
-        "Rachel Hannah Weisz",
-        "Weisz"
-      ],
-      [
-        "Jennifer Connelly",
-        "Jennifer Lynn Connelly",
-        "Connelly"
-      ],
-      [
-        "Tilda Swinton",
-        "Katherine Matilda \"Tilda\" Swinton",
-        "Katherine Matilda Swinton",
-        "Swinton"
-      ],
-      [
-        "Jennifer Hudson",
-        "J.Hud",
-        "Jennifer Kate Hudson",
-        "Hudson"
-      ],
-      [
-        "Marcia Gay Harden",
-        "Harden"
-      ],
-      [
-        "Mo'Nique",
-        "Imes",
-        "Mo'Nique Imes",
-        "Monique Imes"
-      ]
+      "Live in Praha"
     ],
-    "explanation": "12 answers, including Angelina Jolie, Cate Blanchett, Penélope Cruz, Catherine Zeta-Jones, Judi Dench, Renée Zellweger.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Supporting_Actress",
-    "bankId": "oscar-academy-award-for-best-supporting-actress-2000"
+    "reject": [
+      "Ben"
+    ],
+    "explanation": "24 answers, including OK Computer, Kid A, In Rainbows, Pablo Honey, The Bends, Amnesiac.",
+    "source": "https://en.wikipedia.org/wiki/Radiohead_discography",
+    "bankId": "album-radiohead"
   },
   {
     "id": "practice-13",
     "date": "practice",
     "round": 13,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A Best Director Oscar winner in the 2000s",
+    "category": "science",
+    "question": "A gas that makes up more than 0.5% of dry air",
     "answers": [
-      [
-        "Steven Spielberg",
-        "Spielberg",
-        "Steven Allan Spielberg"
-      ],
-      [
-        "Clint Eastwood",
-        "Clinton Eastwood",
-        "Clinton Eastwood Jr.",
-        "Eastwood"
-      ],
-      [
-        "Martin Scorsese",
-        "Scorsese",
-        "Martin Charles Scorsese",
-        "Martin Marcantonio Luciano Scorsese",
-        "Marty Scorsese"
-      ],
-      [
-        "Roman Polanski",
-        "Polanski",
-        "Rajmund Roman Thierry Polański",
-        "Raymond Roman Thierry Liebling",
-        "Raymond Roman Thierry Polański"
-      ],
-      [
-        "Peter Jackson",
-        "Sir Peter Jackson",
-        "Peter Robert Jackson",
-        "Sir Peter Robert Jackson",
-        "Jackson"
-      ],
-      [
-        "Ang Lee",
-        "Lee Ang",
-        "Lee"
-      ],
-      [
-        "Steven Soderbergh",
-        "Peter Andrews",
-        "Mary Ann Bernard",
-        "Steven Andrew Soderbergh",
-        "Soderbergh"
-      ],
-      [
-        "Danny Boyle",
-        "Boyle"
-      ],
-      [
-        "Kathryn Bigelow",
-        "Kathryn Ann Bigelow",
-        "Bigelow"
-      ],
-      [
-        "Ron Howard",
-        "Ronald William Howard",
-        "Howard"
-      ],
-      [
-        "Sam Mendes",
-        "Samuel Alexander \"Sam\" Mendes",
-        "Sir Samuel Alexander Mendes",
-        "Samuel Alexander Mendes",
-        "Mendes"
-      ],
-      [
-        "Joel Coen",
-        "Joel Cohen",
-        "Joel D. Coen",
-        "Joel Daniel Coen",
-        "Coen"
-      ],
-      [
-        "Ethan Coen",
-        "Ethan J. Coen",
-        "Ethan Jesse Coen",
-        "Coen"
-      ]
+      "Oxygen",
+      "Nitrogen",
+      "Argon"
     ],
-    "explanation": "13 answers, including Steven Spielberg, Clint Eastwood, Martin Scorsese, Roman Polanski, Peter Jackson, Ang Lee.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Director",
-    "bankId": "oscar-academy-award-for-best-director-2000"
+    "reject": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Helium"
+    ],
+    "explanation": "Nitrogen (78%), oxygen (21%) and argon (0.9%). Carbon dioxide is about 0.04%.",
+    "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+    "bankId": "hand-gas-that-makes-up-more-than-0-5-of-dry-air"
   },
   {
     "id": "practice-14",
@@ -1443,272 +765,263 @@
     "round": 14,
     "difficulty": "hard",
     "category": "music & film",
-    "question": "A film directed by Terry Gilliam",
+    "question": "A film directed by Taika Waititi",
     "answers": [
       [
-        "12 Monkeys",
-        "Twelve Monkeys"
-      ],
-      "Monty Python and the Holy Grail",
-      "Brazil",
-      "Fear and Loathing in Las Vegas",
-      [
-        "The Brothers Grimm",
-        "Brothers Grimm"
+        "Thor: Ragnarok",
+        "Thor 3",
+        "Thor Ragnarok"
       ],
       [
-        "The Fisher King",
-        "Fisher King"
+        "Thor: Love and Thunder",
+        "Thor 4",
+        "Love and Thunder"
+      ],
+      "Jojo Rabbit",
+      "What We Do in the Shadows",
+      "Klara and the Sun",
+      "Next Goal Wins",
+      "Hunt for the Wilderpeople",
+      "Boy",
+      [
+        "Eagle vs Shark",
+        "Eagle vs. Shark"
+      ],
+      "Team Thor",
+      "Two Cars, One Night",
+      "Akira",
+      [
+        "Team Thor: Part 2",
+        "Team Thor",
+        "Part 2"
       ],
       [
-        "The Imaginarium of Doctor Parnassus",
-        "Imaginarium of Doctor Parnassus"
-      ],
-      "Time Bandits",
-      [
-        "The Adventures of Baron Munchausen",
-        "Adventures of Baron Munchausen"
-      ],
-      [
-        "The Man Who Killed Don Quixote",
-        "Man Who Killed Don Quixote"
-      ],
-      [
-        "The Zero Theorem",
-        "Zero Theorem"
-      ],
-      "Jabberwocky",
-      "Tideland",
-      [
-        "The Crimson Permanent Assurance",
-        "Crimson Permanent Assurance"
-      ],
-      [
-        "The Wholly Family",
-        "Wholly Family"
-      ],
-      [
-        "Story Time",
-        "Storytime"
-      ],
-      "Miracle of Flight",
-      [
-        "The Legend of Hallowdega",
-        "Legend of Hallowdega"
+        "Team Darryl",
+        "Team Thor 3"
       ]
     ],
-    "explanation": "18 answers, including 12 Monkeys, Monty Python and the Holy Grail, Brazil, Fear and Loathing in Las Vegas, The Brothers Grimm, The Fisher King.",
-    "source": "https://en.wikipedia.org/wiki/Terry_Gilliam_filmography",
-    "bankId": "director-terry-gilliam"
+    "reject": [
+      "Thor"
+    ],
+    "explanation": "14 answers, including Thor: Ragnarok, Thor: Love and Thunder, Jojo Rabbit, What We Do in the Shadows, Klara and the Sun, Next Goal Wins.",
+    "source": "https://en.wikipedia.org/wiki/Taika_Waititi_filmography",
+    "bankId": "director-taika-waititi"
   },
   {
     "id": "practice-15",
     "date": "practice",
     "round": 15,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A Best Supporting Actor Oscar winner in the 2000s",
+    "category": "sport & games",
+    "question": "A ghost in Pac-Man",
     "answers": [
-      [
-        "Morgan Freeman",
-        "Morgan Porterfield Freeman",
-        "Freeman"
-      ],
-      [
-        "George Clooney",
-        "George Timothy Clooney",
-        "Clooney"
-      ],
-      [
-        "Michael Caine",
-        "Maurice Joseph Micklewhite",
-        "Sir Michael Caine",
-        "Maurice Joseph Micklewhite Jr.",
-        "Maurice Micklewhite",
-        "Maurice Micklewhite Jr.",
-        "Sir Maurice Joseph Micklewhite",
-        "Sir Maurice Joseph Micklewhite Jr.",
-        "Sir Maurice Micklewhite",
-        "Sir Maurice Micklewhite Jr.",
-        "Caine"
-      ],
-      [
-        "Heath Ledger",
-        "Heath Andrew Ledger",
-        "Heathcliff Andrew Ledger",
-        "Ledger"
-      ],
-      [
-        "Javier Bardem",
-        "Javier Ángel Encinas Bardem",
-        "Bardem"
-      ],
-      [
-        "Christoph Waltz",
-        "Waltz"
-      ],
-      [
-        "Alan Arkin",
-        "Alan Wolf Arkin",
-        "Arkin"
-      ],
-      [
-        "Benicio del Toro",
-        "Benicio Del Toro",
-        "Benicio Monserrate Rafael del Toro Sánchez",
-        "Toro",
-        "del Toro"
-      ],
-      [
-        "Tim Robbins",
-        "Timothy Francis Robbins",
-        "Robbins"
-      ],
-      [
-        "James Coburn",
-        "James Harrison Coburn III",
-        "Coburn"
-      ],
-      [
-        "Jim Broadbent",
-        "James \"Jim\" Broadbent",
-        "James Broadbent",
-        "Broadbent"
-      ],
-      [
-        "Chris Cooper",
-        "Coop",
-        "Christopher Cooper",
-        "Christopher W. \"Chris\" Cooper",
-        "Christopher W. Cooper",
-        "Christopher Walton \"Chris\" Cooper",
-        "Christopher Walton Cooper",
-        "Cooper"
-      ]
+      "Blinky",
+      "Pinky",
+      "Inky",
+      "Clyde"
     ],
-    "reject": [
-      "Michael Cimino"
-    ],
-    "explanation": "12 answers, including Morgan Freeman, George Clooney, Michael Caine, Heath Ledger, Javier Bardem, Christoph Waltz.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Supporting_Actor",
-    "bankId": "oscar-academy-award-for-best-supporting-actor-2000"
+    "explanation": "Blinky, Pinky, Inky and Clyde.",
+    "source": "https://en.wikipedia.org/wiki/Ghosts_(Pac-Man)",
+    "bankId": "hand-ghost-in-pac-man"
   },
   {
     "id": "practice-16",
     "date": "practice",
     "round": 16,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A Best Supporting Actress Oscar winner in the 2010s",
+    "category": "geography",
+    "question": "A country that borders Namibia",
     "answers": [
       [
-        "Penélope Cruz",
-        "Penelope Cruz",
-        "Penelope Cruz Sanchez",
-        "Penélope Cruz Sánchez",
-        "Cruz"
+        "South Africa",
+        "SA",
+        "RSA",
+        "R.S.A.",
+        "Republic of South Africa",
+        "ZA",
+        "ZAF"
       ],
       [
-        "Anne Hathaway",
-        "Anne Jacqueline Hathaway",
-        "Hathaway"
+        "Angola",
+        "AO",
+        "Ngola",
+        "ANG",
+        "Republic of Angola",
+        "AGO"
       ],
       [
-        "Viola Davis",
-        "Davis"
+        "Botswana",
+        "Lefatshe la Botswana",
+        "Republic of Botswana",
+        "BOT",
+        "BW",
+        "BWA"
       ],
       [
-        "Lupita Nyong'o",
-        "Lupita Amondi Nyong'o",
-        "Nyong'o"
-      ],
-      [
-        "Alicia Vikander",
-        "Alicia Amanda Vikander",
-        "Vikander"
-      ],
-      [
-        "Laura Dern",
-        "Laura Elizabeth Dern",
-        "Laura Elizabeth Dern-Harper",
-        "Dern",
-        "Dern-Harper",
-        "Dr. Ellie Sattler",
-        "L. Dern",
-        "L. Dern-Harper",
-        "L. E. Dern",
-        "L. E. Dern-Harper",
-        "Laura E. Dern",
-        "Laura E. Dern-Harper"
-      ],
-      [
-        "Patricia Arquette",
-        "Patricia Tiffany Arquette",
-        "Arquette"
-      ],
-      [
-        "Octavia Spencer",
-        "Octavia L. Spencer",
-        "Octavia Lenora Spencer",
-        "Spencer"
-      ],
-      [
-        "Allison Janney",
-        "Allison Brooks Janney",
-        "Janney"
-      ],
-      [
-        "Melissa Leo",
-        "Melissa Chessington Leo",
-        "Leo"
-      ],
-      [
-        "Regina King",
-        "Regina Rene King",
-        "King"
-      ],
-      [
-        "Mo'Nique",
-        "Imes",
-        "Mo'Nique Imes",
-        "Monique Imes"
+        "Zambia",
+        "Zed",
+        "ZED",
+        "ZAM",
+        "Republic of Zambia",
+        "ZM",
+        "ZMB"
       ]
     ],
-    "explanation": "12 answers, including Penélope Cruz, Anne Hathaway, Viola Davis, Lupita Nyong'o, Alicia Vikander, Laura Dern.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Supporting_Actress",
-    "bankId": "oscar-academy-award-for-best-supporting-actress-2010"
+    "reject": [
+      "South America"
+    ],
+    "explanation": "4 neighbours: South Africa, Angola, Botswana and Zambia.",
+    "source": "https://en.wikipedia.org/wiki/Namibia",
+    "bankId": "borders-namibia"
   },
   {
     "id": "practice-17",
     "date": "practice",
     "round": 17,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country that borders Togo",
+    "category": "music & film",
+    "question": "An album by Elton John",
     "answers": [
       [
-        "Ghana",
-        "GH",
-        "GHA",
-        "Republic of Ghana"
+        "Goodbye Yellow Brick Road",
+        "DJLPD 1001"
+      ],
+      "Empty Sky",
+      [
+        "Madman Across the Water",
+        "DJLPH 420",
+        "DJLPS 420",
+        "DJM 420"
       ],
       [
-        "Burkina Faso",
-        "BF",
-        "Republic of Burkina Faso",
-        "BFA"
+        "Honky Château",
+        "Honky Chateau"
       ],
       [
-        "Benin",
-        "Republic of Benin",
-        "BEN",
-        "Dahomey",
-        "BJ"
-      ]
+        "Captain Fantastic and the Brown Dirt Cowboy",
+        "DJLPX 1"
+      ],
+      [
+        "Tumbleweed Connection",
+        "DJLPS 410"
+      ],
+      [
+        "Blue Moves",
+        "ROSP 1"
+      ],
+      [
+        "Caribou",
+        "DJLPH 439"
+      ],
+      [
+        "Don't Shoot Me I'm Only the Piano Player",
+        "DJLPH 427"
+      ],
+      [
+        "Victim of Love",
+        "HISPD 125"
+      ],
+      [
+        "Rock of the Westies",
+        "DJLPH 464"
+      ],
+      "21 at 33",
+      "Jump Up!",
+      [
+        "A Single Man",
+        "TRAIN 1"
+      ],
+      "The One",
+      "Ice on Fire",
+      "Breaking Hearts",
+      "Made in England",
+      "Too Low for Zero",
+      "Sleeping with the Past",
+      "The Fox",
+      "Reg Strikes Back",
+      "Peachtree Road",
+      "Songs from the West Coast",
+      [
+        "Here and There",
+        "DJLPH 473"
+      ],
+      "The Big Picture",
+      "Leather Jackets",
+      "The Diving Board",
+      "The Captain & the Kid",
+      "Wonderful Crazy Night",
+      [
+        "Friends",
+        "Original Soundtrack From The Film \"Friends\"",
+        "PAS 6004",
+        "SPFL 269"
+      ],
+      [
+        "Greatest Hits",
+        "DJLPH 442",
+        "Elton John's Greatest Hits"
+      ],
+      [
+        "17-11-70",
+        "DJLPS 414"
+      ],
+      "Duets",
+      "The Union",
+      "Live in Australia with the Melbourne Symphony Orchestra",
+      "The Lockdown Sessions",
+      "Elton John's Greatest Hits Volume II",
+      "Greatest Hits 1970–2002",
+      "Love Songs",
+      "Rare Masters",
+      [
+        "To Be Continued...",
+        "To Be Continued"
+      ],
+      "Lady Samantha",
+      [
+        "Rocket Man: The Definitive Hits",
+        "Rocket Man",
+        "The Definitive Hits"
+      ],
+      "Elton John's Greatest Hits Vol. 3",
+      "Diamonds",
+      [
+        "The Road to El Dorado",
+        "The Road to El Dolado",
+        "The Road to El Dorado Soundtrack",
+        "The Road to Eldorado Soundtrack"
+      ],
+      [
+        "The Muse",
+        "The Muse – Original Motion Picture Soundtrack"
+      ],
+      "Who Believes in Angels?",
+      [
+        "Chartbusters Go Pop",
+        "Reg Dwight's Piano Goes Pop"
+      ],
+      "Good Morning to the Night",
+      "Greatest Hits 1976–1986",
+      "Dream Ticket",
+      "Live in Barcelona",
+      "Prologue",
+      [
+        "Elton: Jewel Box",
+        "Jewel Box"
+      ],
+      "The Night Time Concert",
+      "The Afternoon Concert",
+      "Live from Moscow 1979",
+      "Regimental Sgt. Zippo"
     ],
-    "explanation": "3 neighbours: Ghana, Burkina Faso and Benin.",
-    "source": "https://en.wikipedia.org/wiki/Togo",
-    "bankId": "borders-togo"
+    "reject": [
+      "Greatest Hits II",
+      "Blue Smoke",
+      "Live Songs"
+    ],
+    "explanation": "61 answers, including Goodbye Yellow Brick Road, Empty Sky, Madman Across the Water, Honky Château, Captain Fantastic and the Brown Dirt Cowboy, Tumbleweed Connection.",
+    "source": "https://en.wikipedia.org/wiki/Elton_John_discography",
+    "bankId": "album-elton-john"
   },
   {
     "id": "practice-18",
@@ -1716,83 +1029,397 @@
     "round": 18,
     "difficulty": "brutal",
     "category": "geography",
-    "question": "A US state that borders North Dakota",
+    "question": "A country the Brahmaputra flows through",
     "answers": [
       [
-        "Minnesota",
-        "Minn.",
-        "North Star State",
-        "State of Minnesota",
-        "US-MN",
-        "MN"
+        "India",
+        "Hindustan",
+        "Bharat",
+        "Bharata",
+        "Tianzhu",
+        "Hindoostan",
+        "Al Hind",
+        "IN",
+        "IND",
+        "Bharatvarsh",
+        "Tenjiku",
+        "Bharat Ganarajya",
+        "Indostan",
+        "Republic of India"
       ],
       [
-        "Montana",
-        "MT",
-        "Mont.",
-        "Big Sky Country",
-        "State of Montana",
-        "Treasure State",
-        "US-MT"
+        "China",
+        "People's Republic of China",
+        "Red China",
+        "PRC",
+        "Communist China",
+        "China PR",
+        "P.R.C.",
+        "PR China",
+        "The PRC",
+        "the People's Republic of China",
+        "Zhongguo"
       ],
       [
-        "South Dakota",
-        "SD",
-        "S. Dak.",
-        "S. Dakota",
-        "S.D.",
-        "SoDak",
-        "State of South Dakota",
-        "The Coyote State",
-        "The Mount Rushmore State",
-        "US-SD"
+        "Bangladesh",
+        "Country of Bengal",
+        "Land of Bengal",
+        "People's Republic of Bangladesh",
+        "BAN",
+        "BGD",
+        "BD",
+        "Bangla Desh"
+      ],
+      [
+        "Nepal",
+        "Palpa",
+        "Balbo",
+        "NP",
+        "Nekbal",
+        "Bal-bo",
+        "Bal-po'i yul",
+        "Bal-yul",
+        "Balpo",
+        "Balpo-yul",
+        "Federal Democratic Republic of Nepal",
+        "Naipál",
+        "Naipala",
+        "Naipála",
+        "Ne-pel",
+        "Necbal",
+        "Nehpal",
+        "Nei-pal",
+        "Nekpal",
+        "Népaal",
+        "Nepál",
+        "Népál",
+        "Nepall",
+        "Nepaul",
+        "Nercerri",
+        "Ni-po-lo",
+        "Ni-po-louo",
+        "Niepal",
+        "Nipal",
+        "Pa-eul-pou",
+        "Pa-le-pou",
+        "Pa-lo-pou",
+        "Pai-pou",
+        "Paï-pou",
+        "Palpou",
+        "NEP",
+        "NPL"
       ]
     ],
-    "explanation": "Minnesota, Montana and South Dakota.",
-    "source": "https://en.wikipedia.org/wiki/North_Dakota",
-    "bankId": "us-border-north-dakota"
+    "reject": [
+      "Indian"
+    ],
+    "explanation": "India, China, Bangladesh and Nepal.",
+    "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+    "bankId": "river-brahmaputra-river"
   },
   {
     "id": "practice-19",
     "date": "practice",
     "round": 19,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film directed by Lynne Ramsay",
+    "category": "history",
+    "question": "A Prime Minister of Australia",
     "answers": [
       [
-        "We Need to Talk About Kevin",
-        "'' We Need To Talk About Kevin ''"
+        "Julia Gillard",
+        "Julia Eileen Gillard",
+        "Prime Minister Gillard",
+        "The Honourable Julia Gillard MP",
+        "Gillard"
       ],
-      "You Were Never Really Here",
-      "Die My Love",
-      "Ratcatcher",
-      "Morvern Callar",
-      "Swimmer",
-      "Gasman",
-      "Polaris"
+      [
+        "Kevin Rudd",
+        "Kevin Michael Rudd",
+        "Lu Kewen",
+        "The Honorable Kevin Rudd",
+        "The Honorable Kevin Rudd AC",
+        "Rudd"
+      ],
+      [
+        "Scott Morrison",
+        "Scomo",
+        "ScoMo",
+        "Scott John Morrison",
+        "Morrison"
+      ],
+      [
+        "Anthony Albanese",
+        "Albo",
+        "Anthony Norman Albanese",
+        "Albanese"
+      ],
+      [
+        "Tony Abbott",
+        "Anthony John \"Tony\" Abbott",
+        "Anthony John Abbott",
+        "Abbott"
+      ],
+      [
+        "John Howard",
+        "John Winston Howard",
+        "The Honourable John Howard",
+        "Howard"
+      ],
+      [
+        "Malcolm Turnbull",
+        "Malcolm Bligh Turnbull",
+        "Turnbull"
+      ],
+      [
+        "Gough Whitlam",
+        "E. G. Whitlam",
+        "Edward Gough Whitlam",
+        "Whitlam"
+      ],
+      [
+        "Edmund Barton",
+        "Sir Edmund Barton",
+        "Toby Barton",
+        "Barton"
+      ],
+      [
+        "Bob Hawke",
+        "Robert James Lee \"Bob\" Hawke",
+        "Robert James Lee Hawke",
+        "The Honourable Bob Hawke",
+        "Hawke"
+      ],
+      [
+        "Paul Keating",
+        "Paul John Keating",
+        "The Honourable Paul Keating",
+        "Keating"
+      ],
+      [
+        "Alfred Deakin",
+        "The Honourable Alfred Deakin",
+        "Deakin"
+      ],
+      [
+        "Malcolm Fraser",
+        "John Malcolm Fraser",
+        "The Right Honourable Malcolm Fraser",
+        "Fraser"
+      ],
+      [
+        "Billy Hughes",
+        "William Hughes",
+        "The Right Honourable William Hughes",
+        "W.M. Hughes",
+        "William Morris \"Billy\" Hughes",
+        "William Morris Hughes",
+        "Hughes"
+      ],
+      [
+        "Harold Holt",
+        "Harold Edward Holt",
+        "The Right Honourable Harold Holt",
+        "Holt"
+      ],
+      [
+        "Robert Menzies",
+        "Sir Robert Menzies",
+        "Robert Gordon Menzies",
+        "Sir Robert Gordon Menzies",
+        "The Right Honourable Sir Robert Menzies",
+        "Menzies"
+      ],
+      [
+        "Chris Watson",
+        "John Christian Tanck",
+        "John Christian Watson",
+        "The Honourable John Christian Watson",
+        "Watson"
+      ],
+      [
+        "Andrew Fisher",
+        "The Right Honourable Andrew Fisher",
+        "Fisher"
+      ],
+      [
+        "John Curtin",
+        "John Joseph Curtin",
+        "The Right Honourable John Curtin",
+        "Curtin"
+      ],
+      [
+        "George Reid",
+        "Sir George Reid",
+        "George Houstoun Reid",
+        "Right Hon. G. H. Reid",
+        "Sir George Houston Reid",
+        "Sir George Houstoun Reid",
+        "The Right Honourable Sir George Reid",
+        "Reid"
+      ],
+      [
+        "William McMahon",
+        "Sir William McMahon",
+        "The Right Honourable Sir William McMahon",
+        "Billy McMahon",
+        "McMahon"
+      ],
+      [
+        "John Gorton",
+        "Sir John Gorton",
+        "Sir John Grey Gorton",
+        "The Right Honourable Sir John Gorton",
+        "Gorton"
+      ],
+      [
+        "Earle Page",
+        "Sir Earle Christmas Grafton Page",
+        "Sir Earle Page",
+        "The Right Honourable Sir Earle Page",
+        "Page"
+      ],
+      [
+        "Stanley Bruce",
+        "S. M. Bruce",
+        "Viscount Bruce of Melbourne",
+        "Stanley Melbourne Bruce",
+        "Bruce"
+      ],
+      [
+        "Joseph Cook",
+        "Sir Joseph Cook",
+        "The Right Honourable Sir Joseph Cook",
+        "Joseph Cooke",
+        "Cook"
+      ],
+      [
+        "Ben Chifley",
+        "Joseph Benedict Chifley",
+        "The Right Honourable Ben Chifley",
+        "Chifley"
+      ],
+      [
+        "James Scullin",
+        "James Henry Scullin",
+        "The Right Honourable James Scullin",
+        "Scullin"
+      ],
+      [
+        "Arthur Fadden",
+        "Sir Arthur William Fadden",
+        "Sir William Fadden",
+        "The Right Honourable Sir Arthur Fadden",
+        "Fadden"
+      ],
+      [
+        "Joseph Lyons",
+        "Joe Lyons",
+        "Joseph Aloysius Lyons",
+        "The Right Honourable Joseph Lyons",
+        "Lyons"
+      ],
+      [
+        "Frank Forde",
+        "Francis Michael Forde",
+        "The Right Honourable Frank Forde",
+        "Forde"
+      ],
+      [
+        "John McEwen",
+        "Sir John \"Black Jack\" McEwen",
+        "Sir John McEwen",
+        "The Right Honourable Sir John McEwen",
+        "McEwen"
+      ]
     ],
-    "explanation": "We Need to Talk About Kevin, You Were Never Really Here, Die My Love, Ratcatcher, Morvern Callar, Swimmer, Gasman and Polaris.",
-    "source": "https://en.wikipedia.org/wiki/Lynne_Ramsay",
-    "bankId": "director-lynne-ramsay"
+    "reject": [
+      "Robert Runcie"
+    ],
+    "explanation": "31 answers, including Julia Gillard, Kevin Rudd, Scott Morrison, Anthony Albanese, Tony Abbott, John Howard.",
+    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Australia",
+    "bankId": "office-a-prime-minister-of-australia"
   },
   {
     "id": "practice-20",
     "date": "practice",
     "round": 20,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "A book by David Walliams",
+    "category": "ideas & mind",
+    "question": "An Archbishop of Canterbury since 1900",
     "answers": [
-      "The Boy in the Dress",
-      "Gangsta Granny",
-      "Mr Stink",
-      "Grandpa's Great Escape",
-      "Ratburger",
-      "Awful Auntie"
+      [
+        "Justin Welby",
+        "Justin Portal Welby",
+        "Rt. Rev. Justin Portal Welby",
+        "Welby"
+      ],
+      [
+        "Rowan Williams",
+        "Rowan Douglas Williams",
+        "Baron Williams of Oystermouth",
+        "Lord Williams of Oystermouth",
+        "Williams"
+      ],
+      [
+        "Cosmo Gordon Lang",
+        "Cosmo Lang",
+        "William Cosmo Gordon Lang",
+        "Baron Lang of Lambeth",
+        "Lang"
+      ],
+      [
+        "William Temple",
+        "Most Rev. and Rt. Hon. William Temple",
+        "Temple"
+      ],
+      [
+        "George Carey",
+        "Baron Carey of Clifton",
+        "Lord Carey of Clifton",
+        "Carey"
+      ],
+      [
+        "Robert Runcie",
+        "Lord Runcie",
+        "Robert A. K. Runcie",
+        "Robert A. Kennedy Runcie",
+        "Robert Alexander K. Runcie",
+        "Robert Alexander Kennedy Runcie",
+        "Robert Alexander Runcie",
+        "Robert Kennedy Runcie",
+        "Runcie"
+      ],
+      [
+        "Randall Davidson",
+        "Randall Thomas Davidson",
+        "Davidson"
+      ],
+      [
+        "Michael Ramsey",
+        "Ramsey"
+      ],
+      [
+        "Geoffrey Fisher",
+        "Fisher"
+      ],
+      [
+        "Donald Coggan",
+        "Donald Lord Coggan",
+        "Frederick Donald Coggan",
+        "Coggan"
+      ],
+      [
+        "Frederick Temple",
+        "Archbishop of Canterbury",
+        "Most Rev. Frederick Temple",
+        "Temple"
+      ]
     ],
-    "explanation": "The Boy in the Dress, Gangsta Granny, Mr Stink, Grandpa's Great Escape, Ratburger and Awful Auntie.",
-    "source": "https://en.wikipedia.org/wiki/David_Walliams_bibliography",
-    "bankId": "author-david-walliams"
+    "reject": [
+      "Robert Menzies"
+    ],
+    "explanation": "11 answers, including Justin Welby, Rowan Williams, Cosmo Gordon Lang, William Temple, George Carey, Robert Runcie.",
+    "source": "https://en.wikipedia.org/wiki/Archbishop_of_Canterbury",
+    "bankId": "office-an-archbishop-of-canterbury-since-1900"
   }
 ]

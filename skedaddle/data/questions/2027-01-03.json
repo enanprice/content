@@ -5,981 +5,146 @@
     "round": 1,
     "difficulty": "easy",
     "category": "geography",
-    "question": "A national capital city beginning with T",
+    "question": "A national capital city beginning with C",
     "answers": [
       [
-        "Tokyo",
-        "Tokio",
-        "Edo",
-        "Tokei",
-        "Tokyo Prefecture",
-        "Tōkyō",
-        "Jedo",
-        "Tôkyô",
-        "Tokyo Metropolis",
-        "Tokyo Metropolitan prefecture",
-        "Tokyo-to",
-        "Tôkyô-to",
-        "Tōkyō-to",
-        "Yedo"
+        "Cairo",
+        "Qahira",
+        "al-Qāhira"
       ],
       [
-        "Tirana",
-        "Tiranë",
-        "Tirane"
+        "Copenhagen",
+        "Kobenhavn",
+        "Köbenhavn",
+        "Kbh.",
+        "Kopenhagen",
+        "CPH",
+        "København",
+        "KBH",
+        "Hafn"
       ],
       [
-        "Tehran",
-        "Ṭihrán",
-        "Teheran"
+        "Cape Town",
+        "Cape",
+        "Kaap",
+        "iKapa",
+        "Mother City",
+        "Tavern of the Seas",
+        "West side",
+        "Kaapstad"
       ],
       [
-        "Tallinn",
-        "Revel",
-        "Kolywan",
-        "Lindanäs",
-        "Lyndanisse",
-        "Reuel",
-        "Rewel",
-        "Reval"
+        "Caracas",
+        "Carracas",
+        "CCS",
+        "Santiago de León de Caracas"
       ],
+      "Canberra",
       [
-        "Tbilisi",
-        "Tblisi",
-        "Tiflis",
-        "Tbilissi",
-        "Tpilisi",
-        "Tpilissi"
+        "Chișinău",
+        "Chişinău",
+        "Kischinew",
+        "Kishinev",
+        "Chisinau",
+        "Chisnau",
+        "Keshenev",
+        "Keshinov",
+        "Khisinau",
+        "Kischiniov",
+        "Kiscinev",
+        "Kishinef",
+        "Kishinëv",
+        "Kişinev",
+        "Kišinìv",
+        "Kiszyniów",
+        "Kyshyniv"
       ],
+      "Conakry",
       [
-        "Taipei",
-        "Taihoku",
-        "City of Taipei",
-        "Tai Pei",
-        "Taibei",
-        "Taipei City",
-        "Tanshoui",
-        "The City of Azaleas",
-        "Taipak",
-        "Tâi-pak",
-        "Thòi-pet",
-        "Thoipet"
+        "Colombo",
+        "Koḷam̆ba"
       ],
+      "Castries",
       [
-        "Tashkent",
-        "Chach",
-        "Shosh",
-        "Binkath",
-        "Choch",
-        "Shash",
-        "Tashkand",
-        "Toshkent"
-      ],
-      [
-        "Tripoli",
-        "Tripoli, Libya",
-        "Tarabulus",
-        "Trablusgarp"
-      ],
-      "Tunis",
-      [
-        "Thimphu",
-        "Thimpu"
-      ],
-      "Tegucigalpa"
+        "Ciudad de la Paz",
+        "Oyala"
+      ]
     ],
-    "explanation": "11 answers, including Tokyo, Tirana, Tehran, Tallinn, Tbilisi, Taipei.",
+    "reject": [
+      "China",
+      "Colombia",
+      "Cabrera",
+      "Columbus"
+    ],
+    "explanation": "10 answers, including Cairo, Copenhagen, Cape Town, Caracas, Canberra, Chișinău.",
     "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
-    "bankId": "capital-letter-t"
+    "bankId": "capital-letter-c"
   },
   {
     "id": "2027-01-03-r02",
     "date": "2027-01-03",
     "round": 2,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film directed by James Cameron",
-    "answers": [
-      "Titanic",
-      [
-        "Avatar",
-        "Avatar 1",
-        "James Cameron's Avatar"
-      ],
-      [
-        "The Terminator",
-        "Terminator"
-      ],
-      [
-        "Terminator 2: Judgment Day",
-        "T2",
-        "Terminator 2",
-        "Terminator 2 – Judgement Day",
-        "Judgment Day"
-      ],
-      [
-        "Avatar: The Way of Water",
-        "Avatar II",
-        "Avatar 2",
-        "Avatar 2: The Way of Water",
-        "The Way of Water"
-      ],
-      "Aliens",
-      [
-        "Avatar: Fire and Ash",
-        "Avatar 3",
-        "Avatar III",
-        "Fire and Ash"
-      ],
-      "True Lies",
-      [
-        "The Abyss",
-        "Abyss"
-      ],
-      [
-        "Avatar 4",
-        "Avatar IV"
-      ],
-      [
-        "Piranha II: The Spawning",
-        "Piranha II",
-        "The Spawning"
-      ],
-      [
-        "Ghosts of the Abyss",
-        "Titanic 3D: Ghosts of the Abyss"
-      ],
-      [
-        "T2-3D: Battle Across Time",
-        "Terminator 2: 3D",
-        "Battle Across Time"
-      ],
-      "Aliens of the Deep",
-      "Xenogenesis",
-      "Expedition: Bismarck",
-      [
-        "Billie Eilish – Hit Me Hard and Soft: The Tour",
-        "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
-        "Hit Me Hard and Soft: The Tour",
-        "Billie Eilish – Hit Me Hard and Soft",
-        "The Tour"
-      ],
-      [
-        "Avatar 5",
-        "Avatar V"
-      ]
-    ],
-    "reject": [
-      "Alien 3"
-    ],
-    "explanation": "18 answers, including Titanic, Avatar, The Terminator, Terminator 2: Judgment Day, Avatar: The Way of Water, Aliens.",
-    "source": "https://en.wikipedia.org/wiki/James_Cameron_filmography",
-    "bankId": "director-james-cameron"
-  },
-  {
-    "id": "2027-01-03-r03",
-    "date": "2027-01-03",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "geography",
-    "question": "A country that borders Italy",
-    "answers": [
-      [
-        "France",
-        "FR",
-        "FRA",
-        "French Republic",
-        "Francia",
-        "République française"
-      ],
-      [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
-      ],
-      [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
-      ],
-      [
-        "Vatican City",
-        "Vatican",
-        "Holy See",
-        "VA",
-        "VAT",
-        "Civitas Vaticana",
-        "The Vatican",
-        "Papal State",
-        "Città del Vaticano",
-        "State of Vatican City",
-        "Stato della Città del Vaticano",
-        "Status Civitatis Vaticanae",
-        "Vatican City State"
-      ],
-      [
-        "Slovenia",
-        "SI",
-        "Slovenija",
-        "Republika Slovenija",
-        "Republic of Slovenia",
-        "SLO",
-        "SVN"
-      ],
-      [
-        "San Marino",
-        "SM",
-        "Most Serene Republic of San Marino",
-        "SMR"
-      ]
-    ],
-    "reject": [
-      "Slovakia",
-      "Australia"
-    ],
-    "explanation": "6 neighbours: France, Switzerland, Austria, Vatican City, Slovenia and San Marino.",
-    "source": "https://en.wikipedia.org/wiki/Italy",
-    "bankId": "borders-italy"
-  },
-  {
-    "id": "2027-01-03-r04",
-    "date": "2027-01-03",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film directed by Martin Scorsese",
-    "answers": [
-      [
-        "The Departed",
-        "Departed"
-      ],
-      "Taxi Driver",
-      [
-        "The Wolf of Wall Street",
-        "Wolf of Wall Street"
-      ],
-      [
-        "Goodfellas",
-        "GoodFellas",
-        "Wise Guy"
-      ],
-      "Shutter Island",
-      "Gangs of New York",
-      [
-        "The Aviator",
-        "Aviator"
-      ],
-      "Hugo",
-      "Raging Bull",
-      "Casino",
-      [
-        "The Irishman",
-        "I Heard You Paint Houses",
-        "Irishman"
-      ],
-      "Cape Fear",
-      "Killers of the Flower Moon",
-      [
-        "The Age of Innocence",
-        "Age of Innocence"
-      ],
-      [
-        "The Last Temptation of Christ",
-        "Last Temptation of Christ"
-      ],
-      "Mean Streets",
-      "Silence",
-      [
-        "The King of Comedy",
-        "King of Comedy"
-      ],
-      "Alice Doesn't Live Here Anymore",
-      [
-        "The Color of Money",
-        "Color of Money"
-      ],
-      "New York, New York",
-      "After Hours",
-      "Kundun",
-      "Bringing Out the Dead",
-      "New York Stories",
-      [
-        "The Last Waltz",
-        "Last Waltz"
-      ],
-      "Woodstock",
-      "Shine a Light",
-      "Boxcar Bertha",
-      [
-        "Who's That Knocking at My Door",
-        "I Call First",
-        "Who's That Knocking at My Door?"
-      ],
-      [
-        "George Harrison: Living in the Material World",
-        "George Harrison",
-        "Living in the Material World"
-      ],
-      "What Happens at Night",
-      [
-        "The Audition",
-        "Audition"
-      ],
-      [
-        "No Direction Home",
-        "No Direction Home: Bob Dylan"
-      ],
-      [
-        "The Big Shave",
-        "Big Shave"
-      ],
-      [
-        "What's a Nice Girl like You Doing in a Place like This?",
-        "What's a Nice Girl Like You Doing in a Place Like This?"
-      ],
-      "My Voyage to Italy",
-      "Italianamerican",
-      [
-        "A Letter to Elia",
-        "Letter to Elia"
-      ],
-      [
-        "It's Not Just You, Murray!",
-        "It's Not Just You"
-      ],
-      [
-        "American Boy: A Profile of Steven Prince",
-        "American Boy: A Profile of: Steven Prince",
-        "American Boy",
-        "A Profile of Steven Prince"
-      ],
-      [
-        "Street Scenes 1970",
-        "Street Scenes"
-      ],
-      "Public Speaking",
-      [
-        "The 50 Year Argument",
-        "50 Year Argument"
-      ],
-      [
-        "Made in Milan",
-        "Fatto a Milano"
-      ],
-      [
-        "The Key to Reserva",
-        "Key to Reserva"
-      ],
-      [
-        "The Irishman: In Conversation",
-        "The Irishman",
-        "In Conversation"
-      ]
-    ],
-    "reject": [
-      "Avatar"
-    ],
-    "explanation": "47 answers, including The Departed, Taxi Driver, The Wolf of Wall Street, Goodfellas, Shutter Island, Gangs of New York.",
-    "source": "https://en.wikipedia.org/wiki/Martin_Scorsese_filmography",
-    "bankId": "director-martin-scorsese"
-  },
-  {
-    "id": "2027-01-03-r05",
-    "date": "2027-01-03",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "words",
-    "question": "A character in Winnie-the-Pooh",
-    "answers": [
-      "Owl",
-      "Rabbit",
-      [
-        "Winnie-the-Pooh",
-        "Pooh",
-        "Winnie the Pooh"
-      ],
-      "Eeyore",
-      "Tigger",
-      "Christopher Robin",
-      "Roo",
-      "Heffalump",
-      "Piglet",
-      "Kanga",
-      "Woozle"
-    ],
-    "explanation": "Pooh, Piglet, Eeyore, Tigger, Rabbit, Owl, Kanga, Roo and Christopher Robin.",
-    "source": "https://en.wikipedia.org/wiki/Winnie-the-Pooh",
-    "bankId": "hand-character-in-winnie-the-pooh"
-  },
-  {
-    "id": "2027-01-03-r06",
-    "date": "2027-01-03",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "music & film",
-    "question": "A member of the Beach Boys",
-    "answers": [
-      [
-        "Brian Wilson",
-        "Brian Douglas Wilson",
-        "Wilson"
-      ],
-      [
-        "Glen Campbell",
-        "Glen Travis Campbell",
-        "Campbell"
-      ],
-      [
-        "Mike Love",
-        "Michael Edward \"Mike\" Love",
-        "Michael Edward Love",
-        "Love"
-      ],
-      [
-        "Dennis Wilson",
-        "Dennis C. Wilson",
-        "Dennis Carl Wilson",
-        "Wilson"
-      ],
-      [
-        "Al Jardine",
-        "Alan C. Jardine",
-        "Alan Charles Jardine",
-        "Jardine"
-      ],
-      [
-        "Carl Wilson",
-        "Carl Dean Wilson",
-        "Wilson"
-      ],
-      [
-        "Bruce Johnston",
-        "Bruce Arthur Johnston",
-        "Benjamin Baldwin",
-        "Johnston"
-      ],
-      [
-        "David Marks",
-        "David Lee Marks",
-        "Marks"
-      ],
-      [
-        "Blondie Chaplin",
-        "Terence William Chaplin",
-        "Chaplin"
-      ],
-      [
-        "Ricky Fataar",
-        "Fataar"
-      ]
-    ],
-    "reject": [
-      "Mike Rowe"
-    ],
-    "explanation": "10 answers, including Brian Wilson, Glen Campbell, Mike Love, Dennis Wilson, Al Jardine, Carl Wilson.",
-    "source": "https://en.wikipedia.org/wiki/The_Beach_Boys",
-    "bankId": "band-the-beach-boys"
-  },
-  {
-    "id": "2027-01-03-r07",
-    "date": "2027-01-03",
-    "round": 7,
-    "difficulty": "medium",
-    "category": "words",
-    "question": "A book in The Chronicles of Narnia",
-    "answers": [
-      [
-        "The Lion, the Witch and the Wardrobe",
-        "The Lion the Witch and the Wardrobe"
-      ],
-      "Prince Caspian",
-      "The Magician's Nephew",
-      "The Horse and His Boy",
-      [
-        "The Voyage of the Dawn Treader",
-        "Dawn Treader"
-      ],
-      "The Silver Chair",
-      "The Last Battle"
-    ],
-    "explanation": "Seven books, from The Lion, the Witch and the Wardrobe to The Last Battle.",
-    "source": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia",
-    "bankId": "hand-book-in-the-chronicles-of-narnia"
-  },
-  {
-    "id": "2027-01-03-r08",
-    "date": "2027-01-03",
-    "round": 8,
-    "difficulty": "medium",
-    "category": "geography",
-    "question": "A country that borders Netherlands",
-    "answers": [
-      [
-        "France",
-        "FR",
-        "FRA",
-        "French Republic",
-        "Francia",
-        "République française"
-      ],
-      [
-        "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
-      ],
-      [
-        "Belgium",
-        "BEL",
-        "BE",
-        "Kingdom of Belgium"
-      ]
-    ],
-    "explanation": "3 neighbours: France, Germany and Belgium.",
-    "source": "https://en.wikipedia.org/wiki/Kingdom_of_the_Netherlands",
-    "bankId": "borders-netherlands"
-  },
-  {
-    "id": "2027-01-03-r09",
-    "date": "2027-01-03",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "geography",
-    "question": "A country the Nile flows through",
-    "answers": [
-      [
-        "Egypt",
-        "Misr",
-        "Republic of Egypt",
-        "Arab Rep. Egypt",
-        "Arab Republic of Egypt",
-        "Rep. Egypt",
-        "EG",
-        "EGY"
-      ],
-      [
-        "Ethiopia",
-        "ET",
-        "Federal Democratic Republic of Ethiopia",
-        "ETH"
-      ],
-      [
-        "Kenya",
-        "Republic of Kenya",
-        "KE",
-        "KEN"
-      ],
-      [
-        "Sudan",
-        "al-Sudan",
-        "as-Sudan",
-        "as-Sūdān",
-        "North Sudan",
-        "Republic of Sudan",
-        "Republic of the Sudan",
-        "Soudan",
-        "SUD",
-        "the Sudan"
-      ],
-      [
-        "DR Congo",
-        "Democratic Republic of the Congo",
-        "Congo",
-        "Congo-Kinshasa",
-        "Zaire",
-        "DRC",
-        "D.R.C.",
-        "COD",
-        "CD",
-        "Dem. Rep. Congo",
-        "Dem. Republic of Congo",
-        "Dem. Republic of the Congo",
-        "Democratic Republic of Congo",
-        "DR Kongo",
-        "Kongo-Kinshasa"
-      ],
-      [
-        "Tanzania",
-        "United Republic of Tanzania",
-        "United Republic of Tanganyika and Zanzibar",
-        "TZ",
-        "TZA"
-      ],
-      [
-        "Uganda",
-        "+256",
-        "Ouganda",
-        "Pearl of Africa",
-        "Republic of Uganda",
-        "The Republic of Uganda",
-        "Ugandah",
-        "UG",
-        "UGA"
-      ],
-      [
-        "Eritrea",
-        "ERI",
-        "Ertrā",
-        "Iritriyā",
-        "State of Eritrea",
-        "ER",
-        "IRI"
-      ],
-      [
-        "Burundi",
-        "Gouvernement du Burundi",
-        "Republic of Burundi",
-        "Republika y'Uburundi",
-        "BDI",
-        "BI"
-      ],
-      [
-        "Rwanda",
-        "Republic of Rwanda",
-        "The Land of a Thousand Hills",
-        "RW",
-        "RWA"
-      ],
-      [
-        "South Sudan",
-        "SS",
-        "Southern Sudan",
-        "SSD",
-        "Republic of South Sudan"
-      ]
-    ],
-    "reject": [
-      "Brunei",
-      "Tasmania"
-    ],
-    "explanation": "11 answers, including Egypt, Ethiopia, Kenya, Sudan, DR Congo, Tanzania.",
-    "source": "https://en.wikipedia.org/wiki/Nile",
-    "bankId": "river-nile"
-  },
-  {
-    "id": "2027-01-03-r10",
-    "date": "2027-01-03",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "music & film",
-    "question": "A Best Actress Oscar winner in the 2010s",
-    "answers": [
-      [
-        "Natalie Portman",
-        "Nat",
-        "Natalie Herschlag",
-        "Natalie Hershlag",
-        "Neta-Lee Herschlag",
-        "Portman"
-      ],
-      [
-        "Meryl Streep",
-        "Mary Louise Streep",
-        "Meryl Louise Streep",
-        "Streep"
-      ],
-      [
-        "Cate Blanchett",
-        "Catherine Blanchett",
-        "Catherine Élise Blanchett",
-        "Blanchett"
-      ],
-      [
-        "Kate Winslet",
-        "Kate Elizabeth Winslet",
-        "Winslet"
-      ],
-      [
-        "Sandra Bullock",
-        "Sandra Annette Bullock",
-        "Bullock"
-      ],
-      [
-        "Jennifer Lawrence",
-        "JLaw",
-        "Jennifer Shrader Lawrence",
-        "Jennifer Lawrence Maroney",
-        "Lawrence"
-      ],
-      [
-        "Emma Stone",
-        "Emily Jean Stone",
-        "Emily Stone",
-        "Emily Jean",
-        "Stone"
-      ],
-      [
-        "Julianne Moore",
-        "Julianne Anne Smith",
-        "Julie Anne Moore Smith",
-        "Julie Anne Smith",
-        "Moore"
-      ],
-      [
-        "Renée Zellweger",
-        "Renée Kathleen Zellweger",
-        "Renee Zellweger",
-        "Renee Kathleen Zellweger",
-        "Renée Kathleen Zellweiger",
-        "Zellweger"
-      ],
-      [
-        "Brie Larson",
-        "Brianne Desaulniers",
-        "Brianne Larson",
-        "Brianne Sidonie Desaulniers",
-        "Larson"
-      ],
-      [
-        "Frances McDormand",
-        "Cynthia Ann Smith",
-        "Frances Louise McDormand",
-        "McDormand"
-      ],
-      [
-        "Olivia Colman",
-        "Sarah Caroline Olivia Sinclair-Colman",
-        "Sarah Caroline Olivia Colman",
-        "Colman"
-      ]
-    ],
-    "explanation": "12 answers, including Natalie Portman, Meryl Streep, Cate Blanchett, Kate Winslet, Sandra Bullock, Jennifer Lawrence.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actress",
-    "bankId": "oscar-academy-award-for-best-actress-2010"
-  },
-  {
-    "id": "2027-01-03-r11",
-    "date": "2027-01-03",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "words",
-    "question": "One of the five Bennet sisters in Pride and Prejudice",
-    "answers": [
-      "Lydia",
-      "Jane",
-      [
-        "Elizabeth",
-        "Lizzy",
-        "Lizzie",
-        "Eliza"
-      ],
-      "Mary",
-      [
-        "Kitty",
-        "Catherine"
-      ]
-    ],
-    "explanation": "Jane, Elizabeth, Mary, Kitty and Lydia.",
-    "source": "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
-    "bankId": "hand-one-of-the-five-bennet-sisters-in-pride-and-prejudice"
-  },
-  {
-    "id": "2027-01-03-r12",
-    "date": "2027-01-03",
-    "round": 12,
-    "difficulty": "hard",
-    "category": "music & film",
-    "question": "An album by Elton John",
-    "answers": [
-      [
-        "Goodbye Yellow Brick Road",
-        "DJLPD 1001"
-      ],
-      "Empty Sky",
-      [
-        "Madman Across the Water",
-        "DJLPH 420",
-        "DJLPS 420",
-        "DJM 420"
-      ],
-      [
-        "Honky Château",
-        "Honky Chateau"
-      ],
-      [
-        "Captain Fantastic and the Brown Dirt Cowboy",
-        "DJLPX 1"
-      ],
-      [
-        "Tumbleweed Connection",
-        "DJLPS 410"
-      ],
-      [
-        "Blue Moves",
-        "ROSP 1"
-      ],
-      [
-        "Caribou",
-        "DJLPH 439"
-      ],
-      [
-        "Don't Shoot Me I'm Only the Piano Player",
-        "DJLPH 427"
-      ],
-      [
-        "Victim of Love",
-        "HISPD 125"
-      ],
-      [
-        "Rock of the Westies",
-        "DJLPH 464"
-      ],
-      "21 at 33",
-      "Jump Up!",
-      [
-        "A Single Man",
-        "TRAIN 1"
-      ],
-      "The One",
-      "Ice on Fire",
-      "Breaking Hearts",
-      "Made in England",
-      "Too Low for Zero",
-      "Sleeping with the Past",
-      "The Fox",
-      "Reg Strikes Back",
-      "Peachtree Road",
-      "Songs from the West Coast",
-      [
-        "Here and There",
-        "DJLPH 473"
-      ],
-      "The Big Picture",
-      "Leather Jackets",
-      "The Diving Board",
-      "The Captain & the Kid",
-      "Wonderful Crazy Night",
-      [
-        "Friends",
-        "Original Soundtrack From The Film \"Friends\"",
-        "PAS 6004",
-        "SPFL 269"
-      ],
-      [
-        "Greatest Hits",
-        "DJLPH 442",
-        "Elton John's Greatest Hits"
-      ],
-      [
-        "17-11-70",
-        "DJLPS 414"
-      ],
-      "Duets",
-      "The Union",
-      "Live in Australia with the Melbourne Symphony Orchestra",
-      "The Lockdown Sessions",
-      "Elton John's Greatest Hits Volume II",
-      "Greatest Hits 1970–2002",
-      "Love Songs",
-      "Rare Masters",
-      [
-        "To Be Continued...",
-        "To Be Continued"
-      ],
-      "Lady Samantha",
-      [
-        "Rocket Man: The Definitive Hits",
-        "Rocket Man",
-        "The Definitive Hits"
-      ],
-      "Elton John's Greatest Hits Vol. 3",
-      "Diamonds",
-      [
-        "The Road to El Dorado",
-        "The Road to El Dolado",
-        "The Road to El Dorado Soundtrack",
-        "The Road to Eldorado Soundtrack"
-      ],
-      [
-        "The Muse",
-        "The Muse – Original Motion Picture Soundtrack"
-      ],
-      "Who Believes in Angels?",
-      [
-        "Chartbusters Go Pop",
-        "Reg Dwight's Piano Goes Pop"
-      ],
-      "Good Morning to the Night",
-      "Greatest Hits 1976–1986",
-      "Dream Ticket",
-      "Live in Barcelona",
-      "Prologue",
-      [
-        "Elton: Jewel Box",
-        "Jewel Box"
-      ],
-      "The Night Time Concert",
-      "The Afternoon Concert",
-      "Live from Moscow 1979",
-      "Regimental Sgt. Zippo"
-    ],
-    "reject": [
-      "Greatest Hits II",
-      "Blue Smoke",
-      "Live Songs"
-    ],
-    "explanation": "61 answers, including Goodbye Yellow Brick Road, Empty Sky, Madman Across the Water, Honky Château, Captain Fantastic and the Brown Dirt Cowboy, Tumbleweed Connection.",
-    "source": "https://en.wikipedia.org/wiki/Elton_John_discography",
-    "bankId": "album-elton-john"
-  },
-  {
-    "id": "2027-01-03-r13",
-    "date": "2027-01-03",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "music & film",
-    "question": "A member of Little Mix",
-    "answers": [
-      [
-        "Jesy Nelson",
-        "Jessica Louise Nelson",
-        "Jesy Louise Nelson",
-        "Nelson",
-        "Jesy"
-      ],
-      [
-        "Perrie Edwards",
-        "Perrie Louise Edwards",
-        "Perrie Louise Oxlade-Chamberlain",
-        "Edwards",
-        "Perrie"
-      ],
-      [
-        "Jade Thirlwall",
-        "Jade Amelia Thirlwall",
-        "Thirlwall",
-        "Jade"
-      ],
-      [
-        "Leigh-Anne Pinnock",
-        "Leigh Anne Pinnock",
-        "LeeLee",
-        "Leigh-Anne Gray",
-        "Pinnock",
-        "Leigh-Anne"
-      ]
-    ],
-    "explanation": "Jesy Nelson, Perrie Edwards, Jade Thirlwall and Leigh-Anne Pinnock.",
-    "source": "https://en.wikipedia.org/wiki/Little_Mix",
-    "bankId": "band-little-mix"
-  },
-  {
-    "id": "2027-01-03-r14",
-    "date": "2027-01-03",
-    "round": 14,
-    "difficulty": "hard",
     "category": "history",
-    "question": "A Mayor of London",
+    "question": "A UK prime minister",
     "answers": [
+      [
+        "Winston Churchill",
+        "David Winter",
+        "Mr Green",
+        "Churchill",
+        "Winston Spencer Churchill",
+        "Charles Maurin",
+        "Colonel Warden",
+        "Sir Leonard Spencer",
+        "The Honourable Sir Winston Spencer Churchill",
+        "The Right Honourable Sir Winston Churchill",
+        "Sir Winston Leonard Spencer Churchill",
+        "Winston Leonard Spencer Churchill",
+        "Sir Winston Churchill",
+        "Sir Winston Leonard Spencer-Churchill",
+        "Sir Winston Spencer Churchill",
+        "Winston Leonard Spencer-Churchill",
+        "Winston S. Churchill"
+      ],
+      [
+        "Margaret Thatcher",
+        "Margaret Roberts",
+        "Maggie Roberts",
+        "Roberts",
+        "Thatcher",
+        "Margaret Hilda Roberts",
+        "Baroness Thatcher of Kesteven",
+        "Lady Thatcher of Kesteven",
+        "Maggie Thatcher",
+        "Margaret Hilda Thatcher",
+        "Mrs T",
+        "Mrs Thatcher",
+        "The Iron Lady"
+      ],
+      [
+        "Tony Blair",
+        "Anthony Blair",
+        "Anthony Charles Lynton Blair",
+        "Rt. Hon. Anthony Charles Lynton Blair",
+        "Rt. Hon. Tony Blair",
+        "Sir Anthony Charles Lynton Blair",
+        "Sir Tony Blair",
+        "Blair"
+      ],
+      [
+        "David Cameron",
+        "David William Donald Cameron",
+        "Baron Cameron of Chipping Norton",
+        "Lord Cameron of Chipping Norton",
+        "The Right Honourable David Cameron",
+        "The Baron Cameron of Chipping Norton",
+        "The Lord Cameron of Chipping Norton",
+        "Dave Cameron",
+        "Davey Cameron",
+        "Davy Cameron",
+        "Cameron"
+      ],
       [
         "Boris Johnson",
         "Johnson",
@@ -990,28 +155,1363 @@
         "Bo-Jo"
       ],
       [
-        "Sadiq Khan",
-        "Baron Khan of Tooting",
-        "Lord Khan of Tooting",
-        "Sadiq Aman Khan",
-        "Khan"
+        "Theresa May",
+        "Baroness May of Maidenhead",
+        "PM May",
+        "PM Theresa Mary May",
+        "PM Theresa May",
+        "Prime Minister May",
+        "Prime Minister Theresa Mary May",
+        "Prime Minister Theresa May",
+        "Theresa Mary Brasier",
+        "Theresa Mary May",
+        "Theresa Brasier",
+        "May"
       ],
       [
-        "Ken Livingstone",
-        "Kenneth Robert \"Ken\" Livingstone",
-        "Kenneth Robert Livingstone",
-        "Livingstone"
+        "Rishi Sunak",
+        "Sunak"
+      ],
+      [
+        "Benjamin Disraeli",
+        "Dizzy",
+        "Lord Beaconsfield",
+        "1st Earl of Beaconsfield Benjamin Disraeli",
+        "Disraeli"
+      ],
+      [
+        "Gordon Brown",
+        "James Gordon Brown",
+        "Brown"
+      ],
+      [
+        "Keir Starmer",
+        "Keir Rodney Starmer",
+        "Rt Hon. Sir Keir Starmer",
+        "Sir Keir Rodney Starmer",
+        "Sir Keir Starmer",
+        "Starmer"
+      ],
+      [
+        "Liz Truss",
+        "Mary Elizabeth Truss",
+        "Truss"
+      ],
+      [
+        "Neville Chamberlain",
+        "Arthur Neville Chamberlain",
+        "Rt. Hon. Arthur Neville Chamberlain",
+        "Chamberlain"
+      ],
+      [
+        "David Lloyd George",
+        "George Lloyd",
+        "Earl Lloyd-George",
+        "George David Lloyd",
+        "Lord Lloyd-George",
+        "Lloyd George",
+        "George"
+      ],
+      [
+        "Clement Attlee",
+        "Viscount Prestwood",
+        "Clement Richard Lord Attlee",
+        "Earl Attlee",
+        "Lord Attlee",
+        "Clement Richard Attlee",
+        "Attlee"
+      ],
+      [
+        "John Major",
+        "Sir John Major",
+        "John Roy Major",
+        "Rt. Hon. Sir John Major",
+        "Major"
+      ],
+      [
+        "Arthur Wellesley, 1st Duke of Wellington",
+        "Wellington",
+        "Iron Duke",
+        "The Duke of Wellington",
+        "Duke of Wellington",
+        "Great Duke",
+        "1st Duke of Wellington",
+        "1st Duke of Wellington Arthur Wellesley",
+        "Arthur Wellesley Wellington 1st Duke of",
+        "Duke of Wellington Arthur Wellesley",
+        "His Grace the Duker of Wellington",
+        "Nosey",
+        "Lord Wellington",
+        "Wellesley"
+      ],
+      [
+        "William Ewart Gladstone",
+        "Gladstone",
+        "The Rt Hon William Ewart Gladstone",
+        "W. E. Gladstone",
+        "William Gladstone"
+      ],
+      [
+        "Harold Macmillan",
+        "1st Earl of Stockton",
+        "Earl of Stockton",
+        "Lord Stockton",
+        "Maurice Harold Macmillan",
+        "Supermac",
+        "Macmillan"
+      ],
+      [
+        "Anthony Eden",
+        "Earl of Avon",
+        "Lord Avon",
+        "Sir Anthony Eden",
+        "Robert Anthony Eden",
+        "Eden"
+      ],
+      [
+        "James Callaghan",
+        "Jim Callaghan",
+        "Leonard James Callaghan",
+        "Lord Callaghan",
+        "Lord Callaghan of Cardiff",
+        "Callaghan"
+      ],
+      [
+        "Harold Wilson",
+        "James Harold Wilson",
+        "Wilson"
+      ],
+      [
+        "Arthur Balfour",
+        "Arthur James Balfour",
+        "1st Earl of Balfour",
+        "A. J. Balfour",
+        "first earl of Balfour",
+        "Viscount Traprain of Whittingehame",
+        "Balfour"
+      ],
+      [
+        "Robert Walpole",
+        "Bob Lynn",
+        "Robert Orford",
+        "Sir Robert Walpole",
+        "Walpole"
+      ],
+      [
+        "Andy Burnham",
+        "Andrew Burnham",
+        "Andrew Murray Burnham",
+        "Burnham"
+      ],
+      [
+        "William Pitt the Younger",
+        "William Pitt",
+        "Pitt the Younger",
+        "Younger"
+      ],
+      [
+        "Edward Heath",
+        "Teddy",
+        "Ted Heath",
+        "Sir Edward Richard George Heath",
+        "Heath"
+      ],
+      [
+        "H. H. Asquith",
+        "Herbert Asquith",
+        "Herbert Henry Asquith",
+        "Asquith"
+      ],
+      [
+        "Stanley Baldwin",
+        "Lord Baldwin",
+        "Sir Stanley Baldwin",
+        "Baldwin"
+      ],
+      [
+        "Ramsay MacDonald",
+        "J. R. M.",
+        "J. Ramsay MacDonald",
+        "J. Ramsay McDonald",
+        "James Ramsay MacDonald",
+        "MacDonald"
+      ],
+      [
+        "Alec Douglas-Home",
+        "Alexander Home",
+        "Alec Dunglass",
+        "Alec Home",
+        "Alexander Dunglass",
+        "Alexander Frederick Douglas-Home",
+        "Home of the Hirsel",
+        "Lord Home",
+        "Sir Alec Douglas-Home",
+        "Douglas-Home"
+      ],
+      [
+        "Robert Peel",
+        "2nd Baronet Peel",
+        "Sir Robert Peel",
+        "2nd Bart. Sir Robert Peel",
+        "Peel Collection [2nd Bart.]",
+        "Peel"
+      ],
+      [
+        "Henry John Temple, 3rd Viscount Palmerston",
+        "Henry Temple, 3rd Viscount Palmerston",
+        "Henry John Temple",
+        "Lord Palmerston",
+        "Viscount Palmerston",
+        "Palmerston",
+        "Temple"
+      ],
+      [
+        "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
+        "Robert Arthur Talbot Gascoyne-Cecil",
+        "Robert Gascoyne-Cecil",
+        "Marquess of Salisbury",
+        "Lord Salisbury",
+        "Salisbury",
+        "Gascoyne-Cecil"
+      ],
+      [
+        "George Canning",
+        "Canning"
+      ],
+      [
+        "William Pitt, 1st Earl of Chatham",
+        "Great Commoner",
+        "Pitt the Elder",
+        "The Great Commoner",
+        "William Chatham",
+        "William Pitt Earl of Chatham",
+        "William Pitt the Elder",
+        "Earl of Chatham",
+        "Lord Chatham",
+        "Chatham",
+        "Pitt"
+      ],
+      [
+        "Bonar Law",
+        "Andrew Bonar Law",
+        "Law"
+      ],
+      [
+        "John Russell, 1st Earl Russell",
+        "Finality John",
+        "Lord John Russell",
+        "Earl of Russell",
+        "Lord Russell",
+        "Russell"
+      ],
+      [
+        "George Hamilton-Gordon, 4th Earl of Aberdeen",
+        "George Gordon",
+        "Earl of Aberdeen",
+        "4th Earl of Aberdeen",
+        "George Aberdeen",
+        "George Hamilton Gordon",
+        "George Hamilton Gordon Aberdeen",
+        "Lord Aberdeen",
+        "Aberdeen",
+        "Hamilton-Gordon"
+      ],
+      [
+        "Henry Campbell-Bannerman",
+        "Sir Henry Campbell-Bannerman",
+        "Campbell-Bannerman"
+      ],
+      [
+        "Henry Pelham",
+        "Rt. Hon. Henry Pelham",
+        "Pelham"
+      ],
+      [
+        "Spencer Perceval",
+        "Perceval"
+      ],
+      [
+        "Edward Smith-Stanley, 14th Earl of Derby",
+        "Edward George Geoffrey Smith Stanley",
+        "Earl of Derby",
+        "Lord Derby",
+        "Derby",
+        "Smith-Stanley"
+      ],
+      [
+        "Spencer Compton, 1st Earl of Wilmington",
+        "Earl of Wilmington",
+        "Lord Wilmington",
+        "Wilmington",
+        "Compton"
+      ],
+      [
+        "Thomas Pelham-Holles, 1st Duke of Newcastle",
+        "Thomas Pelham-Holles, 1st Duke of Newcastle-upon-Tyne",
+        "Thomas Pelham-Holles",
+        "Duke of Newcastle",
+        "Lord Newcastle",
+        "Newcastle",
+        "Pelham-Holles"
+      ],
+      [
+        "George Grenville",
+        "Gentle Shepherd",
+        "Grenville"
+      ],
+      [
+        "Robert Jenkinson, 2nd Earl of Liverpool",
+        "Lord Liverpool",
+        "Earl of Liverpool",
+        "Liverpool",
+        "Jenkinson"
+      ],
+      [
+        "John Stuart, 3rd Earl of Bute",
+        "Stuart",
+        "John Stuart",
+        "Earl of Bute",
+        "Lord Bute",
+        "John Stuart Bute",
+        "3rd Earl of Bute John",
+        "3rd Earl of Bute John Stuart",
+        "Earl of Bute John",
+        "Earl of Bute John Stuart",
+        "Earl of John Stuart Bute",
+        "John Stuart Bute 3rd Earl of",
+        "Bute"
+      ],
+      [
+        "Charles Grey, 2nd Earl Grey",
+        "Viscount Howick",
+        "The Earl Grey",
+        "Earl of Grey",
+        "Lord Grey",
+        "Grey"
+      ],
+      [
+        "Archibald Primrose, 5th Earl of Rosebery",
+        "Archibald",
+        "Lord Dalmeny",
+        "5th Earl of Rosebery",
+        "Archibald Philip Primrose",
+        "Earl Midlothian",
+        "fifth earl of Rosebery",
+        "first earl of Midlothian",
+        "Earl of Rosebery",
+        "Lord Rosebery",
+        "Rosebery",
+        "Primrose"
+      ],
+      [
+        "William Lamb, 2nd Viscount Melbourne",
+        "Lord Melbourne",
+        "Viscount Melbourne",
+        "Melbourne",
+        "Lamb"
+      ],
+      [
+        "Henry Addington",
+        "Henry Addington, 1st Viscount Sidmouth",
+        "Addington"
+      ],
+      [
+        "William Cavendish, 4th Duke of Devonshire",
+        "William Devonshire",
+        "4th Duke of Devonshire William",
+        "Duke of Devonshire William Cavendish",
+        "Duke of Devonshire",
+        "Lord Devonshire",
+        "Devonshire",
+        "Cavendish"
+      ],
+      [
+        "William Cavendish-Bentinck, 3rd Duke of Portland",
+        "William Portland",
+        "William Titchfield",
+        "Duke of Portland",
+        "Lord Portland",
+        "Portland",
+        "Cavendish-Bentinck"
+      ],
+      [
+        "Charles Watson-Wentworth, 2nd Marquess of Rockingham",
+        "Lord Rockingham",
+        "Marquess Charles Watson-Wentworth",
+        "Marquess of Rockingham",
+        "Rockingham",
+        "Watson-Wentworth"
+      ],
+      [
+        "William Petty, 2nd Earl of Shelburne",
+        "The Earl of Sherburne",
+        "William FitzMaurice-Petty",
+        "Earl of Shelburne",
+        "Lord Shelburne",
+        "Shelburne",
+        "Petty"
+      ],
+      [
+        "Frederick North, Lord North",
+        "Frederick North, 2nd Earl of Guilford",
+        "Frederick North",
+        "Lord North",
+        "North"
+      ],
+      [
+        "Augustus FitzRoy, 3rd Duke of Grafton",
+        "Augustus FitzRoy",
+        "Augustus Henry Fitzroy",
+        "Duke of Grafton",
+        "Lord Grafton",
+        "Grafton",
+        "FitzRoy"
+      ],
+      [
+        "William Grenville, 1st Baron Grenville",
+        "William Wyndham Grenville, 1st Baron Grenville",
+        "Lord Grenville",
+        "William Grenville",
+        "William Wyndham Grenville",
+        "Baron Grenville",
+        "Grenville"
+      ],
+      [
+        "F. J. Robinson, 1st Viscount Goderich",
+        "Lord Goderich",
+        "Viscount Goderich",
+        "Goderich",
+        "Robinson"
+      ],
+      [
+        "Francis Urquhart",
+        "Urquhart"
+      ],
+      [
+        "Basil Feilding, 6th Earl of Denbigh",
+        "Earl of Denbigh",
+        "Lord Denbigh",
+        "Denbigh",
+        "Feilding"
+      ],
+      [
+        "Harriet Jones",
+        "Jones"
+      ],
+      [
+        "Jim Hacker",
+        "Hacker"
+      ],
+      [
+        "Judge McGruder",
+        "McGruder"
       ]
     ],
-    "explanation": "Boris Johnson, Sadiq Khan and Ken Livingstone.",
-    "source": "https://en.wikipedia.org/wiki/Mayor_of_London",
-    "bankId": "office-a-mayor-of-london"
+    "reject": [
+      "Douglas Hyde"
+    ],
+    "explanation": "64 answers, including Winston Churchill, Margaret Thatcher, Tony Blair, David Cameron, Boris Johnson, Theresa May.",
+    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom",
+    "bankId": "office-a-uk-prime-minister"
+  },
+  {
+    "id": "2027-01-03-r03",
+    "date": "2027-01-03",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "music & film",
+    "question": "A film starring Margot Robbie",
+    "answers": [
+      [
+        "The Wolf of Wall Street",
+        "Wolf of Wall Street"
+      ],
+      [
+        "Barbie",
+        "Barbie The Movie",
+        "Barbie: The Movie"
+      ],
+      [
+        "Once Upon a Time in Hollywood",
+        "Once In Hollywood",
+        "Once Upon a Time in ... Hollywood",
+        "Once Upon a Time... In Hollywood",
+        "OUATIH"
+      ],
+      "Suicide Squad",
+      [
+        "The Suicide Squad",
+        "Suicide Squad 2"
+      ],
+      [
+        "The Big Short",
+        "Big Short"
+      ],
+      [
+        "Birds of Prey",
+        "Harley Quinn: Birds of Prey"
+      ],
+      [
+        "I, Tonya",
+        "I Tonya"
+      ],
+      [
+        "The Legend of Tarzan",
+        "Legend of Tarzan"
+      ],
+      "About Time",
+      "Asteroid City",
+      "Babylon",
+      "Focus",
+      "Bombshell",
+      [
+        "Wuthering Heights",
+        "“Wuthering Heights”"
+      ],
+      "Amsterdam",
+      "Mary Queen of Scots",
+      [
+        "Suite Française",
+        "Suite française"
+      ],
+      "A Big Bold Beautiful Journey",
+      [
+        "Whiskey Tango Foxtrot",
+        "Fun House",
+        "The Taliban Shuffle"
+      ],
+      "Goodbye Christopher Robin",
+      "Z for Zachariah",
+      "Terminal",
+      "Dreamland",
+      [
+        "Untitled Ocean's Eleven prequel",
+        "untitled Ocean's Eleven prequel",
+        "Oceans"
+      ],
+      "I.C.U."
+    ],
+    "reject": [
+      "Ocean's 8",
+      "The Big Shot"
+    ],
+    "explanation": "26 answers, including The Wolf of Wall Street, Barbie, Once Upon a Time in Hollywood, Suicide Squad, The Suicide Squad, The Big Short.",
+    "source": "https://en.wikipedia.org/wiki/Margot_Robbie_filmography",
+    "bankId": "actor-margot-robbie"
+  },
+  {
+    "id": "2027-01-03-r04",
+    "date": "2027-01-03",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A Japanese car maker",
+    "answers": [
+      "Toyota",
+      "Honda",
+      [
+        "Nissan",
+        "Datsun"
+      ],
+      "Suzuki",
+      "Mazda",
+      "Mitsubishi",
+      "Subaru",
+      "Lexus",
+      "Isuzu",
+      "Acura",
+      "Daihatsu",
+      "Infiniti"
+    ],
+    "reject": [
+      "Hyundai",
+      "Kia"
+    ],
+    "explanation": "12 answers, including Toyota, Honda, Nissan, Suzuki, Mazda, Mitsubishi.",
+    "source": "https://en.wikipedia.org/wiki/Automotive_industry_in_Japan",
+    "bankId": "hand-japanese-car-maker"
+  },
+  {
+    "id": "2027-01-03-r05",
+    "date": "2027-01-03",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "A type of human tooth",
+    "answers": [
+      "Incisor",
+      [
+        "Premolar",
+        "Bicuspid"
+      ],
+      [
+        "Canine",
+        "Eye tooth"
+      ],
+      [
+        "Molar",
+        "Wisdom tooth"
+      ]
+    ],
+    "explanation": "Incisors, canines, premolars and molars.",
+    "source": "https://en.wikipedia.org/wiki/Human_tooth",
+    "bankId": "hand-type-of-human-tooth"
+  },
+  {
+    "id": "2027-01-03-r06",
+    "date": "2027-01-03",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A film starring Nicole Kidman",
+    "answers": [
+      "Aquaman",
+      "Eyes Wide Shut",
+      [
+        "Moulin Rouge!",
+        "Moulin Rouge"
+      ],
+      [
+        "The Hours",
+        "Hours"
+      ],
+      "Batman Forever",
+      "Dogville",
+      "Cold Mountain",
+      [
+        "The Golden Compass",
+        "Golden Compass"
+      ],
+      [
+        "The Others",
+        "Others"
+      ],
+      "Australia",
+      "Paddington",
+      "Lion",
+      [
+        "Aquaman and the Lost Kingdom",
+        "Aquaman 2 and the Lost Kingdom",
+        "Aquaman II and the Lost Kingdom"
+      ],
+      "Just Go with It",
+      "Panic Room",
+      [
+        "The Interpreter",
+        "Interpreter"
+      ],
+      "Practical Magic",
+      "Stoker",
+      "Days of Thunder",
+      [
+        "The Killing of a Sacred Deer",
+        "Killing of a Sacred Deer"
+      ],
+      [
+        "The Invasion",
+        "Invasion"
+      ],
+      "Far and Away",
+      [
+        "The Peacemaker",
+        "Peacemaker"
+      ],
+      [
+        "The Stepford Wives",
+        "Stepford Wives"
+      ],
+      "Bombshell",
+      [
+        "The Beguiled",
+        "Beguiled"
+      ],
+      "Grace of Monaco",
+      "Dead Calm",
+      "Nine",
+      "Rabbit Hole",
+      "Queen of the Desert",
+      "The Northman",
+      "To Die For",
+      "Boy Erased",
+      "Bewitched",
+      "Before I Go to Sleep",
+      "The Prom",
+      "Babygirl",
+      [
+        "The Human Stain",
+        "Human Stain"
+      ],
+      "The Goldfinch",
+      [
+        "Being the Ricardos",
+        "Lucy and Desi"
+      ],
+      [
+        "Secret in Their Eyes",
+        "The Secret in Their Eyes"
+      ],
+      [
+        "The Upside",
+        "Upside",
+        "The Upside Film"
+      ],
+      "Trespass",
+      [
+        "The Railway Man",
+        "Railway Man"
+      ],
+      [
+        "The Portrait of a Lady",
+        "Portrait of a Lady"
+      ],
+      [
+        "The Paperboy",
+        "Paperboy"
+      ],
+      "Practical Magic 2",
+      "Malice",
+      [
+        "BMX Bandits",
+        "Short Wave"
+      ],
+      "Birthday Girl",
+      "Genius",
+      "Destroyer",
+      [
+        "Fur",
+        "Fur: An Imaginary Portrait of Diane Arbus"
+      ],
+      "Billy Bathgate",
+      "Birth",
+      "A Family Affair",
+      "Margot at the Wedding",
+      "Strangerland",
+      [
+        "Hemingway & Gellhorn",
+        "Hemingway and Gellhorn"
+      ],
+      "Flirting",
+      "Holland",
+      "My Life",
+      [
+        "The Family Fang",
+        "Family Fang"
+      ],
+      "How to Talk to Girls at Parties",
+      [
+        "Stanley Kubrick: A Life in Pictures",
+        "Stanley Kubrick",
+        "A Life in Pictures"
+      ],
+      "Bangkok Hilton",
+      [
+        "The Leading Man",
+        "Leading Man"
+      ],
+      [
+        "Going Clear",
+        "Going Clear: Scientology, Hollywood, and the Prison of Belief"
+      ],
+      "Windrider",
+      "Bush Christmas",
+      "Emerald City",
+      [
+        "Watch the Shadows Dance",
+        "Nightmaster"
+      ],
+      "The Young People",
+      "No. 5 the Film",
+      "Archer"
+    ],
+    "reject": [
+      "Paddington 2",
+      "The Wild Ride",
+      "You People",
+      "Deadfall"
+    ],
+    "explanation": "76 answers, including Aquaman, Eyes Wide Shut, Moulin Rouge!, The Hours, Batman Forever, Dogville.",
+    "source": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+    "bankId": "actor-nicole-kidman"
+  },
+  {
+    "id": "2027-01-03-r07",
+    "date": "2027-01-03",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "geography",
+    "question": "A country the Alps run through",
+    "answers": [
+      "France",
+      "Italy",
+      "Germany",
+      "Switzerland",
+      "Austria",
+      "Slovenia",
+      "Monaco",
+      "Liechtenstein"
+    ],
+    "reject": [
+      "Spain",
+      "Hungary",
+      "Slovakia",
+      "Australia",
+      "Austin",
+      "Asturias"
+    ],
+    "explanation": "France, Switzerland, Monaco, Italy, Liechtenstein, Austria, Germany and Slovenia.",
+    "source": "https://en.wikipedia.org/wiki/Alps",
+    "bankId": "hand-country-the-alps-run-through"
+  },
+  {
+    "id": "2027-01-03-r08",
+    "date": "2027-01-03",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "geography",
+    "question": "A US state whose name begins with 'New'",
+    "answers": [
+      "New Jersey",
+      "New Mexico",
+      "New Hampshire",
+      "New York"
+    ],
+    "reject": [
+      "New England",
+      "New Orleans",
+      "Newport"
+    ],
+    "explanation": "New York, New Jersey, New Hampshire and New Mexico.",
+    "source": "https://en.wikipedia.org/wiki/List_of_U.S._state_name_etymologies",
+    "bankId": "hand-us-state-whose-name-begins-with-new"
+  },
+  {
+    "id": "2027-01-03-r09",
+    "date": "2027-01-03",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A film directed by Sam Raimi",
+    "answers": [
+      "Spider-Man",
+      "Spider-Man 2",
+      "Spider-Man 3",
+      [
+        "Doctor Strange in the Multiverse of Madness",
+        "Doctor Strange 2"
+      ],
+      [
+        "The Evil Dead",
+        "Evil Dead"
+      ],
+      "Oz the Great and Powerful",
+      [
+        "The Quick and the Dead",
+        "Quick and the Dead"
+      ],
+      [
+        "Army of Darkness",
+        "Bruce Campbell vs Army of Darkness"
+      ],
+      [
+        "Drag Me to Hell",
+        "Spell"
+      ],
+      [
+        "Evil Dead II",
+        "Evil Dead 2",
+        "Evil Dead 2: Dead by Dawn"
+      ],
+      [
+        "Spider-Man in film",
+        "film adaptations of Spider-Man"
+      ],
+      "Send Help",
+      [
+        "The Gift",
+        "Gift"
+      ],
+      "Darkman",
+      [
+        "A Simple Plan",
+        "Simple Plan"
+      ],
+      "For Love of the Game",
+      "Crimewave",
+      "Within the Woods",
+      "It's Murder!",
+      "The Black Ghiandola",
+      "Clockwork"
+    ],
+    "explanation": "21 answers, including Spider-Man, Spider-Man 2, Spider-Man 3, Doctor Strange in the Multiverse of Madness, The Evil Dead, Oz the Great and Powerful.",
+    "source": "https://en.wikipedia.org/wiki/Sam_Raimi",
+    "bankId": "director-sam-raimi"
+  },
+  {
+    "id": "2027-01-03-r10",
+    "date": "2027-01-03",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "ideas & mind",
+    "question": "A month named after a number",
+    "answers": [
+      "October",
+      "November",
+      "December",
+      "September"
+    ],
+    "reject": [
+      "August"
+    ],
+    "explanation": "September to December: seven to ten in Latin, from when the year began in March.",
+    "source": "https://en.wikipedia.org/wiki/Month",
+    "bankId": "hand-month-named-after-a-number"
+  },
+  {
+    "id": "2027-01-03-r11",
+    "date": "2027-01-03",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country that borders Afghanistan",
+    "answers": [
+      [
+        "China",
+        "People's Republic of China",
+        "Red China",
+        "PRC",
+        "Communist China",
+        "China PR",
+        "P.R.C.",
+        "PR China",
+        "The PRC",
+        "the People's Republic of China",
+        "Zhongguo"
+      ],
+      [
+        "Iran",
+        "IRI",
+        "IR",
+        "IRN",
+        "Islamic Rep. Iran",
+        "Islamic Republic of Iran"
+      ],
+      [
+        "Pakistan",
+        "PK",
+        "Islamic Republic of Pakistan",
+        "Republic of Pakistan",
+        "PAK",
+        "Hồi Quốc",
+        "Tây Hồi"
+      ],
+      [
+        "Uzbekistan",
+        "Republic of Uzbekistan",
+        "UZ",
+        "UZB"
+      ],
+      [
+        "Tajikistan",
+        "Republic of Tajikistan",
+        "TJ",
+        "TJK"
+      ],
+      [
+        "Turkmenistan",
+        "TM",
+        "Turkmenia",
+        "TKM"
+      ]
+    ],
+    "reject": [
+      "Iraq"
+    ],
+    "explanation": "6 neighbours: China, Iran, Pakistan, Uzbekistan, Tajikistan and Turkmenistan.",
+    "source": "https://en.wikipedia.org/wiki/Afghanistan",
+    "bankId": "borders-afghanistan"
+  },
+  {
+    "id": "2027-01-03-r12",
+    "date": "2027-01-03",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "music & film",
+    "question": "An album by Beyoncé",
+    "answers": [
+      [
+        "I Am... Sasha Fierce",
+        "I Am… Sasha Fierce"
+      ],
+      "B'Day",
+      "Dangerously in Love",
+      "4",
+      "Lemonade",
+      "Renaissance",
+      [
+        "Cowboy Carter",
+        "Act II: Cowboy Carter"
+      ],
+      [
+        "The Lion King: The Gift",
+        "The Gift",
+        "The Lion King"
+      ],
+      [
+        "Homecoming: The Live Album",
+        "The Live Album"
+      ]
+    ],
+    "explanation": "9 answers, including I Am... Sasha Fierce, B'Day, Dangerously in Love, 4, Lemonade, Renaissance.",
+    "source": "https://en.wikipedia.org/wiki/Beyonc%C3%A9_discography",
+    "bankId": "album-beyonce"
+  },
+  {
+    "id": "2027-01-03-r13",
+    "date": "2027-01-03",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "music & film",
+    "question": "A film directed by David Lynch",
+    "answers": [
+      [
+        "Mulholland Drive",
+        "Mulholland Dr."
+      ],
+      "Dune",
+      "Blue Velvet",
+      "The Elephant Man",
+      "Eraserhead",
+      "Lost Highway",
+      "Wild at Heart",
+      [
+        "Twin Peaks: Fire Walk with Me",
+        "Twin Peaks",
+        "Fire Walk with Me"
+      ],
+      [
+        "The Straight Story",
+        "Straight Story"
+      ],
+      "Inland Empire",
+      [
+        "To Each His Own Cinema",
+        "Chacun son cinema",
+        "Chacun son cinéma"
+      ],
+      [
+        "Lumière and Company",
+        "Lumiere and Company",
+        "Lumiere et Compagnie",
+        "Lumière et Compagnie"
+      ],
+      "Rabbits",
+      [
+        "Pilot",
+        "Twin Peaks pilot"
+      ],
+      "Industrial Symphony No. 1",
+      "DumbLand",
+      [
+        "Six Men Getting Sick",
+        "Six Figures Getting Sick"
+      ],
+      "Hotel Room",
+      "What Did Jack Do?",
+      [
+        "Twin Peaks: The Missing Pieces",
+        "Twin Peaks",
+        "The Missing Pieces"
+      ],
+      [
+        "The French as Seen by...",
+        "The French as Seen By...",
+        "French as Seen By..."
+      ],
+      "Boat",
+      "Lady Blue Shanghai",
+      "Ronnie Rocket",
+      [
+        "Darkened Room",
+        "The Darkened Room"
+      ],
+      "Absurda",
+      [
+        "Duran Duran: Unstaged",
+        "Duran Duran"
+      ],
+      "Idem Paris",
+      "Bug Crawls"
+    ],
+    "reject": [
+      "The Brat"
+    ],
+    "explanation": "29 answers, including Mulholland Drive, Dune, Blue Velvet, The Elephant Man, Eraserhead, Lost Highway.",
+    "source": "https://en.wikipedia.org/wiki/David_Lynch_filmography",
+    "bankId": "director-david-lynch"
+  },
+  {
+    "id": "2027-01-03-r14",
+    "date": "2027-01-03",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "One of the Channel Islands",
+    "answers": [
+      "Jersey",
+      "Sark",
+      "Alderney",
+      "Herm",
+      "Guernsey",
+      "Jethou",
+      "Brecqhou",
+      "Lihou"
+    ],
+    "reject": [
+      "Isle of Man",
+      "Isle of Wight"
+    ],
+    "explanation": "Jersey, Guernsey, Alderney, Sark and Herm, and a few smaller ones.",
+    "source": "https://en.wikipedia.org/wiki/Channel_Islands",
+    "bankId": "hand-one-of-the-channel-islands"
   },
   {
     "id": "2027-01-03-r15",
     "date": "2027-01-03",
     "round": 15,
     "difficulty": "hard",
+    "category": "science",
+    "question": "A form of pure carbon",
+    "answers": [
+      "Diamond",
+      "Graphite",
+      "Graphene",
+      [
+        "Fullerene",
+        "Buckminsterfullerene",
+        "Buckyball",
+        "Buckyballs"
+      ],
+      [
+        "Carbon nanotube",
+        "Nanotube",
+        "Nanotubes"
+      ],
+      "Lonsdaleite",
+      "Amorphous carbon"
+    ],
+    "reject": [
+      "Coal",
+      "Steel"
+    ],
+    "explanation": "Diamond, Graphite, Graphene, Fullerene, Carbon nanotube, Lonsdaleite and Amorphous carbon.",
+    "source": "https://en.wikipedia.org/wiki/Allotropes_of_carbon",
+    "bankId": "hand-form-of-pure-carbon"
+  },
+  {
+    "id": "2027-01-03-r16",
+    "date": "2027-01-03",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A capital city in South America",
+    "answers": [
+      [
+        "Bogotá",
+        "Bogota",
+        "Santa Fe de Bogotá",
+        "Santafé de Bogotá"
+      ],
+      [
+        "Buenos Aires",
+        "Ciudad Autonoma de Buenos Aires",
+        "Ciudad de Buenos Aires",
+        "Buenos Ayres",
+        "Ciudad Autónoma de Buenos Aires"
+      ],
+      [
+        "Santiago",
+        "Greater Santiago",
+        "Santiago de Chile"
+      ],
+      "Brasília",
+      [
+        "Lima",
+        "City of the Kings"
+      ],
+      [
+        "Caracas",
+        "Carracas",
+        "CCS",
+        "Santiago de León de Caracas"
+      ],
+      "Montevideo",
+      [
+        "Quito",
+        "Kitu",
+        "San Francisco de Quito",
+        "UIO"
+      ],
+      [
+        "Asunción",
+        "Assumption",
+        "Asu",
+        "Asuncion",
+        "Nuestra Señora Santa María de la Asunción"
+      ],
+      [
+        "Paramaribo",
+        "Parbo"
+      ],
+      [
+        "La Paz",
+        "Chuqi Yapu",
+        "Chuqiyapu",
+        "Nuestra Señora de La Paz"
+      ],
+      [
+        "Sucre",
+        "La Plata",
+        "Chuquisaca",
+        "Charcas",
+        "The Illustrious and Heroic Sucre"
+      ],
+      [
+        "Georgetown, Guyana",
+        "Georgetown",
+        "Garden City of the Caribbean"
+      ]
+    ],
+    "reject": [
+      "La Palma"
+    ],
+    "explanation": "13 answers, including Bogotá, Buenos Aires, Santiago, Brasília, Lima, Caracas.",
+    "source": "https://en.wikipedia.org/wiki/South_America",
+    "bankId": "continent-capital-south-america"
+  },
+  {
+    "id": "2027-01-03-r17",
+    "date": "2027-01-03",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "words",
+    "question": "A month named after a Roman god or ruler",
+    "answers": [
+      "January",
+      "June",
+      "March",
+      "May",
+      "August",
+      "July"
+    ],
+    "reject": [
+      "April",
+      "September"
+    ],
+    "explanation": "January (Janus), March (Mars), May (Maia), June (Juno), July (Julius Caesar) and August (Augustus).",
+    "source": "https://en.wikipedia.org/wiki/Month",
+    "bankId": "hand-month-named-after-a-roman-god-or-ruler"
+  },
+  {
+    "id": "2027-01-03-r18",
+    "date": "2027-01-03",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "history",
+    "question": "A President of the European Commission",
+    "answers": [
+      [
+        "Ursula von der Leyen",
+        "Rose Ladson",
+        "Ursula Gertrud Albrecht",
+        "Ursula Gertrud von der Leyen",
+        "Ursula Albrecht",
+        "Ursula Von der Leyen",
+        "Zensursula",
+        "Ursula Leyen",
+        "Leyen",
+        "der Leyen"
+      ],
+      [
+        "Romano Prodi",
+        "Romano Antonio Prodi",
+        "Prodi"
+      ],
+      [
+        "Jean-Claude Juncker",
+        "Juncker"
+      ],
+      [
+        "José Manuel Barroso",
+        "José Manuel Durão Barroso",
+        "José Barroso",
+        "Jose Manuel Durao Barroso",
+        "Barroso",
+        "Durão Barroso",
+        "Jose Barroso",
+        "Jose Manuel Barroso"
+      ],
+      [
+        "Jacques Delors",
+        "Jacques Lucien Jean Delors",
+        "Delors"
+      ],
+      [
+        "Jacques Santer",
+        "Santer"
+      ],
+      [
+        "Gaston Thorn",
+        "Gaston Egmond Thorn",
+        "Thorn"
+      ],
+      [
+        "Walter Hallstein",
+        "Hallstein"
+      ],
+      [
+        "Roy Jenkins",
+        "Baron Jenkins of Hillhead",
+        "Lord Jenkins of Hillhead",
+        "Roy Harris Jenkins",
+        "Jenkins"
+      ],
+      [
+        "Manuel Marín",
+        "Manuel Marin",
+        "Manuel Marín González",
+        "Marín"
+      ],
+      [
+        "Jean Rey",
+        "Rey"
+      ],
+      [
+        "Sicco Mansholt",
+        "Sicco Leendert Mansholt",
+        "Mansholt"
+      ],
+      [
+        "François-Xavier Ortoli",
+        "Ortoli"
+      ],
+      [
+        "Franco Maria Malfatti",
+        "Franco Maria Malfatti di Monte Tretto",
+        "Malfatti"
+      ]
+    ],
+    "reject": [
+      "Thor"
+    ],
+    "explanation": "14 answers, including Ursula von der Leyen, Romano Prodi, Jean-Claude Juncker, José Manuel Barroso, Jacques Delors, Jacques Santer.",
+    "source": "https://en.wikipedia.org/wiki/President_of_the_European_Commission",
+    "bankId": "office-a-president-of-the-european-commission"
+  },
+  {
+    "id": "2027-01-03-r19",
+    "date": "2027-01-03",
+    "round": 19,
+    "difficulty": "brutal",
     "category": "history",
     "question": "A French winner of the Nobel Prize in Literature",
     "answers": [
@@ -1146,344 +1646,33 @@
     "bankId": "nobel-a-french-winner-of-the-nobel-prize-in-literature"
   },
   {
-    "id": "2027-01-03-r16",
-    "date": "2027-01-03",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Blur",
-    "answers": [
-      "Parklife",
-      "Modern Life Is Rubbish",
-      "Leisure",
-      "The Great Escape",
-      [
-        "13",
-        "thirteen"
-      ],
-      "The Magic Whip",
-      "Think Tank",
-      "The Ballad of Darren",
-      "Bustin' + Dronin'",
-      "Live at the Budokan",
-      "The Special Collectors Edition",
-      "The 10 Year Limited Edition Anniversary Box Set",
-      "Parklive",
-      "Rollercoaster Tour",
-      "Showtime",
-      "Live at Wembley Stadium"
-    ],
-    "explanation": "16 answers, including Parklife, Modern Life Is Rubbish, Leisure, The Great Escape, 13, The Magic Whip.",
-    "source": "https://en.wikipedia.org/wiki/Blur_(band)",
-    "bankId": "album-blur-band"
-  },
-  {
-    "id": "2027-01-03-r17",
-    "date": "2027-01-03",
-    "round": 17,
-    "difficulty": "brutal",
-    "category": "words",
-    "question": "A book by Douglas Adams",
-    "answers": [
-      [
-        "The Hitchhiker's Guide to the Galaxy",
-        "HHGTTG",
-        "Hitchhiker's Guide to the Galaxy",
-        "H2G2",
-        "HG2G"
-      ],
-      "Life, the Universe and Everything",
-      "The Restaurant at the End of the Universe",
-      "Mostly Harmless",
-      "So Long, and Thanks for All the Fish",
-      "Dirk Gently's Holistic Detective Agency",
-      [
-        "H2g2",
-        "h2g2"
-      ],
-      "The Long Dark Tea-Time of the Soul",
-      "The Salmon of Doubt",
-      "Young Zaphod Plays It Safe",
-      [
-        "The Hitchhiker's Guide to the Galaxy: The Original Radio Scripts",
-        "The Hitchhiker's Guide to the Galaxy",
-        "The Original Radio Scripts"
-      ],
-      "The Private Life of Genghis Khan",
-      "The Utterly Utterly Merry Comic Relief Christmas Book"
-    ],
-    "explanation": "13 answers, including The Hitchhiker's Guide to the Galaxy, Life, the Universe and Everything, The Restaurant at the End of the Universe, Mostly Harmless, So Long, and Thanks for All the Fish, Dirk Gently's Holistic Detective Agency.",
-    "source": "https://en.wikipedia.org/wiki/Douglas_Adams",
-    "bankId": "author-douglas-adams"
-  },
-  {
-    "id": "2027-01-03-r18",
-    "date": "2027-01-03",
-    "round": 18,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A Best Director Oscar winner in the 1970s",
-    "answers": [
-      [
-        "Woody Allen",
-        "Allan Stewart Konigsberg",
-        "Allen Stewart Konigsberg",
-        "Allen"
-      ],
-      [
-        "Francis Ford Coppola",
-        "Francis Coppola",
-        "Coppola"
-      ],
-      [
-        "Miloš Forman",
-        "Milos Forman",
-        "Jan Tomáš Forman",
-        "Jan Tomáš Kohn-Forman",
-        "Forman"
-      ],
-      [
-        "Bob Fosse",
-        "Robert Fosse",
-        "Robert Louis \"Bob\" Fosse",
-        "Robert Louis “Bob” Fosse",
-        "Robert Louis Fosse",
-        "Fosse"
-      ],
-      [
-        "William Friedkin",
-        "Billy Friedkin",
-        "William David Friedkin",
-        "Friedkin"
-      ],
-      [
-        "Michael Cimino",
-        "Cimino"
-      ],
-      [
-        "John Schlesinger",
-        "John Richard Schlesinger",
-        "Schlesinger"
-      ],
-      [
-        "Carol Reed",
-        "Sir Carol Reed",
-        "Reed"
-      ],
-      [
-        "George Roy Hill",
-        "Hill"
-      ],
-      [
-        "Robert Benton",
-        "Robert Douglas Benton",
-        "Benton"
-      ],
-      [
-        "John G. Avildsen",
-        "John Guilbert Avildsen",
-        "Danny Mulroon",
-        "John Avildsen",
-        "Avildsen"
-      ],
-      [
-        "Franklin J. Schaffner",
-        "Franklin James Schaffner",
-        "Schaffner"
-      ]
-    ],
-    "reject": [
-      "Michael Caine"
-    ],
-    "explanation": "12 answers, including Woody Allen, Francis Ford Coppola, Miloš Forman, Bob Fosse, William Friedkin, Michael Cimino.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Director",
-    "bankId": "oscar-academy-award-for-best-director-1970"
-  },
-  {
-    "id": "2027-01-03-r19",
-    "date": "2027-01-03",
-    "round": 19,
-    "difficulty": "brutal",
-    "category": "words",
-    "question": "A book by Hilary Mantel",
-    "answers": [
-      "Wolf Hall",
-      "Bring Up the Bodies",
-      [
-        "The Mirror & the Light",
-        "The Mirror and the Light"
-      ],
-      "Eight Months on Ghazzah Street",
-      [
-        "Every Day Is Mother's Day",
-        "Every Day is Mother's Day"
-      ],
-      "Fludd",
-      "Vacant Possession",
-      "The Giant, O'Brien",
-      "An Experiment in Love"
-    ],
-    "explanation": "9 answers, including Wolf Hall, Bring Up the Bodies, The Mirror & the Light, Eight Months on Ghazzah Street, Every Day Is Mother's Day, Fludd.",
-    "source": "https://en.wikipedia.org/wiki/Hilary_Mantel",
-    "bankId": "author-hilary-mantel"
-  },
-  {
     "id": "2027-01-03-r20",
     "date": "2027-01-03",
     "round": 20,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An opera by George Frideric Handel",
+    "category": "sport & games",
+    "question": "A piece of equipment in women's artistic gymnastics",
     "answers": [
-      "Rinaldo",
       [
-        "Giulio Cesare",
-        "Giulio Cesare in Egitto",
-        "Julius Ceasar in Egypt"
+        "Floor",
+        "Floor exercise"
       ],
       [
-        "Alcina",
-        "HWV 34"
+        "Balance beam",
+        "Beam"
       ],
       [
-        "Serse",
-        "Xerxes",
-        "Handel's Serse",
-        "Handel's Xerxes",
-        "HWV 40"
+        "Uneven bars",
+        "Asymmetric bars"
       ],
-      [
-        "Agrippina",
-        "HWV 6"
-      ],
-      "Ariodante",
-      "Rodelinda",
-      [
-        "Almira",
-        "Der in Krohnen erlangte Glücks-Wechsel"
-      ],
-      [
-        "Orlando",
-        "HWV 31"
-      ],
-      "Tamerlano",
-      [
-        "Acis and Galatea",
-        "HWV 49a"
-      ],
-      "Partenope",
-      [
-        "Rodrigo",
-        "Vincer se stesso e la maggior vittoria",
-        "Vincer se stesso è la maggior vittoria"
-      ],
-      [
-        "Il pastor fido",
-        "The faithful shepherd"
-      ],
-      "Radamisto",
-      [
-        "Solomon",
-        "HWV 67"
-      ],
-      [
-        "Saul",
-        "HWV 53"
-      ],
-      "Lotario",
-      "Alessandro",
-      [
-        "Florindo",
-        "Der beglückte Florindo",
-        "HWV 3"
-      ],
-      "Admeto",
-      [
-        "Amadigi di Gaula",
-        "Amadigi"
-      ],
-      "Arminio",
-      "Deidamia",
-      "Floridante",
-      "Muzio Scevola",
-      "Siroe",
-      "Ottone",
-      "Flavio",
-      "Scipione",
-      [
-        "L'Allegro, il Penseroso ed il Moderato",
-        "HWV 55"
-      ],
-      [
-        "Silla",
-        "HWV 10",
-        "Lucio Cornelio Silla",
-        "L. C. Silla"
-      ],
-      [
-        "Riccardo Primo",
-        "HWV 23",
-        "Riccardo I."
-      ],
-      [
-        "Ezio",
-        "Aetius",
-        "HWV 29"
-      ],
-      "Arianna in Creta",
-      "Giustino",
-      "Tolomeo",
-      "Sosarme",
-      "Teseo",
-      "Poro",
-      [
-        "The Triumph of Time and Truth",
-        "HWV 71"
-      ],
-      [
-        "Atalanta",
-        "HWV 35"
-      ],
-      [
-        "Faramondo",
-        "HWV 39"
-      ],
-      [
-        "Berenice",
-        "HWV 38"
-      ],
-      "Oreste",
-      "Imeneo",
-      [
-        "The Choice of Hercules",
-        "HWV 69"
-      ],
-      "Aci, Galatea e Polifemo",
-      "Alessandro Severo",
-      "Alexander Balus",
-      [
-        "Parnasso in festa",
-        "Parnasso in Festa"
-      ],
-      "Giove in Argo",
-      [
-        "Handel's lost Hamburg operas",
-        "George Frideric Handel's lost operas"
-      ],
-      [
-        "Daphne",
-        "Die verwandelte Daphne"
-      ],
-      "Catone",
-      "The Enchanted Island",
-      "Terpsicore",
-      "Germanico"
+      "Vault"
     ],
     "reject": [
-      "Alzira"
+      "Rings",
+      "Pommel horse"
     ],
-    "explanation": "58 answers, including Rinaldo, Giulio Cesare, Alcina, Serse, Agrippina, Ariodante.",
-    "source": "https://en.wikipedia.org/wiki/George_Frideric_Handel",
-    "bankId": "opera-george-frideric-handel"
+    "explanation": "Vault, uneven bars, balance beam and floor.",
+    "source": "https://en.wikipedia.org/wiki/Artistic_gymnastics",
+    "bankId": "hand-piece-of-equipment-in-womens-artistic-gymnastics"
   }
 ]

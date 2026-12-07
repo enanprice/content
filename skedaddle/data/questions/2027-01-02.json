@@ -4,489 +4,310 @@
     "date": "2027-01-02",
     "round": 1,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film starring Timothée Chalamet",
+    "category": "geography",
+    "question": "A country whose name begins with T",
     "answers": [
-      "Interstellar",
       [
-        "Dune",
-        "Dune: Part One"
+        "Turkey",
+        "Türkiye",
+        "Turkiye",
+        "TR",
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "TUR"
       ],
-      "Call Me by Your Name",
       [
-        "Dune: Part Two",
-        "Dune II",
-        "Dune 2",
-        "Dune Part 2",
-        "Dune Part Two",
-        "Part Two"
+        "Thailand",
+        "Thai",
+        "Siam",
+        "TH",
+        "Kingdom of Siam",
+        "Kingdom of Thailand",
+        "THA",
+        "The Kingdom of Siam",
+        "The Kingdom of Thailand",
+        "Prathet Thai",
+        "Ratcha-anachak Thai"
       ],
-      "Don't Look Up",
       [
-        "Lady Bird",
-        "Ladybird"
+        "Tunisia",
+        "TUN",
+        "TN",
+        "Republic of Tunisia",
+        "Tunisian Republic"
       ],
-      "Little Women",
-      "Wonka",
       [
-        "Dune: Part Three",
-        "Dune 3",
-        "Dune: Part 3",
-        "Part Three"
+        "Tanzania",
+        "United Republic of Tanzania",
+        "United Republic of Tanganyika and Zanzibar",
+        "TZ",
+        "TZA"
       ],
-      "A Complete Unknown",
-      "The French Dispatch",
-      "Beautiful Boy",
-      "The King",
-      "Marty Supreme",
-      "A Rainy Day in New York",
-      "Bones and All",
       [
-        "Love the Coopers",
-        "Let It Snow"
+        "Taiwan",
+        "ROC",
+        "Chinese Taipei",
+        "TWN",
+        "TW",
+        "Republic of China",
+        "Nationalist China",
+        "Free China",
+        "Taiwan ROC",
+        "Chunghwa Minkuo",
+        "Chunghwa Minkwo",
+        "The ROC",
+        "Chinese Republic"
       ],
-      "Men, Women & Children",
-      "Hot Summer Nights",
-      "Hostiles",
-      "Miss Stevens",
       [
-        "The Adderall Diaries",
-        "Adderall Diaries"
+        "Tajikistan",
+        "Republic of Tajikistan",
+        "TJ",
+        "TJK"
+      ],
+      [
+        "Togo",
+        "TOG",
+        "Togolese Republic",
+        "TG",
+        "TGO"
+      ],
+      [
+        "Turkmenistan",
+        "TM",
+        "Turkmenia",
+        "TKM"
+      ],
+      [
+        "Timor-Leste",
+        "East Timor",
+        "TL",
+        "Democratic Republic of Timor-Leste",
+        "Timor Leste"
+      ],
+      [
+        "Tonga",
+        "TO",
+        "Kingdom of Tonga",
+        "Tonga Islands",
+        "TON",
+        "Friendly Islands",
+        "TGA"
+      ],
+      [
+        "Tuvalu",
+        "TUV",
+        "Ellice Islands"
+      ],
+      [
+        "Trinidad and Tobago",
+        "TT",
+        "Republic of Trinidad and Tobago",
+        "Trinidad & Tobago",
+        "TRI",
+        "TTO"
       ]
     ],
     "reject": [
-      "Hostage",
-      "Hustle",
-      "The Hustle"
+      "Tasmania"
     ],
-    "explanation": "22 answers, including Interstellar, Dune, Call Me by Your Name, Dune: Part Two, Don't Look Up, Lady Bird.",
-    "source": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
-    "bankId": "actor-timothee-chalamet"
+    "explanation": "12 answers, including Turkey, Thailand, Tunisia, Tanzania, Taiwan, Tajikistan.",
+    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
+    "bankId": "country-letter-t"
   },
   {
     "id": "2027-01-02-r02",
     "date": "2027-01-02",
     "round": 2,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film directed by Christopher Nolan",
-    "answers": [
-      [
-        "The Dark Knight",
-        "Batman: The Dark Knight",
-        "Dark Knight"
-      ],
-      "Interstellar",
-      "Inception",
-      "Batman Begins",
-      "Oppenheimer",
-      [
-        "The Prestige",
-        "Prestige"
-      ],
-      "Memento",
-      [
-        "The Dark Knight Rises",
-        "Dark Knight Rises"
-      ],
-      [
-        "The Odyssey",
-        "Odyssey"
-      ],
-      "Dunkirk",
-      "Tenet",
-      "Insomnia",
-      "Following",
-      "Doodlebug",
-      "Quay",
-      "Larceny"
-    ],
-    "explanation": "16 answers, including The Dark Knight, Interstellar, Inception, Batman Begins, Oppenheimer, The Prestige.",
-    "source": "https://en.wikipedia.org/wiki/Christopher_Nolan_filmography",
-    "bankId": "director-christopher-nolan"
-  },
-  {
-    "id": "2027-01-02-r03",
-    "date": "2027-01-02",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "art & design",
-    "question": "A painting by Leonardo da Vinci",
-    "answers": [
-      [
-        "Mona Lisa",
-        "The Mona Lisa",
-        "La Joconde",
-        "La Gioconda",
-        "Monna Lisa"
-      ],
-      [
-        "Lady with an Ermine",
-        "Portrait of Cecilia Gallerani",
-        "The Lady with an Ermine",
-        "La dama"
-      ],
-      [
-        "Salvator Mundi",
-        "Salvator Mundi Leonardo"
-      ],
-      [
-        "Ginevra de' Benci",
-        "'Ginevra de’ Benci' Portrait",
-        "Portrait of Ginevra de' Benci"
-      ],
-      [
-        "The Virgin and Child with Saint Anne",
-        "The Virgin and Child with St Anne",
-        "The Virgin and Child with St. Anne"
-      ],
-      [
-        "Benois Madonna",
-        "Madonna and Child with Flowers"
-      ],
-      [
-        "La Belle Ferronnière",
-        "Portrait of a Woman",
-        "La belle ferronnière",
-        "Portrait of a Lady from the Court of Milan"
-      ],
-      [
-        "Saint John the Baptist",
-        "John the Baptist",
-        "St John the Baptist",
-        "St. John the Baptist"
-      ],
-      "Adoration of the Magi",
-      [
-        "Annunciation",
-        "The Annunciation",
-        "Annunciation of San Martino"
-      ],
-      [
-        "Madonna of the Carnation",
-        "Madonna with Child",
-        "The Madonna of the Carnation",
-        "Madonna with Vase",
-        "Virgin with Flower"
-      ],
-      [
-        "The Baptism of Christ",
-        "Baptism of Christ"
-      ],
-      "Madonna Litta",
-      "Portrait of a Musician",
-      [
-        "The Battle of Anghiari",
-        "The Battle of Anghiari 1505",
-        "The Battle of Anghiari 1505.",
-        "The Battle of Anghiari Leonardo"
-      ],
-      [
-        "Saint Jerome in the Wilderness",
-        "St Jerome in the Wilderness",
-        "St. Jerome in the Wilderness",
-        "Saint Jerome in the Wilderness Leonardo"
-      ],
-      [
-        "La Bella Principessa",
-        "Portrait of a Young Fiancée",
-        "Portrait of a Young Fiancee"
-      ],
-      [
-        "Leda and the Swan",
-        "Leda and the Swan Leonardo",
-        "Spiridon Leda"
-      ],
-      [
-        "La Scapigliata",
-        "Head of a Woman"
-      ],
-      "Isleworth Mona Lisa",
-      "Sala delle Asse",
-      "Tavola Doria",
-      [
-        "The Holy Infants Embracing",
-        "The Infant Christ and Saint John Embracing",
-        "Holy Infants Embracing"
-      ],
-      "Head of Christ"
-    ],
-    "reject": [
-      "Bardi Madonna",
-      "Portrait of a Man"
-    ],
-    "explanation": "25 answers, including Mona Lisa, Lady with an Ermine, Salvator Mundi, Ginevra de' Benci, The Virgin and Child with Saint Anne, Benois Madonna.",
-    "source": "https://en.wikipedia.org/wiki/List_of_works_by_Leonardo_da_Vinci",
-    "bankId": "painter-leonardo-da-vinci"
-  },
-  {
-    "id": "2027-01-02-r04",
-    "date": "2027-01-02",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "history",
-    "question": "A President of France",
-    "answers": [
-      [
-        "Charles de Gaulle",
-        "Charles André Joseph Marie de Gaulle",
-        "général de Gaulle",
-        "General Charles de Gaulle",
-        "Charles Andre Joseph Marie de Gaulle",
-        "Gaulle",
-        "de Gaulle"
-      ],
-      [
-        "François Hollande",
-        "Francois Hollande",
-        "François Gérard Georges Nicolas Hollande",
-        "Hollande",
-        "Francois Gerard Georges Nicolas Hollande"
-      ],
-      [
-        "Emmanuel Macron",
-        "Jupiter",
-        "Macron",
-        "Emmanuel Jean-Michel Frédéric Macron"
-      ],
-      [
-        "Nicolas Sarkozy",
-        "Sarko",
-        "Sarkozy",
-        "Nicolas Sarközy",
-        "Nicolas Paul Stéphane Sarközy de Nagy-Bocsa",
-        "Nicolas Sarközy de Nagy-Bocsa"
-      ],
-      [
-        "Jacques Chirac",
-        "Chirac",
-        "Jacques René Chirac"
-      ],
-      [
-        "Georges Pompidou",
-        "Georges Jean Raymond Pompidou",
-        "Pompidou"
-      ],
-      [
-        "François Mitterrand",
-        "François Marie Adrien Maurice Mitterrand",
-        "François Maurice Adrien Marie Mitterrand",
-        "Francois Mitterrand",
-        "Francois Marie Adrien Maurice Mitterrand",
-        "Mitterrand"
-      ],
-      [
-        "Napoleon III",
-        "Louis Napoleon",
-        "Louis-Napoleon Bonaparte",
-        "Louis-Napoléon Bonaparte",
-        "Napoléon III"
-      ],
-      [
-        "Valéry Giscard d'Estaing",
-        "VGE",
-        "Giscard d'Estaing",
-        "Giscard",
-        "Valéry René Marie Georges Giscard d'Estaing",
-        "Valery Giscard d'Estaing",
-        "Valery Rene Marie Georges Giscard d'Estaing",
-        "d'Estaing"
-      ],
-      [
-        "Adolphe Thiers",
-        "Louis-Adolphe Thiers",
-        "Louis Adolphe Thiers",
-        "Marie Joseph Louis Adolphe Thiers",
-        "Thiers"
-      ],
-      [
-        "Raymond Poincaré",
-        "Raymond Nicolas Landry Poincaré",
-        "Raymond Poincare",
-        "Poincaré"
-      ],
-      [
-        "Patrice de MacMahon",
-        "MacMahon",
-        "de MacMahon"
-      ],
-      [
-        "Albert Lebrun",
-        "Albert François Lebrun",
-        "Lebrun"
-      ],
-      [
-        "Vincent Auriol",
-        "Vincent Jules Auriol",
-        "Jules-Vincent Auriol",
-        "Auriol"
-      ],
-      [
-        "Alexandre Millerand",
-        "Millerand"
-      ],
-      [
-        "Paul Doumer",
-        "Joseph Athanase Doumer",
-        "Joseph Athanase Gaston Paul Doumer",
-        "Joseph Athanase Paul Doumer",
-        "Doumer"
-      ],
-      [
-        "Armand Fallières",
-        "Clément Armand Fallières",
-        "Fallières"
-      ],
-      [
-        "Sadi Carnot",
-        "Marie François Carnot",
-        "Marie François Sadi Carnot",
-        "Carnot"
-      ],
-      [
-        "Gaston Doumergue",
-        "Pierre-Paul-Henri-Gaston Doumer",
-        "Pierre-Paul-Henri-Gaston Doumergue",
-        "Doumergue"
-      ],
-      [
-        "Jules Grévy",
-        "François Paul Jules Grévy",
-        "Jules Grevy",
-        "Grévy"
-      ],
-      [
-        "René Coty",
-        "Rene Jules Gustave Coty",
-        "Rene Coty",
-        "René Jules Gustave Coty",
-        "Coty"
-      ],
-      [
-        "Félix Faure",
-        "François Felix Faure",
-        "Felix Faure",
-        "Faure"
-      ],
-      [
-        "Émile Loubet",
-        "Émile François Loubet",
-        "Emile Loubet",
-        "Loubet"
-      ],
-      [
-        "Jean Casimir-Perier",
-        "Casimir-Perier",
-        "Jean Casimir Perier",
-        "Jean Casimir-Périer",
-        "Jean Paul Pierre Casimir-Perier"
-      ],
-      [
-        "Paul Deschanel",
-        "Paul Eugène Louis Deschanel",
-        "Deschanel"
-      ],
-      [
-        "Alain Poher",
-        "Alain Émile Louis Marie Poher",
-        "Poher"
-      ],
-      [
-        "Georges Bidault",
-        "Georges-Augustin Bidault",
-        "Bidault"
-      ],
-      [
-        "Louis-Eugène Cavaignac",
-        "General Cavaignac",
-        "Eugène Cavaignac",
-        "Louis Eugene Cavaignac",
-        "Louis Eugène Cavaignac",
-        "Louis-Eugene Cavaignac",
-        "Cavaignac"
-      ],
-      [
-        "Louis-Jules Trochu",
-        "Louis Jules Trochu",
-        "Trochu"
-      ],
-      [
-        "Jacques-Charles Dupont de l'Eure",
-        "Jacques Charles Dupont de l'Eure",
-        "Irénée Bonfils",
-        "Jacques-Charles Dupont",
-        "l'Eure",
-        "de l'Eure"
-      ],
-      [
-        "Charles Dupuy",
-        "Charles Alexandre Dupuy",
-        "Dupuy"
-      ],
-      [
-        "Frédéric François-Marsal",
-        "François-Marsal"
-      ]
-    ],
-    "explanation": "32 answers, including Charles de Gaulle, François Hollande, Emmanuel Macron, Nicolas Sarkozy, Jacques Chirac, Georges Pompidou.",
-    "source": "https://en.wikipedia.org/wiki/President_of_France",
-    "bankId": "office-a-president-of-france"
-  },
-  {
-    "id": "2027-01-02-r05",
-    "date": "2027-01-02",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "music & film",
-    "question": "An official Disney Princess",
-    "answers": [
-      [
-        "Aurora",
-        "Sleeping Beauty"
-      ],
-      "Jasmine",
-      "Cinderella",
-      "Snow White",
-      "Rapunzel",
-      "Pocahontas",
-      "Ariel",
-      "Belle",
-      "Mulan",
-      "Tiana",
-      "Merida",
-      "Moana",
-      "Raya"
-    ],
-    "reject": [
-      "Elsa",
-      "Anna"
-    ],
-    "explanation": "Thirteen, from Snow White to Raya. Elsa and Anna aren't in the line-up.",
-    "source": "https://en.wikipedia.org/wiki/Disney_Princess",
-    "bankId": "hand-official-disney-princess"
-  },
-  {
-    "id": "2027-01-02-r06",
-    "date": "2027-01-02",
-    "round": 6,
-    "difficulty": "medium",
     "category": "geography",
-    "question": "A country that borders Hungary",
+    "question": "A member country of NATO",
     "answers": [
       [
-        "Ukraine",
-        "Ukrainia",
-        "Ukraina",
-        "Ukr.",
-        "Ukraïna",
-        "UA",
-        "UKR"
+        "Turkey",
+        "Türkiye",
+        "Turkiye",
+        "TR",
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "TUR"
       ],
       [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
+      ],
+      [
+        "United States",
+        "USA",
+        "US",
+        "America",
+        "United States of America",
+        "the United States",
+        "the USA",
+        "the States",
+        "the U.S.",
+        "the U.S. of A",
+        "the U.S. of America",
+        "Murica",
+        "Merica",
+        "U.S.A.",
+        "the U.S.A.",
+        "the United States of America",
+        "the US",
+        "the US of A",
+        "the US of America",
+        "U. S.",
+        "U. S. A.",
+        "U.S. of America",
+        "US of A",
+        "US of America",
+        "U.S.",
+        "EUA",
+        "'Murica"
+      ],
+      [
+        "Italy",
+        "Italia",
+        "ITA",
+        "Italian Republic",
+        "Republic of Italy",
+        "IT"
+      ],
+      [
+        "Germany",
+        "Federal Republic of Germany",
+        "FRG",
+        "BRD",
+        "DE",
+        "DEU",
+        "GER"
+      ],
+      [
+        "Finland",
+        "Suomi",
+        "Finnia",
+        "Land of Thousand Lakes",
+        "Republic of Finland",
+        "Republiken Finland",
+        "Suomen tasavalta",
+        "FI",
+        "FIN"
+      ],
+      [
+        "Canada",
+        "CA",
+        "CAN"
+      ],
+      [
+        "Spain",
+        "ES",
+        "Kingdom of Spain",
+        "ESP"
+      ],
+      [
+        "United Kingdom",
+        "UK",
+        "Britain",
+        "Great Britain",
+        "Northern Ireland",
+        "GB",
+        "GBR",
+        "G. B.",
+        "G. B. R.",
+        "G.B.",
+        "G.B.R.",
+        "U. K.",
+        "U.K.",
+        "the UK",
+        "the United Kingdom",
+        "G B",
+        "Great Britain and Northern Ireland",
+        "U K"
+      ],
+      [
+        "Norway",
+        "NOR",
+        "NO",
+        "Kingdom of Norway"
+      ],
+      [
+        "Poland",
+        "POL",
+        "Polonia",
+        "Republic of Poland",
+        "PL"
+      ],
+      [
+        "Albania",
+        "AL",
+        "Republic of Albania",
+        "People's Republic of Albania",
+        "People's Socialist Republic of Albania",
+        "Republika Popullore e Shqiperise",
+        "Republika Popullore Socialiste e Shqiperise",
+        "Shqipërisë",
+        "ALB",
+        "Republika e Shqipërisë"
+      ],
+      [
+        "Belgium",
+        "BEL",
+        "BE",
+        "Kingdom of Belgium"
+      ],
+      [
+        "Greece",
+        "GR",
+        "Hellas",
+        "Hellenic Republic",
+        "Greek Republic",
+        "GRC",
+        "GRE",
+        "Ellada"
+      ],
+      [
+        "Portugal",
+        "República Portuguesa",
+        "POR",
+        "Portuguese Republic",
+        "PT",
+        "PRT"
+      ],
+      [
+        "Sweden",
+        "Kingdom of Sweden",
+        "SE",
+        "Swedish Kingdom",
+        "SWE"
+      ],
+      [
+        "Denmark",
+        "DEK",
+        "DK",
+        "DNK",
+        "Danmark",
+        "Dania",
+        "TAN",
+        "DEN",
+        "Danemark",
+        "Denmark proper",
+        "metropolitan Denmark"
+      ],
+      [
+        "Bulgaria",
+        "Republic of Bulgaria",
+        "BG",
+        "BGR",
+        "BUL",
+        "Bulgarian Republic"
+      ],
+      [
+        "Hungary",
+        "HU",
+        "HUN"
       ],
       [
         "Croatia",
@@ -497,10 +318,39 @@
         "HRV"
       ],
       [
-        "Serbia",
-        "Republika Srbija",
-        "RS",
-        "Republic of Serbia"
+        "Iceland",
+        "Ysland",
+        "Icelandic republic",
+        "Isl.",
+        "Republic of Iceland",
+        "IS",
+        "ISL"
+      ],
+      [
+        "Czech Republic",
+        "Czechia",
+        "Česká republika",
+        "CZ",
+        "CZE",
+        "CZR",
+        "the Czech Republic"
+      ],
+      [
+        "Estonia",
+        "Estland",
+        "Eesti Vabariik",
+        "Republic of Estonia",
+        "EE",
+        "EST",
+        "Eesti"
+      ],
+      [
+        "Lithuania",
+        "LT",
+        "LTU",
+        "Lietuvos Respublika",
+        "LR",
+        "Republic of Lithuania"
       ],
       [
         "Romania",
@@ -519,6 +369,27 @@
         "Slovak Republic"
       ],
       [
+        "Latvia",
+        "LAT",
+        "LV",
+        "Latveja",
+        "Latvejas Republika",
+        "Latvian Republic",
+        "Latvija",
+        "Latvijas Republika",
+        "Leţmо̄",
+        "Leţmо̄ Vabāmо̄",
+        "Republic of Latvia",
+        "LVA"
+      ],
+      [
+        "Luxembourg",
+        "LU",
+        "LUX",
+        "Grand Duchy of Luxembourg",
+        "Luxemburg"
+      ],
+      [
         "Slovenia",
         "SI",
         "Slovenija",
@@ -526,420 +397,402 @@
         "Republic of Slovenia",
         "SLO",
         "SVN"
+      ],
+      [
+        "North Macedonia",
+        "Macedonia",
+        "NM",
+        "MK",
+        "Makedonia",
+        "MKD",
+        "Former Yugoslav Republic of Macedonia",
+        "FYR Macedonia",
+        "Republic of Macedonia",
+        "Republic of North Macedonia"
+      ],
+      [
+        "Montenegro",
+        "Republic of Montenegro",
+        "ME",
+        "MNE",
+        "Cernogoria"
+      ],
+      [
+        "Netherlands",
+        "Kingdom of the Netherlands",
+        "Holland",
+        "The Netherlands",
+        "Koninkrijk der Nederlanden",
+        "Reino Hulandes",
+        "the Netherlands",
+        "NL",
+        "Nederlanden",
+        "NED",
+        "Kingdom of Netherlands"
       ]
     ],
     "reject": [
-      "Australia"
+      "Ireland",
+      "Africa",
+      "England",
+      "Albany"
     ],
-    "explanation": "7 neighbours: Ukraine, Austria, Croatia, Serbia, Romania, Slovakia and Slovenia.",
-    "source": "https://en.wikipedia.org/wiki/Hungary",
-    "bankId": "borders-hungary"
+    "explanation": "32 answers, including Turkey, France, United States, Italy, Germany, Finland.",
+    "source": "https://en.wikipedia.org/wiki/NATO",
+    "bankId": "org-a-member-country-of-nato"
+  },
+  {
+    "id": "2027-01-02-r03",
+    "date": "2027-01-02",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "words",
+    "question": "A letter of the Greek alphabet",
+    "answers": [
+      "Pi",
+      "Alpha",
+      "Beta",
+      "Gamma",
+      "Theta",
+      "Phi",
+      "Omega",
+      "Omicron",
+      "Tau",
+      "Epsilon",
+      "Zeta",
+      "Kappa",
+      "Lambda",
+      "Eta",
+      "Iota",
+      "Rho",
+      "Sigma",
+      "Upsilon",
+      "Delta",
+      "Mu",
+      "Nu",
+      "Xi",
+      "Chi",
+      "Psi"
+    ],
+    "reject": [
+      "Digamma"
+    ],
+    "explanation": "24 answers, including Pi, Alpha, Beta, Gamma, Theta, Phi.",
+    "source": "https://en.wikipedia.org/wiki/Greek_alphabet",
+    "bankId": "hand-letter-of-the-greek-alphabet"
+  },
+  {
+    "id": "2027-01-02-r04",
+    "date": "2027-01-02",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A colour of ball in snooker",
+    "answers": [
+      "Red",
+      "Black",
+      "Green",
+      "Yellow",
+      "Blue",
+      "White",
+      "Brown",
+      "Pink"
+    ],
+    "reject": [
+      "Orange",
+      "Purple"
+    ],
+    "explanation": "Fifteen reds, then yellow, green, brown, blue, pink and black, and the white cue ball.",
+    "source": "https://en.wikipedia.org/wiki/Snooker",
+    "bankId": "hand-colour-of-ball-in-snooker"
+  },
+  {
+    "id": "2027-01-02-r05",
+    "date": "2027-01-02",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "maths & logic",
+    "question": "A type of quadrilateral",
+    "answers": [
+      "Square",
+      "Rectangle",
+      "Kite",
+      [
+        "Rhombus",
+        "Diamond"
+      ],
+      "Parallelogram",
+      [
+        "Trapezium",
+        "Trapezoid"
+      ]
+    ],
+    "reject": [
+      "Triangle",
+      "Pentagon"
+    ],
+    "explanation": "Square, Rectangle, Kite, Rhombus, Parallelogram and Trapezium.",
+    "source": "https://en.wikipedia.org/wiki/Quadrilateral",
+    "bankId": "hand-type-of-quadrilateral"
+  },
+  {
+    "id": "2027-01-02-r06",
+    "date": "2027-01-02",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "geography",
+    "question": "A country with a Mediterranean coastline",
+    "answers": [
+      "Turkey",
+      "France",
+      "Italy",
+      "Spain",
+      [
+        "United Kingdom",
+        "UK",
+        "Gibraltar"
+      ],
+      "Egypt",
+      "Albania",
+      "Israel",
+      "Greece",
+      "Algeria",
+      "Croatia",
+      [
+        "Bosnia and Herzegovina",
+        "Bosnia"
+      ],
+      "Syria",
+      "Morocco",
+      "Libya",
+      "Slovenia",
+      "Lebanon",
+      "Tunisia",
+      "Malta",
+      "Cyprus",
+      "Montenegro",
+      "Monaco",
+      [
+        "Palestine",
+        "Gaza"
+      ]
+    ],
+    "reject": [
+      "Portugal",
+      "Jordan",
+      "Slovakia",
+      "Alberta",
+      "Albany"
+    ],
+    "explanation": "21 countries, from Spain and Morocco round to Turkey and Egypt.",
+    "source": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+    "bankId": "hand-country-with-a-mediterranean-coastline"
   },
   {
     "id": "2027-01-02-r07",
     "date": "2027-01-02",
     "round": 7,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "An album by David Bowie",
+    "category": "geography",
+    "question": "A US state that borders Canada",
     "answers": [
-      [
-        "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
-        "Ziggy Stardust"
-      ],
-      "Hunky Dory",
-      [
-        "\"Heroes\"",
-        "Heroes"
-      ],
-      "Low",
-      "Diamond Dogs",
-      [
-        "Pin Ups",
-        "Pin-Ups",
-        "Pinups"
-      ],
-      "Blackstar",
-      "Let's Dance",
-      "Station to Station",
-      [
-        "The Man Who Sold the World",
-        "Metrobolist"
-      ],
-      [
-        "Scary Monsters",
-        "Scary Monsters (and Super Creeps)"
-      ],
-      "Aladdin Sane",
-      "Young Americans",
-      [
-        "Hours",
-        "'hours...'"
-      ],
-      "Tonight",
-      "Reality",
-      "Lodger",
-      "The Next Day",
-      [
-        "Outside",
-        "1. Outside"
-      ],
-      "Earthling",
-      "Never Let Me Down",
-      "Heathen",
-      "Black Tie White Noise",
-      "The Buddha of Suburbia",
-      "David Live",
-      "Stage",
-      [
-        "Ziggy Stardust: The Motion Picture",
-        "Ziggy Stardust",
-        "The Motion Picture"
-      ],
-      "Labyrinth",
-      "Changestwobowie",
-      "Nothing Has Changed",
-      [
-        "Legacy",
-        "Bowie Legacy"
-      ],
-      "Christiane F.",
-      "Changesonebowie",
-      "A Reality Tour",
-      "Toy",
-      "Changesbowie",
-      "Best of Bowie",
-      [
-        "ISelect",
-        "iSelect"
-      ],
-      "Live Santa Monica '72",
-      "The Singles Collection",
-      "LiveAndWell.com",
-      "Bowie at the Beeb",
-      "The Best of Bowie",
-      "Rare",
-      "VH1 Storytellers",
-      [
-        "Five Years",
-        "Five Years (1969–1973)"
-      ],
-      [
-        "Sound + Vision",
-        "Sound and Vision"
-      ],
-      "All Saints",
-      "Love You till Tuesday",
-      "The Platinum Collection",
-      [
-        "A New Career in a New Town",
-        "A New Career in a New Town (1977–1982)"
-      ],
-      [
-        "Brilliant Adventure",
-        "Brilliant Adventure (1992–2001)"
-      ],
-      [
-        "Cracked Actor",
-        "Cracked Actor (Live Los Angeles '74)"
-      ],
-      [
-        "Welcome to the Blackout",
-        "Welcome to the Blackout (Live London '78)"
-      ],
-      "Santa Monica '72",
-      "Glass Spider Live",
-      "Serious Moonlight",
-      [
-        "Who Can I Be Now?",
-        "Who Can I Be Now? (1974–1976)"
-      ],
-      "Conversation Piece",
-      "Images 1966–1967",
-      "Early On",
-      "The Deram Anthology 1966–1968",
-      "Live Nassau Coliseum '76",
-      [
-        "Loving the Alien",
-        "Loving the Alien (1983–1988)"
-      ],
-      "Glastonbury 2000",
-      "Spying Through a Keyhole",
-      "Clareville Grove Demos",
-      "ChangesNowBowie",
-      [
-        "I'm Only Dancing",
-        "I'm Only Dancing (The Soul Tour 74)"
-      ],
-      [
-        "Rarestonebowie",
-        "Rarest One Bowie",
-        "RarestOneBowie"
-      ],
-      "Club Bowie",
-      "Fame and Fashion",
-      "Glass Spider",
-      "Golden Years",
-      "The Collection",
-      [
-        "The 'Mercury' Demos",
-        "The ‘Mercury’ Demos"
-      ],
-      "Bowie – The Video Collection",
-      "BBC Sessions 1969–1972",
-      [
-        "Lazarus",
-        "Lazarus (soundtrack)"
-      ],
-      [
-        "Moonage Daydream",
-        "Moonage Daydream – A Brett Morgen Film"
-      ],
-      "The Shel Talmy Recordings",
-      [
-        "I Can't Give Everything Away",
-        "I Can't Give Everything Away (2002–2016)"
-      ],
-      [
-        "Ready, Set, Go!",
-        "Ready, Set, Go! (Live, Riverside Studios '03)"
-      ],
-      "Rock 'n' Roll Star!"
+      "Alaska",
+      "Ohio",
+      "Pennsylvania",
+      "Michigan",
+      "Minnesota",
+      "Idaho",
+      "Vermont",
+      "Montana",
+      "Maine",
+      "New Hampshire",
+      "North Dakota",
+      "Washington",
+      "New York"
     ],
     "reject": [
-      "Conversation Peace",
-      "Live and Well"
+      "Newport"
     ],
-    "explanation": "84 answers, including The Rise and Fall of Ziggy Stardust and the Spiders from Mars, Hunky Dory, \"Heroes\", Low, Diamond Dogs, Pin Ups.",
-    "source": "https://en.wikipedia.org/wiki/David_Bowie_discography",
-    "bankId": "album-david-bowie"
+    "explanation": "Thirteen, from Alaska to Maine; Ohio and Pennsylvania only across Lake Erie.",
+    "source": "https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border",
+    "bankId": "hand-us-state-that-borders-canada"
   },
   {
     "id": "2027-01-02-r08",
     "date": "2027-01-02",
     "round": 8,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A country that borders Bolivia",
+    "category": "history",
+    "question": "A queen regnant of England or Britain",
     "answers": [
+      "Elizabeth II",
+      "Elizabeth I",
       [
-        "Brazil",
-        "BR",
-        "Federative Republic of Brazil",
-        "Brasil",
-        "BRA"
+        "Mary I",
+        "Bloody Mary"
       ],
       [
-        "Chile",
-        "CHL",
-        "CHI",
-        "CL",
-        "Republic of Chile"
+        "Lady Jane Grey",
+        "Jane Grey",
+        "Jane"
+      ],
+      "Mary II",
+      [
+        "Anne",
+        "Queen Anne"
       ],
       [
-        "Argentina",
-        "ARG",
-        "Argentine Republic",
-        "AR",
-        "Republic of Argentina",
-        "Republica Argentina"
+        "Victoria",
+        "Queen Victoria"
       ],
       [
-        "Peru",
-        "PE",
-        "Republic of Peru",
-        "Republica del Peru",
-        "PER",
-        "República del Perú"
-      ],
-      [
-        "Paraguay",
-        "Heart of South America",
-        "Republic of Paraguay",
-        "PRY",
-        "PY",
-        "PAR"
+        "Matilda",
+        "Empress Matilda"
       ]
     ],
-    "explanation": "5 neighbours: Brazil, Chile, Argentina, Peru and Paraguay.",
-    "source": "https://en.wikipedia.org/wiki/Bolivia",
-    "bankId": "borders-bolivia"
+    "reject": [
+      "Catherine of Aragon",
+      "Anne Boleyn"
+    ],
+    "explanation": "Elizabeth II, Elizabeth I, Mary I, Lady Jane Grey, Mary II, Anne, Victoria and Matilda.",
+    "source": "https://en.wikipedia.org/wiki/Monarchy_of_the_United_Kingdom",
+    "bankId": "hand-queen-regnant-of-england-or-britain"
   },
   {
     "id": "2027-01-02-r09",
     "date": "2027-01-02",
     "round": 9,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A US state that borders Michigan",
+    "category": "sport & games",
+    "question": "A German car maker",
     "answers": [
       [
-        "Illinois",
-        "Prairie State",
-        "Land of Lincoln",
-        "IL",
-        "Ill.",
-        "Ills.",
-        "Lincoln State",
-        "State of Illinois",
-        "The Land of Lincoln",
-        "The Prairie State",
-        "US-IL"
+        "Volkswagen",
+        "VW"
       ],
       [
-        "Ohio",
-        "OH",
-        "Buckeye State",
-        "State of Ohio",
-        "US-OH"
+        "Mercedes-Benz",
+        "Mercedes"
       ],
-      [
-        "Indiana",
-        "Hoosier State",
-        "Ind.",
-        "State of Indiana",
-        "US-IN",
-        "IN"
-      ],
-      [
-        "Wisconsin",
-        "WI",
-        "Badger State",
-        "State of Wisconsin",
-        "US-WI",
-        "Wis."
-      ],
-      [
-        "Minnesota",
-        "Minn.",
-        "North Star State",
-        "State of Minnesota",
-        "US-MN",
-        "MN"
-      ]
+      "BMW",
+      "Audi",
+      "Porsche",
+      "Opel",
+      "Wartburg",
+      "Trabant",
+      "Maybach",
+      "Borgward",
+      "Smart"
     ],
     "reject": [
-      "India",
-      "Indian"
+      "Volvo",
+      "Vauxhall"
     ],
-    "explanation": "Illinois, Ohio, Indiana, Wisconsin and Minnesota.",
-    "source": "https://en.wikipedia.org/wiki/Michigan",
-    "bankId": "us-border-michigan"
+    "explanation": "11 answers, including Volkswagen, Mercedes-Benz, BMW, Audi, Porsche, Opel.",
+    "source": "https://en.wikipedia.org/wiki/Automotive_industry_in_Germany",
+    "bankId": "hand-german-car-maker"
   },
   {
     "id": "2027-01-02-r10",
     "date": "2027-01-02",
     "round": 10,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "An album by The Beach Boys",
+    "category": "books",
+    "question": "A book by Ernest Hemingway",
     "answers": [
-      "Pet Sounds",
-      "Smiley Smile",
-      "All Summer Long",
-      "15 Big Ones",
-      "Little Deuce Coupe",
-      "Surfin' U.S.A.",
-      "20/20",
+      "The Old Man and the Sea",
+      "For Whom the Bell Tolls",
       [
-        "Summer Days",
-        "Summer Days (and Summer Nights!!)"
-      ],
-      "Sunflower",
-      "Friends",
-      "Surfer Girl",
-      "Surfin' Safari",
-      "Surf's Up",
-      "Wild Honey",
-      "Shut Down Volume 2",
-      "That's Why God Made the Radio",
-      "Carl and the Passions – \"So Tough\"",
-      "Summer in Paradise",
-      "Holland",
-      "Keepin' the Summer Alive",
-      "Still Cruisin'",
-      "M.I.U. Album",
-      "L.A.",
-      "Stars and Stripes Vol. 1",
-      "Live in London",
-      [
-        "Stack-o-Tracks",
-        "Stack-O-Tracks"
-      ],
-      "Endless Summer",
-      "The Smile Sessions",
-      [
-        "Good Timin': Live at Knebworth England 1980",
-        "Good Timin'",
-        "Live at Knebworth England 1980"
-      ],
-      "Spirit of America",
-      [
-        "The Greatest Hits – Volume 2: 20 More Good Vibrations",
-        "The Greatest Hits – Volume 2",
-        "20 More Good Vibrations"
-      ],
-      "20 Golden Greats",
-      [
-        "The Greatest Hits – Volume 1: 20 Good Vibrations",
-        "The Greatest Hits – Volume 1",
-        "20 Good Vibrations"
+        "A Farewell to Arms",
+        "Caporetto"
       ],
       [
-        "Lost & Found",
-        "Lost & Found 1961–1962",
-        "Lost & Found!"
+        "The Sun Also Rises",
+        "Fiesta"
+      ],
+      "To Have and Have Not",
+      "A Moveable Feast",
+      [
+        "The Snows of Kilimanjaro",
+        "The Snows of Kilimanjaro and Other Stories"
       ],
       [
-        "Greatest Hits Volume Three: Best of the Brother Years 1970–1986",
-        "Greatest Hits Volume Three",
-        "Best of the Brother Years 1970–1986"
+        "For sale: baby shoes, never worn",
+        "For sale",
+        "baby shoes, never worn"
       ],
-      "The Pet Sounds Sessions",
-      "1967 – Sunshine Tomorrow",
+      "Across the River and into the Trees",
+      "In Our Time",
+      "The Killers",
+      "Indian Camp",
+      "Men Without Women",
+      "The Short Happy Life of Francis Macomber",
+      "The Torrents of Spring",
+      "Cat in the Rain",
+      "Big Two-Hearted River",
+      "Winner Take Nothing",
+      "The Undefeated",
+      "Hills Like White Elephants",
+      "The Fifth Column and the First Forty-Nine Stories",
+      "A Day's Wait",
+      "Fifty Grand",
+      "The Nick Adams Stories",
+      "Three Stories and Ten Poems",
+      "A Very Short Story",
+      "In Another Country",
+      "88 Poems",
+      "The Capital of the World",
+      "Under Kilimanjaro",
       [
-        "Ten Years of Harmony",
-        "Ten Years Of Harmony"
+        "Che Ti Dice La Patria?",
+        "What does the homeland say?"
       ],
-      "The Platinum Collection",
-      "Classics Selected by Brian Wilson",
-      "The Warmth of the Sun",
-      "Hawthorne, CA",
+      "My Old Man",
+      "On the Quai at Smyrna",
+      "Up in Michigan",
+      "Soldier's Home",
+      "A Way You'll Never Be",
+      "The Battler",
+      "The Doctor and the Doctor's Wife",
+      "The End of Something",
+      "The Revolutionist",
+      "A Canary for One",
       [
-        "Endless Harmony Soundtrack",
-        "Endless Harmony – Soundtrack"
+        "Ten Indians",
+        "Ten indians"
       ],
-      "Ultimate Christmas",
-      "The Capitol Years",
-      "Made in California",
-      "Live – The 50th Anniversary Tour",
+      "Cross Country Snow",
+      "A Simple Enquiry",
+      "Now I Lay Me",
+      "The Gambler, the Nun, and the Radio",
+      "Out of Season",
       [
-        "Feel Flows",
-        "Feel Flows: The Sunflower & Surf's Up Sessions 1969–1971"
+        "A Natural History of the Dead",
+        "Natural History of the Dead"
       ],
-      "Sail On Sailor – 1972",
-      "Graduation Day 1966",
-      "Made in U.S.A.",
-      "Hits",
-      "Summer Love Songs",
-      "Rarities",
-      "Songs from Here & Back",
-      "Sunshine Dream",
-      "The Original US Singles Collection The Capitol Years 1962–1965",
-      "The Big Beat 1963",
-      "Live in Sacramento 1964",
-      "Lei'd in Hawaii",
-      "Live in Chicago 1965",
-      "Fifty Big Ones",
-      "Good Vibrations"
+      "Dateline: Toronto",
+      "On Writing",
+      [
+        "Complete Poems",
+        "The Complete Poems"
+      ],
+      "The Fifth Column and Four Stories of the Spanish Civil War",
+      "An Alpine Idyll",
+      "A Pursuit Race",
+      "Banal Story",
+      "The Three-Day Blow",
+      [
+        "Today Is Friday",
+        "Today is Friday"
+      ]
     ],
     "reject": [
-      "Greatest Hits Vol. 2",
-      "Live in Boston"
+      "The Cat in the Hat",
+      "Farewell to Legs"
     ],
-    "explanation": "63 answers, including Pet Sounds, Smiley Smile, All Summer Long, 15 Big Ones, Little Deuce Coupe, Surfin' U.S.A..",
-    "source": "https://en.wikipedia.org/wiki/The_Beach_Boys_discography",
-    "bankId": "album-the-beach-boys"
+    "explanation": "58 answers, including The Old Man and the Sea, For Whom the Bell Tolls, A Farewell to Arms, The Sun Also Rises, To Have and Have Not, A Moveable Feast.",
+    "source": "https://en.wikipedia.org/wiki/Ernest_Hemingway_bibliography",
+    "bankId": "author-ernest-hemingway"
   },
   {
     "id": "2027-01-02-r11",
@@ -947,191 +800,315 @@
     "round": 11,
     "difficulty": "hard",
     "category": "music & film",
-    "question": "A Best Actress Oscar winner in the 1960s",
+    "question": "A film directed by George Lucas",
     "answers": [
       [
-        "Elizabeth Taylor",
-        "Liz Taylor",
-        "Dame Elizabeth Rosemond Taylor",
-        "Dame Elizabeth Taylor",
-        "Elizabeth Rosemond Taylor",
-        "Taylor"
+        "Star Wars",
+        "Star Wars: Episode IV – A New Hope",
+        "Star Wars: A New Hope",
+        "A New Hope",
+        "Star Wars IV",
+        "Star Wars: Episode IV",
+        "Star Wars: Episode IV A New Hope",
+        "Star Wars: Episode IV: A New Hope"
       ],
       [
-        "Sophia Loren",
-        "Sofia Loren",
-        "Sofia Costanza Brigida Villani Scicolon",
-        "Sofia Scicolone",
-        "Sofia Villani Scicolone",
-        "Sophia Villani Scicolone",
-        "Loren"
+        "Star Wars: Episode I – The Phantom Menace",
+        "Star Wars: Episode I -- The Phantom Menace",
+        "Star Wars Episode I",
+        "Star Wars Episode I - The Phantom Menace",
+        "Star Wars Episode I: The Phantom Menace",
+        "Star Wars: Episode I - The Phantom Menace",
+        "The Phantom Menace",
+        "Star Wars",
+        "Episode I – The Phantom Menace"
       ],
       [
-        "Katharine Hepburn",
-        "Kate Hepburn",
-        "Katharine Houghton Hepburn",
-        "Hepburn"
+        "Star Wars: Episode III – Revenge of the Sith",
+        "Star Wars: Episode III -- Revenge of the Sith",
+        "Star Wars Episode III",
+        "Star Wars: Revenge of the Sith",
+        "Star Wars Episode III: Revenge of the Sith",
+        "Revenge of the Sith",
+        "Star Wars: Episode III - Revenge of the Sith",
+        "Star Wars",
+        "Episode III – Revenge of the Sith"
       ],
       [
-        "Barbra Streisand",
-        "Babs",
-        "Barbara Streisand",
-        "Barbara Joan Streisand",
-        "Barbra Joan Streisand",
-        "Streisand"
+        "Star Wars: Episode II – Attack of the Clones",
+        "Star Wars: Episode II -- Attack of the Clones",
+        "Attack of the Clones",
+        "Star Wars Episode II: Attack of the Clones",
+        "Star Wars: Episode II - Attack of the Clones",
+        "Star Wars",
+        "Episode II – Attack of the Clones"
+      ],
+      "American Graffiti",
+      [
+        "THX 1138",
+        "THX-1138"
       ],
       [
-        "Julie Andrews",
-        "Dame Julie Elizabeth Andrews",
-        "Julie Elizabeth Andrews",
-        "Julia Elizabeth Wells",
-        "Dame Julie Andrews",
-        "Andrews"
+        "Electronic Labyrinth: THX 1138 4EB",
+        "Electronic Labyrinth",
+        "THX 1138 4EB"
+      ],
+      "6-18-67",
+      "Look at Life",
+      "1:42.08",
+      "Anyone Lived in a Pretty How Town",
+      "Filmmaker",
+      [
+        "Bald: The Making of THX 1138",
+        "The Making of THX 1138"
       ],
       [
-        "Maggie Smith",
-        "Dame Maggie Smith",
-        "Dame Margaret Nathalie Cross",
-        "Margaret Nathalie Cross",
-        "Margaret Nathalie Smith",
-        "Margaret Nathalie Stephens",
-        "Dame Margaret Nathalie Smith",
-        "Smith"
+        "The Emperor",
+        "Emperor"
       ],
-      [
-        "Anne Bancroft",
-        "Anna Maria Louise Italiano",
-        "Anna Maria Louisa Italiano",
-        "Bancroft"
-      ],
-      [
-        "Simone Signoret",
-        "Simone Henriette Charlotte Kaminker",
-        "Signoret"
-      ],
-      [
-        "Julie Christie",
-        "Julie Frances Christie",
-        "Christie"
-      ],
-      [
-        "Patricia Neal",
-        "Patsy Louise Neal",
-        "Neal"
-      ],
-      [
-        "Susan Hayward",
-        "Edythe Marrenner",
-        "Hayward"
-      ]
+      "Freiheit",
+      "Herbie"
     ],
-    "explanation": "11 answers, including Elizabeth Taylor, Sophia Loren, Katharine Hepburn, Barbra Streisand, Julie Andrews, Maggie Smith.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actress",
-    "bankId": "oscar-academy-award-for-best-actress-1960"
+    "reject": [
+      "Starman"
+    ],
+    "explanation": "16 answers, including Star Wars, Star Wars: Episode I – The Phantom Menace, Star Wars: Episode III – Revenge of the Sith, Star Wars: Episode II – Attack of the Clones, American Graffiti, THX 1138.",
+    "source": "https://en.wikipedia.org/wiki/George_Lucas_filmography",
+    "bankId": "director-george-lucas"
   },
   {
     "id": "2027-01-02-r12",
     "date": "2027-01-02",
     "round": 12,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A member of the White Stripes",
+    "category": "geography",
+    "question": "A country that borders Bulgaria",
     "answers": [
       [
-        "Jack White",
-        "Blind Jack Lazarus",
-        "Jack Doc Gillis",
-        "Jack III White",
-        "John Anthony White né Gillis",
-        "John S. O'Leary",
-        "Tall Poppy Red",
-        "Whip Triplet",
-        "John Anthony Gillis",
-        "John Anthony White",
-        "White",
-        "Jack"
+        "Turkey",
+        "Türkiye",
+        "Turkiye",
+        "TR",
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "TUR"
       ],
       [
-        "Meg White",
-        "Megan White",
-        "Megan Martha White",
-        "White",
-        "Meg"
+        "Greece",
+        "GR",
+        "Hellas",
+        "Hellenic Republic",
+        "Greek Republic",
+        "GRC",
+        "GRE",
+        "Ellada"
+      ],
+      [
+        "Serbia",
+        "Republika Srbija",
+        "RS",
+        "Republic of Serbia"
+      ],
+      [
+        "Romania",
+        "Roumania",
+        "Rumania",
+        "RO",
+        "ROU",
+        "Ro",
+        "România"
+      ],
+      [
+        "North Macedonia",
+        "Macedonia",
+        "NM",
+        "MK",
+        "Makedonia",
+        "MKD",
+        "Former Yugoslav Republic of Macedonia",
+        "FYR Macedonia",
+        "Republic of Macedonia",
+        "Republic of North Macedonia"
       ]
     ],
-    "explanation": "Jack White and Meg White.",
-    "source": "https://en.wikipedia.org/wiki/The_White_Stripes",
-    "bankId": "band-the-white-stripes"
+    "explanation": "5 neighbours: Turkey, Greece, Serbia, Romania and North Macedonia.",
+    "source": "https://en.wikipedia.org/wiki/Bulgaria",
+    "bankId": "borders-bulgaria"
   },
   {
     "id": "2027-01-02-r13",
     "date": "2027-01-02",
     "round": 13,
     "difficulty": "hard",
-    "category": "history",
-    "question": "A Prime Minister of Italy since 1990",
+    "category": "music & film",
+    "question": "A film directed by Alfred Hitchcock",
     "answers": [
       [
-        "Silvio Berlusconi",
-        "Berlusconi"
+        "Psycho",
+        "Alfred Hitchcock's Psycho",
+        "Psycho 1960"
+      ],
+      "Vertigo",
+      "Rebecca",
+      "Rear Window",
+      [
+        "The Birds",
+        "Birds"
+      ],
+      "North by Northwest",
+      [
+        "The 39 Steps",
+        "39 Steps",
+        "The Thirty Nine Steps",
+        "The Thirty-nine Steps",
+        "Thirty-nine Steps"
+      ],
+      "Topaz",
+      "Rope",
+      "Shadow of a Doubt",
+      "Dial M for Murder",
+      "Notorious",
+      [
+        "The Man Who Knew Too Much",
+        "Man Who Knew Too Much"
+      ],
+      "Spellbound",
+      [
+        "The Lady Vanishes",
+        "Lady Vanishes"
+      ],
+      "To Catch a Thief",
+      "Strangers on a Train",
+      "Marnie",
+      "Suspicion",
+      "Frenzy",
+      "Foreign Correspondent",
+      "Torn Curtain",
+      "Family Plot",
+      [
+        "The Trouble with Harry",
+        "Trouble with Harry"
       ],
       [
-        "Matteo Renzi",
-        "HE Matteo Renzi",
-        "Sen. Matteo Renzi",
-        "Senator Matteo Renzi",
-        "Renzi"
+        "The Lodger: A Story of the London Fog",
+        "The Lodger",
+        "Lodger",
+        "Lodger: A Story of the London Fog",
+        "The Case of Jonathan Drew",
+        "A Story of the London Fog"
       ],
       [
-        "Romano Prodi",
-        "Romano Antonio Prodi",
-        "Prodi"
+        "The Paradine Case",
+        "Paradine Case"
       ],
       [
-        "Giuseppe Conte",
-        "Conte"
+        "The Wrong Man",
+        "Wrong Man"
+      ],
+      "Lifeboat",
+      "Stage Fright",
+      "I Confess",
+      "Jamaica Inn",
+      "Blackmail",
+      "Under Capricorn",
+      [
+        "Saboteur",
+        "Sabotör"
       ],
       [
-        "Mario Draghi",
-        "Draghi"
+        "Mr. & Mrs. Smith",
+        "Mr. and Mrs. Smith"
       ],
       [
-        "Giulio Andreotti",
-        "Andreotti"
+        "Young and Innocent",
+        "The Girl Was Young"
+      ],
+      "Murder!",
+      [
+        "Sabotage",
+        "The Woman Alone"
       ],
       [
-        "Paolo Gentiloni",
-        "Paolo Gentiloni Silveri",
-        "Gentiloni"
+        "Secret Agent",
+        "The Secret Agent",
+        "Laugh Track: Secret Agent"
       ],
       [
-        "Mario Monti",
-        "Monti"
+        "The Pleasure Garden",
+        "Pleasure Garden"
       ],
       [
-        "Enrico Letta",
-        "Letta"
+        "The Mountain Eagle",
+        "Mountain Eagle"
       ],
       [
-        "Carlo Azeglio Ciampi",
-        "Ciampi"
+        "The Manxman",
+        "Manxman"
       ],
       [
-        "Giuliano Amato",
-        "Amato"
+        "Rich and Strange",
+        "East of Shanghai"
       ],
       [
-        "Massimo D'Alema",
-        "D'Alema"
+        "The Ring",
+        "Ring"
+      ],
+      "Juno and the Paycock",
+      [
+        "Number Seventeen",
+        "Number 17"
+      ],
+      "Downhill",
+      [
+        "The Farmer's Wife",
+        "Farmer's Wife"
+      ],
+      "Champagne",
+      "Easy Virtue",
+      [
+        "The Skin Game",
+        "Skin Game"
       ],
       [
-        "Lamberto Dini",
-        "Dini"
-      ]
+        "Waltzes from Vienna",
+        "Strauss' Great Waltz"
+      ],
+      "Elstree Calling",
+      [
+        "Aventure Malgache",
+        "Aventure malgache"
+      ],
+      "Mary",
+      "Woman to Woman",
+      "Bon Voyage",
+      [
+        "The White Shadow",
+        "White Shadow"
+      ],
+      "Always Tell Your Wife",
+      [
+        "The Passionate Adventure",
+        "Passionate Adventure"
+      ],
+      [
+        "The Fighting Generation",
+        "Fighting Generation"
+      ],
+      [
+        "An Elastic Affair",
+        "Elastic Affair"
+      ],
+      "German Concentration Camps Factual Survey",
+      "Incident at a Corner"
     ],
-    "explanation": "13 answers, including Silvio Berlusconi, Matteo Renzi, Romano Prodi, Giuseppe Conte, Mario Draghi, Giulio Andreotti.",
-    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Italy",
-    "bankId": "office-a-prime-minister-of-italy-since-1990"
+    "reject": [
+      "Black Rain",
+      "Black Magic",
+      "Roped"
+    ],
+    "explanation": "65 answers, including Psycho, Vertigo, Rebecca, Rear Window, The Birds, North by Northwest.",
+    "source": "https://en.wikipedia.org/wiki/Alfred_Hitchcock_filmography",
+    "bankId": "director-alfred-hitchcock"
   },
   {
     "id": "2027-01-02-r14",
@@ -1139,277 +1116,470 @@
     "round": 14,
     "difficulty": "hard",
     "category": "geography",
-    "question": "A member state of the Gulf Cooperation Council",
+    "question": "A country that borders Mexico",
     "answers": [
       [
-        "Saudi Arabia",
-        "Kingdom of Saudi Arabia",
-        "Saudi",
-        "SA",
-        "SAU",
-        "KSA"
+        "United States",
+        "USA",
+        "US",
+        "America",
+        "United States of America",
+        "the United States",
+        "the USA",
+        "the States",
+        "the U.S.",
+        "the U.S. of A",
+        "the U.S. of America",
+        "Murica",
+        "Merica",
+        "U.S.A.",
+        "the U.S.A.",
+        "the United States of America",
+        "the US",
+        "the US of A",
+        "the US of America",
+        "U. S.",
+        "U. S. A.",
+        "U.S. of America",
+        "US of A",
+        "US of America",
+        "U.S.",
+        "EUA",
+        "'Murica"
       ],
       [
-        "United Arab Emirates",
-        "UAE",
-        "ARE",
-        "the Emirates",
-        "the U.A.E.",
-        "the UAE",
-        "U.A.E.",
-        "Emirates",
-        "the United Arab Emirates",
-        "AE"
+        "Guatemala",
+        "GT",
+        "GTM",
+        "Republic of Guatemala",
+        "República de Guatemala"
       ],
       [
-        "Bahrain",
-        "BH",
-        "BAH",
-        "Bahrein Islands",
-        "Dawlat al-Bahrain",
-        "ISO 3166-1:BH",
-        "Kingdom of Bahrain",
-        "Mamlakat al-Baḥrayn",
-        "BHR",
-        "Bahrein"
-      ],
-      [
-        "Kuwait",
-        "State of Kuwait",
-        "KUW",
-        "KW",
-        "KWT"
-      ],
-      [
-        "Oman",
-        "Uman",
-        "Sultanate of Oman",
-        "OM",
-        "OMN"
-      ],
-      [
-        "Qatar",
-        "State of Qatar",
-        "QA",
-        "QAT"
+        "Belize",
+        "BLZ",
+        "BZ"
       ]
     ],
-    "explanation": "Saudi Arabia, United Arab Emirates, Bahrain, Kuwait, Oman and Qatar.",
-    "source": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council",
-    "bankId": "org-a-member-state-of-the-gulf-cooperation-council"
+    "reject": [
+      "Africa"
+    ],
+    "explanation": "3 neighbours: United States, Guatemala and Belize.",
+    "source": "https://en.wikipedia.org/wiki/Mexico",
+    "bankId": "borders-mexico"
   },
   {
     "id": "2027-01-02-r15",
     "date": "2027-01-02",
     "round": 15,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A Best Actor Oscar winner in the 2000s",
+    "category": "science",
+    "question": "A magnetic element",
     "answers": [
-      [
-        "Russell Crowe",
-        "Russell Ira Crowe",
-        "Russel Crowe",
-        "Crowe"
-      ],
-      [
-        "Denzel Washington",
-        "Denzel Washington Jr.",
-        "Denzel Hayes Washington",
-        "Washington"
-      ],
-      [
-        "Daniel Day-Lewis",
-        "Daniel Michael Blake Day-Lewis",
-        "Sir Daniel Michael Blake Day-Lewis",
-        "Daniel Day Lewis",
-        "Day-Lewis"
-      ],
-      [
-        "Sean Penn",
-        "Sean Justin Penn",
-        "Penn"
-      ],
-      [
-        "Philip Seymour Hoffman",
-        "Philip Hoffman",
-        "Phil Hoffman",
-        "Philip S. Hoffman",
-        "Hoffman"
-      ],
-      [
-        "Kevin Spacey",
-        "Kevin Spacey Fowler",
-        "Spacey"
-      ],
-      [
-        "Roberto Benigni",
-        "Benigni",
-        "R. Benigni",
-        "R. R. Benigni",
-        "Roberto R. Benigni",
-        "Roberto Remigio Benigni"
-      ],
-      [
-        "Jeff Bridges",
-        "Jeffrey Leon \"Jeff\" Bridges",
-        "Jeffrey Leon Bridges",
-        "Bridges"
-      ],
-      [
-        "Jamie Foxx",
-        "Eric Bishop",
-        "Eric Marlon Bishop",
-        "Foxx"
-      ],
-      [
-        "Forest Whitaker",
-        "Forest Steven Whitaker",
-        "Whitaker"
-      ],
-      [
-        "Adrien Brody",
-        "Adrien Nicholas Brody",
-        "Brody"
-      ]
+      "Iron",
+      "Cobalt",
+      "Nickel"
     ],
-    "explanation": "11 answers, including Russell Crowe, Denzel Washington, Daniel Day-Lewis, Sean Penn, Philip Seymour Hoffman, Kevin Spacey.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actor",
-    "bankId": "oscar-academy-award-for-best-actor-2000"
+    "reject": [
+      "Copper",
+      "Aluminium",
+      "Steel"
+    ],
+    "explanation": "Iron, nickel and cobalt.",
+    "source": "https://en.wikipedia.org/wiki/Ferromagnetism",
+    "bankId": "hand-magnetic-element"
   },
   {
     "id": "2027-01-02-r16",
     "date": "2027-01-02",
     "round": 16,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country in the Horn of Africa",
+    "category": "music & film",
+    "question": "A Best Actress Oscar winner in the 2010s",
     "answers": [
-      "Ethiopia",
-      "Somalia",
-      "Eritrea",
-      "Djibouti"
+      [
+        "Natalie Portman",
+        "Nat",
+        "Natalie Herschlag",
+        "Natalie Hershlag",
+        "Neta-Lee Herschlag",
+        "Portman"
+      ],
+      [
+        "Meryl Streep",
+        "Mary Louise Streep",
+        "Meryl Louise Streep",
+        "Streep"
+      ],
+      [
+        "Cate Blanchett",
+        "Catherine Blanchett",
+        "Catherine Élise Blanchett",
+        "Blanchett"
+      ],
+      [
+        "Kate Winslet",
+        "Kate Elizabeth Winslet",
+        "Winslet"
+      ],
+      [
+        "Sandra Bullock",
+        "Sandra Annette Bullock",
+        "Bullock"
+      ],
+      [
+        "Jennifer Lawrence",
+        "JLaw",
+        "Jennifer Shrader Lawrence",
+        "Jennifer Lawrence Maroney",
+        "Lawrence"
+      ],
+      [
+        "Emma Stone",
+        "Emily Jean Stone",
+        "Emily Stone",
+        "Emily Jean",
+        "Stone"
+      ],
+      [
+        "Julianne Moore",
+        "Julianne Anne Smith",
+        "Julie Anne Moore Smith",
+        "Julie Anne Smith",
+        "Moore"
+      ],
+      [
+        "Renée Zellweger",
+        "Renée Kathleen Zellweger",
+        "Renee Zellweger",
+        "Renee Kathleen Zellweger",
+        "Renée Kathleen Zellweiger",
+        "Zellweger"
+      ],
+      [
+        "Brie Larson",
+        "Brianne Desaulniers",
+        "Brianne Larson",
+        "Brianne Sidonie Desaulniers",
+        "Larson"
+      ],
+      [
+        "Frances McDormand",
+        "Cynthia Ann Smith",
+        "Frances Louise McDormand",
+        "McDormand"
+      ],
+      [
+        "Olivia Colman",
+        "Sarah Caroline Olivia Sinclair-Colman",
+        "Sarah Caroline Olivia Colman",
+        "Colman"
+      ]
     ],
-    "reject": [
-      "Kenya",
-      "Sudan"
-    ],
-    "explanation": "Djibouti, Eritrea, Ethiopia and Somalia.",
-    "source": "https://en.wikipedia.org/wiki/Horn_of_Africa",
-    "bankId": "hand-country-in-the-horn-of-africa"
+    "explanation": "12 answers, including Natalie Portman, Meryl Streep, Cate Blanchett, Kate Winslet, Sandra Bullock, Jennifer Lawrence.",
+    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actress",
+    "bankId": "oscar-academy-award-for-best-actress-2010"
   },
   {
     "id": "2027-01-02-r17",
     "date": "2027-01-02",
     "round": 17,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "An SI base unit",
+    "category": "music & film",
+    "question": "An album by Prince",
     "answers": [
       [
-        "Metre",
-        "Meter"
+        "Purple Rain",
+        "Music from the Motion Picture Purple Rain"
       ],
-      "Second",
+      "For You",
       [
-        "Kilogram",
-        "Kilogramme"
+        "Sign o' the Times",
+        "Sign \"O\" the Times"
       ],
-      "Kelvin",
+      "1999",
+      "Dirty Mind",
+      "Around the World in a Day",
+      "Controversy",
       [
-        "Ampere",
-        "Amp"
+        "Parade",
+        "Parade – Music from the Motion Picture Under the Cherry Moon"
       ],
-      "Candela",
-      "Mole"
+      [
+        "Batman",
+        "Batman Motion Picture Soundtrack"
+      ],
+      "3121",
+      "Diamonds and Pearls",
+      [
+        "Love Symbol",
+        "Symbol",
+        "Love Symbol Album",
+        "Symbol Album"
+      ],
+      "Planet Earth",
+      "Lovesexy",
+      "20Ten",
+      "The Gold Experience",
+      "Come",
+      "Art Official Age",
+      [
+        "Hit n Run Phase Two",
+        "HITnRUN Phase Two"
+      ],
+      "Musicology",
+      "The Black Album",
+      [
+        "Lotusflow3r",
+        "Lotusflower"
+      ],
+      "The Hits/The B-Sides",
+      "Graffiti Bridge",
+      "Rave Un2 the Joy Fantastic",
+      "Emancipation",
+      [
+        "The Vault: Old Friends 4 Sale",
+        "The Vault",
+        "Old Friends 4 Sale"
+      ],
+      "Chaos and Disorder",
+      "Plectrumelectrum",
+      "Hit n Run Phase One",
+      [
+        "N.E.W.S.",
+        "N.E.W.S"
+      ],
+      "The Rainbow Children",
+      "Crystal Ball",
+      "Welcome 2 America",
+      [
+        "Sheryl Crow and Friends: Live from Central Park",
+        "Sheryl Crow and Friends",
+        "Live from Central Park"
+      ],
+      "One Nite Alone...",
+      "Xpectation",
+      [
+        "Piano and a Microphone 1983",
+        "Piano & a Microphone 1983"
+      ],
+      "Indigo Nights",
+      "One Nite Alone... Live!",
+      "4Ever",
+      "Ultimate",
+      "The Slaughterhouse",
+      "C-Note",
+      "The Chocolate Invasion",
+      "Anthology: 1995–2010",
+      "Originals",
+      "1-800-NEW-FUNK",
+      "Rave In2 the Joy Fantastic",
+      [
+        "The Versace Experience: Prelude 2 Gold",
+        "The Versace Experience - Prelude 2 Gold",
+        "The Versace Experience",
+        "Prelude 2 Gold"
+      ],
+      "Timeless",
+      "Dream Factory"
     ],
-    "reject": [
-      "Newton",
-      "Joule",
-      "Watt",
-      "Volt"
-    ],
-    "explanation": "Seven: metre, kilogram, second, ampere, kelvin, mole and candela.",
-    "source": "https://en.wikipedia.org/wiki/SI_base_unit",
-    "bankId": "hand-si-base-unit"
+    "explanation": "53 answers, including Purple Rain, For You, Sign o' the Times, 1999, Dirty Mind, Around the World in a Day.",
+    "source": "https://en.wikipedia.org/wiki/Prince_(musician)",
+    "bankId": "album-prince-musician"
   },
   {
     "id": "2027-01-02-r18",
     "date": "2027-01-02",
     "round": 18,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "A book by Ian McEwan",
+    "category": "music & film",
+    "question": "An album by Foo Fighters",
     "answers": [
-      "Atonement",
-      "Saturday",
-      "The Cement Garden",
-      "On Chesil Beach",
-      "The Comfort of Strangers",
-      "Solar",
-      "Enduring Love",
-      "Sweet Tooth",
-      "The Child in Time",
-      "The Innocent",
-      "The Children Act",
-      "The Daydreamer",
-      "What We Can Know",
-      "Machines Like Me",
-      "Lessons",
-      "First Love, Last Rites",
-      "The Cockroach",
-      "In Between the Sheets"
+      "Wasting Light",
+      "The Colour and the Shape",
+      "Echoes, Silence, Patience & Grace",
+      "One by One",
+      "There Is Nothing Left to Lose",
+      [
+        "In Your Honor",
+        "In Your Honour"
+      ],
+      "Sonic Highways",
+      "Concrete and Gold",
+      "Medicine at Midnight",
+      "Skin and Bones",
+      "But Here We Are",
+      "Greatest Hits",
+      "Medium Rare",
+      "Your Favorite Toy",
+      "Live at Wembley Stadium",
+      "Everywhere but Home",
+      "Hail Satin"
     ],
-    "explanation": "18 answers, including Atonement, Saturday, The Cement Garden, On Chesil Beach, The Comfort of Strangers, Solar.",
-    "source": "https://en.wikipedia.org/wiki/Ian_McEwan",
-    "bankId": "author-ian-mcewan"
+    "reject": [
+      "Greatest Hits II"
+    ],
+    "explanation": "17 answers, including Wasting Light, The Colour and the Shape, Echoes, Silence, Patience & Grace, One by One, There Is Nothing Left to Lose, In Your Honor.",
+    "source": "https://en.wikipedia.org/wiki/Foo_Fighters_discography",
+    "bankId": "album-foo-fighters"
   },
   {
     "id": "2027-01-02-r19",
     "date": "2027-01-02",
     "round": 19,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "A book by Sally Rooney",
+    "category": "science",
+    "question": "A moon of Neptune",
     "answers": [
       [
-        "Normal People",
-        "Normal People: A Novel"
+        "Triton",
+        "Neptune I"
       ],
-      "Conversations with Friends",
-      "Beautiful World, Where Are You",
-      "Intermezzo"
+      [
+        "Proteus",
+        "Neptune VIII",
+        "S/1989 N 1"
+      ],
+      [
+        "Nereid",
+        "Neptune II"
+      ],
+      [
+        "Galatea",
+        "Neptune VI",
+        "S/1989 N 4",
+        "Neptune VI"
+      ],
+      [
+        "Larissa",
+        "Neptune VII",
+        "S/1981 N 1",
+        "S/1989 N 2"
+      ],
+      [
+        "Naiad",
+        "Neptune III",
+        "S/1989 N 6"
+      ],
+      [
+        "Despina",
+        "Neptune V",
+        "S/1989 N 3"
+      ],
+      [
+        "Thalassa",
+        "Neptune IV",
+        "S/1989 N 5"
+      ],
+      [
+        "Hippocamp",
+        "S/2004 N 1"
+      ],
+      [
+        "Halimede",
+        "Neptune IX",
+        "S/2002 N 1"
+      ],
+      [
+        "Psamathe",
+        "Neptune X",
+        "S/2003 N 1"
+      ],
+      [
+        "Neso",
+        "Neptune XIII",
+        "S/2002 N 4"
+      ],
+      [
+        "Sao",
+        "Neptune XI",
+        "S/2002 N 2"
+      ],
+      [
+        "Laomedeia",
+        "Neptune XII",
+        "S/2002 N 3"
+      ],
+      [
+        "S/2002 N 5",
+        "c02N4"
+      ],
+      "S/2021 N 1"
     ],
-    "explanation": "Normal People, Conversations with Friends, Beautiful World, Where Are You and Intermezzo.",
-    "source": "https://en.wikipedia.org/wiki/Sally_Rooney",
-    "bankId": "author-sally-rooney"
+    "reject": [
+      "S/2003 J 12",
+      "S/2003 J 16",
+      "S/2003 J 10",
+      "S/2003 J 9",
+      "S/2003 J 4",
+      "S/2022 J 3",
+      "S/2022 J 2",
+      "S/2021 J 1",
+      "S/2021 J 4",
+      "S/2021 J 3",
+      "S/2021 J 2",
+      "S/2022 J 1",
+      "S/2021 J 5",
+      "S/2021 J 6",
+      "S/2007 S 2",
+      "S/2004 S 13",
+      "S/2004 S 17",
+      "S/2004 S 12",
+      "S/2006 S 1",
+      "S/2006 S 3",
+      "S/2009 S 1",
+      "S/2007 S 3",
+      "S/2004 S 3",
+      "S/2004 S 6",
+      "S/2004 S 4",
+      "S/2004 S 31",
+      "S/2004 S 21",
+      "S/2020 S 1",
+      "S/2020 S 3",
+      "S/2020 S 5",
+      "S/2007 S 5",
+      "S/2005 S 4",
+      "S/2005 S 5",
+      "S/2020 S 4",
+      "S/2004 S 41",
+      "S/2004 S 51",
+      "S/2020 S 2",
+      "S/2023 U 1"
+    ],
+    "explanation": "16 answers, including Triton, Proteus, Nereid, Galatea, Larissa, Naiad.",
+    "source": "https://en.wikipedia.org/wiki/Moons_of_Neptune",
+    "bankId": "moon-neptune"
   },
   {
     "id": "2027-01-02-r20",
     "date": "2027-01-02",
     "round": 20,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "A country where Guarani is an official language",
+    "category": "science",
+    "question": "A chemical element named after a scientist",
     "answers": [
-      [
-        "Bolivia",
-        "Plurinational State of Bolivia",
-        "Republic of Bolivia",
-        "BO",
-        "BOL"
-      ],
-      [
-        "Paraguay",
-        "Heart of South America",
-        "Republic of Paraguay",
-        "PRY",
-        "PY",
-        "PAR"
-      ]
+      "Rutherfordium",
+      "Seaborgium",
+      "Samarium",
+      "Einsteinium",
+      "Bohrium",
+      "Meitnerium",
+      "Gadolinium",
+      "Fermium",
+      "Curium",
+      "Nobelium",
+      "Oganesson",
+      "Mendelevium",
+      "Lawrencium",
+      "Roentgenium",
+      "Copernicium",
+      "Flerovium"
     ],
-    "explanation": "Bolivia and Paraguay.",
-    "source": "https://en.wikipedia.org/wiki/Guarani_language",
-    "bankId": "language-guarani"
+    "reject": [
+      "Newtonium",
+      "Darwinium"
+    ],
+    "explanation": "Einsteinium, curium, nobelium, mendelevium and a dozen more.",
+    "source": "https://en.wikipedia.org/wiki/List_of_chemical_elements_named_after_people",
+    "bankId": "hand-chemical-element-named-after-a-scientist"
   }
 ]

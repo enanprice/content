@@ -580,7 +580,8 @@
    ]
   ],
   "reject": [
-   "Monrovia"
+   "Monrovia",
+   "England"
   ],
   "explanation": "14 neighbours: Finland, China, Norway, Poland, Ukraine, Azerbaijan and 8 more.",
   "source": "https://en.wikipedia.org/wiki/Russia",
@@ -690,7 +691,9 @@
    ]
   ],
   "reject": [
-   "Australia"
+   "Australia",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "9 neighbours: France, Poland, Switzerland, Belgium, Austria, Denmark and 3 more.",
   "source": "https://en.wikipedia.org/wiki/Germany",
@@ -743,7 +746,8 @@
    ]
   ],
   "reject": [
-   "Colombo"
+   "Colombo",
+   "Columbia"
   ],
   "explanation": "3 neighbours: Brazil, Colombia and Guyana.",
   "source": "https://en.wikipedia.org/wiki/Venezuela",
@@ -1132,7 +1136,8 @@
    ]
   ],
   "reject": [
-   "Colombo"
+   "Colombo",
+   "Columbia"
   ],
   "explanation": "10 neighbours: France, Argentina, Colombia, Venezuela, Peru, Uruguay and 4 more.",
   "source": "https://en.wikipedia.org/wiki/Brazil",
@@ -1429,7 +1434,9 @@
   ],
   "reject": [
    "Slovenia",
-   "Australia"
+   "Australia",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "4 neighbours: Germany, Poland, Austria and Slovakia.",
   "source": "https://en.wikipedia.org/wiki/Czech_Republic",
@@ -1967,7 +1974,8 @@
    "South America",
    "Indian",
    "Erie",
-   "Tasmania"
+   "Tasmania",
+   "Liguria"
   ],
   "explanation": "58 answers, including India, Australia, Canada, United Kingdom, South Africa, Pakistan.",
   "source": "https://en.wikipedia.org/wiki/English_language",
@@ -2036,7 +2044,9 @@
    ]
   ],
   "reject": [
-   "Australia"
+   "Australia",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "5 neighbours: France, Italy, Germany, Austria and Liechtenstein.",
   "source": "https://en.wikipedia.org/wiki/Switzerland",
@@ -2511,7 +2521,11 @@
   ],
   "reject": [
    "Australia",
-   "Erie"
+   "Erie",
+   "England",
+   "Albany",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "49 answers, including Turkey, France, Russia, Italy, Germany, Finland.",
   "source": "https://en.wikipedia.org/wiki/Europe",
@@ -2597,7 +2611,9 @@
   ],
   "reject": [
    "Slovakia",
-   "Australia"
+   "Australia",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "6 neighbours: France, Switzerland, Austria, Vatican City, Slovenia and San Marino.",
   "source": "https://en.wikipedia.org/wiki/Italy",
@@ -3075,7 +3091,10 @@
   "reject": [
    "Australia",
    "Iceland",
-   "Erie"
+   "Erie",
+   "England",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "27 answers, including France, Italy, Germany, Finland, Spain, Poland.",
   "source": "https://en.wikipedia.org/wiki/European_Union",
@@ -3954,7 +3973,9 @@
   ],
   "reject": [
    "Ireland",
-   "Africa"
+   "Africa",
+   "England",
+   "Albany"
   ],
   "explanation": "32 answers, including Turkey, France, United States, Italy, Germany, Finland.",
   "source": "https://en.wikipedia.org/wiki/NATO",
@@ -4747,6 +4768,97 @@
    [
     "Ronald Reagan",
     306
+   ]
+  ]
+ },
+ {
+  "id": "hand-us-president-before-abraham-lincoln",
+  "family": "hand",
+  "tier": "brutal",
+  "category": "history",
+  "question": "A US president before Abraham Lincoln",
+  "answers": [
+   [
+    "George Washington",
+    "Washington"
+   ],
+   [
+    "Thomas Jefferson",
+    "Jefferson"
+   ],
+   [
+    "John Adams",
+    "Adams"
+   ],
+   [
+    "James Madison",
+    "Madison"
+   ],
+   "John Quincy Adams",
+   [
+    "Andrew Jackson",
+    "Jackson"
+   ],
+   [
+    "James Monroe",
+    "Monroe"
+   ],
+   [
+    "Martin Van Buren",
+    "Van Buren"
+   ],
+   [
+    "James K. Polk",
+    "Polk"
+   ],
+   [
+    "John Tyler",
+    "Tyler"
+   ],
+   [
+    "Zachary Taylor",
+    "Taylor"
+   ],
+   [
+    "James Buchanan",
+    "Buchanan"
+   ],
+   [
+    "William Henry Harrison",
+    "Harrison"
+   ],
+   [
+    "Millard Fillmore",
+    "Fillmore"
+   ],
+   [
+    "Franklin Pierce",
+    "Pierce"
+   ]
+  ],
+  "reject": [
+   "Lincoln",
+   "Benjamin Franklin",
+   "Alexander Hamilton"
+  ],
+  "explanation": "15 answers, including George Washington, Thomas Jefferson, John Adams, James Madison, John Quincy Adams, Andrew Jackson.",
+  "source": "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States",
+  "via": "hand-written; every answer found in the Wikipedia article \"List of presidents of the United States\"",
+  "familiarity": 10.46,
+  "topicViews": 545601,
+  "answerFame": 2.36,
+  "bestAnswers": [
+   [
+    "George Washington",
+    275
+   ],
+   [
+    "Thomas Jefferson",
+    225
+   ],
+   [
+    "John Adams",
+    187
    ]
   ]
  },
@@ -5711,6 +5823,9 @@
     "Republic of North Macedonia"
    ]
   ],
+  "reject": [
+   "Albany"
+  ],
   "explanation": "4 neighbours: Turkey, Albania, Bulgaria and North Macedonia.",
   "source": "https://en.wikipedia.org/wiki/Greece",
   "via": "land borders: GeoDataSource (CIA World Factbook)",
@@ -6296,6 +6411,9 @@
     "XKX"
    ]
   ],
+  "reject": [
+   "Albany"
+  ],
   "explanation": "9 neighbours: Albania, Bulgaria, Hungary, Croatia, Romania, Bosnia and Herzegovina and 3 more.",
   "source": "https://en.wikipedia.org/wiki/Serbia",
   "via": "land borders: GeoDataSource (CIA World Factbook)",
@@ -6768,7 +6886,9 @@
    ]
   ],
   "reject": [
-   "Australia"
+   "Australia",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "7 neighbours: Ukraine, Austria, Croatia, Serbia, Romania, Slovakia and Slovenia.",
   "source": "https://en.wikipedia.org/wiki/Hungary",
@@ -7831,6 +7951,9 @@
     "XKX"
    ]
   ],
+  "reject": [
+   "Albany"
+  ],
   "explanation": "5 neighbours: Albania, Croatia, Serbia, Bosnia and Herzegovina and Kosovo.",
   "source": "https://en.wikipedia.org/wiki/Montenegro",
   "via": "land borders: GeoDataSource (CIA World Factbook)",
@@ -8191,7 +8314,9 @@
    ]
   ],
   "reject": [
-   "Australia"
+   "Australia",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "5 neighbours: Poland, Ukraine, Austria, Hungary and Czech Republic.",
   "source": "https://en.wikipedia.org/wiki/Slovakia",
@@ -8249,7 +8374,9 @@
    ]
   ],
   "reject": [
-   "Australia"
+   "Australia",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "4 neighbours: Italy, Austria, Hungary and Croatia.",
   "source": "https://en.wikipedia.org/wiki/Slovenia",
@@ -8570,6 +8697,9 @@
     "XKX"
    ]
   ],
+  "reject": [
+   "Albany"
+  ],
   "explanation": "5 neighbours: Albania, Greece, Bulgaria, Serbia and Kosovo.",
   "source": "https://en.wikipedia.org/wiki/North_Macedonia",
   "via": "land borders: GeoDataSource (CIA World Factbook)",
@@ -8747,6 +8877,9 @@
     "LR",
     "Republic of Lithuania"
    ]
+  ],
+  "reject": [
+   "England"
   ],
   "explanation": "4 neighbours: Russia, Belarus, Estonia and Lithuania.",
   "source": "https://en.wikipedia.org/wiki/Latvia",
@@ -10050,7 +10183,8 @@
    "Malé",
    "South America",
    "Tasmania",
-   "Alberta"
+   "Alberta",
+   "Liguria"
   ],
   "explanation": "54 answers, including Egypt, Algeria, South Africa, Nigeria, Ethiopia, Kenya.",
   "source": "https://en.wikipedia.org/wiki/Africa",
@@ -10274,7 +10408,8 @@
    "Dominica",
    "Colombo",
    "Honiara",
-   "Africa"
+   "Africa",
+   "Columbia"
   ],
   "explanation": "21 answers, including United States, Mexico, Spain, Chile, Argentina, Colombia.",
   "source": "https://en.wikipedia.org/wiki/Spanish_language",
@@ -10558,7 +10693,8 @@
    ]
   ],
   "reject": [
-   "Malé"
+   "Malé",
+   "Liguria"
   ],
   "explanation": "5 neighbours: Ghana, Mali, Burkina Faso, Guinea and Liberia.",
   "source": "https://en.wikipedia.org/wiki/Ivory_Coast",
@@ -10628,7 +10764,8 @@
    ]
   ],
   "reject": [
-   "Colombo"
+   "Colombo",
+   "Columbia"
   ],
   "explanation": "5 neighbours: Brazil, Chile, Colombia, Ecuador and Bolivia.",
   "source": "https://en.wikipedia.org/wiki/Peru",
@@ -10985,7 +11122,8 @@
    ]
   ],
   "reject": [
-   "Colombo"
+   "Colombo",
+   "Columbia"
   ],
   "explanation": "12 answers, including Brazil, Chile, Argentina, Colombia, Venezuela, Peru.",
   "source": "https://en.wikipedia.org/wiki/South_America",
@@ -12847,7 +12985,9 @@
    "Mali",
    "Vienna",
    "Ajman",
-   "Bangor"
+   "Bangor",
+   "Columbus",
+   "Bavaria"
   ],
   "explanation": "51 answers, including Moscow, Singapore, Beijing, Tokyo, Jerusalem, Bangkok.",
   "source": "https://en.wikipedia.org/wiki/Asia",
@@ -13121,7 +13261,10 @@
   "reject": [
    "Australia",
    "Iceland",
-   "Erie"
+   "Erie",
+   "England",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "27 answers, including France, Italy, Germany, Finland, Spain, Belgium.",
   "source": "https://en.wikipedia.org/wiki/Euro",
@@ -13827,7 +13970,9 @@
    ]
   ],
   "reject": [
-   "Australia"
+   "Australia",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "Germany, Switzerland, Belgium, Austria, Luxembourg and Liechtenstein.",
   "source": "https://en.wikipedia.org/wiki/German_language",
@@ -13895,7 +14040,8 @@
    "Portugal",
    "Jordan",
    "Slovakia",
-   "Alberta"
+   "Alberta",
+   "Albany"
   ],
   "explanation": "21 countries, from Spain and Morocco round to Turkey and Egypt.",
   "source": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
@@ -13964,7 +14110,8 @@
   ],
   "reject": [
    "India",
-   "Indian"
+   "Indian",
+   "Lincolnshire"
   ],
   "explanation": "Illinois, Indiana, Iowa and Idaho.",
   "source": "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States",
@@ -14192,6 +14339,61 @@
   ]
  },
  {
+  "id": "hand-ballon-dor-winner-between-2008-and-2025",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A Ballon d'Or winner between 2008 and 2025",
+  "answers": [
+   [
+    "Lionel Messi",
+    "Messi"
+   ],
+   [
+    "Cristiano Ronaldo",
+    "Ronaldo"
+   ],
+   [
+    "Luka Modrić",
+    "Modric"
+   ],
+   [
+    "Karim Benzema",
+    "Benzema"
+   ],
+   [
+    "Ousmane Dembélé",
+    "Dembele"
+   ],
+   "Rodri"
+  ],
+  "reject": [
+   "Mbappé",
+   "Haaland",
+   "Neymar"
+  ],
+  "explanation": "Lionel Messi, Cristiano Ronaldo, Luka Modrić, Karim Benzema, Ousmane Dembélé and Rodri.",
+  "source": "https://en.wikipedia.org/wiki/Ballon_d'Or",
+  "via": "hand-written; every answer found in the Wikipedia article \"Ballon d'Or\"",
+  "familiarity": 10.05,
+  "topicViews": 355600,
+  "answerFame": 2.25,
+  "bestAnswers": [
+   [
+    "Lionel Messi",
+    228
+   ],
+   [
+    "Cristiano Ronaldo",
+    215
+   ],
+   [
+    "Luka Modrić",
+    113
+   ]
+  ]
+ },
+ {
   "id": "borders-kenya",
   "family": "borders",
   "category": "geography",
@@ -14254,6 +14456,50 @@
    [
     "Tanzania",
     321
+   ]
+  ]
+ },
+ {
+  "id": "hand-country-that-has-hosted-the-commonwealth-games",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A country that has hosted the Commonwealth Games",
+  "answers": [
+   "India",
+   "Australia",
+   "Canada",
+   "New Zealand",
+   "Malaysia",
+   "England",
+   "Jamaica",
+   "Scotland",
+   "Wales"
+  ],
+  "reject": [
+   "South Africa",
+   "Ireland",
+   "Austria",
+   "Indian"
+  ],
+  "explanation": "9 answers, including India, Australia, Canada, New Zealand, Malaysia, England.",
+  "source": "https://en.wikipedia.org/wiki/Commonwealth_Games",
+  "via": "hand-written; every answer found in the Wikipedia article \"Commonwealth Games\"",
+  "familiarity": 10.04,
+  "topicViews": 69785,
+  "answerFame": 2.6,
+  "bestAnswers": [
+   [
+    "India",
+    404
+   ],
+   [
+    "Australia",
+    401
+   ],
+   [
+    "Canada",
+    398
    ]
   ]
  },
@@ -14725,7 +14971,9 @@
   ],
   "reject": [
    "Slovenia",
-   "Australia"
+   "Australia",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "10 answers, including Germany, Ukraine, Austria, Bulgaria, Hungary, Croatia.",
   "source": "https://en.wikipedia.org/wiki/Danube",
@@ -14996,7 +15244,8 @@
    ]
   ],
   "reject": [
-   "Colombo"
+   "Colombo",
+   "Columbia"
   ],
   "explanation": "18 answers, including China, Canada, Chile, Colombia, Croatia, Czech Republic.",
   "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
@@ -15764,7 +16013,10 @@
   "reject": [
    "Syria",
    "Somalia",
-   "Alberta"
+   "Alberta",
+   "Albany",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "11 answers, including Australia, Albania, Algeria, Argentina, Austria, Azerbaijan.",
   "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
@@ -17553,6 +17805,48 @@
   ]
  },
  {
+  "id": "hand-country-the-himalayas-run-through",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A country the Himalayas run through",
+  "answers": [
+   "India",
+   [
+    "China",
+    "Tibet"
+   ],
+   "Pakistan",
+   "Nepal",
+   "Bhutan"
+  ],
+  "reject": [
+   "Bangladesh",
+   "Mongolia",
+   "Indian"
+  ],
+  "explanation": "India, Nepal, Bhutan, China and Pakistan.",
+  "source": "https://en.wikipedia.org/wiki/Himalayas",
+  "via": "hand-written; every answer found in the Wikipedia article \"Himalayas\"",
+  "familiarity": 9.94,
+  "topicViews": 58039,
+  "answerFame": 2.59,
+  "bestAnswers": [
+   [
+    "India",
+    404
+   ],
+   [
+    "China",
+    401
+   ],
+   [
+    "Pakistan",
+    358
+   ]
+  ]
+ },
+ {
   "id": "country-letter-e",
   "family": "country-letter",
   "category": "geography",
@@ -17635,6 +17929,9 @@
     "Republic of Equatorial Guinea",
     "GNQ"
    ]
+  ],
+  "reject": [
+   "England"
   ],
   "explanation": "9 answers, including Egypt, Estonia, Ethiopia, Ecuador, Eritrea, Timor-Leste.",
   "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
@@ -18271,6 +18568,51 @@
   ]
  },
  {
+  "id": "hand-country-with-part-of-the-amazon-rainforest",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A country with part of the Amazon rainforest",
+  "answers": [
+   "Brazil",
+   "Colombia",
+   "Venezuela",
+   "Peru",
+   "Ecuador",
+   "Bolivia",
+   "Suriname",
+   "Guyana",
+   "French Guiana"
+  ],
+  "reject": [
+   "Argentina",
+   "Chile",
+   "Paraguay",
+   "Colombo",
+   "Columbia"
+  ],
+  "explanation": "9 answers, including Brazil, Colombia, Venezuela, Peru, Ecuador, Bolivia.",
+  "source": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+  "via": "hand-written; every answer found in the Wikipedia article \"Amazon rainforest\"",
+  "familiarity": 9.92,
+  "topicViews": 59987,
+  "answerFame": 2.57,
+  "bestAnswers": [
+   [
+    "Brazil",
+    387
+   ],
+   [
+    "Colombia",
+    367
+   ],
+   [
+    "Venezuela",
+    347
+   ]
+  ]
+ },
+ {
   "id": "borders-central-african-republic",
   "family": "borders",
   "category": "geography",
@@ -18884,6 +19226,38 @@
    [
     "Sword",
     177
+   ]
+  ]
+ },
+ {
+  "id": "hand-country-in-scandinavia",
+  "family": "hand",
+  "tier": "easy",
+  "category": "geography",
+  "question": "A country in Scandinavia",
+  "answers": [
+   "Norway",
+   "Sweden",
+   "Denmark"
+  ],
+  "explanation": "Denmark, Norway and Sweden. Finland and Iceland are Nordic, not strictly Scandinavian.",
+  "source": "https://en.wikipedia.org/wiki/Scandinavia",
+  "via": "hand-written; every answer found in the Wikipedia article \"Scandinavia\"",
+  "familiarity": 9.91,
+  "topicViews": 56522,
+  "answerFame": 2.58,
+  "bestAnswers": [
+   [
+    "Norway",
+    394
+   ],
+   [
+    "Sweden",
+    370
+   ],
+   [
+    "Denmark",
+    369
    ]
   ]
  },
@@ -19621,6 +19995,9 @@
     "The Mountain Kingdom"
    ]
   ],
+  "reject": [
+   "Liguria"
+  ],
   "explanation": "9 answers, including Lithuania, Latvia, Luxembourg, Libya, Lebanon, Laos.",
   "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
   "via": "Wikidata: sovereign states (P31 Q3624078)",
@@ -19818,6 +20195,86 @@
    [
     "Cyprus",
     327
+   ]
+  ]
+ },
+ {
+  "id": "hand-month-with-30-days",
+  "family": "hand",
+  "tier": "easy",
+  "category": "nature",
+  "question": "A month with 30 days",
+  "answers": [
+   "April",
+   "June",
+   "November",
+   "September"
+  ],
+  "reject": [
+   "February"
+  ],
+  "explanation": "Thirty days hath September, April, June and November.",
+  "source": "https://en.wikipedia.org/wiki/Gregorian_calendar",
+  "via": "hand-written; every answer found in the Wikipedia article \"Gregorian calendar\"",
+  "familiarity": 9.86,
+  "topicViews": 76258,
+  "answerFame": 2.49,
+  "bestAnswers": [
+   [
+    "April",
+    308
+   ],
+   [
+    "June",
+    307
+   ],
+   [
+    "November",
+    303
+   ]
+  ]
+ },
+ {
+  "id": "hand-state-of-the-confederacy-in-the-american-civil-war",
+  "family": "hand",
+  "tier": "hard",
+  "category": "history",
+  "question": "A state of the Confederacy in the American Civil War",
+  "answers": [
+   "Florida",
+   "Texas",
+   "Alabama",
+   "Virginia",
+   "Tennessee",
+   "Louisiana",
+   "Arkansas",
+   "Mississippi",
+   "South Carolina",
+   "North Carolina",
+   "Georgia"
+  ],
+  "reject": [
+   "Maryland",
+   "West Virginia"
+  ],
+  "explanation": "11 answers, including Florida, Texas, Alabama, Virginia, Tennessee, Louisiana.",
+  "source": "https://en.wikipedia.org/wiki/Confederate_States_of_America",
+  "via": "hand-written; every answer found in the Wikipedia article \"Confederate States of America\"",
+  "familiarity": 9.86,
+  "topicViews": 109813,
+  "answerFame": 2.41,
+  "bestAnswers": [
+   [
+    "Florida",
+    263
+   ],
+   [
+    "Texas",
+    262
+   ],
+   [
+    "Alabama",
+    244
    ]
   ]
  },
@@ -21291,6 +21748,189 @@
   ]
  },
  {
+  "id": "hand-country-the-alps-run-through",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A country the Alps run through",
+  "answers": [
+   "France",
+   "Italy",
+   "Germany",
+   "Switzerland",
+   "Austria",
+   "Slovenia",
+   "Monaco",
+   "Liechtenstein"
+  ],
+  "reject": [
+   "Spain",
+   "Hungary",
+   "Slovakia",
+   "Australia",
+   "Austin",
+   "Asturias"
+  ],
+  "explanation": "France, Switzerland, Monaco, Italy, Liechtenstein, Austria, Germany and Slovenia.",
+  "source": "https://en.wikipedia.org/wiki/Alps",
+  "via": "hand-written; every answer found in the Wikipedia article \"Alps\"",
+  "familiarity": 9.84,
+  "topicViews": 39366,
+  "answerFame": 2.62,
+  "bestAnswers": [
+   [
+    "France",
+    428
+   ],
+   [
+    "Italy",
+    409
+   ],
+   [
+    "Germany",
+    405
+   ]
+  ]
+ },
+ {
+  "id": "hand-country-on-the-iberian-peninsula",
+  "family": "hand",
+  "tier": "easy",
+  "category": "geography",
+  "question": "A country on the Iberian Peninsula",
+  "answers": [
+   "Spain",
+   "Portugal",
+   "Andorra"
+  ],
+  "reject": [
+   "France",
+   "Italy"
+  ],
+  "explanation": "Spain, Portugal and Andorra (plus Gibraltar, a British territory).",
+  "source": "https://en.wikipedia.org/wiki/Iberian_Peninsula",
+  "via": "hand-written; every answer found in the Wikipedia article \"Iberian Peninsula\"",
+  "familiarity": 9.83,
+  "topicViews": 49505,
+  "answerFame": 2.57,
+  "bestAnswers": [
+   [
+    "Spain",
+    397
+   ],
+   [
+    "Portugal",
+    373
+   ],
+   [
+    "Andorra",
+    333
+   ]
+  ]
+ },
+ {
+  "id": "hand-sea-around-italy",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A sea around Italy",
+  "answers": [
+   [
+    "Mediterranean Sea",
+    "Mediterranean"
+   ],
+   [
+    "Adriatic Sea",
+    "Adriatic"
+   ],
+   [
+    "Ionian Sea",
+    "Ionian"
+   ],
+   [
+    "Ligurian Sea",
+    "Ligurian"
+   ],
+   [
+    "Tyrrhenian Sea",
+    "Tyrrhenian"
+   ]
+  ],
+  "reject": [
+   "Aegean",
+   "Black Sea",
+   "Liguria"
+  ],
+  "explanation": "Mediterranean Sea, Adriatic Sea, Ionian Sea, Ligurian Sea and Tyrrhenian Sea.",
+  "source": "https://en.wikipedia.org/wiki/Italy",
+  "via": "hand-written; every answer found in the Wikipedia article \"Italy\"",
+  "familiarity": 9.83,
+  "topicViews": 222695,
+  "answerFame": 2.24,
+  "bestAnswers": [
+   [
+    "Mediterranean Sea",
+    276
+   ],
+   [
+    "Adriatic Sea",
+    156
+   ],
+   [
+    "Ionian Sea",
+    123
+   ]
+  ]
+ },
+ {
+  "id": "hand-permanent-member-of-the-un-security-council",
+  "family": "hand",
+  "tier": "medium",
+  "category": "history",
+  "question": "A permanent member of the UN Security Council",
+  "answers": [
+   "France",
+   [
+    "United States",
+    "USA",
+    "US",
+    "America"
+   ],
+   "Russia",
+   "China",
+   [
+    "United Kingdom",
+    "UK",
+    "Britain"
+   ]
+  ],
+  "reject": [
+   "Germany",
+   "Japan",
+   "India"
+  ],
+  "explanation": "China, France, Russia, the UK and the US.",
+  "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council",
+  "via": "hand-written; every answer found in the Wikipedia article \"United Nations Security Council\"",
+  "familiarity": 9.83,
+  "topicViews": 37079,
+  "answerFame": 2.63,
+  "bestAnswers": [
+   [
+    "France",
+    428
+   ],
+   [
+    "United States",
+    427
+   ],
+   [
+    "Russia",
+    421
+   ]
+  ]
+ },
+ {
   "id": "language-portuguese",
   "family": "language",
   "category": "words",
@@ -21452,7 +22092,9 @@
    ]
   ],
   "reject": [
-   "Australia"
+   "Australia",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "France, Germany, Switzerland, Austria, Liechtenstein and Netherlands.",
   "source": "https://en.wikipedia.org/wiki/Rhine",
@@ -21903,7 +22545,8 @@
    ]
   ],
   "reject": [
-   "Malé"
+   "Malé",
+   "Liguria"
   ],
   "explanation": "6 neighbours: Ivory Coast, Mali, Senegal, Guinea-Bissau, Sierra Leone and Liberia.",
   "source": "https://en.wikipedia.org/wiki/Guinea",
@@ -22115,6 +22758,42 @@
    [
     "Bogotá",
     285
+   ]
+  ]
+ },
+ {
+  "id": "hand-country-on-the-island-of-borneo",
+  "family": "hand",
+  "tier": "hard",
+  "category": "geography",
+  "question": "A country on the island of Borneo",
+  "answers": [
+   "Indonesia",
+   "Malaysia",
+   "Brunei"
+  ],
+  "reject": [
+   "Philippines",
+   "Singapore"
+  ],
+  "explanation": "Indonesia, Malaysia and Brunei.",
+  "source": "https://en.wikipedia.org/wiki/Borneo",
+  "via": "hand-written; every answer found in the Wikipedia article \"Borneo\"",
+  "familiarity": 9.8,
+  "topicViews": 55590,
+  "answerFame": 2.53,
+  "bestAnswers": [
+   [
+    "Indonesia",
+    366
+   ],
+   [
+    "Malaysia",
+    343
+   ],
+   [
+    "Brunei",
+    298
    ]
   ]
  },
@@ -22361,6 +23040,153 @@
    [
     "Saudi Arabia",
     351
+   ]
+  ]
+ },
+ {
+  "id": "hand-animal-of-the-chinese-zodiac",
+  "family": "hand",
+  "tier": "easy",
+  "category": "ideas & mind",
+  "question": "An animal of the Chinese zodiac",
+  "answers": [
+   "Dog",
+   "Horse",
+   "Tiger",
+   "Snake",
+   [
+    "Pig",
+    "Boar"
+   ],
+   [
+    "Goat",
+    "Sheep",
+    "Ram"
+   ],
+   "Monkey",
+   "Dragon",
+   [
+    "Rabbit",
+    "Hare"
+   ],
+   [
+    "Rooster",
+    "Chicken",
+    "Cockerel"
+   ],
+   [
+    "Ox",
+    "Cow",
+    "Bull",
+    "Buffalo"
+   ],
+   "Rat"
+  ],
+  "reject": [
+   "Cat",
+   "Mouse"
+  ],
+  "explanation": "12 answers, including Dog, Horse, Tiger, Snake, Pig, Goat.",
+  "source": "https://en.wikipedia.org/wiki/Chinese_zodiac",
+  "via": "hand-written; every answer found in the Wikipedia article \"Chinese zodiac\"",
+  "familiarity": 9.78,
+  "topicViews": 76009,
+  "answerFame": 2.45,
+  "bestAnswers": [
+   [
+    "Dog",
+    333
+   ],
+   [
+    "Horse",
+    285
+   ],
+   [
+    "Tiger",
+    237
+   ]
+  ]
+ },
+ {
+  "id": "hand-country-partly-covered-by-the-sahara",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A country partly covered by the Sahara",
+  "answers": [
+   "Egypt",
+   "Algeria",
+   "Morocco",
+   "Sudan",
+   "Libya",
+   "Tunisia",
+   "Chad",
+   "Mali",
+   "Mauritania",
+   "Niger",
+   "Western Sahara"
+  ],
+  "reject": [
+   "Nigeria",
+   "Kenya",
+   "Malé",
+   "Alberta"
+  ],
+  "explanation": "11 answers, including Egypt, Algeria, Morocco, Sudan, Libya, Tunisia.",
+  "source": "https://en.wikipedia.org/wiki/Sahara",
+  "via": "hand-written; every answer found in the Wikipedia article \"Sahara\"",
+  "familiarity": 9.78,
+  "topicViews": 45199,
+  "answerFame": 2.56,
+  "bestAnswers": [
+   [
+    "Egypt",
+    392
+   ],
+   [
+    "Algeria",
+    374
+   ],
+   [
+    "Morocco",
+    335
+   ]
+  ]
+ },
+ {
+  "id": "hand-six-nations-winner-between-2000-and-2025",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A Six Nations winner between 2000 and 2025",
+  "answers": [
+   "France",
+   "England",
+   "Wales",
+   "Ireland"
+  ],
+  "reject": [
+   "Scotland",
+   "Italy"
+  ],
+  "explanation": "England, France, Ireland and Wales. Scotland and Italy have yet to win it.",
+  "source": "https://en.wikipedia.org/wiki/Six_Nations_Championship",
+  "via": "hand-written; every answer found in the Wikipedia article \"Six Nations Championship\"",
+  "familiarity": 9.78,
+  "topicViews": 55339,
+  "answerFame": 2.52,
+  "bestAnswers": [
+   [
+    "France",
+    428
+   ],
+   [
+    "England",
+    328
+   ],
+   [
+    "Wales",
+    263
    ]
   ]
  },
@@ -23322,7 +24148,8 @@
   ],
   "reject": [
    "India",
-   "Indian"
+   "Indian",
+   "Lincolnshire"
   ],
   "explanation": "Illinois, Ohio, Indiana, Wisconsin and Minnesota.",
   "source": "https://en.wikipedia.org/wiki/Michigan",
@@ -23393,7 +24220,8 @@
    ]
   ],
   "reject": [
-   "Colombo"
+   "Colombo",
+   "Columbia"
   ],
   "explanation": "Brazil, Colombia, Peru, Ecuador and Bolivia.",
   "source": "https://en.wikipedia.org/wiki/Amazon_River",
@@ -24681,6 +25509,196 @@
   ]
  },
  {
+  "id": "hand-country-the-andes-run-through",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A country the Andes run through",
+  "answers": [
+   "Chile",
+   "Argentina",
+   "Colombia",
+   "Venezuela",
+   "Peru",
+   "Ecuador",
+   "Bolivia"
+  ],
+  "reject": [
+   "Brazil",
+   "Uruguay",
+   "Paraguay",
+   "Colombo",
+   "Columbia"
+  ],
+  "explanation": "Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina.",
+  "source": "https://en.wikipedia.org/wiki/Andes",
+  "via": "hand-written; every answer found in the Wikipedia article \"Andes\"",
+  "familiarity": 9.67,
+  "topicViews": 33580,
+  "answerFame": 2.57,
+  "bestAnswers": [
+   [
+    "Chile",
+    384
+   ],
+   [
+    "Argentina",
+    372
+   ],
+   [
+    "Colombia",
+    367
+   ]
+  ]
+ },
+ {
+  "id": "hand-country-that-was-part-of-yugoslavia",
+  "family": "hand",
+  "tier": "hard",
+  "category": "history",
+  "question": "A country that was part of Yugoslavia",
+  "answers": [
+   "Croatia",
+   "Serbia",
+   [
+    "Bosnia and Herzegovina",
+    "Bosnia"
+   ],
+   "Slovenia",
+   [
+    "North Macedonia",
+    "Macedonia"
+   ],
+   "Montenegro",
+   "Kosovo"
+  ],
+  "reject": [
+   "Albania",
+   "Bulgaria"
+  ],
+  "explanation": "Croatia, Serbia, Bosnia and Herzegovina, Slovenia, North Macedonia, Montenegro and Kosovo.",
+  "source": "https://en.wikipedia.org/wiki/Breakup_of_Yugoslavia",
+  "via": "hand-written; every answer found in the Wikipedia article \"Breakup of Yugoslavia\"",
+  "familiarity": 9.67,
+  "topicViews": 37432,
+  "answerFame": 2.55,
+  "bestAnswers": [
+   [
+    "Croatia",
+    357
+   ],
+   [
+    "Serbia",
+    352
+   ],
+   [
+    "Bosnia and Herzegovina",
+    342
+   ]
+  ]
+ },
+ {
+  "id": "hand-us-state-in-new-england",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A US state in New England",
+  "answers": [
+   "Massachusetts",
+   "Connecticut",
+   "Vermont",
+   "Maine",
+   "New Hampshire",
+   "Rhode Island"
+  ],
+  "reject": [
+   "New York",
+   "New Jersey"
+  ],
+  "explanation": "Maine, New Hampshire, Vermont, Massachusetts, Rhode Island and Connecticut.",
+  "source": "https://en.wikipedia.org/wiki/New_England",
+  "via": "hand-written; every answer found in the Wikipedia article \"New England\"",
+  "familiarity": 9.66,
+  "topicViews": 86714,
+  "answerFame": 2.36,
+  "bestAnswers": [
+   [
+    "Massachusetts",
+    231
+   ],
+   [
+    "Connecticut",
+    225
+   ],
+   [
+    "Vermont",
+    222
+   ]
+  ]
+ },
+ {
+  "id": "hand-conservative-prime-minister-since-1979",
+  "family": "hand",
+  "tier": "medium",
+  "category": "history",
+  "question": "A Conservative prime minister since 1979",
+  "answers": [
+   [
+    "Margaret Thatcher",
+    "Thatcher"
+   ],
+   [
+    "David Cameron",
+    "Cameron"
+   ],
+   [
+    "Boris Johnson",
+    "Johnson"
+   ],
+   [
+    "Theresa May",
+    "May"
+   ],
+   [
+    "Rishi Sunak",
+    "Sunak"
+   ],
+   [
+    "Liz Truss",
+    "Truss"
+   ],
+   [
+    "John Major",
+    "Major"
+   ]
+  ],
+  "reject": [
+   "Tony Blair",
+   "Gordon Brown",
+   "Kemi Badenoch"
+  ],
+  "explanation": "Margaret Thatcher, David Cameron, Boris Johnson, Theresa May, Rishi Sunak, Liz Truss and John Major.",
+  "source": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_the_United_Kingdom",
+  "via": "hand-written; every answer found in the Wikipedia article \"List of prime ministers of the United Kingdom\"",
+  "familiarity": 9.66,
+  "topicViews": 159147,
+  "answerFame": 2.23,
+  "bestAnswers": [
+   [
+    "Margaret Thatcher",
+    211
+   ],
+   [
+    "David Cameron",
+    154
+   ],
+   [
+    "Boris Johnson",
+    151
+   ]
+  ]
+ },
+ {
   "id": "us-border-tennessee",
   "family": "us-border",
   "category": "geography",
@@ -25187,6 +26205,55 @@
   ]
  },
  {
+  "id": "hand-country-that-was-part-of-the-soviet-union",
+  "family": "hand",
+  "tier": "medium",
+  "category": "history",
+  "question": "A country that was part of the Soviet Union",
+  "answers": [
+   "Russia",
+   "Ukraine",
+   "Azerbaijan",
+   "Belarus",
+   "Armenia",
+   "Estonia",
+   "Lithuania",
+   "Kazakhstan",
+   "Latvia",
+   "Moldova",
+   "Kyrgyzstan",
+   "Uzbekistan",
+   "Tajikistan",
+   "Turkmenistan",
+   "Georgia"
+  ],
+  "reject": [
+   "Poland",
+   "Finland",
+   "Mongolia"
+  ],
+  "explanation": "15 answers, including Russia, Ukraine, Azerbaijan, Belarus, Armenia, Estonia.",
+  "source": "https://en.wikipedia.org/wiki/Republics_of_the_Soviet_Union",
+  "via": "hand-written; every answer found in the Wikipedia article \"Republics of the Soviet Union\"",
+  "familiarity": 9.64,
+  "topicViews": 28818,
+  "answerFame": 2.59,
+  "bestAnswers": [
+   [
+    "Russia",
+    421
+   ],
+   [
+    "Ukraine",
+    390
+   ],
+   [
+    "Azerbaijan",
+    364
+   ]
+  ]
+ },
+ {
   "id": "org-a-member-state-of-the-arab-league",
   "family": "org",
   "category": "geography",
@@ -25501,6 +26568,9 @@
     "US-NE",
     "NE"
    ]
+  ],
+  "reject": [
+   "Lincolnshire"
   ],
   "explanation": "Illinois, Tennessee, Kansas, Iowa, Kentucky, Arkansas, Oklahoma and Nebraska.",
   "source": "https://en.wikipedia.org/wiki/Missouri",
@@ -26261,6 +27331,43 @@
   ]
  },
  {
+  "id": "hand-country-of-the-united-kingdom",
+  "family": "hand",
+  "tier": "easy",
+  "category": "geography",
+  "question": "A country of the United Kingdom",
+  "answers": [
+   "England",
+   "Scotland",
+   "Wales",
+   "Northern Ireland"
+  ],
+  "reject": [
+   "Ireland",
+   "Britain"
+  ],
+  "explanation": "England, Scotland, Wales and Northern Ireland.",
+  "source": "https://en.wikipedia.org/wiki/Countries_of_the_United_Kingdom",
+  "via": "hand-written; every answer found in the Wikipedia article \"Countries of the United Kingdom\"",
+  "familiarity": 9.62,
+  "topicViews": 49570,
+  "answerFame": 2.46,
+  "bestAnswers": [
+   [
+    "England",
+    328
+   ],
+   [
+    "Scotland",
+    280
+   ],
+   [
+    "Wales",
+    263
+   ]
+  ]
+ },
+ {
   "id": "language-albanian",
   "family": "language",
   "category": "words",
@@ -26301,6 +27408,9 @@
     "XKX"
    ]
   ],
+  "reject": [
+   "Albany"
+  ],
   "explanation": "Albania, North Macedonia and Kosovo.",
   "source": "https://en.wikipedia.org/wiki/Albanian_language",
   "via": "Wikidata: official language (P37)",
@@ -26319,6 +27429,52 @@
    [
     "Kosovo",
     285
+   ]
+  ]
+ },
+ {
+  "id": "hand-country-that-plays-test-cricket",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A country that plays Test cricket",
+  "answers": [
+   "India",
+   "Australia",
+   "South Africa",
+   "Afghanistan",
+   "Pakistan",
+   "New Zealand",
+   "Bangladesh",
+   "England",
+   "Zimbabwe",
+   "Sri Lanka",
+   "Ireland",
+   "West Indies"
+  ],
+  "reject": [
+   "Scotland",
+   "Netherlands",
+   "Kenya"
+  ],
+  "explanation": "12 answers, including India, Australia, South Africa, Afghanistan, Pakistan, New Zealand.",
+  "source": "https://en.wikipedia.org/wiki/Test_cricket",
+  "via": "hand-written; every answer found in the Wikipedia article \"Test cricket\"",
+  "familiarity": 9.61,
+  "topicViews": 26829,
+  "answerFame": 2.59,
+  "bestAnswers": [
+   [
+    "India",
+    404
+   ],
+   [
+    "Australia",
+    401
+   ],
+   [
+    "South Africa",
+    368
    ]
   ]
  },
@@ -26394,7 +27550,8 @@
   "reject": [
    "China",
    "Colombia",
-   "Cabrera"
+   "Cabrera",
+   "Columbus"
   ],
   "explanation": "10 answers, including Cairo, Copenhagen, Cape Town, Caracas, Canberra, Chișinău.",
   "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
@@ -26514,6 +27671,9 @@
     "US-MN",
     "MN"
    ]
+  ],
+  "reject": [
+   "Lincolnshire"
   ],
   "explanation": "Illinois, Michigan, Iowa and Minnesota.",
   "source": "https://en.wikipedia.org/wiki/Wisconsin",
@@ -27145,7 +28305,8 @@
   "reject": [
    "Peru",
    "Tanzania",
-   "Colombo"
+   "Colombo",
+   "Columbia"
   ],
   "explanation": "Thirteen countries, from Ecuador (named for it) to Kiribati.",
   "source": "https://en.wikipedia.org/wiki/Equator",
@@ -27165,6 +28326,101 @@
    [
     "Indonesia",
     366
+   ]
+  ]
+ },
+ {
+  "id": "hand-country-on-the-arabian-peninsula",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A country on the Arabian Peninsula",
+  "answers": [
+   "Saudi Arabia",
+   [
+    "United Arab Emirates",
+    "UAE"
+   ],
+   "Yemen",
+   "Bahrain",
+   "Kuwait",
+   "Oman",
+   "Qatar"
+  ],
+  "reject": [
+   "Iran",
+   "Egypt"
+  ],
+  "explanation": "Saudi Arabia, United Arab Emirates, Yemen, Bahrain, Kuwait, Oman and Qatar.",
+  "source": "https://en.wikipedia.org/wiki/Arabian_Peninsula",
+  "via": "hand-written; every answer found in the Wikipedia article \"Arabian Peninsula\"",
+  "familiarity": 9.58,
+  "topicViews": 35009,
+  "answerFame": 2.52,
+  "bestAnswers": [
+   [
+    "Saudi Arabia",
+    351
+   ],
+   [
+    "United Arab Emirates",
+    320
+   ],
+   [
+    "Yemen",
+    318
+   ]
+  ]
+ },
+ {
+  "id": "hand-us-president-who-was-assassinated",
+  "family": "hand",
+  "tier": "medium",
+  "category": "history",
+  "question": "A US president who was assassinated",
+  "answers": [
+   [
+    "Abraham Lincoln",
+    "Lincoln"
+   ],
+   [
+    "John F. Kennedy",
+    "Kennedy",
+    "JFK",
+    "John Kennedy"
+   ],
+   [
+    "William McKinley",
+    "McKinley"
+   ],
+   [
+    "James Garfield",
+    "Garfield",
+    "James A. Garfield"
+   ]
+  ],
+  "reject": [
+   "Ronald Reagan",
+   "Donald Trump"
+  ],
+  "explanation": "Lincoln, Garfield, McKinley and Kennedy.",
+  "source": "https://en.wikipedia.org/wiki/List_of_United_States_presidential_assassination_attempts_and_plots",
+  "via": "hand-written; every answer found in the Wikipedia article \"List of United States presidential assassination attempts and plots\"",
+  "familiarity": 9.58,
+  "topicViews": 78767,
+  "answerFame": 2.34,
+  "bestAnswers": [
+   [
+    "Abraham Lincoln",
+    297
+   ],
+   [
+    "John F. Kennedy",
+    252
+   ],
+   [
+    "William McKinley",
+    142
    ]
   ]
  },
@@ -27211,6 +28467,9 @@
     "Ky.",
     "US-KY"
    ]
+  ],
+  "reject": [
+   "Lincolnshire"
   ],
   "explanation": "Illinois, Ohio, Michigan and Kentucky.",
   "source": "https://en.wikipedia.org/wiki/Indiana",
@@ -27651,7 +28910,8 @@
   ],
   "reject": [
    "India",
-   "Indian"
+   "Indian",
+   "Lincolnshire"
   ],
   "explanation": "Illinois, Ohio, Virginia, Indiana, Tennessee, Missouri and West Virginia.",
   "source": "https://en.wikipedia.org/wiki/Kentucky",
@@ -27784,6 +29044,49 @@
    [
     "Honduras",
     301
+   ]
+  ]
+ },
+ {
+  "id": "hand-app-owned-by-meta",
+  "family": "hand",
+  "tier": "easy",
+  "category": "ideas & mind",
+  "question": "An app owned by Meta",
+  "answers": [
+   "Facebook",
+   "Instagram",
+   "WhatsApp",
+   [
+    "Messenger",
+    "Facebook Messenger"
+   ],
+   "Threads"
+  ],
+  "reject": [
+   "TikTok",
+   "Snapchat",
+   "Twitter",
+   "X"
+  ],
+  "explanation": "Facebook, Instagram, WhatsApp, Messenger and Threads.",
+  "source": "https://en.wikipedia.org/wiki/Meta_Platforms",
+  "via": "hand-written; every answer found in the Wikipedia article \"Meta Platforms\"",
+  "familiarity": 9.56,
+  "topicViews": 110525,
+  "answerFame": 2.26,
+  "bestAnswers": [
+   [
+    "Facebook",
+    264
+   ],
+   [
+    "Instagram",
+    169
+   ],
+   [
+    "WhatsApp",
+    136
    ]
   ]
  },
@@ -28458,6 +29761,53 @@
   ]
  },
  {
+  "id": "hand-fibonacci-number-under-100",
+  "family": "hand",
+  "tier": "medium",
+  "category": "maths & logic",
+  "question": "A Fibonacci number under 100",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "5",
+   "0",
+   "8",
+   "13",
+   "21",
+   "34",
+   "55",
+   "89"
+  ],
+  "reject": [
+   "4",
+   "6",
+   "7",
+   "50",
+   "100"
+  ],
+  "explanation": "0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55 and 89.",
+  "source": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+  "via": "hand-written; every answer found in the Wikipedia article \"Fibonacci sequence\"",
+  "familiarity": 9.54,
+  "topicViews": 83968,
+  "answerFame": 2.31,
+  "bestAnswers": [
+   [
+    "1",
+    221
+   ],
+   [
+    "2",
+    202
+   ],
+   [
+    "3",
+    194
+   ]
+  ]
+ },
+ {
   "id": "us-border-arkansas",
   "family": "us-border",
   "category": "geography",
@@ -29052,6 +30402,102 @@
    [
     "Latvia",
     336
+   ]
+  ]
+ },
+ {
+  "id": "hand-us-state-capital",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A US state capital",
+  "answers": [
+   "Boston",
+   "Atlanta",
+   "Honolulu",
+   "Denver",
+   "Indianapolis",
+   "Salt Lake City",
+   "Oklahoma City",
+   "Dover",
+   "Cheyenne",
+   "Pierre",
+   "Montgomery",
+   "Juneau",
+   "Phoenix",
+   "Little Rock",
+   "Sacramento",
+   "Hartford",
+   "Tallahassee",
+   "Boise",
+   "Springfield",
+   "Des Moines",
+   "Topeka",
+   "Frankfort",
+   "Baton Rouge",
+   "Augusta",
+   "Annapolis",
+   "Lansing",
+   [
+    "Saint Paul",
+    "St Paul",
+    "St. Paul"
+   ],
+   "Jackson",
+   "Jefferson City",
+   "Helena",
+   "Lincoln",
+   "Carson City",
+   "Concord",
+   "Trenton",
+   "Santa Fe",
+   "Albany",
+   "Raleigh",
+   "Bismarck",
+   "Columbus",
+   "Salem",
+   "Harrisburg",
+   "Providence",
+   "Columbia",
+   "Nashville",
+   "Austin",
+   "Montpelier",
+   "Richmond",
+   "Olympia",
+   "Charleston",
+   "Madison"
+  ],
+  "reject": [
+   "New York City",
+   "Los Angeles",
+   "Chicago",
+   "Houston",
+   "Seattle",
+   "Miami",
+   "Las Vegas",
+   "Philadelphia",
+   "Colombia",
+   "Colombo",
+   "Atlantic"
+  ],
+  "explanation": "50 answers, including Boston, Atlanta, Honolulu, Denver, Indianapolis, Salt Lake City.",
+  "source": "https://en.wikipedia.org/wiki/List_of_capitals_in_the_United_States",
+  "via": "hand-written; every answer found in the Wikipedia article \"List of capitals in the United States\"",
+  "familiarity": 9.52,
+  "topicViews": 76022,
+  "answerFame": 2.32,
+  "bestAnswers": [
+   [
+    "Boston",
+    218
+   ],
+   [
+    "Atlanta",
+    209
+   ],
+   [
+    "Honolulu",
+    193
    ]
   ]
  },
@@ -30050,7 +31496,8 @@
   "reject": [
    "Greece",
    "Serbia",
-   "Slovakia"
+   "Slovakia",
+   "Albany"
   ],
   "explanation": "Italy, Slovenia, Croatia, Bosnia and Herzegovina, Montenegro and Albania.",
   "source": "https://en.wikipedia.org/wiki/Adriatic_Sea",
@@ -30070,6 +31517,82 @@
    [
     "Croatia",
     357
+   ]
+  ]
+ },
+ {
+  "id": "hand-german-state",
+  "family": "hand",
+  "tier": "hard",
+  "category": "geography",
+  "question": "A German state",
+  "answers": [
+   "Berlin",
+   "Hamburg",
+   [
+    "Bavaria",
+    "Bayern"
+   ],
+   "Baden-Württemberg",
+   [
+    "North Rhine-Westphalia",
+    "Nordrhein-Westfalen"
+   ],
+   [
+    "Hesse",
+    "Hessen"
+   ],
+   [
+    "Saxony",
+    "Sachsen"
+   ],
+   "Brandenburg",
+   [
+    "Thuringia",
+    "Thüringen"
+   ],
+   [
+    "Rhineland-Palatinate",
+    "Rheinland-Pfalz"
+   ],
+   "Saarland",
+   [
+    "Lower Saxony",
+    "Niedersachsen"
+   ],
+   [
+    "Mecklenburg-Vorpommern",
+    "Mecklenburg-Western Pomerania"
+   ],
+   "Schleswig-Holstein",
+   "Bremen",
+   [
+    "Saxony-Anhalt",
+    "Sachsen-Anhalt"
+   ]
+  ],
+  "reject": [
+   "Munich",
+   "Prussia"
+  ],
+  "explanation": "16 answers, including Berlin, Hamburg, Bavaria, Baden-Württemberg, North Rhine-Westphalia, Hesse.",
+  "source": "https://en.wikipedia.org/wiki/States_of_Germany",
+  "via": "hand-written; every answer found in the Wikipedia article \"States of Germany\"",
+  "familiarity": 9.49,
+  "topicViews": 48615,
+  "answerFame": 2.4,
+  "bestAnswers": [
+   [
+    "Berlin",
+    335
+   ],
+   [
+    "Hamburg",
+    230
+   ],
+   [
+    "Bavaria",
+    208
    ]
   ]
  },
@@ -30137,6 +31660,9 @@
     "The Mount Rushmore State",
     "US-SD"
    ]
+  ],
+  "reject": [
+   "Lincolnshire"
   ],
   "explanation": "Illinois, Wisconsin, Minnesota, Missouri, Nebraska and South Dakota.",
   "source": "https://en.wikipedia.org/wiki/Iowa",
@@ -30906,6 +32432,72 @@
    [
     "Max Verstappen",
     105
+   ]
+  ]
+ },
+ {
+  "id": "hand-leader-of-the-soviet-union",
+  "family": "hand",
+  "tier": "medium",
+  "category": "history",
+  "question": "A leader of the Soviet Union",
+  "answers": [
+   [
+    "Vladimir Lenin",
+    "Lenin"
+   ],
+   [
+    "Joseph Stalin",
+    "Stalin"
+   ],
+   [
+    "Mikhail Gorbachev",
+    "Gorbachev"
+   ],
+   [
+    "Nikita Khrushchev",
+    "Khrushchev"
+   ],
+   [
+    "Leonid Brezhnev",
+    "Brezhnev"
+   ],
+   [
+    "Yuri Andropov",
+    "Andropov"
+   ],
+   [
+    "Konstantin Chernenko",
+    "Chernenko"
+   ],
+   [
+    "Georgy Malenkov",
+    "Malenkov"
+   ]
+  ],
+  "reject": [
+   "Putin",
+   "Yeltsin",
+   "Trotsky"
+  ],
+  "explanation": "Vladimir Lenin, Joseph Stalin, Mikhail Gorbachev, Nikita Khrushchev, Leonid Brezhnev, Yuri Andropov, Konstantin Chernenko and Georgy Malenkov.",
+  "source": "https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union",
+  "via": "hand-written; every answer found in the Wikipedia article \"List of leaders of the Soviet Union\"",
+  "familiarity": 9.45,
+  "topicViews": 43031,
+  "answerFame": 2.41,
+  "bestAnswers": [
+   [
+    "Vladimir Lenin",
+    297
+   ],
+   [
+    "Joseph Stalin",
+    281
+   ],
+   [
+    "Mikhail Gorbachev",
+    204
    ]
   ]
  },
@@ -32147,7 +33739,7 @@
  {
   "id": "author-j-r-r-tolkien",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by J. R. R. Tolkien",
   "answers": [
    [
@@ -32363,6 +33955,54 @@
    [
     "Cardiff",
     164
+   ]
+  ]
+ },
+ {
+  "id": "hand-leader-at-the-yalta-conference",
+  "family": "hand",
+  "tier": "medium",
+  "category": "history",
+  "question": "A leader at the Yalta Conference",
+  "answers": [
+   [
+    "Joseph Stalin",
+    "Stalin"
+   ],
+   [
+    "Winston Churchill",
+    "Churchill"
+   ],
+   [
+    "Franklin D. Roosevelt",
+    "Roosevelt",
+    "FDR",
+    "Franklin Roosevelt"
+   ]
+  ],
+  "reject": [
+   "Truman",
+   "Hitler",
+   "Attlee"
+  ],
+  "explanation": "Churchill, Roosevelt and Stalin, in February 1945.",
+  "source": "https://en.wikipedia.org/wiki/Yalta_Conference",
+  "via": "hand-written; every answer found in the Wikipedia article \"Yalta Conference\"",
+  "familiarity": 9.4,
+  "topicViews": 34822,
+  "answerFame": 2.43,
+  "bestAnswers": [
+   [
+    "Joseph Stalin",
+    281
+   ],
+   [
+    "Winston Churchill",
+    266
+   ],
+   [
+    "Franklin D. Roosevelt",
+    250
    ]
   ]
  },
@@ -32908,6 +34548,62 @@
    [
     "Avengers: Endgame",
     91
+   ]
+  ]
+ },
+ {
+  "id": "hand-letter-of-the-greek-alphabet",
+  "family": "hand",
+  "tier": "easy",
+  "category": "words",
+  "question": "A letter of the Greek alphabet",
+  "answers": [
+   "Pi",
+   "Alpha",
+   "Beta",
+   "Gamma",
+   "Theta",
+   "Phi",
+   "Omega",
+   "Omicron",
+   "Tau",
+   "Epsilon",
+   "Zeta",
+   "Kappa",
+   "Lambda",
+   "Eta",
+   "Iota",
+   "Rho",
+   "Sigma",
+   "Upsilon",
+   "Delta",
+   "Mu",
+   "Nu",
+   "Xi",
+   "Chi",
+   "Psi"
+  ],
+  "reject": [
+   "Digamma"
+  ],
+  "explanation": "24 answers, including Pi, Alpha, Beta, Gamma, Theta, Phi.",
+  "source": "https://en.wikipedia.org/wiki/Greek_alphabet",
+  "via": "hand-written; every answer found in the Wikipedia article \"Greek alphabet\"",
+  "familiarity": 9.38,
+  "topicViews": 151420,
+  "answerFame": 2.1,
+  "bestAnswers": [
+   [
+    "Pi",
+    182
+   ],
+   [
+    "Alpha",
+    107
+   ],
+   [
+    "Beta",
+    97
    ]
   ]
  },
@@ -34358,6 +36054,45 @@
   ]
  },
  {
+  "id": "hand-benelux-country",
+  "family": "hand",
+  "tier": "easy",
+  "category": "geography",
+  "question": "A Benelux country",
+  "answers": [
+   "Belgium",
+   [
+    "Netherlands",
+    "Holland",
+    "The Netherlands"
+   ],
+   "Luxembourg"
+  ],
+  "reject": [
+   "Denmark"
+  ],
+  "explanation": "Belgium, the Netherlands and Luxembourg.",
+  "source": "https://en.wikipedia.org/wiki/Benelux",
+  "via": "hand-written; every answer found in the Wikipedia article \"Benelux\"",
+  "familiarity": 9.35,
+  "topicViews": 16795,
+  "answerFame": 2.56,
+  "bestAnswers": [
+   [
+    "Belgium",
+    385
+   ],
+   [
+    "Netherlands",
+    375
+   ],
+   [
+    "Luxembourg",
+    335
+   ]
+  ]
+ },
+ {
   "id": "river-tigris",
   "family": "river",
   "category": "geography",
@@ -34493,6 +36228,87 @@
    [
     "Nebraska",
     221
+   ]
+  ]
+ },
+ {
+  "id": "hand-colour-in-the-german-flag",
+  "family": "hand",
+  "tier": "easy",
+  "category": "geography",
+  "question": "A colour in the German flag",
+  "answers": [
+   [
+    "Gold",
+    "Yellow"
+   ],
+   "Red",
+   "Black"
+  ],
+  "reject": [
+   "White"
+  ],
+  "explanation": "Black, red and gold.",
+  "source": "https://en.wikipedia.org/wiki/Flag_of_Germany",
+  "via": "hand-written; every answer found in the Wikipedia article \"Flag of Germany\"",
+  "familiarity": 9.34,
+  "topicViews": 43193,
+  "answerFame": 2.35,
+  "bestAnswers": [
+   [
+    "Gold",
+    277
+   ],
+   [
+    "Red",
+    210
+   ],
+   [
+    "Black",
+    197
+   ]
+  ]
+ },
+ {
+  "id": "hand-australian-state-or-territory-capital",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "An Australian state or territory capital",
+  "answers": [
+   "Sydney",
+   "Canberra",
+   "Melbourne",
+   "Perth",
+   "Brisbane",
+   "Adelaide",
+   "Hobart",
+   "Darwin"
+  ],
+  "reject": [
+   "Auckland",
+   "Cairns",
+   "Alice Springs",
+   "Cabrera"
+  ],
+  "explanation": "Sydney, Melbourne, Brisbane, Perth, Adelaide, Hobart, Darwin and Canberra.",
+  "source": "https://en.wikipedia.org/wiki/States_and_territories_of_Australia",
+  "via": "hand-written; every answer found in the Wikipedia article \"States and territories of Australia\"",
+  "familiarity": 9.34,
+  "topicViews": 41893,
+  "answerFame": 2.36,
+  "bestAnswers": [
+   [
+    "Sydney",
+    267
+   ],
+   [
+    "Canberra",
+    213
+   ],
+   [
+    "Melbourne",
+    211
    ]
   ]
  },
@@ -35088,6 +36904,68 @@
   ]
  },
  {
+  "id": "hand-labour-prime-minister",
+  "family": "hand",
+  "tier": "medium",
+  "category": "history",
+  "question": "A Labour prime minister",
+  "answers": [
+   [
+    "Tony Blair",
+    "Blair"
+   ],
+   [
+    "Gordon Brown",
+    "Brown"
+   ],
+   [
+    "Keir Starmer",
+    "Starmer"
+   ],
+   [
+    "Clement Attlee",
+    "Attlee"
+   ],
+   [
+    "Harold Wilson",
+    "Wilson"
+   ],
+   [
+    "James Callaghan",
+    "Callaghan"
+   ],
+   [
+    "Ramsay MacDonald",
+    "MacDonald"
+   ]
+  ],
+  "reject": [
+   "Neil Kinnock",
+   "Jeremy Corbyn",
+   "Michael Foot"
+  ],
+  "explanation": "Tony Blair, Gordon Brown, Keir Starmer, Clement Attlee, Harold Wilson, James Callaghan and Ramsay MacDonald.",
+  "source": "https://en.wikipedia.org/wiki/Labour_Party_(UK)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Labour Party (UK)\"",
+  "familiarity": 9.33,
+  "topicViews": 111135,
+  "answerFame": 2.14,
+  "bestAnswers": [
+   [
+    "Tony Blair",
+    156
+   ],
+   [
+    "Gordon Brown",
+    129
+   ],
+   [
+    "Keir Starmer",
+    125
+   ]
+  ]
+ },
+ {
   "id": "actor-robert-de-niro",
   "family": "actor",
   "category": "music & film",
@@ -35562,6 +37440,43 @@
    [
     "Narendra Modi",
     175
+   ]
+  ]
+ },
+ {
+  "id": "hand-classical-element",
+  "family": "hand",
+  "tier": "easy",
+  "category": "ideas & mind",
+  "question": "A classical element",
+  "answers": [
+   "Earth",
+   "Water",
+   "Fire",
+   "Air"
+  ],
+  "reject": [
+   "Metal",
+   "Wood"
+  ],
+  "explanation": "Earth, water, air and fire (and sometimes aether).",
+  "source": "https://en.wikipedia.org/wiki/Classical_element",
+  "via": "hand-written; every answer found in the Wikipedia article \"Classical element\"",
+  "familiarity": 9.32,
+  "topicViews": 20974,
+  "answerFame": 2.5,
+  "bestAnswers": [
+   [
+    "Earth",
+    370
+   ],
+   [
+    "Water",
+    332
+   ],
+   [
+    "Fire",
+    259
    ]
   ]
  },
@@ -36669,6 +38584,52 @@
   ]
  },
  {
+  "id": "hand-co-founder-of-apple",
+  "family": "hand",
+  "tier": "hard",
+  "category": "ideas & mind",
+  "question": "A co-founder of Apple",
+  "answers": [
+   [
+    "Steve Jobs",
+    "Jobs"
+   ],
+   [
+    "Steve Wozniak",
+    "Wozniak",
+    "Woz"
+   ],
+   [
+    "Ronald Wayne",
+    "Wayne"
+   ]
+  ],
+  "reject": [
+   "Tim Cook",
+   "Bill Gates"
+  ],
+  "explanation": "Steve Jobs, Steve Wozniak and Ronald Wayne.",
+  "source": "https://en.wikipedia.org/wiki/Apple_Inc.",
+  "via": "hand-written; every answer found in the Wikipedia article \"Apple Inc.\"",
+  "familiarity": 9.29,
+  "topicViews": 187957,
+  "answerFame": 2.01,
+  "bestAnswers": [
+   [
+    "Steve Jobs",
+    233
+   ],
+   [
+    "Steve Wozniak",
+    105
+   ],
+   [
+    "Ronald Wayne",
+    41
+   ]
+  ]
+ },
+ {
   "id": "language-serbian",
   "family": "language",
   "category": "words",
@@ -36860,6 +38821,94 @@
    [
     "Django Unchained",
     74
+   ]
+  ]
+ },
+ {
+  "id": "hand-prime-number-under-20",
+  "family": "hand",
+  "tier": "easy",
+  "category": "maths & logic",
+  "question": "A prime number under 20",
+  "answers": [
+   "2",
+   "3",
+   "5",
+   "7",
+   "11",
+   "13",
+   "17",
+   "19"
+  ],
+  "reject": [
+   "1",
+   "9",
+   "15"
+  ],
+  "explanation": "2, 3, 5, 7, 11, 13, 17 and 19. One isn't prime.",
+  "source": "https://en.wikipedia.org/wiki/Prime_number",
+  "via": "hand-written; every answer found in the Wikipedia article \"Prime number\"",
+  "familiarity": 9.28,
+  "topicViews": 49551,
+  "answerFame": 2.29,
+  "bestAnswers": [
+   [
+    "2",
+    202
+   ],
+   [
+    "3",
+    194
+   ],
+   [
+    "5",
+    185
+   ]
+  ]
+ },
+ {
+  "id": "hand-founding-member-of-the-european-economic-community",
+  "family": "hand",
+  "tier": "hard",
+  "category": "history",
+  "question": "A founding member of the European Economic Community",
+  "answers": [
+   "France",
+   "Italy",
+   "Belgium",
+   [
+    "Netherlands",
+    "Holland"
+   ],
+   "Luxembourg",
+   [
+    "West Germany",
+    "Germany"
+   ]
+  ],
+  "reject": [
+   "United Kingdom",
+   "Spain",
+   "Denmark"
+  ],
+  "explanation": "Belgium, France, West Germany, Italy, Luxembourg and the Netherlands, in 1957.",
+  "source": "https://en.wikipedia.org/wiki/European_Economic_Community",
+  "via": "hand-written; every answer found in the Wikipedia article \"European Economic Community\"",
+  "familiarity": 9.28,
+  "topicViews": 11375,
+  "answerFame": 2.61,
+  "bestAnswers": [
+   [
+    "France",
+    428
+   ],
+   [
+    "Italy",
+    409
+   ],
+   [
+    "Belgium",
+    385
    ]
   ]
  },
@@ -37216,7 +39265,7 @@
  {
   "id": "author-j-k-rowling",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by J. K. Rowling",
   "answers": [
    [
@@ -39919,6 +41968,52 @@
   ]
  },
  {
+  "id": "hand-astronaut-on-apollo-11",
+  "family": "hand",
+  "tier": "easy",
+  "category": "science",
+  "question": "An astronaut on Apollo 11",
+  "answers": [
+   [
+    "Neil Armstrong",
+    "Armstrong"
+   ],
+   [
+    "Buzz Aldrin",
+    "Aldrin",
+    "Edwin Aldrin"
+   ],
+   [
+    "Michael Collins",
+    "Collins"
+   ]
+  ],
+  "reject": [
+   "Yuri Gagarin",
+   "John Glenn"
+  ],
+  "explanation": "Neil Armstrong, Buzz Aldrin and Michael Collins.",
+  "source": "https://en.wikipedia.org/wiki/Apollo_11",
+  "via": "hand-written; every answer found in the Wikipedia article \"Apollo 11\"",
+  "familiarity": 9.21,
+  "topicViews": 156283,
+  "answerFame": 2.01,
+  "bestAnswers": [
+   [
+    "Neil Armstrong",
+    221
+   ],
+   [
+    "Buzz Aldrin",
+    115
+   ],
+   [
+    "Michael Collins",
+    42
+   ]
+  ]
+ },
+ {
   "id": "capital-letter-g",
   "family": "capital-letter",
   "category": "geography",
@@ -40106,6 +42201,81 @@
    [
     "Friday",
     267
+   ]
+  ]
+ },
+ {
+  "id": "hand-colour-on-a-classic-rubiks-cube",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A colour on a classic Rubik's Cube",
+  "answers": [
+   "Red",
+   "Green",
+   "Yellow",
+   "Blue",
+   "White",
+   "Orange"
+  ],
+  "reject": [
+   "Purple",
+   "Black"
+  ],
+  "explanation": "White, yellow, red, orange, blue and green.",
+  "source": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+  "via": "hand-written; every answer found in the Wikipedia article \"Rubik's Cube\"",
+  "familiarity": 9.2,
+  "topicViews": 40012,
+  "answerFame": 2.3,
+  "bestAnswers": [
+   [
+    "Red",
+    210
+   ],
+   [
+    "Green",
+    194
+   ],
+   [
+    "Yellow",
+    190
+   ]
+  ]
+ },
+ {
+  "id": "hand-day-of-the-week-named-after-a-celestial-body",
+  "family": "hand",
+  "tier": "medium",
+  "category": "ideas & mind",
+  "question": "A day of the week named after a celestial body",
+  "answers": [
+   "Sunday",
+   "Monday",
+   "Saturday"
+  ],
+  "reject": [
+   "Tuesday",
+   "Friday"
+  ],
+  "explanation": "Sunday, Monday and Saturday (Saturn).",
+  "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+  "via": "hand-written; every answer found in the Wikipedia article \"Names of the days of the week\"",
+  "familiarity": 9.2,
+  "topicViews": 21632,
+  "answerFame": 2.43,
+  "bestAnswers": [
+   [
+    "Sunday",
+    273
+   ],
+   [
+    "Monday",
+    272
+   ],
+   [
+    "Saturday",
+    264
    ]
   ]
  },
@@ -41840,6 +44010,142 @@
   ]
  },
  {
+  "id": "hand-autonomous-community-of-spain",
+  "family": "hand",
+  "tier": "hard",
+  "category": "geography",
+  "question": "An autonomous community of Spain",
+  "answers": [
+   [
+    "Catalonia",
+    "Cataluña",
+    "Catalunya"
+   ],
+   [
+    "Canary Islands",
+    "Canarias"
+   ],
+   [
+    "Andalusia",
+    "Andalucía"
+   ],
+   [
+    "Balearic Islands",
+    "Baleares"
+   ],
+   [
+    "Aragon",
+    "Aragón"
+   ],
+   "Asturias",
+   [
+    "Castile and León",
+    "Castilla y León"
+   ],
+   [
+    "Valencian Community",
+    "Valencia"
+   ],
+   [
+    "Navarre",
+    "Navarra"
+   ],
+   "Cantabria",
+   "Extremadura",
+   [
+    "Castilla–La Mancha",
+    "Castile-La Mancha",
+    "La Mancha"
+   ],
+   [
+    "Region of Murcia",
+    "Murcia"
+   ],
+   [
+    "La Rioja",
+    "Rioja"
+   ],
+   [
+    "Community of Madrid",
+    "Madrid"
+   ],
+   [
+    "Basque Country",
+    "País Vasco",
+    "Euskadi"
+   ],
+   "Galicia"
+  ],
+  "reject": [
+   "Barcelona",
+   "Seville",
+   "Austria",
+   "Canada",
+   "Calabria"
+  ],
+  "explanation": "17 answers, including Catalonia, Canary Islands, Andalusia, Balearic Islands, Aragon, Asturias.",
+  "source": "https://en.wikipedia.org/wiki/Autonomous_communities_of_Spain",
+  "via": "hand-written; every answer found in the Wikipedia article \"Autonomous communities of Spain\"",
+  "familiarity": 9.17,
+  "topicViews": 36880,
+  "answerFame": 2.3,
+  "bestAnswers": [
+   [
+    "Catalonia",
+    219
+   ],
+   [
+    "Canary Islands",
+    198
+   ],
+   [
+    "Andalusia",
+    177
+   ]
+  ]
+ },
+ {
+  "id": "hand-country-of-the-visegrad-group",
+  "family": "hand",
+  "tier": "hard",
+  "category": "geography",
+  "question": "A country of the Visegrád Group",
+  "answers": [
+   "Poland",
+   "Hungary",
+   [
+    "Czech Republic",
+    "Czechia"
+   ],
+   "Slovakia"
+  ],
+  "reject": [
+   "Austria",
+   "Romania",
+   "Slovenia"
+  ],
+  "explanation": "Czechia, Hungary, Poland and Slovakia.",
+  "source": "https://en.wikipedia.org/wiki/Visegr%C3%A1d_Group",
+  "via": "hand-written; every answer found in the Wikipedia article \"Visegrád Group\"",
+  "familiarity": 9.17,
+  "topicViews": 10733,
+  "answerFame": 2.57,
+  "bestAnswers": [
+   [
+    "Poland",
+    391
+   ],
+   [
+    "Hungary",
+    359
+   ],
+   [
+    "Czech Republic",
+    355
+   ]
+  ]
+ },
+ {
   "id": "studio-dreamworks-animation",
   "family": "studio",
   "category": "music & film",
@@ -42200,6 +44506,100 @@
    [
     "Barbra Streisand",
     110
+   ]
+  ]
+ },
+ {
+  "id": "hand-queen-regnant-of-england-or-britain",
+  "family": "hand",
+  "tier": "medium",
+  "category": "history",
+  "question": "A queen regnant of England or Britain",
+  "answers": [
+   "Elizabeth II",
+   "Elizabeth I",
+   [
+    "Mary I",
+    "Bloody Mary"
+   ],
+   [
+    "Lady Jane Grey",
+    "Jane Grey",
+    "Jane"
+   ],
+   "Mary II",
+   [
+    "Anne",
+    "Queen Anne"
+   ],
+   [
+    "Victoria",
+    "Queen Victoria"
+   ],
+   [
+    "Matilda",
+    "Empress Matilda"
+   ]
+  ],
+  "reject": [
+   "Catherine of Aragon",
+   "Anne Boleyn"
+  ],
+  "explanation": "Elizabeth II, Elizabeth I, Mary I, Lady Jane Grey, Mary II, Anne, Victoria and Matilda.",
+  "source": "https://en.wikipedia.org/wiki/Monarchy_of_the_United_Kingdom",
+  "via": "hand-written; every answer found in the Wikipedia article \"Monarchy of the United Kingdom\"",
+  "familiarity": 9.16,
+  "topicViews": 47345,
+  "answerFame": 2.24,
+  "bestAnswers": [
+   [
+    "Elizabeth II",
+    256
+   ],
+   [
+    "Elizabeth I",
+    194
+   ],
+   [
+    "Mary I",
+    103
+   ]
+  ]
+ },
+ {
+  "id": "hand-gas-that-makes-up-more-than-0-5-of-dry-air",
+  "family": "hand",
+  "tier": "hard",
+  "category": "science",
+  "question": "A gas that makes up more than 0.5% of dry air",
+  "answers": [
+   "Oxygen",
+   "Nitrogen",
+   "Argon"
+  ],
+  "reject": [
+   "Carbon dioxide",
+   "Hydrogen",
+   "Helium"
+  ],
+  "explanation": "Nitrogen (78%), oxygen (21%) and argon (0.9%). Carbon dioxide is about 0.04%.",
+  "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+  "via": "hand-written; every answer found in the Wikipedia article \"Atmosphere of Earth\"",
+  "familiarity": 9.16,
+  "topicViews": 34837,
+  "answerFame": 2.31,
+  "bestAnswers": [
+   [
+    "Oxygen",
+    236
+   ],
+   [
+    "Nitrogen",
+    207
+   ],
+   [
+    "Argon",
+    169
    ]
   ]
  },
@@ -43596,6 +45996,91 @@
   ]
  },
  {
+  "id": "hand-region-of-italy",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A region of Italy",
+  "answers": [
+   [
+    "Sicily",
+    "Sicilia"
+   ],
+   [
+    "Sardinia",
+    "Sardegna"
+   ],
+   [
+    "Tuscany",
+    "Toscana"
+   ],
+   [
+    "Lombardy",
+    "Lombardia"
+   ],
+   "Lazio",
+   [
+    "Piedmont",
+    "Piemonte"
+   ],
+   [
+    "Apulia",
+    "Puglia"
+   ],
+   "Calabria",
+   "Veneto",
+   "Abruzzo",
+   "Emilia-Romagna",
+   "Campania",
+   "Liguria",
+   [
+    "Aosta Valley",
+    "Valle d'Aosta"
+   ],
+   "Basilicata",
+   "Umbria",
+   "Marche",
+   [
+    "Friuli-Venezia Giulia",
+    "Friuli"
+   ],
+   "Molise",
+   [
+    "Trentino-Alto Adige",
+    "Trentino",
+    "South Tyrol"
+   ]
+  ],
+  "reject": [
+   "Rome",
+   "Milan",
+   "Venice",
+   "Liberia",
+   "Trenton",
+   "Cantabria"
+  ],
+  "explanation": "20 answers, including Sicily, Sardinia, Tuscany, Lombardy, Lazio, Piedmont.",
+  "source": "https://en.wikipedia.org/wiki/Regions_of_Italy",
+  "via": "hand-written; every answer found in the Wikipedia article \"Regions of Italy\"",
+  "familiarity": 9.12,
+  "topicViews": 38263,
+  "answerFame": 2.27,
+  "bestAnswers": [
+   [
+    "Sicily",
+    195
+   ],
+   [
+    "Sardinia",
+    189
+   ],
+   [
+    "Tuscany",
+    167
+   ]
+  ]
+ },
+ {
   "id": "actor-sandra-bullock",
   "family": "actor",
   "category": "music & film",
@@ -43988,6 +46473,43 @@
   ]
  },
  {
+  "id": "hand-card-colour-in-uno",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A card colour in Uno",
+  "answers": [
+   "Red",
+   "Green",
+   "Yellow",
+   "Blue"
+  ],
+  "reject": [
+   "Black",
+   "Orange"
+  ],
+  "explanation": "Red, yellow, green and blue.",
+  "source": "https://en.wikipedia.org/wiki/Uno_(card_game)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Uno (card game)\"",
+  "familiarity": 9.11,
+  "topicViews": 32460,
+  "answerFame": 2.3,
+  "bestAnswers": [
+   [
+    "Red",
+    210
+   ],
+   [
+    "Green",
+    194
+   ],
+   [
+    "Yellow",
+    190
+   ]
+  ]
+ },
+ {
   "id": "river-zambezi",
   "family": "river",
   "category": "geography",
@@ -44155,6 +46677,62 @@
    [
     "Vivien Leigh",
     109
+   ]
+  ]
+ },
+ {
+  "id": "hand-formula-one-team-in-the-2025-season",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A Formula One team in the 2025 season",
+  "answers": [
+   "Ferrari",
+   "Aston Martin",
+   "McLaren",
+   [
+    "Red Bull",
+    "Red Bull Racing"
+   ],
+   [
+    "Racing Bulls",
+    "RB",
+    "VCARB"
+   ],
+   "Mercedes",
+   "Alpine",
+   "Williams",
+   "Haas",
+   [
+    "Sauber",
+    "Kick Sauber",
+    "Stake"
+   ]
+  ],
+  "reject": [
+   "Renault",
+   "Toyota",
+   "Lotus",
+   "Audi"
+  ],
+  "explanation": "10 answers, including Ferrari, Aston Martin, McLaren, Red Bull, Racing Bulls, Mercedes.",
+  "source": "https://en.wikipedia.org/wiki/2025_Formula_One_World_Championship",
+  "via": "hand-written; every answer found in the Wikipedia article \"2025 Formula One World Championship\"",
+  "familiarity": 9.1,
+  "topicViews": 219694,
+  "answerFame": 1.88,
+  "bestAnswers": [
+   [
+    "Ferrari",
+    98
+   ],
+   [
+    "Aston Martin",
+    68
+   ],
+   [
+    "McLaren",
+    65
    ]
   ]
  },
@@ -44377,6 +46955,80 @@
   ]
  },
  {
+  "id": "hand-chancellor-of-germany-since-1949",
+  "family": "hand",
+  "tier": "hard",
+  "category": "history",
+  "question": "A Chancellor of Germany since 1949",
+  "answers": [
+   [
+    "Angela Merkel",
+    "Merkel"
+   ],
+   [
+    "Konrad Adenauer",
+    "Adenauer"
+   ],
+   [
+    "Helmut Kohl",
+    "Kohl"
+   ],
+   [
+    "Olaf Scholz",
+    "Scholz"
+   ],
+   [
+    "Willy Brandt",
+    "Brandt"
+   ],
+   [
+    "Gerhard Schröder",
+    "Schroder",
+    "Schröder"
+   ],
+   [
+    "Helmut Schmidt",
+    "Schmidt"
+   ],
+   [
+    "Friedrich Merz",
+    "Merz"
+   ],
+   [
+    "Ludwig Erhard",
+    "Erhard"
+   ],
+   [
+    "Kurt Georg Kiesinger",
+    "Kiesinger"
+   ]
+  ],
+  "reject": [
+   "Hitler",
+   "Bismarck"
+  ],
+  "explanation": "10 answers, including Angela Merkel, Konrad Adenauer, Helmut Kohl, Olaf Scholz, Willy Brandt, Gerhard Schröder.",
+  "source": "https://en.wikipedia.org/wiki/Chancellor_of_Germany",
+  "via": "hand-written; every answer found in the Wikipedia article \"Chancellor of Germany\"",
+  "familiarity": 9.09,
+  "topicViews": 46375,
+  "answerFame": 2.21,
+  "bestAnswers": [
+   [
+    "Angela Merkel",
+    222
+   ],
+   [
+    "Konrad Adenauer",
+    147
+   ],
+   [
+    "Helmut Kohl",
+    129
+   ]
+  ]
+ },
+ {
   "id": "actor-dwayne-johnson",
   "family": "actor",
   "category": "music & film",
@@ -44558,7 +47210,7 @@
  {
   "id": "author-fyodor-dostoevsky",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Fyodor Dostoevsky",
   "answers": [
    "Crime and Punishment",
@@ -44735,6 +47387,64 @@
    [
     "Alaska",
     265
+   ]
+  ]
+ },
+ {
+  "id": "hand-species-of-bear",
+  "family": "hand",
+  "tier": "easy",
+  "category": "nature",
+  "question": "A species of bear",
+  "answers": [
+   "Polar bear",
+   [
+    "Giant panda",
+    "Panda"
+   ],
+   [
+    "Brown bear",
+    "Grizzly",
+    "Grizzly bear",
+    "Kodiak bear"
+   ],
+   [
+    "American black bear",
+    "Black bear"
+   ],
+   [
+    "Asian black bear",
+    "Moon bear"
+   ],
+   "Sun bear",
+   "Sloth bear",
+   [
+    "Spectacled bear",
+    "Andean bear"
+   ]
+  ],
+  "reject": [
+   "Koala",
+   "Red panda"
+  ],
+  "explanation": "Eight: brown, American black, Asian black, polar, giant panda, sloth, sun and spectacled. Koalas aren't bears.",
+  "source": "https://en.wikipedia.org/wiki/Bear",
+  "via": "hand-written; every answer found in the Wikipedia article \"Bear\"",
+  "familiarity": 9.08,
+  "topicViews": 54643,
+  "answerFame": 2.17,
+  "bestAnswers": [
+   [
+    "Polar bear",
+    159
+   ],
+   [
+    "Giant panda",
+    146
+   ],
+   [
+    "Brown bear",
+    138
    ]
   ]
  },
@@ -45414,6 +48124,42 @@
   ]
  },
  {
+  "id": "hand-country-on-the-scandinavian-peninsula",
+  "family": "hand",
+  "tier": "hard",
+  "category": "geography",
+  "question": "A country on the Scandinavian Peninsula",
+  "answers": [
+   "Finland",
+   "Norway",
+   "Sweden"
+  ],
+  "reject": [
+   "Denmark",
+   "Iceland"
+  ],
+  "explanation": "Norway and Sweden, plus a sliver of Finland.",
+  "source": "https://en.wikipedia.org/wiki/Scandinavian_Peninsula",
+  "via": "hand-written; every answer found in the Wikipedia article \"Scandinavian Peninsula\"",
+  "familiarity": 9.07,
+  "topicViews": 7774,
+  "answerFame": 2.59,
+  "bestAnswers": [
+   [
+    "Finland",
+    403
+   ],
+   [
+    "Norway",
+    394
+   ],
+   [
+    "Sweden",
+    370
+   ]
+  ]
+ },
+ {
   "id": "album-lady-gaga",
   "family": "album",
   "category": "music & film",
@@ -45489,7 +48235,7 @@
  {
   "id": "author-george-orwell",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by George Orwell",
   "answers": [
    [
@@ -45597,6 +48343,103 @@
    [
     "It Happened One Night",
     59
+   ]
+  ]
+ },
+ {
+  "id": "hand-premier-league-club-in-the-2024-25-season",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A Premier League club in the 2024–25 season",
+  "answers": [
+   "Liverpool",
+   "Southampton",
+   [
+    "Bournemouth",
+    "AFC Bournemouth"
+   ],
+   "Arsenal",
+   "Fulham",
+   "Brentford",
+   [
+    "Aston Villa",
+    "Villa"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Brighton"
+   ],
+   "Chelsea",
+   [
+    "Crystal Palace",
+    "Palace"
+   ],
+   "Everton",
+   [
+    "Ipswich Town",
+    "Ipswich"
+   ],
+   [
+    "Leicester City",
+    "Leicester"
+   ],
+   [
+    "Manchester City",
+    "Man City"
+   ],
+   [
+    "Manchester United",
+    "Man United",
+    "Man Utd"
+   ],
+   [
+    "Newcastle United",
+    "Newcastle"
+   ],
+   [
+    "Nottingham Forest",
+    "Forest"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Tottenham",
+    "Spurs"
+   ],
+   [
+    "West Ham United",
+    "West Ham"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Wolves"
+   ]
+  ],
+  "reject": [
+   "Leeds United",
+   "Burnley",
+   "Sunderland",
+   "Sheffield United",
+   "Luton Town"
+  ],
+  "explanation": "20 answers, including Liverpool, Southampton, Bournemouth, Arsenal, Fulham, Brentford.",
+  "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Premier_League",
+  "via": "hand-written; every answer found in the Wikipedia article \"2024–25 Premier League\"",
+  "familiarity": 9.05,
+  "topicViews": 70938,
+  "answerFame": 2.1,
+  "bestAnswers": [
+   [
+    "Liverpool",
+    184
+   ],
+   [
+    "Southampton",
+    119
+   ],
+   [
+    "Bournemouth",
+    88
    ]
   ]
  },
@@ -46051,6 +48894,47 @@
    [
     "Penélope Cruz",
     120
+   ]
+  ]
+ },
+ {
+  "id": "hand-country-whose-name-ends-in-stan",
+  "family": "hand",
+  "tier": "easy",
+  "category": "geography",
+  "question": "A country whose name ends in '-stan'",
+  "answers": [
+   "Afghanistan",
+   "Pakistan",
+   "Kazakhstan",
+   "Kyrgyzstan",
+   "Uzbekistan",
+   "Tajikistan",
+   "Turkmenistan"
+  ],
+  "reject": [
+   "Kurdistan",
+   "Balochistan",
+   "Tatarstan"
+  ],
+  "explanation": "Seven: Afghanistan, Kazakhstan, Kyrgyzstan, Pakistan, Tajikistan, Turkmenistan and Uzbekistan.",
+  "source": "https://en.wikipedia.org/wiki/-stan",
+  "via": "hand-written; every answer found in the Wikipedia article \"-stan\"",
+  "familiarity": 9.04,
+  "topicViews": 8665,
+  "answerFame": 2.55,
+  "bestAnswers": [
+   [
+    "Afghanistan",
+    364
+   ],
+   [
+    "Pakistan",
+    358
+   ],
+   [
+    "Kazakhstan",
+    350
    ]
   ]
  },
@@ -47571,6 +50455,42 @@
   ]
  },
  {
+  "id": "hand-month-named-after-a-number",
+  "family": "hand",
+  "tier": "medium",
+  "category": "ideas & mind",
+  "question": "A month named after a number",
+  "answers": [
+   "October",
+   "November",
+   "December",
+   "September"
+  ],
+  "reject": [
+   "August"
+  ],
+  "explanation": "September to December: seven to ten in Latin, from when the year began in March.",
+  "source": "https://en.wikipedia.org/wiki/Month",
+  "via": "hand-written; every answer found in the Wikipedia article \"Month\"",
+  "familiarity": 8.99,
+  "topicViews": 10669,
+  "answerFame": 2.48,
+  "bestAnswers": [
+   [
+    "October",
+    304
+   ],
+   [
+    "November",
+    303
+   ],
+   [
+    "December",
+    303
+   ]
+  ]
+ },
+ {
   "id": "moon-saturn",
   "family": "moon",
   "category": "science",
@@ -48572,7 +51492,7 @@
  {
   "id": "author-ernest-hemingway",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Ernest Hemingway",
   "answers": [
    "The Old Man and the Sea",
@@ -49524,6 +52444,42 @@
    [
     "Michael Caine",
     112
+   ]
+  ]
+ },
+ {
+  "id": "hand-particle-found-in-an-atom",
+  "family": "hand",
+  "tier": "easy",
+  "category": "science",
+  "question": "A particle found in an atom",
+  "answers": [
+   "Electron",
+   "Proton",
+   "Neutron"
+  ],
+  "reject": [
+   "Photon",
+   "Positron"
+  ],
+  "explanation": "Protons and neutrons in the nucleus, electrons around it.",
+  "source": "https://en.wikipedia.org/wiki/Atom",
+  "via": "hand-written; every answer found in the Wikipedia article \"Atom\"",
+  "familiarity": 8.95,
+  "topicViews": 33787,
+  "answerFame": 2.21,
+  "bestAnswers": [
+   [
+    "Electron",
+    175
+   ],
+   [
+    "Proton",
+    162
+   ],
+   [
+    "Neutron",
+    146
    ]
   ]
  },
@@ -51897,7 +54853,7 @@
  {
   "id": "author-charles-dickens",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Charles Dickens",
   "answers": [
    [
@@ -52062,6 +55018,43 @@
    [
     "Pete Sampras",
     79
+   ]
+  ]
+ },
+ {
+  "id": "hand-planet-made-mostly-of-rock",
+  "family": "hand",
+  "tier": "easy",
+  "category": "science",
+  "question": "A planet made mostly of rock",
+  "answers": [
+   "Earth",
+   "Mars",
+   "Venus",
+   "Mercury"
+  ],
+  "reject": [
+   "Pluto",
+   "Moon"
+  ],
+  "explanation": "Mercury, Venus, Earth and Mars.",
+  "source": "https://en.wikipedia.org/wiki/Terrestrial_planet",
+  "via": "hand-written; every answer found in the Wikipedia article \"Terrestrial planet\"",
+  "familiarity": 8.88,
+  "topicViews": 7641,
+  "answerFame": 2.5,
+  "bestAnswers": [
+   [
+    "Earth",
+    370
+   ],
+   [
+    "Mars",
+    292
+   ],
+   [
+    "Venus",
+    281
    ]
   ]
  },
@@ -52702,7 +55695,7 @@
  {
   "id": "author-jane-austen",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Jane Austen",
   "answers": [
    [
@@ -52841,6 +55834,134 @@
    [
     "Sharjah",
     86
+   ]
+  ]
+ },
+ {
+  "id": "hand-primary-colour-of-light-as-in-rgb",
+  "family": "hand",
+  "tier": "easy",
+  "category": "science",
+  "question": "A primary colour of light, as in RGB",
+  "answers": [
+   "Red",
+   "Green",
+   "Blue"
+  ],
+  "reject": [
+   "Yellow"
+  ],
+  "explanation": "Red, green and blue: mixed, they make white.",
+  "source": "https://en.wikipedia.org/wiki/RGB_color_model",
+  "via": "hand-written; every answer found in the Wikipedia article \"RGB color model\"",
+  "familiarity": 8.85,
+  "topicViews": 17868,
+  "answerFame": 2.3,
+  "bestAnswers": [
+   [
+    "Red",
+    210
+   ],
+   [
+    "Green",
+    194
+   ],
+   [
+    "Blue",
+    189
+   ]
+  ]
+ },
+ {
+  "id": "hand-county-of-england",
+  "family": "hand",
+  "tier": "easy",
+  "category": "geography",
+  "question": "A county of England",
+  "answers": [
+   "Bristol",
+   "Cleveland",
+   "Cornwall",
+   "Kent",
+   "Devon",
+   "Isle of Wight",
+   "Surrey",
+   "Hampshire",
+   "Somerset",
+   "City of London",
+   "Buckinghamshire",
+   "Essex",
+   "Greater London",
+   "Berkshire",
+   "Dorset",
+   "Oxfordshire",
+   "Northumberland",
+   "Bedfordshire",
+   "Greater Manchester",
+   "Cumbria",
+   "Suffolk",
+   "Norfolk",
+   "Derbyshire",
+   "Lincolnshire",
+   "Northamptonshire",
+   "Yorkshire",
+   "Cheshire",
+   "Gloucestershire",
+   "Hertfordshire",
+   "Lancashire",
+   "East Sussex",
+   "Merseyside",
+   "Shropshire",
+   "Wiltshire",
+   "Staffordshire",
+   "Cambridgeshire",
+   "Nottinghamshire",
+   "Warwickshire",
+   "Leicestershire",
+   "West Sussex",
+   "Herefordshire",
+   "North Yorkshire",
+   "West Yorkshire",
+   "Worcestershire",
+   "Rutland",
+   "South Yorkshire",
+   "Tyne and Wear",
+   "East Riding of Yorkshire",
+   "Middlesex",
+   "Sussex",
+   "Cumberland",
+   "Westmorland",
+   "Huntingdonshire",
+   "Humberside",
+   [
+    "Durham",
+    "County Durham"
+   ],
+   "West Midlands",
+   "Avon"
+  ],
+  "reject": [
+   "Glamorgan",
+   "Fife"
+  ],
+  "explanation": "57 answers, including Bristol, Cleveland, Cornwall, Kent, Devon, Isle of Wight.",
+  "source": "https://en.wikipedia.org/wiki/Counties_of_England",
+  "via": "hand-written; every answer found in the Wikipedia article \"Counties of England\"",
+  "familiarity": 8.85,
+  "topicViews": 37058,
+  "answerFame": 2.14,
+  "bestAnswers": [
+   [
+    "Bristol",
+    145
+   ],
+   [
+    "Cleveland",
+    139
+   ],
+   [
+    "Cornwall",
+    128
    ]
   ]
  },
@@ -54772,6 +57893,148 @@
   ]
  },
  {
+  "id": "hand-planet-you-can-see-without-a-telescope",
+  "family": "hand",
+  "tier": "medium",
+  "category": "science",
+  "question": "A planet you can see without a telescope",
+  "answers": [
+   "Mars",
+   "Venus",
+   "Jupiter",
+   "Saturn",
+   "Mercury"
+  ],
+  "reject": [
+   "Neptune"
+  ],
+  "explanation": "Mercury, Venus, Mars, Jupiter and Saturn.",
+  "source": "https://en.wikipedia.org/wiki/Classical_planet",
+  "via": "hand-written; every answer found in the Wikipedia article \"Classical planet\"",
+  "familiarity": 8.76,
+  "topicViews": 7264,
+  "answerFame": 2.45,
+  "bestAnswers": [
+   [
+    "Mars",
+    292
+   ],
+   [
+    "Venus",
+    281
+   ],
+   [
+    "Jupiter",
+    271
+   ]
+  ]
+ },
+ {
+  "id": "hand-mountain-over-8-000-metres",
+  "family": "hand",
+  "tier": "hard",
+  "category": "geography",
+  "question": "A mountain over 8,000 metres",
+  "answers": [
+   [
+    "Mount Everest",
+    "Everest"
+   ],
+   "K2",
+   [
+    "Kangchenjunga",
+    "Kanchenjunga"
+   ],
+   "Dhaulagiri",
+   "Nanga Parbat",
+   "Makalu",
+   "Lhotse",
+   "Cho Oyu",
+   "Manaslu",
+   "Shishapangma",
+   "Broad Peak",
+   [
+    "Gasherbrum I",
+    "Gasherbrum"
+   ],
+   "Gasherbrum II",
+   "Annapurna"
+  ],
+  "reject": [
+   "Kilimanjaro",
+   "Denali",
+   "Mont Blanc",
+   "Aconcagua"
+  ],
+  "explanation": "14 answers, including Mount Everest, K2, Kangchenjunga, Dhaulagiri, Nanga Parbat, Makalu.",
+  "source": "https://en.wikipedia.org/wiki/Eight-thousander",
+  "via": "hand-written; every answer found in the Wikipedia article \"Eight-thousander\"",
+  "familiarity": 8.76,
+  "topicViews": 28692,
+  "answerFame": 2.15,
+  "bestAnswers": [
+   [
+    "Mount Everest",
+    238
+   ],
+   [
+    "K2",
+    111
+   ],
+   [
+    "Kangchenjunga",
+    103
+   ]
+  ]
+ },
+ {
+  "id": "hand-virtue-among-the-seven-heavenly-virtues",
+  "family": "hand",
+  "tier": "hard",
+  "category": "ideas & mind",
+  "question": "A virtue among the seven heavenly virtues",
+  "answers": [
+   "Justice",
+   "Hope",
+   "Faith",
+   "Prudence",
+   [
+    "Charity",
+    "Love"
+   ],
+   "Temperance",
+   [
+    "Fortitude",
+    "Courage"
+   ]
+  ],
+  "reject": [
+   "Patience",
+   "Kindness",
+   "Humility"
+  ],
+  "explanation": "Justice, Hope, Faith, Prudence, Charity, Temperance and Fortitude.",
+  "source": "https://en.wikipedia.org/wiki/Seven_virtues",
+  "via": "hand-written; every answer found in the Wikipedia article \"Seven virtues\"",
+  "familiarity": 8.76,
+  "topicViews": 33301,
+  "answerFame": 2.12,
+  "bestAnswers": [
+   [
+    "Justice",
+    157
+   ],
+   [
+    "Hope",
+    123
+   ],
+   [
+    "Faith",
+    116
+   ]
+  ]
+ },
+ {
   "id": "borders-bangladesh",
   "family": "borders",
   "category": "geography",
@@ -55024,7 +58287,7 @@
  {
   "id": "author-leo-tolstoy",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Leo Tolstoy",
   "answers": [
    "Anna Karenina",
@@ -56454,6 +59717,79 @@
   ]
  },
  {
+  "id": "hand-gift-the-magi-brought-to-jesus",
+  "family": "hand",
+  "tier": "easy",
+  "category": "ideas & mind",
+  "question": "A gift the Magi brought to Jesus",
+  "answers": [
+   "Gold",
+   "Frankincense",
+   "Myrrh"
+  ],
+  "reject": [
+   "Silver"
+  ],
+  "explanation": "Gold, frankincense and myrrh.",
+  "source": "https://en.wikipedia.org/wiki/Biblical_Magi",
+  "via": "hand-written; every answer found in the Wikipedia article \"Biblical Magi\"",
+  "familiarity": 8.73,
+  "topicViews": 42424,
+  "answerFame": 2.05,
+  "bestAnswers": [
+   [
+    "Gold",
+    277
+   ],
+   [
+    "Frankincense",
+    79
+   ],
+   [
+    "Myrrh",
+    64
+   ]
+  ]
+ },
+ {
+  "id": "hand-colour-in-the-jamaican-flag",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A colour in the Jamaican flag",
+  "answers": [
+   [
+    "Gold",
+    "Yellow"
+   ],
+   "Black",
+   "Green"
+  ],
+  "reject": [
+   "Red"
+  ],
+  "explanation": "Black, green and gold.",
+  "source": "https://en.wikipedia.org/wiki/Flag_of_Jamaica",
+  "via": "hand-written; every answer found in the Wikipedia article \"Flag of Jamaica\"",
+  "familiarity": 8.73,
+  "topicViews": 11310,
+  "answerFame": 2.34,
+  "bestAnswers": [
+   [
+    "Gold",
+    277
+   ],
+   [
+    "Black",
+    197
+   ],
+   [
+    "Green",
+    194
+   ]
+  ]
+ },
+ {
   "id": "borders-lebanon",
   "family": "borders",
   "category": "geography",
@@ -56665,6 +60001,119 @@
    [
     "I",
     159
+   ]
+  ]
+ },
+ {
+  "id": "hand-county-of-ireland",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A county of Ireland",
+  "answers": [
+   "Dublin",
+   "Limerick",
+   "Galway",
+   [
+    "Derry",
+    "Londonderry"
+   ],
+   "Waterford",
+   "Armagh",
+   "Sligo",
+   "Kilkenny",
+   "Wexford",
+   "Wicklow",
+   "Carlow",
+   "Cavan",
+   "Monaghan",
+   "Longford",
+   "Roscommon",
+   "Kildare",
+   "Fermanagh",
+   "Antrim",
+   "Clare",
+   "Cork",
+   "Donegal",
+   "Down",
+   "Kerry",
+   "Laois",
+   "Leitrim",
+   "Louth",
+   "Mayo",
+   "Meath",
+   "Offaly",
+   "Tipperary",
+   "Tyrone",
+   "Westmeath"
+  ],
+  "reject": [
+   "Belfast",
+   "Laos"
+  ],
+  "explanation": "32 answers, including Dublin, Limerick, Galway, Derry, Waterford, Armagh.",
+  "source": "https://en.wikipedia.org/wiki/Counties_of_Ireland",
+  "via": "hand-written; every answer found in the Wikipedia article \"Counties of Ireland\"",
+  "familiarity": 8.72,
+  "topicViews": 29981,
+  "answerFame": 2.12,
+  "bestAnswers": [
+   [
+    "Dublin",
+    239
+   ],
+   [
+    "Limerick",
+    98
+   ],
+   [
+    "Galway",
+    96
+   ]
+  ]
+ },
+ {
+  "id": "hand-ingredient-of-mayonnaise",
+  "family": "hand",
+  "tier": "easy",
+  "category": "food & drink",
+  "question": "An ingredient of mayonnaise",
+  "answers": [
+   [
+    "Egg",
+    "Eggs",
+    "Egg yolk",
+    "Egg yolks"
+   ],
+   [
+    "Oil",
+    "Vegetable oil",
+    "Olive oil"
+   ],
+   "Vinegar",
+   [
+    "Lemon juice",
+    "Lemon"
+   ]
+  ],
+  "explanation": "Egg yolk, oil, and vinegar or lemon juice.",
+  "source": "https://en.wikipedia.org/wiki/Mayonnaise",
+  "via": "hand-written; every answer found in the Wikipedia article \"Mayonnaise\"",
+  "familiarity": 8.72,
+  "topicViews": 23970,
+  "answerFame": 2.17,
+  "bestAnswers": [
+   [
+    "Egg",
+    174
+   ],
+   [
+    "Oil",
+    145
+   ],
+   [
+    "Vinegar",
+    125
    ]
   ]
  },
@@ -57198,9 +60647,53 @@
   ]
  },
  {
+  "id": "hand-topping-on-a-pizza-margherita",
+  "family": "hand",
+  "tier": "easy",
+  "category": "food & drink",
+  "question": "A topping on a pizza Margherita",
+  "answers": [
+   [
+    "Tomato",
+    "Tomatoes",
+    "Tomato sauce"
+   ],
+   "Basil",
+   "Olive oil",
+   [
+    "Mozzarella",
+    "Cheese"
+   ]
+  ],
+  "reject": [
+   "Pepperoni",
+   "Ham"
+  ],
+  "explanation": "Tomato, mozzarella and basil: the colours of the Italian flag.",
+  "source": "https://en.wikipedia.org/wiki/Pizza_Margherita",
+  "via": "hand-written; every answer found in the Wikipedia article \"Pizza Margherita\"",
+  "familiarity": 8.69,
+  "topicViews": 24325,
+  "answerFame": 2.15,
+  "bestAnswers": [
+   [
+    "Tomato",
+    209
+   ],
+   [
+    "Basil",
+    123
+   ],
+   [
+    "Olive oil",
+    110
+   ]
+  ]
+ },
+ {
   "id": "author-stephen-king",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Stephen King",
   "answers": [
    "It",
@@ -57845,6 +61338,43 @@
   ]
  },
  {
+  "id": "hand-noble-gas-heavier-than-argon",
+  "family": "hand",
+  "tier": "brutal",
+  "category": "science",
+  "question": "A noble gas heavier than argon",
+  "answers": [
+   "Krypton",
+   "Radon",
+   "Xenon",
+   "Oganesson"
+  ],
+  "reject": [
+   "Neon",
+   "Helium"
+  ],
+  "explanation": "Krypton, xenon, radon and oganesson.",
+  "source": "https://en.wikipedia.org/wiki/Noble_gas",
+  "via": "hand-written; every answer found in the Wikipedia article \"Noble gas\"",
+  "familiarity": 8.68,
+  "topicViews": 19061,
+  "answerFame": 2.2,
+  "bestAnswers": [
+   [
+    "Krypton",
+    160
+   ],
+   [
+    "Radon",
+    156
+   ],
+   [
+    "Xenon",
+    153
+   ]
+  ]
+ },
+ {
   "id": "director-darren-aronofsky",
   "family": "director",
   "category": "music & film",
@@ -58172,6 +61702,52 @@
   ]
  },
  {
+  "id": "hand-one-of-tenniss-big-three",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "One of tennis's 'Big Three'",
+  "answers": [
+   [
+    "Roger Federer",
+    "Federer"
+   ],
+   [
+    "Rafael Nadal",
+    "Nadal",
+    "Rafa Nadal"
+   ],
+   [
+    "Novak Djokovic",
+    "Djokovic"
+   ]
+  ],
+  "reject": [
+   "Andy Murray",
+   "Murray"
+  ],
+  "explanation": "Federer, Nadal and Djokovic.",
+  "source": "https://en.wikipedia.org/wiki/Big_Three_(tennis)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Big Three (tennis)\"",
+  "familiarity": 8.67,
+  "topicViews": 18455,
+  "answerFame": 2.2,
+  "bestAnswers": [
+   [
+    "Roger Federer",
+    164
+   ],
+   [
+    "Rafael Nadal",
+    157
+   ],
+   [
+    "Novak Djokovic",
+    155
+   ]
+  ]
+ },
+ {
   "id": "river-limpopo-river",
   "family": "river",
   "category": "geography",
@@ -58288,6 +61864,49 @@
    [
     "Good Girl Gone Bad",
     39
+   ]
+  ]
+ },
+ {
+  "id": "hand-chemical-element-whose-symbol-comes-from-its-latin-name",
+  "family": "hand",
+  "tier": "hard",
+  "category": "science",
+  "question": "A chemical element whose symbol comes from its Latin name",
+  "answers": [
+   "Gold",
+   "Iron",
+   "Silver",
+   "Copper",
+   "Lead",
+   "Tin",
+   "Sodium",
+   "Potassium",
+   "Antimony",
+   "Mercury"
+  ],
+  "reject": [
+   "Oxygen",
+   "Carbon"
+  ],
+  "explanation": "10 answers, including Gold, Iron, Silver, Copper, Lead, Tin.",
+  "source": "https://en.wikipedia.org/wiki/Chemical_symbol",
+  "via": "hand-written; every answer found in the Wikipedia article \"Chemical symbol\"",
+  "familiarity": 8.66,
+  "topicViews": 6875,
+  "answerFame": 2.41,
+  "bestAnswers": [
+   [
+    "Gold",
+    277
+   ],
+   [
+    "Iron",
+    255
+   ],
+   [
+    "Silver",
+    239
    ]
   ]
  },
@@ -58903,7 +62522,7 @@
  {
   "id": "author-john-steinbeck",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by John Steinbeck",
   "answers": [
    "The Grapes of Wrath",
@@ -59179,7 +62798,7 @@
  {
   "id": "author-mark-twain",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Mark Twain",
   "answers": [
    [
@@ -59361,6 +62980,53 @@
   ]
  },
  {
+  "id": "hand-ingredient-in-classic-pesto",
+  "family": "hand",
+  "tier": "medium",
+  "category": "food & drink",
+  "question": "An ingredient in classic pesto",
+  "answers": [
+   "Salt",
+   "Garlic",
+   "Basil",
+   "Olive oil",
+   [
+    "Parmesan",
+    "Parmigiano Reggiano",
+    "Parmigiano"
+   ],
+   "Pecorino",
+   [
+    "Pine nuts",
+    "Pine nut"
+   ]
+  ],
+  "reject": [
+   "Tomato",
+   "Walnut"
+  ],
+  "explanation": "Salt, Garlic, Basil, Olive oil, Parmesan, Pecorino and Pine nuts.",
+  "source": "https://en.wikipedia.org/wiki/Pesto",
+  "via": "hand-written; every answer found in the Wikipedia article \"Pesto\"",
+  "familiarity": 8.63,
+  "topicViews": 14850,
+  "answerFame": 2.23,
+  "bestAnswers": [
+   [
+    "Salt",
+    202
+   ],
+   [
+    "Garlic",
+    189
+   ],
+   [
+    "Basil",
+    123
+   ]
+  ]
+ },
+ {
   "id": "borders-mongolia",
   "family": "borders",
   "category": "geography",
@@ -59536,7 +63202,7 @@
  {
   "id": "author-agatha-christie",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Agatha Christie",
   "answers": [
    [
@@ -59791,6 +63457,66 @@
   ]
  },
  {
+  "id": "hand-ingredient-in-a-long-island-iced-tea",
+  "family": "hand",
+  "tier": "medium",
+  "category": "food & drink",
+  "question": "An ingredient in a Long Island Iced Tea",
+  "answers": [
+   "Vodka",
+   [
+    "Rum",
+    "White rum"
+   ],
+   [
+    "Cola",
+    "Coca-Cola",
+    "Coke"
+   ],
+   "Tequila",
+   "Gin",
+   [
+    "Triple sec",
+    "Cointreau"
+   ],
+   [
+    "Lemon juice",
+    "Lemon",
+    "Sour mix"
+   ],
+   [
+    "Sugar syrup",
+    "Simple syrup",
+    "Syrup"
+   ]
+  ],
+  "reject": [
+   "Tea",
+   "Whisky",
+   "Whiskey"
+  ],
+  "explanation": "Vodka, tequila, rum, gin and triple sec, with lemon juice and cola. No tea.",
+  "source": "https://en.wikipedia.org/wiki/Long_Island_iced_tea",
+  "via": "hand-written; every answer found in the Wikipedia article \"Long Island iced tea\"",
+  "familiarity": 8.62,
+  "topicViews": 39522,
+  "answerFame": 2.01,
+  "bestAnswers": [
+   [
+    "Vodka",
+    121
+   ],
+   [
+    "Rum",
+    97
+   ],
+   [
+    "Cola",
+    86
+   ]
+  ]
+ },
+ {
   "id": "hand-country-other-than-the-us-that-uses-the-us-dollar-as-its-cur",
   "family": "hand",
   "tier": "brutal",
@@ -59923,7 +63649,9 @@
   ],
   "reject": [
    "Slovakia",
-   "Australia"
+   "Australia",
+   "Austin",
+   "Asturias"
   ],
   "explanation": "Italy, Austria, Hungary, Croatia and Slovenia.",
   "source": "https://en.wikipedia.org/wiki/Drava",
@@ -61210,6 +64938,57 @@
   ]
  },
  {
+  "id": "hand-chemical-element-with-a-one-letter-symbol",
+  "family": "hand",
+  "tier": "medium",
+  "category": "science",
+  "question": "A chemical element with a one-letter symbol",
+  "answers": [
+   "Hydrogen",
+   "Oxygen",
+   "Carbon",
+   "Nitrogen",
+   [
+    "Sulfur",
+    "Sulphur"
+   ],
+   "Potassium",
+   "Fluorine",
+   "Phosphorus",
+   "Uranium",
+   "Boron",
+   "Iodine",
+   "Vanadium",
+   "Tungsten",
+   "Yttrium"
+  ],
+  "reject": [
+   "Helium",
+   "Iron",
+   "Sodium"
+  ],
+  "explanation": "14 answers, including Hydrogen, Oxygen, Carbon, Nitrogen, Sulfur, Potassium.",
+  "source": "https://en.wikipedia.org/wiki/Chemical_symbol",
+  "via": "hand-written; every answer found in the Wikipedia article \"Chemical symbol\"",
+  "familiarity": 8.58,
+  "topicViews": 6875,
+  "answerFame": 2.37,
+  "bestAnswers": [
+   [
+    "Hydrogen",
+    238
+   ],
+   [
+    "Oxygen",
+    236
+   ],
+   [
+    "Carbon",
+    220
+   ]
+  ]
+ },
+ {
   "id": "borders-yemen",
   "family": "borders",
   "category": "geography",
@@ -61676,6 +65455,90 @@
    [
     "Timothée Chalamet",
     87
+   ]
+  ]
+ },
+ {
+  "id": "hand-species-of-penguin",
+  "family": "hand",
+  "tier": "medium",
+  "category": "nature",
+  "question": "A species of penguin",
+  "answers": [
+   [
+    "Emperor penguin",
+    "Emperor"
+   ],
+   [
+    "King penguin",
+    "King"
+   ],
+   [
+    "Adélie penguin",
+    "Adelie"
+   ],
+   [
+    "African penguin",
+    "Jackass penguin"
+   ],
+   [
+    "Gentoo penguin",
+    "Gentoo"
+   ],
+   [
+    "Little penguin",
+    "Little blue penguin",
+    "Fairy penguin",
+    "Blue penguin"
+   ],
+   [
+    "Humboldt penguin",
+    "Humboldt"
+   ],
+   [
+    "Chinstrap penguin",
+    "Chinstrap"
+   ],
+   [
+    "Magellanic penguin",
+    "Magellanic"
+   ],
+   "Yellow-eyed penguin",
+   [
+    "Macaroni penguin",
+    "Macaroni"
+   ],
+   "Royal penguin",
+   "Fiordland penguin",
+   "Snares penguin",
+   "Erect-crested penguin",
+   [
+    "Rockhopper penguin",
+    "Rockhopper"
+   ],
+   [
+    "Galápagos penguin",
+    "Galapagos"
+   ]
+  ],
+  "explanation": "17 answers, including Emperor penguin, King penguin, Adélie penguin, African penguin, Gentoo penguin, Little penguin.",
+  "source": "https://en.wikipedia.org/wiki/Penguin",
+  "via": "hand-written; every answer found in the Wikipedia article \"Penguin\"",
+  "familiarity": 8.57,
+  "topicViews": 64766,
+  "answerFame": 1.88,
+  "bestAnswers": [
+   [
+    "Emperor penguin",
+    82
+   ],
+   [
+    "King penguin",
+    73
+   ],
+   [
+    "Adélie penguin",
+    69
    ]
   ]
  },
@@ -62265,9 +66128,87 @@
   ]
  },
  {
+  "id": "hand-symbol-on-a-playstation-controller-button",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A symbol on a PlayStation controller button",
+  "answers": [
+   "Triangle",
+   "Circle",
+   "Square",
+   [
+    "Cross",
+    "X"
+   ]
+  ],
+  "reject": [
+   "Star",
+   "Diamond"
+  ],
+  "explanation": "Triangle, circle, cross and square.",
+  "source": "https://en.wikipedia.org/wiki/DualShock",
+  "via": "hand-written; every answer found in the Wikipedia article \"DualShock\"",
+  "familiarity": 8.54,
+  "topicViews": 12590,
+  "answerFame": 2.22,
+  "bestAnswers": [
+   [
+    "Triangle",
+    182
+   ],
+   [
+    "Circle",
+    160
+   ],
+   [
+    "Square",
+    152
+   ]
+  ]
+ },
+ {
+  "id": "hand-precious-gemstone",
+  "family": "hand",
+  "tier": "medium",
+  "category": "science",
+  "question": "A precious gemstone",
+  "answers": [
+   "Diamond",
+   "Emerald",
+   "Ruby",
+   "Sapphire"
+  ],
+  "reject": [
+   "Pearl",
+   "Opal",
+   "Amethyst"
+  ],
+  "explanation": "Diamond, ruby, sapphire and emerald.",
+  "source": "https://en.wikipedia.org/wiki/Gemstone",
+  "via": "hand-written; every answer found in the Wikipedia article \"Gemstone\"",
+  "familiarity": 8.54,
+  "topicViews": 21665,
+  "answerFame": 2.1,
+  "bestAnswers": [
+   [
+    "Diamond",
+    167
+   ],
+   [
+    "Emerald",
+    109
+   ],
+   [
+    "Ruby",
+    106
+   ]
+  ]
+ },
+ {
   "id": "author-c-s-lewis",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by C. S. Lewis",
   "answers": [
    [
@@ -62410,6 +66351,42 @@
   ]
  },
  {
+  "id": "hand-period-of-the-age-of-the-dinosaurs",
+  "family": "hand",
+  "tier": "medium",
+  "category": "science",
+  "question": "A period of the age of the dinosaurs",
+  "answers": [
+   "Cretaceous",
+   "Jurassic",
+   "Triassic"
+  ],
+  "reject": [
+   "Cambrian",
+   "Permian"
+  ],
+  "explanation": "Triassic, Jurassic and Cretaceous: together, the Mesozoic.",
+  "source": "https://en.wikipedia.org/wiki/Mesozoic",
+  "via": "hand-written; every answer found in the Wikipedia article \"Mesozoic\"",
+  "familiarity": 8.53,
+  "topicViews": 32062,
+  "answerFame": 2.01,
+  "bestAnswers": [
+   [
+    "Cretaceous",
+    105
+   ],
+   [
+    "Jurassic",
+    104
+   ],
+   [
+    "Triassic",
+    98
+   ]
+  ]
+ },
+ {
   "id": "album-kanye-west",
   "family": "album",
   "category": "music & film",
@@ -62478,6 +66455,43 @@
    [
     "The College Dropout",
     30
+   ]
+  ]
+ },
+ {
+  "id": "hand-giant-planet",
+  "family": "hand",
+  "tier": "medium",
+  "category": "science",
+  "question": "A giant planet",
+  "answers": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
+   "Neptune"
+  ],
+  "reject": [
+   "Mars",
+   "Earth"
+  ],
+  "explanation": "Jupiter and Saturn (gas giants), Uranus and Neptune (ice giants).",
+  "source": "https://en.wikipedia.org/wiki/Giant_planet",
+  "via": "hand-written; every answer found in the Wikipedia article \"Giant planet\"",
+  "familiarity": 8.52,
+  "topicViews": 4560,
+  "answerFame": 2.43,
+  "bestAnswers": [
+   [
+    "Jupiter",
+    271
+   ],
+   [
+    "Saturn",
+    263
+   ],
+   [
+    "Uranus",
+    263
    ]
   ]
  },
@@ -62937,7 +66951,7 @@
  {
   "id": "author-oscar-wilde",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Oscar Wilde",
   "answers": [
    [
@@ -63353,7 +67367,7 @@
  {
   "id": "author-ian-fleming",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Ian Fleming",
   "answers": [
    [
@@ -63460,6 +67474,61 @@
    [
     "Venus Williams",
     94
+   ]
+  ]
+ },
+ {
+  "id": "hand-plantagenet-king-of-england",
+  "family": "hand",
+  "tier": "brutal",
+  "category": "history",
+  "question": "A Plantagenet king of England",
+  "answers": [
+   "Edward I",
+   "Edward III",
+   "Edward II",
+   "Edward IV",
+   "Edward V",
+   "Henry II",
+   "Henry III",
+   [
+    "Richard I",
+    "Richard the Lionheart",
+    "Richard the Lionhearted"
+   ],
+   [
+    "John",
+    "King John"
+   ],
+   "Richard II",
+   "Henry IV",
+   "Henry V",
+   "Henry VI",
+   "Richard III"
+  ],
+  "reject": [
+   "Henry VII",
+   "Henry VIII",
+   "William I"
+  ],
+  "explanation": "14 answers, including Edward I, Edward III, Edward II, Edward IV, Edward V, Henry II.",
+  "source": "https://en.wikipedia.org/wiki/House_of_Plantagenet",
+  "via": "hand-written; every answer found in the Wikipedia article \"House of Plantagenet\"",
+  "familiarity": 8.49,
+  "topicViews": 44495,
+  "answerFame": 1.92,
+  "bestAnswers": [
+   [
+    "Edward I",
+    88
+   ],
+   [
+    "Edward III",
+    84
+   ],
+   [
+    "Edward II",
+    77
    ]
   ]
  },
@@ -64008,7 +68077,7 @@
  {
   "id": "author-roald-dahl",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Roald Dahl",
   "answers": [
    "Charlie and the Chocolate Factory",
@@ -64386,6 +68455,89 @@
    [
     "John McEnroe",
     76
+   ]
+  ]
+ },
+ {
+  "id": "hand-colour-of-a-traffic-light",
+  "family": "hand",
+  "tier": "easy",
+  "category": "ideas & mind",
+  "question": "A colour of a traffic light",
+  "answers": [
+   "Red",
+   "Green",
+   [
+    "Amber",
+    "Yellow",
+    "Orange"
+   ]
+  ],
+  "explanation": "Red, amber and green.",
+  "source": "https://en.wikipedia.org/wiki/Traffic_light",
+  "via": "hand-written; every answer found in the Wikipedia article \"Traffic light\"",
+  "familiarity": 8.47,
+  "topicViews": 11301,
+  "answerFame": 2.21,
+  "bestAnswers": [
+   [
+    "Red",
+    210
+   ],
+   [
+    "Green",
+    194
+   ],
+   [
+    "Amber",
+    106
+   ]
+  ]
+ },
+ {
+  "id": "hand-sport-in-the-triathlon",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A sport in the triathlon",
+  "answers": [
+   [
+    "Swimming",
+    "Swim"
+   ],
+   [
+    "Cycling",
+    "Cycle",
+    "Bike",
+    "Biking"
+   ],
+   [
+    "Running",
+    "Run"
+   ]
+  ],
+  "reject": [
+   "Rowing",
+   "Shooting"
+  ],
+  "explanation": "Swimming, cycling and running.",
+  "source": "https://en.wikipedia.org/wiki/Triathlon",
+  "via": "hand-written; every answer found in the Wikipedia article \"Triathlon\"",
+  "familiarity": 8.47,
+  "topicViews": 19568,
+  "answerFame": 2.09,
+  "bestAnswers": [
+   [
+    "Swimming",
+    156
+   ],
+   [
+    "Cycling",
+    111
+   ],
+   [
+    "Running",
+    107
    ]
   ]
  },
@@ -64806,7 +68958,7 @@
  {
   "id": "author-lewis-carroll",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Lewis Carroll",
   "answers": [
    [
@@ -65093,6 +69245,86 @@
    [
     "The Magician's Nephew",
     46
+   ]
+  ]
+ },
+ {
+  "id": "hand-main-ingredient-of-hummus",
+  "family": "hand",
+  "tier": "easy",
+  "category": "food & drink",
+  "question": "A main ingredient of hummus",
+  "answers": [
+   "Garlic",
+   "Olive oil",
+   [
+    "Tahini",
+    "Sesame"
+   ],
+   [
+    "Chickpeas",
+    "Chickpea",
+    "Garbanzo beans"
+   ],
+   [
+    "Lemon juice",
+    "Lemon"
+   ]
+  ],
+  "explanation": "Chickpeas, tahini, lemon juice and garlic.",
+  "source": "https://en.wikipedia.org/wiki/Hummus",
+  "via": "hand-written; every answer found in the Wikipedia article \"Hummus\"",
+  "familiarity": 8.45,
+  "topicViews": 24485,
+  "answerFame": 2.03,
+  "bestAnswers": [
+   [
+    "Garlic",
+    189
+   ],
+   [
+    "Olive oil",
+    110
+   ],
+   [
+    "Tahini",
+    59
+   ]
+  ]
+ },
+ {
+  "id": "hand-base-in-dna",
+  "family": "hand",
+  "tier": "medium",
+  "category": "science",
+  "question": "A base in DNA",
+  "answers": [
+   "Adenine",
+   "Cytosine",
+   "Guanine",
+   "Thymine"
+  ],
+  "reject": [
+   "Uracil"
+  ],
+  "explanation": "Adenine, thymine, guanine and cytosine (uracil is RNA's).",
+  "source": "https://en.wikipedia.org/wiki/DNA",
+  "via": "hand-written; every answer found in the Wikipedia article \"DNA\"",
+  "familiarity": 8.45,
+  "topicViews": 51064,
+  "answerFame": 1.87,
+  "bestAnswers": [
+   [
+    "Adenine",
+    76
+   ],
+   [
+    "Cytosine",
+    73
+   ],
+   [
+    "Guanine",
+    72
    ]
   ]
  },
@@ -65615,7 +69847,8 @@
    ]
   ],
   "reject": [
-   "Colombo"
+   "Colombo",
+   "Columbia"
   ],
   "explanation": "2 neighbours: Colombia and Peru.",
   "source": "https://en.wikipedia.org/wiki/Ecuador",
@@ -66377,6 +70610,85 @@
   ]
  },
  {
+  "id": "hand-magnetic-element",
+  "family": "hand",
+  "tier": "hard",
+  "category": "science",
+  "question": "A magnetic element",
+  "answers": [
+   "Iron",
+   "Cobalt",
+   "Nickel"
+  ],
+  "reject": [
+   "Copper",
+   "Aluminium",
+   "Steel"
+  ],
+  "explanation": "Iron, nickel and cobalt.",
+  "source": "https://en.wikipedia.org/wiki/Ferromagnetism",
+  "via": "hand-written; every answer found in the Wikipedia article \"Ferromagnetism\"",
+  "familiarity": 8.41,
+  "topicViews": 7027,
+  "answerFame": 2.28,
+  "bestAnswers": [
+   [
+    "Iron",
+    255
+   ],
+   [
+    "Cobalt",
+    164
+   ],
+   [
+    "Nickel",
+    162
+   ]
+  ]
+ },
+ {
+  "id": "hand-one-of-romes-five-good-emperors",
+  "family": "hand",
+  "tier": "hard",
+  "category": "history",
+  "question": "One of Rome's 'Five Good Emperors'",
+  "answers": [
+   "Marcus Aurelius",
+   "Trajan",
+   "Hadrian",
+   [
+    "Antoninus Pius",
+    "Antoninus"
+   ],
+   "Nerva"
+  ],
+  "reject": [
+   "Augustus",
+   "Nero",
+   "Caligula"
+  ],
+  "explanation": "Nerva, Trajan, Hadrian, Antoninus Pius and Marcus Aurelius.",
+  "source": "https://en.wikipedia.org/wiki/Five_Good_Emperors",
+  "via": "hand-written; every answer found in the Wikipedia article \"Five Good Emperors\"",
+  "familiarity": 8.41,
+  "topicViews": 14202,
+  "answerFame": 2.13,
+  "bestAnswers": [
+   [
+    "Marcus Aurelius",
+    178
+   ],
+   [
+    "Trajan",
+    116
+   ],
+   [
+    "Hadrian",
+    113
+   ]
+  ]
+ },
+ {
   "id": "river-senegal-river",
   "family": "river",
   "category": "geography",
@@ -66444,7 +70756,7 @@
  {
   "id": "author-jules-verne",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Jules Verne",
   "answers": [
    [
@@ -67042,6 +71354,43 @@
   ]
  },
  {
+  "id": "hand-one-of-japans-four-main-islands",
+  "family": "hand",
+  "tier": "hard",
+  "category": "geography",
+  "question": "One of Japan's four main islands",
+  "answers": [
+   "Hokkaido",
+   "Honshu",
+   "Kyushu",
+   "Shikoku"
+  ],
+  "reject": [
+   "Okinawa",
+   "Tokyo"
+  ],
+  "explanation": "Honshu, Hokkaido, Kyushu and Shikoku.",
+  "source": "https://en.wikipedia.org/wiki/Japanese_archipelago",
+  "via": "hand-written; every answer found in the Wikipedia article \"Japanese archipelago\"",
+  "familiarity": 8.39,
+  "topicViews": 10781,
+  "answerFame": 2.18,
+  "bestAnswers": [
+   [
+    "Hokkaido",
+    165
+   ],
+   [
+    "Honshu",
+    148
+   ],
+   [
+    "Kyushu",
+    139
+   ]
+  ]
+ },
+ {
   "id": "oscar-academy-award-for-best-supporting-actress-1940",
   "family": "oscar",
   "category": "music & film",
@@ -67524,7 +71873,7 @@
  {
   "id": "author-arthur-conan-doyle",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Arthur Conan Doyle",
   "answers": [
    "The Hound of the Baskervilles",
@@ -68536,6 +72885,47 @@
   ]
  },
  {
+  "id": "hand-square-number-under-50",
+  "family": "hand",
+  "tier": "easy",
+  "category": "maths & logic",
+  "question": "A square number under 50",
+  "answers": [
+   "1",
+   "4",
+   "9",
+   "16",
+   "25",
+   "36",
+   "49"
+  ],
+  "reject": [
+   "2",
+   "8",
+   "50"
+  ],
+  "explanation": "1, 4, 9, 16, 25, 36 and 49.",
+  "source": "https://en.wikipedia.org/wiki/Square_number",
+  "via": "hand-written; every answer found in the Wikipedia article \"Square number\"",
+  "familiarity": 8.34,
+  "topicViews": 5749,
+  "answerFame": 2.29,
+  "bestAnswers": [
+   [
+    "1",
+    221
+   ],
+   [
+    "4",
+    190
+   ],
+   [
+    "9",
+    172
+   ]
+  ]
+ },
+ {
   "id": "director-oliver-stone",
   "family": "director",
   "category": "music & film",
@@ -68929,6 +73319,63 @@
   ]
  },
  {
+  "id": "hand-event-in-the-heptathlon",
+  "family": "hand",
+  "tier": "hard",
+  "category": "sport & games",
+  "question": "An event in the heptathlon",
+  "answers": [
+   "High jump",
+   "Long jump",
+   [
+    "Shot put",
+    "Shot"
+   ],
+   [
+    "Javelin throw",
+    "Javelin"
+   ],
+   [
+    "200 metres",
+    "200m"
+   ],
+   [
+    "800 metres",
+    "800m"
+   ],
+   [
+    "100 metres hurdles",
+    "100m hurdles",
+    "Hurdles"
+   ]
+  ],
+  "reject": [
+   "Pole vault",
+   "Discus",
+   "Triple jump"
+  ],
+  "explanation": "High jump, Long jump, Shot put, Javelin throw, 200 metres, 800 metres and 100 metres hurdles.",
+  "source": "https://en.wikipedia.org/wiki/Heptathlon",
+  "via": "hand-written; every answer found in the Wikipedia article \"Heptathlon\"",
+  "familiarity": 8.33,
+  "topicViews": 37026,
+  "answerFame": 1.88,
+  "bestAnswers": [
+   [
+    "High jump",
+    78
+   ],
+   [
+    "Long jump",
+    78
+   ],
+   [
+    "Shot put",
+    70
+   ]
+  ]
+ },
+ {
   "id": "borders-equatorial-guinea",
   "family": "borders",
   "category": "geography",
@@ -69142,7 +73589,7 @@
  {
   "id": "author-dan-brown",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Dan Brown",
   "answers": [
    "The Da Vinci Code",
@@ -69184,6 +73631,53 @@
   ]
  },
  {
+  "id": "hand-polygon-named-for-its-number-of-sides-3-to-10",
+  "family": "hand",
+  "tier": "medium",
+  "category": "maths & logic",
+  "question": "A polygon named for its number of sides (3 to 10)",
+  "answers": [
+   "Triangle",
+   "Quadrilateral",
+   "Pentagon",
+   "Hexagon",
+   "Octagon",
+   [
+    "Heptagon",
+    "Septagon"
+   ],
+   "Decagon",
+   [
+    "Nonagon",
+    "Enneagon"
+   ]
+  ],
+  "reject": [
+   "Square",
+   "Rectangle"
+  ],
+  "explanation": "Triangle, Quadrilateral, Pentagon, Hexagon, Octagon, Heptagon, Decagon and Nonagon.",
+  "source": "https://en.wikipedia.org/wiki/Polygon",
+  "via": "hand-written; every answer found in the Wikipedia article \"Polygon\"",
+  "familiarity": 8.32,
+  "topicViews": 13719,
+  "answerFame": 2.09,
+  "bestAnswers": [
+   [
+    "Triangle",
+    182
+   ],
+   [
+    "Quadrilateral",
+    112
+   ],
+   [
+    "Pentagon",
+    91
+   ]
+  ]
+ },
+ {
   "id": "borders-panama",
   "family": "borders",
   "category": "geography",
@@ -69206,7 +73700,8 @@
    ]
   ],
   "reject": [
-   "Colombo"
+   "Colombo",
+   "Columbia"
   ],
   "explanation": "2 neighbours: Colombia and Costa Rica.",
   "source": "https://en.wikipedia.org/wiki/Panama",
@@ -69845,6 +74340,107 @@
    [
     "Eva Marie Saint",
     56
+   ]
+  ]
+ },
+ {
+  "id": "hand-type-of-quadrilateral",
+  "family": "hand",
+  "tier": "easy",
+  "category": "maths & logic",
+  "question": "A type of quadrilateral",
+  "answers": [
+   "Square",
+   "Rectangle",
+   "Kite",
+   [
+    "Rhombus",
+    "Diamond"
+   ],
+   "Parallelogram",
+   [
+    "Trapezium",
+    "Trapezoid"
+   ]
+  ],
+  "reject": [
+   "Triangle",
+   "Pentagon"
+  ],
+  "explanation": "Square, Rectangle, Kite, Rhombus, Parallelogram and Trapezium.",
+  "source": "https://en.wikipedia.org/wiki/Quadrilateral",
+  "via": "hand-written; every answer found in the Wikipedia article \"Quadrilateral\"",
+  "familiarity": 8.3,
+  "topicViews": 11512,
+  "answerFame": 2.12,
+  "bestAnswers": [
+   [
+    "Square",
+    152
+   ],
+   [
+    "Rectangle",
+    126
+   ],
+   [
+    "Kite",
+    119
+   ]
+  ]
+ },
+ {
+  "id": "hand-type-of-tea-from-the-tea-plant",
+  "family": "hand",
+  "tier": "medium",
+  "category": "food & drink",
+  "question": "A type of tea from the tea plant",
+  "answers": [
+   [
+    "Green tea",
+    "Green"
+   ],
+   [
+    "Black tea",
+    "Black"
+   ],
+   "Oolong",
+   [
+    "White tea",
+    "White"
+   ],
+   [
+    "Yellow tea",
+    "Yellow"
+   ],
+   [
+    "Dark tea",
+    "Pu-erh",
+    "Pu'er"
+   ]
+  ],
+  "reject": [
+   "Rooibos",
+   "Chamomile",
+   "Peppermint"
+  ],
+  "explanation": "Green tea, Black tea, Oolong, White tea, Yellow tea and Dark tea.",
+  "source": "https://en.wikipedia.org/wiki/Tea",
+  "via": "hand-written; every answer found in the Wikipedia article \"Tea\"",
+  "familiarity": 8.3,
+  "topicViews": 41215,
+  "answerFame": 1.84,
+  "bestAnswers": [
+   [
+    "Green tea",
+    94
+   ],
+   [
+    "Black tea",
+    67
+   ],
+   [
+    "Oolong",
+    52
    ]
   ]
  },
@@ -70782,7 +75378,7 @@
  {
   "id": "author-h-g-wells",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by H. G. Wells",
   "answers": [
    [
@@ -71371,6 +75967,37 @@
   ]
  },
  {
+  "id": "hand-japanese-city-hit-by-an-atomic-bomb",
+  "family": "hand",
+  "tier": "easy",
+  "category": "history",
+  "question": "A Japanese city hit by an atomic bomb",
+  "answers": [
+   "Hiroshima",
+   "Nagasaki"
+  ],
+  "reject": [
+   "Tokyo",
+   "Kyoto"
+  ],
+  "explanation": "Hiroshima and Nagasaki, in August 1945.",
+  "source": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+  "via": "hand-written; every answer found in the Wikipedia article \"Atomic bombings of Hiroshima and Nagasaki\"",
+  "familiarity": 8.26,
+  "topicViews": 218632,
+  "answerFame": 1.46,
+  "bestAnswers": [
+   [
+    "Hiroshima",
+    159
+   ],
+   [
+    "Nagasaki",
+    148
+   ]
+  ]
+ },
+ {
   "id": "borders-costa-rica",
   "family": "borders",
   "category": "geography",
@@ -71692,6 +76319,43 @@
   ]
  },
  {
+  "id": "hand-colour-on-a-twister-mat",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A colour on a Twister mat",
+  "answers": [
+   "Red",
+   "Green",
+   "Yellow",
+   "Blue"
+  ],
+  "reject": [
+   "Orange",
+   "Purple"
+  ],
+  "explanation": "Red, blue, yellow and green.",
+  "source": "https://en.wikipedia.org/wiki/Twister_(game)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Twister (game)\"",
+  "familiarity": 8.24,
+  "topicViews": 4348,
+  "answerFame": 2.3,
+  "bestAnswers": [
+   [
+    "Red",
+    210
+   ],
+   [
+    "Green",
+    194
+   ],
+   [
+    "Yellow",
+    190
+   ]
+  ]
+ },
+ {
   "id": "borders-sierra-leone",
   "family": "borders",
   "category": "geography",
@@ -71712,6 +76376,9 @@
     "LBR",
     "LR"
    ]
+  ],
+  "reject": [
+   "Liguria"
   ],
   "explanation": "2 neighbours: Guinea and Liberia.",
   "source": "https://en.wikipedia.org/wiki/Sierra_Leone",
@@ -72070,7 +76737,7 @@
  {
   "id": "author-gabriel-garcia-marquez",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Gabriel García Márquez",
   "answers": [
    [
@@ -72483,6 +77150,71 @@
   ]
  },
  {
+  "id": "hand-language-with-official-status-in-indias-constitution",
+  "family": "hand",
+  "tier": "brutal",
+  "category": "words",
+  "question": "A language with official status in India's constitution",
+  "answers": [
+   "Hindi",
+   "Sanskrit",
+   "Urdu",
+   "Kannada",
+   "Malayalam",
+   "English",
+   "Assamese",
+   [
+    "Bengali",
+    "Bangla"
+   ],
+   "Bodo",
+   "Dogri",
+   "Gujarati",
+   "Kashmiri",
+   "Konkani",
+   "Maithili",
+   [
+    "Manipuri",
+    "Meitei"
+   ],
+   "Marathi",
+   "Nepali",
+   [
+    "Odia",
+    "Oriya"
+   ],
+   "Punjabi",
+   "Santali",
+   "Sindhi",
+   "Tamil",
+   "Telugu"
+  ],
+  "reject": [
+   "Indian",
+   "Sinhala"
+  ],
+  "explanation": "23 answers, including Hindi, Sanskrit, Urdu, Kannada, Malayalam, English.",
+  "source": "https://en.wikipedia.org/wiki/Languages_with_official_status_in_India",
+  "via": "hand-written; every answer found in the Wikipedia article \"Languages with official status in India\"",
+  "familiarity": 8.22,
+  "topicViews": 3338,
+  "answerFame": 2.35,
+  "bestAnswers": [
+   [
+    "Hindi",
+    225
+   ],
+   [
+    "Sanskrit",
+    224
+   ],
+   [
+    "Urdu",
+    220
+   ]
+  ]
+ },
+ {
   "id": "album-guns-n-roses",
   "family": "album",
   "category": "music & film",
@@ -72864,6 +77596,47 @@
    [
     "Triple sec",
     28
+   ]
+  ]
+ },
+ {
+  "id": "hand-simple-machine",
+  "family": "hand",
+  "tier": "medium",
+  "category": "science",
+  "question": "A simple machine",
+  "answers": [
+   "Screw",
+   "Lever",
+   "Pulley",
+   "Wedge",
+   [
+    "Inclined plane",
+    "Ramp"
+   ],
+   "Wheel and axle"
+  ],
+  "reject": [
+   "Gear"
+  ],
+  "explanation": "Screw, Lever, Pulley, Wedge, Inclined plane and Wheel and axle.",
+  "source": "https://en.wikipedia.org/wiki/Simple_machine",
+  "via": "hand-written; every answer found in the Wikipedia article \"Simple machine\"",
+  "familiarity": 8.2,
+  "topicViews": 13274,
+  "answerFame": 2.04,
+  "bestAnswers": [
+   [
+    "Screw",
+    129
+   ],
+   [
+    "Lever",
+    101
+   ],
+   [
+    "Pulley",
+    98
    ]
   ]
  },
@@ -73464,7 +78237,7 @@
  {
   "id": "author-virginia-woolf",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Virginia Woolf",
   "answers": [
    "To the Lighthouse",
@@ -73812,7 +78585,7 @@
  {
   "id": "author-haruki-murakami",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Haruki Murakami",
   "answers": [
    [
@@ -74050,7 +78823,7 @@
  {
   "id": "author-salman-rushdie",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Salman Rushdie",
   "answers": [
    "The Satanic Verses",
@@ -74258,6 +79031,184 @@
    [
     "Walt Disney Concert Hall",
     36
+   ]
+  ]
+ },
+ {
+  "id": "hand-throwing-event-in-athletics",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A throwing event in athletics",
+  "answers": [
+   [
+    "Hammer",
+    "Hammer throw"
+   ],
+   [
+    "Shot put",
+    "Shot"
+   ],
+   [
+    "Javelin",
+    "Javelin throw"
+   ],
+   [
+    "Discus",
+    "Discus throw"
+   ]
+  ],
+  "reject": [
+   "Caber"
+  ],
+  "explanation": "Shot put, discus, javelin and hammer.",
+  "source": "https://en.wikipedia.org/wiki/Track_and_field",
+  "via": "hand-written; every answer found in the Wikipedia article \"Track and field\"",
+  "familiarity": 8.13,
+  "topicViews": 23371,
+  "answerFame": 1.88,
+  "bestAnswers": [
+   [
+    "Hammer",
+    144
+   ],
+   [
+    "Shot put",
+    70
+   ],
+   [
+    "Javelin",
+    42
+   ]
+  ]
+ },
+ {
+  "id": "hand-jumping-event-in-athletics",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A jumping event in athletics",
+  "answers": [
+   "High jump",
+   "Long jump",
+   "Pole vault",
+   "Triple jump"
+  ],
+  "reject": [
+   "Hurdles"
+  ],
+  "explanation": "High jump, long jump, triple jump and pole vault.",
+  "source": "https://en.wikipedia.org/wiki/Track_and_field",
+  "via": "hand-written; every answer found in the Wikipedia article \"Track and field\"",
+  "familiarity": 8.13,
+  "topicViews": 23371,
+  "answerFame": 1.88,
+  "bestAnswers": [
+   [
+    "High jump",
+    78
+   ],
+   [
+    "Long jump",
+    78
+   ],
+   [
+    "Pole vault",
+    71
+   ]
+  ]
+ },
+ {
+  "id": "hand-conic-section",
+  "family": "hand",
+  "tier": "hard",
+  "category": "maths & logic",
+  "question": "A conic section",
+  "answers": [
+   "Circle",
+   "Ellipse",
+   "Parabola",
+   "Hyperbola"
+  ],
+  "reject": [
+   "Cone",
+   "Triangle"
+  ],
+  "explanation": "Circle, ellipse, parabola and hyperbola.",
+  "source": "https://en.wikipedia.org/wiki/Conic_section",
+  "via": "hand-written; every answer found in the Wikipedia article \"Conic section\"",
+  "familiarity": 8.13,
+  "topicViews": 10273,
+  "answerFame": 2.06,
+  "bestAnswers": [
+   [
+    "Circle",
+    160
+   ],
+   [
+    "Ellipse",
+    104
+   ],
+   [
+    "Parabola",
+    90
+   ]
+  ]
+ },
+ {
+  "id": "hand-phase-of-the-moon",
+  "family": "hand",
+  "tier": "medium",
+  "category": "nature",
+  "question": "A phase of the Moon",
+  "answers": [
+   [
+    "Full moon",
+    "Full"
+   ],
+   "New moon",
+   [
+    "Crescent",
+    "Waxing crescent",
+    "Waning crescent"
+   ],
+   [
+    "First quarter",
+    "Half moon",
+    "Quarter"
+   ],
+   [
+    "Gibbous",
+    "Waxing gibbous",
+    "Waning gibbous"
+   ],
+   [
+    "Last quarter",
+    "Third quarter"
+   ]
+  ],
+  "reject": [
+   "Blue moon",
+   "Harvest moon"
+  ],
+  "explanation": "Full moon, New moon, Crescent, First quarter, Gibbous and Last quarter.",
+  "source": "https://en.wikipedia.org/wiki/Lunar_phase",
+  "via": "hand-written; every answer found in the Wikipedia article \"Lunar phase\"",
+  "familiarity": 8.12,
+  "topicViews": 26124,
+  "answerFame": 1.85,
+  "bestAnswers": [
+   [
+    "Full moon",
+    97
+   ],
+   [
+    "New moon",
+    69
+   ],
+   [
+    "Crescent",
+    51
    ]
   ]
  },
@@ -74722,6 +79673,94 @@
    [
     "Urania",
     59
+   ]
+  ]
+ },
+ {
+  "id": "hand-herb-in-scarborough-fair",
+  "family": "hand",
+  "tier": "medium",
+  "category": "ideas & mind",
+  "question": "A herb in 'Scarborough Fair'",
+  "answers": [
+   "Parsley",
+   "Rosemary",
+   "Thyme",
+   "Sage"
+  ],
+  "reject": [
+   "Basil",
+   "Mint"
+  ],
+  "explanation": "Parsley, sage, rosemary and thyme.",
+  "source": "https://en.wikipedia.org/wiki/Scarborough_Fair_(ballad)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Scarborough Fair (ballad)\"",
+  "familiarity": 8.11,
+  "topicViews": 24306,
+  "answerFame": 1.86,
+  "bestAnswers": [
+   [
+    "Parsley",
+    121
+   ],
+   [
+    "Rosemary",
+    116
+   ],
+   [
+    "Thyme",
+    26
+   ]
+  ]
+ },
+ {
+  "id": "hand-sea-that-borders-greece",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A sea that borders Greece",
+  "answers": [
+   [
+    "Mediterranean Sea",
+    "Mediterranean"
+   ],
+   [
+    "Aegean Sea",
+    "Aegean"
+   ],
+   [
+    "Ionian Sea",
+    "Ionian"
+   ],
+   [
+    "Sea of Crete",
+    "Cretan Sea"
+   ],
+   "Libyan Sea",
+   "Myrtoan Sea"
+  ],
+  "reject": [
+   "Adriatic",
+   "Black Sea"
+  ],
+  "explanation": "Mediterranean Sea, Aegean Sea, Ionian Sea, Sea of Crete, Libyan Sea and Myrtoan Sea.",
+  "source": "https://en.wikipedia.org/wiki/Geography_of_Greece",
+  "via": "hand-written; every answer found in the Wikipedia article \"Geography of Greece\"",
+  "familiarity": 8.11,
+  "topicViews": 4279,
+  "answerFame": 2.24,
+  "bestAnswers": [
+   [
+    "Mediterranean Sea",
+    276
+   ],
+   [
+    "Aegean Sea",
+    154
+   ],
+   [
+    "Ionian Sea",
+    123
    ]
   ]
  },
@@ -75242,6 +80281,56 @@
   ]
  },
  {
+  "id": "hand-imperial-unit-of-weight",
+  "family": "hand",
+  "tier": "medium",
+  "category": "maths & logic",
+  "question": "An imperial unit of weight",
+  "answers": [
+   "Stone",
+   [
+    "Ounce",
+    "Oz"
+   ],
+   "Grain",
+   "Hundredweight",
+   "Ton",
+   [
+    "Pound",
+    "Lb"
+   ],
+   [
+    "Dram",
+    "Drachm"
+   ]
+  ],
+  "reject": [
+   "Gram",
+   "Kilogram",
+   "Gallon"
+  ],
+  "explanation": "Stone, Ounce, Grain, Hundredweight, Ton, Pound and Dram.",
+  "source": "https://en.wikipedia.org/wiki/Imperial_units",
+  "via": "hand-written; every answer found in the Wikipedia article \"Imperial units\"",
+  "familiarity": 8.09,
+  "topicViews": 22286,
+  "answerFame": 1.87,
+  "bestAnswers": [
+   [
+    "Stone",
+    84
+   ],
+   [
+    "Ounce",
+    75
+   ],
+   [
+    "Grain",
+    61
+   ]
+  ]
+ },
+ {
   "id": "borders-guinea-bissau",
   "family": "borders",
   "category": "geography",
@@ -75533,7 +80622,7 @@
  {
   "id": "author-suzanne-collins",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Suzanne Collins",
   "answers": [
    "The Hunger Games",
@@ -75572,7 +80661,7 @@
  {
   "id": "author-neil-gaiman",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Neil Gaiman",
   "answers": [
    "Coraline",
@@ -75743,6 +80832,43 @@
   ]
  },
  {
+  "id": "hand-co-founder-of-microsoft",
+  "family": "hand",
+  "tier": "medium",
+  "category": "ideas & mind",
+  "question": "A co-founder of Microsoft",
+  "answers": [
+   [
+    "Bill Gates",
+    "Gates"
+   ],
+   [
+    "Paul Allen",
+    "Allen"
+   ]
+  ],
+  "reject": [
+   "Steve Jobs",
+   "Steve Ballmer"
+  ],
+  "explanation": "Bill Gates and Paul Allen, in 1975.",
+  "source": "https://en.wikipedia.org/wiki/Microsoft",
+  "via": "hand-written; every answer found in the Wikipedia article \"Microsoft\"",
+  "familiarity": 8.08,
+  "topicViews": 157419,
+  "answerFame": 1.44,
+  "bestAnswers": [
+   [
+    "Bill Gates",
+    247
+   ],
+   [
+    "Paul Allen",
+    86
+   ]
+  ]
+ },
+ {
   "id": "language-korean",
   "family": "language",
   "category": "words",
@@ -75848,7 +80974,7 @@
  {
   "id": "author-f-scott-fitzgerald",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by F. Scott Fitzgerald",
   "answers": [
    [
@@ -76439,6 +81565,42 @@
   ]
  },
  {
+  "id": "hand-ingredient-in-a-blt",
+  "family": "hand",
+  "tier": "easy",
+  "category": "food & drink",
+  "question": "An ingredient in a BLT",
+  "answers": [
+   "Tomato",
+   "Lettuce",
+   "Bacon"
+  ],
+  "reject": [
+   "Ham",
+   "Cheese"
+  ],
+  "explanation": "Bacon, lettuce and tomato.",
+  "source": "https://en.wikipedia.org/wiki/BLT",
+  "via": "hand-written; every answer found in the Wikipedia article \"BLT\"",
+  "familiarity": 8.05,
+  "topicViews": 6512,
+  "answerFame": 2.12,
+  "bestAnswers": [
+   [
+    "Tomato",
+    209
+   ],
+   [
+    "Lettuce",
+    127
+   ],
+   [
+    "Bacon",
+    83
+   ]
+  ]
+ },
+ {
   "id": "office-a-prime-minister-of-new-zealand-since-1945",
   "family": "office",
   "category": "history",
@@ -76986,6 +82148,42 @@
    [
     "Stagecoach",
     50
+   ]
+  ]
+ },
+ {
+  "id": "hand-province-of-ireland",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A province of Ireland",
+  "answers": [
+   "Ulster",
+   "Leinster",
+   "Munster",
+   [
+    "Connacht",
+    "Connaught"
+   ]
+  ],
+  "explanation": "Leinster, Munster, Connacht and Ulster.",
+  "source": "https://en.wikipedia.org/wiki/Provinces_of_Ireland",
+  "via": "hand-written; every answer found in the Wikipedia article \"Provinces of Ireland\"",
+  "familiarity": 8.03,
+  "topicViews": 14818,
+  "answerFame": 1.93,
+  "bestAnswers": [
+   [
+    "Ulster",
+    92
+   ],
+   [
+    "Leinster",
+    80
+   ],
+   [
+    "Munster",
+    80
    ]
   ]
  },
@@ -78290,6 +83488,47 @@
   ]
  },
  {
+  "id": "hand-platonic-solid",
+  "family": "hand",
+  "tier": "hard",
+  "category": "maths & logic",
+  "question": "A Platonic solid",
+  "answers": [
+   [
+    "Cube",
+    "Hexahedron"
+   ],
+   "Tetrahedron",
+   "Dodecahedron",
+   "Octahedron",
+   "Icosahedron"
+  ],
+  "reject": [
+   "Sphere",
+   "Pyramid"
+  ],
+  "explanation": "Tetrahedron, cube, octahedron, dodecahedron and icosahedron.",
+  "source": "https://en.wikipedia.org/wiki/Platonic_solid",
+  "via": "hand-written; every answer found in the Wikipedia article \"Platonic solid\"",
+  "familiarity": 7.99,
+  "topicViews": 14678,
+  "answerFame": 1.91,
+  "bestAnswers": [
+   [
+    "Cube",
+    116
+   ],
+   [
+    "Tetrahedron",
+    77
+   ],
+   [
+    "Dodecahedron",
+    58
+   ]
+  ]
+ },
+ {
   "id": "band-duran-duran",
   "family": "band",
   "category": "music & film",
@@ -78424,6 +83663,43 @@
    [
     "Uzbekistan",
     310
+   ]
+  ]
+ },
+ {
+  "id": "hand-perfect-number-under-10-000",
+  "family": "hand",
+  "tier": "brutal",
+  "category": "maths & logic",
+  "question": "A perfect number under 10,000",
+  "answers": [
+   "6",
+   "496",
+   "8128",
+   "28"
+  ],
+  "reject": [
+   "12",
+   "100"
+  ],
+  "explanation": "6, 28, 496 and 8128: each the sum of its own divisors.",
+  "source": "https://en.wikipedia.org/wiki/Perfect_number",
+  "via": "hand-written; every answer found in the Wikipedia article \"Perfect number\"",
+  "familiarity": 7.98,
+  "topicViews": 18982,
+  "answerFame": 1.85,
+  "bestAnswers": [
+   [
+    "6",
+    179
+   ],
+   [
+    "496",
+    121
+   ],
+   [
+    "8128",
+    15
    ]
   ]
  },
@@ -78726,7 +84002,7 @@
  {
   "id": "author-kurt-vonnegut",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Kurt Vonnegut",
   "answers": [
    "Slaughterhouse-Five",
@@ -79662,6 +84938,50 @@
   ]
  },
  {
+  "id": "hand-type-of-blood-vessel",
+  "family": "hand",
+  "tier": "easy",
+  "category": "science",
+  "question": "A type of blood vessel",
+  "answers": [
+   [
+    "Vein",
+    "Veins"
+   ],
+   [
+    "Artery",
+    "Arteries"
+   ],
+   [
+    "Capillary",
+    "Capillaries"
+   ]
+  ],
+  "reject": [
+   "Nerve"
+  ],
+  "explanation": "Arteries, veins and capillaries.",
+  "source": "https://en.wikipedia.org/wiki/Blood_vessel",
+  "via": "hand-written; every answer found in the Wikipedia article \"Blood vessel\"",
+  "familiarity": 7.93,
+  "topicViews": 7703,
+  "answerFame": 2.02,
+  "bestAnswers": [
+   [
+    "Vein",
+    123
+   ],
+   [
+    "Artery",
+    107
+   ],
+   [
+    "Capillary",
+    83
+   ]
+  ]
+ },
+ {
   "id": "album-bjork",
   "family": "album",
   "category": "music & film",
@@ -79959,7 +85279,7 @@
  {
   "id": "author-charlotte-bronte",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Charlotte Brontë",
   "answers": [
    [
@@ -80004,7 +85324,7 @@
  {
   "id": "author-mary-shelley",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Mary Shelley",
   "answers": [
    [
@@ -80227,6 +85547,67 @@
   ]
  },
  {
+  "id": "hand-one-of-the-mercury-seven-astronauts",
+  "family": "hand",
+  "tier": "brutal",
+  "category": "history",
+  "question": "One of the Mercury Seven astronauts",
+  "answers": [
+   [
+    "John Glenn",
+    "Glenn"
+   ],
+   [
+    "Alan Shepard",
+    "Shepard"
+   ],
+   [
+    "Gus Grissom",
+    "Grissom"
+   ],
+   [
+    "Scott Carpenter",
+    "Carpenter"
+   ],
+   [
+    "Wally Schirra",
+    "Schirra"
+   ],
+   [
+    "Gordon Cooper",
+    "Cooper"
+   ],
+   [
+    "Deke Slayton",
+    "Slayton"
+   ]
+  ],
+  "reject": [
+   "Neil Armstrong",
+   "Buzz Aldrin"
+  ],
+  "explanation": "John Glenn, Alan Shepard, Gus Grissom, Scott Carpenter, Wally Schirra, Gordon Cooper and Deke Slayton.",
+  "source": "https://en.wikipedia.org/wiki/Mercury_Seven",
+  "via": "hand-written; every answer found in the Wikipedia article \"Mercury Seven\"",
+  "familiarity": 7.91,
+  "topicViews": 17155,
+  "answerFame": 1.84,
+  "bestAnswers": [
+   [
+    "John Glenn",
+    83
+   ],
+   [
+    "Alan Shepard",
+    71
+   ],
+   [
+    "Gus Grissom",
+    54
+   ]
+  ]
+ },
+ {
   "id": "river-rio-grande",
   "family": "river",
   "category": "geography",
@@ -80296,7 +85677,7 @@
  {
   "id": "author-cormac-mccarthy",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Cormac McCarthy",
   "answers": [
    "The Road",
@@ -80337,6 +85718,38 @@
    [
     "No Country for Old Men",
     19
+   ]
+  ]
+ },
+ {
+  "id": "hand-country-on-the-island-of-hispaniola",
+  "family": "hand",
+  "tier": "hard",
+  "category": "geography",
+  "question": "A country on the island of Hispaniola",
+  "answers": [
+   "Haiti",
+   "Dominican Republic"
+  ],
+  "reject": [
+   "Cuba",
+   "Jamaica",
+   "Dominica"
+  ],
+  "explanation": "Haiti and the Dominican Republic.",
+  "source": "https://en.wikipedia.org/wiki/Hispaniola",
+  "via": "hand-written; every answer found in the Wikipedia article \"Hispaniola\"",
+  "familiarity": 7.88,
+  "topicViews": 39939,
+  "answerFame": 1.64,
+  "bestAnswers": [
+   [
+    "Haiti",
+    294
+   ],
+   [
+    "Dominican Republic",
+    282
    ]
   ]
  },
@@ -80481,7 +85894,7 @@
  {
   "id": "author-dr-seuss",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Dr. Seuss",
   "answers": [
    "The Cat in the Hat",
@@ -80602,6 +86015,57 @@
    [
     "Patella",
     60
+   ]
+  ]
+ },
+ {
+  "id": "hand-one-of-manchester-uniteds-class-of-92",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "One of Manchester United's 'Class of '92'",
+  "answers": [
+   [
+    "David Beckham",
+    "Beckham"
+   ],
+   [
+    "Ryan Giggs",
+    "Giggs"
+   ],
+   [
+    "Paul Scholes",
+    "Scholes"
+   ],
+   "Gary Neville",
+   "Phil Neville",
+   [
+    "Nicky Butt",
+    "Butt"
+   ]
+  ],
+  "reject": [
+   "Roy Keane",
+   "Eric Cantona"
+  ],
+  "explanation": "Beckham, Giggs, Scholes, Butt and the Neville brothers.",
+  "source": "https://en.wikipedia.org/wiki/Fergie's_Fledglings",
+  "via": "hand-written; every answer found in the Wikipedia article \"Fergie's Fledglings\"",
+  "familiarity": 7.86,
+  "topicViews": 7577,
+  "answerFame": 1.99,
+  "bestAnswers": [
+   [
+    "David Beckham",
+    140
+   ],
+   [
+    "Ryan Giggs",
+    88
+   ],
+   [
+    "Paul Scholes",
+    73
    ]
   ]
  },
@@ -80765,6 +86229,54 @@
    [
     "Manchester United",
     null
+   ]
+  ]
+ },
+ {
+  "id": "hand-japanese-car-maker",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A Japanese car maker",
+  "answers": [
+   "Toyota",
+   "Honda",
+   [
+    "Nissan",
+    "Datsun"
+   ],
+   "Suzuki",
+   "Mazda",
+   "Mitsubishi",
+   "Subaru",
+   "Lexus",
+   "Isuzu",
+   "Acura",
+   "Daihatsu",
+   "Infiniti"
+  ],
+  "reject": [
+   "Hyundai",
+   "Kia"
+  ],
+  "explanation": "12 answers, including Toyota, Honda, Nissan, Suzuki, Mazda, Mitsubishi.",
+  "source": "https://en.wikipedia.org/wiki/Automotive_industry_in_Japan",
+  "via": "hand-written; every answer found in the Wikipedia article \"Automotive industry in Japan\"",
+  "familiarity": 7.84,
+  "topicViews": 5545,
+  "answerFame": 2.05,
+  "bestAnswers": [
+   [
+    "Toyota",
+    149
+   ],
+   [
+    "Honda",
+    105
+   ],
+   [
+    "Nissan",
+    90
    ]
   ]
  },
@@ -81796,7 +87308,7 @@
  {
   "id": "author-kazuo-ishiguro",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Kazuo Ishiguro",
   "answers": [
    "The Remains of the Day",
@@ -81832,7 +87344,7 @@
  {
   "id": "author-aldous-huxley",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Aldous Huxley",
   "answers": [
    "Brave New World",
@@ -81944,6 +87456,54 @@
    [
     "The Dreaming",
     19
+   ]
+  ]
+ },
+ {
+  "id": "hand-member-of-the-addams-family",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A member of the Addams Family",
+  "answers": [
+   "Wednesday",
+   [
+    "Uncle Fester",
+    "Fester"
+   ],
+   [
+    "Cousin Itt",
+    "Itt"
+   ],
+   "Pugsley",
+   "Gomez",
+   "Morticia",
+   [
+    "Grandmama",
+    "Granny",
+    "Grandma"
+   ],
+   "Lurch",
+   "Thing"
+  ],
+  "explanation": "9 answers, including Wednesday, Uncle Fester, Cousin Itt, Pugsley, Gomez, Morticia.",
+  "source": "https://en.wikipedia.org/wiki/The_Addams_Family",
+  "via": "hand-written; every answer found in the Wikipedia article \"The Addams Family\"",
+  "familiarity": 7.78,
+  "topicViews": 60144,
+  "answerFame": 1.5,
+  "bestAnswers": [
+   [
+    "Wednesday",
+    261
+   ],
+   [
+    "Uncle Fester",
+    11
+   ],
+   [
+    "Cousin Itt",
+    9
    ]
   ]
  },
@@ -82357,6 +87917,144 @@
   ]
  },
  {
+  "id": "hand-london-borough",
+  "family": "hand",
+  "tier": "medium",
+  "category": "geography",
+  "question": "A London borough",
+  "answers": [
+   "Greenwich",
+   [
+    "Westminster",
+    "City of Westminster"
+   ],
+   "Croydon",
+   "Islington",
+   [
+    "Kingston upon Thames",
+    "Kingston"
+   ],
+   "Southwark",
+   "Ealing",
+   "Lambeth",
+   "Wandsworth",
+   "Bromley",
+   "Hounslow",
+   "Lewisham",
+   "Bexley",
+   "Hillingdon",
+   [
+    "Barking and Dagenham",
+    "Barking",
+    "Dagenham"
+   ],
+   "Barnet",
+   "Brent",
+   "Camden",
+   "Enfield",
+   "Hackney",
+   [
+    "Hammersmith and Fulham",
+    "Hammersmith",
+    "Fulham"
+   ],
+   "Haringey",
+   "Harrow",
+   "Havering",
+   [
+    "Kensington and Chelsea",
+    "Kensington",
+    "Chelsea"
+   ],
+   "Merton",
+   "Newham",
+   "Redbridge",
+   [
+    "Richmond upon Thames",
+    "Richmond"
+   ],
+   "Sutton",
+   "Tower Hamlets",
+   "Waltham Forest"
+  ],
+  "reject": [
+   "Soho",
+   "Brixton",
+   "Shoreditch",
+   "Kingstown"
+  ],
+  "explanation": "32 answers, including Greenwich, Westminster, Croydon, Islington, Kingston upon Thames, Southwark.",
+  "source": "https://en.wikipedia.org/wiki/London_boroughs",
+  "via": "hand-written; every answer found in the Wikipedia article \"London boroughs\"",
+  "familiarity": 7.76,
+  "topicViews": 19065,
+  "answerFame": 1.74,
+  "bestAnswers": [
+   [
+    "Greenwich",
+    69
+   ],
+   [
+    "Westminster",
+    65
+   ],
+   [
+    "Croydon",
+    35
+   ]
+  ]
+ },
+ {
+  "id": "hand-stuart-monarch-of-england",
+  "family": "hand",
+  "tier": "hard",
+  "category": "history",
+  "question": "A Stuart monarch of England",
+  "answers": [
+   "Mary II",
+   [
+    "James I",
+    "James VI"
+   ],
+   [
+    "William III",
+    "William of Orange"
+   ],
+   [
+    "Anne",
+    "Queen Anne"
+   ],
+   "Charles II",
+   "Charles I",
+   "James II"
+  ],
+  "reject": [
+   "George I",
+   "Elizabeth I",
+   "Mary I"
+  ],
+  "explanation": "Mary II, James I, William III, Anne, Charles II, Charles I and James II.",
+  "source": "https://en.wikipedia.org/wiki/House_of_Stuart",
+  "via": "hand-written; every answer found in the Wikipedia article \"House of Stuart\"",
+  "familiarity": 7.76,
+  "topicViews": 40011,
+  "answerFame": 1.58,
+  "bestAnswers": [
+   [
+    "Mary II",
+    79
+   ],
+   [
+    "James I",
+    28
+   ],
+   [
+    "William III",
+    22
+   ]
+  ]
+ },
+ {
   "id": "album-arctic-monkeys",
   "family": "album",
   "category": "music & film",
@@ -82608,6 +88306,95 @@
    [
     "Supper at Emmaus",
     29
+   ]
+  ]
+ },
+ {
+  "id": "hand-stroke-in-competitive-swimming",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A stroke in competitive swimming",
+  "answers": [
+   "Butterfly",
+   "Breaststroke",
+   "Backstroke",
+   [
+    "Freestyle",
+    "Front crawl",
+    "Crawl"
+   ]
+  ],
+  "reject": [
+   "Doggy paddle"
+  ],
+  "explanation": "Freestyle, backstroke, breaststroke and butterfly.",
+  "source": "https://en.wikipedia.org/wiki/Swimming_(sport)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Swimming (sport)\"",
+  "familiarity": 7.75,
+  "topicViews": 12749,
+  "answerFame": 1.82,
+  "bestAnswers": [
+   [
+    "Butterfly",
+    160
+   ],
+   [
+    "Breaststroke",
+    43
+   ],
+   [
+    "Backstroke",
+    39
+   ]
+  ]
+ },
+ {
+  "id": "hand-form-of-pure-carbon",
+  "family": "hand",
+  "tier": "hard",
+  "category": "science",
+  "question": "A form of pure carbon",
+  "answers": [
+   "Diamond",
+   "Graphite",
+   "Graphene",
+   [
+    "Fullerene",
+    "Buckminsterfullerene",
+    "Buckyball",
+    "Buckyballs"
+   ],
+   [
+    "Carbon nanotube",
+    "Nanotube",
+    "Nanotubes"
+   ],
+   "Lonsdaleite",
+   "Amorphous carbon"
+  ],
+  "reject": [
+   "Coal",
+   "Steel"
+  ],
+  "explanation": "Diamond, Graphite, Graphene, Fullerene, Carbon nanotube, Lonsdaleite and Amorphous carbon.",
+  "source": "https://en.wikipedia.org/wiki/Allotropes_of_carbon",
+  "via": "hand-written; every answer found in the Wikipedia article \"Allotropes of carbon\"",
+  "familiarity": 7.75,
+  "topicViews": 5076,
+  "answerFame": 2.02,
+  "bestAnswers": [
+   [
+    "Diamond",
+    167
+   ],
+   [
+    "Graphite",
+    96
+   ],
+   [
+    "Graphene",
+    70
    ]
   ]
  },
@@ -82993,7 +88780,7 @@
  {
   "id": "author-terry-pratchett",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Terry Pratchett",
   "answers": [
    [
@@ -83139,7 +88926,7 @@
  {
   "id": "author-douglas-adams",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Douglas Adams",
   "answers": [
    [
@@ -83425,9 +89212,69 @@
   ]
  },
  {
+  "id": "hand-golfer-who-has-won-the-career-grand-slam",
+  "family": "hand",
+  "tier": "hard",
+  "category": "sport & games",
+  "question": "A golfer who has won the career Grand Slam",
+  "answers": [
+   [
+    "Tiger Woods",
+    "Tiger",
+    "Woods"
+   ],
+   [
+    "Jack Nicklaus",
+    "Nicklaus"
+   ],
+   [
+    "Rory McIlroy",
+    "McIlroy",
+    "Rory"
+   ],
+   [
+    "Ben Hogan",
+    "Hogan"
+   ],
+   [
+    "Gary Player",
+    "Player"
+   ],
+   [
+    "Gene Sarazen",
+    "Sarazen"
+   ]
+  ],
+  "reject": [
+   "Phil Mickelson",
+   "Arnold Palmer",
+   "Seve Ballesteros"
+  ],
+  "explanation": "Sarazen, Hogan, Player, Nicklaus, Woods and, with the 2025 Masters, McIlroy.",
+  "source": "https://en.wikipedia.org/wiki/Grand_Slam_(golf)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Grand Slam (golf)\"",
+  "familiarity": 7.71,
+  "topicViews": 16270,
+  "answerFame": 1.75,
+  "bestAnswers": [
+   [
+    "Tiger Woods",
+    97
+   ],
+   [
+    "Jack Nicklaus",
+    45
+   ],
+   [
+    "Rory McIlroy",
+    38
+   ]
+  ]
+ },
+ {
   "id": "author-joseph-conrad",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Joseph Conrad",
   "answers": [
    [
@@ -83876,9 +89723,48 @@
   ]
  },
  {
+  "id": "hand-grand-tour-in-cycling",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A Grand Tour in cycling",
+  "answers": [
+   "Tour de France",
+   [
+    "Giro d'Italia",
+    "Giro"
+   ],
+   [
+    "Vuelta a España",
+    "Vuelta",
+    "Tour of Spain"
+   ]
+  ],
+  "explanation": "The Tour de France, the Giro d'Italia and the Vuelta a España.",
+  "source": "https://en.wikipedia.org/wiki/Grand_Tour_(cycling)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Grand Tour (cycling)\"",
+  "familiarity": 7.7,
+  "topicViews": 7210,
+  "answerFame": 1.92,
+  "bestAnswers": [
+   [
+    "Tour de France",
+    115
+   ],
+   [
+    "Giro d'Italia",
+    74
+   ],
+   [
+    "Vuelta a España",
+    63
+   ]
+  ]
+ },
+ {
   "id": "author-margaret-atwood",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Margaret Atwood",
   "answers": [
    [
@@ -84255,6 +90141,46 @@
    [
     "The Wounded Deer",
     12
+   ]
+  ]
+ },
+ {
+  "id": "hand-whisky-region-of-scotland",
+  "family": "hand",
+  "tier": "hard",
+  "category": "food & drink",
+  "question": "A whisky region of Scotland",
+  "answers": [
+   "Islay",
+   [
+    "Highland",
+    "Highlands"
+   ],
+   [
+    "Lowland",
+    "Lowlands"
+   ],
+   "Campbeltown",
+   "Speyside"
+  ],
+  "explanation": "Islay, Highland, Lowland, Campbeltown and Speyside.",
+  "source": "https://en.wikipedia.org/wiki/Scotch_whisky",
+  "via": "hand-written; every answer found in the Wikipedia article \"Scotch whisky\"",
+  "familiarity": 7.68,
+  "topicViews": 18879,
+  "answerFame": 1.7,
+  "bestAnswers": [
+   [
+    "Islay",
+    54
+   ],
+   [
+    "Highland",
+    49
+   ],
+   [
+    "Lowland",
+    46
    ]
   ]
  },
@@ -85148,6 +91074,130 @@
   ]
  },
  {
+  "id": "hand-gunpowder-plot-conspirator",
+  "family": "hand",
+  "tier": "medium",
+  "category": "history",
+  "question": "A Gunpowder Plot conspirator",
+  "answers": [
+   [
+    "Guy Fawkes",
+    "Fawkes",
+    "Guido Fawkes"
+   ],
+   [
+    "Robert Catesby",
+    "Catesby"
+   ],
+   "John Wright",
+   [
+    "Francis Tresham",
+    "Tresham"
+   ],
+   [
+    "Thomas Percy",
+    "Percy"
+   ],
+   [
+    "Thomas Bates",
+    "Bates"
+   ],
+   [
+    "Ambrose Rookwood",
+    "Rookwood"
+   ],
+   "John Grant",
+   [
+    "Robert Keyes",
+    "Keyes"
+   ],
+   [
+    "Everard Digby",
+    "Digby"
+   ],
+   [
+    "Thomas Wintour",
+    "Thomas Winter"
+   ],
+   [
+    "Robert Wintour",
+    "Robert Winter"
+   ],
+   "Christopher Wright"
+  ],
+  "reject": [
+   "James I"
+  ],
+  "explanation": "13 answers, including Guy Fawkes, Robert Catesby, John Wright, Francis Tresham, Thomas Percy, Thomas Bates.",
+  "source": "https://en.wikipedia.org/wiki/Gunpowder_Plot",
+  "via": "hand-written; every answer found in the Wikipedia article \"Gunpowder Plot\"",
+  "familiarity": 7.61,
+  "topicViews": 35159,
+  "answerFame": 1.53,
+  "bestAnswers": [
+   [
+    "Guy Fawkes",
+    78
+   ],
+   [
+    "Robert Catesby",
+    29
+   ],
+   [
+    "John Wright",
+    15
+   ]
+  ]
+ },
+ {
+  "id": "hand-member-of-the-camel-family",
+  "family": "hand",
+  "tier": "hard",
+  "category": "nature",
+  "question": "A member of the camel family",
+  "answers": [
+   "Llama",
+   [
+    "Dromedary",
+    "Arabian camel",
+    "Camel"
+   ],
+   [
+    "Bactrian camel",
+    "Bactrian"
+   ],
+   "Guanaco",
+   [
+    "Vicuña",
+    "Vicuna"
+   ],
+   "Alpaca"
+  ],
+  "reject": [
+   "Giraffe"
+  ],
+  "explanation": "Llama, Dromedary, Bactrian camel, Guanaco, Vicuña and Alpaca.",
+  "source": "https://en.wikipedia.org/wiki/Camelid",
+  "via": "hand-written; every answer found in the Wikipedia article \"Camelid\"",
+  "familiarity": 7.6,
+  "topicViews": 3781,
+  "answerFame": 2.01,
+  "bestAnswers": [
+   [
+    "Llama",
+    105
+   ],
+   [
+    "Dromedary",
+    102
+   ],
+   [
+    "Bactrian camel",
+    99
+   ]
+  ]
+ },
+ {
   "id": "river-elbe",
   "family": "river",
   "category": "geography",
@@ -85285,7 +91335,7 @@
  {
   "id": "author-rick-riordan",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Rick Riordan",
   "answers": [
    [
@@ -86020,6 +92070,46 @@
   ]
  },
  {
+  "id": "hand-golf-score-named-after-a-bird",
+  "family": "hand",
+  "tier": "hard",
+  "category": "sport & games",
+  "question": "A golf score named after a bird",
+  "answers": [
+   "Eagle",
+   [
+    "Albatross",
+    "Double eagle"
+   ],
+   "Condor",
+   "Birdie"
+  ],
+  "reject": [
+   "Bogey",
+   "Par"
+  ],
+  "explanation": "Birdie, eagle, albatross and condor.",
+  "source": "https://en.wikipedia.org/wiki/Par_(score)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Par (score)\"",
+  "familiarity": 7.54,
+  "topicViews": 4522,
+  "answerFame": 1.94,
+  "bestAnswers": [
+   [
+    "Eagle",
+    168
+   ],
+   [
+    "Albatross",
+    99
+   ],
+   [
+    "Condor",
+    37
+   ]
+  ]
+ },
+ {
   "id": "painter-diego-velazquez",
   "family": "painter",
   "category": "art & design",
@@ -86217,7 +92307,7 @@
  {
   "id": "author-john-le-carre",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by John le Carré",
   "answers": [
    [
@@ -86347,6 +92437,101 @@
    [
     "Silver Car Crash",
     7
+   ]
+  ]
+ },
+ {
+  "id": "hand-member-of-the-fantastic-four",
+  "family": "hand",
+  "tier": "medium",
+  "category": "ideas & mind",
+  "question": "A member of the Fantastic Four",
+  "answers": [
+   [
+    "Human Torch",
+    "Johnny Storm"
+   ],
+   [
+    "Mister Fantastic",
+    "Mr Fantastic",
+    "Reed Richards"
+   ],
+   [
+    "Invisible Woman",
+    "Invisible Girl",
+    "Sue Storm"
+   ],
+   [
+    "The Thing",
+    "Thing",
+    "Ben Grimm"
+   ]
+  ],
+  "reject": [
+   "Silver Surfer",
+   "Doctor Doom"
+  ],
+  "explanation": "Mister Fantastic, the Invisible Woman, the Human Torch and the Thing.",
+  "source": "https://en.wikipedia.org/wiki/Fantastic_Four",
+  "via": "hand-written; every answer found in the Wikipedia article \"Fantastic Four\"",
+  "familiarity": 7.52,
+  "topicViews": 32742,
+  "answerFame": 1.5,
+  "bestAnswers": [
+   [
+    "Human Torch",
+    33
+   ],
+   [
+    "Mister Fantastic",
+    31
+   ],
+   [
+    "Invisible Woman",
+    29
+   ]
+  ]
+ },
+ {
+  "id": "hand-part-of-a-plant-cell-that-animal-cells-lack",
+  "family": "hand",
+  "tier": "hard",
+  "category": "science",
+  "question": "A part of a plant cell that animal cells lack",
+  "answers": [
+   [
+    "Chloroplast",
+    "Chloroplasts"
+   ],
+   [
+    "Vacuole",
+    "Large vacuole",
+    "Central vacuole"
+   ],
+   "Cell wall"
+  ],
+  "reject": [
+   "Nucleus",
+   "Mitochondria"
+  ],
+  "explanation": "The cell wall, chloroplasts and a large central vacuole.",
+  "source": "https://en.wikipedia.org/wiki/Plant_cell",
+  "via": "hand-written; every answer found in the Wikipedia article \"Plant cell\"",
+  "familiarity": 7.52,
+  "topicViews": 4825,
+  "answerFame": 1.92,
+  "bestAnswers": [
+   [
+    "Chloroplast",
+    90
+   ],
+   [
+    "Vacuole",
+    80
+   ],
+   [
+    "Cell wall",
+    76
    ]
   ]
  },
@@ -86622,6 +92807,52 @@
   ]
  },
  {
+  "id": "hand-ingredient-in-a-cosmopolitan-cocktail",
+  "family": "hand",
+  "tier": "medium",
+  "category": "food & drink",
+  "question": "An ingredient in a Cosmopolitan cocktail",
+  "answers": [
+   "Vodka",
+   [
+    "Triple sec",
+    "Cointreau"
+   ],
+   [
+    "Cranberry juice",
+    "Cranberry"
+   ],
+   [
+    "Lime juice",
+    "Lime"
+   ]
+  ],
+  "reject": [
+   "Gin",
+   "Rum"
+  ],
+  "explanation": "Vodka, triple sec, cranberry juice and lime juice.",
+  "source": "https://en.wikipedia.org/wiki/Cosmopolitan_(cocktail)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Cosmopolitan (cocktail)\"",
+  "familiarity": 7.5,
+  "topicViews": 17323,
+  "answerFame": 1.63,
+  "bestAnswers": [
+   [
+    "Vodka",
+    121
+   ],
+   [
+    "Triple sec",
+    28
+   ],
+   [
+    "Cranberry juice",
+    21
+   ]
+  ]
+ },
+ {
   "id": "director-patty-jenkins",
   "family": "director",
   "category": "music & film",
@@ -86885,6 +93116,63 @@
    [
     "Heidi Range",
     24
+   ]
+  ]
+ },
+ {
+  "id": "hand-type-of-electromagnetic-radiation",
+  "family": "hand",
+  "tier": "medium",
+  "category": "science",
+  "question": "A type of electromagnetic radiation",
+  "answers": [
+   [
+    "Ultraviolet",
+    "UV"
+   ],
+   "Infrared",
+   [
+    "Radio waves",
+    "Radio"
+   ],
+   [
+    "Microwaves",
+    "Microwave"
+   ],
+   [
+    "Visible light",
+    "Light"
+   ],
+   [
+    "X-rays",
+    "X-ray"
+   ],
+   [
+    "Gamma rays",
+    "Gamma"
+   ]
+  ],
+  "reject": [
+   "Sound"
+  ],
+  "explanation": "Ultraviolet, Infrared, Radio waves, Microwaves, Visible light, X-rays and Gamma rays.",
+  "source": "https://en.wikipedia.org/wiki/Electromagnetic_spectrum",
+  "via": "hand-written; every answer found in the Wikipedia article \"Electromagnetic spectrum\"",
+  "familiarity": 7.48,
+  "topicViews": 45619,
+  "answerFame": 1.41,
+  "bestAnswers": [
+   [
+    "Ultraviolet",
+    130
+   ],
+   [
+    "Infrared",
+    125
+   ],
+   [
+    "Radio waves",
+    null
    ]
   ]
  },
@@ -87435,6 +93723,56 @@
    [
     "David Tennant",
     62
+   ]
+  ]
+ },
+ {
+  "id": "hand-german-car-maker",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A German car maker",
+  "answers": [
+   [
+    "Volkswagen",
+    "VW"
+   ],
+   [
+    "Mercedes-Benz",
+    "Mercedes"
+   ],
+   "BMW",
+   "Audi",
+   "Porsche",
+   "Opel",
+   "Wartburg",
+   "Trabant",
+   "Maybach",
+   "Borgward",
+   "Smart"
+  ],
+  "reject": [
+   "Volvo",
+   "Vauxhall"
+  ],
+  "explanation": "11 answers, including Volkswagen, Mercedes-Benz, BMW, Audi, Porsche, Opel.",
+  "source": "https://en.wikipedia.org/wiki/Automotive_industry_in_Germany",
+  "via": "hand-written; every answer found in the Wikipedia article \"Automotive industry in Germany\"",
+  "familiarity": 7.44,
+  "topicViews": 1826,
+  "answerFame": 2.09,
+  "bestAnswers": [
+   [
+    "Volkswagen",
+    124
+   ],
+   [
+    "Mercedes-Benz",
+    121
+   ],
+   [
+    "BMW",
+    118
    ]
   ]
  },
@@ -88029,9 +94367,40 @@
   ]
  },
  {
+  "id": "hand-chemical-element-in-table-salt",
+  "family": "hand",
+  "tier": "medium",
+  "category": "science",
+  "question": "A chemical element in table salt",
+  "answers": [
+   "Sodium",
+   "Chlorine"
+  ],
+  "reject": [
+   "Potassium",
+   "Calcium"
+  ],
+  "explanation": "Sodium and chlorine.",
+  "source": "https://en.wikipedia.org/wiki/Sodium_chloride",
+  "via": "hand-written; every answer found in the Wikipedia article \"Sodium chloride\"",
+  "familiarity": 7.43,
+  "topicViews": 25438,
+  "answerFame": 1.51,
+  "bestAnswers": [
+   [
+    "Sodium",
+    188
+   ],
+   [
+    "Chlorine",
+    176
+   ]
+  ]
+ },
+ {
   "id": "author-bram-stoker",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Bram Stoker",
   "answers": [
    [
@@ -88574,7 +94943,7 @@
  {
   "id": "author-thomas-hardy",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Thomas Hardy",
   "answers": [
    [
@@ -88729,6 +95098,61 @@
    [
     "The Merchant of Venice",
     68
+   ]
+  ]
+ },
+ {
+  "id": "hand-spice-in-chinese-five-spice-powder",
+  "family": "hand",
+  "tier": "hard",
+  "category": "food & drink",
+  "question": "A spice in Chinese five-spice powder",
+  "answers": [
+   [
+    "Cinnamon",
+    "Cassia",
+    "Chinese cinnamon"
+   ],
+   [
+    "Sichuan pepper",
+    "Szechuan pepper",
+    "Sichuan peppercorns"
+   ],
+   [
+    "Cloves",
+    "Clove"
+   ],
+   [
+    "Star anise",
+    "Anise"
+   ],
+   [
+    "Fennel seeds",
+    "Fennel"
+   ]
+  ],
+  "reject": [
+   "Ginger",
+   "Cumin"
+  ],
+  "explanation": "Cinnamon, Sichuan pepper, Cloves, Star anise and Fennel seeds.",
+  "source": "https://en.wikipedia.org/wiki/Five-spice_powder",
+  "via": "hand-written; every answer found in the Wikipedia article \"Five-spice powder\"",
+  "familiarity": 7.39,
+  "topicViews": 11699,
+  "answerFame": 1.66,
+  "bestAnswers": [
+   [
+    "Cinnamon",
+    124
+   ],
+   [
+    "Sichuan pepper",
+    40
+   ],
+   [
+    "Cloves",
+    18
    ]
   ]
  },
@@ -89134,6 +95558,46 @@
   ]
  },
  {
+  "id": "hand-ingredient-in-a-pina-colada",
+  "family": "hand",
+  "tier": "easy",
+  "category": "food & drink",
+  "question": "An ingredient in a piña colada",
+  "answers": [
+   "Rum",
+   [
+    "Pineapple juice",
+    "Pineapple"
+   ],
+   [
+    "Coconut cream",
+    "Coconut",
+    "Coconut milk",
+    "Cream of coconut"
+   ]
+  ],
+  "explanation": "Rum, coconut cream and pineapple juice.",
+  "source": "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada",
+  "via": "hand-written; every answer found in the Wikipedia article \"Piña colada\"",
+  "familiarity": 7.37,
+  "topicViews": 34052,
+  "answerFame": 1.42,
+  "bestAnswers": [
+   [
+    "Rum",
+    97
+   ],
+   [
+    "Pineapple juice",
+    16
+   ],
+   [
+    "Coconut cream",
+    10
+   ]
+  ]
+ },
+ {
   "id": "director-mike-leigh",
   "family": "director",
   "category": "music & film",
@@ -89197,7 +95661,7 @@
  {
   "id": "author-toni-morrison",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Toni Morrison",
   "answers": [
    "Beloved",
@@ -89246,6 +95710,41 @@
    [
     "Jazz",
     11
+   ]
+  ]
+ },
+ {
+  "id": "hand-ingredient-of-basic-pancake-batter",
+  "family": "hand",
+  "tier": "easy",
+  "category": "food & drink",
+  "question": "An ingredient of basic pancake batter",
+  "answers": [
+   "Milk",
+   "Flour",
+   [
+    "Eggs",
+    "Egg"
+   ]
+  ],
+  "explanation": "Flour, eggs and milk.",
+  "source": "https://en.wikipedia.org/wiki/Pancake",
+  "via": "hand-written; every answer found in the Wikipedia article \"Pancake\"",
+  "familiarity": 7.36,
+  "topicViews": 20152,
+  "answerFame": 1.53,
+  "bestAnswers": [
+   [
+    "Milk",
+    255
+   ],
+   [
+    "Flour",
+    151
+   ],
+   [
+    "Eggs",
+    null
    ]
   ]
  },
@@ -89746,7 +96245,7 @@
  {
   "id": "author-henry-james",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Henry James",
   "answers": [
    "The Turn of the Screw",
@@ -89847,6 +96346,55 @@
    [
     "Daisy Miller",
     20
+   ]
+  ]
+ },
+ {
+  "id": "hand-apparatus-in-mens-artistic-gymnastics",
+  "family": "hand",
+  "tier": "hard",
+  "category": "sport & games",
+  "question": "An apparatus in men's artistic gymnastics",
+  "answers": [
+   [
+    "Floor",
+    "Floor exercise"
+   ],
+   [
+    "Horizontal bar",
+    "High bar"
+   ],
+   "Parallel bars",
+   "Pommel horse",
+   [
+    "Rings",
+    "Still rings"
+   ],
+   "Vault"
+  ],
+  "reject": [
+   "Balance beam",
+   "Beam",
+   "Uneven bars"
+  ],
+  "explanation": "Floor, Horizontal bar, Parallel bars, Pommel horse, Rings and Vault.",
+  "source": "https://en.wikipedia.org/wiki/Artistic_gymnastics",
+  "via": "hand-written; every answer found in the Wikipedia article \"Artistic gymnastics\"",
+  "familiarity": 7.3,
+  "topicViews": 7575,
+  "answerFame": 1.71,
+  "bestAnswers": [
+   [
+    "Floor",
+    78
+   ],
+   [
+    "Horizontal bar",
+    42
+   ],
+   [
+    "Parallel bars",
+    40
    ]
   ]
  },
@@ -90131,7 +96679,7 @@
  {
   "id": "author-philip-pullman",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Philip Pullman",
   "answers": [
    [
@@ -90589,6 +97137,49 @@
   ]
  },
  {
+  "id": "hand-red-grape-of-bordeaux-wine",
+  "family": "hand",
+  "tier": "hard",
+  "category": "food & drink",
+  "question": "A red grape of Bordeaux wine",
+  "answers": [
+   "Cabernet Sauvignon",
+   "Merlot",
+   "Cabernet Franc",
+   "Malbec",
+   "Petit Verdot",
+   [
+    "Carmenère",
+    "Carmenere"
+   ]
+  ],
+  "reject": [
+   "Pinot Noir",
+   "Syrah",
+   "Shiraz"
+  ],
+  "explanation": "Cabernet Sauvignon, Merlot, Cabernet Franc, Malbec, Petit Verdot and Carmenère.",
+  "source": "https://en.wikipedia.org/wiki/Bordeaux_wine",
+  "via": "hand-written; every answer found in the Wikipedia article \"Bordeaux wine\"",
+  "familiarity": 7.22,
+  "topicViews": 8308,
+  "answerFame": 1.65,
+  "bestAnswers": [
+   [
+    "Cabernet Sauvignon",
+    54
+   ],
+   [
+    "Merlot",
+    45
+   ],
+   [
+    "Cabernet Franc",
+    35
+   ]
+  ]
+ },
+ {
   "id": "band-simon-garfunkel",
   "family": "band",
   "category": "music & film",
@@ -90676,7 +97267,7 @@
  {
   "id": "author-e-m-forster",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by E. M. Forster",
   "answers": [
    [
@@ -90967,9 +97558,94 @@
   ]
  },
  {
+  "id": "hand-piece-of-equipment-in-womens-artistic-gymnastics",
+  "family": "hand",
+  "tier": "brutal",
+  "category": "sport & games",
+  "question": "A piece of equipment in women's artistic gymnastics",
+  "answers": [
+   [
+    "Floor",
+    "Floor exercise"
+   ],
+   [
+    "Balance beam",
+    "Beam"
+   ],
+   [
+    "Uneven bars",
+    "Asymmetric bars"
+   ],
+   "Vault"
+  ],
+  "reject": [
+   "Rings",
+   "Pommel horse"
+  ],
+  "explanation": "Vault, uneven bars, balance beam and floor.",
+  "source": "https://en.wikipedia.org/wiki/Artistic_gymnastics",
+  "via": "hand-written; every answer found in the Wikipedia article \"Artistic gymnastics\"",
+  "familiarity": 7.18,
+  "topicViews": 7575,
+  "answerFame": 1.65,
+  "bestAnswers": [
+   [
+    "Floor",
+    78
+   ],
+   [
+    "Balance beam",
+    37
+   ],
+   [
+    "Uneven bars",
+    29
+   ]
+  ]
+ },
+ {
+  "id": "hand-surface-grand-slam-tennis-is-played-on",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A surface Grand Slam tennis is played on",
+  "answers": [
+   "Clay",
+   "Grass",
+   [
+    "Hard court",
+    "Hard",
+    "Acrylic"
+   ]
+  ],
+  "reject": [
+   "Carpet"
+  ],
+  "explanation": "Grass (Wimbledon), clay (French Open) and hard courts (US and Australian Opens).",
+  "source": "https://en.wikipedia.org/wiki/Tennis_court",
+  "via": "hand-written; every answer found in the Wikipedia article \"Tennis court\"",
+  "familiarity": 7.17,
+  "topicViews": 4294,
+  "answerFame": 1.77,
+  "bestAnswers": [
+   [
+    "Clay",
+    124
+   ],
+   [
+    "Grass",
+    71
+   ],
+   [
+    "Hard court",
+    21
+   ]
+  ]
+ },
+ {
   "id": "author-john-grisham",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by John Grisham",
   "answers": [
    "The Firm",
@@ -91249,7 +97925,7 @@
  {
   "id": "author-ian-mcewan",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Ian McEwan",
   "answers": [
    "Atonement",
@@ -91296,7 +97972,7 @@
  {
   "id": "author-graham-greene",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Graham Greene",
   "answers": [
    "The Quiet American",
@@ -91375,6 +98051,37 @@
   ]
  },
  {
+  "id": "hand-chemical-element-in-water",
+  "family": "hand",
+  "tier": "easy",
+  "category": "science",
+  "question": "A chemical element in water",
+  "answers": [
+   "Hydrogen",
+   "Oxygen"
+  ],
+  "reject": [
+   "Helium",
+   "Nitrogen"
+  ],
+  "explanation": "Hydrogen and oxygen: H2O.",
+  "source": "https://en.wikipedia.org/wiki/Properties_of_water",
+  "via": "hand-written; every answer found in the Wikipedia article \"Properties of water\"",
+  "familiarity": 7.11,
+  "topicViews": 8936,
+  "answerFame": 1.58,
+  "bestAnswers": [
+   [
+    "Hydrogen",
+    238
+   ],
+   [
+    "Oxygen",
+    236
+   ]
+  ]
+ },
+ {
   "id": "opera-georges-bizet",
   "family": "opera",
   "category": "music & film",
@@ -91421,9 +98128,42 @@
   ]
  },
  {
+  "id": "hand-one-of-the-four-humours-of-ancient-medicine",
+  "family": "hand",
+  "tier": "hard",
+  "category": "ideas & mind",
+  "question": "One of the four humours of ancient medicine",
+  "answers": [
+   "Blood",
+   "Phlegm",
+   "Yellow bile",
+   "Black bile"
+  ],
+  "explanation": "Blood, yellow bile, black bile and phlegm.",
+  "source": "https://en.wikipedia.org/wiki/Humorism",
+  "via": "hand-written; every answer found in the Wikipedia article \"Humorism\"",
+  "familiarity": 7.08,
+  "topicViews": 29036,
+  "answerFame": 1.31,
+  "bestAnswers": [
+   [
+    "Blood",
+    243
+   ],
+   [
+    "Phlegm",
+    34
+   ],
+   [
+    "Yellow bile",
+    null
+   ]
+  ]
+ },
+ {
   "id": "author-david-walliams",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by David Walliams",
   "answers": [
    "The Boy in the Dress",
@@ -91523,7 +98263,7 @@
  {
   "id": "author-beatrix-potter",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Beatrix Potter",
   "answers": [
    [
@@ -91659,9 +98399,51 @@
   ]
  },
  {
+  "id": "hand-italian-car-maker",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "An Italian car maker",
+  "answers": [
+   "Ferrari",
+   "Fiat",
+   "Lamborghini",
+   "Alfa Romeo",
+   "Maserati",
+   "Lancia",
+   "Iveco",
+   "Abarth",
+   "De Tomaso",
+   "Pagani"
+  ],
+  "reject": [
+   "Porsche"
+  ],
+  "explanation": "10 answers, including Ferrari, Fiat, Lamborghini, Alfa Romeo, Maserati, Lancia.",
+  "source": "https://en.wikipedia.org/wiki/Automotive_industry_in_Italy",
+  "via": "hand-written; every answer found in the Wikipedia article \"Automotive industry in Italy\"",
+  "familiarity": 7.04,
+  "topicViews": 1310,
+  "answerFame": 1.96,
+  "bestAnswers": [
+   [
+    "Ferrari",
+    98
+   ],
+   [
+    "Fiat",
+    88
+   ],
+   [
+    "Lamborghini",
+    87
+   ]
+  ]
+ },
+ {
   "id": "author-ken-follett",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Ken Follett",
   "answers": [
    "The Pillars of the Earth",
@@ -91959,7 +98741,7 @@
  {
   "id": "author-enid-blyton",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Enid Blyton",
   "answers": [
    "The Famous Five",
@@ -92159,6 +98941,40 @@
    [
     "Interior",
     14
+   ]
+  ]
+ },
+ {
+  "id": "hand-country-on-the-korean-peninsula",
+  "family": "hand",
+  "tier": "easy",
+  "category": "geography",
+  "question": "A country on the Korean Peninsula",
+  "answers": [
+   [
+    "South Korea",
+    "Korea"
+   ],
+   "North Korea"
+  ],
+  "reject": [
+   "Japan",
+   "China"
+  ],
+  "explanation": "North and South Korea.",
+  "source": "https://en.wikipedia.org/wiki/Korean_Peninsula",
+  "via": "hand-written; every answer found in the Wikipedia article \"Korean Peninsula\"",
+  "familiarity": 7.01,
+  "topicViews": 4426,
+  "answerFame": 1.68,
+  "bestAnswers": [
+   [
+    "South Korea",
+    356
+   ],
+   [
+    "North Korea",
+    314
    ]
   ]
  },
@@ -92682,9 +99498,94 @@
   ]
  },
  {
+  "id": "hand-race-in-the-us-triple-crown-of-horse-racing",
+  "family": "hand",
+  "tier": "hard",
+  "category": "sport & games",
+  "question": "A race in the US Triple Crown of horse racing",
+  "answers": [
+   "Kentucky Derby",
+   [
+    "Preakness Stakes",
+    "Preakness"
+   ],
+   [
+    "Belmont Stakes",
+    "Belmont"
+   ]
+  ],
+  "reject": [
+   "Grand National",
+   "Epsom Derby"
+  ],
+  "explanation": "The Kentucky Derby, the Preakness Stakes and the Belmont Stakes.",
+  "source": "https://en.wikipedia.org/wiki/Triple_Crown_of_Thoroughbred_Racing_(United_States)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Triple Crown of Thoroughbred Racing (United States)\"",
+  "familiarity": 6.96,
+  "topicViews": 30305,
+  "answerFame": 1.24,
+  "bestAnswers": [
+   [
+    "Kentucky Derby",
+    25
+   ],
+   [
+    "Preakness Stakes",
+    14
+   ],
+   [
+    "Belmont Stakes",
+    12
+   ]
+  ]
+ },
+ {
+  "id": "hand-ingredient-in-a-white-russian",
+  "family": "hand",
+  "tier": "medium",
+  "category": "food & drink",
+  "question": "An ingredient in a White Russian",
+  "answers": [
+   "Vodka",
+   [
+    "Cream",
+    "Milk"
+   ],
+   [
+    "Coffee liqueur",
+    "Kahlúa",
+    "Kahlua"
+   ]
+  ],
+  "reject": [
+   "Gin",
+   "Rum"
+  ],
+  "explanation": "Vodka, coffee liqueur and cream.",
+  "source": "https://en.wikipedia.org/wiki/White_Russian_(cocktail)",
+  "via": "hand-written; every answer found in the Wikipedia article \"White Russian (cocktail)\"",
+  "familiarity": 6.95,
+  "topicViews": 16054,
+  "answerFame": 1.37,
+  "bestAnswers": [
+   [
+    "Vodka",
+    121
+   ],
+   [
+    "Cream",
+    106
+   ],
+   [
+    "Coffee liqueur",
+    null
+   ]
+  ]
+ },
+ {
   "id": "author-edith-wharton",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Edith Wharton",
   "answers": [
    [
@@ -93028,6 +99929,39 @@
    [
     "Arbane",
     7
+   ]
+  ]
+ },
+ {
+  "id": "hand-ingredient-in-a-classic-martini",
+  "family": "hand",
+  "tier": "medium",
+  "category": "food & drink",
+  "question": "An ingredient in a classic martini",
+  "answers": [
+   "Gin",
+   [
+    "Vermouth",
+    "Dry vermouth"
+   ]
+  ],
+  "reject": [
+   "Vodka"
+  ],
+  "explanation": "Gin and vermouth (vodka makes it a vodka martini).",
+  "source": "https://en.wikipedia.org/wiki/Martini_(cocktail)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Martini (cocktail)\"",
+  "familiarity": 6.9,
+  "topicViews": 30364,
+  "answerFame": 1.21,
+  "bestAnswers": [
+   [
+    "Gin",
+    75
+   ],
+   [
+    "Vermouth",
+    55
    ]
   ]
  },
@@ -93398,7 +100332,7 @@
  {
   "id": "author-william-golding",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by William Golding",
   "answers": [
    "Lord of the Flies",
@@ -93568,6 +100502,51 @@
    [
     "Roseland NYC Live",
     8
+   ]
+  ]
+ },
+ {
+  "id": "hand-battle-in-england-in-1066",
+  "family": "hand",
+  "tier": "hard",
+  "category": "history",
+  "question": "A battle in England in 1066",
+  "answers": [
+   [
+    "Battle of Hastings",
+    "Hastings"
+   ],
+   [
+    "Battle of Stamford Bridge",
+    "Stamford Bridge"
+   ],
+   [
+    "Battle of Fulford",
+    "Fulford"
+   ]
+  ],
+  "reject": [
+   "Agincourt",
+   "Bosworth"
+  ],
+  "explanation": "Fulford, Stamford Bridge and Hastings.",
+  "source": "https://en.wikipedia.org/wiki/1066",
+  "via": "hand-written; every answer found in the Wikipedia article \"1066\"",
+  "familiarity": 6.76,
+  "topicViews": 2071,
+  "answerFame": 1.72,
+  "bestAnswers": [
+   [
+    "Battle of Hastings",
+    81
+   ],
+   [
+    "Battle of Stamford Bridge",
+    55
+   ],
+   [
+    "Battle of Fulford",
+    31
    ]
   ]
  },
@@ -94119,7 +101098,7 @@
  {
   "id": "author-sally-rooney",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Sally Rooney",
   "answers": [
    [
@@ -94149,6 +101128,56 @@
    [
     "Beautiful World, Where Are You",
     6
+   ]
+  ]
+ },
+ {
+  "id": "hand-position-in-a-football-team",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A position in a football team",
+  "answers": [
+   [
+    "Midfielder",
+    "Midfield"
+   ],
+   [
+    "Goalkeeper",
+    "Keeper",
+    "Goalie"
+   ],
+   [
+    "Defender",
+    "Full-back",
+    "Centre-back",
+    "Centre back"
+   ],
+   [
+    "Forward",
+    "Striker",
+    "Winger",
+    "Attacker"
+   ]
+  ],
+  "explanation": "Midfielder, Goalkeeper, Defender and Forward.",
+  "source": "https://en.wikipedia.org/wiki/Association_football_positions",
+  "via": "hand-written; every answer found in the Wikipedia article \"Association football positions\"",
+  "familiarity": 6.68,
+  "topicViews": 13693,
+  "answerFame": 1.27,
+  "bestAnswers": [
+   [
+    "Midfielder",
+    86
+   ],
+   [
+    "Goalkeeper",
+    73
+   ],
+   [
+    "Defender",
+    null
    ]
   ]
  },
@@ -94191,7 +101220,7 @@
  {
   "id": "author-daphne-du-maurier",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Daphne du Maurier",
   "answers": [
    "Rebecca",
@@ -94479,7 +101508,7 @@
  {
   "id": "author-evelyn-waugh",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Evelyn Waugh",
   "answers": [
    "Brideshead Revisited",
@@ -94751,7 +101780,7 @@
  {
   "id": "author-anthony-horowitz",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Anthony Horowitz",
   "answers": [
    "Stormbreaker",
@@ -94811,6 +101840,98 @@
    [
     "Point Blanc",
     7
+   ]
+  ]
+ },
+ {
+  "id": "hand-mars-rover",
+  "family": "hand",
+  "tier": "hard",
+  "category": "science",
+  "question": "A Mars rover",
+  "answers": [
+   "Curiosity",
+   "Zhurong",
+   "Sojourner",
+   "Spirit",
+   "Opportunity",
+   "Perseverance"
+  ],
+  "reject": [
+   "Pathfinder",
+   "Viking",
+   "InSight",
+   "Ingenuity"
+  ],
+  "explanation": "Sojourner, Spirit, Opportunity, Curiosity, Perseverance and China's Zhurong.",
+  "source": "https://en.wikipedia.org/wiki/Mars_rover",
+  "via": "hand-written; every answer found in the Wikipedia article \"Mars rover\"",
+  "familiarity": 6.49,
+  "topicViews": 18755,
+  "answerFame": 1.11,
+  "bestAnswers": [
+   [
+    "Curiosity",
+    81
+   ],
+   [
+    "Zhurong",
+    25
+   ],
+   [
+    "Sojourner",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-mens-golf-major",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A men's golf major",
+  "answers": [
+   [
+    "The Open Championship",
+    "The Open",
+    "Open Championship",
+    "British Open"
+   ],
+   [
+    "PGA Championship",
+    "PGA"
+   ],
+   [
+    "The Masters",
+    "Masters",
+    "Masters Tournament"
+   ],
+   [
+    "US Open",
+    "U.S. Open"
+   ]
+  ],
+  "reject": [
+   "Ryder Cup"
+  ],
+  "explanation": "The Masters, the US Open, the Open Championship and the PGA Championship.",
+  "source": "https://en.wikipedia.org/wiki/Men's_major_golf_championships",
+  "via": "hand-written; every answer found in the Wikipedia article \"Men's major golf championships\"",
+  "familiarity": 6.46,
+  "topicViews": 34579,
+  "answerFame": 0.96,
+  "bestAnswers": [
+   [
+    "The Open Championship",
+    29
+   ],
+   [
+    "PGA Championship",
+    24
+   ],
+   [
+    "The Masters",
+    null
    ]
   ]
  },
@@ -95118,6 +102239,45 @@
   ]
  },
  {
+  "id": "hand-cube-number-under-100",
+  "family": "hand",
+  "tier": "medium",
+  "category": "maths & logic",
+  "question": "A cube number under 100",
+  "answers": [
+   "1",
+   "8",
+   "27",
+   "64"
+  ],
+  "reject": [
+   "9",
+   "16",
+   "81",
+   "100"
+  ],
+  "explanation": "1, 8, 27 and 64.",
+  "source": "https://en.wikipedia.org/wiki/Cube_(algebra)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Cube (algebra)\"",
+  "familiarity": 6.37,
+  "topicViews": 2055,
+  "answerFame": 1.53,
+  "bestAnswers": [
+   [
+    "1",
+    221
+   ],
+   [
+    "8",
+    175
+   ],
+   [
+    "27",
+    null
+   ]
+  ]
+ },
+ {
   "id": "band-mumford-sons",
   "family": "band",
   "category": "music & film",
@@ -95253,7 +102413,7 @@
  {
   "id": "author-julia-donaldson",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Julia Donaldson",
   "answers": [
    "The Gruffalo",
@@ -95305,7 +102465,7 @@
  {
   "id": "author-hilary-mantel",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Hilary Mantel",
   "answers": [
    "Wolf Hall",
@@ -95393,7 +102553,7 @@
  {
   "id": "author-zadie-smith",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Zadie Smith",
   "answers": [
    "White Teeth",
@@ -95611,7 +102771,7 @@
  {
   "id": "author-p-g-wodehouse",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by P. G. Wodehouse",
   "answers": [
    "The Inimitable Jeeves",
@@ -95890,6 +103050,47 @@
   ]
  },
  {
+  "id": "hand-type-of-synovial-joint",
+  "family": "hand",
+  "tier": "hard",
+  "category": "science",
+  "question": "A type of synovial joint",
+  "answers": [
+   "Saddle",
+   "Hinge",
+   "Ball and socket",
+   "Pivot",
+   [
+    "Plane",
+    "Gliding"
+   ],
+   [
+    "Condyloid",
+    "Ellipsoid"
+   ]
+  ],
+  "explanation": "Saddle, Hinge, Ball and socket, Pivot, Plane and Condyloid.",
+  "source": "https://en.wikipedia.org/wiki/Synovial_joint",
+  "via": "hand-written; every answer found in the Wikipedia article \"Synovial joint\"",
+  "familiarity": 6.18,
+  "topicViews": 5002,
+  "answerFame": 1.24,
+  "bestAnswers": [
+   [
+    "Saddle",
+    84
+   ],
+   [
+    "Hinge",
+    60
+   ],
+   [
+    "Ball and socket",
+    null
+   ]
+  ]
+ },
+ {
   "id": "hand-character-in-fawlty-towers",
   "family": "hand",
   "tier": "hard",
@@ -96112,7 +103313,8 @@
    "India",
    "Indiana",
    "Antarctica",
-   "Southend"
+   "Southend",
+   "Atlanta"
   ],
   "explanation": "Five: the Pacific, Atlantic, Indian, Southern and Arctic.",
   "source": "https://en.wikipedia.org/wiki/Ocean",
@@ -96138,7 +103340,7 @@
  {
   "id": "author-bernard-cornwell",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Bernard Cornwell",
   "answers": [
    "The Pale Horseman",
@@ -96222,6 +103424,49 @@
    [
     "The Winter King",
     7
+   ]
+  ]
+ },
+ {
+  "id": "hand-dynasty-of-imperial-china",
+  "family": "hand",
+  "tier": "hard",
+  "category": "history",
+  "question": "A dynasty of imperial China",
+  "answers": [
+   "Song",
+   "Qin",
+   "Han",
+   "Jin",
+   "Sui",
+   "Tang",
+   "Yuan",
+   "Ming",
+   "Qing",
+   "Xin"
+  ],
+  "reject": [
+   "Shogun",
+   "Mao"
+  ],
+  "explanation": "10 answers, including Song, Qin, Han, Jin, Sui, Tang.",
+  "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
+  "via": "hand-written; every answer found in the Wikipedia article \"Dynasties of China\"",
+  "familiarity": 6.08,
+  "topicViews": 36713,
+  "answerFame": 0.76,
+  "bestAnswers": [
+   [
+    "Song",
+    190
+   ],
+   [
+    "Qin",
+    null
+   ],
+   [
+    "Han",
+    null
    ]
   ]
  },
@@ -96358,6 +103603,45 @@
   ]
  },
  {
+  "id": "hand-one-of-the-tracy-brothers-in-thunderbirds",
+  "family": "hand",
+  "tier": "hard",
+  "category": "sport & games",
+  "question": "One of the Tracy brothers in Thunderbirds",
+  "answers": [
+   "Virgil",
+   "Scott",
+   "John",
+   "Gordon",
+   "Alan"
+  ],
+  "reject": [
+   "Jeff",
+   "Parker",
+   "Brains"
+  ],
+  "explanation": "Scott, John, Virgil, Gordon and Alan, named after the Mercury Seven astronauts.",
+  "source": "https://en.wikipedia.org/wiki/Thunderbirds_(TV_series)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Thunderbirds (TV series)\"",
+  "familiarity": 5.98,
+  "topicViews": 24153,
+  "answerFame": 0.8,
+  "bestAnswers": [
+   [
+    "Virgil",
+    248
+   ],
+   [
+    "Scott",
+    null
+   ],
+   [
+    "John",
+    null
+   ]
+  ]
+ },
+ {
   "id": "hand-member-of-the-trotter-family-in-only-fools-and-horses",
   "family": "hand",
   "tier": "hard",
@@ -96403,6 +103687,54 @@
   ]
  },
  {
+  "id": "hand-score-in-a-game-of-tennis",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A score in a game of tennis",
+  "answers": [
+   "Love",
+   [
+    "Fifteen",
+    "15"
+   ],
+   [
+    "Thirty",
+    "30"
+   ],
+   [
+    "Forty",
+    "40"
+   ],
+   "Deuce",
+   "Advantage"
+  ],
+  "reject": [
+   "Ten",
+   "Twenty"
+  ],
+  "explanation": "Love, fifteen, thirty, forty, deuce and advantage.",
+  "source": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+  "via": "hand-written; every answer found in the Wikipedia article \"Tennis scoring system\"",
+  "familiarity": 5.96,
+  "topicViews": 22665,
+  "answerFame": 0.8,
+  "bestAnswers": [
+   [
+    "Love",
+    254
+   ],
+   [
+    "Fifteen",
+    null
+   ],
+   [
+    "Thirty",
+    null
+   ]
+  ]
+ },
+ {
   "id": "hand-one-of-dorothys-companions-in-the-wizard-of-oz",
   "family": "hand",
   "tier": "easy",
@@ -96437,6 +103769,49 @@
    ],
    [
     "Tin Man",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-celtic-language",
+  "family": "hand",
+  "tier": "hard",
+  "category": "words",
+  "question": "A Celtic language",
+  "answers": [
+   "Scottish Gaelic",
+   [
+    "Irish",
+    "Irish Gaelic",
+    "Gaelic"
+   ],
+   "Welsh",
+   "Breton",
+   "Cornish",
+   "Manx"
+  ],
+  "reject": [
+   "Basque",
+   "Scots"
+  ],
+  "explanation": "Scottish Gaelic, Irish, Welsh, Breton, Cornish and Manx.",
+  "source": "https://en.wikipedia.org/wiki/Celtic_languages",
+  "via": "hand-written; every answer found in the Wikipedia article \"Celtic languages\"",
+  "familiarity": 5.91,
+  "topicViews": 29287,
+  "answerFame": 0.72,
+  "bestAnswers": [
+   [
+    "Scottish Gaelic",
+    139
+   ],
+   [
+    "Irish",
+    null
+   ],
+   [
+    "Welsh",
     null
    ]
   ]
@@ -96595,6 +103970,78 @@
   ]
  },
  {
+  "id": "hand-average-in-statistics",
+  "family": "hand",
+  "tier": "easy",
+  "category": "maths & logic",
+  "question": "An average in statistics",
+  "answers": [
+   "Median",
+   "Mean",
+   "Mode"
+  ],
+  "reject": [
+   "Range"
+  ],
+  "explanation": "Mean, median and mode.",
+  "source": "https://en.wikipedia.org/wiki/Central_tendency",
+  "via": "hand-written; every answer found in the Wikipedia article \"Central tendency\"",
+  "familiarity": 5.73,
+  "topicViews": 2244,
+  "answerFame": 1.19,
+  "bestAnswers": [
+   [
+    "Median",
+    70
+   ],
+   [
+    "Mean",
+    53
+   ],
+   [
+    "Mode",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-child-of-king-charles-iii",
+  "family": "hand",
+  "tier": "easy",
+  "category": "ideas & mind",
+  "question": "A child of King Charles III",
+  "answers": [
+   [
+    "Prince William",
+    "William"
+   ],
+   [
+    "Prince Harry",
+    "Harry"
+   ]
+  ],
+  "reject": [
+   "George",
+   "Andrew"
+  ],
+  "explanation": "William and Harry.",
+  "source": "https://en.wikipedia.org/wiki/Charles_III",
+  "via": "hand-written; every answer found in the Wikipedia article \"Charles III\"",
+  "familiarity": 5.7,
+  "topicViews": 500691,
+  "answerFame": 0,
+  "bestAnswers": [
+   [
+    "Prince William",
+    null
+   ],
+   [
+    "Prince Harry",
+    null
+   ]
+  ]
+ },
+ {
   "id": "hand-one-of-the-five-french-mother-sauces",
   "family": "hand",
   "tier": "brutal",
@@ -96644,9 +104091,90 @@
   ]
  },
  {
+  "id": "hand-space-shuttle-orbiter-that-flew-in-space",
+  "family": "hand",
+  "tier": "medium",
+  "category": "science",
+  "question": "A Space Shuttle orbiter that flew in space",
+  "answers": [
+   "Atlantis",
+   "Columbia",
+   "Challenger",
+   "Discovery",
+   "Endeavour"
+  ],
+  "reject": [
+   "Enterprise",
+   "Apollo"
+  ],
+  "explanation": "Columbia, Challenger, Discovery, Atlantis and Endeavour. Enterprise never reached space.",
+  "source": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter",
+  "via": "hand-written; every answer found in the Wikipedia article \"Space Shuttle orbiter\"",
+  "familiarity": 5.55,
+  "topicViews": 15351,
+  "answerFame": 0.68,
+  "bestAnswers": [
+   [
+    "Atlantis",
+    106
+   ],
+   [
+    "Columbia",
+    null
+   ],
+   [
+    "Challenger",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-official-language-of-the-united-nations",
+  "family": "hand",
+  "tier": "medium",
+  "category": "words",
+  "question": "An official language of the United Nations",
+  "answers": [
+   "Arabic",
+   [
+    "Chinese",
+    "Mandarin"
+   ],
+   "English",
+   "French",
+   "Russian",
+   "Spanish"
+  ],
+  "reject": [
+   "German",
+   "Portuguese",
+   "Hindi"
+  ],
+  "explanation": "Arabic, Chinese, English, French, Russian and Spanish.",
+  "source": "https://en.wikipedia.org/wiki/Official_languages_of_the_United_Nations",
+  "via": "hand-written; every answer found in the Wikipedia article \"Official languages of the United Nations\"",
+  "familiarity": 5.5,
+  "topicViews": 6870,
+  "answerFame": 0.83,
+  "bestAnswers": [
+   [
+    "Arabic",
+    311
+   ],
+   [
+    "Chinese",
+    null
+   ],
+   [
+    "English",
+    null
+   ]
+  ]
+ },
+ {
   "id": "author-michael-morpurgo",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Michael Morpurgo",
   "answers": [
    "Kensuke's Kingdom",
@@ -96738,7 +104266,7 @@
  {
   "id": "author-jacqueline-wilson",
   "family": "author",
-  "category": "words",
+  "category": "books",
   "question": "A book by Jacqueline Wilson",
   "answers": [
    "Love Lessons",
@@ -96952,6 +104480,161 @@
   ]
  },
  {
+  "id": "hand-one-of-the-deathly-hallows-in-harry-potter",
+  "family": "hand",
+  "tier": "medium",
+  "category": "ideas & mind",
+  "question": "One of the Deathly Hallows in Harry Potter",
+  "answers": [
+   "Elder Wand",
+   "Resurrection Stone",
+   [
+    "Invisibility Cloak",
+    "Cloak of Invisibility",
+    "Cloak"
+   ]
+  ],
+  "reject": [
+   "Horcrux",
+   "Sorcerer's Stone",
+   "Philosopher's Stone"
+  ],
+  "explanation": "The Elder Wand, the Resurrection Stone and the Invisibility Cloak.",
+  "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows",
+  "via": "hand-written; every answer found in the Wikipedia article \"Harry Potter and the Deathly Hallows\"",
+  "familiarity": 5.15,
+  "topicViews": 30880,
+  "answerFame": 0.33,
+  "bestAnswers": [
+   [
+    "Elder Wand",
+    9
+   ],
+   [
+    "Resurrection Stone",
+    null
+   ],
+   [
+    "Invisibility Cloak",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-club-in-the-north-london-derby",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A club in the North London derby",
+  "answers": [
+   "Arsenal",
+   [
+    "Tottenham Hotspur",
+    "Tottenham",
+    "Spurs"
+   ]
+  ],
+  "reject": [
+   "Chelsea",
+   "West Ham"
+  ],
+  "explanation": "Arsenal and Tottenham.",
+  "source": "https://en.wikipedia.org/wiki/North_London_derby",
+  "via": "hand-written; every answer found in the Wikipedia article \"North London derby\"",
+  "familiarity": 5.14,
+  "topicViews": 9616,
+  "answerFame": 0.58,
+  "bestAnswers": [
+   [
+    "Arsenal",
+    54
+   ],
+   [
+    "Tottenham Hotspur",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-court-card-in-a-standard-pack",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A court card in a standard pack",
+  "answers": [
+   "King",
+   [
+    "Jack",
+    "Knave"
+   ],
+   "Queen"
+  ],
+  "reject": [
+   "Ace",
+   "Joker"
+  ],
+  "explanation": "Jack, queen and king. The ace isn't a court card.",
+  "source": "https://en.wikipedia.org/wiki/Face_card",
+  "via": "hand-written; every answer found in the Wikipedia article \"Face card\"",
+  "familiarity": 5.04,
+  "topicViews": 4011,
+  "answerFame": 0.72,
+  "bestAnswers": [
+   [
+    "King",
+    143
+   ],
+   [
+    "Jack",
+    null
+   ],
+   [
+    "Queen",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-one-of-the-three-graces-of-greek-myth",
+  "family": "hand",
+  "tier": "brutal",
+  "category": "ideas & mind",
+  "question": "One of the Three Graces of Greek myth",
+  "answers": [
+   "Euphrosyne",
+   [
+    "Aglaea",
+    "Aglaia"
+   ],
+   "Thalia"
+  ],
+  "reject": [
+   "Athena",
+   "Hera",
+   "Aphrodite"
+  ],
+  "explanation": "Aglaea, Euphrosyne and Thalia.",
+  "source": "https://en.wikipedia.org/wiki/Charites",
+  "via": "hand-written; every answer found in the Wikipedia article \"Charites\"",
+  "familiarity": 5.03,
+  "topicViews": 9870,
+  "answerFame": 0.52,
+  "bestAnswers": [
+   [
+    "Euphrosyne",
+    36
+   ],
+   [
+    "Aglaea",
+    null
+   ],
+   [
+    "Thalia",
+    null
+   ]
+  ]
+ },
+ {
   "id": "hand-one-of-the-four-main-characters-in-seinfeld",
   "family": "hand",
   "tier": "medium",
@@ -96995,6 +104678,124 @@
    ],
    [
     "Elaine",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-ingredient-in-a-bellini",
+  "family": "hand",
+  "tier": "medium",
+  "category": "food & drink",
+  "question": "An ingredient in a Bellini",
+  "answers": [
+   [
+    "Prosecco",
+    "Sparkling wine"
+   ],
+   [
+    "Peach purée",
+    "Peach",
+    "Peaches",
+    "Peach puree"
+   ]
+  ],
+  "reject": [
+   "Orange juice"
+  ],
+  "explanation": "Prosecco and peach purée.",
+  "source": "https://en.wikipedia.org/wiki/Bellini_(cocktail)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Bellini (cocktail)\"",
+  "familiarity": 4.98,
+  "topicViews": 9184,
+  "answerFame": 0.51,
+  "bestAnswers": [
+   [
+    "Prosecco",
+    34
+   ],
+   [
+    "Peach purée",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-gift-in-the-twelve-days-of-christmas",
+  "family": "hand",
+  "tier": "easy",
+  "category": "ideas & mind",
+  "question": "A gift in 'The Twelve Days of Christmas'",
+  "answers": [
+   [
+    "A partridge in a pear tree",
+    "Partridge",
+    "Pear tree"
+   ],
+   [
+    "Turtle doves",
+    "Turtle dove",
+    "Doves"
+   ],
+   [
+    "French hens",
+    "Hens"
+   ],
+   [
+    "Calling birds",
+    "Colly birds"
+   ],
+   [
+    "Gold rings",
+    "Golden rings",
+    "Rings"
+   ],
+   [
+    "Geese a-laying",
+    "Geese"
+   ],
+   [
+    "Swans a-swimming",
+    "Swans"
+   ],
+   [
+    "Maids a-milking",
+    "Maids"
+   ],
+   [
+    "Ladies dancing",
+    "Ladies"
+   ],
+   [
+    "Lords a-leaping",
+    "Lords"
+   ],
+   [
+    "Pipers piping",
+    "Pipers"
+   ],
+   [
+    "Drummers drumming",
+    "Drummers"
+   ]
+  ],
+  "explanation": "12 answers, including A partridge in a pear tree, Turtle doves, French hens, Calling birds, Gold rings, Geese a-laying.",
+  "source": "https://en.wikipedia.org/wiki/The_Twelve_Days_of_Christmas_(song)",
+  "via": "hand-written; every answer found in the Wikipedia article \"The Twelve Days of Christmas (song)\"",
+  "familiarity": 4.83,
+  "topicViews": 68357,
+  "answerFame": 0,
+  "bestAnswers": [
+   [
+    "A partridge in a pear tree",
+    null
+   ],
+   [
+    "Turtle doves",
+    null
+   ],
+   [
+    "French hens",
     null
    ]
   ]
@@ -97078,6 +104879,198 @@
   ]
  },
  {
+  "id": "hand-club-in-english-footballs-big-six",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A club in English football's 'Big Six'",
+  "answers": [
+   "Liverpool",
+   "Arsenal",
+   "Chelsea",
+   [
+    "Manchester City",
+    "Man City",
+    "City"
+   ],
+   [
+    "Manchester United",
+    "Man United",
+    "Man Utd",
+    "United"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Tottenham",
+    "Spurs"
+   ]
+  ],
+  "reject": [
+   "Everton",
+   "Newcastle United",
+   "Aston Villa"
+  ],
+  "explanation": "Liverpool, Arsenal, Chelsea, Manchester City, Manchester United and Tottenham Hotspur.",
+  "source": "https://en.wikipedia.org/wiki/Big_Six_(English_football)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Big Six (English football)\"",
+  "familiarity": 4.71,
+  "topicViews": 108,
+  "answerFame": 1.34,
+  "bestAnswers": [
+   [
+    "Liverpool",
+    184
+   ],
+   [
+    "Arsenal",
+    54
+   ],
+   [
+    "Chelsea",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-romance-language",
+  "family": "hand",
+  "tier": "medium",
+  "category": "words",
+  "question": "A Romance language",
+  "answers": [
+   "Spanish",
+   "Portuguese",
+   "French",
+   "Italian",
+   "Romanian",
+   "Catalan",
+   "Galician",
+   "Occitan",
+   "Romansh",
+   "Sardinian",
+   "Corsican",
+   "Walloon",
+   "Friulian",
+   "Aromanian"
+  ],
+  "reject": [
+   "Latin",
+   "English",
+   "Greek"
+  ],
+  "explanation": "14 answers, including Spanish, Portuguese, French, Italian, Romanian, Catalan.",
+  "source": "https://en.wikipedia.org/wiki/Romance_languages",
+  "via": "hand-written; every answer found in the Wikipedia article \"Romance languages\"",
+  "familiarity": 4.7,
+  "topicViews": 50299,
+  "answerFame": 0,
+  "bestAnswers": [
+   [
+    "Spanish",
+    null
+   ],
+   [
+    "Portuguese",
+    null
+   ],
+   [
+    "French",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-part-of-the-blood",
+  "family": "hand",
+  "tier": "easy",
+  "category": "science",
+  "question": "A part of the blood",
+  "answers": [
+   [
+    "Red blood cells",
+    "Red blood cell",
+    "Red cells",
+    "Erythrocytes"
+   ],
+   [
+    "White blood cells",
+    "White blood cell",
+    "White cells",
+    "Leukocytes"
+   ],
+   [
+    "Platelets",
+    "Platelet"
+   ],
+   "Plasma"
+  ],
+  "explanation": "Red cells, white cells, platelets and plasma.",
+  "source": "https://en.wikipedia.org/wiki/Blood",
+  "via": "hand-written; every answer found in the Wikipedia article \"Blood\"",
+  "familiarity": 4.64,
+  "topicViews": 43334,
+  "answerFame": 0,
+  "bestAnswers": [
+   [
+    "Red blood cells",
+    null
+   ],
+   [
+    "White blood cells",
+    null
+   ],
+   [
+    "Platelets",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-member-of-peppa-pigs-family",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A member of Peppa Pig's family",
+  "answers": [
+   [
+    "Daddy Pig",
+    "Daddy"
+   ],
+   [
+    "Mummy Pig",
+    "Mummy"
+   ],
+   "Peppa",
+   "George",
+   "Grandpa Pig",
+   "Granny Pig"
+  ],
+  "reject": [
+   "Suzy Sheep",
+   "Rebecca Rabbit"
+  ],
+  "explanation": "Daddy Pig, Mummy Pig, Peppa, George, Grandpa Pig and Granny Pig.",
+  "source": "https://en.wikipedia.org/wiki/List_of_Peppa_Pig_characters",
+  "via": "hand-written; every answer found in the Wikipedia article \"List of Peppa Pig characters\"",
+  "familiarity": 4.64,
+  "topicViews": 13105,
+  "answerFame": 0.26,
+  "bestAnswers": [
+   [
+    "Daddy Pig",
+    2
+   ],
+   [
+    "Mummy Pig",
+    1
+   ],
+   [
+    "Peppa",
+    null
+   ]
+  ]
+ },
+ {
   "id": "hand-type-of-quark",
   "family": "hand",
   "tier": "brutal",
@@ -97123,6 +105116,50 @@
   ]
  },
  {
+  "id": "hand-type-of-triangle",
+  "family": "hand",
+  "tier": "easy",
+  "category": "maths & logic",
+  "question": "A type of triangle",
+  "answers": [
+   "Equilateral",
+   "Isosceles",
+   "Scalene",
+   [
+    "Right-angled",
+    "Right",
+    "Right angle",
+    "Right-angle"
+   ],
+   "Acute",
+   "Obtuse"
+  ],
+  "reject": [
+   "Square",
+   "Isometric"
+  ],
+  "explanation": "Equilateral, Isosceles, Scalene, Right-angled, Acute and Obtuse.",
+  "source": "https://en.wikipedia.org/wiki/Triangle",
+  "via": "hand-written; every answer found in the Wikipedia article \"Triangle\"",
+  "familiarity": 4.55,
+  "topicViews": 35523,
+  "answerFame": 0,
+  "bestAnswers": [
+   [
+    "Equilateral",
+    null
+   ],
+   [
+    "Isosceles",
+    null
+   ],
+   [
+    "Scalene",
+    null
+   ]
+  ]
+ },
+ {
   "id": "hand-chamber-of-the-human-heart",
   "family": "hand",
   "tier": "medium",
@@ -97160,6 +105197,51 @@
    ],
    [
     "Left ventricle",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-special-card-in-uno",
+  "family": "hand",
+  "tier": "medium",
+  "category": "sport & games",
+  "question": "A special card in Uno",
+  "answers": [
+   "Skip",
+   "Reverse",
+   [
+    "Draw Two",
+    "Draw 2",
+    "Plus two",
+    "+2"
+   ],
+   "Wild",
+   [
+    "Wild Draw Four",
+    "Draw Four",
+    "Draw 4",
+    "Plus four",
+    "+4"
+   ]
+  ],
+  "explanation": "Skip, Reverse, Draw Two, Wild and Wild Draw Four.",
+  "source": "https://en.wikipedia.org/wiki/Uno_(card_game)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Uno (card game)\"",
+  "familiarity": 4.51,
+  "topicViews": 32460,
+  "answerFame": 0,
+  "bestAnswers": [
+   [
+    "Skip",
+    null
+   ],
+   [
+    "Reverse",
+    null
+   ],
+   [
+    "Draw Two",
     null
    ]
   ]
@@ -97325,6 +105407,80 @@
   ]
  },
  {
+  "id": "hand-club-in-the-old-firm-derby",
+  "family": "hand",
+  "tier": "easy",
+  "category": "sport & games",
+  "question": "A club in the Old Firm derby",
+  "answers": [
+   "Celtic",
+   "Rangers"
+  ],
+  "reject": [
+   "Hearts",
+   "Hibernian",
+   "Aberdeen"
+  ],
+  "explanation": "Celtic and Rangers.",
+  "source": "https://en.wikipedia.org/wiki/Old_Firm",
+  "via": "hand-written; every answer found in the Wikipedia article \"Old Firm\"",
+  "familiarity": 4.31,
+  "topicViews": 20643,
+  "answerFame": 0,
+  "bestAnswers": [
+   [
+    "Celtic",
+    null
+   ],
+   [
+    "Rangers",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-type-of-cloud",
+  "family": "hand",
+  "tier": "medium",
+  "category": "science",
+  "question": "A type of cloud",
+  "answers": [
+   "Cirrus",
+   "Cirrocumulus",
+   "Cirrostratus",
+   "Altocumulus",
+   "Altostratus",
+   "Nimbostratus",
+   "Stratocumulus",
+   "Stratus",
+   "Cumulus",
+   "Cumulonimbus"
+  ],
+  "reject": [
+   "Nimbus"
+  ],
+  "explanation": "10 answers, including Cirrus, Cirrocumulus, Cirrostratus, Altocumulus, Altostratus, Nimbostratus.",
+  "source": "https://en.wikipedia.org/wiki/List_of_cloud_types",
+  "via": "hand-written; every answer found in the Wikipedia article \"List of cloud types\"",
+  "familiarity": 4.28,
+  "topicViews": 19004,
+  "answerFame": 0,
+  "bestAnswers": [
+   [
+    "Cirrus",
+    null
+   ],
+   [
+    "Cirrocumulus",
+    null
+   ],
+   [
+    "Cirrostratus",
+    null
+   ]
+  ]
+ },
+ {
   "id": "hand-suspect-in-the-board-game-cluedo",
   "family": "hand",
   "tier": "medium",
@@ -97458,6 +105614,69 @@
   ]
  },
  {
+  "id": "hand-major-tectonic-plate",
+  "family": "hand",
+  "tier": "hard",
+  "category": "science",
+  "question": "A major tectonic plate",
+  "answers": [
+   [
+    "Pacific Plate",
+    "Pacific"
+   ],
+   [
+    "North American Plate",
+    "North American"
+   ],
+   [
+    "Eurasian Plate",
+    "Eurasian"
+   ],
+   [
+    "African Plate",
+    "African"
+   ],
+   [
+    "Antarctic Plate",
+    "Antarctic"
+   ],
+   [
+    "Indo-Australian Plate",
+    "Indo-Australian",
+    "Australian Plate",
+    "Australian"
+   ],
+   [
+    "South American Plate",
+    "South American"
+   ],
+   [
+    "Indian Plate",
+    "Indian"
+   ]
+  ],
+  "explanation": "Pacific Plate, North American Plate, Eurasian Plate, African Plate, Antarctic Plate, Indo-Australian Plate, South American Plate and Indian Plate.",
+  "source": "https://en.wikipedia.org/wiki/List_of_tectonic_plates",
+  "via": "hand-written; every answer found in the Wikipedia article \"List of tectonic plates\"",
+  "familiarity": 4.18,
+  "topicViews": 15209,
+  "answerFame": 0,
+  "bestAnswers": [
+   [
+    "Pacific Plate",
+    null
+   ],
+   [
+    "North American Plate",
+    null
+   ],
+   [
+    "Eurasian Plate",
+    null
+   ]
+  ]
+ },
+ {
   "id": "hand-one-of-the-four-large-moons-of-jupiter-that-galileo-discover",
   "family": "hand",
   "tier": "hard",
@@ -97494,6 +105713,52 @@
   ]
  },
  {
+  "id": "hand-suit-of-the-tarots-minor-arcana",
+  "family": "hand",
+  "tier": "hard",
+  "category": "ideas & mind",
+  "question": "A suit of the tarot's minor arcana",
+  "answers": [
+   [
+    "Wands",
+    "Batons",
+    "Rods",
+    "Staves"
+   ],
+   "Cups",
+   "Swords",
+   [
+    "Pentacles",
+    "Coins",
+    "Disks"
+   ]
+  ],
+  "reject": [
+   "Hearts",
+   "Clubs"
+  ],
+  "explanation": "Wands, cups, swords and pentacles.",
+  "source": "https://en.wikipedia.org/wiki/Minor_Arcana",
+  "via": "hand-written; every answer found in the Wikipedia article \"Minor Arcana\"",
+  "familiarity": 4.14,
+  "topicViews": 13698,
+  "answerFame": 0,
+  "bestAnswers": [
+   [
+    "Wands",
+    null
+   ],
+   [
+    "Cups",
+    null
+   ],
+   [
+    "Swords",
+    null
+   ]
+  ]
+ },
+ {
   "id": "hand-moon-of-mars",
   "family": "hand",
   "tier": "brutal",
@@ -97520,6 +105785,75 @@
    ],
    [
     "Deimos",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-ghost-in-pac-man",
+  "family": "hand",
+  "tier": "hard",
+  "category": "sport & games",
+  "question": "A ghost in Pac-Man",
+  "answers": [
+   "Blinky",
+   "Pinky",
+   "Inky",
+   "Clyde"
+  ],
+  "explanation": "Blinky, Pinky, Inky and Clyde.",
+  "source": "https://en.wikipedia.org/wiki/Ghosts_(Pac-Man)",
+  "via": "hand-written; every answer found in the Wikipedia article \"Ghosts (Pac-Man)\"",
+  "familiarity": 3.88,
+  "topicViews": 7506,
+  "answerFame": 0,
+  "bestAnswers": [
+   [
+    "Blinky",
+    null
+   ],
+   [
+    "Pinky",
+    null
+   ],
+   [
+    "Inky",
+    null
+   ]
+  ]
+ },
+ {
+  "id": "hand-layer-of-the-earth",
+  "family": "hand",
+  "tier": "easy",
+  "category": "science",
+  "question": "A layer of the Earth",
+  "answers": [
+   "Crust",
+   "Mantle",
+   [
+    "Outer core",
+    "Core"
+   ],
+   "Inner core"
+  ],
+  "explanation": "Crust, mantle, outer core and inner core.",
+  "source": "https://en.wikipedia.org/wiki/Structure_of_Earth",
+  "via": "hand-written; every answer found in the Wikipedia article \"Structure of Earth\"",
+  "familiarity": 2.67,
+  "topicViews": 471,
+  "answerFame": 0,
+  "bestAnswers": [
+   [
+    "Crust",
+    null
+   ],
+   [
+    "Mantle",
+    null
+   ],
+   [
+    "Outer core",
     null
    ]
   ]

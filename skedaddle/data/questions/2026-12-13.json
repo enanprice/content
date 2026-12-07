@@ -4,17 +4,368 @@
     "date": "2026-12-13",
     "round": 1,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A country whose name begins with I",
+    "category": "music & film",
+    "question": "A member of the Beatles",
     "answers": [
       [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
+        "John Lennon",
+        "John Winston Lennon",
+        "John Winston Ono Lennon",
+        "John Ono Lennon",
+        "Lennon"
       ],
+      [
+        "Paul McCartney",
+        "James McCartney",
+        "Macca",
+        "James Paul McCartney",
+        "Paul Ramon",
+        "Sir James Paul McCartney",
+        "Ian Iachimoe",
+        "Sir Paul McCartney",
+        "Apollo C. Vermouth",
+        "McCartney"
+      ],
+      [
+        "George Harrison",
+        "George O'Hara",
+        "Carl Harrison",
+        "Nelson Wilbury",
+        "Spike Wilbury",
+        "George O'Hara Smith",
+        "George O'Hara-Smith",
+        "George Harold Harrison",
+        "Harrison"
+      ],
+      [
+        "Ringo Starr",
+        "Richard Starkey",
+        "Richard Henry Parkin Starkey",
+        "Starr"
+      ],
+      [
+        "Pete Best",
+        "Peter Best",
+        "Randolph Peter Best",
+        "Randolph Peter Scanland",
+        "Best"
+      ],
+      [
+        "Stuart Sutcliffe",
+        "S. Sutcliffe",
+        "Stuart Fergusson Victor Sutcliffe",
+        "Sutcliffe"
+      ],
+      [
+        "Chas Newby",
+        "Charles Newby",
+        "Newby"
+      ],
+      [
+        "Tommy Moore",
+        "Thomas Henry Moore",
+        "Moore"
+      ]
+    ],
+    "reject": [
+      "Tony Moore",
+      "Paul Simon"
+    ],
+    "explanation": "John Lennon, Paul McCartney, George Harrison, Ringo Starr, Pete Best, Stuart Sutcliffe, Chas Newby and Tommy Moore.",
+    "source": "https://en.wikipedia.org/wiki/The_Beatles",
+    "bankId": "band-the-beatles"
+  },
+  {
+    "id": "2026-12-13-r02",
+    "date": "2026-12-13",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "music & film",
+    "question": "A film starring Natalie Portman",
+    "answers": [
+      "V for Vendetta",
+      [
+        "Star Wars: Episode I – The Phantom Menace",
+        "Star Wars Episode I - The Phantom Menace",
+        "Star Wars: Episode I -- The Phantom Menace",
+        "Star Wars Episode I",
+        "Star Wars Episode I: The Phantom Menace",
+        "Star Wars: Episode I - The Phantom Menace",
+        "The Phantom Menace",
+        "Star Wars",
+        "Episode I – The Phantom Menace"
+      ],
+      [
+        "Avengers: Endgame",
+        "Endgame",
+        "Avengers 4"
+      ],
+      [
+        "Star Wars: Episode III – Revenge of the Sith",
+        "Star Wars: Episode III -- Revenge of the Sith",
+        "Star Wars Episode III",
+        "Star Wars: Revenge of the Sith",
+        "Star Wars Episode III: Revenge of the Sith",
+        "Revenge of the Sith",
+        "Star Wars: Episode III - Revenge of the Sith",
+        "Star Wars",
+        "Episode III – Revenge of the Sith"
+      ],
+      [
+        "Star Wars: Episode II – Attack of the Clones",
+        "Star Wars: Episode II -- Attack of the Clones",
+        "Attack of the Clones",
+        "Star Wars Episode II: Attack of the Clones",
+        "Star Wars: Episode II - Attack of the Clones",
+        "Star Wars",
+        "Episode II – Attack of the Clones"
+      ],
+      "Thor",
+      "Black Swan",
+      [
+        "Léon: The Professional",
+        "The Professional",
+        "Léon"
+      ],
+      [
+        "Thor: The Dark World",
+        "The Dark World",
+        "Thor 2"
+      ],
+      "Heat",
+      [
+        "Thor: Love and Thunder",
+        "Thor 4",
+        "Love and Thunder"
+      ],
+      "Closer",
+      "Cold Mountain",
+      "Mars Attacks!",
+      "No Strings Attached",
+      "Annihilation",
+      "Zoolander",
+      [
+        "The Other Boleyn Girl",
+        "Other Boleyn Girl"
+      ],
+      [
+        "The Darjeeling Limited",
+        "Darjeeling Limited"
+      ],
+      "Everyone Says I Love You",
+      "Jackie",
+      "My Blueberry Nights",
+      "Paris, je t'aime",
+      "Brothers",
+      "Mr. Magorium's Wonder Emporium",
+      "May December",
+      [
+        "Goya's Ghosts",
+        "Los fantasmas de Goya"
+      ],
+      "New York, I Love You",
+      "Garden State",
+      "Your Highness",
+      "Knight of Cups",
+      "Where the Heart Is",
+      "Beautiful Girls",
+      [
+        "Song to Song",
+        "Weightless"
+      ],
+      "Anywhere but Here",
+      "Jane Got a Gun",
+      "Hotel Chevalier",
+      [
+        "Lucy in the Sky",
+        "Pale Blue Dot"
+      ],
+      [
+        "A Tale of Love and Darkness",
+        "Tale of Love and Darkness"
+      ],
+      [
+        "The Death & Life of John F. Donovan",
+        "The Death and Life of John F. Donovan",
+        "Death and Life of John F. Donovan"
+      ],
+      "Free Zone",
+      [
+        "Hesher",
+        "Rebel"
+      ],
+      "Planetarium",
+      "Vox Lux",
+      "Fountain of Youth",
+      [
+        "The Other Woman",
+        "Love and Other Impossible Pursuits",
+        "Other Woman"
+      ],
+      "The Gallerist",
+      "I'm Still Here",
+      "Developing",
+      "Good Sex",
+      [
+        "The Pulitzer at 100",
+        "Pulitzer at 100"
+      ],
+      "Pumping Black",
+      [
+        "The Weathered Underground",
+        "Weathered Underground"
+      ]
+    ],
+    "reject": [
+      "Ender's Game",
+      "The Avengers",
+      "Lion",
+      "Blackway",
+      "Zoolander 2"
+    ],
+    "explanation": "53 answers, including V for Vendetta, Star Wars: Episode I – The Phantom Menace, Avengers: Endgame, Star Wars: Episode III – Revenge of the Sith, Star Wars: Episode II – Attack of the Clones, Thor.",
+    "source": "https://en.wikipedia.org/wiki/Natalie_Portman_filmography",
+    "bankId": "actor-natalie-portman"
+  },
+  {
+    "id": "2026-12-13-r03",
+    "date": "2026-12-13",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "geography",
+    "question": "A country that borders Spain",
+    "answers": [
+      [
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
+      ],
+      [
+        "United Kingdom",
+        "UK",
+        "Britain",
+        "Great Britain",
+        "Northern Ireland",
+        "GB",
+        "GBR",
+        "G. B.",
+        "G. B. R.",
+        "G.B.",
+        "G.B.R.",
+        "U. K.",
+        "U.K.",
+        "the UK",
+        "the United Kingdom",
+        "G B",
+        "Great Britain and Northern Ireland",
+        "U K"
+      ],
+      [
+        "Portugal",
+        "República Portuguesa",
+        "POR",
+        "Portuguese Republic",
+        "PT",
+        "PRT"
+      ],
+      [
+        "Morocco",
+        "al-Maġrib",
+        "Kingdom of Morocco",
+        "Lmaġrib",
+        "Maroc",
+        "Marocco",
+        "MA",
+        "MAR"
+      ],
+      [
+        "Andorra",
+        "AND",
+        "AD",
+        "Principality of Andorra",
+        "Principality of the Valleys of Andorra"
+      ]
+    ],
+    "explanation": "5 neighbours: France, United Kingdom, Portugal, Morocco and Andorra.",
+    "source": "https://en.wikipedia.org/wiki/Spain",
+    "bankId": "borders-spain"
+  },
+  {
+    "id": "2026-12-13-r04",
+    "date": "2026-12-13",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A club in English football's 'Big Six'",
+    "answers": [
+      "Liverpool",
+      "Arsenal",
+      "Chelsea",
+      [
+        "Manchester City",
+        "Man City",
+        "City"
+      ],
+      [
+        "Manchester United",
+        "Man United",
+        "Man Utd",
+        "United"
+      ],
+      [
+        "Tottenham Hotspur",
+        "Tottenham",
+        "Spurs"
+      ]
+    ],
+    "reject": [
+      "Everton",
+      "Newcastle United",
+      "Aston Villa"
+    ],
+    "explanation": "Liverpool, Arsenal, Chelsea, Manchester City, Manchester United and Tottenham Hotspur.",
+    "source": "https://en.wikipedia.org/wiki/Big_Six_(English_football)",
+    "bankId": "hand-club-in-english-footballs-big-six"
+  },
+  {
+    "id": "2026-12-13-r05",
+    "date": "2026-12-13",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "A type of blood vessel",
+    "answers": [
+      [
+        "Vein",
+        "Veins"
+      ],
+      [
+        "Artery",
+        "Arteries"
+      ],
+      [
+        "Capillary",
+        "Capillaries"
+      ]
+    ],
+    "reject": [
+      "Nerve"
+    ],
+    "explanation": "Arteries, veins and capillaries.",
+    "source": "https://en.wikipedia.org/wiki/Blood_vessel",
+    "bankId": "hand-type-of-blood-vessel"
+  },
+  {
+    "id": "2026-12-13-r06",
+    "date": "2026-12-13",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "words",
+    "question": "A country where English is an official language",
+    "answers": [
       [
         "India",
         "Hindustan",
@@ -32,42 +383,83 @@
         "Republic of India"
       ],
       [
-        "Israel",
-        "State of Israel",
-        "IL",
-        "Yisrael",
-        "ISR"
+        "Australia",
+        "Aussieland",
+        "New Hollandia",
+        "Stralia",
+        "The Commonwealth of Australia",
+        "Down Under",
+        "Oz",
+        "Stria",
+        "Commonwealth of Australia",
+        "New Holland",
+        "Straya",
+        "Nova Hollandia",
+        "AU",
+        "AUS",
+        "'Straya"
       ],
       [
-        "Iran",
-        "IRI",
-        "IR",
-        "IRN",
-        "Islamic Rep. Iran",
-        "Islamic Republic of Iran"
+        "Canada",
+        "CA",
+        "CAN"
       ],
       [
-        "Indonesia",
-        "IDN",
-        "Republik Indonesia",
-        "ID",
-        "INA",
-        "Republic of Indonesia"
+        "United Kingdom",
+        "UK",
+        "Britain",
+        "Great Britain",
+        "Northern Ireland",
+        "GB",
+        "GBR",
+        "G. B.",
+        "G. B. R.",
+        "G.B.",
+        "G.B.R.",
+        "U. K.",
+        "U.K.",
+        "the UK",
+        "the United Kingdom",
+        "G B",
+        "Great Britain and Northern Ireland",
+        "U K"
       ],
       [
-        "Iceland",
-        "Ysland",
-        "Icelandic republic",
-        "Isl.",
-        "Republic of Iceland",
-        "IS",
-        "ISL"
+        "South Africa",
+        "SA",
+        "RSA",
+        "R.S.A.",
+        "Republic of South Africa",
+        "ZA",
+        "ZAF"
       ],
       [
-        "Iraq",
-        "IQ",
-        "Republic of Iraq",
-        "IRQ"
+        "Pakistan",
+        "PK",
+        "Islamic Republic of Pakistan",
+        "Republic of Pakistan",
+        "PAK",
+        "Hồi Quốc",
+        "Tây Hồi"
+      ],
+      [
+        "New Zealand",
+        "NZL",
+        "Aotearoa",
+        "NZ",
+        "Dominion of New Zealand",
+        "Aotearoa New Zealand",
+        "Niu Tīreni"
+      ],
+      [
+        "Nigeria",
+        "NGA",
+        "Federal Republic of Nigeria",
+        "Naija",
+        "FRN",
+        "NG",
+        "NGR",
+        "RFN"
       ],
       [
         "Ireland",
@@ -83,996 +475,573 @@
         "Éire"
       ],
       [
-        "Ivory Coast",
-        "Côte d'Ivoire",
-        "Cote d'Ivoire",
-        "Cote d'lvoire",
-        "Cote Ivoire",
-        "Cote-d'Ivoire",
-        "Côte-d'Ivoire",
-        "Republic of Cote d'Ivoire",
-        "Republic of Côte d'Ivoire",
-        "Republic of Ivory Coast",
-        "Republic of the Ivory Coast",
-        "The Ivory Coast",
-        "CI",
-        "CIV",
-        "Côte d’Ivoire"
-      ]
-    ],
-    "reject": [
-      "Indian",
-      "Erie"
-    ],
-    "explanation": "9 answers, including Italy, India, Israel, Iran, Indonesia, Iceland.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-i"
-  },
-  {
-    "id": "2026-12-13-r02",
-    "date": "2026-12-13",
-    "round": 2,
-    "difficulty": "easy",
-    "category": "history",
-    "question": "A UK prime minister",
-    "answers": [
-      [
-        "Winston Churchill",
-        "David Winter",
-        "Mr Green",
-        "Churchill",
-        "Winston Spencer Churchill",
-        "Charles Maurin",
-        "Colonel Warden",
-        "Sir Leonard Spencer",
-        "The Honourable Sir Winston Spencer Churchill",
-        "The Right Honourable Sir Winston Churchill",
-        "Sir Winston Leonard Spencer Churchill",
-        "Winston Leonard Spencer Churchill",
-        "Sir Winston Churchill",
-        "Sir Winston Leonard Spencer-Churchill",
-        "Sir Winston Spencer Churchill",
-        "Winston Leonard Spencer-Churchill",
-        "Winston S. Churchill"
+        "Kenya",
+        "Republic of Kenya",
+        "KE",
+        "KEN"
       ],
       [
-        "Margaret Thatcher",
-        "Margaret Roberts",
-        "Maggie Roberts",
-        "Roberts",
-        "Thatcher",
-        "Margaret Hilda Roberts",
-        "Baroness Thatcher of Kesteven",
-        "Lady Thatcher of Kesteven",
-        "Maggie Thatcher",
-        "Margaret Hilda Thatcher",
-        "Mrs T",
-        "Mrs Thatcher",
-        "The Iron Lady"
+        "Philippines",
+        "RP",
+        "Republic of the Philippines",
+        "Philippine Islands",
+        "The Philippines",
+        "PH",
+        "PHI",
+        "PHL"
       ],
       [
-        "Tony Blair",
-        "Anthony Blair",
-        "Anthony Charles Lynton Blair",
-        "Rt. Hon. Anthony Charles Lynton Blair",
-        "Rt. Hon. Tony Blair",
-        "Sir Anthony Charles Lynton Blair",
-        "Sir Tony Blair",
-        "Blair"
+        "Sudan",
+        "al-Sudan",
+        "as-Sudan",
+        "as-Sūdān",
+        "North Sudan",
+        "Republic of Sudan",
+        "Republic of the Sudan",
+        "Soudan",
+        "SUD",
+        "the Sudan"
       ],
       [
-        "David Cameron",
-        "David William Donald Cameron",
-        "Baron Cameron of Chipping Norton",
-        "Lord Cameron of Chipping Norton",
-        "The Right Honourable David Cameron",
-        "The Baron Cameron of Chipping Norton",
-        "The Lord Cameron of Chipping Norton",
-        "Dave Cameron",
-        "Davey Cameron",
-        "Davy Cameron",
-        "Cameron"
+        "Singapore",
+        "Garden City",
+        "SG",
+        "Lion City",
+        "Singapore City",
+        "Republic of Singapore",
+        "S'pore",
+        "SGP",
+        "SIN"
       ],
       [
-        "Boris Johnson",
-        "Johnson",
-        "Boris",
-        "Alexander Boris de Pfeffel Johnson",
-        "Bo Jo",
-        "BoJo",
-        "Bo-Jo"
+        "Malta",
+        "Republic of Malta",
+        "MLT",
+        "MT"
       ],
       [
-        "Theresa May",
-        "Baroness May of Maidenhead",
-        "PM May",
-        "PM Theresa Mary May",
-        "PM Theresa May",
-        "Prime Minister May",
-        "Prime Minister Theresa Mary May",
-        "Prime Minister Theresa May",
-        "Theresa Mary Brasier",
-        "Theresa Mary May",
-        "Theresa Brasier",
-        "May"
+        "Ghana",
+        "GH",
+        "GHA",
+        "Republic of Ghana"
       ],
       [
-        "Rishi Sunak",
-        "Sunak"
+        "Tanzania",
+        "United Republic of Tanzania",
+        "United Republic of Tanganyika and Zanzibar",
+        "TZ",
+        "TZA"
       ],
       [
-        "Benjamin Disraeli",
-        "Dizzy",
-        "Lord Beaconsfield",
-        "1st Earl of Beaconsfield Benjamin Disraeli",
-        "Disraeli"
+        "Zimbabwe",
+        "Rhodesia",
+        "ZWE",
+        "ZIM",
+        "Southern Rhodesia",
+        "Zimbabwe Rhodesia",
+        "Republic of Zimbabwe",
+        "ZW"
       ],
       [
-        "Gordon Brown",
-        "James Gordon Brown",
-        "Brown"
+        "Namibia",
+        "Republic of Namibia",
+        "NA",
+        "NAM"
       ],
       [
-        "Keir Starmer",
-        "Keir Rodney Starmer",
-        "Rt Hon. Sir Keir Starmer",
-        "Sir Keir Rodney Starmer",
-        "Sir Keir Starmer",
-        "Starmer"
+        "Botswana",
+        "Lefatshe la Botswana",
+        "Republic of Botswana",
+        "BOT",
+        "BW",
+        "BWA"
       ],
       [
-        "Liz Truss",
-        "Mary Elizabeth Truss",
-        "Truss"
+        "Cameroon",
+        "Republic of Cameroon",
+        "CM",
+        "CAM",
+        "CMR"
       ],
       [
-        "Neville Chamberlain",
-        "Arthur Neville Chamberlain",
-        "Rt. Hon. Arthur Neville Chamberlain",
-        "Chamberlain"
+        "Uganda",
+        "+256",
+        "Ouganda",
+        "Pearl of Africa",
+        "Republic of Uganda",
+        "The Republic of Uganda",
+        "Ugandah",
+        "UG",
+        "UGA"
       ],
       [
-        "David Lloyd George",
-        "George Lloyd",
-        "Earl Lloyd-George",
-        "George David Lloyd",
-        "Lord Lloyd-George",
-        "Lloyd George",
-        "George"
+        "Zambia",
+        "Zed",
+        "ZED",
+        "ZAM",
+        "Republic of Zambia",
+        "ZM",
+        "ZMB"
       ],
       [
-        "Clement Attlee",
-        "Viscount Prestwood",
-        "Clement Richard Lord Attlee",
-        "Earl Attlee",
-        "Lord Attlee",
-        "Clement Richard Attlee",
-        "Attlee"
+        "Eritrea",
+        "ERI",
+        "Ertrā",
+        "Iritriyā",
+        "State of Eritrea",
+        "ER",
+        "IRI"
       ],
       [
-        "John Major",
-        "Sir John Major",
-        "John Roy Major",
-        "Rt. Hon. Sir John Major",
-        "Major"
+        "Burundi",
+        "Gouvernement du Burundi",
+        "Republic of Burundi",
+        "Republika y'Uburundi",
+        "BDI",
+        "BI"
       ],
       [
-        "Arthur Wellesley, 1st Duke of Wellington",
-        "Wellington",
-        "Iron Duke",
-        "The Duke of Wellington",
-        "Duke of Wellington",
-        "Great Duke",
-        "1st Duke of Wellington",
-        "1st Duke of Wellington Arthur Wellesley",
-        "Arthur Wellesley Wellington 1st Duke of",
-        "Duke of Wellington Arthur Wellesley",
-        "His Grace the Duker of Wellington",
-        "Nosey",
-        "Lord Wellington",
-        "Wellesley"
+        "Rwanda",
+        "Republic of Rwanda",
+        "The Land of a Thousand Hills",
+        "RW",
+        "RWA"
       ],
       [
-        "William Ewart Gladstone",
-        "Gladstone",
-        "The Rt Hon William Ewart Gladstone",
-        "W. E. Gladstone",
-        "William Gladstone"
+        "Gambia",
+        "The Gambia",
+        "Islamic Republic of the Gambia",
+        "Republic of the Gambia",
+        "GAM",
+        "GM",
+        "GMB"
       ],
       [
-        "Harold Macmillan",
-        "1st Earl of Stockton",
-        "Earl of Stockton",
-        "Lord Stockton",
-        "Maurice Harold Macmillan",
-        "Supermac",
-        "Macmillan"
+        "Malawi",
+        "MAW",
+        "Republic of Malawi",
+        "MW",
+        "MWI"
       ],
       [
-        "Anthony Eden",
-        "Earl of Avon",
-        "Lord Avon",
-        "Sir Anthony Eden",
-        "Robert Anthony Eden",
-        "Eden"
+        "Sierra Leone",
+        "Republic of Sierra Leone",
+        "SLE"
       ],
       [
-        "James Callaghan",
-        "Jim Callaghan",
-        "Leonard James Callaghan",
-        "Lord Callaghan",
-        "Lord Callaghan of Cardiff",
-        "Callaghan"
+        "Liberia",
+        "Liber",
+        "Republic of Liberia",
+        "LBR",
+        "LR"
       ],
       [
-        "Harold Wilson",
-        "James Harold Wilson",
-        "Wilson"
+        "Papua New Guinea",
+        "PNG",
+        "Independent State of Papua New Guinea"
       ],
       [
-        "Arthur Balfour",
-        "Arthur James Balfour",
-        "1st Earl of Balfour",
-        "A. J. Balfour",
-        "first earl of Balfour",
-        "Viscount Traprain of Whittingehame",
-        "Balfour"
+        "Guyana",
+        "Co-operative Republic of Guyana",
+        "Republic of Guyana",
+        "GUY",
+        "GY"
       ],
       [
-        "Robert Walpole",
-        "Bob Lynn",
-        "Robert Orford",
-        "Sir Robert Walpole",
-        "Walpole"
+        "Eswatini",
+        "Swaziland",
+        "eSwatini",
+        "Kingdom of Swaziland",
+        "Umbuso weSwatini",
+        "SWZ",
+        "SZ",
+        "Kingdom of Eswatini"
       ],
       [
-        "Andy Burnham",
-        "Andrew Burnham",
-        "Andrew Murray Burnham",
-        "Burnham"
+        "Mauritius",
+        "Maurice",
+        "MRI",
+        "MU",
+        "Moris",
+        "Republic of Mauritius"
       ],
       [
-        "William Pitt the Younger",
-        "William Pitt",
-        "Pitt the Younger",
-        "Younger"
+        "Jamaica",
+        "JA",
+        "Commonwealth of Jamaica",
+        "JAM",
+        "JM"
       ],
       [
-        "Edward Heath",
-        "Teddy",
-        "Ted Heath",
-        "Sir Edward Richard George Heath",
-        "Heath"
+        "South Sudan",
+        "SS",
+        "Southern Sudan",
+        "SSD",
+        "Republic of South Sudan"
       ],
       [
-        "H. H. Asquith",
-        "Herbert Asquith",
-        "Herbert Henry Asquith",
-        "Asquith"
+        "Lesotho",
+        "Kingdom of Lesotho",
+        "LES",
+        "The Mountain Kingdom"
       ],
       [
-        "Stanley Baldwin",
-        "Lord Baldwin",
-        "Sir Stanley Baldwin",
-        "Baldwin"
+        "Fiji",
+        "FIJ",
+        "Viti",
+        "FJ",
+        "Fijī",
+        "Fijī Gaṇarājya",
+        "Matanitu Tugalala o Viti",
+        "Republic of Fiji",
+        "Republic of the Fiji Islands"
       ],
       [
-        "Ramsay MacDonald",
-        "J. R. M.",
-        "J. Ramsay MacDonald",
-        "J. Ramsay McDonald",
-        "James Ramsay MacDonald",
-        "MacDonald"
+        "Belize",
+        "BLZ",
+        "BZ"
       ],
       [
-        "Alec Douglas-Home",
-        "Alexander Home",
-        "Alec Dunglass",
-        "Alec Home",
-        "Alexander Dunglass",
-        "Alexander Frederick Douglas-Home",
-        "Home of the Hirsel",
-        "Lord Home",
-        "Sir Alec Douglas-Home",
-        "Douglas-Home"
+        "Bahamas",
+        "The Bahamas",
+        "BAH",
+        "BS",
+        "Bahama Islands",
+        "Commonwealth of the Bahamas",
+        "Commonwealth of The Bahamas",
+        "BHS"
       ],
       [
-        "Robert Peel",
-        "2nd Baronet Peel",
-        "Sir Robert Peel",
-        "2nd Bart. Sir Robert Peel",
-        "Peel Collection [2nd Bart.]",
-        "Peel"
+        "Barbados",
+        "BB",
+        "BAR",
+        "Barbadoes",
+        "BRB"
       ],
       [
-        "Henry John Temple, 3rd Viscount Palmerston",
-        "Henry Temple, 3rd Viscount Palmerston",
-        "Henry John Temple",
-        "Lord Palmerston",
-        "Viscount Palmerston",
-        "Palmerston",
-        "Temple"
-      ],
-      [
-        "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
-        "Robert Arthur Talbot Gascoyne-Cecil",
-        "Robert Gascoyne-Cecil",
-        "Marquess of Salisbury",
-        "Lord Salisbury",
-        "Salisbury",
-        "Gascoyne-Cecil"
-      ],
-      [
-        "George Canning",
-        "Canning"
-      ],
-      [
-        "William Pitt, 1st Earl of Chatham",
-        "Great Commoner",
-        "Pitt the Elder",
-        "The Great Commoner",
-        "William Chatham",
-        "William Pitt Earl of Chatham",
-        "William Pitt the Elder",
-        "Earl of Chatham",
-        "Lord Chatham",
-        "Chatham",
-        "Pitt"
-      ],
-      [
-        "Bonar Law",
-        "Andrew Bonar Law",
-        "Law"
-      ],
-      [
-        "John Russell, 1st Earl Russell",
-        "Finality John",
-        "Lord John Russell",
-        "Earl of Russell",
-        "Lord Russell",
-        "Russell"
-      ],
-      [
-        "George Hamilton-Gordon, 4th Earl of Aberdeen",
-        "George Gordon",
-        "Earl of Aberdeen",
-        "4th Earl of Aberdeen",
-        "George Aberdeen",
-        "George Hamilton Gordon",
-        "George Hamilton Gordon Aberdeen",
-        "Lord Aberdeen",
-        "Aberdeen",
-        "Hamilton-Gordon"
-      ],
-      [
-        "Henry Campbell-Bannerman",
-        "Sir Henry Campbell-Bannerman",
-        "Campbell-Bannerman"
-      ],
-      [
-        "Henry Pelham",
-        "Rt. Hon. Henry Pelham",
-        "Pelham"
-      ],
-      [
-        "Spencer Perceval",
-        "Perceval"
-      ],
-      [
-        "Edward Smith-Stanley, 14th Earl of Derby",
-        "Edward George Geoffrey Smith Stanley",
-        "Earl of Derby",
-        "Lord Derby",
-        "Derby",
-        "Smith-Stanley"
-      ],
-      [
-        "Spencer Compton, 1st Earl of Wilmington",
-        "Earl of Wilmington",
-        "Lord Wilmington",
-        "Wilmington",
-        "Compton"
-      ],
-      [
-        "Thomas Pelham-Holles, 1st Duke of Newcastle",
-        "Thomas Pelham-Holles, 1st Duke of Newcastle-upon-Tyne",
-        "Thomas Pelham-Holles",
-        "Duke of Newcastle",
-        "Lord Newcastle",
-        "Newcastle",
-        "Pelham-Holles"
-      ],
-      [
-        "George Grenville",
-        "Gentle Shepherd",
-        "Grenville"
-      ],
-      [
-        "Robert Jenkinson, 2nd Earl of Liverpool",
-        "Lord Liverpool",
-        "Earl of Liverpool",
-        "Liverpool",
-        "Jenkinson"
-      ],
-      [
-        "John Stuart, 3rd Earl of Bute",
-        "Stuart",
-        "John Stuart",
-        "Earl of Bute",
-        "Lord Bute",
-        "John Stuart Bute",
-        "3rd Earl of Bute John",
-        "3rd Earl of Bute John Stuart",
-        "Earl of Bute John",
-        "Earl of Bute John Stuart",
-        "Earl of John Stuart Bute",
-        "John Stuart Bute 3rd Earl of",
-        "Bute"
-      ],
-      [
-        "Charles Grey, 2nd Earl Grey",
-        "Viscount Howick",
-        "The Earl Grey",
-        "Earl of Grey",
-        "Lord Grey",
-        "Grey"
-      ],
-      [
-        "Archibald Primrose, 5th Earl of Rosebery",
-        "Archibald",
-        "Lord Dalmeny",
-        "5th Earl of Rosebery",
-        "Archibald Philip Primrose",
-        "Earl Midlothian",
-        "fifth earl of Rosebery",
-        "first earl of Midlothian",
-        "Earl of Rosebery",
-        "Lord Rosebery",
-        "Rosebery",
-        "Primrose"
-      ],
-      [
-        "William Lamb, 2nd Viscount Melbourne",
-        "Lord Melbourne",
-        "Viscount Melbourne",
-        "Melbourne",
-        "Lamb"
-      ],
-      [
-        "Henry Addington",
-        "Henry Addington, 1st Viscount Sidmouth",
-        "Addington"
-      ],
-      [
-        "William Cavendish, 4th Duke of Devonshire",
-        "William Devonshire",
-        "4th Duke of Devonshire William",
-        "Duke of Devonshire William Cavendish",
-        "Duke of Devonshire",
-        "Lord Devonshire",
-        "Devonshire",
-        "Cavendish"
-      ],
-      [
-        "William Cavendish-Bentinck, 3rd Duke of Portland",
-        "William Portland",
-        "William Titchfield",
-        "Duke of Portland",
-        "Lord Portland",
-        "Portland",
-        "Cavendish-Bentinck"
-      ],
-      [
-        "Charles Watson-Wentworth, 2nd Marquess of Rockingham",
-        "Lord Rockingham",
-        "Marquess Charles Watson-Wentworth",
-        "Marquess of Rockingham",
-        "Rockingham",
-        "Watson-Wentworth"
-      ],
-      [
-        "William Petty, 2nd Earl of Shelburne",
-        "The Earl of Sherburne",
-        "William FitzMaurice-Petty",
-        "Earl of Shelburne",
-        "Lord Shelburne",
-        "Shelburne",
-        "Petty"
-      ],
-      [
-        "Frederick North, Lord North",
-        "Frederick North, 2nd Earl of Guilford",
-        "Frederick North",
-        "Lord North",
-        "North"
-      ],
-      [
-        "Augustus FitzRoy, 3rd Duke of Grafton",
-        "Augustus FitzRoy",
-        "Augustus Henry Fitzroy",
-        "Duke of Grafton",
-        "Lord Grafton",
-        "Grafton",
-        "FitzRoy"
-      ],
-      [
-        "William Grenville, 1st Baron Grenville",
-        "William Wyndham Grenville, 1st Baron Grenville",
-        "Lord Grenville",
-        "William Grenville",
-        "William Wyndham Grenville",
-        "Baron Grenville",
-        "Grenville"
-      ],
-      [
-        "F. J. Robinson, 1st Viscount Goderich",
-        "Lord Goderich",
-        "Viscount Goderich",
-        "Goderich",
-        "Robinson"
-      ],
-      [
-        "Francis Urquhart",
-        "Urquhart"
-      ],
-      [
-        "Basil Feilding, 6th Earl of Denbigh",
-        "Earl of Denbigh",
-        "Lord Denbigh",
-        "Denbigh",
-        "Feilding"
-      ],
-      [
-        "Harriet Jones",
-        "Jones"
-      ],
-      [
-        "Jim Hacker",
-        "Hacker"
-      ],
-      [
-        "Judge McGruder",
-        "McGruder"
-      ]
-    ],
-    "reject": [
-      "Douglas Hyde"
-    ],
-    "explanation": "64 answers, including Winston Churchill, Margaret Thatcher, Tony Blair, David Cameron, Boris Johnson, Theresa May.",
-    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom",
-    "bankId": "office-a-uk-prime-minister"
-  },
-  {
-    "id": "2026-12-13-r03",
-    "date": "2026-12-13",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "geography",
-    "question": "A US state beginning with S",
-    "answers": [
-      [
-        "South Carolina",
-        "S.C.",
+        "Seychelles",
+        "Republic of Seychelles",
+        "SEY",
         "SC",
-        "S. C.",
-        "Palmetto State",
-        "State of South Carolina",
-        "US-SC"
+        "SYC"
       ],
       [
-        "South Dakota",
-        "SD",
-        "S. Dak.",
-        "S. Dakota",
-        "S.D.",
-        "SoDak",
-        "State of South Dakota",
-        "The Coyote State",
-        "The Mount Rushmore State",
-        "US-SD"
+        "Dominica",
+        "DOM",
+        "Commonwealth of Dominica",
+        "Island of Dominica",
+        "The Commonwealth of Dominica",
+        "Wai'tu kubuli",
+        "Wai‘tu kubuli",
+        "DM",
+        "DMA"
+      ],
+      [
+        "Vanuatu",
+        "VAN",
+        "Republic of Vanuatu",
+        "VU"
+      ],
+      [
+        "Nauru",
+        "Pleasant Island",
+        "Naoero",
+        "Republic of Nauru",
+        "Republic of Naoero"
+      ],
+      [
+        "Antigua and Barbuda",
+        "AG",
+        "Antigua-Barbuda",
+        "ANT",
+        "ATG",
+        "A&B",
+        "Antigua & Barbuda",
+        "Antigua–Barbuda"
+      ],
+      [
+        "Samoa",
+        "Independent State of Samoa",
+        "SAM",
+        "Western Samoa"
+      ],
+      [
+        "Tonga",
+        "TO",
+        "Kingdom of Tonga",
+        "Tonga Islands",
+        "TON",
+        "Friendly Islands",
+        "TGA"
+      ],
+      [
+        "Palau",
+        "Belau",
+        "Pellew",
+        "Peeloo",
+        "Pelew",
+        "Pelew islands",
+        "Republic of Belau",
+        "Republic of Palau"
+      ],
+      [
+        "Tuvalu",
+        "TUV",
+        "Ellice Islands"
+      ],
+      [
+        "Grenada",
+        "GRN",
+        "GD",
+        "GRD"
+      ],
+      [
+        "Kiribati",
+        "KI",
+        "Republic of Kiribati",
+        "KIR"
+      ],
+      [
+        "Trinidad and Tobago",
+        "TT",
+        "Republic of Trinidad and Tobago",
+        "Trinidad & Tobago",
+        "TRI",
+        "TTO"
+      ],
+      [
+        "Solomon Islands",
+        "the Solomon Islands",
+        "SOL"
+      ],
+      [
+        "Saint Kitts and Nevis",
+        "St Kitts and Nevis",
+        "Saint Kitts",
+        "Federation of Saint Christopher and Nevis",
+        "Federation of Saint Kitts and Nevis",
+        "Kitts & Nevis",
+        "Kitts and Nevis",
+        "Saint Christopher and Nevis",
+        "St Kitts & Nevis",
+        "St. Kitts & Nevis",
+        "St. Kitts and Nevis",
+        "KN",
+        "KNA",
+        "SKN"
+      ],
+      [
+        "Marshall Islands",
+        "Republic of the Marshall Islands",
+        "MH",
+        "MHL"
+      ],
+      [
+        "Saint Vincent and the Grenadines",
+        "St Vincent and the Grenadines",
+        "Saint Vincent",
+        "St. Vincent and the Grenadines",
+        "VC",
+        "VCT",
+        "St. Vincent",
+        "St Vincent"
+      ],
+      [
+        "Saint Lucia",
+        "St Lucia",
+        "St. Lucia",
+        "Hewanorra",
+        "Iyonola",
+        "LC",
+        "LCA"
+      ],
+      [
+        "Micronesia",
+        "Federated States of Micronesia",
+        "FSM",
+        "Fed. Sts. Micronesia",
+        "Fed. Sts. of Micronesia"
       ]
-    ],
-    "explanation": "South Carolina and South Dakota.",
-    "source": "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States",
-    "bankId": "us-letter-s"
-  },
-  {
-    "id": "2026-12-13-r04",
-    "date": "2026-12-13",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "music & film",
-    "question": "An album by Taylor Swift",
-    "answers": [
-      [
-        "Fearless",
-        "Fearless (Taylor's Version)"
-      ],
-      [
-        "1989",
-        "1989 (Taylor's Version)"
-      ],
-      "Reputation",
-      [
-        "Speak Now",
-        "Speak Now (Taylor's Version)"
-      ],
-      [
-        "Red",
-        "Red (Taylor's Version)"
-      ],
-      [
-        "Folklore",
-        "Woodvale"
-      ],
-      [
-        "Lover",
-        "Lover (Live from Paris)"
-      ],
-      "Midnights",
-      [
-        "The Life of a Showgirl",
-        "Life of a Showgirl"
-      ],
-      [
-        "The Tortured Poets Department",
-        "TTPD"
-      ],
-      "Evermore",
-      "Speak Now World Tour – Live",
-      "Live from Clear Channel Stripped 2008",
-      [
-        "Folklore: The Long Pond Studio Sessions",
-        "The Long Pond Studio Sessions"
-      ],
-      "The 1989 World Tour Live",
-      "Reputation Stadium Tour Surprise Song Playlist"
     ],
     "reject": [
-      "Love"
+      "Syria",
+      "Austria",
+      "Belarus",
+      "Niger",
+      "Brunei",
+      "Somalia",
+      "Western Sahara",
+      "Iceland",
+      "South America",
+      "Indian",
+      "Erie",
+      "Tasmania",
+      "Liguria"
     ],
-    "explanation": "21 answers, including Fearless, 1989, Reputation, Speak Now, Red, Folklore.",
-    "source": "https://en.wikipedia.org/wiki/Taylor_Swift_discography",
-    "bankId": "album-taylor-swift"
-  },
-  {
-    "id": "2026-12-13-r05",
-    "date": "2026-12-13",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film starring Audrey Hepburn",
-    "answers": [
-      "Roman Holiday",
-      "Breakfast at Tiffany's",
-      "My Fair Lady",
-      "Sabrina",
-      "Charade",
-      [
-        "The Nun's Story",
-        "Nun's Story"
-      ],
-      "Funny Face",
-      "Wait Until Dark",
-      [
-        "War and Peace",
-        "Guerra e pace"
-      ],
-      [
-        "How to Steal a Million",
-        "Venus Rising"
-      ],
-      "Love in the Afternoon",
-      "Trumbo",
-      [
-        "The Children's Hour",
-        "Children's Hour"
-      ],
-      "Two for the Road",
-      "Always",
-      "Robin and Marian",
-      [
-        "The Unforgiven",
-        "Unforgiven"
-      ],
-      [
-        "The Lavender Hill Mob",
-        "Lavender Hill Mob"
-      ],
-      "Paris When It Sizzles",
-      [
-        "I Am Not Your Negro",
-        "I'm Not Your Negro"
-      ],
-      "Bloodline",
-      "They All Laughed",
-      "Green Mansions",
-      "Dutch in Seven Lessons",
-      "Monte Carlo Baby",
-      "Laughter in Paradise",
-      "One Wild Oat",
-      [
-        "Secret People",
-        "The Secret People"
-      ],
-      "Young Wives' Tale",
-      "Love Among Thieves",
-      "Mayerling"
-    ],
-    "explanation": "31 answers, including Roman Holiday, Breakfast at Tiffany's, My Fair Lady, Sabrina, Charade, The Nun's Story.",
-    "source": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
-    "bankId": "actor-audrey-hepburn"
-  },
-  {
-    "id": "2026-12-13-r06",
-    "date": "2026-12-13",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "music & film",
-    "question": "A member of Metallica",
-    "answers": [
-      [
-        "James Hetfield",
-        "James Alan Hetfield",
-        "Papa Het",
-        "Hetfield"
-      ],
-      [
-        "Lars Ulrich",
-        "Ulrich"
-      ],
-      [
-        "Dave Mustaine",
-        "David Mustaine",
-        "David S. Mustaine",
-        "David Scott Mustaine",
-        "Mustaine"
-      ],
-      [
-        "Kirk Hammett",
-        "Kirk L. Hammett",
-        "Kirk Lee Hammett",
-        "Hammett"
-      ],
-      [
-        "Cliff Burton",
-        "Clifford Burton",
-        "Clifford Lee Burton",
-        "Burton"
-      ],
-      [
-        "Robert Trujillo",
-        "Rob Trujillo",
-        "Trujillo"
-      ],
-      [
-        "Jason Newsted",
-        "Jason Curtis Newsted",
-        "Newsted"
-      ],
-      [
-        "Ron McGovney",
-        "Ronald J. McGovney",
-        "Ronald McGovney",
-        "McGovney"
-      ],
-      [
-        "Lloyd Grant",
-        "Grant"
-      ],
-      [
-        "John Marshall",
-        "Marshall"
-      ],
-      [
-        "Jeff Warner",
-        "Woop",
-        "Warner"
-      ]
-    ],
-    "explanation": "11 answers, including James Hetfield, Lars Ulrich, Dave Mustaine, Kirk Hammett, Cliff Burton, Robert Trujillo.",
-    "source": "https://en.wikipedia.org/wiki/Metallica",
-    "bankId": "band-metallica"
+    "explanation": "58 answers, including India, Australia, Canada, United Kingdom, South Africa, Pakistan.",
+    "source": "https://en.wikipedia.org/wiki/English_language",
+    "bankId": "language-english"
   },
   {
     "id": "2026-12-13-r07",
     "date": "2026-12-13",
     "round": 7,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A country that borders Croatia",
+    "category": "maths & logic",
+    "question": "A Fibonacci number under 100",
     "answers": [
-      [
-        "Hungary",
-        "HU",
-        "HUN"
-      ],
-      [
-        "Serbia",
-        "Republika Srbija",
-        "RS",
-        "Republic of Serbia"
-      ],
-      [
-        "Bosnia and Herzegovina",
-        "Bosnia",
-        "B&H",
-        "Bosnia & Herzegovina",
-        "Bosnia and Hercegovina",
-        "Bosnia-Herzegovina",
-        "BiH"
-      ],
-      [
-        "Slovenia",
-        "SI",
-        "Slovenija",
-        "Republika Slovenija",
-        "Republic of Slovenia",
-        "SLO",
-        "SVN"
-      ],
-      [
-        "Montenegro",
-        "Republic of Montenegro",
-        "ME",
-        "MNE",
-        "Cernogoria"
-      ]
+      "1",
+      "2",
+      "3",
+      "5",
+      "0",
+      "8",
+      "13",
+      "21",
+      "34",
+      "55",
+      "89"
     ],
     "reject": [
-      "Slovakia"
+      "4",
+      "6",
+      "7",
+      "50",
+      "100"
     ],
-    "explanation": "5 neighbours: Hungary, Serbia, Bosnia and Herzegovina, Slovenia and Montenegro.",
-    "source": "https://en.wikipedia.org/wiki/Croatia",
-    "bankId": "borders-croatia"
+    "explanation": "0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55 and 89.",
+    "source": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+    "bankId": "hand-fibonacci-number-under-100"
   },
   {
     "id": "2026-12-13-r08",
     "date": "2026-12-13",
     "round": 8,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A member of Blur",
+    "category": "sport & games",
+    "question": "A Wimbledon women's singles champion of the 2000s",
     "answers": [
       [
-        "Damon Albarn",
-        "Albarn",
-        "Damon"
+        "Serena Williams",
+        "Serena"
       ],
       [
-        "Graham Coxon",
-        "Bloodwitch",
-        "Graham Leslie Coxon",
-        "SuperState",
-        "Coxon",
-        "Graham"
+        "Maria Sharapova",
+        "Sharapova"
       ],
       [
-        "Alex James",
-        "Steven Alexander James",
-        "James",
-        "Alex"
+        "Venus Williams",
+        "Venus"
       ],
       [
-        "Dave Rowntree",
-        "David Alexander De Horne Rowntree",
-        "David Rowntree",
-        "Rowntree",
-        "Dave"
+        "Amélie Mauresmo",
+        "Mauresmo",
+        "Amelie Mauresmo"
       ]
     ],
-    "explanation": "Damon Albarn, Graham Coxon, Alex James and Dave Rowntree.",
-    "source": "https://en.wikipedia.org/wiki/Blur_(band)",
-    "bankId": "band-blur-band"
+    "reject": [
+      "Williams"
+    ],
+    "explanation": "Venus Williams (five), Serena Williams (three), Sharapova and Mauresmo.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wimbledon_ladies'_singles_champions",
+    "bankId": "hand-wimbledon-womens-singles-champion-of-the-2000s"
   },
   {
     "id": "2026-12-13-r09",
     "date": "2026-12-13",
     "round": 9,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A country that borders Paraguay",
+    "category": "science",
+    "question": "A chemical element with a one-letter symbol",
     "answers": [
+      "Hydrogen",
+      "Oxygen",
+      "Carbon",
+      "Nitrogen",
       [
-        "Brazil",
-        "BR",
-        "Federative Republic of Brazil",
-        "Brasil",
-        "BRA"
+        "Sulfur",
+        "Sulphur"
       ],
-      [
-        "Argentina",
-        "ARG",
-        "Argentine Republic",
-        "AR",
-        "Republic of Argentina",
-        "Republica Argentina"
-      ],
-      [
-        "Bolivia",
-        "Plurinational State of Bolivia",
-        "Republic of Bolivia",
-        "BO",
-        "BOL"
-      ]
+      "Potassium",
+      "Fluorine",
+      "Phosphorus",
+      "Uranium",
+      "Boron",
+      "Iodine",
+      "Vanadium",
+      "Tungsten",
+      "Yttrium"
     ],
-    "explanation": "3 neighbours: Brazil, Argentina and Bolivia.",
-    "source": "https://en.wikipedia.org/wiki/Paraguay",
-    "bankId": "borders-paraguay"
+    "reject": [
+      "Helium",
+      "Iron",
+      "Sodium"
+    ],
+    "explanation": "14 answers, including Hydrogen, Oxygen, Carbon, Nitrogen, Sulfur, Potassium.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_symbol",
+    "bankId": "hand-chemical-element-with-a-one-letter-symbol"
   },
   {
     "id": "2026-12-13-r10",
     "date": "2026-12-13",
     "round": 10,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "An actor who has played Superman",
+    "category": "food & drink",
+    "question": "An ingredient in a White Russian",
     "answers": [
+      "Vodka",
       [
-        "Henry Cavill",
-        "Cavill"
+        "Cream",
+        "Milk"
       ],
       [
-        "Christopher Reeve",
-        "Reeve"
-      ],
-      [
-        "Tom Welling",
-        "Welling"
-      ],
-      [
-        "Brandon Routh",
-        "Routh"
-      ],
-      [
-        "Tyler Hoechlin",
-        "Hoechlin"
-      ],
-      [
-        "Dean Cain",
-        "Cain"
-      ],
-      [
-        "David Corenswet",
-        "Corenswet"
-      ],
-      [
-        "George Reeves",
-        "Reeves"
-      ],
-      "Kirk Alyn"
+        "Coffee liqueur",
+        "Kahlúa",
+        "Kahlua"
+      ]
     ],
     "reject": [
-      "Ben Affleck"
+      "Gin",
+      "Rum"
     ],
-    "explanation": "Reeve, Routh, Cavill and Corenswet in film; Reeves, Cain, Welling and Hoechlin on TV.",
-    "source": "https://en.wikipedia.org/wiki/Superman_(franchise)",
-    "bankId": "hand-actor-who-has-played-superman"
+    "explanation": "Vodka, coffee liqueur and cream.",
+    "source": "https://en.wikipedia.org/wiki/White_Russian_(cocktail)",
+    "bankId": "hand-ingredient-in-a-white-russian"
   },
   {
     "id": "2026-12-13-r11",
     "date": "2026-12-13",
     "round": 11,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "One of the Channel Islands",
+    "category": "sport & games",
+    "question": "A Formula One world champion of the 1980s",
     "answers": [
-      "Jersey",
-      "Sark",
-      "Alderney",
-      "Herm",
-      "Guernsey",
-      "Jethou",
-      "Brecqhou",
-      "Lihou"
+      [
+        "Ayrton Senna",
+        "Senna"
+      ],
+      [
+        "Niki Lauda",
+        "Lauda"
+      ],
+      [
+        "Alain Prost",
+        "Prost"
+      ],
+      [
+        "Nelson Piquet",
+        "Piquet"
+      ],
+      "Keke Rosberg",
+      "Alan Jones"
     ],
     "reject": [
-      "Isle of Man",
-      "Isle of Wight"
+      "Nigel Mansell",
+      "Mansell"
     ],
-    "explanation": "Jersey, Guernsey, Alderney, Sark and Herm, and a few smaller ones.",
-    "source": "https://en.wikipedia.org/wiki/Channel_Islands",
-    "bankId": "hand-one-of-the-channel-islands"
+    "explanation": "Jones, Piquet, Rosberg, Lauda, Prost and Senna. Mansell had to wait until 1992.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
+    "bankId": "hand-formula-one-world-champion-of-the-1980s"
   },
   {
     "id": "2026-12-13-r12",
@@ -1080,154 +1049,263 @@
     "round": 12,
     "difficulty": "hard",
     "category": "music & film",
-    "question": "A film directed by Woody Allen",
+    "question": "A film starring Humphrey Bogart",
     "answers": [
-      "Annie Hall",
-      "Midnight in Paris",
-      "Manhattan",
-      "Hannah and Her Sisters",
-      "Vicky Cristina Barcelona",
-      "Blue Jasmine",
+      "Casablanca",
       [
-        "The Purple Rose of Cairo",
-        "Purple Rose of Cairo"
-      ],
-      "Match Point",
-      "Crimes and Misdemeanors",
-      "Sleeper",
-      "Bullets Over Broadway",
-      "Everyone Says I Love You",
-      "Zelig",
-      "Celebrity",
-      "Manhattan Murder Mystery",
-      "Take the Money and Run",
-      "Mighty Aphrodite",
-      "Magic in the Moonlight",
-      "To Rome with Love",
-      "Love and Death",
-      "Café Society",
-      "Deconstructing Harry",
-      "Bananas",
-      "Radio Days",
-      "You Will Meet a Tall Dark Stranger",
-      "Irrational Man",
-      [
-        "The Curse of the Jade Scorpion",
-        "Curse of the Jade Scorpion"
-      ],
-      "Scoop",
-      "Broadway Danny Rose",
-      "Cassandra's Dream",
-      "Husbands and Wives",
-      "A Rainy Day in New York",
-      "Whatever Works",
-      "Sweet and Lowdown",
-      "Interiors",
-      "Stardust Memories",
-      "Alice",
-      "Wonder Wheel",
-      [
-        "A Midsummer Night's Sex Comedy",
-        "Midsummer Night's Sex Comedy"
-      ],
-      "Shadows and Fog",
-      "Hollywood Ending",
-      "Small Time Crooks",
-      "Anything Else",
-      "What's Up, Tiger Lily?",
-      "New York Stories",
-      "Melinda and Melinda",
-      "Another Woman",
-      "September",
-      "Rifkin's Festival",
-      "Don't Drink the Water",
-      [
-        "Coup de Chance",
-        "Coup de chance"
+        "The African Queen",
+        "African Queen"
       ],
       [
-        "Men of Crisis: The Harvey Wallinger Story",
-        "Men of Crisis",
-        "The Harvey Wallinger Story"
-      ]
+        "The Maltese Falcon",
+        "Maltese Falcon"
+      ],
+      "Sabrina",
+      [
+        "The Treasure of the Sierra Madre",
+        "Treasure of the Sierra Madre"
+      ],
+      [
+        "The Big Sleep",
+        "Big Sleep"
+      ],
+      "To Have and Have Not",
+      [
+        "The Barefoot Contessa",
+        "Barefoot Contessa"
+      ],
+      "Angels with Dirty Faces",
+      "Key Largo",
+      "Trumbo",
+      [
+        "The Caine Mutiny",
+        "Caine Mutiny"
+      ],
+      "Dark Victory",
+      "We're No Angels",
+      "Dark Passage",
+      "Beat the Devil",
+      [
+        "The Petrified Forest",
+        "Petrified Forest",
+        "'' The Petrified Forest ''"
+      ],
+      "High Sierra",
+      [
+        "The Roaring Twenties",
+        "Roaring Twenties"
+      ],
+      "In a Lonely Place",
+      [
+        "The Harder They Fall",
+        "Harder They Fall"
+      ],
+      "Dead End",
+      [
+        "Marked Woman",
+        "'' Marked Woman ''"
+      ],
+      "Across the Pacific",
+      "Sahara",
+      [
+        "The Desperate Hours",
+        "Desperate Hours"
+      ],
+      "Passage to Marseille",
+      "They Drive by Night",
+      "Dead Reckoning",
+      "Dead Men Don't Wear Plaid",
+      "Virginia City",
+      "Road to Bali",
+      [
+        "Knock on Any Door",
+        "'' Knock on Any Door ''"
+      ],
+      "Kid Galahad",
+      [
+        "Bad Sister",
+        "The Bad Sister"
+      ],
+      [
+        "The Left Hand of God",
+        "Left Hand of God"
+      ],
+      "Tokyo Joe",
+      "Invisible Stripes",
+      "All Through the Night",
+      [
+        "The Two Mrs. Carrolls",
+        "Two Mrs. Carrolls"
+      ],
+      "Battle Circus",
+      "Three on a Match",
+      "Deadline – U.S.A.",
+      "Bullets or Ballots",
+      "Up the River",
+      [
+        "The Happy Ending",
+        "Happy Ending"
+      ],
+      "Action in the North Atlantic",
+      [
+        "The Enforcer",
+        "Enforcer"
+      ],
+      "Conflict",
+      "Sirocco",
+      [
+        "The Amazing Dr. Clitterhouse",
+        "Amazing Dr. Clitterhouse"
+      ],
+      "Chain Lightning",
+      "San Quentin",
+      [
+        "The Oklahoma Kid",
+        "Oklahoma Kid"
+      ],
+      "Midnight",
+      "Black Legion",
+      "Brother Orchid",
+      "Thank Your Lucky Stars",
+      "You Can't Get Away with Murder",
+      [
+        "The Return of Doctor X",
+        "Return of Doctor X"
+      ],
+      "Stand-In",
+      [
+        "The Great O'Malley",
+        "Great O'Malley",
+        "Rise of the O'Malleys",
+        "The Rise of the O'Malleys"
+      ],
+      [
+        "The Wagons Roll at Night",
+        "Wagons Roll at Night"
+      ],
+      "China Clipper",
+      [
+        "A Devil with Women",
+        "Devil with Women"
+      ],
+      [
+        "The Big Shot",
+        "Big Shot"
+      ],
+      "It All Came True",
+      "Big City Blues",
+      "Racket Busters",
+      [
+        "A Holy Terror",
+        "Holy Terror"
+      ],
+      "King of the Underworld",
+      [
+        "The Dancing Town",
+        "Dancing Town"
+      ],
+      "Brother, Can You Spare a Dime?",
+      "Body and Soul",
+      "Isle of Fury",
+      "Crime School",
+      "Swing Your Lady",
+      "Always Together",
+      "Broadway's Like That",
+      "Love Affair",
+      "Reagan",
+      "Two Against the World",
+      "Swingtime in the Movies",
+      "I.O.U.S.A.",
+      [
+        "Imaginary Witness",
+        "Hollywood and the Holocaust"
+      ],
+      "Hollywood Without Make-Up"
     ],
-    "explanation": "52 answers, including Annie Hall, Midnight in Paris, Manhattan, Hannah and Her Sisters, Vicky Cristina Barcelona, Blue Jasmine.",
-    "source": "https://en.wikipedia.org/wiki/Woody_Allen_filmography",
-    "bankId": "director-woody-allen"
+    "reject": [
+      "The Big Short"
+    ],
+    "explanation": "86 answers, including Casablanca, The African Queen, The Maltese Falcon, Sabrina, The Treasure of the Sierra Madre, The Big Sleep.",
+    "source": "https://en.wikipedia.org/wiki/Humphrey_Bogart",
+    "bankId": "actor-humphrey-bogart"
   },
   {
     "id": "2026-12-13-r13",
     "date": "2026-12-13",
     "round": 13,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A Best Director Oscar winner in the 1990s",
+    "category": "geography",
+    "question": "A country that borders Laos",
     "answers": [
       [
-        "Steven Spielberg",
-        "Spielberg",
-        "Steven Allan Spielberg"
+        "China",
+        "People's Republic of China",
+        "Red China",
+        "PRC",
+        "Communist China",
+        "China PR",
+        "P.R.C.",
+        "PR China",
+        "The PRC",
+        "the People's Republic of China",
+        "Zhongguo"
       ],
       [
-        "Clint Eastwood",
-        "Clinton Eastwood",
-        "Clinton Eastwood Jr.",
-        "Eastwood"
+        "Vietnam",
+        "Viet Nam",
+        "VNM",
+        "SRV",
+        "VN",
+        "VIE",
+        "Socialist Republic of Viet Nam",
+        "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+        "Socialist Republic of Vietnam",
+        "Việt Nam"
       ],
       [
-        "James Cameron",
-        "James Francis Cameron",
-        "Jim Cameron",
-        "Cameron"
+        "Thailand",
+        "Thai",
+        "Siam",
+        "TH",
+        "Kingdom of Siam",
+        "Kingdom of Thailand",
+        "THA",
+        "The Kingdom of Siam",
+        "The Kingdom of Thailand",
+        "Prathet Thai",
+        "Ratcha-anachak Thai"
       ],
       [
-        "Mel Gibson",
-        "Mel Colm-Cille Gerard Gibson",
-        "Mel Columcille Gerard Gibson",
-        "Gibson"
+        "Cambodia",
+        "Kamboja",
+        "Kingdom of Cambodia",
+        "Camboya",
+        "Campuchia",
+        "Kambodzha",
+        "Kampuchea",
+        "KH",
+        "KHM",
+        "KKH"
       ],
       [
-        "Kevin Costner",
-        "Kevin Michael Costner",
-        "Costner"
-      ],
-      [
-        "Oliver Stone",
-        "William Oliver Stone",
-        "Stone"
-      ],
-      [
-        "Robert Zemeckis",
-        "Robert L. Zemeckis",
-        "Robert Lee Zemeckis",
-        "Zemeckis"
-      ],
-      [
-        "Jonathan Demme",
-        "Robert Jonathan Demme",
-        "Demme"
-      ],
-      [
-        "Sam Mendes",
-        "Samuel Alexander \"Sam\" Mendes",
-        "Sir Samuel Alexander Mendes",
-        "Samuel Alexander Mendes",
-        "Mendes"
-      ],
-      [
-        "Anthony Minghella",
-        "Anthony Mingella",
-        "Minghella"
-      ],
-      [
-        "Barry Levinson",
-        "Barry Lee Levinson",
-        "Levinson"
+        "Myanmar",
+        "Burma",
+        "MMR",
+        "MM",
+        "Union of Burma",
+        "Birma",
+        "Birmania",
+        "BUR",
+        "Republic of the Union of Myanmar",
+        "MYA"
       ]
     ],
-    "explanation": "11 answers, including Steven Spielberg, Clint Eastwood, James Cameron, Mel Gibson, Kevin Costner, Oliver Stone.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Director",
-    "bankId": "oscar-academy-award-for-best-director-1990"
+    "reject": [
+      "Vienna"
+    ],
+    "explanation": "5 neighbours: China, Vietnam, Thailand, Cambodia and Myanmar.",
+    "source": "https://en.wikipedia.org/wiki/Laos",
+    "bankId": "borders-laos"
   },
   {
     "id": "2026-12-13-r14",
@@ -1235,62 +1313,34 @@
     "round": 14,
     "difficulty": "hard",
     "category": "music & film",
-    "question": "A Best Actor Oscar winner in the 2020s",
+    "question": "An album by Oasis",
     "answers": [
+      "Definitely Maybe",
+      "(What's the Story) Morning Glory?",
+      "Standing on the Shoulder of Giants",
+      "Be Here Now",
       [
-        "Will Smith",
-        "The Fresh Prince",
-        "Willard Carroll Smith II",
-        "Willard Smith",
-        "Smith"
+        "Don't Believe the Truth",
+        "Guess God Thinks I'm Abel"
       ],
       [
-        "Anthony Hopkins",
-        "Sir Anthony Philip Hopkins",
-        "Philip Anthony Hopkins",
-        "Sir Anthony Hopkins",
-        "Sir Philip Anthony Hopkins",
-        "Hopkins"
+        "Dig Out Your Soul",
+        "DOYS"
       ],
-      [
-        "Joaquin Phoenix",
-        "Leaf Rafael Phoenix",
-        "Joaquin Bottom",
-        "Joaquin Rafael Bottom",
-        "Joaquin Rafael Phoenix",
-        "Leaf Phoenix",
-        "Phoenix"
-      ],
-      [
-        "Cillian Murphy",
-        "Murphy"
-      ],
-      [
-        "Brendan Fraser",
-        "Brendan James Fraser",
-        "Fraser"
-      ],
-      [
-        "Rami Malek",
-        "Rami Said Malek",
-        "Malek"
-      ],
-      [
-        "Adrien Brody",
-        "Adrien Nicholas Brody",
-        "Brody"
-      ],
-      [
-        "Michael B. Jordan",
-        "Michael Jordan",
-        "Michael Bakari Jordan",
-        "Michael B Jordan",
-        "Jordan"
-      ]
+      "Heathen Chemistry",
+      "The Masterplan",
+      "Familiar to Millions",
+      "Stop the Clocks",
+      "Time Flies... 1994–2009",
+      "...There and Then",
+      "Knebworth 1996",
+      "Wibbling Rivalry",
+      "Live Demonstration",
+      "Be Here Now Acoustic Collection"
     ],
-    "explanation": "Will Smith, Anthony Hopkins, Joaquin Phoenix, Cillian Murphy, Brendan Fraser, Rami Malek, Adrien Brody and Michael B. Jordan.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actor",
-    "bankId": "oscar-academy-award-for-best-actor-2020"
+    "explanation": "16 answers, including Definitely Maybe, (What's the Story) Morning Glory?, Standing on the Shoulder of Giants, Be Here Now, Don't Believe the Truth, Dig Out Your Soul.",
+    "source": "https://en.wikipedia.org/wiki/Oasis_(band)",
+    "bankId": "album-oasis-band"
   },
   {
     "id": "2026-12-13-r15",
@@ -1298,48 +1348,62 @@
     "round": 15,
     "difficulty": "hard",
     "category": "science",
-    "question": "An element that is liquid at room temperature",
+    "question": "A lobe of the brain",
     "answers": [
-      "Bromine",
-      "Mercury"
+      [
+        "Occipital lobe",
+        "Occipital"
+      ],
+      [
+        "Frontal lobe",
+        "Frontal"
+      ],
+      [
+        "Parietal lobe",
+        "Parietal"
+      ],
+      [
+        "Temporal lobe",
+        "Temporal"
+      ],
+      [
+        "Insular cortex",
+        "Insula",
+        "Insular lobe"
+      ],
+      [
+        "Limbic lobe",
+        "Limbic"
+      ]
     ],
     "reject": [
-      "Water",
-      "Gallium"
+      "Cerebellum"
     ],
-    "explanation": "Only two: mercury and bromine.",
-    "source": "https://en.wikipedia.org/wiki/Bromine",
-    "bankId": "hand-element-that-is-liquid-at-room-temperature"
+    "explanation": "Frontal, parietal, temporal and occipital, plus the insula and limbic lobe in some schemes.",
+    "source": "https://en.wikipedia.org/wiki/Lobes_of_the_brain",
+    "bankId": "hand-lobe-of-the-brain"
   },
   {
     "id": "2026-12-13-r16",
     "date": "2026-12-13",
     "round": 16,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders Washington",
+    "category": "music & film",
+    "question": "An album by Amy Winehouse",
     "answers": [
+      "Back to Black",
+      "Frank",
       [
-        "Oregon",
-        "OR",
-        "Ore.",
-        "Oreg.",
-        "State of Oregon",
-        "The Beaver State",
-        "US-OR"
-      ],
-      [
-        "Idaho",
-        "ID",
-        "Gem State",
-        "Potato State",
-        "State of Idaho",
-        "US-ID"
+        "Lioness: Hidden Treasures",
+        "Hidden Treasures"
       ]
     ],
-    "explanation": "Oregon and Idaho.",
-    "source": "https://en.wikipedia.org/wiki/Washington_(state)",
-    "bankId": "us-border-washington"
+    "reject": [
+      "Back in Black"
+    ],
+    "explanation": "Back to Black, Frank and Lioness: Hidden Treasures.",
+    "source": "https://en.wikipedia.org/wiki/Amy_Winehouse_discography",
+    "bankId": "album-amy-winehouse"
   },
   {
     "id": "2026-12-13-r17",
@@ -1347,7 +1411,48 @@
     "round": 17,
     "difficulty": "brutal",
     "category": "geography",
-    "question": "A country the Tigris flows through",
+    "question": "A US state that borders Louisiana",
+    "answers": [
+      [
+        "Texas",
+        "Lone Star State",
+        "State of Texas",
+        "Tex.",
+        "US-TX",
+        "TX"
+      ],
+      [
+        "Arkansas",
+        "AR",
+        "AR-kən-saw",
+        "Ark.",
+        "Arkansaw",
+        "Arkensaw",
+        "ARkənsaw",
+        "State of Arkansas",
+        "The Natural State",
+        "US-AR"
+      ],
+      [
+        "Mississippi",
+        "MS",
+        "Magnolia State",
+        "Miss.",
+        "State of Mississippi",
+        "US-MS"
+      ]
+    ],
+    "explanation": "Texas, Arkansas and Mississippi.",
+    "source": "https://en.wikipedia.org/wiki/Louisiana",
+    "bankId": "us-border-louisiana"
+  },
+  {
+    "id": "2026-12-13-r18",
+    "date": "2026-12-13",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A country the Euphrates flows through",
     "answers": [
       [
         "Turkey",
@@ -1376,151 +1481,121 @@
       "Iran"
     ],
     "explanation": "Turkey, Iraq and Syria.",
-    "source": "https://en.wikipedia.org/wiki/Tigris",
-    "bankId": "river-tigris"
-  },
-  {
-    "id": "2026-12-13-r18",
-    "date": "2026-12-13",
-    "round": 18,
-    "difficulty": "brutal",
-    "category": "history",
-    "question": "A German winner of the Nobel Prize in Literature",
-    "answers": [
-      [
-        "Hermann Hesse",
-        "Hermann Karl Hesse",
-        "Hh. Hesse",
-        "Herman Hesse",
-        "Hesse"
-      ],
-      [
-        "Günter Grass",
-        "Gunter Grass",
-        "Günter Graß",
-        "Günter Wilhelm Graß",
-        "Günter Wilhelm Grass",
-        "Grass"
-      ],
-      [
-        "Herta Müller",
-        "H. Müller",
-        "H. Muller",
-        "H. Mueller",
-        "Herta Mueller",
-        "Herta Muller",
-        "Müller"
-      ],
-      [
-        "Theodor Mommsen",
-        "Christian Mommsen",
-        "Mommsen",
-        "T. Mommsen",
-        "Theodore Mommsen",
-        "Christian Matthias Theodor Mommsen"
-      ],
-      [
-        "Gerhart Hauptmann",
-        "Gerhart Johann Robert Hauptmann",
-        "Hauptmann"
-      ],
-      [
-        "Heinrich Böll",
-        "Heinrich Boll",
-        "Heinrich Theodor Boll",
-        "Heinrich Theodor Böll",
-        "Böll"
-      ],
-      [
-        "Nelly Sachs",
-        "Leonie Sachs",
-        "Sachs"
-      ],
-      [
-        "Imre Kertész",
-        "I. K.",
-        "I. Kertes",
-        "I. Kertesz",
-        "I. Kertész",
-        "Imne K'erŭt'esŭ",
-        "Imra Kirtīs",
-        "Imre Kertes",
-        "Imrje Kjertijes",
-        "Imure Kerutēsu",
-        "Imre Kertesz",
-        "Kertész"
-      ],
-      [
-        "Rudolf Christoph Eucken",
-        "Rudolf Eucken",
-        "Eucken"
-      ],
-      [
-        "Shmuel Yosef Agnon",
-        "Sh'muel Yoseph Agnon",
-        "Samuel Josef Agnon",
-        "Samuel Joseph Agnon",
-        "Agnon"
-      ]
-    ],
-    "explanation": "10 answers, including Hermann Hesse, Günter Grass, Herta Müller, Theodor Mommsen, Gerhart Hauptmann, Heinrich Böll.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates",
-    "bankId": "nobel-a-german-winner-of-the-nobel-prize-in-literature"
+    "source": "https://en.wikipedia.org/wiki/Euphrates",
+    "bankId": "river-euphrates"
   },
   {
     "id": "2026-12-13-r19",
     "date": "2026-12-13",
     "round": 19,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "A book by E. M. Forster",
+    "category": "geography",
+    "question": "A US state that borders Connecticut",
     "answers": [
       [
-        "A Passage to India",
-        "Passage to India"
+        "New York",
+        "Empire State",
+        "The Empire State",
+        "New York state",
+        "NY",
+        "NY state",
+        "NYS",
+        "State of New York",
+        "US-NY"
       ],
       [
-        "A Room with a View",
-        "Room with a View"
+        "Massachusetts",
+        "MA",
+        "Mass.",
+        "Bay State",
+        "Commonwealth of Massachusetts",
+        "6th State",
+        "Commonwealth of MA",
+        "Massachusetts state",
+        "Masshole Commonwealth",
+        "State of Massachusetts",
+        "Taxachusetts",
+        "The Bay State",
+        "The Commonwealth of Massachusetts",
+        "US-MA"
       ],
-      "Maurice",
-      "Howards End",
-      "The Machine Stops",
-      "Where Angels Fear to Tread",
-      "The Longest Journey",
-      "The Hill of Devi",
-      "The Eternal Moment",
-      "The Life to Come",
-      "The Other Boat",
-      "The Other Side of the Hedge",
-      "The Classical Annex",
-      "Two Cheers for Democracy",
-      "Abinger Harvest",
-      "Talking to India",
-      "The Celestial Omnibus"
+      [
+        "Rhode Island",
+        "RI",
+        "13th State",
+        "Little Rhody",
+        "Ocean State",
+        "Providence Plantations",
+        "Rhode Island and Providence Plantations",
+        "Rhode Island State",
+        "Road Island",
+        "State of Rhode Island",
+        "The Ocean State",
+        "US-RI",
+        "Little Rhodie"
+      ]
     ],
-    "explanation": "17 answers, including A Passage to India, A Room with a View, Maurice, Howards End, The Machine Stops, Where Angels Fear to Tread.",
-    "source": "https://en.wikipedia.org/wiki/E._M._Forster",
-    "bankId": "author-e-m-forster"
+    "reject": [
+      "Newport"
+    ],
+    "explanation": "New York, Massachusetts and Rhode Island.",
+    "source": "https://en.wikipedia.org/wiki/Connecticut",
+    "bankId": "us-border-connecticut"
   },
   {
     "id": "2026-12-13-r20",
     "date": "2026-12-13",
     "round": 20,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film directed by Andrea Arnold",
+    "category": "geography",
+    "question": "A country the Colorado flows through",
     "answers": [
-      "Fish Tank",
-      "American Honey",
-      "Bird",
-      "Red Road",
-      "Wuthering Heights",
-      "Wasp",
-      "Cow"
+      [
+        "United States",
+        "USA",
+        "US",
+        "America",
+        "United States of America",
+        "the United States",
+        "the USA",
+        "the States",
+        "the U.S.",
+        "the U.S. of A",
+        "the U.S. of America",
+        "Murica",
+        "Merica",
+        "U.S.A.",
+        "the U.S.A.",
+        "the United States of America",
+        "the US",
+        "the US of A",
+        "the US of America",
+        "U. S.",
+        "U. S. A.",
+        "U.S. of America",
+        "US of A",
+        "US of America",
+        "U.S.",
+        "EUA",
+        "'Murica"
+      ],
+      [
+        "Mexico",
+        "United States of Mexico",
+        "United Mexican States",
+        "MXN",
+        "MX",
+        "Mexican Republic",
+        "Mexican United States",
+        "US of M",
+        "MEX"
+      ]
     ],
-    "explanation": "Fish Tank, American Honey, Bird, Red Road, Wuthering Heights, Wasp and Cow.",
-    "source": "https://en.wikipedia.org/wiki/Andrea_Arnold",
-    "bankId": "director-andrea-arnold"
+    "reject": [
+      "Africa"
+    ],
+    "explanation": "United States and Mexico.",
+    "source": "https://en.wikipedia.org/wiki/Colorado_River",
+    "bankId": "river-colorado-river"
   }
 ]

@@ -49,7 +49,7 @@ async function rawArticle(title) {
       if (res.status === 404) { writeFileSync(file, ""); return ""; }
       if (res.ok) text = await res.text(); else await sleep(2000 * (i + 1));
     }
-    if (text == null) throw new Error(`couldn't fetch ${title}`);
+    if (text == null) return null;                     // rate-limited: the question is left out this time
     await sleep(150);
     const redirect = /^#REDIRECT\s*\[\[([^\]|#]+)/i.exec(text);
     if (!redirect) { writeFileSync(file, text); return text; }
@@ -101,7 +101,9 @@ async function handWritten() {
   const out = [], dropped = [];
   for (const [tier, category, question, answers, reject, source, explanation] of hand) {
     const as = answers.map(a => { const list = [a].flat(); return { display: list[0], spellings: list, title: null }; });
-    const text = plain(await rawArticle(source));
+    const raw = await rawArticle(source);
+    if (raw == null) { dropped.push(`${question}: couldn't fetch "${source}" (try again later)`); continue; }
+    const text = plain(raw);
     const missing = missingFrom(text, as);
     if (missing.length) { dropped.push(`${question}: not in "${source}": ${missing.join(", ")}`); continue; }
     out.push({ id: "hand-" + normalize(question).replace(/ /g, "-").slice(0, 60), family: "hand", tier, category, question, topic: source, answers: as,
