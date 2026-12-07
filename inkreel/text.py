@@ -8,7 +8,7 @@ line break with a newline ("\\n" in JSON).
 from dataclasses import dataclass
 from functools import lru_cache
 
-from PIL import ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from inkreel.settings import HEIGHT, WIDTH
 
@@ -105,3 +105,40 @@ def layout(text, settings):
     result.too_wide = too_wide
     result.fits_band = box_h <= band_bottom - band_top
     return result
+
+
+# --------------------------------------------------------------------------
+# drawing
+
+SHADOW_BLUR = 14
+SHADOW_OFFSET = 8
+SHADOW_ALPHA = 80  # out of 255
+
+
+def render_card(text, settings):
+    """Draw the paper box with its text and a soft shadow, as a transparent image.
+
+    Returns (image, left, top): where to paste it in the frame.
+    """
+    lay = layout(text, settings)
+    font = load_font(settings.font, settings.font_size)
+    margin = SHADOW_BLUR * 2 + SHADOW_OFFSET
+    w, h = lay.box_w + 2 * margin, lay.box_h + 2 * margin
+    radius = round(22 * settings.font_size / 84)
+
+    shadow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle(
+        (margin, margin + SHADOW_OFFSET, margin + lay.box_w, margin + lay.box_h + SHADOW_OFFSET),
+        radius=radius, fill=(0, 0, 0, SHADOW_ALPHA),
+    )
+    card = shadow.filter(ImageFilter.GaussianBlur(SHADOW_BLUR))
+
+    draw = ImageDraw.Draw(card)
+    draw.rounded_rectangle(
+        (margin, margin, margin + lay.box_w, margin + lay.box_h),
+        radius=radius, fill=settings.paper,
+    )
+    for i, line in enumerate(lay.lines):
+        cy = margin + lay.pad_y + lay.line_h * (i + 0.5)
+        draw.text((w / 2, cy), line, font=font, fill=settings.ink, anchor="mm")
+    return card, lay.x - margin, lay.y - margin

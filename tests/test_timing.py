@@ -52,3 +52,40 @@ def test_text_box_starts_at_top_of_safe_area():
     assert lay.y == round(0.15 * 1920)
     lay = layout("Hello", Settings(text_position="bottom"))
     assert lay.y + lay.box_h == round(0.70 * 1920)
+
+
+# ---- text animation timing ----
+
+from inkreel.render import text_state  # noqa: E402
+
+
+def test_first_frame_shows_its_text_fully(project):
+    """Frame 0 is the thumbnail and the loop target: no fade-in there."""
+    sb, _ = load(project())
+    assert text_state(sb.shots[0], 0) == (1.0, 0)
+
+
+def test_text_animates_in_on_a_cut(project):
+    sb, _ = load(project())
+    s2 = sb.shots[1]  # starts at frame 90
+    opacity, drop = text_state(s2, 90)
+    assert 0 < opacity < 1 and drop > 0
+    assert text_state(s2, 90 + 8) == (1.0, 0)  # settled after 0.25 s
+
+
+def test_text_running_to_the_cut_does_not_fade(project):
+    sb, _ = load(project())
+    s3 = sb.shots[2]
+    assert text_state(s3, s3.end_frame - 1) == (1.0, 0)
+
+
+def test_text_ending_early_fades_out_and_is_gone(project):
+    import copy
+    from conftest import STARTER
+    shots = copy.deepcopy(STARTER)
+    shots[2].update({"text_start": 9, "text_end": 15})
+    sb, _ = load(project(shots))
+    s3 = sb.shots[2]
+    assert text_state(s3, 8 * 30) is None          # before text_start
+    assert text_state(s3, 15 * 30 - 1)[0] < 1      # fading
+    assert text_state(s3, 15 * 30) is None         # gone at text_end

@@ -146,10 +146,11 @@ def s1(path):
     """Desk. Blank page. Nothing."""
     sk = Sketch(1242, 2208, WOOD)
     desk(sk)
-    sheet(sk, (250, 820, 1000, 1880))
-    pen(sk, 1080, 1500, angle=-70)
-    mug(sk, 210, 560)
-    phone(sk, 900, 340, "10:00")
+    # The top ~20% of the frame is where the text box sits: keep detail below it.
+    sheet(sk, (130, 860, 870, 1900))
+    pen(sk, 1010, 1650, angle=-70)
+    mug(sk, 250, 640)
+    phone(sk, 930, 600, "10:00")
     sk.stamp()
     sk.save(path)
 
@@ -158,13 +159,13 @@ def s2(path):
     """Ten minutes later... (wide, so the pan has somewhere to go)"""
     sk = Sketch(1700, 2208, WOOD)
     desk(sk)
-    sheet(sk, (330, 820, 1080, 1880))
-    for i, y in enumerate((930, 1010)):
-        sk.wobbly(400, y, 980 - i * 200, fill=BLUE_INK)
-        sk.line([(390, y - 10), (990 - i * 200, y + 12)], INK, 7)  # crossed out
-    phone(sk, 980, 340, "10:10")
-    mug(sk, 290, 560)
-    for cx, cy, r in ((1330, 1100, 120), (1480, 1420, 95), (1260, 1640, 105), (1520, 820, 80)):
+    sheet(sk, (270, 860, 960, 1900))
+    for i, y in enumerate((970, 1050)):
+        sk.wobbly(340, y, 880 - i * 200, fill=BLUE_INK)
+        sk.line([(330, y - 10), (890 - i * 200, y + 12)], INK, 7)  # crossed out
+    phone(sk, 1000, 600, "10:10")
+    mug(sk, 330, 640)
+    for cx, cy, r in ((1380, 1250, 120), (1520, 1560, 95), (1200, 1720, 105), (1560, 980, 80)):
         pts = []
         for k in range(14):
             a = k / 14 * 2 * math.pi

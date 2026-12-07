@@ -14,13 +14,56 @@ from pathlib import Path
 
 from inkreel.camera import Still, view_at
 from inkreel.settings import FPS, HEIGHT, WIDTH
+from inkreel.storyboard import frame_at
+from inkreel.text import render_card
 
 OUT_DIR = Path("out")
 OUT_FILE = OUT_DIR / "video.mp4"
 
 
+TEXT_IN = 0.25   # seconds: text fades in while rising into place
+TEXT_OUT = 0.20  # seconds: fade out (only when text ends before its shot does)
+TEXT_RISE = 30   # pixels the text rises while it fades in
+
+
 class BuildError(RuntimeError):
     pass
+
+
+def _ease_out(k):
+    k = min(1.0, max(0.0, k))
+    return 1 - (1 - k) ** 3  # fast start, gentle landing
+
+
+def text_state(shot, f):
+    """How a shot's text looks on frame f: (opacity 0..1, pixels below its resting place).
+
+    Returns None when the text isn't on screen.
+    """
+    if shot.text is None:
+        return None
+    first, end = frame_at(shot.text_start), frame_at(shot.text_end)
+    if not first <= f < end:
+        return None
+    if first == 0:
+        appear = 1.0  # the very first frame is the thumbnail/hook: show it fully
+    else:
+        appear = _ease_out((f - first + 1) / max(1, round(TEXT_IN * FPS)))
+    leave = 1.0
+    if end < shot.end_frame:  # text ends early: fade it; otherwise it cuts with the picture
+        leave = _ease_out((end - f) / max(1, round(TEXT_OUT * FPS)))
+    return min(appear, leave), round(TEXT_RISE * (1 - appear))
+
+
+def _with_text(frame, card, state):
+    image, x, y = card
+    opacity, drop = state
+    mask = image.getchannel("A")
+    if opacity < 1:
+        mask = mask.point(lambda v: round(v * opacity))
+    out = frame.copy()
+    out.paste(image.convert("RGB"), (x, y + drop), mask)
+    return out
 
 
 def frames(sb):
@@ -30,15 +73,25 @@ def frames(sb):
         if shot.image not in stills:
             stills[shot.image] = Still(shot.image, sb.settings, sb.settings.paper)
         still = stills[shot.image]
+        card = render_card(shot.text, sb.settings) if shot.text else None
         n = shot.end_frame - shot.first_frame
-        static = None
+        static = cached = None
         for i in range(n):
+            f = shot.first_frame + i
             if shot.camera == "none":
                 static = static or still.render(view_at("none", 0, still, sb.settings))
-                yield static
+                frame = static
             else:
                 p = i / (n - 1) if n > 1 else 0.0  # first frame = start pose, last = end pose
-                yield still.render(view_at(shot.camera, p, still, sb.settings))
+                frame = still.render(view_at(shot.camera, p, still, sb.settings))
+            state = text_state(shot, f)
+            if state is None:
+                yield frame
+            elif shot.camera == "none" and state == (1.0, 0):
+                cached = cached or _with_text(frame, card, state)  # same picture every frame
+                yield cached
+            else:
+                yield _with_text(frame, card, state)
 
 
 def encode_command(ffmpeg, sb, partial):
