@@ -142,10 +142,17 @@ async function pool(items, n, fn) {
 // answers. log10(1 + sitelinks) runs 0 to 2.5, so it's doubled to weigh about the same as the
 // subject's log10 pageviews (2 to 6).
 const fame = a => a.links ? Math.log10(1 + a.links) : 0;
+// For questions about a person's (or group's) works, knowing the subject isn't enough: plenty of
+// people know Hemingway who couldn't name a book. So the best-known answers' own readership is
+// measured too: the two with the most language editions, keeping the better read. Countries and
+// states are skipped; every one of them is widely read, so their answers say nothing.
+const WORKS = new Set(["director", "actor", "studio", "album", "band", "opera", "author", "painter", "architect", "office", "oscar", "nobel", "moon"]);
 async function score(all) {
   const views = new Map();
-  await pool([...new Set(all.map(q => q.topic))], 1, async t => views.set(t, await monthlyViews(t)));
+  const answerTitles = all.filter(q => WORKS.has(q.family)).flatMap(q => q.answers.filter(a => a.title).sort((a, b) => (b.links || 0) - (a.links || 0)).slice(0, 2).map(a => a.title));
+  await pool([...new Set([...all.map(q => q.topic), ...answerTitles])], 1, async t => views.set(t, await monthlyViews(t)));
   for (const q of all) {
+    if (WORKS.has(q.family)) q.bestAnswerViews = Math.max(0, ...q.answers.filter(a => a.title).sort((a, b) => (b.links || 0) - (a.links || 0)).slice(0, 2).map(a => views.get(a.title) || 0));
     const best = q.answers.map(fame).sort((a, b) => b - a).slice(0, 3);
     while (best.length < 3) best.push(0);
     q.topicViews = views.get(q.topic);
@@ -230,7 +237,7 @@ async function main() {
     bank.push({
       id: q.id, family: q.family, ...(q.tier ? { tier: q.tier } : {}), category: q.category, question: q.question,
       ...game, explanation: explain(q), source: q.source, via: q.via,
-      familiarity: q.familiarity, topicViews: q.topicViews, answerFame: q.answerFame, bestAnswers: q.answers.slice(0, 3).map(a => [a.display, a.links ?? null])
+      familiarity: q.familiarity, topicViews: q.topicViews, answerFame: q.answerFame, ...(q.bestAnswerViews != null ? { bestAnswerViews: q.bestAnswerViews } : {}), bestAnswers: q.answers.slice(0, 3).map(a => [a.display, a.links ?? null])
     });
   }
   for (const i of invalid) console.log("  invalid, left out: " + i);

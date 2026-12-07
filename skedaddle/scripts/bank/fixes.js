@@ -48,3 +48,67 @@ export const LANGUAGE_ADD = { "Russian": ["Kyrgyzstan"], "Spanish": ["Equatorial
 export const DROP = {};
 // Answers to remove from a generated question, by id.
 export const REMOVE = {};
+
+// Placement by hand. Readership says how famous a subject is, not whether people can name one of
+// its answers, so these generated questions are kept out of tiers they'd play too easy in. A
+// question listed here is treated like a hand-written one: it goes in this tier, ordered within it
+// by its score. Read the easy tier after every rebuild and add to this.
+export const PLACE = {
+  // Famous name, but few could name a member, book or film.
+  "director-paul-thomas-anderson": "hard",     // recent awards news inflates his readership
+  "band-the-velvet-underground": "hard",
+  "band-eagles-band": "hard",
+  "borders-azerbaijan": "hard",
+  "author-ernest-hemingway": "medium",
+  "author-fyodor-dostoevsky": "medium",
+  "director-david-fincher": "medium",
+  "director-robert-zemeckis": "medium",
+  "band-n-w-a": "medium",
+  "band-the-doors": "medium",
+  "band-ac-dc": "medium",
+  "band-metallica": "medium",
+  "band-red-hot-chili-peppers": "medium",
+  "band-the-beach-boys": "medium",
+  "band-sex-pistols": "medium",
+  "band-blackpink": "medium",
+  "band-bts": "medium",
+  "office-a-vice-president-of-the-united-states": "medium",
+  "office-a-prime-minister-of-india": "medium",
+  "borders-iran": "medium",
+  "borders-venezuela": "medium",
+  "borders-georgia": "medium",
+  "borders-turkey": "medium",
+  "borders-belarus": "medium",
+  "borders-kazakhstan": "medium",
+  "borders-myanmar": "medium",
+  "moon-jupiter": "medium",
+  "band-kiss-band": "medium",
+  "band-iron-maiden": "medium",
+  "band-aerosmith": "medium",
+  "band-the-who": "medium",
+  "band-the-police": "medium",
+  "office-a-pope-since-1900": "medium",
+  "borders-syria": "medium",
+  "borders-iraq": "medium",
+  "borders-lithuania": "medium",
+  "borders-serbia": "medium",
+  "borders-hungary": "medium",
+  "borders-slovakia": "medium",
+  "river-danube": "medium",
+  "band-wu-tang-clan": "medium",
+  "band-muse-band": "medium",
+  "director-sam-raimi": "medium",
+  "director-jon-favreau": "medium",
+  "director-sam-mendes": "medium",
+  "nobel-an-american-winner-of-the-nobel-peace-prize": "medium",
+  "language-dutch": "medium"                     // Netherlands is the obvious answer, if not a namesake
+};
+
+// Better wording for a generated prompt, by id.
+export const PROMPT = {
+  "band-eagles-band": "A member of the Eagles",
+  "band-sex-pistols": "A member of the Sex Pistols",
+  "band-bee-gees": "A member of the Bee Gees",
+  "band-spice-girls": "A member of the Spice Girls",
+  "band-kiss-band": "A member of Kiss"
+};

@@ -24,6 +24,7 @@ import { CONFIG } from "../shared/config.js";
 import { addDays } from "../shared/date.js";
 import { seededShuffle } from "../shared/rng.js";
 import { validateAll, validateDay } from "../shared/questions.js";
+import { PLACE, PROMPT } from "./bank/fixes.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data");
@@ -43,6 +44,9 @@ const first = process.argv[2] || (after > "2026-12-07" ? after : "2026-12-07");
 // Questions already on a day file are held back: the bank's hand-written lists include ones that ran
 // before the bank existed, and nobody should meet the same prompt twice within a few weeks.
 const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const giveaway = q => { const lang = (q.question.match(/where (\S+) is/) || [])[1] || "";
+  const stem = lang.slice(0, 3).toLowerCase();
+  return lang.length >= 4 && q.answers.some(a => [a].flat()[0].toLowerCase().split(/\s+/).some(w => w.startsWith(stem))); };
 const used = new Set(dayFiles
   .flatMap(f => JSON.parse(readFileSync(join(DATA, "questions", f), "utf8")).map(q => norm(q.question))));
 // The practice set is public, so its questions are held back too, and a practice set that already
@@ -51,7 +55,11 @@ const practiceFile = join(DATA, "practice.json");
 const oldPractice = existsSync(practiceFile) ? JSON.parse(readFileSync(practiceFile, "utf8")) : [];
 const keepPractice = oldPractice.length > 0 && oldPractice.every(q => q.bankId);
 for (const q of oldPractice) used.add(norm(q.question));
-const all = JSON.parse(readFileSync(join(DATA, "bank.json"), "utf8"));
+const all = JSON.parse(readFileSync(join(DATA, "bank.json"), "utf8"))
+  .map(q => ({ ...q, ...(PLACE[q.id] ? { tier: PLACE[q.id] } : {}), ...(PROMPT[q.id] ? { question: PROMPT[q.id] } : {}) }))
+  // "A country where Swedish is an official language" gives its answer away (Sweden), however
+  // little-read the language's article is.
+  .map(q => q.family === "language" && !q.tier && giveaway(q) ? { ...q, tier: "easy" } : q);
 const bank = all.filter(q => !used.has(norm(q.question)));
 
 // ---------- rank: how well known is each question? ----------
@@ -68,8 +76,21 @@ const within = q => { const xs = families.get(q.family); return xs.length < 2 ? 
 // Letter questions ("A country whose name begins with Z") have no subject of their own (their topic
 // is a list article), so they rank by how many answers there are to think of.
 const LETTERS = ["country-letter", "capital-letter", "us-letter"];
+// For a person's or group's works, you need to know the subject AND be able to name something they
+// made: plenty of people know Hemingway who couldn't name a book. So the subject's readership is
+// averaged with that of its best-known answer (both log10), and the weaker of the two counts double.
+const lg = v => Math.log10(Math.max(1, v || 1));
+const subjectScore = q => {
+  if (q.bestAnswerViews == null) return lg(q.topicViews);
+  const a = lg(q.topicViews), b = lg(q.bestAnswerViews);
+  return (a + b + Math.min(a, b)) / 3;
+};
+// Some prompt shapes are harder than the fame of their subjects suggests: plenty of people know a
+// famous author or director without being able to name a book or film, and an Oscar decade asks you
+// to place winners in time. Actors' films are the easiest answers to reach. Judgement, not measurement.
+const RECALL = { actor: -0.2, album: 0.15, director: 0.4, author: 0.35, oscar: 1.0, nobel: 0.7, painter: 0.4, architect: 0.5, opera: 0.5 };
 for (const q of bank) q.familiarity = Math.round((LETTERS.includes(q.family) ? 5.4 + 0.3 * Math.log2(q.answers.length)
-  : Math.log10(Math.max(1, q.topicViews || 1)) + within(q) - (REFERENCE[q.family] || 0)) * 100) / 100;
+  : subjectScore(q) + within(q) - (REFERENCE[q.family] || 0) - (RECALL[q.family] || 0)) * 100) / 100;
 
 // ---------- choose the questions ----------
 function spread(xs, n) {
@@ -127,7 +148,7 @@ for (const t of keepPractice ? [] : TIERS) {
 }
 
 // ---------- deal the days ----------
-const subject = q => (q.question.match(/(?:by|of|borders|starring|in|through|where) (.+)$/) || [])[1] || q.id;
+const subject = q => norm((q.question.match(/(?:by|of|borders|starring|in|through|where) (.+)$/) || [])[1] || q.id).replace(/^the /, "");
 const plan = Array.from({ length: days }, () => []);
 let relaxed = 0;
 for (const t of TIERS) {
@@ -220,6 +241,6 @@ console.log(`${written} days written from ${first} (${kept} already existed and 
 console.log(`Bank: ${all.length} questions, ${all.length - bank.length} held back as already used, ${chosen.length} after family caps, ${unused} left over for later.`);
 for (const t of TIERS) {
   const fs = tiers[t].map(q => q.familiarity);
-  console.log(`  ${t.padEnd(6)} familiarity ${Math.min(...fs).toFixed(2)}-${Math.max(...fs).toFixed(2)}, ${Math.min(handCount[t], need)} hand-written`);
+  console.log(`  ${t.padEnd(6)} familiarity ${Math.min(...fs).toFixed(2)}-${Math.max(...fs).toFixed(2)}, ${Math.min(handCount[t], need)} placed by hand`);
 }
 if (relaxed) console.log(`  ${relaxed} picks had to break a variety rule.`);

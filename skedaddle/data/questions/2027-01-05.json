@@ -5,680 +5,472 @@
     "round": 1,
     "difficulty": "easy",
     "category": "geography",
-    "question": "A country whose name begins with C",
+    "question": "A national capital city beginning with M",
     "answers": [
       [
-        "China",
-        "People's Republic of China",
-        "Red China",
-        "PRC",
-        "Communist China",
-        "China PR",
-        "P.R.C.",
-        "PR China",
-        "The PRC",
-        "the People's Republic of China",
-        "Zhongguo"
+        "Moscow",
+        "Moskva",
+        "City of Moscow",
+        "Moskovĭ",
+        "Moskve",
+        "Moskvë",
+        "Moskvi",
+        "Mosky"
       ],
       [
-        "Canada",
-        "CA",
-        "CAN"
+        "Monaco",
+        "MCO",
+        "Fort-Hercule",
+        "Mùnegu",
+        "Principality and Diocese of Monaco",
+        "Principality of Monaco",
+        "Principato di Monaco",
+        "Principatu de Mu̍negu",
+        "Prinçipatu de Mùnegu",
+        "Principauté de Monaco",
+        "MON",
+        "MC"
       ],
       [
-        "Chile",
-        "CHL",
-        "CHI",
-        "CL",
-        "Republic of Chile"
+        "Madrid",
+        "Villa de Madrid"
       ],
       [
-        "Colombia",
-        "Colombiá",
-        "Republic of Colombia",
-        "The Republic of Colombia",
-        "COL",
-        "CO"
+        "Mexico City",
+        "Mexico",
+        "City of Mexico",
+        "Mexico D.F.",
+        "CDMX",
+        "Ciudad de México"
       ],
       [
-        "Croatia",
-        "RH",
-        "HR",
-        "Republic of Croatia",
-        "CRO",
-        "HRV"
+        "Minsk",
+        "Mińsk",
+        "Mensk",
+        "Miensk",
+        "Minskas"
       ],
       [
-        "Czech Republic",
-        "Czechia",
-        "Česká republika",
-        "CZ",
-        "CZE",
-        "CZR",
-        "the Czech Republic"
+        "Manila",
+        "City of Manila",
+        "Pearl of the Orient",
+        "Queen City of the Pacific and others"
+      ],
+      "Montevideo",
+      [
+        "Mogadishu",
+        "Hamar",
+        "Xamar",
+        "Maqadīshū",
+        "The Seat of the Shah"
       ],
       [
-        "DR Congo",
-        "Democratic Republic of the Congo",
-        "Congo",
-        "Congo-Kinshasa",
-        "Zaire",
-        "DRC",
-        "D.R.C.",
-        "COD",
-        "CD",
-        "Dem. Rep. Congo",
-        "Dem. Republic of Congo",
-        "Dem. Republic of the Congo",
-        "Democratic Republic of Congo",
-        "DR Kongo",
-        "Kongo-Kinshasa"
+        "Manama",
+        "al-Manāmah"
       ],
       [
-        "Cambodia",
-        "Kamboja",
-        "Kingdom of Cambodia",
-        "Camboya",
-        "Campuchia",
-        "Kambodzha",
-        "Kampuchea",
-        "KH",
-        "KHM",
-        "KKH"
+        "Maputo",
+        "Lourenço Marques",
+        "Cam Phumo"
+      ],
+      "Monrovia",
+      [
+        "Muscat",
+        "Muskat",
+        "Maskat"
       ],
       [
-        "Cyprus",
-        "Republic of Cyprus",
-        "Greek Administration of Southern Cyprus",
-        "Greek Cypriot State",
-        "CY",
-        "CYP"
+        "Malé",
+        "Malé City"
+      ],
+      "Maseru",
+      [
+        "Moroni",
+        "Moroni, Comoros"
       ],
       [
-        "Chad",
-        "GUM",
-        "CHA",
-        "TD",
-        "Republic of Chad",
-        "TCD"
+        "Mbabane",
+        "Mbabané"
       ],
       [
-        "Ivory Coast",
-        "Côte d'Ivoire",
-        "Cote d'Ivoire",
-        "Cote d'lvoire",
-        "Cote Ivoire",
-        "Cote-d'Ivoire",
-        "Côte-d'Ivoire",
-        "Republic of Cote d'Ivoire",
-        "Republic of Côte d'Ivoire",
-        "Republic of Ivory Coast",
-        "Republic of the Ivory Coast",
-        "The Ivory Coast",
-        "CI",
-        "CIV",
-        "Côte d’Ivoire"
-      ],
-      [
-        "Cameroon",
-        "Republic of Cameroon",
-        "CM",
-        "CAM",
-        "CMR"
-      ],
-      [
-        "Cuba",
-        "Republic of Cuba",
-        "CU",
-        "CUB"
-      ],
-      [
-        "Costa Rica",
-        "CRI",
-        "Republic of Costa Rica",
-        "CR",
-        "CRC"
-      ],
-      [
-        "Central African Republic",
-        "CAR",
-        "Central Africa",
-        "CF",
-        "CAF"
-      ],
-      [
-        "Republic of the Congo",
-        "Congo",
-        "Congo-Brazzaville",
-        "CGO",
-        "CG",
-        "Congo Republic",
-        "Rep. Congo",
-        "Republic of Congo",
-        "Republique du Congo",
-        "République du Congo",
-        "COG"
-      ],
-      [
-        "Cape Verde",
-        "Cabo Verde",
-        "CPV",
-        "CV",
-        "Cape Verde Islands",
-        "Republic of Cabo Verde",
-        "Republic of Cape Verde"
-      ],
-      [
-        "Comoros",
-        "the Comoros",
-        "KM",
-        "al-Ittiḥād al-Qumurī",
-        "Juzur al-Qamar",
-        "Juzur al-Qumur",
-        "Massiwa ya komori",
-        "ouvoimoja wakomori",
-        "Udzima wa Komori",
-        "Union des Comores",
-        "Union of the Comoros",
-        "COM"
+        "Majuro",
+        "Mājro"
       ]
     ],
     "reject": [
-      "Colombo"
+      "Mongolia",
+      "Mali"
     ],
-    "explanation": "18 answers, including China, Canada, Chile, Colombia, Croatia, Czech Republic.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-c"
+    "explanation": "17 answers, including Moscow, Monaco, Madrid, Mexico City, Minsk, Manila.",
+    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
+    "bankId": "capital-letter-m"
   },
   {
     "id": "2027-01-05-r02",
     "date": "2027-01-05",
     "round": 2,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "An album by Metallica",
+    "category": "geography",
+    "question": "A country whose name begins with F",
     "answers": [
-      "Kill 'Em All",
-      "Master of Puppets",
-      "Ride the Lightning",
       [
-        "...And Justice for All",
-        "And Justice for All"
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
       ],
-      "Death Magnetic",
-      "Reload",
-      "Load",
-      "St. Anger",
       [
-        "Hardwired... to Self-Destruct",
-        "Hardwired… to Self-Destruct",
-        "Hardwired…to Self-Destruct"
+        "Finland",
+        "Suomi",
+        "Finnia",
+        "Land of Thousand Lakes",
+        "Republic of Finland",
+        "Republiken Finland",
+        "Suomen tasavalta",
+        "FI",
+        "FIN"
       ],
-      "Garage Inc.",
-      "72 Seasons",
-      "S&M",
       [
-        "Live Shit: Binge & Purge",
-        "Live Shit",
-        "Binge & Purge"
+        "Fiji",
+        "FIJ",
+        "Viti",
+        "FJ",
+        "Fijī",
+        "Fijī Gaṇarājya",
+        "Matanitu Tugalala o Viti",
+        "Republic of Fiji",
+        "Republic of the Fiji Islands"
       ],
-      "Lulu",
-      "Cunning Stunts",
       [
-        "S&M2",
-        "S&M²"
-      ],
-      "Live at Grimey's",
-      "Limited-Edition Vinyl Box Set",
-      "The Good, the Bad & the Live",
-      "The 30th Anniversary Celebration"
+        "Micronesia",
+        "Federated States of Micronesia",
+        "FSM",
+        "Fed. Sts. Micronesia",
+        "Fed. Sts. of Micronesia"
+      ]
     ],
-    "reject": [
-      "Stage",
-      "Loud"
-    ],
-    "explanation": "20 answers, including Kill 'Em All, Master of Puppets, Ride the Lightning, ...And Justice for All, Death Magnetic, Reload.",
-    "source": "https://en.wikipedia.org/wiki/Metallica_discography",
-    "bankId": "album-metallica"
+    "explanation": "France, Finland, Fiji and Micronesia.",
+    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
+    "bankId": "country-letter-f"
   },
   {
     "id": "2027-01-05-r03",
     "date": "2027-01-05",
     "round": 3,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A US state beginning with W",
+    "category": "music & film",
+    "question": "A member of U2",
     "answers": [
       [
-        "Wisconsin",
-        "WI",
-        "Badger State",
-        "State of Wisconsin",
-        "US-WI",
-        "Wis."
+        "Bono",
+        "Paul David Hewson",
+        "Paul Hewson",
+        "Bono Vox"
       ],
       [
-        "Washington",
-        "WA",
-        "Evergreen State",
-        "State of Washington",
-        "US-WA",
-        "Washington State"
+        "The Edge",
+        "David Evans",
+        "Dave Evans",
+        "David Howell Evans",
+        "Edge",
+        "The"
       ],
       [
-        "Wyoming",
-        "Big Wyoming",
-        "State of Wyoming",
-        "The Cowboy State",
-        "The Equality State",
-        "US-WY",
-        "WY",
-        "Wyo",
-        "Wyo."
+        "Adam Clayton",
+        "Adam Charles Clayton",
+        "Clayton",
+        "Adam"
       ],
       [
-        "West Virginia",
-        "WV",
-        "Almost Heaven",
-        "State of West Virginia",
-        "The Mountain State",
-        "US-WV",
-        "W. Va.",
-        "W.Va."
+        "Larry Mullen Jr.",
+        "Laurence Joseph Mullen Jr.",
+        "Laurence Mullen",
+        "Lawrence Joseph Mullen Jr.",
+        "Lawrence Mullen",
+        "Larry Mullen Jr",
+        "Mullen",
+        "Larry"
+      ],
+      [
+        "Dik Evans",
+        "Richard Evans",
+        "Dick Evans",
+        "Dik",
+        "Richard G. Evans",
+        "Evans"
       ]
     ],
-    "explanation": "Wisconsin, Washington, Wyoming and West Virginia.",
-    "source": "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States",
-    "bankId": "us-letter-w"
+    "explanation": "Bono, The Edge, Adam Clayton, Larry Mullen Jr. and Dik Evans.",
+    "source": "https://en.wikipedia.org/wiki/U2",
+    "bankId": "band-u2"
   },
   {
     "id": "2027-01-05-r04",
     "date": "2027-01-05",
     "round": 4,
     "difficulty": "easy",
-    "category": "art & design",
-    "question": "A painting by Pablo Picasso",
+    "category": "music & film",
+    "question": "A film starring Tom Cruise",
     "answers": [
-      "Guernica",
       [
-        "Les Demoiselles d'Avignon",
-        "The Young Ladies of Avignon",
-        "Les Demoiselles d’Avignon"
+        "Rain Man",
+        "Rainman"
       ],
       [
-        "Garçon à la pipe",
-        "Boy with a Pipe",
-        "Boy with Pipe"
+        "The Last Samurai",
+        "Last Samurai"
       ],
-      "Dora Maar au Chat",
+      "Eyes Wide Shut",
+      "Top Gun",
       [
-        "The Weeping Woman",
-        "Weeping Woman"
+        "War of the Worlds",
+        "The War of the Worlds",
+        "Planetary War",
+        "Planetary War 3D",
+        "War of the Worlds 3D"
       ],
+      "Minority Report",
       [
-        "Nude, Green Leaves and Bust",
-        "Nude with Sculptor’s Turntable"
-      ],
-      [
-        "Le Rêve",
-        "The Dream",
-        "Le Reve",
-        "Le Rêve Picasso"
-      ],
-      "The Old Guitarist",
-      "Massacre in Korea",
-      "Le pigeon aux petits pois",
-      "La Vie",
-      "Portrait of Suzanne Bloch",
-      [
-        "Femme aux Bras Croisés",
-        "Woman with Folded Arms",
-        "Femme aux Bras Croises"
-      ],
-      "Science and Charity",
-      [
-        "Portrait of Gertrude Stein",
-        "Gertrude Stein"
-      ],
-      "The Actor",
-      [
-        "Girl on a Ball",
-        "Acrobat and Young Equilibrist"
-      ],
-      "Woman in Hat and Fur Collar",
-      [
-        "Girl before a Mirror",
-        "Young girl in front of a  mirror"
-      ],
-      "The Three Dancers",
-      "Boy Leading a Horse",
-      "Family of Saltimbanques",
-      [
-        "The Pipes of Pan",
-        "La flûte de Pan"
+        "Mission: Impossible III",
+        "M:I3",
+        "Mission: Impossible 3",
+        "Impossible III"
       ],
       [
-        "Au Lapin Agile",
-        "At the Lapin Agile"
+        "Mission: Impossible 2",
+        "MI2",
+        "M:I2",
+        "Impossible 2"
+      ],
+      "Vanilla Sky",
+      "Interview with the Vampire",
+      "Mission: Impossible",
+      [
+        "Mission: Impossible – Fallout",
+        "MI 6 - Mission Impossible",
+        "MI 6 Fallout",
+        "MI Fallout",
+        "MI VI - Mission Impossible",
+        "MI VI Fallout",
+        "Mission Impossible 6",
+        "Mission Impossible 6 – Fallout",
+        "Mission Impossible 6 Fallout",
+        "Mission Impossible Fallout",
+        "Mission Impossible Six",
+        "Mission Impossible VI",
+        "Mission: Impossible -- Fallout",
+        "Mission: Impossible 6",
+        "Mission: Impossible 6 – Fallout",
+        "Mission: Impossible 6 Fallout",
+        "Mission: Impossible Fallout",
+        "Mission: Impossible VI",
+        "M:I 6 - Mission Impossible",
+        "M:I VI - Mission Impossible",
+        "Impossible – Fallout"
+      ],
+      "Collateral",
+      [
+        "Mission: Impossible – Ghost Protocol",
+        "Mission: Impossible -- Ghost Protocol",
+        "Ghost Protocol",
+        "M:I 4",
+        "m:i IV",
+        "Mission: Impossible IV",
+        "Impossible – Ghost Protocol"
       ],
       [
-        "The Tragedy",
-        "Poor People on the Sea Shore"
+        "Edge of Tomorrow",
+        "Live Die Repeat: Edge of Tomorrow",
+        "Live. Die. Repeat."
+      ],
+      "Valkyrie",
+      "Jerry Maguire",
+      [
+        "Mission: Impossible – Rogue Nation",
+        "Mission: Impossible Rogue Nation",
+        "Rogue Nation",
+        "Mission: Impossible - Rogue Nation",
+        "Mission: Impossible V",
+        "Impossible – Rogue Nation"
       ],
       [
-        "La Coiffeuse",
-        "The Hairdresser"
+        "Mission: Impossible – Dead Reckoning Part One",
+        "Dead Reckoning",
+        "Masculino",
+        "Mission Impossible 7",
+        "Mission: Impossible – Dead Reckoning",
+        "Mission: Impossible 7",
+        "Impossible – Dead Reckoning Part One"
       ],
-      "Famille d'acrobates avec singe",
-      "Reading the Letter",
+      "Tropic Thunder",
+      "Magnolia",
+      "Oblivion",
       [
-        "Ma Jolie",
-        "Woman with a Zither or Guitar"
-      ],
-      [
-        "Les Noces de Pierrette",
-        "The Marriage of Pierrette"
-      ],
-      [
-        "Daniel-Henry Kahnweiler",
-        "Portrait de Daniel Henry Kahnweiler"
-      ],
-      [
-        "Portrait of Angel Fernández de Soto",
-        "Portrait of Ángel Fernández de Soto",
-        "The Absinthe Drinker",
-        "Portrait of Angel Fernandez de Soto"
+        "Top Gun: Maverick",
+        "Top Gun 2",
+        "Top Gun"
       ],
       [
-        "Maya with Doll",
-        "Maya a la poupee",
-        "Maya à la poupée"
+        "A Few Good Men",
+        "Few Good Men"
       ],
       [
-        "Old Jewish Man with a Boy",
-        "Old Man",
-        "Blind Beggar with a Boy",
-        "Old Blind Man with Boy"
+        "Mission: Impossible – The Final Reckoning",
+        "Mission: Impossible - The Final Reckoning",
+        "Mission: Impossible — The Final Reckoning",
+        "Mission: Impossible 8",
+        "Impossible – The Final Reckoning"
+      ],
+      "Born on the Fourth of July",
+      [
+        "Knight and Day",
+        "Knight & Day"
       ],
       [
-        "Violon et Raisins",
-        "Violin and Grapes",
-        "Still Life with Violin",
-        "Violon and grapes",
-        "Violon et raisins"
+        "The Mummy",
+        "Mummy",
+        "The Mummy 3D"
+      ],
+      "Jack Reacher",
+      [
+        "Jack Reacher: Never Go Back",
+        "Jack Reacher: Never Look Back",
+        "Jack Reacher",
+        "Never Go Back"
       ],
       [
-        "Acrobat and Young Harlequin",
-        "Acrobat and Young Harlequin (Acrobate et jeune Arlequin)",
-        "Acrobate et Jeune Arlequin"
+        "The Color of Money",
+        "Color of Money"
       ],
-      "Brick Factory at Tortosa",
-      "Nude in a Black Armchair",
-      "Woman's Head",
-      "The Accordionist",
-      "The Blue Room",
-      "Le petit picador jaune",
+      "The Firm",
+      "Days of Thunder",
+      "Far and Away",
+      "Cocktail",
+      "Lions for Lambs",
+      "Legend",
       [
-        "La Lecture",
-        "Reading"
+        "Austin Powers in Goldmember",
+        "Goldmember"
       ],
+      "Risky Business",
+      "Digger",
+      "American Made",
+      "Religulous",
+      "Rock of Ages",
       [
-        "Child with a Dove",
-        "Child Holding a Dove"
+        "The Outsiders",
+        "Outsiders"
       ],
-      "Yo, Picasso",
-      "Portrait of Ambroise Vollard",
-      "Woman in a Red Armchair",
-      "Young Girl with a Flower Basket",
-      "Bottle, Glass, Fork",
+      "Young Guns",
+      "Endless Love",
+      "All the Right Moves",
+      "Taps",
+      "Losin' It",
       [
-        "Jeune Fille Endormie",
-        "Jeune fille endormie"
-      ],
-      [
-        "Still Life with Chair Caning",
-        "Still life with the caned chair"
-      ],
-      "Three Musicians",
-      "Le Moulin de la Galette",
-      [
-        "Woman with a Fan",
-        "Lady with a Fan"
-      ],
-      "Portrait of Jaume Sabartés",
-      "The Charnel House",
-      "Woman Ironing",
-      [
-        "Femme au béret et à la robe quadrillée",
-        "Femme au béret et à la robe quadrillée (Marie-Thérèse Walter)"
+        "Stanley Kubrick: A Life in Pictures",
+        "Stanley Kubrick",
+        "A Life in Pictures"
       ],
       [
-        "Girl in a Chemise",
-        "Femme a la chemise",
-        "Girl in a chemise",
-        "Portrait de senyora Soler",
-        "Portrait of seniora Soler"
-      ],
-      "The Appointment",
-      "Girl from Majorca",
-      "Femme au Chien",
-      "Femme à la montre",
-      "Still Life with Guitar",
-      "La Gommeuse",
-      [
-        "Femme et pot de moutarde",
-        "Woman with mustard pot"
-      ],
-      "Harlequin",
-      [
-        "Portrait of Dora Maar",
-        "Portrait de Dora Maar"
+        "Going Clear",
+        "Going Clear: Scientology, Hollywood, and the Prison of Belief"
       ],
       [
-        "Girl with a Mandolin",
-        "Girl with a Mandolin (Fanny Tellier)"
+        "Space Station 3D",
+        "Space Station"
       ],
-      [
-        "Nature morte au poron",
-        "Still Life with Poron"
-      ],
-      [
-        "Two Girls Reading",
-        "Deux Enfants Lisant"
-      ],
-      "Jacqueline",
-      [
-        "Bust of a Seated Woman",
-        "Buste de femme assise (Jacqueline Roque)"
-      ],
-      "Girl with a Red Beret and Pompom",
-      [
-        "Le Repos",
-        "Le Repos (Picasso)"
-      ],
-      "Head of a Young Woman"
+      "Junket Whore"
     ],
-    "reject": [
-      "Woman with a Cat",
-      "Woman with a Hat",
-      "Woman with Plants"
-    ],
-    "explanation": "79 answers, including Guernica, Les Demoiselles d'Avignon, Garçon à la pipe, Dora Maar au Chat, The Weeping Woman, Nude, Green Leaves and Bust.",
-    "source": "https://en.wikipedia.org/wiki/Pablo_Picasso",
-    "bankId": "painter-pablo-picasso"
+    "explanation": "53 answers, including Rain Man, The Last Samurai, Eyes Wide Shut, Top Gun, War of the Worlds, Minority Report.",
+    "source": "https://en.wikipedia.org/wiki/Tom_Cruise_filmography",
+    "bankId": "actor-tom-cruise"
   },
   {
     "id": "2027-01-05-r05",
     "date": "2027-01-05",
     "round": 5,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "A Best Actress Oscar winner in the 2000s",
+    "category": "geography",
+    "question": "A US state that borders New Mexico",
     "answers": [
       [
-        "Nicole Kidman",
-        "Hōkūlani",
-        "Nicole Mary Kidman",
-        "Kidman"
+        "Texas",
+        "Lone Star State",
+        "State of Texas",
+        "Tex.",
+        "US-TX",
+        "TX"
       ],
       [
-        "Kate Winslet",
-        "Kate Elizabeth Winslet",
-        "Winslet"
+        "Arizona",
+        "AZ",
+        "Ariz.",
+        "Grand Canyon State",
+        "State of Arizona",
+        "The Grand Canyon State",
+        "US-AZ"
       ],
       [
-        "Julia Roberts",
-        "Julia Fiona Roberts",
-        "Roberts"
+        "Colorado",
+        "CO",
+        "Centennial State",
+        "Colo.",
+        "State of Colorado",
+        "US-CO"
       ],
       [
-        "Gwyneth Paltrow",
-        "Gwyneth Kate Paltrow",
-        "Gwyneth Kate Paltrow Martin",
-        "Gwyneth Kate Paltrow Falchuk",
-        "Gwyneth Paltrow Falchuk",
-        "Gwyneth Paltrow Martin",
-        "Paltrow"
+        "Utah",
+        "UT",
+        "Beehive State",
+        "State of Utah",
+        "US-UT",
+        "Mormon State"
       ],
       [
-        "Sandra Bullock",
-        "Sandra Annette Bullock",
-        "Bullock"
-      ],
-      [
-        "Halle Berry",
-        "Maria Halle Berry",
-        "Halle Maria Berry",
-        "Berry"
-      ],
-      [
-        "Charlize Theron",
-        "Theron"
-      ],
-      [
-        "Reese Witherspoon",
-        "Laura Jeanne Reese Witherspoon",
-        "Witherspoon"
-      ],
-      [
-        "Helen Mirren",
-        "Helen Lydia Mironoff",
-        "Illiana Lydia Petrovna Mironova",
-        "Dame Helen Lydia Mirren",
-        "Mirren"
-      ],
-      [
-        "Hilary Swank",
-        "Hilary Ann Swank",
-        "Swank"
-      ],
-      [
-        "Marion Cotillard",
-        "Cotillard"
+        "Oklahoma",
+        "Oklahoma Territory",
+        "OK",
+        "Okla.",
+        "Sooner State",
+        "State of Oklahoma",
+        "The Sooner State",
+        "Territory of Oklahoma",
+        "Ekelahema",
+        "Ogalahoma",
+        "Oklahumma",
+        "Uukaalaasuumaa",
+        "US-OK"
       ]
     ],
-    "explanation": "11 answers, including Nicole Kidman, Kate Winslet, Julia Roberts, Gwyneth Paltrow, Sandra Bullock, Halle Berry.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actress",
-    "bankId": "oscar-academy-award-for-best-actress-2000"
+    "explanation": "Texas, Arizona, Colorado, Utah and Oklahoma.",
+    "source": "https://en.wikipedia.org/wiki/New_Mexico",
+    "bankId": "us-border-new-mexico"
   },
   {
     "id": "2027-01-05-r06",
     "date": "2027-01-05",
     "round": 6,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A Formula One world champion of the 1990s",
-    "answers": [
-      [
-        "Michael Schumacher",
-        "Schumacher"
-      ],
-      [
-        "Ayrton Senna",
-        "Senna"
-      ],
-      [
-        "Alain Prost",
-        "Prost"
-      ],
-      [
-        "Mika Häkkinen",
-        "Hakkinen",
-        "Mika Hakkinen"
-      ],
-      [
-        "Jacques Villeneuve",
-        "Villeneuve"
-      ],
-      "Damon Hill",
-      [
-        "Nigel Mansell",
-        "Mansell"
-      ]
-    ],
-    "reject": [
-      "Graham Hill"
-    ],
-    "explanation": "Senna, Mansell, Prost, Schumacher, Damon Hill, Villeneuve and Häkkinen.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
-    "bankId": "hand-formula-one-world-champion-of-the-1990s"
-  },
-  {
-    "id": "2027-01-05-r07",
-    "date": "2027-01-05",
-    "round": 7,
-    "difficulty": "medium",
     "category": "geography",
-    "question": "A country that borders Turkey",
+    "question": "A country that borders Syria",
     "answers": [
       [
-        "Greece",
-        "GR",
-        "Hellas",
-        "Hellenic Republic",
-        "Greek Republic",
-        "GRC",
-        "GRE",
-        "Ellada"
+        "Turkey",
+        "Türkiye",
+        "Turkiye",
+        "TR",
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "TUR"
       ],
       [
-        "Iran",
-        "IRI",
-        "IR",
-        "IRN",
-        "Islamic Rep. Iran",
-        "Islamic Republic of Iran"
-      ],
-      [
-        "Azerbaijan",
-        "Azərbaycan",
-        "Azərbaycan Respublikası",
-        "Republic of Azerbaijan",
-        "AZ",
-        "AZE"
-      ],
-      [
-        "Bulgaria",
-        "Republic of Bulgaria",
-        "BG",
-        "BGR",
-        "BUL",
-        "Bulgarian Republic"
-      ],
-      [
-        "Armenia",
-        "AM",
-        "Hayastani Hanrapetut’yun",
-        "Republic of Armenia",
-        "ARM",
-        "Hayastan"
-      ],
-      [
-        "Georgia",
-        "Sakartvelo",
-        "Republic of Georgia",
-        "GE",
-        "GEO"
+        "Israel",
+        "State of Israel",
+        "IL",
+        "Yisrael",
+        "ISR"
       ],
       [
         "Iraq",
@@ -687,195 +479,222 @@
         "IRQ"
       ],
       [
-        "Syria",
-        "SYR",
-        "Sūriyā",
-        "Syrian Arab Republic",
-        "SY"
+        "Lebanon",
+        "Lebanese Republic",
+        "Lubnan",
+        "Republic of Lebanon",
+        "State of Lebanon",
+        "LB",
+        "LBN"
+      ],
+      [
+        "Jordan",
+        "HKJ",
+        "Yarden",
+        "Giordania",
+        "Hashemite Kingdom of Jordan",
+        "ISO 3166-1:JO",
+        "Kingdom of Jordan",
+        "State of Jordan",
+        "JO",
+        "JOR"
       ]
     ],
-    "explanation": "8 neighbours: Greece, Iran, Azerbaijan, Bulgaria, Armenia, Georgia, Iraq and Syria.",
-    "source": "https://en.wikipedia.org/wiki/Turkey",
-    "bankId": "borders-turkey"
+    "reject": [
+      "Iran"
+    ],
+    "explanation": "5 neighbours: Turkey, Israel, Iraq, Lebanon and Jordan.",
+    "source": "https://en.wikipedia.org/wiki/Syria",
+    "bankId": "borders-syria"
+  },
+  {
+    "id": "2027-01-05-r07",
+    "date": "2027-01-05",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A film starring Marilyn Monroe",
+    "answers": [
+      "Some Like It Hot",
+      "All About Eve",
+      "Gentlemen Prefer Blondes",
+      [
+        "The Asphalt Jungle",
+        "Asphalt Jungle"
+      ],
+      [
+        "The Seven Year Itch",
+        "Seven Year Itch"
+      ],
+      "How to Marry a Millionaire",
+      [
+        "The Misfits",
+        "Misfits"
+      ],
+      "Niagara",
+      [
+        "The Prince and the Showgirl",
+        "Prince and the Showgirl"
+      ],
+      "Monkey Business",
+      "River of No Return",
+      "Bus Stop",
+      "Let's Make Love",
+      "Love Happy",
+      "There's No Business Like Show Business",
+      "O. Henry's Full House",
+      "Don't Bother to Knock",
+      "Clash by Night",
+      "Ladies of the Chorus",
+      [
+        "The Fireball",
+        "Fireball"
+      ],
+      [
+        "We're Not Married!",
+        "We're Not Married"
+      ],
+      [
+        "Scudda Hoo! Scudda Hay!",
+        "Scudda-Hoo! Scudda-Hay!"
+      ],
+      "Let's Make It Legal",
+      [
+        "A Ticket to Tomahawk",
+        "Ticket to Tomahawk"
+      ],
+      "As Young as You Feel",
+      "Dangerous Years",
+      "Love Nest",
+      "Right Cross",
+      "Home Town Story",
+      "Love, Marilyn",
+      "Marilyn",
+      "Hollywood Without Make-Up"
+    ],
+    "reject": [
+      "Firewall",
+      "All About Steve"
+    ],
+    "explanation": "32 answers, including Some Like It Hot, All About Eve, Gentlemen Prefer Blondes, The Asphalt Jungle, The Seven Year Itch, How to Marry a Millionaire.",
+    "source": "https://en.wikipedia.org/wiki/Marilyn_Monroe",
+    "bankId": "actor-marilyn-monroe"
   },
   {
     "id": "2027-01-05-r08",
     "date": "2027-01-05",
     "round": 8,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A country that borders Kazakhstan",
+    "category": "music & film",
+    "question": "A member of the Supremes",
     "answers": [
       [
-        "Russia",
-        "Russian Federation",
-        "RU",
-        "RF",
-        "RUS"
+        "Diana Ross",
+        "Diana Ernestine Earle Ross",
+        "Ross"
       ],
       [
-        "China",
-        "People's Republic of China",
-        "Red China",
-        "PRC",
-        "Communist China",
-        "China PR",
-        "P.R.C.",
-        "PR China",
-        "The PRC",
-        "the People's Republic of China",
-        "Zhongguo"
+        "Mary Wilson",
+        "Wilson"
       ],
       [
-        "Kyrgyzstan",
-        "KG",
-        "Kyrgyz Republic",
-        "KGZ"
+        "Florence Ballard",
+        "Ballard"
       ],
       [
-        "Uzbekistan",
-        "Republic of Uzbekistan",
-        "UZ",
-        "UZB"
+        "Cindy Birdsong",
+        "Cynthia Ann Birdsong",
+        "Birdsong"
       ],
       [
-        "Turkmenistan",
-        "TM",
-        "Turkmenia",
-        "TKM"
+        "Jean Terrell",
+        "Velma Jean Terrell",
+        "Terrell"
+      ],
+      [
+        "Lynda Laurence",
+        "Laurence"
+      ],
+      [
+        "Barbara Martin",
+        "Barbara Diane Martin Richardson",
+        "Martin"
+      ],
+      [
+        "Susaye Greene",
+        "Greene"
+      ],
+      [
+        "Scherrie Payne",
+        "Scherrie Ann Payne",
+        "Payne"
+      ],
+      [
+        "Betty McGlown",
+        "Betty McGlown-Travis",
+        "McGlown"
       ]
     ],
-    "explanation": "5 neighbours: Russia, China, Kyrgyzstan, Uzbekistan and Turkmenistan.",
-    "source": "https://en.wikipedia.org/wiki/Kazakhstan",
-    "bankId": "borders-kazakhstan"
+    "reject": [
+      "Rosé",
+      "Bill Ward"
+    ],
+    "explanation": "10 answers, including Diana Ross, Mary Wilson, Florence Ballard, Cindy Birdsong, Jean Terrell, Lynda Laurence.",
+    "source": "https://en.wikipedia.org/wiki/The_Supremes",
+    "bankId": "band-the-supremes"
   },
   {
     "id": "2027-01-05-r09",
     "date": "2027-01-05",
     "round": 9,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A film starring Adam Sandler",
+    "category": "history",
+    "question": "A President of South Africa",
     "answers": [
-      "50 First Dates",
-      "Click",
-      "Pixels",
-      "Just Go with It",
-      "Grown Ups",
-      "You Don't Mess with the Zohan",
-      "Anger Management",
       [
-        "The Hot Chick",
-        "Hot Chick"
-      ],
-      "Big Daddy",
-      "Happy Gilmore",
-      "Grown Ups 2",
-      "Blended",
-      [
-        "I Now Pronounce You Chuck & Larry",
-        "I Now Pronounce You Chuck and Larry"
-      ],
-      "Uncut Gems",
-      "Jack and Jill",
-      [
-        "The Longest Yard",
-        "Longest Yard"
-      ],
-      "Bedtime Stories",
-      "Funny People",
-      "Murder Mystery",
-      "That's My Boy",
-      "Mr. Deeds",
-      "Spanglish",
-      [
-        "The Wedding Singer",
-        "'' The Wedding Singer ''",
-        "Wedding Singer"
-      ],
-      "Little Nicky",
-      "Punch-Drunk Love",
-      "Reign Over Me",
-      "Jay Kelly",
-      "Airheads",
-      "Coneheads",
-      [
-        "The Animal",
-        "Animal"
+        "Nelson Mandela",
+        "Father of the Nation",
+        "Mandela",
+        "Madiba",
+        "Nelson Rolihlahla Mandela",
+        "Rolihllahla",
+        "Rolihllahla Mandela",
+        "Prisoner 46664"
       ],
       [
-        "The Waterboy",
-        "Waterboy"
-      ],
-      "Billy Madison",
-      "Spaceman",
-      [
-        "Deuce Bigalow: Male Gigolo",
-        "Deuce Bigalow",
-        "Male Gigolo"
+        "Thabo Mbeki",
+        "Thabo Mvuyelwa Mbeki",
+        "Mbeki"
       ],
       [
-        "The Cobbler",
-        "Cobbler"
+        "Jacob Zuma",
+        "JZ",
+        "Jacob G. Zuma",
+        "Jacob Gedleyihlekisa Zuma",
+        "Msholozi",
+        "Zuma"
       ],
       [
-        "Deuce Bigalow: European Gigolo",
-        "Deuce Bigalow",
-        "European Gigolo"
-      ],
-      "Men, Women & Children",
-      "Hubie Halloween",
-      "Hustle",
-      "Happy Gilmore 2",
-      [
-        "The Ridiculous 6",
-        "Ridiculous 6",
-        "Ridiculous Six",
-        "The Ridiculous Six"
+        "Cyril Ramaphosa",
+        "Ramaphosa",
+        "Cyril M. Ramaphosa",
+        "Matamela Cyril Ramaphosa"
       ],
       [
-        "The Meyerowitz Stories",
-        "Meyerowitz Stories",
-        "The Meyerowitz Stories: New and Selected",
-        "Yeh Din Ka Kissa"
-      ],
-      "Bulletproof",
-      [
-        "The Do-Over",
-        "The Do Over",
-        "Do-Over"
+        "Kgalema Motlanthe",
+        "Kgalema Petrus Motlanthe",
+        "Motlanthe"
       ],
       [
-        "Bucky Larson: Born to Be a Star",
-        "Bucky Larson",
-        "Born to Be a Star"
-      ],
-      "Mixed Nuts",
-      "Murder Mystery 2",
-      "Sandy Wexler",
-      "Top Five",
-      [
-        "The Week Of",
-        "Week Of"
-      ],
-      "You Are So Not Invited to My Bat Mitzvah",
-      "Dirty Work",
-      [
-        "Going Overboard",
-        "Babes Ahoy"
-      ],
-      "Shakes the Clown",
-      "Grown Ups 3",
-      "Time Out",
-      [
-        "Skavabölen pojat",
-        "Last Cowboy Standing"
-      ],
-      "I Am Chris Farley"
+        "Ivy Matsepe-Casaburri",
+        "Ivy Florence Matsepe-Casaburri",
+        "Ivy Matsepe Cassaburri",
+        "Matsepe-Casaburri"
+      ]
     ],
-    "explanation": "58 answers, including 50 First Dates, Click, Pixels, Just Go with It, Grown Ups, You Don't Mess with the Zohan.",
-    "source": "https://en.wikipedia.org/wiki/Adam_Sandler_filmography",
-    "bankId": "actor-adam-sandler"
+    "explanation": "Nelson Mandela, Thabo Mbeki, Jacob Zuma, Cyril Ramaphosa, Kgalema Motlanthe and Ivy Matsepe-Casaburri.",
+    "source": "https://en.wikipedia.org/wiki/President_of_South_Africa",
+    "bankId": "office-a-president-of-south-africa"
   },
   {
     "id": "2027-01-05-r10",
@@ -905,76 +724,133 @@
     "round": 11,
     "difficulty": "hard",
     "category": "geography",
-    "question": "A city in Scotland",
+    "question": "A country that borders Azerbaijan",
     "answers": [
-      "Edinburgh",
-      "Perth",
-      "Glasgow",
-      "Aberdeen",
-      "Dundee",
-      "Inverness",
-      "Stirling",
-      "Dunfermline"
+      [
+        "Turkey",
+        "Türkiye",
+        "Turkiye",
+        "TR",
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "TUR"
+      ],
+      [
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
+      ],
+      [
+        "Iran",
+        "IRI",
+        "IR",
+        "IRN",
+        "Islamic Rep. Iran",
+        "Islamic Republic of Iran"
+      ],
+      [
+        "Armenia",
+        "AM",
+        "Hayastani Hanrapetut’yun",
+        "Republic of Armenia",
+        "ARM",
+        "Hayastan"
+      ],
+      [
+        "Georgia",
+        "Sakartvelo",
+        "Republic of Georgia",
+        "GE",
+        "GEO"
+      ]
     ],
     "reject": [
-      "Newcastle",
-      "Carlisle"
+      "Iraq"
     ],
-    "explanation": "Eight: Edinburgh, Glasgow, Aberdeen, Dundee, Inverness, Perth, Stirling and Dunfermline.",
-    "source": "https://en.wikipedia.org/wiki/List_of_cities_in_the_United_Kingdom",
-    "bankId": "hand-city-in-scotland"
+    "explanation": "5 neighbours: Turkey, Russia, Iran, Armenia and Georgia.",
+    "source": "https://en.wikipedia.org/wiki/Azerbaijan",
+    "bankId": "borders-azerbaijan"
   },
   {
     "id": "2027-01-05-r12",
     "date": "2027-01-05",
     "round": 12,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A member of Dire Straits",
+    "category": "words",
+    "question": "A book by Kurt Vonnegut",
     "answers": [
+      "Slaughterhouse-Five",
+      "Cat's Cradle",
+      "Breakfast of Champions",
+      "The Sirens of Titan",
       [
-        "Mark Knopfler",
-        "Mark Freuder Knopfler",
-        "Knopfler"
+        "Galápagos",
+        "Galapagos"
       ],
       [
-        "David Knopfler",
-        "Knopfler"
+        "Player Piano",
+        "Utopia 14"
+      ],
+      "Mother Night",
+      "God Bless You, Mr. Rosewater",
+      "Bluebeard",
+      "Harrison Bergeron",
+      [
+        "Deadeye Dick",
+        "Dead-Eye Dick"
+      ],
+      "Timequake",
+      [
+        "Slapstick",
+        "Lonesome no more!",
+        "Slapstick or Lonesome No More!"
+      ],
+      "Jailbird",
+      [
+        "2 B R 0 2 B",
+        "2BR02B"
+      ],
+      "God Bless You, Dr. Kevorkian",
+      "Welcome to the Monkey House",
+      [
+        "Tomorrow and Tomorrow and Tomorrow",
+        "The Big Trip Up Yonder"
+      ],
+      "Look at the Birdie",
+      "Palm Sunday",
+      "While Mortals Sleep",
+      "Any Reasonable Offer",
+      "Mnemonics",
+      "Thanasphere",
+      "The Package",
+      "Complete Stories",
+      [
+        "Who Am I This Time?",
+        "My Name is Everyone"
       ],
       [
-        "John Illsley",
-        "John Edward Illsley",
-        "Illsley"
+        "Report on the Barnhouse Effect",
+        "The Report on the Barnhouse Effect"
       ],
+      "All the King's Horses",
+      "Deer in the Works",
+      "EPICAC",
+      "Fortitude",
+      "Like Shaking Hands with God",
+      "Miss Temptation",
+      "Sucker's Portfolio",
       [
-        "Guy Fletcher",
-        "Guy Edward Fletcher",
-        "Fletcher"
-      ],
-      [
-        "Alan Clark",
-        "Clark"
-      ],
-      [
-        "Pick Withers",
-        "Withers"
-      ],
-      [
-        "Terry Williams",
-        "Terrence Williams",
-        "Williams"
-      ],
-      [
-        "Jack Sonni",
-        "Sonni"
+        "We Are What We Pretend to Be: The First and Last Works",
+        "We Are What We Pretend To Be: The First and Last Works",
+        "We Are What We Pretend to Be",
+        "The First and Last Works"
       ]
     ],
-    "reject": [
-      "Terry Gilliam"
-    ],
-    "explanation": "Mark Knopfler, David Knopfler, John Illsley, Guy Fletcher, Alan Clark, Pick Withers, Terry Williams and Jack Sonni.",
-    "source": "https://en.wikipedia.org/wiki/Dire_Straits",
-    "bankId": "band-dire-straits"
+    "explanation": "37 answers, including Slaughterhouse-Five, Cat's Cradle, Breakfast of Champions, The Sirens of Titan, Galápagos, Player Piano.",
+    "source": "https://en.wikipedia.org/wiki/Kurt_Vonnegut_bibliography",
+    "bankId": "author-kurt-vonnegut"
   },
   {
     "id": "2027-01-05-r13",
@@ -982,155 +858,75 @@
     "round": 13,
     "difficulty": "hard",
     "category": "music & film",
-    "question": "A member of Blur",
+    "question": "An opera by Pyotr Ilyich Tchaikovsky",
     "answers": [
       [
-        "Damon Albarn",
-        "Albarn",
-        "Damon"
+        "Swan Lake",
+        "Lebedinoye ozero"
+      ],
+      "Eugene Onegin",
+      "The Queen of Spades",
+      "The Sleeping Beauty",
+      "Iolanta",
+      [
+        "Mazeppa",
+        "Mazepa"
+      ],
+      "Cherevichki",
+      [
+        "The Maid of Orleans",
+        "Orleanskaja deva"
       ],
       [
-        "Graham Coxon",
-        "Bloodwitch",
-        "Graham Leslie Coxon",
-        "SuperState",
-        "Coxon",
-        "Graham"
+        "The Oprichnik",
+        "The Guardsman"
       ],
       [
-        "Alex James",
-        "Steven Alexander James",
-        "James",
-        "Alex"
+        "Undina",
+        "Undine",
+        "Ondine"
       ],
+      "The Enchantress",
+      "The Voyevoda",
       [
-        "Dave Rowntree",
-        "David Alexander De Horne Rowntree",
-        "David Rowntree",
-        "Rowntree",
-        "Dave"
-      ]
+        "Vakula the Smith",
+        "Kuznets Vakula",
+        "Smith Vakula"
+      ],
+      "The Slutcracker"
     ],
-    "explanation": "Damon Albarn, Graham Coxon, Alex James and Dave Rowntree.",
-    "source": "https://en.wikipedia.org/wiki/Blur_(band)",
-    "bankId": "band-blur-band"
+    "reject": [
+      "Iolanthe"
+    ],
+    "explanation": "14 answers, including Swan Lake, Eugene Onegin, The Queen of Spades, The Sleeping Beauty, Iolanta, Mazeppa.",
+    "source": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky",
+    "bankId": "opera-pyotr-ilyich-tchaikovsky"
   },
   {
     "id": "2027-01-05-r14",
     "date": "2027-01-05",
     "round": 14,
     "difficulty": "hard",
-    "category": "words",
-    "question": "A book by Rick Riordan",
+    "category": "science",
+    "question": "An alkali metal",
     "answers": [
+      "Lithium",
+      "Sodium",
+      "Potassium",
+      "Francium",
+      "Rubidium",
       [
-        "The Lightning Thief",
-        "Percy Jackson & the Olympians book 1",
-        "Percy Jackson and the Olympians book 1"
-      ],
-      [
-        "The Sea of Monsters",
-        "Percy Jackson & the Olympians book 2",
-        "Percy Jackson and the Olympians book 2",
-        "PJO"
-      ],
-      [
-        "The Titan's Curse",
-        "Percy Jackson & the Olympians book 3",
-        "Percy Jackson and the Olympians book 3"
-      ],
-      [
-        "The Battle of the Labyrinth",
-        "Percy Jackson & the Olympians book 4",
-        "Percy Jackson and the Olympians book 4"
-      ],
-      [
-        "The Last Olympian",
-        "Percy Jackson & the Olympians book 5",
-        "Percy Jackson and the Olympians book 5"
-      ],
-      [
-        "The Son of Neptune",
-        "The Heroes of Olympus book 2"
-      ],
-      "The 39 Clues",
-      [
-        "The Lost Hero",
-        "The Heroes of Olympus book 1"
-      ],
-      [
-        "The House of Hades",
-        "The Heroes of Olympus book 4"
-      ],
-      [
-        "The Red Pyramid",
-        "the Kane Chronicles book 1"
-      ],
-      [
-        "The Mark of Athena",
-        "The Heroes of Olympus book 3"
-      ],
-      [
-        "Magnus Chase and the Gods of Asgard",
-        "Magnus Chase series"
-      ],
-      "The Hidden Oracle",
-      [
-        "The Blood of Olympus",
-        "The Heroes of Olympus book 5"
-      ],
-      "The Throne of Fire",
-      [
-        "The Sword of Summer",
-        "Magnus Chase book 1"
-      ],
-      "The Hammer of Thor",
-      "The Dark Prophecy",
-      [
-        "The Serpent's Shadow",
-        "the Kane Chronicles book 3"
-      ],
-      [
-        "Percy Jackson's Greek Gods",
-        "Percy Jackson and the Greek Gods"
-      ],
-      [
-        "The Ship of the Dead",
-        "Magnus Chase book 3"
-      ],
-      "The Burning Maze",
-      "The Chalice of the Gods",
-      "The Maze of Bones",
-      "The Demigod Files",
-      "Wrath of the Triple Goddess",
-      "The Sun and the Star",
-      "The Tyrant's Tomb",
-      "The Tower of Nero",
-      "Daughter of the Deep",
-      "The Demigod Diaries",
-      "Vespers Rising",
-      "The Son of Sobek",
-      "The Court of the Dead",
-      "Big Red Tequila",
-      [
-        "Percy Jackson's Greek Heroes",
-        "Percy Jackson and the Greek Heroes"
-      ],
-      "The Crown of Ptolemy",
-      "The Staff of Serapis",
-      [
-        "Hotel Valhalla: Guide to the Norse Worlds",
-        "Hotel Valhalla",
-        "Guide to the Norse Worlds"
-      ],
-      "The Wild Zone"
+        "Caesium",
+        "Cesium"
+      ]
     ],
     "reject": [
-      "The Last Hero"
+      "Calcium",
+      "Magnesium"
     ],
-    "explanation": "40 answers, including The Lightning Thief, The Sea of Monsters, The Titan's Curse, The Battle of the Labyrinth, The Last Olympian, The Son of Neptune.",
-    "source": "https://en.wikipedia.org/wiki/Rick_Riordan",
-    "bankId": "author-rick-riordan"
+    "explanation": "Lithium, sodium, potassium, rubidium, caesium and francium.",
+    "source": "https://en.wikipedia.org/wiki/Alkali_metal",
+    "bankId": "hand-alkali-metal"
   },
   {
     "id": "2027-01-05-r15",
@@ -1164,63 +960,69 @@
     "date": "2027-01-05",
     "round": 16,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders Minnesota",
+    "category": "music & film",
+    "question": "A film directed by Richard Linklater",
     "answers": [
+      "Boyhood",
+      "Before Sunrise",
       [
-        "Wisconsin",
-        "WI",
-        "Badger State",
-        "State of Wisconsin",
-        "US-WI",
-        "Wis."
+        "School of Rock",
+        "The School of Rock"
+      ],
+      "Before Sunset",
+      "Before Midnight",
+      "Dazed and Confused",
+      [
+        "A Scanner Darkly",
+        "Scanner Darkly"
+      ],
+      "Fast Food Nation",
+      [
+        "Nouvelle Vague",
+        "New Wave"
       ],
       [
-        "Michigan",
-        "Wolverine State",
-        "Great Lakes State",
-        "Mich.",
-        "State of Michigan",
-        "US-MI",
-        "MI"
+        "Everybody Wants Some!!",
+        "Everybody Wants Some"
+      ],
+      "Blue Moon",
+      [
+        "Hit Man",
+        "Hitman"
       ],
       [
-        "Iowa",
-        "IA",
-        "Hawk-eye State",
-        "State of Iowa",
-        "The Land Between Two Rivers",
-        "US-IA"
+        "Where'd You Go, Bernadette",
+        "Where'd You Go Bernadette",
+        "Where Did You Go Bernadette"
       ],
+      "Waking Life",
+      "Bernie",
+      "Slacker",
+      "Last Flag Flying",
+      "Me and Orson Welles",
       [
-        "South Dakota",
-        "SD",
-        "S. Dak.",
-        "S. Dakota",
-        "S.D.",
-        "SoDak",
-        "State of South Dakota",
-        "The Coyote State",
-        "The Mount Rushmore State",
-        "US-SD"
+        "Apollo 10½: A Space Age Childhood",
+        "Apollo 10½",
+        "Apollo 10 1/2",
+        "Apollo 10 1/2: A Space Age Childhood",
+        "A Space Age Childhood"
       ],
+      "Bad News Bears",
+      "Tape",
       [
-        "North Dakota",
-        "N.D.",
-        "Flickertail State",
-        "N. Dak.",
-        "N. Dakota",
-        "NoDak",
-        "Peace Garden State",
-        "Roughrider State",
-        "State of North Dakota",
-        "US-ND",
-        "ND"
-      ]
+        "The Newton Boys",
+        "Newton Boys"
+      ],
+      "SubUrbia",
+      "Merrily We Roll Along",
+      "It's Impossible to Learn to Plow by Reading Books"
     ],
-    "explanation": "Wisconsin, Michigan, Iowa, South Dakota and North Dakota.",
-    "source": "https://en.wikipedia.org/wiki/Minnesota",
-    "bankId": "us-border-minnesota"
+    "reject": [
+      "Shocker"
+    ],
+    "explanation": "25 answers, including Boyhood, Before Sunrise, School of Rock, Before Sunset, Before Midnight, Dazed and Confused.",
+    "source": "https://en.wikipedia.org/wiki/Richard_Linklater_filmography",
+    "bankId": "director-richard-linklater"
   },
   {
     "id": "2027-01-05-r17",
@@ -1228,63 +1030,36 @@
     "round": 17,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A Best Director Oscar winner in the 2010s",
+    "question": "A film that won the Best Picture Oscar in the 1940s",
     "answers": [
+      "Casablanca",
       [
-        "Ang Lee",
-        "Lee Ang",
-        "Lee"
+        "Gone with the Wind",
+        "GWTW"
+      ],
+      "Rebecca",
+      "How Green Was My Valley",
+      [
+        "The Lost Weekend",
+        "Lost Weekend"
       ],
       [
-        "Danny Boyle",
-        "Boyle"
+        "The Best Years of Our Lives",
+        "Best Years of Our Lives"
       ],
+      "Mrs. Miniver",
+      "All the King's Men",
+      "Going My Way",
       [
-        "Guillermo del Toro",
-        "Guillermo del Toro Gómez",
-        "Toro",
-        "del Toro"
+        "You Can't Take It with You",
+        "You Can't Take It With You"
       ],
-      [
-        "Kathryn Bigelow",
-        "Kathryn Ann Bigelow",
-        "Bigelow"
-      ],
-      [
-        "Alejandro González Iñárritu",
-        "Iñárritu",
-        "Alejandro G. Iñárritu"
-      ],
-      [
-        "Alfonso Cuarón",
-        "Alfonso Cuaron Orozco",
-        "Alfonso Cuaron",
-        "Alfonso Cuarón Orozco",
-        "Cuarón"
-      ],
-      [
-        "Bong Joon Ho",
-        "Bong Joon-ho",
-        "Bong Jun-ho"
-      ],
-      [
-        "Michel Hazanavicius",
-        "Michel Hazanavičius",
-        "Hazanavicius"
-      ],
-      [
-        "Damien Chazelle",
-        "Damien Sayre Chazelle",
-        "Chazelle"
-      ],
-      [
-        "Tom Hooper",
-        "Hooper"
-      ]
+      "Gentleman's Agreement",
+      "Hamlet"
     ],
-    "explanation": "10 answers, including Ang Lee, Danny Boyle, Guillermo del Toro, Kathryn Bigelow, Alejandro González Iñárritu, Alfonso Cuarón.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Director",
-    "bankId": "oscar-academy-award-for-best-director-2010"
+    "explanation": "12 answers, including Casablanca, Gone with the Wind, Rebecca, How Green Was My Valley, The Lost Weekend, The Best Years of Our Lives.",
+    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture",
+    "bankId": "oscar-academy-award-for-best-picture-1940"
   },
   {
     "id": "2027-01-05-r18",
@@ -1318,68 +1093,422 @@
     "date": "2027-01-05",
     "round": 19,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Stormzy",
+    "category": "art & design",
+    "question": "A painting by Thomas Gainsborough",
     "answers": [
-      "Gang Signs & Prayer",
-      "Heavy Is the Head",
-      "This Is What I Mean"
+      [
+        "The Blue Boy",
+        "Jonathan Buttall"
+      ],
+      [
+        "Mr and Mrs Andrews",
+        "Mr. and Mrs. Andrews"
+      ],
+      [
+        "Woman in Blue",
+        "Portrait of a Lady in Blue"
+      ],
+      [
+        "Mr and Mrs William Hallett",
+        "Mr and Mrs William Hallett ('The Morning Walk')"
+      ],
+      "Portrait of Georgiana, Duchess of Devonshire",
+      "The Market Cart",
+      [
+        "Mrs. Richard Brinsley Sheridan",
+        "Portrait of Mrs. Richard Brinsley Sheridan"
+      ],
+      [
+        "Portrait of Mrs Mary Graham",
+        "The Honourable Mrs Graham"
+      ],
+      "Conversation in a Park",
+      [
+        "Cornard Wood, near Sudbury, Suffolk",
+        "Cornard Wood"
+      ],
+      [
+        "The Painter's Daughters Chasing a Butterfly",
+        "The Painter's Daughters chasing a Butterfly"
+      ],
+      [
+        "Portrait of Giovanna Baccelli",
+        "Giovanna Baccelli"
+      ],
+      [
+        "Portrait of Mary Robinson",
+        "Mrs Mary Robinson (Perdita)"
+      ],
+      [
+        "Portrait of Sarah Siddons",
+        "Mrs Siddons",
+        "Mrs. Sarah Siddons"
+      ],
+      [
+        "The Linley Sisters",
+        "Elizabeth and Mary Linley"
+      ],
+      "The Three Eldest Princesses",
+      [
+        "Portrait of Queen Charlotte",
+        "Queen Charlotte (1744-1818)"
+      ],
+      [
+        "Portrait of Lady Alston",
+        "Lady Alston"
+      ],
+      "Portrait of Anne, Countess of Chesterfield",
+      "Wooded Landscape with a Herdsman Seated",
+      [
+        "Portrait of Countess Howe",
+        "Portrait of Mary, Countess Howe"
+      ],
+      [
+        "Portrait of George III",
+        "George III (1738-1820)"
+      ],
+      [
+        "Maria, Lady Eardley",
+        "Maria, Lady Eardley (1743-1794)"
+      ],
+      [
+        "Mrs Elizabeth Moody with her Sons Samuel and Thomas",
+        "Mrs Elizabeth Moody with her sons Samuel and Thoma"
+      ],
+      "The Baillie Family",
+      [
+        "Self-Portrait",
+        "Self-portrait"
+      ],
+      [
+        "Portrait of Lady Molyneux",
+        "Isabella,Viscountess Molyneux, later Countess of Sefton"
+      ],
+      [
+        "Portrait of Ann Ford",
+        "Portrait of Ann Ford (later Mrs.Philip Thicknesse)"
+      ],
+      [
+        "Portrait of Sir William Pulteney",
+        "William Johnstone-Pulteney, later 5th Baronet"
+      ],
+      "The Mall in St. James's Park",
+      [
+        "Portrait of James Christie",
+        "Portrait of James Christie (1730 - 1803)"
+      ],
+      [
+        "Portrait of Philip James de Loutherbourg",
+        "Philippe Jacques de Loutherbourg"
+      ],
+      [
+        "Portrait of Thomas Linley the Younger",
+        "Thomas Linley the younger"
+      ],
+      [
+        "Portrait of Thomas Linley the Elder",
+        "Thomas Linley the elder"
+      ],
+      "The Watering Place",
+      [
+        "Portrait of Edward Vernon",
+        "Edward Vernon"
+      ],
+      [
+        "Portrait of David Garrick",
+        "David Garrick"
+      ],
+      [
+        "Portrait of Jeffery Amherst",
+        "Jeffrey Amherst, 1st Baron Amherst"
+      ],
+      [
+        "Portrait of Lord Cornwallis",
+        "Charles Cornwallis, 1st Marquess Cornwallis"
+      ],
+      "Gypsy Encampment, Sunset",
+      [
+        "Portrait of Mary Gainsborough",
+        "The Artist’s Daughter Mary"
+      ],
+      [
+        "Portrait of Lord Rawdon",
+        "Francis Rawdon, 1st Marquess of Hasting and 2nd Earl of Moira"
+      ],
+      "Portrait of the Earl of Sandwich",
+      "Romantic Landscape with Sheep at a Spring",
+      [
+        "Portrait of Johann Christian Bach",
+        "Portrait of Johann Christian Bach (1735-1782)"
+      ],
+      [
+        "Portrait of Sir Edward Turner",
+        "Sir Edward Turner, 2nd Bt of Ambrosden, Oxford (1719–1766)"
+      ],
+      [
+        "Portrait of Lord Vernon",
+        "George Venables Vernon (1735–1813)"
+      ],
+      [
+        "A Country Cart Crossing the Ford",
+        "Country Cart Crossing a Ford"
+      ],
+      "Musidora",
+      [
+        "Portrait of the Earl of Buckinghamshire",
+        "John Hobart, 2nd Earl of Buckinghamshire (1723-1793)"
+      ],
+      "Portrait of Augustus Hervey",
+      [
+        "Portrait of Robert Clive",
+        "Robert, Lord Clive (1725–1774), in General Officer’s Uniform"
+      ],
+      "Portrait of Henry Seymour Conway",
+      [
+        "Portrait of Admiral Rodney",
+        "Admiral Rodney at the Battle of the Saintes"
+      ],
+      "Wooded landscape with gipsies round a camp fire",
+      [
+        "Holywells Park",
+        "Holywells Park, Ipswich"
+      ],
+      "Wooded Landscape with Cattle by a Pool"
     ],
-    "explanation": "Gang Signs & Prayer, Heavy Is the Head and This Is What I Mean.",
-    "source": "https://en.wikipedia.org/wiki/Stormzy_discography",
-    "bankId": "album-stormzy"
+    "explanation": "57 answers, including The Blue Boy, Mr and Mrs Andrews, Woman in Blue, Mr and Mrs William Hallett, Portrait of Georgiana, Duchess of Devonshire, The Market Cart.",
+    "source": "https://en.wikipedia.org/wiki/Thomas_Gainsborough",
+    "bankId": "painter-thomas-gainsborough"
   },
   {
     "id": "2027-01-05-r20",
     "date": "2027-01-05",
     "round": 20,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country the Drava flows through",
+    "category": "words",
+    "question": "A book by P. G. Wodehouse",
     "answers": [
+      "The Inimitable Jeeves",
+      "My Man Jeeves",
+      "The Code of the Woosters",
+      "Carry On, Jeeves",
+      "Right Ho, Jeeves",
+      "The Small Bachelor",
+      "Uncle Fred in the Springtime",
+      "Mike",
+      "Extricating Young Gussie",
+      "Full Moon",
+      "Jeeves Takes Charge",
+      "Thank You, Jeeves",
+      "Joy in the Morning",
       [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
+        "Much Obliged, Jeeves",
+        "Jeeves and the Tie That Binds"
       ],
       [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
+        "Something Fresh",
+        "Something New"
       ],
       [
-        "Hungary",
-        "HU",
-        "HUN"
+        "The Girl on the Boat",
+        "Three Men and a Maid"
       ],
       [
-        "Croatia",
-        "RH",
-        "HR",
-        "Republic of Croatia",
-        "CRO",
-        "HRV"
+        "The Little Nugget",
+        "Little Nugget"
+      ],
+      "Indiscretions of Archie",
+      "The Adventures of Sally",
+      "A Few Quick Ones",
+      "Cocktail Time",
+      "Company for Gertrude",
+      "Galahad at Blandings",
+      "Ice in the Bedroom",
+      "Jeeves in the Offing",
+      "Leave It to Psmith",
+      "Lord Emsworth Acts for the Best",
+      "Love Among the Chickens",
+      "Pigs Have Wings",
+      "Ring for Jeeves",
+      "The Clicking of Cuthbert",
+      "The Custody of the Pumpkin",
+      [
+        "The Go-Getter",
+        "The Go-getter"
+      ],
+      "The Gold Bat",
+      "The Man with Two Left Feet",
+      "The Mating Season",
+      "The Prince and Betty",
+      "Ukridge",
+      "Very Good, Jeeves",
+      "Jeeves and the Feudal Spirit",
+      "Stiff Upper Lip, Jeeves",
+      [
+        "Fixing it for Freddie",
+        "Fixing It for Freddie",
+        "Helping Freddie"
+      ],
+      "A Slice of Life",
+      "Bertie Changes His Mind",
+      "Best Seller",
+      "Blandings Castle and Elsewhere",
+      "Buried Treasure",
+      "Do Butlers Burgle Banks?",
+      "French Leave",
+      "Frozen Assets",
+      "Hot Water",
+      "Jeeves and the Yule-tide Spirit",
+      "Laughing Gas",
+      "The Aunt and the Sluggard",
+      "Without the Option",
+      "The Rummy Affair of Old Biffy",
+      "Jeeves and the Impending Doom",
+      "Clustering Round Young Bingo",
+      "The Inferiority Complex of Old Sippy",
+      "Lord Emsworth and Others",
+      "Lord Emsworth and the Girl Friend",
+      "Louder and Funnier",
+      "Meet Mr Mulliner",
+      "Money for Nothing",
+      "Money in the Bank",
+      "Mr Mulliner Speaking",
+      "Mulliner's Buck-U-Uppo",
+      "Mulliner Nights",
+      "Nothing Serious",
+      "Pearls, Girls and Monty Bodkin",
+      "Pig-hoo-o-o-o-ey",
+      "Psmith, Journalist",
+      "Psmith in the City",
+      "Sam the Sudden",
+      "Service with a Smile",
+      "Something Fishy",
+      "Strychnine in the Soup",
+      "The Bishop's Move",
+      "The Girl in Blue",
+      "The Heart of a Goof",
+      "The Luck of the Bodkins",
+      "The Man Upstairs",
+      [
+        "The Smile That Wins",
+        "The Smile that Wins"
+      ],
+      "The Truth About George",
+      "Uncle Dynamite",
+      "Uncle Fred Flits By",
+      "Uneasy Money",
+      "Young Men in Spats",
+      "Honeysuckle Cottage",
+      "Jeeves and the Unbidden Guest",
+      "The Artistic Career of Corky",
+      "Jeeves and the Hard-boiled Egg",
+      "Jeeves Makes an Omelette",
+      [
+        "Sir Roderick Comes to Lunch",
+        "Jeeves the Blighter"
       ],
       [
-        "Slovenia",
-        "SI",
-        "Slovenija",
-        "Republika Slovenija",
-        "Republic of Slovenia",
-        "SLO",
-        "SVN"
-      ]
+        "Success Story",
+        "Ukie Invests in Human Nature"
+      ],
+      [
+        "The Coming of Bill",
+        "Their Mutual Child"
+      ],
+      "A Bit of Luck for Mabel",
+      "Big Money",
+      "Buttercup Day",
+      "Company for Henry",
+      "Comrade Bingo",
+      "Doctor Sally",
+      "Excelsior",
+      "Farewell to Legs",
+      "First Aid for Dora",
+      "Jeeves in the Springtime",
+      "Bingo and the Little Woman",
+      "Scoring off Jeeves",
+      "The Metropolitan Touch",
+      "The Delayed Exit of Claude and Eustace",
+      "Aunt Agatha Takes the Count",
+      "Jeeves and the Song of Songs",
+      "Jeeves and the Kid Clementina",
+      "Episode of the Dog McIntosh",
+      "The Spot of Art",
+      "Jeeves and the Old School Chum",
+      "The Love That Purifies",
+      "The Ordeal of Young Tuppy",
+      "Indian Summer of an Uncle",
+      "Come On, Jeeves",
+      "The Fat of the Land",
+      "Oofy, Freddie and the Beef Trust",
+      "The Word in Season",
+      "Leave it to Algy",
+      "Absent Treatment",
+      "Bingo Bans the Bomb",
+      "Stylish Stouts",
+      "Concealed Art",
+      "Disentangling Old Percy",
+      "George and Alfred",
+      "The Shadow Passes",
+      "The Test Case",
+      "The Play's the Thing",
+      "Over Seventy",
+      "Performing Flea",
+      "Plum Stones",
+      "Quick Service",
+      "Sticky Wicket at Blandings",
+      "Summer Moonshine",
+      "Sunset at Blandings",
+      "Tales of St. Austin's",
+      "The Castaways",
+      "The Come-back of Battling Billson",
+      "The Crime Wave at Blandings",
+      "The Debut of Battling Billson",
+      "The Episode of the Financial Napoleon",
+      "The Episode of the Hired Past",
+      "The Episode of the Theatrical Venture",
+      "The Globe By the Way Book",
+      "The Great Sermon Handicap",
+      "The Head of Kay's",
+      "The Letter of the Law",
+      "The Level Business Head",
+      "The Long Arm of Looney Coote",
+      "The Luck Stone",
+      "The Masked Troubadour",
+      "The Old Reliable",
+      "The Politeness of Princes",
+      "The Pothunters",
+      "The Return of Battling Billson",
+      "The Reverent Wooing of Archibald",
+      "The Swoop!",
+      "The White Feather",
+      "Ukridge's Dog College",
+      "Ukridge's Accident Syndicate",
+      "Ukridge Sees Her Through",
+      "Ukridge and the Home from Home",
+      "Ukridge Rounds a Nasty Corner",
+      "Ukridge and the Old Stepper",
+      "Crowned Heads",
+      "Bill the Bloodhound",
+      "The Episode of the Live Weekly",
+      "The Episode of the Exiled Monarch",
+      "The Exit of Battling Billson",
+      "If I Were You",
+      "Spring Fever",
+      "No Wedding Bells for Him",
+      "Wilton's Holiday",
+      "Monkey Business",
+      "The Rise of Minna Nordstrom",
+      "Mr Potter Takes a Rest Cure",
+      "Jeeves and the Chump Cyril",
+      "Jeeves and the Greasy Bird",
+      "The Purity of the Turf"
     ],
     "reject": [
-      "Slovakia",
-      "Australia"
+      "A Farewell to Arms",
+      "Scoop"
     ],
-    "explanation": "Italy, Austria, Hungary, Croatia and Slovenia.",
-    "source": "https://en.wikipedia.org/wiki/Drava",
-    "bankId": "river-drava"
+    "explanation": "184 answers, including The Inimitable Jeeves, My Man Jeeves, The Code of the Woosters, Carry On, Jeeves, Right Ho, Jeeves, The Small Bachelor.",
+    "source": "https://en.wikipedia.org/wiki/P._G._Wodehouse_bibliography",
+    "bankId": "author-p-g-wodehouse"
   }
 ]
