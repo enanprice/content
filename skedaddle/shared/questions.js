@@ -2,7 +2,7 @@
 import { CONFIG, tierFor } from "./config.js";
 import { seededShuffle } from "./rng.js";
 import { addDays } from "./date.js";
-import { judge } from "./match.js";
+import { judgeAny, answerOptions } from "./match.js";
 
 const DIFFICULTIES = CONFIG.TIERS.map(t => t.name);
 const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -10,18 +10,27 @@ const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 const isStringList = v => Array.isArray(v) && v.every(x => typeof x === "string" && x.trim());
 
 /**
- * Answers are typed, so every question needs an `answer`, optionally more `accept`able forms and
- * `reject`ed near misses. Each one is run through the real judge, so a bad list can't go live.
+ * Answers are typed. A classic question has one `answer`, optionally more `accept`able forms and
+ * `reject`ed near misses. A "name one" question lists every right answer in `answers` instead
+ * (each a string, or a list of spellings with the shown one first); any of them counts.
+ * Every form is run through the real judge, so a bad list can't go live.
  */
 export function checkAnswer(q) {
   const out = [];
   if ("options" in q || "answerIndex" in q) out.push("uses the old multiple-choice fields (options, answerIndex); use answer, accept and reject");
-  if (typeof q.answer !== "string" || !q.answer.trim()) { out.push("needs an answer"); return out; }
+  const isMulti = q.answers !== undefined;
+  if (isMulti) {
+    if ("answer" in q || "accept" in q) out.push("has both answers and answer/accept; a question uses one or the other");
+    if (!Array.isArray(q.answers) || !q.answers.length || !q.answers.every(a => (typeof a === "string" && a.trim()) || (isStringList(a) && a.length)))
+      out.push("answers must be a list of answers, each a string or a list of spellings");
+  } else if (typeof q.answer !== "string" || !q.answer.trim()) { out.push("needs an answer (or a list of answers)"); return out; }
   if (q.accept !== undefined && !isStringList(q.accept)) out.push("accept must be a list of non-empty strings");
   if (q.reject !== undefined && !isStringList(q.reject)) out.push("reject must be a list of non-empty strings");
   if (out.length) return out;
-  for (const good of [q.answer, ...(q.accept || [])]) if (!judge(good, q).correct) out.push(`"${good}" is listed as right but the judge marks it wrong`);
-  for (const bad of q.reject || []) if (judge(bad, q).correct) out.push(`"${bad}" is listed as wrong but the judge would accept it`);
+  for (const o of answerOptions(q)) for (const good of [o.answer, ...o.accept]) {
+    if (!judgeAny(good, q).correct) out.push(`"${good}" is listed as right but the judge marks it wrong`);
+  }
+  for (const bad of q.reject || []) if (judgeAny(bad, q).correct) out.push(`"${bad}" is listed as wrong but the judge would accept it`);
   return out;
 }
 

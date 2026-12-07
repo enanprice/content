@@ -130,3 +130,32 @@ export function judge(input, q) {
   if (badForms.some(b => b[0] === t[0] && distance(t, b) <= best.d)) return { correct: false, exact: false, matched: null };
   return { correct: true, exact: false, matched: q.answer };
 }
+
+/**
+ * "Name one" questions list many right answers in `answers`: each is a string, or a list whose
+ * first item is shown and the rest are other accepted spellings (["Côte d'Ivoire", "Ivory Coast"]).
+ * Returns them as [{ answer, accept }]. A classic question is just one option.
+ */
+export function answerOptions(q) {
+  if (Array.isArray(q.answers)) return q.answers.map(a => Array.isArray(a) ? { answer: a[0], accept: a.slice(1) } : { answer: a, accept: [] });
+  return [{ answer: q.answer, accept: q.accept || [] }];
+}
+
+/** The answer to show for a question: its main answer, or the first of its answers. */
+export const displayAnswer = q => answerOptions(q)[0].answer;
+
+/**
+ * Judge a guess against every right answer. An exact match with any of them wins; otherwise the
+ * first forgiven typo does (by the same rules as `judge`, including `reject`). `matched` is the
+ * answer it counted as, so "name a planet" -> "mrs" reports "Mars".
+ */
+export function judgeAny(input, q) {
+  const opts = answerOptions(q).map(o => ({ ...o, reject: q.reject }));
+  let fuzzy = null;
+  for (const o of opts) {
+    const v = judge(input, o);
+    if (v.correct && v.exact) return { correct: true, exact: true, matched: o.answer };
+    if (v.correct && !fuzzy) fuzzy = { correct: true, exact: false, matched: o.answer };
+  }
+  return fuzzy || { correct: false, exact: false, matched: null };
+}

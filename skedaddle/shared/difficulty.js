@@ -82,6 +82,18 @@ export function answerZipf(answer, zipfOfWord, isNumber = false) {
 
 export const RARE_ZIPF = 1.5;
 
+/**
+ * For a "name one" question (several right answers, any one will do): the mean of its three most
+ * familiar answers, with missing places scored as rare. One famous answer among obscure ones
+ * still leaves the question fairly hard to think of; three famous answers make it easy. `answers`
+ * is a list of answers, each a list of its accepted forms.
+ */
+export function listZipf(answers, zipfOfWord) {
+  const each = answers.map(forms => answerZipf(forms, zipfOfWord) ?? RARE_ZIPF).sort((a, b) => b - a);
+  while (each.length < 3) each.push(RARE_ZIPF);
+  return Math.round(((each[0] + each[1] + each[2]) / 3) * 100) / 100;
+}
+
 /** Answer familiarity plus topic familiarity (see the top of this file). Higher is easier. */
 export function familiarity(r) {
   return (r.answerZipf ?? RARE_ZIPF) + Math.log10(Math.max(1, r.monthlyViews || 1));
@@ -117,5 +129,8 @@ export function tierFit(questions, research, tiers) {
     if (!easier && !harder) continue;
     (q.tierNote ? noted : misfits).push({ q, way: easier ? "easier" : "harder", familiarity: Math.round(f * 100) / 100 });
   }
-  return { medians: medians.map(m => m == null ? null : Math.round(m * 100) / 100), misfits, noted };
+  const quizMedians = tiers.map(t => median(questions.filter(q => q.difficulty === t && !q.tierNote)
+    .map(q => (research[q.id] || {}).quizDifficulty).filter(d => d != null)));
+  const round = m => m == null ? null : Math.round(m * 100) / 100;
+  return { medians: medians.map(round), quizMedians: quizMedians.map(round), misfits, noted };
 }

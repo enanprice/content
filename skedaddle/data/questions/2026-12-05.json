@@ -4,28 +4,57 @@
     "date": "2026-12-05",
     "round": 1,
     "difficulty": "easy",
-    "category": "history",
-    "question": "Which Nintendo console, released in 2017, works both docked to a TV and handheld?",
-    "answer": "Switch",
-    "accept": [
-      "Nintendo Switch"
+    "category": "science",
+    "question": "Name a month with 31 days.",
+    "answers": [
+      "January",
+      "March",
+      "May",
+      "July",
+      "August",
+      "October",
+      "December"
     ],
-    "explanation": "The Switch is a hybrid: it docks to a TV or plays as a handheld.",
-    "source": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+    "reject": [
+      "February",
+      "April",
+      "June",
+      "September",
+      "November"
+    ],
+    "explanation": "Seven months have 31 days; 'thirty days hath September' covers the rest.",
+    "source": "https://en.wikipedia.org/wiki/Gregorian_calendar"
   },
   {
     "id": "2026-12-05-r02",
     "date": "2026-12-05",
     "round": 2,
     "difficulty": "easy",
-    "category": "history",
-    "question": "The Hollywood sign first read 'Hollywood' plus which extra word?",
-    "answer": "Land",
-    "accept": [
-      "Hollywoodland"
+    "category": "science",
+    "question": "Name a planet in our Solar System.",
+    "answers": [
+      "Mercury",
+      "Venus",
+      [
+        "Earth",
+        "The Earth",
+        "Planet Earth"
+      ],
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
     ],
-    "explanation": "It went up in 1923 as 'HOLLYWOODLAND', a temporary advert for a housing development.",
-    "source": "https://en.wikipedia.org/wiki/Hollywood_Sign"
+    "reject": [
+      "Pluto",
+      "Moon",
+      "The Moon",
+      "Sun",
+      "The Sun"
+    ],
+    "explanation": "There are eight: Pluto was reclassified as a dwarf planet in 2006.",
+    "source": "https://en.wikipedia.org/wiki/Solar_System"
   },
   {
     "id": "2026-12-05-r03",
@@ -33,85 +62,153 @@
     "round": 3,
     "difficulty": "easy",
     "category": "music & film",
-    "question": "In 'Finding Nemo', what kind of fish is Nemo?",
-    "answer": "Clownfish",
-    "accept": [
-      "Clown fish",
-      "Anemonefish",
-      "Clown"
+    "question": "Name one of Snow White's seven dwarfs in the Disney film.",
+    "answers": [
+      "Doc",
+      "Grumpy",
+      "Happy",
+      "Sleepy",
+      "Bashful",
+      "Sneezy",
+      "Dopey"
     ],
-    "explanation": "Nemo and his father Marlin are clownfish; Dory is a regal blue tang.",
-    "source": "https://en.wikipedia.org/wiki/Finding_Nemo"
+    "explanation": "Doc, Grumpy, Happy, Sleepy, Bashful, Sneezy and Dopey.",
+    "source": "https://en.wikipedia.org/wiki/Seven_Dwarfs"
   },
   {
     "id": "2026-12-05-r04",
     "date": "2026-12-05",
     "round": 4,
     "difficulty": "easy",
-    "category": "art & design",
-    "question": "The Mona Lisa famously has no what above her eyes?",
-    "answer": "Eyebrows",
-    "accept": [
-      "Eyebrow"
+    "category": "geography",
+    "question": "Name an ocean.",
+    "answers": [
+      [
+        "Pacific",
+        "Pacific Ocean"
+      ],
+      [
+        "Atlantic",
+        "Atlantic Ocean"
+      ],
+      [
+        "Indian",
+        "Indian Ocean"
+      ],
+      [
+        "Southern",
+        "Southern Ocean",
+        "Antarctic Ocean",
+        "Antarctic"
+      ],
+      [
+        "Arctic",
+        "Arctic Ocean"
+      ]
     ],
-    "explanation": "She has no clearly visible eyebrows or eyelashes, though Vasari described her eyebrows in detail.",
-    "source": "https://en.wikipedia.org/wiki/Mona_Lisa"
+    "reject": [
+      "Mediterranean"
+    ],
+    "explanation": "Five: the Pacific, Atlantic, Indian, Southern and Arctic.",
+    "source": "https://en.wikipedia.org/wiki/Ocean"
   },
   {
     "id": "2026-12-05-r05",
     "date": "2026-12-05",
     "round": 5,
     "difficulty": "easy",
-    "category": "history",
-    "question": "SOS doesn't stand for 'save our souls'. It was chosen as a distinctive signal in which code?",
-    "answer": "Morse code",
-    "accept": [
-      "Morse"
+    "category": "geography",
+    "question": "Name a country that shares a land border with the United States.",
+    "answers": [
+      "Canada",
+      "Mexico"
     ],
-    "tierNote": "'Morse' is a rare word, but SOS is the most famous Morse signal there is.",
-    "explanation": "SOS was simply a distinctive Morse sequence; 'save our souls' was made up later.",
-    "source": "https://en.wikipedia.org/wiki/SOS"
+    "reject": [
+      "Russia",
+      "Cuba"
+    ],
+    "explanation": "Only two: Canada and Mexico.",
+    "source": "https://en.wikipedia.org/wiki/Borders_of_the_United_States",
+    "tierNote": "Only two answers, but everyone knows both."
   },
   {
     "id": "2026-12-05-r06",
     "date": "2026-12-05",
     "round": 6,
     "difficulty": "medium",
-    "category": "food & drink",
-    "question": "Umami is one of the five basic what?",
-    "answer": "Tastes",
-    "accept": [
-      "Taste",
-      "Flavours",
-      "Flavors"
+    "category": "geography",
+    "question": "Name a country in the G7.",
+    "answers": [
+      "Canada",
+      "France",
+      "Germany",
+      "Italy",
+      "Japan",
+      [
+        "United Kingdom",
+        "UK",
+        "Britain",
+        "Great Britain"
+      ],
+      [
+        "United States",
+        "USA",
+        "US",
+        "America",
+        "United States of America"
+      ]
     ],
-    "explanation": "Umami, or savouriness, is one of the five basic tastes.",
-    "source": "https://en.wikipedia.org/wiki/Umami"
+    "reject": [
+      "Russia",
+      "China"
+    ],
+    "explanation": "Canada, France, Germany, Italy, Japan, the UK and the US.",
+    "source": "https://en.wikipedia.org/wiki/G7"
   },
   {
     "id": "2026-12-05-r07",
     "date": "2026-12-05",
     "round": 7,
     "difficulty": "medium",
-    "category": "science",
-    "question": "The astronomer Tycho Brahe lost part of what in a duel, and wore a metal replacement?",
-    "answer": "His nose",
-    "accept": [
-      "Nose"
+    "category": "sport & games",
+    "question": "Name a team that has won the men's Cricket World Cup.",
+    "answers": [
+      "West Indies",
+      "Australia",
+      "India",
+      "Pakistan",
+      "Sri Lanka",
+      "England"
     ],
-    "explanation": "He lost it in 1566 in a sword duel with his third cousin, and wore a prosthetic afterwards.",
-    "source": "https://en.wikipedia.org/wiki/Tycho_Brahe"
+    "reject": [
+      "New Zealand",
+      "South Africa"
+    ],
+    "explanation": "Six winners; Australia have won it six times.",
+    "source": "https://en.wikipedia.org/wiki/Cricket_World_Cup"
   },
   {
     "id": "2026-12-05-r08",
     "date": "2026-12-05",
     "round": 8,
     "difficulty": "medium",
-    "category": "science",
-    "question": "In computing, what does the C in CPU stand for?",
-    "answer": "Central",
-    "explanation": "CPU stands for central processing unit.",
-    "source": "https://en.wikipedia.org/wiki/Central_processing_unit"
+    "category": "words",
+    "question": "Name a national language of Switzerland.",
+    "answers": [
+      "German",
+      "French",
+      "Italian",
+      [
+        "Romansh",
+        "Romansch",
+        "Rumantsch"
+      ]
+    ],
+    "reject": [
+      "Swiss"
+    ],
+    "explanation": "German, French, Italian and Romansh.",
+    "source": "https://en.wikipedia.org/wiki/Languages_of_Switzerland"
   },
   {
     "id": "2026-12-05-r09",
@@ -119,130 +216,258 @@
     "round": 9,
     "difficulty": "medium",
     "category": "words",
-    "question": "In Cockney rhyming slang, 'apples and pears' means what?",
-    "answer": "Stairs",
-    "explanation": "Rhyming slang swaps a word for a phrase that rhymes with it: apples and pears, stairs.",
-    "source": "https://en.wikipedia.org/wiki/Cockney_rhyming_slang"
+    "question": "Name one of the four hobbits in the Fellowship of the Ring.",
+    "answers": [
+      [
+        "Frodo",
+        "Frodo Baggins"
+      ],
+      [
+        "Sam",
+        "Samwise",
+        "Samwise Gamgee"
+      ],
+      [
+        "Merry",
+        "Meriadoc"
+      ],
+      [
+        "Pippin",
+        "Peregrin"
+      ]
+    ],
+    "reject": [
+      "Bilbo",
+      "Gandalf"
+    ],
+    "explanation": "Frodo, Sam, Merry and Pippin.",
+    "source": "https://en.wikipedia.org/wiki/Fellowship_of_the_Ring"
   },
   {
     "id": "2026-12-05-r10",
     "date": "2026-12-05",
     "round": 10,
     "difficulty": "medium",
-    "category": "science",
-    "question": "Whose brain was removed during his autopsy in 1955 and kept for study?",
-    "answer": "Albert Einstein",
-    "accept": [
-      "Einstein"
+    "category": "nature",
+    "question": "Name one of Africa's 'Big Five' game animals.",
+    "answers": [
+      "Lion",
+      "Leopard",
+      [
+        "Rhinoceros",
+        "Rhino",
+        "Black rhinoceros",
+        "White rhinoceros"
+      ],
+      [
+        "Elephant",
+        "African elephant"
+      ],
+      [
+        "Buffalo",
+        "Cape buffalo",
+        "African buffalo"
+      ]
     ],
-    "explanation": "His brain was preserved after he died in 1955, which wasn't made public until 1978.",
-    "source": "https://en.wikipedia.org/wiki/Albert_Einstein's_brain"
+    "reject": [
+      "Giraffe",
+      "Hippo",
+      "Cheetah"
+    ],
+    "explanation": "Lion, leopard, rhino, elephant and Cape buffalo: originally the hardest to hunt on foot.",
+    "source": "https://en.wikipedia.org/wiki/Big_five_game"
   },
   {
     "id": "2026-12-05-r11",
     "date": "2026-12-05",
     "round": 11,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "James Bond's gadget man, Q, is named after which job title?",
-    "answer": "Quartermaster",
-    "accept": [
-      "Quarter master"
+    "category": "geography",
+    "question": "Name a country that borders the Dead Sea.",
+    "answers": [
+      "Jordan",
+      "Israel",
+      [
+        "Palestine",
+        "West Bank",
+        "State of Palestine"
+      ]
     ],
-    "explanation": "Like M, Q is a job title rather than a name: it stands for quartermaster.",
-    "source": "https://en.wikipedia.org/wiki/Q_(James_Bond)"
+    "reject": [
+      "Egypt",
+      "Syria"
+    ],
+    "explanation": "Jordan to the east; Israel and the West Bank to the west.",
+    "source": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "tierNote": "Israel and Jordan are familiar names; placing the Dead Sea is the hard part."
   },
   {
     "id": "2026-12-05-r12",
     "date": "2026-12-05",
     "round": 12,
     "difficulty": "hard",
-    "category": "science",
-    "question": "Which gas helps give Uranus and Neptune their blue colour?",
-    "answer": "Methane",
-    "explanation": "Methane absorbs red light, which helps leave the planets bluish.",
-    "source": "https://en.wikipedia.org/wiki/Neptune"
+    "category": "geography",
+    "question": "Name a European country that drives on the left.",
+    "answers": [
+      [
+        "United Kingdom",
+        "UK",
+        "Britain",
+        "Great Britain",
+        "England"
+      ],
+      "Ireland",
+      "Malta",
+      "Cyprus"
+    ],
+    "reject": [
+      "France",
+      "Sweden"
+    ],
+    "explanation": "The UK, Ireland, Malta and Cyprus.",
+    "source": "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
   },
   {
     "id": "2026-12-05-r13",
     "date": "2026-12-05",
     "round": 13,
     "difficulty": "hard",
-    "category": "science",
-    "question": "A ship's speed of one nautical mile per hour is called one what?",
-    "answer": "Knot",
-    "accept": [
-      "Knots"
+    "category": "geography",
+    "question": "Name a country in Central America.",
+    "answers": [
+      "Belize",
+      "Costa Rica",
+      "El Salvador",
+      "Guatemala",
+      "Honduras",
+      "Nicaragua",
+      "Panama"
     ],
-    "explanation": "A knot is one nautical mile per hour.",
-    "source": "https://en.wikipedia.org/wiki/Knot_(unit)"
+    "reject": [
+      "Mexico",
+      "Cuba"
+    ],
+    "explanation": "Seven, from Belize and Guatemala down to Panama.",
+    "source": "https://en.wikipedia.org/wiki/Central_America"
   },
   {
     "id": "2026-12-05-r14",
     "date": "2026-12-05",
     "round": 14,
     "difficulty": "hard",
-    "category": "food & drink",
-    "question": "Together with Indonesia, which African island country grows most of the world's vanilla?",
-    "answer": "Madagascar",
-    "explanation": "Madagascar and Indonesia together grow two-thirds of the world's vanilla.",
-    "source": "https://en.wikipedia.org/wiki/Vanilla"
+    "category": "science",
+    "question": "Name a noble gas.",
+    "answers": [
+      "Helium",
+      "Neon",
+      "Argon",
+      "Krypton",
+      "Xenon",
+      "Radon",
+      "Oganesson"
+    ],
+    "reject": [
+      "Hydrogen",
+      "Nitrogen",
+      "Oxygen"
+    ],
+    "explanation": "Helium, neon, argon, krypton, xenon and radon, plus the synthetic oganesson.",
+    "source": "https://en.wikipedia.org/wiki/Noble_gas"
   },
   {
     "id": "2026-12-05-r15",
     "date": "2026-12-05",
     "round": 15,
     "difficulty": "hard",
-    "category": "history",
-    "question": "London's 'Great Stink' of 1858 came from which river?",
-    "answer": "The Thames",
-    "accept": [
-      "Thames",
-      "River Thames"
+    "category": "nature",
+    "question": "Name a mammal that lays eggs.",
+    "answers": [
+      [
+        "Platypus",
+        "Duck-billed platypus"
+      ],
+      [
+        "Echidna",
+        "Spiny anteater"
+      ]
     ],
-    "explanation": "A hot summer made the untreated sewage along the Thames smell so bad that London built a proper sewer system.",
-    "source": "https://en.wikipedia.org/wiki/Great_Stink"
+    "reject": [
+      "Kiwi",
+      "Ostrich"
+    ],
+    "explanation": "Only the monotremes: the platypus and the echidnas.",
+    "source": "https://en.wikipedia.org/wiki/Monotreme"
   },
   {
     "id": "2026-12-05-r16",
     "date": "2026-12-05",
     "round": 16,
     "difficulty": "brutal",
-    "category": "food & drink",
-    "question": "Which reaction between sugars and amino acids browns seared steak and toast?",
-    "answer": "Maillard reaction",
-    "accept": [
-      "Maillard",
-      "Maillard browning"
+    "category": "geography",
+    "question": "Name a European country that borders only one other country.",
+    "answers": [
+      "Portugal",
+      "Denmark",
+      "Ireland",
+      "Monaco",
+      "San Marino",
+      [
+        "Vatican City",
+        "Vatican",
+        "Holy See"
+      ]
     ],
-    "explanation": "Amino acids and sugars react to give browned food its flavour.",
-    "source": "https://en.wikipedia.org/wiki/Maillard_reaction"
+    "reject": [
+      "Spain",
+      "Iceland",
+      "Malta",
+      "United Kingdom",
+      "UK",
+      "Britain"
+    ],
+    "explanation": "Portugal, Denmark, Ireland, Monaco, San Marino and Vatican City. Not the UK: Gibraltar gives it a border with Spain.",
+    "source": "https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_number_of_land_borders"
   },
   {
     "id": "2026-12-05-r17",
     "date": "2026-12-05",
     "round": 17,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "The Panama hat actually comes from which country?",
-    "answer": "Ecuador",
-    "explanation": "It's a traditional Ecuadorian straw hat, also called a toquilla hat.",
-    "source": "https://en.wikipedia.org/wiki/Panama_hat"
+    "category": "history",
+    "question": "Name one of the Three Wise Men, as Western tradition names them.",
+    "answers": [
+      [
+        "Caspar",
+        "Gaspar",
+        "Gaspard",
+        "Jasper"
+      ],
+      "Melchior",
+      [
+        "Balthazar",
+        "Balthasar"
+      ]
+    ],
+    "explanation": "Caspar, Melchior and Balthazar: the Bible itself gives no names.",
+    "source": "https://en.wikipedia.org/wiki/Biblical_Magi"
   },
   {
     "id": "2026-12-05-r18",
     "date": "2026-12-05",
     "round": 18,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "What is the theorised shell of icy bodies at the far edge of the Solar System called?",
-    "answer": "Oort cloud",
-    "accept": [
-      "Oort",
-      "The Oort cloud"
+    "category": "sport & games",
+    "question": "Name a letter worth 10 points in English Scrabble.",
+    "answers": [
+      "Q",
+      "Z"
     ],
-    "explanation": "Jan Oort proposed it as the source of long-period comets.",
-    "source": "https://en.wikipedia.org/wiki/Oort_cloud"
+    "reject": [
+      "X",
+      "J"
+    ],
+    "explanation": "Q and Z; J and X are worth 8.",
+    "source": "https://en.wikipedia.org/wiki/Scrabble_letter_distributions"
   },
   {
     "id": "2026-12-05-r19",
@@ -250,23 +475,32 @@
     "round": 19,
     "difficulty": "brutal",
     "category": "geography",
-    "question": "Which South American desert is the driest non-polar place on Earth?",
-    "answer": "Atacama",
-    "accept": [
-      "Atacama Desert"
+    "question": "Name a doubly landlocked country: one surrounded only by other landlocked countries.",
+    "answers": [
+      "Liechtenstein",
+      "Uzbekistan"
     ],
-    "explanation": "It's the driest nonpolar desert in the world.",
-    "source": "https://en.wikipedia.org/wiki/Atacama_Desert"
+    "reject": [
+      "Switzerland",
+      "Austria"
+    ],
+    "explanation": "There are only two: Liechtenstein and Uzbekistan.",
+    "source": "https://en.wikipedia.org/wiki/Landlocked_country"
   },
   {
     "id": "2026-12-05-r20",
     "date": "2026-12-05",
     "round": 20,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "What is the point in a planet's orbit where it is farthest from the Sun called?",
-    "answer": "Aphelion",
-    "explanation": "Aphelion is the farthest point from the Sun; perihelion is the nearest.",
-    "source": "https://en.wikipedia.org/wiki/Apsis"
+    "category": "geography",
+    "question": "Name the only sea with no coastline.",
+    "answers": [
+      "Sargasso Sea",
+      [
+        "Sargasso"
+      ]
+    ],
+    "explanation": "The Sargasso Sea, in the Atlantic, is bounded only by ocean currents.",
+    "source": "https://en.wikipedia.org/wiki/Sargasso_Sea"
   }
 ]

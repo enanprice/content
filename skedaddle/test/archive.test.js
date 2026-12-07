@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { answerForms, buildIndex, timesSeen, topicWords } from "../shared/freshness.js";
+import { answerForms, buildIndex, quizHistory, matchingClues, topicWords, jeopardyLevel, OPENTDB_LEVEL } from "../shared/archive.js";
 import { answerZipf, familiarity, tierFit } from "../shared/difficulty.js";
 
 // A toy word list: everyday words score high, rare ones low or not at all.
@@ -13,17 +13,29 @@ test("archive answers are read in all their forms", () => {
   assert.ok(answerForms("Clue / Cluedo").includes("cluedo"));
 });
 
-test("a question counts as seen when an archived clue shares its answer and a rare word", () => {
+test("a question matches archived clues with its answer and a rare word, and takes their difficulty", () => {
   const index = buildIndex([
-    { clue: "Gustave's iron tower, the Eiffel, is in this city", answer: "Paris" },
-    { clue: "Eiffel designed it for the 1889 fair in this capital", answer: "Paris" },
-    { clue: "City of light", answer: "Paris" },                       // same answer, no shared rare word
-    { clue: "The Eiffel Tower's designer", answer: "Gustave Eiffel" } // shared word, different answer
+    { clue: "Gustave's iron tower, the Eiffel, is in this city", answer: "Paris", level: 0 },
+    { clue: "Eiffel designed it for the 1889 fair in this capital", answer: "Paris", level: 0.5 },
+    { clue: "The Eiffel tower stands in this city", answer: "Paris", level: 0.25 },
+    { clue: "City of light", answer: "Paris", level: 1 },                     // same answer, no shared word
+    { clue: "The Eiffel Tower's designer", answer: "Gustave Eiffel", level: 1 } // shared word, different answer
   ]);
   const q = { question: "In which city was the Eiffel Tower built?", answer: "Paris" };
   assert.deepEqual(topicWords(q, zipf), ["eiffel"]);
-  assert.equal(timesSeen(q, index, zipf), 2);
-  assert.equal(timesSeen({ question: "Which city?", answer: "Paris" }, index, zipf), 0, "no rare word, nothing to match on");
+  assert.equal(matchingClues(q, index, zipf).length, 3);
+  assert.deepEqual(quizHistory(q, index, zipf), { timesSeen: 3, quizDifficulty: 0.25 });
+  assert.deepEqual(quizHistory({ question: "Which city?", answer: "Paris" }, index, zipf), { timesSeen: 0, quizDifficulty: null }, "too few matches for an estimate");
+});
+
+test("Jeopardy! levels follow the board, before and after values doubled in 2001", () => {
+  assert.equal(jeopardyLevel(1, 100, "1990-01-01"), 0);
+  assert.equal(jeopardyLevel(1, 200, "2010-01-01"), 0);
+  assert.equal(jeopardyLevel(1, 1000, "2010-01-01"), 0.5);
+  assert.equal(jeopardyLevel(2, 2000, "2010-01-01"), 7 / 8);
+  assert.equal(jeopardyLevel(2, 1000, "1990-01-01"), 7 / 8);
+  assert.equal(jeopardyLevel(3, 0, "2010-01-01"), 1);
+  assert.ok(OPENTDB_LEVEL.easy < OPENTDB_LEVEL.hard);
 });
 
 test("answer familiarity uses the easiest accepted form and reads compounds by their parts", () => {

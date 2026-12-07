@@ -67,7 +67,7 @@ function applyBranding() {
   for (const el of document.querySelectorAll(".logo, .fatal-screen h2")) el.textContent = GAME_NAME;
   document.querySelector(".tagline").textContent = GAME_TAGLINE;
   $("rules").textContent = `Chambers 1–${CONFIG.LATE_ROUND_START - 1}: ${CONFIG.TIMER_EARLY} seconds each. ` +
-    `${CONFIG.LATE_ROUND_START}–${CONFIG.ROUNDS}: ${CONFIG.TIMER_LATE}. Wrong guesses are free, so keep guessing; only the clock kills you.`;
+    `${CONFIG.LATE_ROUND_START}–${CONFIG.ROUNDS}: ${CONFIG.TIMER_LATE}. Most questions have many right answers and you only need one. Wrong guesses are free, so keep guessing; only the clock kills you.`;
 }
 
 function setMute() {
@@ -285,15 +285,26 @@ async function onCorrect(res) {
   await serveNext();
 }
 
+/** "Answer: Tokyo", or for a name-one question, the answers that would have counted. */
+function answerLine(last) {
+  const all = last.answers;
+  if (!all || all.length < 2) return `Answer: ${last.answer}`;
+  const shown = all.length <= 12 ? all : all.slice(0, 10);
+  const more = all.length - shown.length;
+  return `Any of these would have done: ${shown.join(", ")}${more ? `, and ${more} more` : ""}`;
+}
+
 async function onCrushed(res) {
   setState(S.CRUSHED);
   $("timer").classList.remove("show");
   audio.grindStop();
   const last = res.run.last;
   const answer = res.answer || (last && last.answer) || "";
+  const many = last && last.answers && last.answers.length > 1;
   const timedOut = res.outcome === "late" || (last && (last.reason === "timeout" || last.reason === "late"));
-  verdict("wrong", timedOut ? `✗ Out of time. It was ${answer}` : `✗ It was ${answer}`);
-  say(`Out of time. The walls closed. The answer was ${answer}.`, true);
+  const reveal = many ? `${answer} would have done` : `It was ${answer}`;
+  verdict("wrong", timedOut ? `✗ Out of time. ${reveal}` : `✗ ${reveal}`);
+  say(`Out of time. The walls closed. ${many ? `One answer was ${answer}` : `The answer was ${answer}`}.`, true);
   await sleep(REDUCED ? 300 : 650);
   await scene.crush();
   showResults(res.run);
@@ -415,7 +426,7 @@ async function showResults(run) {
   if (run.last) {
     fatalBox.hidden = false;
     $("fatal-q").textContent = `Chamber ${run.last.round}: ${run.last.text}`;
-    $("fatal-a").textContent = `Answer: ${run.last.answer}`;
+    $("fatal-a").textContent = answerLine(run.last);
     const guesses = run.last.guesses && run.last.guesses.length ? run.last.guesses : run.last.yourAnswer ? [run.last.yourAnswer] : [];
     $("fatal-you").textContent = reason === "abandoned" ? ""
       : guesses.length ? `✗ Out of time. Your guess${guesses.length > 1 ? "es" : ""}: ${guesses.join(", ")}`
@@ -442,7 +453,7 @@ async function showResults(run) {
   box.focus({ preventScroll: true });
 
   const summary = run.status === "escaped" ? `You escaped! ${run.score} of ${CONFIG.ROUNDS}.` : `${$("r-title").textContent}. ${run.score} of ${CONFIG.ROUNDS} chambers survived.`;
-  say(summary + (run.last ? ` The answer was ${run.last.answer}.` : ""));
+  say(summary + (run.last ? ` ${answerLine(run.last)}.` : ""));
   if (practice) return;
 
   const [stats, board] = await Promise.all([game.api.stats().catch(() => null), game.api.leaderboard().catch(() => null)]);

@@ -4,127 +4,269 @@
     "date": "2026-12-03",
     "round": 1,
     "difficulty": "easy",
-    "category": "words",
-    "question": "In Dutch, the @ sign is called 'monkey tail'. What do English speakers call it?",
-    "answer": "At",
-    "accept": [
-      "At sign",
-      "At symbol",
-      "Commercial at"
+    "category": "music & film",
+    "question": "Name one of the Beatles.",
+    "answers": [
+      [
+        "John Lennon",
+        "Lennon",
+        "John"
+      ],
+      [
+        "Paul McCartney",
+        "McCartney",
+        "Paul"
+      ],
+      [
+        "George Harrison",
+        "Harrison",
+        "George"
+      ],
+      [
+        "Ringo Starr",
+        "Ringo",
+        "Starr",
+        "Richard Starkey"
+      ],
+      [
+        "Pete Best",
+        "Best"
+      ],
+      [
+        "Stuart Sutcliffe",
+        "Sutcliffe",
+        "Stu Sutcliffe"
+      ],
+      [
+        "Jimmie Nicol",
+        "Nicol"
+      ]
     ],
-    "explanation": "Dutch speakers see a monkey's tail in it; in Belarusian and Esperanto it's a snail.",
-    "source": "https://en.wikipedia.org/wiki/At_sign"
+    "explanation": "John, Paul, George and Ringo, plus early members Pete Best and Stuart Sutcliffe, and Jimmie Nicol, who stood in on drums for a 1964 tour.",
+    "source": "https://en.wikipedia.org/wiki/The_Beatles"
   },
   {
     "id": "2026-12-03-r02",
     "date": "2026-12-03",
     "round": 2,
     "difficulty": "easy",
-    "category": "words",
-    "question": "The word 'emoji' comes from which language?",
-    "answer": "Japanese",
-    "accept": [
-      "Japan"
+    "category": "sport & games",
+    "question": "Name a suit in a standard pack of playing cards.",
+    "answers": [
+      [
+        "Hearts",
+        "Heart"
+      ],
+      [
+        "Diamonds",
+        "Diamond"
+      ],
+      [
+        "Clubs",
+        "Club"
+      ],
+      [
+        "Spades",
+        "Spade"
+      ]
     ],
-    "explanation": "It originally meant 'pictograph'; the likeness to the English word 'emotion' is a coincidence.",
-    "source": "https://en.wikipedia.org/wiki/Emoji"
+    "explanation": "Two red suits (hearts, diamonds) and two black (clubs, spades).",
+    "source": "https://en.wikipedia.org/wiki/Standard_52-card_deck"
   },
   {
     "id": "2026-12-03-r03",
     "date": "2026-12-03",
     "round": 3,
     "difficulty": "easy",
-    "category": "food & drink",
-    "question": "What does a sommelier know about?",
-    "answer": "Wine",
-    "accept": [
-      "Wines"
+    "category": "sport & games",
+    "question": "Name a chess piece.",
+    "answers": [
+      "King",
+      "Queen",
+      [
+        "Rook",
+        "Castle"
+      ],
+      "Bishop",
+      [
+        "Knight",
+        "Horse"
+      ],
+      "Pawn"
     ],
-    "explanation": "A sommelier, or wine steward, handles everything about wine in a restaurant, including food pairing.",
-    "source": "https://en.wikipedia.org/wiki/Sommelier"
+    "reject": [
+      "Checker"
+    ],
+    "explanation": "Each side starts with a king, a queen, two rooks, two bishops, two knights and eight pawns.",
+    "source": "https://en.wikipedia.org/wiki/Chess_piece"
   },
   {
     "id": "2026-12-03-r04",
     "date": "2026-12-03",
     "round": 4,
     "difficulty": "easy",
-    "category": "science",
-    "question": "What colour are an aircraft's 'black box' flight recorders actually painted?",
-    "answer": "Orange",
-    "accept": [
-      "Bright orange"
+    "category": "food & drink",
+    "question": "Name one of the five basic tastes.",
+    "answers": [
+      "Sweet",
+      "Sour",
+      [
+        "Salty",
+        "Salt",
+        "Saltiness"
+      ],
+      "Bitter",
+      [
+        "Umami",
+        "Savoury",
+        "Savory"
+      ]
     ],
-    "explanation": "They must be painted bright orange so they're easier to find after a crash.",
-    "source": "https://en.wikipedia.org/wiki/Flight_recorder"
+    "reject": [
+      "Spicy",
+      "Hot"
+    ],
+    "explanation": "Sweet, sour, salty, bitter and umami.",
+    "source": "https://en.wikipedia.org/wiki/Taste"
   },
   {
     "id": "2026-12-03-r05",
     "date": "2026-12-03",
     "round": 5,
     "difficulty": "easy",
-    "category": "science",
-    "question": "What does a Geiger counter detect?",
-    "answer": "Radiation",
-    "accept": [
-      "Ionizing radiation",
-      "Ionising radiation"
+    "category": "music & film",
+    "question": "Name one of the five Simpsons who live at 742 Evergreen Terrace.",
+    "answers": [
+      "Homer",
+      "Marge",
+      "Bart",
+      "Lisa",
+      "Maggie"
     ],
-    "explanation": "It detects ionizing radiation with a Geiger–Müller tube.",
-    "source": "https://en.wikipedia.org/wiki/Geiger_counter"
+    "reject": [
+      "Abe",
+      "Grampa"
+    ],
+    "explanation": "Homer, Marge, Bart, Lisa and baby Maggie. Grampa lives at the retirement home.",
+    "source": "https://en.wikipedia.org/wiki/Simpson_family"
   },
   {
     "id": "2026-12-03-r06",
     "date": "2026-12-03",
     "round": 6,
     "difficulty": "medium",
-    "category": "words",
-    "question": "The name Lego comes from the Danish 'leg godt', meaning what?",
-    "answer": "Play well",
-    "accept": [
-      "Play good"
+    "category": "sport & games",
+    "question": "Name a country that has won the men's FIFA World Cup.",
+    "answers": [
+      "Uruguay",
+      "Italy",
+      [
+        "Germany",
+        "West Germany"
+      ],
+      "Brazil",
+      "England",
+      "Argentina",
+      "France",
+      "Spain"
     ],
-    "explanation": "Ole Kirk Christiansen's company took the name in 1934.",
-    "source": "https://en.wikipedia.org/wiki/Lego"
+    "reject": [
+      "Netherlands",
+      "Portugal"
+    ],
+    "explanation": "Eight countries have won it; Brazil, five times, the most.",
+    "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
   },
   {
     "id": "2026-12-03-r07",
     "date": "2026-12-03",
     "round": 7,
     "difficulty": "medium",
-    "category": "history",
-    "question": "In 'The Wizard of Oz' book, Dorothy's slippers are silver. In the 1939 film they're which colour?",
-    "answer": "Red",
-    "accept": [
-      "Ruby",
-      "Ruby red"
+    "category": "music & film",
+    "question": "Name one of the six Avengers in the 2012 film 'The Avengers'.",
+    "answers": [
+      [
+        "Iron Man",
+        "Tony Stark"
+      ],
+      [
+        "Captain America",
+        "Steve Rogers"
+      ],
+      "Thor",
+      [
+        "Hulk",
+        "The Hulk",
+        "Bruce Banner"
+      ],
+      [
+        "Black Widow",
+        "Natasha Romanoff"
+      ],
+      [
+        "Hawkeye",
+        "Clint Barton"
+      ]
     ],
-    "explanation": "In L. Frank Baum's 1900 novel they're Silver Shoes; the film made them ruby.",
-    "source": "https://en.wikipedia.org/wiki/Ruby_slippers"
+    "reject": [
+      "Spider-Man",
+      "Loki",
+      "Nick Fury"
+    ],
+    "explanation": "Iron Man, Captain America, Thor, the Hulk, Black Widow and Hawkeye.",
+    "source": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)"
   },
   {
     "id": "2026-12-03-r08",
     "date": "2026-12-03",
     "round": 8,
     "difficulty": "medium",
-    "category": "history",
-    "question": "Which US city was hit by the Great Molasses Flood of 1919?",
-    "answer": "Boston",
-    "explanation": "It happened on 15 January 1919 in Boston's North End.",
-    "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+    "category": "science",
+    "question": "Name a category of Nobel Prize.",
+    "answers": [
+      "Physics",
+      "Chemistry",
+      [
+        "Physiology or Medicine",
+        "Medicine",
+        "Physiology"
+      ],
+      "Literature",
+      "Peace",
+      [
+        "Economics",
+        "Economic Sciences",
+        "Economic Science"
+      ]
+    ],
+    "reject": [
+      "Mathematics",
+      "Maths",
+      "Math"
+    ],
+    "explanation": "Physics, chemistry, medicine, literature and peace, plus economics since 1969.",
+    "source": "https://en.wikipedia.org/wiki/Nobel_Prize"
   },
   {
     "id": "2026-12-03-r09",
     "date": "2026-12-03",
     "round": 9,
     "difficulty": "medium",
-    "category": "food & drink",
-    "question": "The croissant grew out of the kipferl, a crescent roll from which country?",
-    "answer": "Austria",
-    "accept": [
-      "Vienna"
+    "category": "geography",
+    "question": "Name one of the five Nordic countries.",
+    "answers": [
+      "Denmark",
+      "Finland",
+      "Iceland",
+      "Norway",
+      "Sweden"
     ],
-    "explanation": "The croissant copies the shape of the Austrian kipferl but uses French laminated dough.",
-    "source": "https://en.wikipedia.org/wiki/Croissant"
+    "reject": [
+      "Netherlands",
+      "Estonia"
+    ],
+    "explanation": "Denmark, Finland, Iceland, Norway and Sweden.",
+    "source": "https://en.wikipedia.org/wiki/Nordic_countries"
   },
   {
     "id": "2026-12-03-r10",
@@ -132,14 +274,37 @@
     "round": 10,
     "difficulty": "medium",
     "category": "history",
-    "question": "The Titanic had two sister ships: Britannic and which other?",
-    "answer": "Olympic",
-    "accept": [
-      "RMS Olympic",
-      "HMHS Olympic"
+    "question": "Name one of Henry VIII's six wives.",
+    "answers": [
+      [
+        "Catherine of Aragon",
+        "Katherine of Aragon"
+      ],
+      [
+        "Anne Boleyn",
+        "Boleyn"
+      ],
+      [
+        "Jane Seymour",
+        "Seymour"
+      ],
+      [
+        "Anne of Cleves",
+        "Cleves"
+      ],
+      [
+        "Catherine Howard",
+        "Kathryn Howard",
+        "Howard"
+      ],
+      [
+        "Catherine Parr",
+        "Katherine Parr",
+        "Parr"
+      ]
     ],
-    "explanation": "Olympic served for 24 years, 1911 to 1935; her sisters Titanic and Britannic were both lost.",
-    "source": "https://en.wikipedia.org/wiki/RMS_Olympic"
+    "explanation": "Divorced, beheaded, died; divorced, beheaded, survived.",
+    "source": "https://en.wikipedia.org/wiki/Wives_of_Henry_VIII"
   },
   {
     "id": "2026-12-03-r11",
@@ -147,31 +312,50 @@
     "round": 11,
     "difficulty": "hard",
     "category": "words",
-    "question": "What does a numismatist collect?",
-    "answer": "Coins",
-    "accept": [
-      "Coin",
-      "Money",
-      "Currency",
-      "Medals"
+    "question": "Name one of the Brontë sisters.",
+    "answers": [
+      [
+        "Charlotte",
+        "Charlotte Brontë",
+        "Charlotte Bronte"
+      ],
+      [
+        "Emily",
+        "Emily Brontë",
+        "Emily Bronte"
+      ],
+      [
+        "Anne",
+        "Anne Brontë",
+        "Anne Bronte"
+      ]
     ],
-    "tierNote": "'Coins' is an everyday word, but you have to know what 'numismatist' means.",
-    "explanation": "Numismatics is the study or collecting of currency, coins above all.",
-    "source": "https://en.wikipedia.org/wiki/Numismatics"
+    "reject": [
+      "Branwell"
+    ],
+    "explanation": "Charlotte, Emily and Anne; Branwell was their brother.",
+    "source": "https://en.wikipedia.org/wiki/Brontë_family",
+    "tierNote": "Charlotte, Emily and Anne are everyday names; knowing they're the sisters is the hard part."
   },
   {
     "id": "2026-12-03-r12",
     "date": "2026-12-03",
     "round": 12,
     "difficulty": "hard",
-    "category": "history",
-    "question": "Bluetooth is named after a 10th-century king of which country?",
-    "answer": "Denmark",
-    "accept": [
-      "Danish"
+    "category": "geography",
+    "question": "Name a capital city on the River Danube.",
+    "answers": [
+      "Vienna",
+      "Bratislava",
+      "Budapest",
+      "Belgrade"
     ],
-    "explanation": "Harald Bluetooth was a 10th-century king of Denmark and Norway; the wireless standard took his name in 1997.",
-    "source": "https://en.wikipedia.org/wiki/Harald_Bluetooth"
+    "reject": [
+      "Prague",
+      "Bucharest"
+    ],
+    "explanation": "Four: Vienna, Bratislava, Budapest and Belgrade.",
+    "source": "https://en.wikipedia.org/wiki/Danube"
   },
   {
     "id": "2026-12-03-r13",
@@ -179,91 +363,163 @@
     "round": 13,
     "difficulty": "hard",
     "category": "geography",
-    "question": "Which city was Australia's seat of government before Canberra?",
-    "answer": "Melbourne",
-    "explanation": "Melbourne was the temporary seat of government while Canberra was built.",
-    "source": "https://en.wikipedia.org/wiki/Canberra"
+    "question": "Name a country where Portuguese is an official language.",
+    "answers": [
+      "Portugal",
+      "Brazil",
+      "Angola",
+      "Mozambique",
+      [
+        "Cape Verde",
+        "Cabo Verde"
+      ],
+      "Guinea-Bissau",
+      [
+        "São Tomé and Príncipe",
+        "Sao Tome and Principe",
+        "Sao Tome"
+      ],
+      [
+        "East Timor",
+        "Timor-Leste"
+      ],
+      "Equatorial Guinea"
+    ],
+    "reject": [
+      "Spain",
+      "Macau"
+    ],
+    "explanation": "Nine countries, from Portugal and Brazil to East Timor.",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_language"
   },
   {
     "id": "2026-12-03-r14",
     "date": "2026-12-03",
     "round": 14,
     "difficulty": "hard",
-    "category": "history",
-    "question": "On which island did the dodo live?",
-    "answer": "Mauritius",
-    "explanation": "The dodo lived only on Mauritius, east of Madagascar, and was extinct by the late 1600s.",
-    "source": "https://en.wikipedia.org/wiki/Dodo"
+    "category": "geography",
+    "question": "Name one of the two landlocked countries in South America.",
+    "answers": [
+      "Bolivia",
+      "Paraguay"
+    ],
+    "reject": [
+      "Ecuador",
+      "Uruguay"
+    ],
+    "explanation": "Bolivia and Paraguay.",
+    "source": "https://en.wikipedia.org/wiki/Landlocked_country"
   },
   {
     "id": "2026-12-03-r15",
     "date": "2026-12-03",
     "round": 15,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "Mount Tambora, whose 1815 eruption caused the 'Year Without a Summer', is in which country?",
-    "answer": "Indonesia",
-    "explanation": "The 1815 eruption made 1816 the 'Year Without a Summer'.",
-    "source": "https://en.wikipedia.org/wiki/Mount_Tambora"
+    "category": "science",
+    "question": "Name one of the four large moons of Jupiter that Galileo discovered.",
+    "answers": [
+      "Io",
+      "Europa",
+      "Ganymede",
+      "Callisto"
+    ],
+    "reject": [
+      "Titan"
+    ],
+    "explanation": "Io, Europa, Ganymede and Callisto, found in 1610.",
+    "source": "https://en.wikipedia.org/wiki/Galilean_moons"
   },
   {
     "id": "2026-12-03-r16",
     "date": "2026-12-03",
     "round": 16,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "How many years did the Hundred Years' War actually last?",
-    "answer": "116",
-    "tierNote": "Numbers score as everyday, but nobody gets 116 without knowing the war's dates.",
-    "explanation": "It ran, on and off, from 1337 to 1453.",
-    "source": "https://en.wikipedia.org/wiki/Hundred_Years'_War"
+    "category": "geography",
+    "question": "Name a country that borders the Caspian Sea.",
+    "answers": [
+      "Russia",
+      "Kazakhstan",
+      "Turkmenistan",
+      "Iran",
+      "Azerbaijan"
+    ],
+    "reject": [
+      "Georgia",
+      "Armenia",
+      "Iraq"
+    ],
+    "explanation": "Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan.",
+    "source": "https://en.wikipedia.org/wiki/Caspian_Sea"
   },
   {
     "id": "2026-12-03-r17",
     "date": "2026-12-03",
     "round": 17,
     "difficulty": "brutal",
-    "category": "art & design",
-    "question": "Which blue pigment was originally made by grinding the gemstone lapis lazuli?",
-    "answer": "Ultramarine",
-    "explanation": "The name means 'beyond the sea': the stone came from mines in Afghanistan.",
-    "source": "https://en.wikipedia.org/wiki/Ultramarine"
+    "category": "geography",
+    "question": "Name the only US state that borders exactly one other state.",
+    "answers": [
+      "Maine"
+    ],
+    "reject": [
+      "Alaska",
+      "Hawaii",
+      "Florida"
+    ],
+    "explanation": "Maine, which touches only New Hampshire. Alaska and Hawaii border no state at all.",
+    "source": "https://en.wikipedia.org/wiki/Maine"
   },
   {
     "id": "2026-12-03-r18",
     "date": "2026-12-03",
     "round": 18,
     "difficulty": "brutal",
-    "category": "food & drink",
-    "question": "Which scale measures the heat of chilli peppers?",
-    "answer": "Scoville",
-    "accept": [
-      "Scoville scale",
-      "Scoville heat units"
+    "category": "geography",
+    "question": "Name a country that borders both France and Germany in mainland Europe.",
+    "answers": [
+      "Belgium",
+      "Luxembourg",
+      "Switzerland"
     ],
-    "explanation": "Spiciness is given in Scoville heat units.",
-    "source": "https://en.wikipedia.org/wiki/Scoville_scale"
+    "reject": [
+      "Netherlands",
+      "Austria"
+    ],
+    "explanation": "Belgium, Luxembourg and Switzerland.",
+    "source": "https://en.wikipedia.org/wiki/Borders_of_France"
   },
   {
     "id": "2026-12-03-r19",
     "date": "2026-12-03",
     "round": 19,
     "difficulty": "brutal",
-    "category": "ideas & mind",
-    "question": "Which Latin phrase names the fallacy of attacking the person, not their argument?",
-    "answer": "Ad hominem",
-    "explanation": "'Argumentum ad hominem' means 'argument against the person'.",
-    "source": "https://en.wikipedia.org/wiki/Ad_hominem"
+    "category": "science",
+    "question": "Name a planet that spins the opposite way to most of the others.",
+    "answers": [
+      "Venus",
+      "Uranus"
+    ],
+    "reject": [
+      "Mercury"
+    ],
+    "explanation": "Venus spins backwards, and Uranus is tipped right over on its side.",
+    "source": "https://en.wikipedia.org/wiki/Retrograde_and_prograde_motion"
   },
   {
     "id": "2026-12-03-r20",
     "date": "2026-12-03",
     "round": 20,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "Which one-atom-thick carbon sheet won Geim and Novoselov the 2010 Nobel Prize?",
-    "answer": "Graphene",
-    "explanation": "Andre Geim and Konstantin Novoselov shared the 2010 Nobel Prize in Physics for it.",
-    "source": "https://en.wikipedia.org/wiki/Graphene"
+    "category": "geography",
+    "question": "Name the only country whose flag isn't a rectangle.",
+    "answers": [
+      "Nepal"
+    ],
+    "reject": [
+      "Switzerland",
+      "Vatican City"
+    ],
+    "explanation": "Nepal's flag is two stacked pennants.",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Nepal"
   }
 ]

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>%GAME_NAME% stats</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0908; --panel: #1a1714; --line: #37322d; --text: #f1e8d6; --muted: #c4b69c;
+    --ember: #ffb45a; --good: #8fd18a; --bad: #ff8a73; --bar: #c9823a; --bar-2: #6b5a45;
+    --font-display: "Cinzel", Georgia, serif; --font-body: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.45 var(--font-body); }
+  main { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font: 700 26px/1.2 var(--font-display); letter-spacing: .04em; margin: 0 0 4px; }
+  h2 { font: 700 15px/1.2 var(--font-display); letter-spacing: .06em; text-transform: uppercase; color: var(--ember); margin: 32px 0 10px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  :focus-visible { outline: 3px solid #ffd27a; outline-offset: 2px; border-radius: 6px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  form.login { display: flex; gap: 8px; flex-wrap: wrap; max-width: 520px; }
+  input[type=password] { flex: 1 1 220px; min-width: 0; padding: 10px 12px; font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+  button { font: inherit; font-weight: 700; padding: 10px 16px; border-radius: 8px; border: 0; background: var(--ember); color: #2b1d10; cursor: pointer; }
+  button.quiet { background: none; color: var(--muted); border: 1px solid var(--line); font-weight: 500; padding: 6px 12px; }
+  .msg { color: var(--bad); min-height: 1.4em; margin: 8px 0 0; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  .tile { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .tile b { display: block; font-size: 28px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .tile small { color: var(--muted); }
+  .chart { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+  .chart svg { display: block; width: 100%; height: auto; }
+  .legend { display: flex; gap: 16px; color: var(--muted); font-size: 14px; margin-top: 6px; flex-wrap: wrap; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+  .scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: 15px; }
+  th, td { padding: 8px 10px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 500; background: var(--panel); position: sticky; top: 0; }
+  th:first-child, td:first-child { text-align: left; }
+  td.q { text-align: left; white-space: normal; min-width: 220px; }
+  tr:last-child td { border-bottom: 0; }
+  .bar { display: inline-block; height: 8px; border-radius: 4px; background: var(--good); vertical-align: middle; margin-right: 6px; }
+  .note { color: var(--muted); font-size: 14px; margin-top: 8px; }
+  .top { display: flex; justify-content: space-between; align-items: start; gap: 12px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <div>
+      <h1>%GAME_NAME% stats</h1>
+      <p class="sub">Private. Anonymous players only: no names, no emails, just a random ID per browser.</p>
+    </div>
+    <button class="quiet" id="forget" type="button" hidden>Forget key on this device</button>
+  </div>
+
+  <section id="login-box">
+    <form class="login" id="login">
+      <label class="sr-only" for="key">Admin key</label>
+      <input id="key" type="password" autocomplete="current-password" placeholder="Admin key" required>
+      <button type="submit">Open</button>
+    </form>
+    <p class="msg" id="msg" role="alert"></p>
+    <p class="note">The key is in <code>data/state/.admin-key</code> on the server, or whatever you set as <code>SKEDADDLE_ADMIN_KEY</code>.</p>
+  </section>
+
+  <section id="dash" hidden>
+    <h2>Today</h2>
+    <div class="tiles" id="tiles"></div>
+
+    <h2>Last 30 days</h2>
+    <div class="chart"><svg id="days-chart" role="img" aria-label="Visitors and players per day"></svg>
+      <div class="legend"><span><i style="background:var(--bar-2)"></i>Visitors</span><span><i style="background:var(--bar)"></i>Played</span></div></div>
+    <div class="scroll" style="margin-top:12px"><table id="days"></table></div>
+
+    <h2>When people play today (UK time)</h2>
+    <div class="chart"><svg id="hours-chart" role="img" aria-label="Runs started by hour today"></svg></div>
+
+    <h2>Today's chambers</h2>
+    <div class="scroll"><table id="funnel"></table></div>
+    <p class="note">Reached: players who saw the question. Solved: how many got through. Time and guesses are medians for those who solved it.</p>
+
+    <h2>All time</h2>
+    <div class="tiles" id="totals"></div>
+  </section>
+</main>
+<script type="module" src="client/admin.js"></script>
+</body>
+</html>

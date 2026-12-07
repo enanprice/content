@@ -7,15 +7,17 @@
 // For each question it reads `source` (an English Wikipedia article URL) and:
 //   1. Fact check: fetches the article's wikitext and looks for the answer (or an accepted form),
 //      printing the sentence that best matches the question as evidence. NOT FOUND means a human
-//      must check it, or the source is wrong.
+//      must check it, or the source is wrong. For a "name one" question every answer on the list
+//      must appear in the article, which is the best cheap check that the list is right; missing
+//      ones are named. (It can't tell you the list is COMPLETE: read the article for that.)
 //   2. Difficulty measures (see shared/difficulty.js): how common the ANSWER is as a word
 //      (Zipf frequency, from a subtitle word list) and how widely read the TOPIC is (average
-//      monthly pageviews of the article over the last 12 full months). Topics should all be
-//      niche; the answers are what should get harder. Once real players have played,
+//      monthly pageviews of the article over the last 12 full months). For a "name one" question
+//      the answer measure is the mean of its three most familiar answers (listZipf). Once real players have played,
 //      `npm run question-stats` measures difficulty properly.
-//   3. Freshness (see shared/freshness.js): how many times the question has already been asked,
-//      by matching it against every Jeopardy! clue (42 seasons) and every Open Trivia DB question.
-//      WORN means it turns up so often that regular quiz players will have heard it before.
+//   3. Quiz history (see shared/archive.js): the same question in every Jeopardy! clue (42 seasons)
+//      and every Open Trivia DB question, and how hard those quiz writers rated it (0-1). Single-
+//      answer questions only: quiz archives don't ask "name one".
 //   4. Ordering: within each file, flags questions that are a whole tier out of place by those
 //      measures. A question with a `tierNote` was placed by hand on purpose; the note is shown
 //      instead of a warning.
@@ -27,10 +29,10 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from "node:fs";
 import { join, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
-import { normalize, numericAnswer } from "../shared/match.js";
+import { normalize, numericAnswer, answerOptions } from "../shared/match.js";
 import { CONFIG } from "../shared/config.js";
-import { makeZipf, answerZipf, familiarity, tierFit } from "../shared/difficulty.js";
-import { buildIndex, timesSeen, WORN } from "../shared/freshness.js";
+import { makeZipf, answerZipf, listZipf, familiarity, tierFit } from "../shared/difficulty.js";
+import { buildIndex, quizHistory, jeopardyLevel, OPENTDB_LEVEL } from "../shared/archive.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = process.env.SKEDADDLE_DATA || join(ROOT, "data");
@@ -75,7 +77,7 @@ async function openTriviaDb() {
   const all = [];
   for (;;) {
     const r = await (await fetch(`https://opentdb.com/api.php?amount=50&token=${token}&encode=url3986`, { headers: { "user-agent": UA } })).json();
-    if (r.response_code === 0) all.push(...r.results.map(q => ({ q: decodeURIComponent(q.question), a: decodeURIComponent(q.correct_answer) })));
+    if (r.response_code === 0) all.push(...r.results.map(q => ({ d: q.difficulty, q: decodeURIComponent(q.question), a: decodeURIComponent(q.correct_answer) })));
     else if (r.response_code === 4) break;            // token exhausted: we have every question
     else if (r.response_code !== 5) throw new Error(`Open Trivia DB error ${r.response_code}`);
     await sleep(5200);
@@ -88,11 +90,11 @@ async function triviaArchive() {
   const tsv = await get(JEOPARDY_URL, "jeopardy-s1-42.tsv");
   if (!tsv) throw new Error("couldn't fetch the Jeopardy! archive");
   for (const line of tsv.split("\n").slice(1)) {
-    const c = line.split("\t");            // round, value, dd, category, comments, clue, response, ...
-    if (c.length > 6) clues.push({ clue: c[3] + " " + c[5], answer: c[6] });
+    const c = line.split("\t");            // round, value, dd, category, comments, clue, response, air date, notes
+    if (c.length > 7) clues.push({ clue: c[3] + " " + c[5], answer: c[6], level: jeopardyLevel(c[0], c[1], c[7]) });
   }
   const jeopardy = clues.length;
-  for (const q of await openTriviaDb()) clues.push({ clue: q.q, answer: q.a });
+  for (const q of await openTriviaDb()) clues.push({ clue: q.q, answer: q.a, level: OPENTDB_LEVEL[q.d] ?? null });
   return { index: buildIndex(clues), jeopardy, opentdb: clues.length - jeopardy };
 }
 
@@ -123,16 +125,25 @@ async function views(title, now = new Date()) {
   return items.length ? Math.round(items.reduce((a, i) => a + i.views, 0) / items.length) : null;
 }
 
-/** Wikitext to rough plain sentences. */
-function sentences(wikitext) {
+/** Wikitext to rough plain text. */
+function plainText(wikitext) {
   let t = wikitext.replace(/<!--[\s\S]*?-->/g, " ").replace(/<ref[^>]*\/>/g, " ").replace(/<ref[\s\S]*?<\/ref>/g, " ");
   // Keep the text of language tags ({{lang|la|ad hominem}}, {{lang-fr|...}}); drop other templates.
   t = t.replace(/\{\{(?:lang\|[\w-]+|lang-[\w-]+|wikt-lang\|[\w-]+)\|([^{}|]*)[^{}]*\}\}/gi, "$1");
+  // Keep the name in flag and formatting templates ({{flag|Chad}}, {{nowrap|New Hampshire}}): lists
+  // of countries are mostly written that way.
+  t = t.replace(/\{\{(?:flag[a-z ]*|coord)\|[^{}]*?\bname=([^{}|]*)[^{}]*\}\}/gi, " $1 ");   // {{Flag|COD|name=DR Congo}}
+  t = t.replace(/\{\{(?:flag|flagu|flagcountry|flag country|flagdeco|flagicon|nowrap|nobr|small|big|sortname)\|([^{}|]*)[^{}]*\}\}/gi, " $1 ");
   // Some articles wrap whole sections in a template ({{#invoke:transcludable section|...|text=...}}):
   // keep that text. Then drop templates from the inside out.
   for (let i = 0; i < 6; i++) t = t.replace(/\{\{[^{}]*?\|\s*text\s*=([^{}]*)\}\}/g, "$1").replace(/\{\{[^{}]*\}\}/g, " ");
   t = t.replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1").replace(/\[https?:\S+ ([^\]]*)\]/g, "$1").replace(/'{2,}/g, "").replace(/<\/?[a-z][^<>\n]{0,200}>/gi, " ");
-  return t.split(/(?<=[.!?])\s+|\n+/).map(s => s.trim()).filter(s => s.length > 20 && !/^[|!{}=*#]/.test(s));
+  return t;
+}
+
+/** Wikitext to rough plain sentences (table rows and headings left out). */
+function sentences(wikitext) {
+  return plainText(wikitext).split(/(?<=[.!?])\s+|\n+/).map(s => s.trim()).filter(s => s.length > 20 && !/^[|!{}=*#]/.test(s));
 }
 
 const STOP = new Set("the a an of in on at to for and or is was are were what which who whom whose how many much does did do by with from as that this its it be been into than called name named known term word".split(" "));
@@ -156,6 +167,14 @@ function evidence(q, text) {
   return best;
 }
 
+/** For a "name one" question: which answers appear in the article, and which don't. */
+function listEvidence(q, text) {
+  const plain = " " + normalize(plainText(text)) + " ";   // tables included: lists live there
+  const has = f => { const n = normalize(f); return n.length > 0 && (plain.includes(` ${n} `) || plain.includes(` ${n}s `)); };
+  const missing = answerOptions(q).filter(o => ![o.answer, ...o.accept].some(has)).map(o => o.answer);
+  return { missing, total: answerOptions(q).length };
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const files = args.length ? args : [
@@ -164,7 +183,7 @@ async function main() {
   ];
   const outFile = join(DATA, "research.json");
   const out = existsSync(outFile) ? JSON.parse(readFileSync(outFile, "utf8")) : {};
-  let missing = 0, unsourced = 0, misplaced = 0, worn = 0;
+  let missing = 0, unsourced = 0, misplaced = 0;
   const zipfOf = await wordFrequencies();
   const archive = await triviaArchive();
   console.log(`Checking against ${archive.jeopardy} Jeopardy! clues and ${archive.opentdb} Open Trivia DB questions.`);
@@ -176,25 +195,37 @@ async function main() {
       if (!title) { unsourced++; console.log(`  r${String(q.round).padStart(2, "0")} NO WIKIPEDIA SOURCE  ${q.question}`); continue; }
       const page = await article(title);
       const v = page ? await views(page.title) : null;
+      const r = `r${String(q.round).padStart(2, "0")} ${q.difficulty.padEnd(6)}`;
+      if (Array.isArray(q.answers)) {
+        const le = page ? listEvidence(q, page.text) : { missing: answerOptions(q).map(o => o.answer), total: q.answers.length };
+        if (le.missing.length) missing++;
+        const z = listZipf(answerOptions(q).map(o => [o.answer, ...o.accept]), zipfOf);
+        out[q.id] = { source: q.source, article: page ? page.title : null, answers: le.total, answerZipf: z, monthlyViews: v,
+          timesSeen: null, quizDifficulty: null, found: !le.missing.length, missing: le.missing.length ? le.missing : undefined };
+        const fam = familiarity(out[q.id]).toFixed(1);
+        console.log(`  ${r} ${String(le.total).padStart(2)} answers  familiarity ${fam.padStart(4)}  ${le.missing.length ? "NOT FOUND: " + le.missing.join(", ") : "all found"}  ${q.question}`);
+        continue;
+      }
       const ev = page ? evidence(q, page.text) : null;
       if (!ev) missing++;
       const z = answerZipf([q.answer, ...(q.accept || [])], zipfOf, numericAnswer(q) != null);
-      const seen = timesSeen(q, archive.index, zipfOf);
-      if (seen >= WORN) worn++;
-      out[q.id] = { source: q.source, article: page ? page.title : null, answerZipf: z, monthlyViews: v, timesSeen: seen, found: !!ev, evidence: ev ? ev.sentence : null };
+      const hist = quizHistory(q, archive.index, zipfOf);
+      out[q.id] = { source: q.source, article: page ? page.title : null, answerZipf: z, monthlyViews: v, ...hist, found: !!ev, evidence: ev ? ev.sentence : null };
       const fam = familiarity(out[q.id]).toFixed(1);
-      console.log(`  r${String(q.round).padStart(2, "0")} ${q.difficulty.padEnd(6)} familiarity ${fam.padStart(4)} (answer ${z == null ? "rare" : z.toFixed(2)}, topic ${String(v ?? "?")}/mo)  seen ${seen}${seen >= WORN ? " WORN" : ""}  ${ev ? "found    " : "NOT FOUND"}  ${q.question}  → ${q.answer}`);
+      const qd = hist.quizDifficulty == null ? "  –  " : hist.quizDifficulty.toFixed(2);
+      console.log(`  ${r} quiz ${qd} (${hist.timesSeen} clues)  familiarity ${fam.padStart(4)}  ${ev ? "found    " : "NOT FOUND"}  ${q.question}  → ${q.answer}`);
       if (ev) console.log(`        “${ev.sentence}”`);
     }
     // Tier fit: questions should get less familiar tier by tier.
     const fit = tierFit(qs, out, CONFIG.TIERS.map(t => t.name));
+    console.log(`  median quiz difficulty by tier (higher = harder): ${CONFIG.TIERS.map((t, i) => `${t.name} ${fit.quizMedians[i] ?? "?"}`).join(", ")}`);
     console.log(`  median familiarity by tier (higher = easier): ${CONFIG.TIERS.map((t, i) => `${t.name} ${fit.medians[i]}`).join(", ")}`);
     for (const n of fit.noted) console.log(`  · r${n.q.round} placed by hand: ${n.q.tierNote}`);
     for (const m of fit.misfits) { misplaced++; console.log(`  ! r${m.q.round} measures a whole tier ${m.way} than ${m.q.difficulty} (familiarity ${m.familiarity})`); }
   }
   writeFileSync(outFile, JSON.stringify(out, null, 2) + "\n");
-  console.log(`\n${missing} answer(s) not found in their source, ${unsourced} without a Wikipedia source, ${worn} worn out (asked ${WORN}+ times before), ${misplaced} tier warning(s). Wrote ${outFile}.`);
-  process.exitCode = missing || unsourced || worn ? 1 : 0;
+  console.log(`\n${missing} answer(s) not found in their source, ${unsourced} without a Wikipedia source, ${misplaced} tier warning(s). Wrote ${outFile}.`);
+  process.exitCode = missing || unsourced ? 1 : 0;
 }
 
 main().catch(e => { console.error(e.message); process.exit(2); });

@@ -5,7 +5,7 @@
 You're a runner trapped in a stone maze. In every chamber two spike walls grind in from the sides, and the only way to push them back is to answer the trivia question before they meet. Guess as many times as you like: a wrong guess costs nothing but time. When the clock runs out, they close. Get all 20 and you escape.
 
 - Same 20 questions for everyone each day; the day turns over at midnight UK time.
-- Chambers 1–5 are easy, 6–10 medium, 11–15 hard, 16–20 brutal. It's general knowledge throughout, from things nearly everyone knows to things only keen quizzers know, asked from angles people haven't heard a hundred times. Every question is checked against half a million existing trivia questions (see *How difficulty is set*).
+- Every question asks you to **name one** thing from a list, and any right answer counts: "Name a planet in our Solar System." Chambers 1–5 (easy) are lists everyone knows. By 16–20 (brutal) it's hard to think of a single one: "Name a country completely surrounded by just one other country." (See *How difficulty is set*.)
 - Type the answer. 15 seconds per chamber for 1–10, then 10 seconds.
 - Wrong guesses are free; keep going until you're right or the walls meet. The answer stays hidden until then.
 - Small typos are forgiven, and numbers can be digits or words (see *How answers are judged*).
@@ -27,7 +27,7 @@ Then open http://localhost:8080.
 | `npm start` | Serves the game and its API on `PORT` (default 8080) |
 | `npm test` | Unit and HTTP tests (`node --test`) |
 | `npm run validate-questions` | Checks every question file. Run it before every deploy |
-| `npm run research-questions` | Fact-checks every answer against its Wikipedia source, checks it isn't a worn-out quiz question, and scores how familiar it is (needs the network; the first run downloads about 80 MB) |
+| `npm run research-questions` | Checks every answer on every list appears in the question's Wikipedia source, and scores how familiar each question is (needs the network; the first run downloads about 80 MB of trivia archives) |
 | `npm run question-stats` | After launch: how hard each question really played, from real runs |
 | `npm run build-demo` | Builds a static, serverless copy in `dist/demo/` (see below) |
 
@@ -37,8 +37,21 @@ Optional environment variables:
 - `SKEDADDLE_SECRET`: signs player cookies. If unset, one is generated into `data/state/.secret`; keep it stable or everyone gets a new identity.
 - `SKEDADDLE_DATA`: where `questions/`, `practice.json` and `state/` live (default `data/`).
 - `SKEDADDLE_CLOCK_OFFSET_MS`: shifts the server clock, for testing midnight by hand.
+- `SKEDADDLE_ADMIN_KEY`: the key for the owner's stats page. If unset, one is generated into `data/state/.admin-key` and the startup log says where.
 
-Runs are saved in `data/state/runs.json`, which is gitignored.
+Runs and visits are saved in `data/state/runs.json`, which is gitignored.
+
+### The owner's stats page
+
+Open `/admin` on the real server (for example http://localhost:8080/admin) and enter the admin key. It shows:
+
+- **today:** visitors (and how many are new), how many played, median chambers survived, escapes, median time in a run, median time on the site, and total time played;
+- **the last 30 days:** a chart and a table of the same numbers;
+- **today's hours:** when people play (UK time);
+- **today's chambers:** how many players reached each question, how many got through, and the median time and wrong guesses it took (the quickest way to spot a question in the wrong tier);
+- **all time:** visitors, players, returning players, runs and total time played.
+
+Players are anonymous. A player is a random ID in a cookie, so one person on two devices counts twice, and there are no names or emails to see. "Time on the site" is from someone's first request of the day to their last, so a tab left open and returned to counts the gap. Wrong keys are rate-limited (five tries, then one a minute). The key is kept in that browser until you press *Forget key*. The page only works on the real server: the static demo has no stats to show.
 
 ### The demo build
 
@@ -76,13 +89,12 @@ To check a tricky case: `node -e 'import("./shared/match.js").then(m => console.
 
 Read `data/WRITING.md` before writing questions. In short:
 
-1. General knowledge throughout, from "what colour are 'black box' recorders?" (*orange*) to "which country is entirely surrounded by South Africa?" (*Lesotho*). Specialist trivia doesn't belong, even in chamber 20.
-2. Every question cites the English Wikipedia article that states its fact. `npm run research-questions` checks the answer actually appears there and prints the sentence as evidence.
-3. The same script checks each question hasn't been asked to death, by matching it against about 540,000 Jeopardy! clues and all of Open Trivia DB (`shared/freshness.js`). Five or more matches and it's WORN; the tests fail.
-4. It also scores familiarity: how common the answer is as a word (subtitle frequency) plus how widely read the topic is (Wikipedia pageviews). Tier by tier the scores must fall, and no question may be a whole tier out of place unless its `tierNote` says why (`shared/difficulty.js`). It's a guard rail: it tells *orange* from *aphelion*, but not a famous fact from an obscure one about the same everyday word.
-5. After launch, `npm run question-stats` fits a Rasch model to real runs and flags questions that played out of their tier. That's the real measure; the rest is the best guess before anyone has played.
+1. **Every question is "name one".** Any item on the list counts. Difficulty comes from how hard it is to think of one: long lists of famous answers early (planets, the Beatles), short or obscure lists late (moons of Mars, doubly landlocked countries). The lists stay general knowledge throughout. The late ones are niche, but you could reason your way to an answer.
+2. **Every list must be complete**, or a player types something true and is told it's wrong. Each question cites an English Wikipedia article that contains every answer. `npm run research-questions` checks they're all there and names any that aren't. It can't prove nothing is missing, so the article still has to be read.
+3. **Familiarity scores guard the order:** how common the three most familiar answers are as words (subtitle frequency) plus how widely read the topic is (Wikipedia pageviews). Each tier must look easier than the tier two above it, and nothing may be a whole tier out of place unless its `tierNote` says why (`shared/difficulty.js`). It tells planets from Galilean moons, but not planets from G7 countries, so the order of neighbouring tiers is my judgement.
+4. **After launch**, `npm run question-stats` fits a Rasch model to real runs and flags questions that played out of their tier, and the `/admin` page shows how many players got through each chamber today. That's the real measure; the rest is the best guess before anyone has played.
 
-`npm test` fails if any shipped question is unsourced, unconfirmed in its source, worn out, or out of order.
+`npm test` fails if any shipped question is unsourced, has an answer missing from its source, or is out of order.
 
 ## Adding tomorrow's maze
 
@@ -97,12 +109,11 @@ Read `data/WRITING.md` before writing questions. In short:
     "round": 1,
     "difficulty": "easy",
     "category": "geography",
-    "question": "What is the capital of Canada?",
-    "answer": "Ottawa",
-    "accept": [],
-    "reject": ["Toronto", "Montreal"],
-    "explanation": "Ottawa was chosen in 1857, partly as a compromise between Toronto and Montreal.",
-    "source": "https://en.wikipedia.org/wiki/Ottawa"
+    "question": "Name one of the three Baltic states.",
+    "answers": ["Estonia", "Latvia", "Lithuania"],
+    "reject": ["Finland", "Belarus"],
+    "explanation": "Estonia, Latvia and Lithuania.",
+    "source": "https://en.wikipedia.org/wiki/Baltic_states"
   }
 ]
 ```
@@ -113,16 +124,16 @@ Read `data/WRITING.md` before writing questions. In short:
 | `date` | Must match the file name |
 | `round` | 1–20, each exactly once |
 | `difficulty` | Must match the round: 1–5 `easy`, 6–10 `medium`, 11–15 `hard`, 16–20 `brutal` |
-| `answer` | The answer as it should be shown to players. If it reads as a number ("8", "1492", "300,000"), the question is judged numerically |
-| `accept` | Optional. Other spellings or names that count: `["Holland", "The Netherlands"]`, `["Au"]` |
+| `answers` | Every right answer, any one of which counts. Each is a string, or a list of spellings with the one shown to players first: `["Myanmar", "Burma"]`. The list must be complete |
+| `answer`, `accept` | Instead of `answers`, for a question with one right answer: the answer as shown, and optional other spellings (`["Holland", "The Netherlands"]`). If the answer reads as a number ("1492"), it's judged numerically. A question uses `answers` or `answer`, never both |
 | `reject` | Optional. Near misses that must be wrong: `["Niger"]` for Nigeria. Add one whenever a wrong answer is within a typo or two of the right one |
-| `explanation` | One line, shown after a crush |
+| `explanation` | One line, shown after a crush. For a list, name the answers players might have missed (the game also shows up to 12 of them) |
 | `source` | The English Wikipedia article that states the fact. Required by the tests |
 | `tierNote` | Optional. Why this question is placed against its measures (e.g. an everyday-word answer to a little-known fact) |
 | `_check` | Optional note that a fact needs checking; the validator lists these |
 
-3. Run `npm run research-questions -- data/questions/YYYY-MM-DD.json` and read every evidence line. Check the familiarity and freshness it reports.
-4. Run `npm run validate-questions`. It checks the count, rounds and tiers, runs every `answer` and `accept` through the matcher (each must pass) and every `reject` (each must fail), and rejects any question used in the previous 60 days.
+3. Run `npm run research-questions -- data/questions/YYYY-MM-DD.json`. Every answer must be found in its source. Check the familiarity it reports.
+4. Run `npm run validate-questions`. It checks the count, rounds and tiers, runs every answer and spelling through the matcher (each must pass) and every `reject` (each must fail), and rejects any question used in the previous 60 days.
 5. Commit `data/research.json` with the file, then deploy, or just drop the file in: the server rereads the folder every minute.
 
 If a day has no file, the game builds a stand-in from finished days and the practice set, so it never breaks. But write the file.
@@ -152,6 +163,8 @@ Run through these before a release. DevTools device mode on a phone size is fine
 - [ ] **Double submit.** Type an answer and hit Enter twice fast, or Enter then Go. Only the first counts.
 - [ ] **Phone keyboard.** On a real phone, tap Start: the keyboard opens straight away, the question and answer box stay visible above it, and it stays open between chambers. Autocorrect doesn't touch what you type.
 - [ ] **Wrong guesses.** Guess wrong: the box shakes, says "Not …", clears and keeps focus, and the clock keeps going. Type the same wrong thing again: "Already tried". Guess right after a miss: that chamber shows 🟨 in the share grid. Let the clock run out after guessing: the results list your guesses.
+- [ ] **Name one.** On a list question, answer with the least obvious item on the list: it counts, and the verdict names that answer. Let the clock run out: "Any of these would have done" lists the answers (up to 12, then "and N more").
+- [ ] **Stats page.** Open `/admin`, enter a wrong key: "That key isn't right". Enter the right one: today's tiles and the chambers table match a run you just played. Reload: still logged in. *Forget key*: back to the login.
 - [ ] **Typos.** Answer a long one with two letters swapped. It counts and says "Counted as … (typo forgiven)". A number off by one digit is wrong.
 - [ ] **Refresh mid-question.** Refresh with about 6 seconds left. The same question comes back with about 6 seconds, not 15, and a "the walls kept moving" toast.
 - [ ] **Refresh between chambers.** Refresh during the sprint. You get "Continue: chamber N", and the clock only starts after the countdown.

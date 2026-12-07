@@ -3,7 +3,7 @@
 // A wrong guess costs nothing but time: you keep guessing until you're right or the walls meet.
 // Everything takes `now` as an argument so it can be tested without waiting.
 import { CONFIG, timeLimitMs, tierFor } from "./config.js";
-import { judge, normalize, MAX_ANSWER_LENGTH } from "./match.js";
+import { judgeAny, normalize, displayAnswer, answerOptions, MAX_ANSWER_LENGTH } from "./match.js";
 import { addDays } from "./date.js";
 
 export const STATUS = Object.freeze({ READY: "ready", PLAYING: "playing", CRUSHED: "crushed", ESCAPED: "escaped" });
@@ -71,7 +71,7 @@ export function remainingMs(run, now) {
  * Returns { ok: false, error } for requests that can't be judged (wrong round, nothing served,
  * run already over, empty text, guessing faster than GUESS_GAP_MS), otherwise
  * { ok: true, outcome: "correct" | "wrong" | "late", ... }:
- *   correct: { answer, fuzzy, misses }   `fuzzy` is true when a typo was forgiven
+ *   correct: { answer, fuzzy, misses }   `answer` is the one they got; `fuzzy` if a typo was forgiven
  *   wrong:   { misses, repeat }          the run carries on; the answer is NOT revealed
  *   late:    { answer }                  the walls had already met
  */
@@ -91,10 +91,10 @@ export function submitAnswer(run, { round, text }, questions, now) {
     run.tries.push(typed);
     run.answers.push(missed(run, elapsed, "late"));
     end(run, STATUS.CRUSHED, "late", now);
-    return { ok: true, outcome: "late", answer: q.answer };
+    return { ok: true, outcome: "late", answer: displayAnswer(q) };
   }
   const ms = Math.min(elapsed, limit);
-  const verdict = judge(typed, q);
+  const verdict = judgeAny(typed, q);
   run.lastGuessAt = now;
   if (!verdict.correct) {
     // Typing the same wrong thing twice doesn't count twice.
@@ -113,7 +113,7 @@ export function submitAnswer(run, { round, text }, questions, now) {
     run.round = CONFIG.ROUNDS;
     end(run, STATUS.ESCAPED, "escaped", now);
   }
-  return { ok: true, outcome: "correct", answer: q.answer, fuzzy: !verdict.exact, misses };
+  return { ok: true, outcome: "correct", answer: verdict.matched, fuzzy: !verdict.exact, misses };
 }
 
 export const averageMs = run => (run.score ? Math.round(run.totalMs / run.score) : null);
@@ -143,7 +143,9 @@ export function publicView(run, questions, now) {
     const lastRound = run.status === STATUS.ESCAPED ? null : run.answers[run.answers.length - 1];
     if (lastRound) {
       const q = questions[lastRound.round - 1];
-      view.last = { round: lastRound.round, text: q.question, answer: q.answer, accept: q.accept || [],
+      const opts = answerOptions(q);
+      view.last = { round: lastRound.round, text: q.question, answer: opts[0].answer, accept: opts.length > 1 ? [] : opts[0].accept,
+                    answers: opts.length > 1 ? opts.map(o => o.answer) : null,
                     explanation: q.explanation, yourAnswer: lastRound.text ?? null, guesses: lastRound.guesses || [],
                     reason: lastRound.reason };
     }

@@ -4,167 +4,342 @@
     "date": "practice",
     "round": 1,
     "difficulty": "easy",
-    "category": "nature",
-    "question": "Which colour is a polar bear's skin?",
-    "answer": "Black",
-    "explanation": "Under the white-looking fur, a polar bear's skin is black.",
-    "source": "https://en.wikipedia.org/wiki/Polar_bear"
+    "category": "science",
+    "question": "Name a colour of the rainbow.",
+    "answers": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Indigo",
+      [
+        "Violet",
+        "Purple"
+      ]
+    ],
+    "reject": [
+      "Pink",
+      "Black",
+      "White",
+      "Brown"
+    ],
+    "explanation": "Red, orange, yellow, green, blue, indigo and violet, in Newton's traditional list.",
+    "source": "https://en.wikipedia.org/wiki/Rainbow"
   },
   {
     "id": "practice-r02",
     "date": "practice",
     "round": 2,
     "difficulty": "easy",
-    "category": "history",
-    "question": "Which animal is on the Ferrari badge?",
-    "answer": "Horse",
-    "accept": [
-      "A horse",
-      "Prancing horse",
-      "Stallion"
+    "category": "sport & games",
+    "question": "Name a tennis Grand Slam tournament.",
+    "answers": [
+      [
+        "Australian Open",
+        "Australian"
+      ],
+      [
+        "French Open",
+        "Roland Garros",
+        "Roland-Garros",
+        "French"
+      ],
+      "Wimbledon",
+      [
+        "US Open",
+        "U.S. Open",
+        "American Open"
+      ]
     ],
-    "explanation": "Ferrari's badge is a black prancing horse.",
-    "source": "https://en.wikipedia.org/wiki/Ferrari"
+    "explanation": "The Australian Open, French Open, Wimbledon and US Open.",
+    "source": "https://en.wikipedia.org/wiki/Grand_Slam_(tennis)"
   },
   {
     "id": "practice-r03",
     "date": "practice",
     "round": 3,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "Tetris was created in 1984 in which country?",
-    "answer": "Soviet Union",
-    "accept": [
-      "USSR",
-      "Russia",
-      "The Soviet Union"
+    "category": "geography",
+    "question": "Name one of the four countries of the United Kingdom.",
+    "answers": [
+      "England",
+      "Scotland",
+      "Wales",
+      "Northern Ireland"
     ],
-    "explanation": "Alexey Pajitnov designed it; the Tetris Company dates its creation to 6 June 1984.",
-    "source": "https://en.wikipedia.org/wiki/Tetris"
+    "reject": [
+      "Ireland",
+      "Great Britain",
+      "Britain"
+    ],
+    "explanation": "England, Scotland, Wales and Northern Ireland.",
+    "source": "https://en.wikipedia.org/wiki/Countries_of_the_United_Kingdom"
   },
   {
     "id": "practice-r04",
     "date": "practice",
     "round": 4,
     "difficulty": "easy",
-    "category": "history",
-    "question": "On the pirate flag, the Jolly Roger, the skull sits above what?",
-    "answer": "Crossbones",
-    "accept": [
-      "Cross bones",
-      "Bones",
-      "Two bones"
+    "category": "ideas & mind",
+    "question": "Name a sign of the zodiac.",
+    "answers": [
+      "Aries",
+      "Taurus",
+      "Gemini",
+      "Cancer",
+      "Leo",
+      "Virgo",
+      "Libra",
+      "Scorpio",
+      "Sagittarius",
+      "Capricorn",
+      "Aquarius",
+      "Pisces"
     ],
-    "explanation": "The skull and crossbones on a black flag dates from the pirates of the 1710s.",
-    "source": "https://en.wikipedia.org/wiki/Jolly_Roger"
+    "reject": [
+      "Ophiuchus"
+    ],
+    "explanation": "Twelve signs, from Aries to Pisces.",
+    "source": "https://en.wikipedia.org/wiki/Astrological_sign"
   },
   {
     "id": "practice-r05",
     "date": "practice",
     "round": 5,
     "difficulty": "easy",
-    "category": "science",
-    "question": "The Post-it Note came from a failed attempt to make a super-strong what?",
-    "answer": "Glue",
-    "accept": [
-      "Adhesive"
+    "category": "music & film",
+    "question": "Name a house at Hogwarts.",
+    "answers": [
+      "Gryffindor",
+      "Hufflepuff",
+      "Ravenclaw",
+      "Slytherin"
     ],
-    "tierNote": "Post-it notes are everyday objects even if few people read the article, and 'glue' is easy to guess.",
-    "explanation": "In 1968 Spencer Silver at 3M tried for a super-strong adhesive and made a low-tack, reusable one instead.",
-    "source": "https://en.wikipedia.org/wiki/Post-it_note"
+    "explanation": "The four houses are named after the school's founders.",
+    "source": "https://en.wikipedia.org/wiki/Hogwarts",
+    "tierNote": "The house names are rare words, but anyone who has met Harry Potter knows them."
   },
   {
     "id": "practice-r06",
     "date": "practice",
     "round": 6,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "In darts, what is the highest score you can make with three darts?",
-    "answer": "180",
-    "explanation": "Three darts in the treble 20 make 180, called a 'ton 80'.",
-    "source": "https://en.wikipedia.org/wiki/Darts"
+    "category": "history",
+    "question": "Name one of the Four Horsemen of the Apocalypse.",
+    "answers": [
+      [
+        "Conquest",
+        "Pestilence",
+        "Plague"
+      ],
+      "War",
+      "Famine",
+      "Death"
+    ],
+    "explanation": "Conquest (or pestilence), war, famine and death.",
+    "source": "https://en.wikipedia.org/wiki/Four_Horsemen_of_the_Apocalypse"
   },
   {
     "id": "practice-r07",
     "date": "practice",
     "round": 7,
     "difficulty": "medium",
-    "category": "history",
-    "question": "The Great Fire of London started in 1666 in a shop that made what?",
-    "answer": "Bread",
-    "accept": [
-      "Bakery",
-      "Bakehouse",
-      "A bakery",
-      "Loaves"
+    "category": "geography",
+    "question": "Name a country that borders Germany.",
+    "answers": [
+      "Denmark",
+      "Poland",
+      [
+        "Czech Republic",
+        "Czechia"
+      ],
+      "Austria",
+      "Switzerland",
+      "France",
+      "Luxembourg",
+      "Belgium",
+      [
+        "Netherlands",
+        "The Netherlands",
+        "Holland"
+      ]
     ],
-    "explanation": "It started in a bakery on Pudding Lane just after midnight on 2 September.",
-    "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London"
+    "reject": [
+      "Italy",
+      "Hungary",
+      "Australia"
+    ],
+    "explanation": "Nine: Denmark, Poland, Czechia, Austria, Switzerland, France, Luxembourg, Belgium and the Netherlands.",
+    "source": "https://en.wikipedia.org/wiki/Germany"
   },
   {
     "id": "practice-r08",
     "date": "practice",
     "round": 8,
     "difficulty": "medium",
-    "category": "art & design",
-    "question": "In Botticelli's 'The Birth of Venus', Venus stands on what?",
-    "answer": "A shell",
-    "accept": [
-      "Shell",
-      "Scallop shell",
-      "Scallop",
-      "A scallop shell"
+    "category": "history",
+    "question": "Name one of the Seven Wonders of the Ancient World.",
+    "answers": [
+      [
+        "Great Pyramid of Giza",
+        "Great Pyramid",
+        "Pyramid of Giza",
+        "Pyramids",
+        "Pyramids of Giza",
+        "Pyramid"
+      ],
+      [
+        "Hanging Gardens of Babylon",
+        "Hanging Gardens"
+      ],
+      [
+        "Statue of Zeus at Olympia",
+        "Statue of Zeus"
+      ],
+      [
+        "Temple of Artemis",
+        "Temple of Artemis at Ephesus"
+      ],
+      [
+        "Mausoleum at Halicarnassus",
+        "Mausoleum of Halicarnassus",
+        "Mausoleum"
+      ],
+      [
+        "Colossus of Rhodes",
+        "Colossus"
+      ],
+      [
+        "Lighthouse of Alexandria",
+        "Pharos of Alexandria",
+        "Pharos"
+      ]
     ],
-    "explanation": "Venus stands in a giant scallop shell.",
-    "source": "https://en.wikipedia.org/wiki/The_Birth_of_Venus"
+    "reject": [
+      "Great Wall of China",
+      "Taj Mahal",
+      "Colosseum"
+    ],
+    "explanation": "Only the Great Pyramid of Giza still stands.",
+    "source": "https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World"
   },
   {
     "id": "practice-r09",
     "date": "practice",
     "round": 9,
     "difficulty": "medium",
-    "category": "food & drink",
-    "question": "Fortune cookies are a fixture of Chinese restaurants in the US, but most likely come from which country?",
-    "answer": "Japan",
-    "accept": [
-      "Japanese"
+    "category": "geography",
+    "question": "Name one of the Great Lakes of North America.",
+    "answers": [
+      [
+        "Superior",
+        "Lake Superior"
+      ],
+      [
+        "Michigan",
+        "Lake Michigan"
+      ],
+      [
+        "Huron",
+        "Lake Huron"
+      ],
+      [
+        "Erie",
+        "Lake Erie"
+      ],
+      [
+        "Ontario",
+        "Lake Ontario"
+      ]
     ],
-    "explanation": "They most likely began as cookies made by Japanese immigrants to the US around 1900.",
-    "source": "https://en.wikipedia.org/wiki/Fortune_cookie"
+    "explanation": "HOMES: Huron, Ontario, Michigan, Erie and Superior.",
+    "source": "https://en.wikipedia.org/wiki/Great_Lakes"
   },
   {
     "id": "practice-r10",
     "date": "practice",
     "round": 10,
     "difficulty": "medium",
-    "category": "history",
-    "question": "Play-Doh was first sold in the 1930s as a cleaner for what?",
-    "answer": "Wallpaper",
-    "explanation": "It was first made in Cincinnati in the 1930s as a wallpaper cleaner.",
-    "source": "https://en.wikipedia.org/wiki/Play-Doh"
+    "category": "geography",
+    "question": "Name a country whose name ends in '-stan'.",
+    "answers": [
+      "Afghanistan",
+      "Kazakhstan",
+      [
+        "Kyrgyzstan",
+        "Kirghizstan"
+      ],
+      "Pakistan",
+      "Tajikistan",
+      "Turkmenistan",
+      "Uzbekistan"
+    ],
+    "reject": [
+      "Kurdistan",
+      "Baluchistan"
+    ],
+    "explanation": "Seven: the suffix is Persian for 'place of'.",
+    "source": "https://en.wikipedia.org/wiki/-stan"
   },
   {
     "id": "practice-r11",
     "date": "practice",
     "round": 11,
     "difficulty": "hard",
-    "category": "food & drink",
-    "question": "The kiwifruit is named after New Zealand's bird, but it is native to which country?",
-    "answer": "China",
-    "tierNote": "'China' is an everyday answer, but the fact surprises most people, who guess New Zealand.",
-    "explanation": "It's native to China; growers took it to New Zealand in the early 20th century.",
-    "source": "https://en.wikipedia.org/wiki/Kiwifruit"
+    "category": "geography",
+    "question": "Name a country with the Union Jack in its national flag.",
+    "answers": [
+      "Australia",
+      "New Zealand",
+      "Fiji",
+      "Tuvalu",
+      [
+        "United Kingdom",
+        "UK",
+        "Britain",
+        "Great Britain"
+      ]
+    ],
+    "reject": [
+      "Canada",
+      "Ireland"
+    ],
+    "explanation": "Australia, New Zealand, Fiji and Tuvalu, as well as the UK itself.",
+    "source": "https://en.wikipedia.org/wiki/Union_Jack"
   },
   {
     "id": "practice-r12",
     "date": "practice",
     "round": 12,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "Which major European country's national anthem has no official words?",
-    "answer": "Spain",
-    "explanation": "Spain's Marcha Real has none; the only other anthems without official lyrics are Bosnia and Herzegovina's and Kosovo's.",
-    "source": "https://en.wikipedia.org/wiki/Marcha_Real"
+    "category": "geography",
+    "question": "Name a country with 'Saint' in its name.",
+    "answers": [
+      [
+        "Saint Kitts and Nevis",
+        "St Kitts and Nevis",
+        "St. Kitts and Nevis",
+        "Saint Kitts"
+      ],
+      [
+        "Saint Lucia",
+        "St Lucia",
+        "St. Lucia"
+      ],
+      [
+        "Saint Vincent and the Grenadines",
+        "St Vincent and the Grenadines",
+        "Saint Vincent",
+        "St Vincent"
+      ]
+    ],
+    "reject": [
+      "San Marino",
+      "Sao Tome"
+    ],
+    "explanation": "Three, all in the Caribbean.",
+    "source": "https://en.wikipedia.org/wiki/Caribbean"
   },
   {
     "id": "practice-r13",
@@ -172,55 +347,80 @@
     "round": 13,
     "difficulty": "hard",
     "category": "words",
-    "question": "What is a sentence that uses every letter of the alphabet called?",
-    "answer": "Pangram",
-    "accept": [
-      "Holoalphabetic sentence",
-      "Pangrams"
+    "question": "Name one of the Three Musketeers.",
+    "answers": [
+      "Athos",
+      "Porthos",
+      "Aramis"
     ],
-    "explanation": "'The quick brown fox jumps over the lazy dog' is the best-known one in English.",
-    "source": "https://en.wikipedia.org/wiki/Pangram"
+    "reject": [
+      "D'Artagnan",
+      "Dartagnan"
+    ],
+    "explanation": "Athos, Porthos and Aramis; d'Artagnan wants to join them.",
+    "source": "https://en.wikipedia.org/wiki/The_Three_Musketeers"
   },
   {
     "id": "practice-r14",
     "date": "practice",
     "round": 14,
     "difficulty": "hard",
-    "category": "food & drink",
-    "question": "Which drink was first called 'Brad's Drink'?",
-    "answer": "Pepsi",
-    "accept": [
-      "Pepsi-Cola",
-      "Pepsi Cola"
+    "category": "science",
+    "question": "Name an element that is liquid at room temperature.",
+    "answers": [
+      "Mercury",
+      "Bromine"
     ],
-    "explanation": "Caleb Bradham created it in 1893 and sold it in his drugstore in North Carolina.",
-    "source": "https://en.wikipedia.org/wiki/Pepsi"
+    "reject": [
+      "Water",
+      "Gallium"
+    ],
+    "explanation": "Only two: mercury and bromine.",
+    "source": "https://en.wikipedia.org/wiki/Bromine"
   },
   {
     "id": "practice-r15",
     "date": "practice",
     "round": 15,
     "difficulty": "hard",
-    "category": "sport & games",
-    "question": "Which board game grew out of 'The Landlord's Game', patented in 1904?",
-    "answer": "Monopoly",
-    "explanation": "Lizzie Magie's game was patented in 1904, decades before Monopoly.",
-    "source": "https://en.wikipedia.org/wiki/The_Landlord's_Game"
+    "category": "science",
+    "question": "Name one of the three tiny bones in the middle ear.",
+    "answers": [
+      [
+        "Malleus",
+        "Hammer"
+      ],
+      [
+        "Incus",
+        "Anvil"
+      ],
+      [
+        "Stapes",
+        "Stirrup"
+      ]
+    ],
+    "reject": [
+      "Cochlea"
+    ],
+    "explanation": "The hammer, anvil and stirrup: malleus, incus and stapes.",
+    "source": "https://en.wikipedia.org/wiki/Ossicles"
   },
   {
     "id": "practice-r16",
     "date": "practice",
     "round": 16,
     "difficulty": "brutal",
-    "category": "sport & games",
-    "question": "Which backwards high-jump technique is named after a 1968 Olympic champion?",
-    "answer": "Fosbury flop",
-    "accept": [
-      "Fosbury",
-      "The Fosbury flop"
+    "category": "geography",
+    "question": "Name the only country with coastlines on both the Atlantic and Indian oceans.",
+    "answers": [
+      "South Africa"
     ],
-    "explanation": "Dick Fosbury won gold with it at the 1968 Mexico City Olympics.",
-    "source": "https://en.wikipedia.org/wiki/Fosbury_flop"
+    "reject": [
+      "Egypt",
+      "Australia"
+    ],
+    "explanation": "South Africa, where the two oceans meet off its southern tip.",
+    "source": "https://en.wikipedia.org/wiki/South_Africa"
   },
   {
     "id": "practice-r17",
@@ -228,50 +428,94 @@
     "round": 17,
     "difficulty": "brutal",
     "category": "geography",
-    "question": "Mount Everest is named after George Everest. What was his job?",
-    "answer": "Surveyor",
-    "accept": [
-      "Surveyor General",
-      "Surveyor General of India",
-      "Geographer"
+    "question": "Name a country completely surrounded by just one other country.",
+    "answers": [
+      "Lesotho",
+      "San Marino",
+      [
+        "Vatican City",
+        "Vatican",
+        "Holy See"
+      ]
     ],
-    "explanation": "He was Surveyor General of India from 1830 to 1843.",
-    "source": "https://en.wikipedia.org/wiki/George_Everest"
+    "reject": [
+      "Monaco",
+      "Liechtenstein",
+      "Andorra"
+    ],
+    "explanation": "Lesotho (inside South Africa), San Marino and Vatican City (both inside Italy).",
+    "source": "https://en.wikipedia.org/wiki/Enclave_and_exclave"
   },
   {
     "id": "practice-r18",
     "date": "practice",
     "round": 18,
     "difficulty": "brutal",
-    "category": "art & design",
-    "question": "Which Italian term means strong light-and-dark contrast in painting, as in Caravaggio?",
-    "answer": "Chiaroscuro",
-    "explanation": "It's Italian for 'light-dark'.",
-    "source": "https://en.wikipedia.org/wiki/Chiaroscuro"
+    "category": "science",
+    "question": "Name a chemical element named after a planet or dwarf planet.",
+    "answers": [
+      [
+        "Uranium"
+      ],
+      [
+        "Neptunium"
+      ],
+      [
+        "Plutonium"
+      ],
+      [
+        "Cerium"
+      ],
+      [
+        "Mercury"
+      ],
+      [
+        "Tellurium"
+      ]
+    ],
+    "reject": [
+      "Helium",
+      "Selenium"
+    ],
+    "explanation": "Uranium, neptunium and plutonium follow the planets out from Uranus; cerium is named after Ceres.",
+    "source": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies"
   },
   {
     "id": "practice-r19",
     "date": "practice",
     "round": 19,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "Which electronic instrument is played without being touched?",
-    "answer": "Theremin",
-    "explanation": "The player moves their hands near two antennas: one for pitch, one for volume.",
-    "source": "https://en.wikipedia.org/wiki/Theremin"
+    "category": "geography",
+    "question": "Name a country in the Horn of Africa.",
+    "answers": [
+      "Djibouti",
+      "Eritrea",
+      "Ethiopia",
+      "Somalia"
+    ],
+    "reject": [
+      "Kenya",
+      "Sudan"
+    ],
+    "explanation": "Djibouti, Eritrea, Ethiopia and Somalia.",
+    "source": "https://en.wikipedia.org/wiki/Horn_of_Africa"
   },
   {
     "id": "practice-r20",
     "date": "practice",
     "round": 20,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "What is a misheard song lyric, like 'Excuse me while I kiss this guy', called?",
-    "answer": "Mondegreen",
-    "accept": [
-      "Mondegreens"
+    "category": "science",
+    "question": "Name a moon of Mars.",
+    "answers": [
+      "Phobos",
+      "Deimos"
     ],
-    "explanation": "Hendrix actually sang 'kiss the sky'.",
-    "source": "https://en.wikipedia.org/wiki/Mondegreen"
+    "reject": [
+      "Titan",
+      "Io"
+    ],
+    "explanation": "Phobos and Deimos: 'fear' and 'dread'.",
+    "source": "https://en.wikipedia.org/wiki/Moons_of_Mars"
   }
 ]

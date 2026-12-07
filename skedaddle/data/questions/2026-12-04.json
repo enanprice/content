@@ -4,281 +4,589 @@
     "date": "2026-12-04",
     "round": 1,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "Until the box is opened, Schrödinger's cat is said to be both alive and what?",
-    "answer": "Dead",
-    "explanation": "Schrödinger meant it in 1935 as a criticism of quantum theory, not an illustration of it.",
-    "source": "https://en.wikipedia.org/wiki/Schrödinger's_cat"
+    "category": "geography",
+    "question": "Name a continent.",
+    "answers": [
+      "Africa",
+      "Antarctica",
+      "Asia",
+      [
+        "Australia",
+        "Oceania",
+        "Australasia",
+        "Australia (continent)"
+      ],
+      "Europe",
+      [
+        "North America",
+        "N. America"
+      ],
+      [
+        "South America",
+        "S. America"
+      ],
+      [
+        "The Americas",
+        "Americas",
+        "America"
+      ]
+    ],
+    "reject": [
+      "Arctic"
+    ],
+    "explanation": "The usual seven: Africa, Antarctica, Asia, Australia, Europe, North America and South America.",
+    "source": "https://en.wikipedia.org/wiki/Continent"
   },
   {
     "id": "2026-12-04-r02",
     "date": "2026-12-04",
     "round": 2,
     "difficulty": "easy",
-    "category": "science",
-    "question": "Velcro was inspired by burrs that stuck to the fur of its inventor's what?",
-    "answer": "Dog",
-    "accept": [
-      "His dog",
-      "A dog"
+    "category": "history",
+    "question": "Name one of the Seven Deadly Sins.",
+    "answers": [
+      "Pride",
+      [
+        "Greed",
+        "Avarice"
+      ],
+      [
+        "Wrath",
+        "Anger"
+      ],
+      "Envy",
+      "Lust",
+      "Gluttony",
+      [
+        "Sloth",
+        "Laziness"
+      ]
     ],
-    "explanation": "George de Mestral looked closely at the burrs stuck to his clothes and his dog's fur.",
-    "source": "https://en.wikipedia.org/wiki/Velcro"
+    "explanation": "Pride, greed, wrath, envy, lust, gluttony and sloth.",
+    "source": "https://en.wikipedia.org/wiki/Seven_deadly_sins"
   },
   {
     "id": "2026-12-04-r03",
     "date": "2026-12-04",
     "round": 3,
     "difficulty": "easy",
-    "category": "art & design",
-    "question": "The Statue of Liberty is green because it is covered in which weathered metal?",
-    "answer": "Copper",
-    "explanation": "It was dull copper at first; the green patina formed after 1900 and protects the metal.",
-    "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+    "category": "music & film",
+    "question": "Name a Teenage Mutant Ninja Turtle.",
+    "answers": [
+      [
+        "Leonardo",
+        "Leo"
+      ],
+      [
+        "Michelangelo",
+        "Mikey"
+      ],
+      [
+        "Donatello",
+        "Donnie"
+      ],
+      [
+        "Raphael",
+        "Raph"
+      ]
+    ],
+    "reject": [
+      "Splinter",
+      "Shredder"
+    ],
+    "explanation": "All four are named after Renaissance artists.",
+    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles"
   },
   {
     "id": "2026-12-04-r04",
     "date": "2026-12-04",
     "round": 4,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "Which board game has you work out the murderer, the weapon and the room?",
-    "answer": "Cluedo",
-    "accept": [
-      "Clue"
+    "category": "geography",
+    "question": "Name a country in South America.",
+    "answers": [
+      "Argentina",
+      "Bolivia",
+      "Brazil",
+      "Chile",
+      "Colombia",
+      "Ecuador",
+      "Guyana",
+      "Paraguay",
+      "Peru",
+      "Suriname",
+      "Uruguay",
+      "Venezuela"
     ],
-    "explanation": "It's called Clue in North America, and was devised in 1943 by a British designer.",
-    "source": "https://en.wikipedia.org/wiki/Cluedo"
+    "reject": [
+      "Mexico",
+      "Panama"
+    ],
+    "explanation": "Twelve sovereign countries, from Colombia down to Chile and Argentina.",
+    "source": "https://en.wikipedia.org/wiki/South_America"
   },
   {
     "id": "2026-12-04-r05",
     "date": "2026-12-04",
     "round": 5,
     "difficulty": "easy",
-    "category": "science",
-    "question": "Percy Spencer got the idea for the microwave oven when radar waves melted what in his pocket?",
-    "answer": "Candy bar",
-    "accept": [
-      "Chocolate bar",
-      "Chocolate",
-      "Candy",
-      "Sweets",
-      "A chocolate bar",
-      "A candy bar"
+    "category": "history",
+    "question": "Name one of Santa's reindeer.",
+    "answers": [
+      "Dasher",
+      "Dancer",
+      "Prancer",
+      "Vixen",
+      "Comet",
+      "Cupid",
+      [
+        "Donner",
+        "Donder",
+        "Dunder"
+      ],
+      [
+        "Blitzen",
+        "Blixem"
+      ],
+      "Rudolph"
     ],
-    "explanation": "As the story goes, a candy bar in his pocket melted while he stood by an active radar set.",
-    "source": "https://en.wikipedia.org/wiki/Percy_Spencer"
+    "explanation": "Eight come from the 1823 poem 'A Visit from St. Nicholas'; Rudolph joined in 1939.",
+    "source": "https://en.wikipedia.org/wiki/Santa_Claus's_reindeer"
   },
   {
     "id": "2026-12-04-r06",
     "date": "2026-12-04",
     "round": 6,
     "difficulty": "medium",
-    "category": "history",
-    "question": "The Defenestrations of Prague involved people being thrown out of what?",
-    "answer": "Windows",
-    "accept": [
-      "Window",
-      "A window"
+    "category": "music & film",
+    "question": "Name a member of Queen.",
+    "answers": [
+      [
+        "Freddie Mercury",
+        "Mercury",
+        "Freddie"
+      ],
+      [
+        "Brian May",
+        "May",
+        "Brian"
+      ],
+      [
+        "Roger Taylor",
+        "Taylor",
+        "Roger"
+      ],
+      [
+        "John Deacon",
+        "Deacon",
+        "John"
+      ]
     ],
-    "explanation": "Defenestration means throwing someone out of a window, and Prague had three of them.",
-    "source": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague"
+    "reject": [
+      "Adam Lambert"
+    ],
+    "explanation": "Freddie Mercury, Brian May, Roger Taylor and John Deacon.",
+    "source": "https://en.wikipedia.org/wiki/Queen_(band)"
   },
   {
     "id": "2026-12-04-r07",
     "date": "2026-12-04",
     "round": 7,
     "difficulty": "medium",
-    "category": "history",
-    "question": "In 1932, which country's army was sent to fight a 'war' against emus?",
-    "answer": "Australia",
-    "explanation": "The Australian Army ran it as a wildlife-control operation in late 1932.",
-    "source": "https://en.wikipedia.org/wiki/Emu_War"
+    "category": "music & film",
+    "question": "Name an actor who has played James Bond in the official Eon films.",
+    "answers": [
+      [
+        "Sean Connery",
+        "Connery"
+      ],
+      [
+        "George Lazenby",
+        "Lazenby"
+      ],
+      [
+        "Roger Moore",
+        "Moore"
+      ],
+      [
+        "Timothy Dalton",
+        "Dalton"
+      ],
+      [
+        "Pierce Brosnan",
+        "Brosnan"
+      ],
+      [
+        "Daniel Craig",
+        "Craig"
+      ]
+    ],
+    "reject": [
+      "David Niven"
+    ],
+    "explanation": "Six so far, from Sean Connery in 1962 to Daniel Craig.",
+    "source": "https://en.wikipedia.org/wiki/James_Bond_in_film"
   },
   {
     "id": "2026-12-04-r08",
     "date": "2026-12-04",
     "round": 8,
     "difficulty": "medium",
-    "category": "nature",
-    "question": "Flamingos are pink because of their food. What colour are their chicks?",
-    "answer": "Grey",
-    "accept": [
-      "Gray",
-      "Greyish",
-      "Grayish"
+    "category": "history",
+    "question": "Name a president carved into Mount Rushmore.",
+    "answers": [
+      [
+        "George Washington",
+        "Washington"
+      ],
+      [
+        "Thomas Jefferson",
+        "Jefferson"
+      ],
+      [
+        "Theodore Roosevelt",
+        "Roosevelt",
+        "Teddy Roosevelt"
+      ],
+      [
+        "Abraham Lincoln",
+        "Lincoln"
+      ]
     ],
-    "explanation": "Chicks hatch greyish; the pink comes later, from pigments in their food.",
-    "source": "https://en.wikipedia.org/wiki/Flamingo"
+    "reject": [
+      "Franklin Roosevelt",
+      "Kennedy"
+    ],
+    "explanation": "Washington, Jefferson, Theodore Roosevelt and Lincoln.",
+    "source": "https://en.wikipedia.org/wiki/Mount_Rushmore"
   },
   {
     "id": "2026-12-04-r09",
     "date": "2026-12-04",
     "round": 9,
     "difficulty": "medium",
-    "category": "nature",
-    "question": "Which animal's milk is used to make Roquefort cheese?",
-    "answer": "Sheep",
-    "accept": [
-      "Ewe",
-      "Ewes"
+    "category": "history",
+    "question": "Name one of the twelve Olympian gods of Greek myth.",
+    "answers": [
+      "Zeus",
+      "Hera",
+      "Poseidon",
+      "Demeter",
+      "Athena",
+      "Apollo",
+      "Artemis",
+      "Ares",
+      "Aphrodite",
+      "Hephaestus",
+      "Hermes",
+      "Hestia",
+      "Dionysus"
     ],
-    "explanation": "Roquefort is a sheep's-milk blue cheese from southern France.",
-    "source": "https://en.wikipedia.org/wiki/Roquefort"
+    "reject": [
+      "Hades",
+      "Hercules"
+    ],
+    "explanation": "Hestia or Dionysus fills the twelfth seat, depending on the list. Hades lived in the Underworld, so he usually isn't counted.",
+    "source": "https://en.wikipedia.org/wiki/Twelve_Olympians"
   },
   {
     "id": "2026-12-04-r10",
     "date": "2026-12-04",
     "round": 10,
     "difficulty": "medium",
-    "category": "food & drink",
-    "question": "Hawaiian pizza, with pineapple, was invented in which country?",
-    "answer": "Canada",
-    "explanation": "Despite the name, it was invented in Canada.",
-    "source": "https://en.wikipedia.org/wiki/Hawaiian_pizza"
+    "category": "geography",
+    "question": "Name a country that borders China.",
+    "answers": [
+      "Russia",
+      "India",
+      "Mongolia",
+      "Pakistan",
+      "Afghanistan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Tajikistan",
+      "Nepal",
+      "Bhutan",
+      [
+        "Myanmar",
+        "Burma"
+      ],
+      "Laos",
+      "Vietnam",
+      "North Korea"
+    ],
+    "reject": [
+      "South Korea",
+      "Japan",
+      "Thailand"
+    ],
+    "explanation": "Fourteen, tied with Russia for the most of any country.",
+    "source": "https://en.wikipedia.org/wiki/Borders_of_China"
   },
   {
     "id": "2026-12-04-r11",
     "date": "2026-12-04",
     "round": 11,
     "difficulty": "hard",
-    "category": "science",
-    "question": "Which blood type can be given to almost anyone, the 'universal donor'?",
-    "answer": "O negative",
-    "accept": [
-      "O-",
-      "O neg",
-      "Type O negative"
+    "category": "music & film",
+    "question": "Name a member of the Rat Pack.",
+    "answers": [
+      [
+        "Frank Sinatra",
+        "Sinatra"
+      ],
+      [
+        "Dean Martin",
+        "Martin"
+      ],
+      [
+        "Sammy Davis Jr.",
+        "Sammy Davis",
+        "Davis"
+      ],
+      [
+        "Peter Lawford",
+        "Lawford"
+      ],
+      [
+        "Joey Bishop",
+        "Bishop"
+      ],
+      [
+        "Humphrey Bogart",
+        "Bogart"
+      ],
+      [
+        "Lauren Bacall",
+        "Bacall"
+      ]
     ],
-    "tierNote": "Everyday words, but you have to know which blood group is the universal donor.",
-    "explanation": "In an emergency, O-negative blood can be given before the patient's type is known.",
-    "source": "https://en.wikipedia.org/wiki/Blood_type"
+    "explanation": "Sinatra, Martin, Davis, Lawford and Bishop. The original 1950s Rat Pack was Humphrey Bogart and Lauren Bacall's circle.",
+    "source": "https://en.wikipedia.org/wiki/Rat_Pack",
+    "tierNote": "Sinatra and Dean Martin are famous, but you have to know who the Rat Pack were."
   },
   {
     "id": "2026-12-04-r12",
     "date": "2026-12-04",
     "round": 12,
     "difficulty": "hard",
-    "category": "art & design",
-    "question": "The typeface Helvetica takes its name from the Latin word for the people of which country?",
-    "answer": "Switzerland",
-    "accept": [
-      "Swiss",
-      "Helvetia",
-      "Swiss Confederation"
+    "category": "music & film",
+    "question": "Name a member of ABBA.",
+    "answers": [
+      [
+        "Agnetha Fältskog",
+        "Agnetha",
+        "Agnetha Faltskog"
+      ],
+      [
+        "Björn Ulvaeus",
+        "Björn",
+        "Bjorn",
+        "Bjorn Ulvaeus"
+      ],
+      [
+        "Benny Andersson",
+        "Benny"
+      ],
+      [
+        "Anni-Frid Lyngstad",
+        "Frida",
+        "Anni-Frid",
+        "Annifrid"
+      ]
     ],
-    "explanation": "'Helvetica' is Latin for 'Swiss'; the typeface got the name in 1959.",
-    "source": "https://en.wikipedia.org/wiki/Helvetica"
+    "explanation": "Agnetha, Björn, Benny and Anni-Frid: the band's name is their initials.",
+    "source": "https://en.wikipedia.org/wiki/ABBA"
   },
   {
     "id": "2026-12-04-r13",
     "date": "2026-12-04",
     "round": 13,
     "difficulty": "hard",
-    "category": "history",
-    "question": "The ancient Olympic Games were held in honour of which god?",
-    "answer": "Zeus",
-    "explanation": "The games honoured Zeus, and 100 oxen were sacrificed to him on the middle day.",
-    "source": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games"
+    "category": "geography",
+    "question": "Name a country the Equator passes through.",
+    "answers": [
+      "Ecuador",
+      "Colombia",
+      "Brazil",
+      [
+        "São Tomé and Príncipe",
+        "Sao Tome and Principe",
+        "Sao Tome"
+      ],
+      "Gabon",
+      [
+        "Republic of the Congo",
+        "Congo",
+        "Congo-Brazzaville"
+      ],
+      [
+        "Democratic Republic of the Congo",
+        "DR Congo",
+        "DRC",
+        "Congo-Kinshasa"
+      ],
+      "Uganda",
+      "Kenya",
+      "Somalia",
+      "Maldives",
+      "Indonesia",
+      "Kiribati"
+    ],
+    "reject": [
+      "Peru",
+      "Tanzania"
+    ],
+    "explanation": "Thirteen countries, from Ecuador (named for it) to Kiribati.",
+    "source": "https://en.wikipedia.org/wiki/Equator"
   },
   {
     "id": "2026-12-04-r14",
     "date": "2026-12-04",
     "round": 14,
     "difficulty": "hard",
-    "category": "ideas & mind",
-    "question": "Which effect says the least skilled people tend to overrate their own ability?",
-    "answer": "Dunning–Kruger effect",
-    "accept": [
-      "Dunning-Kruger",
-      "Dunning Kruger",
-      "Dunning–Kruger"
+    "category": "geography",
+    "question": "Name one of the three Baltic states.",
+    "answers": [
+      "Estonia",
+      "Latvia",
+      "Lithuania"
     ],
-    "explanation": "People with low ability in an area tend to overrate their own skill in it.",
-    "source": "https://en.wikipedia.org/wiki/Dunning–Kruger_effect"
+    "reject": [
+      "Finland",
+      "Belarus"
+    ],
+    "explanation": "Estonia, Latvia and Lithuania.",
+    "source": "https://en.wikipedia.org/wiki/Baltic_states"
   },
   {
     "id": "2026-12-04-r15",
     "date": "2026-12-04",
     "round": 15,
     "difficulty": "hard",
-    "category": "ideas & mind",
-    "question": "Which paradox asks if a ship with every part replaced is still the same ship?",
-    "answer": "Ship of Theseus",
-    "accept": [
-      "Theseus",
-      "Theseus's ship",
-      "Theseus' paradox"
+    "category": "geography",
+    "question": "Name a country whose name begins with Q.",
+    "answers": [
+      "Qatar"
     ],
-    "explanation": "It asks whether an object stays the same when all its parts are replaced.",
-    "source": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+    "reject": [
+      "Quebec"
+    ],
+    "explanation": "Only Qatar.",
+    "source": "https://en.wikipedia.org/wiki/Qatar"
   },
   {
     "id": "2026-12-04-r16",
     "date": "2026-12-04",
     "round": 16,
     "difficulty": "brutal",
-    "category": "nature",
-    "question": "The Venus flytrap grows wild only in North Carolina and which other US state?",
-    "answer": "South Carolina",
-    "accept": [
-      "SC",
-      "The Carolinas",
-      "Carolina"
+    "category": "science",
+    "question": "Name a moon of Saturn.",
+    "answers": [
+      "Titan",
+      "Enceladus",
+      "Mimas",
+      "Rhea",
+      "Iapetus",
+      "Dione",
+      "Tethys",
+      "Hyperion",
+      "Phoebe",
+      "Janus",
+      "Epimetheus",
+      "Pandora",
+      "Prometheus",
+      "Atlas",
+      "Pan"
     ],
-    "explanation": "It's native only to wetlands in North and South Carolina.",
-    "source": "https://en.wikipedia.org/wiki/Venus_flytrap"
+    "reject": [
+      "Io",
+      "Europa"
+    ],
+    "explanation": "Titan is the biggest; Saturn has well over a hundred.",
+    "source": "https://en.wikipedia.org/wiki/Moons_of_Saturn"
   },
   {
     "id": "2026-12-04-r17",
     "date": "2026-12-04",
     "round": 17,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "Which dog became the first animal to orbit the Earth, in 1957?",
-    "answer": "Laika",
-    "explanation": "She was a Soviet space dog, and didn't survive the flight.",
-    "source": "https://en.wikipedia.org/wiki/Laika"
+    "category": "geography",
+    "question": "Name a country other than the US that uses the US dollar as its currency.",
+    "answers": [
+      "Ecuador",
+      "El Salvador",
+      [
+        "East Timor",
+        "Timor-Leste"
+      ],
+      [
+        "Marshall Islands"
+      ],
+      [
+        "Micronesia",
+        "Federated States of Micronesia"
+      ],
+      "Palau",
+      "Panama",
+      "Zimbabwe"
+    ],
+    "reject": [
+      "Canada"
+    ],
+    "explanation": "Ecuador, El Salvador, Panama, East Timor, three Pacific island nations and, alongside its own money, Zimbabwe.",
+    "source": "https://en.wikipedia.org/wiki/International_use_of_the_U.S._dollar"
   },
   {
     "id": "2026-12-04-r18",
     "date": "2026-12-04",
     "round": 18,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "What is the & symbol called?",
-    "answer": "Ampersand",
-    "explanation": "It began as a ligature of 'et', Latin for 'and'.",
-    "source": "https://en.wikipedia.org/wiki/Ampersand"
+    "category": "geography",
+    "question": "Name a country in mainland South America where neither Spanish nor Portuguese is the official language.",
+    "answers": [
+      "Guyana",
+      "Suriname"
+    ],
+    "reject": [
+      "French Guiana",
+      "Brazil"
+    ],
+    "explanation": "Guyana (English) and Suriname (Dutch). French Guiana is part of France.",
+    "source": "https://en.wikipedia.org/wiki/South_America"
   },
   {
     "id": "2026-12-04-r19",
     "date": "2026-12-04",
     "round": 19,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "Which Hitchcock-popularised term means a plot device that matters little in itself?",
-    "answer": "MacGuffin",
-    "accept": [
-      "McGuffin",
-      "Maguffin"
+    "category": "history",
+    "question": "Name one of the nine Muses of Greek myth.",
+    "answers": [
+      "Calliope",
+      "Clio",
+      "Erato",
+      "Euterpe",
+      "Melpomene",
+      "Polyhymnia",
+      "Terpsichore",
+      "Thalia",
+      "Urania"
     ],
-    "explanation": "Angus MacPhail coined it; Hitchcock made it famous.",
-    "source": "https://en.wikipedia.org/wiki/MacGuffin"
+    "explanation": "Calliope (epic poetry), Clio (history) and seven sisters.",
+    "source": "https://en.wikipedia.org/wiki/Muses"
   },
   {
     "id": "2026-12-04-r20",
     "date": "2026-12-04",
     "round": 20,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "Which scale ranks minerals by hardness, from talc to diamond?",
-    "answer": "Mohs",
-    "accept": [
-      "Mohs scale",
-      "Mohs scale of mineral hardness"
+    "category": "geography",
+    "question": "Name a country whose capital is named after a US president.",
+    "answers": [
+      "Liberia"
     ],
-    "explanation": "Talc is 1 on the scale and diamond is 10.",
-    "source": "https://en.wikipedia.org/wiki/Mohs_scale"
+    "explanation": "Liberia: Monrovia is named after James Monroe.",
+    "source": "https://en.wikipedia.org/wiki/Monrovia"
   }
 ]
