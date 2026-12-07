@@ -142,16 +142,35 @@ The owner played the fifth pass and found it far too hard. They wanted general k
 - **A looser ordering test, deliberately.** The measure tells *orange* from *aphelion*, but not a famous fact from an obscure one about an everyday word: numismatist → *coins* looks easy. So the tests now require only falling tier medians and nothing a whole tier out of place. Six questions are placed by hand with a `tierNote`.
 - **The fact-checker earned its keep again.** Spain's anthem isn't the only one without words (Bosnia and Herzegovina's and Kosovo's have none either); the Emu War "loss" isn't in the source; Madagascar shares the vanilla lead with Indonesia; Percy Spencer's chocolate was a "candy bar"; and one "confirmation" of Bluetooth's Denmark was a sentence about burial mounds.
 
-## 8. Removed
+## 8. Many right answers, and an owner's stats page (seventh pass)
+
+- **Every question has many right answers, and any one counts** (`answers` in place of `answer`). Difficulty comes from how hard it is to think of one, which lets late chambers go niche without becoming impossible. The judge takes an exact match with any answer first, then the closest forgiven typo, and `reject` still blocks near misses.
+- **`/admin`**: a private page, behind the admin key (`SKEDADDLE_ADMIN_KEY`), showing players per day, runs started and finished, time played, and how many players reached and got through each chamber.
+
+## 9. Bare prompts and a thousand-question bank (eighth pass)
+
+The owner wanted prompts, not instructions ("A country that borders Germany", not "Name a country that borders Germany"), about a thousand new questions, a different set every day, and the same climb from easy to niche.
+
+- **Prompts.** Every question is now a bare prompt; the answer box says "Type any one". The three days already played were reworded to match.
+- **The bank** (`npm run build-bank`, `data/bank.json`). Most questions are generated from Wikidata in families: one prompt shape over many hand-picked subjects (countries bordering X, films by a director, films starring an actor, albums, band members, books, paintings, buildings, Oscar winners by decade, office holders, moons, rivers, official languages, organisations, US states). The rest are hand-written lists (`data/bank/hand.js`), each checked against a Wikipedia article. The build drops any list with an answer its article doesn't contain; it caught eight, five of them pointing at the wrong article.
+- **Wikidata needed correcting.** It had Australia in ASEAN, Mexico in Mercosur, the Rhine skipping the Netherlands and undated terms of office (Trump among 19th-century presidents). Organisation lists are now written out by hand, and the other fixes are in `scripts/bank/fixes.js`. Many items keep their name only in the new language-neutral label, which silently halved some lists until the queries read both.
+- **Near misses are found automatically.** For each question, every other country, state, film or person in its family is typed into the real matcher; anything that typo forgiveness would wrongly accept goes into `reject`. Answers that merely repeat the subject (the album *Queen* by Queen) are dropped.
+- **Difficulty** = log10(monthly readers of the subject's Wikipedia article) + 2 × mean log10(1 + language editions) of its three best-known answers. Pageviews for every answer would have been better, but the pageview service allows about a request a second, which is two hours of fetching. Hand-written lists keep the tier they were written for.
+- **Scheduling** (`npm run schedule-bank`). Each tier is cut into five bands; every day takes one question per band, so every day climbs the same way. No day repeats a family, a subject, or more than six questions from one category. Twenty questions go to the practice set. Prompts that already ran (3–5 December) are held back. Days that already have a file are never rewritten.
+
+## 10. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 9. Known limits
+## 11. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.
 - The demo build and practice runs judge answers in the browser. That's fine for what they are, and both are labelled.
 - Free retries make the easy chambers trivially survivable by guessing ("Which planet is the Red Planet?" has about eight possible answers). If that turns out to be a problem, the fix is a time penalty per wrong guess, not a guess limit. It would be one config value and a few lines in `submitAnswer`.
 - Typed answers are harder than multiple choice. Expect fewer escapes and more "I knew that!" moments. If players feel cheated, the first things to tune are the `accept` lists and the brutal-tier questions, not the matcher's tolerance.
+- Generated lists are as complete as Wikidata plus the fixes. A missing film or album means a right answer marked wrong; a wrong one Wikidata includes (Planes as a Pixar film) is accepted. Both are fixed in `scripts/bank/fixes.js`, and `/admin` is where reports would show up.
+- Lists that can change (filmographies, band line-ups, office holders) are correct as of December 2026; rebuild the bank occasionally.
+- The bank covers about 50 days. Add subjects or hand-written lists and run the two bank scripts before it runs out; if it does run out, the game falls back to reusing finished days rather than breaking.
 - The matcher is English-only: number words, plurals and articles are English rules.
 - Question difficulty before launch rests on two loose proxies (answer word frequency and topic pageviews) plus my judgement, and the freshness check only catches clichés that reuse the same answer and some of the same words. Until a few hundred people have played, the order of chambers 6–15 especially is an educated guess.
