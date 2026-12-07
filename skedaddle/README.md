@@ -93,14 +93,14 @@ Read `data/WRITING.md` before writing questions. In short:
 
 1. **Every question is a prompt with many answers.** Any one counts. Difficulty comes from how hard it is to think of one: famous subjects with famous answers early (planets, Tom Hanks films), niche subjects late (members of Sonic Youth, buildings by Oscar Niemeyer). Even the late ones name something you've probably heard of.
 2. **Every list must be complete**, or a player types something true and is told it's wrong. Generated lists are Wikidata query results, corrected by hand where Wikidata is wrong (`scripts/bank/fixes.js`). Hand-written lists are checked against a Wikipedia article: the build drops any question with an answer the article doesn't contain.
-3. **Familiarity sets the order:** log10 of the subject's monthly Wikipedia readers plus twice the mean log10(1 + Wikipedia language editions) of its three best-known answers. Generated questions are tiered by it; hand-written ones keep their written tier and are ordered by it within the tier. Each tier is cut into five bands and every day takes one from each, so every day has the same slope. No day repeats a family or a subject.
+3. **Familiarity sets the order:** log10 of the subject's monthly Wikipedia readers, plus how well known its answers are compared with others in the same family, minus an allowance for subjects read mostly as reference (countries, rivers, US states). See `data/WRITING.md`. Generated questions are tiered by it; hand-written ones keep their written tier and are ordered by it within the tier. Each tier is cut into five bands and every day takes one from each, so every day has the same slope. No day repeats a family or a subject.
 4. **After launch**, `npm run question-stats` fits a Rasch model to real runs and flags questions that played out of their tier, and the `/admin` page shows how many players got through each chamber today. That's the real measure; the rest is the best guess before anyone has played.
 
 `npm test` fails if any shipped question is unsourced, has an answer missing from its source, or is out of order.
 
 ## Adding tomorrow's maze
 
-The bank fills about 50 days from 7 December 2026. To add more, add subjects to `scripts/bank/subjects.js` or rows to `data/bank/hand.js`, then run `npm run build-bank` and `npm run schedule-bank`: it writes the days after the last existing file. To write a day by hand instead:
+The bank fills 46 days, 7 December 2026 to 21 January 2027. To add more, add subjects to `scripts/bank/subjects.js` or rows to `data/bank/hand.js`, then run `npm run build-bank` and `npm run schedule-bank`: it writes the days after the last existing file. To write a day by hand instead:
 
 1. Copy `data/TEMPLATE.json` to `data/questions/YYYY-MM-DD.json`, using the UK date it should run.
 2. Fill in exactly 20 questions, one per round, in this shape:

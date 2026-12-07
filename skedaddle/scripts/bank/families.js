@@ -167,8 +167,12 @@ export async function films() {
 
 export async function music() {
   const out = [];
-  for (const [t, as] of await bySubject(S.ARTISTS, `?item wdt:P175 ?group; wdt:P31 wd:Q482994.`, "work", { chunk: 12 }))
-    if (as.length >= 2) out.push(draft("album", t, "music & film", `An album by ${strip(t)}`, t, as, "Wikidata: performer (P175) of an album", t + " discography"));
+  for (const [t, as] of await bySubject(S.ARTISTS, `?item wdt:P31 wd:Q482994.
+    # Credited to the artist, or to their named backing group ("Prince and the Revolution", "Bob Marley and the Wailers").
+    { ?item wdt:P175 ?group } UNION { ?item wdt:P175 ?perf. { ?perf wdt:P527 ?group } UNION { ?group wdt:P463 ?perf }
+      ?perf rdfs:label ?pl FILTER(lang(?pl) = "en"). ?group rdfs:label ?gl FILTER(lang(?gl) = "en" || lang(?gl) = "mul")
+      FILTER(STRSTARTS(?pl, ?gl)) }`, "work", { chunk: 12 }))
+    if (as.length >= 2) out.push(draft("album", t, "music & film", `An album by ${strip(t)}`, t, as, "Wikidata: performer (P175) of an album, the artist or their named group", t + " discography"));
   for (const [t, as] of await bySubject(S.BANDS, `{ ?item wdt:P463 ?group } UNION { ?group wdt:P527 ?item } ?item wdt:P31 wd:Q5.`, "person", { chunk: 12 }))
     if (as.length >= 2) {
       // In a small band, first names count too ("Agnetha", "Ringo") when they're unique within it.

@@ -51,11 +51,12 @@ This is the rule that matters most. A missing answer means a player types someth
 
 Before anyone has played, each question gets a **familiarity** score (higher is easier):
 
-> log10(monthly English Wikipedia readers of the subject) + 2 × the mean log10(1 + language editions) of its three best-known answers
+> log10(monthly English Wikipedia readers of the subject) + how well known its answers are within its own family (0 to 1) − a reference allowance
 
-Answers are measured by how many language editions of Wikipedia cover them (Wikidata "sitelinks"), because the pageview service only allows about a request a second, too slow for thirty thousand answers. Doubling puts the two halves on about the same scale.
-
-A question is easy when people have heard of the subject **and** its best answers are famous. "A film starring Tom Hanks" scores high on both. "A member of Sonic Youth" scores low on both. One famous answer among obscure ones still leaves a question fairly hard, because you have to know it belongs.
+- **The subject's readership does most of the work.** Brad Pitt (millions a month) is easy; Andrea Arnold (thousands) is brutal.
+- **The answers break ties within a family.** Pink Floyd's albums are better known than Sade's, measured by how many language editions of Wikipedia cover the three best-known ones (Wikidata "sitelinks"). This only compares like with like, because every country is in every language: compared across families, "A country that borders Mauritania" outscored "An album by Pink Floyd". (Pageviews for every answer would be better, but the pageview service allows about a request a second, which is hours for thirty thousand answers.)
+- **The reference allowance** (0.2 to 0.5) is taken off subjects people read as reference rather than because they know them well: countries as neighbours, rivers, US states. Mauritania's article gets 100,000 readers a month, but few of them could name its neighbours.
+- **Letter prompts** ("A country whose name begins with Z") have no subject, so they rank by how many answers there are.
 
 `schedule-bank` turns that into tiers. Hand-written questions keep the tier they were written for; the generated ones fill the rest of each tier in order of familiarity, best known first. Each tier is then cut into five bands, and every day takes one question from each band in order, so every day has the same steady slope from chamber 1 to chamber 20. No day gets two questions from the same family, more than six from one category, or two about the same subject.
 
