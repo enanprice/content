@@ -67,7 +67,7 @@ function applyBranding() {
   for (const el of document.querySelectorAll(".logo, .fatal-screen h2")) el.textContent = GAME_NAME;
   document.querySelector(".tagline").textContent = GAME_TAGLINE;
   $("rules").textContent = `Chambers 1–${CONFIG.LATE_ROUND_START - 1}: ${CONFIG.TIMER_EARLY} seconds each. ` +
-    `${CONFIG.LATE_ROUND_START}–${CONFIG.ROUNDS}: ${CONFIG.TIMER_LATE}. Most questions have many right answers and you only need one. Wrong guesses are free, so keep guessing; only the clock kills you.`;
+    `${CONFIG.LATE_ROUND_START}–${CONFIG.ROUNDS}: ${CONFIG.TIMER_LATE}. Every prompt has lots of right answers ("A country that borders Germany"): type any one. Wrong guesses are free, so keep guessing; only the clock kills you.`;
 }
 
 function setMute() {
@@ -196,7 +196,7 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   $("q-tier").textContent = q.difficulty;
   $("q-cat").textContent = q.category;
   resetAnswer();
-  input.placeholder = "Type your answer";
+  input.placeholder = q.many ? "Type any one" : "Type your answer";
   $("play").classList.remove("away");
   setChamber(q.round, q.round - 1);
   scene.setRound(q.round);

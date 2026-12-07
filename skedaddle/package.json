@@ -11,6 +11,8 @@
     "validate-questions": "node scripts/validate-questions.js",
     "research-questions": "node scripts/research-questions.js",
     "question-stats": "node scripts/question-stats.js",
-    "build-demo": "node scripts/build-demo.js"
+    "build-demo": "node scripts/build-demo.js",
+    "build-bank": "node scripts/build-bank.js",
+    "schedule-bank": "node scripts/schedule-bank.js"
   }
 }

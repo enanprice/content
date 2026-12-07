@@ -5,7 +5,7 @@
 You're a runner trapped in a stone maze. In every chamber two spike walls grind in from the sides, and the only way to push them back is to answer the trivia question before they meet. Guess as many times as you like: a wrong guess costs nothing but time. When the clock runs out, they close. Get all 20 and you escape.
 
 - Same 20 questions for everyone each day; the day turns over at midnight UK time.
-- Every question asks you to **name one** thing from a list, and any right answer counts: "Name a planet in our Solar System." Chambers 1–5 (easy) are lists everyone knows. By 16–20 (brutal) it's hard to think of a single one: "Name a country completely surrounded by just one other country." (See *How difficulty is set*.)
+- Every question is a prompt with lots of right answers, and you need any one: **"A country that borders Germany"**, **"A film directed by Steven Spielberg"**. Chambers 1–5 (easy) are subjects everyone knows with famous answers. By 16–20 (brutal) the subjects are niche and it's hard to think of a single one: "A member of Sonic Youth". (See *How difficulty is set*.)
 - Type the answer. 15 seconds per chamber for 1–10, then 10 seconds.
 - Wrong guesses are free; keep going until you're right or the walls meet. The answer stays hidden until then.
 - Small typos are forgiven, and numbers can be digits or words (see *How answers are judged*).
@@ -27,6 +27,8 @@ Then open http://localhost:8080.
 | `npm start` | Serves the game and its API on `PORT` (default 8080) |
 | `npm test` | Unit and HTTP tests (`node --test`) |
 | `npm run validate-questions` | Checks every question file. Run it before every deploy |
+| `npm run build-bank` | Rebuilds the question bank (`data/bank.json`, about a thousand questions) from Wikidata and the hand-written lists, with scores and checks (needs the network the first time; cached in `.cache/`) |
+| `npm run schedule-bank` | Deals the bank into daily files, 20 a day, never rewriting a day that already has a file |
 | `npm run research-questions` | Checks every answer on every list appears in the question's Wikipedia source, and scores how familiar each question is (needs the network; the first run downloads about 80 MB of trivia archives) |
 | `npm run question-stats` | After launch: how hard each question really played, from real runs |
 | `npm run build-demo` | Builds a static, serverless copy in `dist/demo/` (see below) |
@@ -89,14 +91,16 @@ To check a tricky case: `node -e 'import("./shared/match.js").then(m => console.
 
 Read `data/WRITING.md` before writing questions. In short:
 
-1. **Every question is "name one".** Any item on the list counts. Difficulty comes from how hard it is to think of one: long lists of famous answers early (planets, the Beatles), short or obscure lists late (moons of Mars, doubly landlocked countries). The lists stay general knowledge throughout. The late ones are niche, but you could reason your way to an answer.
-2. **Every list must be complete**, or a player types something true and is told it's wrong. Each question cites an English Wikipedia article that contains every answer. `npm run research-questions` checks they're all there and names any that aren't. It can't prove nothing is missing, so the article still has to be read.
-3. **Familiarity scores guard the order:** how common the three most familiar answers are as words (subtitle frequency) plus how widely read the topic is (Wikipedia pageviews). Each tier must look easier than the tier two above it, and nothing may be a whole tier out of place unless its `tierNote` says why (`shared/difficulty.js`). It tells planets from Galilean moons, but not planets from G7 countries, so the order of neighbouring tiers is my judgement.
+1. **Every question is a prompt with many answers.** Any one counts. Difficulty comes from how hard it is to think of one: famous subjects with famous answers early (planets, Tom Hanks films), niche subjects late (members of Sonic Youth, buildings by Oscar Niemeyer). Even the late ones name something you've probably heard of.
+2. **Every list must be complete**, or a player types something true and is told it's wrong. Generated lists are Wikidata query results, corrected by hand where Wikidata is wrong (`scripts/bank/fixes.js`). Hand-written lists are checked against a Wikipedia article: the build drops any question with an answer the article doesn't contain.
+3. **Familiarity sets the order:** log10 of the subject's monthly Wikipedia readers plus twice the mean log10(1 + Wikipedia language editions) of its three best-known answers. Generated questions are tiered by it; hand-written ones keep their written tier and are ordered by it within the tier. Each tier is cut into five bands and every day takes one from each, so every day has the same slope. No day repeats a family or a subject.
 4. **After launch**, `npm run question-stats` fits a Rasch model to real runs and flags questions that played out of their tier, and the `/admin` page shows how many players got through each chamber today. That's the real measure; the rest is the best guess before anyone has played.
 
 `npm test` fails if any shipped question is unsourced, has an answer missing from its source, or is out of order.
 
 ## Adding tomorrow's maze
+
+The bank fills about 50 days from 7 December 2026. To add more, add subjects to `scripts/bank/subjects.js` or rows to `data/bank/hand.js`, then run `npm run build-bank` and `npm run schedule-bank`: it writes the days after the last existing file. To write a day by hand instead:
 
 1. Copy `data/TEMPLATE.json` to `data/questions/YYYY-MM-DD.json`, using the UK date it should run.
 2. Fill in exactly 20 questions, one per round, in this shape:
@@ -109,7 +113,7 @@ Read `data/WRITING.md` before writing questions. In short:
     "round": 1,
     "difficulty": "easy",
     "category": "geography",
-    "question": "Name one of the three Baltic states.",
+    "question": "A Baltic state",
     "answers": ["Estonia", "Latvia", "Lithuania"],
     "reject": ["Finland", "Belarus"],
     "explanation": "Estonia, Latvia and Lithuania.",
@@ -163,7 +167,7 @@ Run through these before a release. DevTools device mode on a phone size is fine
 - [ ] **Double submit.** Type an answer and hit Enter twice fast, or Enter then Go. Only the first counts.
 - [ ] **Phone keyboard.** On a real phone, tap Start: the keyboard opens straight away, the question and answer box stay visible above it, and it stays open between chambers. Autocorrect doesn't touch what you type.
 - [ ] **Wrong guesses.** Guess wrong: the box shakes, says "Not …", clears and keeps focus, and the clock keeps going. Type the same wrong thing again: "Already tried". Guess right after a miss: that chamber shows 🟨 in the share grid. Let the clock run out after guessing: the results list your guesses.
-- [ ] **Name one.** On a list question, answer with the least obvious item on the list: it counts, and the verdict names that answer. Let the clock run out: "Any of these would have done" lists the answers (up to 12, then "and N more").
+- [ ] **Any one.** On a prompt, answer with the least obvious item on the list: it counts, and the verdict names that answer. Let the clock run out: "Any of these would have done" lists the answers (up to 12, then "and N more").
 - [ ] **Stats page.** Open `/admin`, enter a wrong key: "That key isn't right". Enter the right one: today's tiles and the chambers table match a run you just played. Reload: still logged in. *Forget key*: back to the login.
 - [ ] **Typos.** Answer a long one with two letters swapped. It counts and says "Counted as … (typo forgiven)". A number off by one digit is wrong.
 - [ ] **Refresh mid-question.** Refresh with about 6 seconds left. The same question comes back with about 6 seconds, not 15, and a "the walls kept moving" toast.

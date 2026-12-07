@@ -94,8 +94,13 @@ export function listZipf(answers, zipfOfWord) {
   return Math.round(((each[0] + each[1] + each[2]) / 3) * 100) / 100;
 }
 
-/** Answer familiarity plus topic familiarity (see the top of this file). Higher is easier. */
+/**
+ * Answer familiarity plus topic familiarity (see the top of this file). Higher is easier.
+ * Questions from the bank (scripts/build-bank.js) carry their own `familiarity`, measured on
+ * pageviews of the topic and of its best-known answers, and use that instead.
+ */
 export function familiarity(r) {
+  if (r.familiarity != null) return r.familiarity;
   return (r.answerZipf ?? RARE_ZIPF) + Math.log10(Math.max(1, r.monthlyViews || 1));
 }
 
@@ -125,7 +130,7 @@ export function tierFit(questions, research, tiers) {
     const i = tiers.indexOf(q.difficulty), f = fam(q);
     const easier = i >= 2 && medians[i - 2] != null && f > medians[i - 2];
     const harder = (i + 2 < tiers.length && medians[i + 2] != null && f < medians[i + 2]) ||
-      (i === 0 && (research[q.id] || {}).answerZipf == null);
+      (i === 0 && (research[q.id] || {}).familiarity == null && (research[q.id] || {}).answerZipf == null);
     if (!easier && !harder) continue;
     (q.tierNote ? noted : misfits).push({ q, way: easier ? "easier" : "harder", familiarity: Math.round(f * 100) / 100 });
   }
