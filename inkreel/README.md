@@ -33,47 +33,65 @@ If you'd rather not install anything, `pip install Pillow` and use
 
 ## 2. Try it
 
-### The real example: "take a walk" (32 s, 22 cuts, voiceover)
+### The real example: "take a walk" (57 s, 31 cuts, voiceover, music)
 
-`examples/walk/` is a complete 44-second explainer. It opens "Why can't you
-*think*... at your desk?" and answers it:
+`examples/walk/` is a complete explainer told as a discovery. It opens "Why
+can't you *think*... at your desk?" and builds the answer from data:
 
-- fixation (your brain circles its first idea)
-- the default mode network (it switches on when your mind wanders)
-- a 2012 study: an easy, boring break beat resting
-- Stanford 2014: walking gave about +60% creative output, even facing a blank
-  wall, but it didn't help with finding the single right answer
+1. **Real data.** Harvard pinged 2,250 people's phones at random moments. Their
+   minds were wandering 46.9% of the time (Killingsworth & Gilbert, *Science*,
+   2010).
+2. **A toy model.** It is labelled TOY MODEL on screen. `idea_model.py`
+   scatters 600 ideas on a map and runs 1,000 "focused" searches (circling the
+   first idea) and 1,000 "wandering" ones (drift, then the occasional leap).
+   Wandering finds about 43% more ideas in the same time. The parameters were
+   not tuned to get a bigger number. It illustrates the idea; it isn't brain
+   data.
+3. **Real data again.** Stanford 2014: walking gave about +60% creative
+   output, even on a treadmill facing a blank wall, but it didn't help find
+   the single right answer (Oppezzo & Schwartz).
+4. **The reframe.** "Thinking has two halves: wander to find ideas, focus to
+   pick one."
 
-The rule it lands on is "brainstorm on your feet, decide at your desk". Then
-come Jobs, Darwin and Beethoven, and the close: "Don't think harder. Go for a
-walk." Four steps:
+Then come Darwin, Beethoven and Jobs, and the close: "Stop staring. Take a
+walk." It's 57 s, so `check` warns that it's over 45 s. That's a choice: the
+data needs the time. Cut lines from `script.json` if you want it shorter.
+
+Four steps:
 
 ```bash
-pip install edge-tts                          # only for the voiceover step
-python examples/walk/make_art.py              # draws ~140 frames + sound effects (offline, ~1 min)
+pip install edge-tts numpy                    # voiceover step + background music
+python examples/walk/make_art.py              # draws the frames, sound effects and music pad (offline, ~1 min)
 python examples/walk/make_voiceover.py        # speaks the script, records word timings (online)
 python examples/walk/make_storyboard.py       # script + timings -> storyboard.json (offline)
-inkreel build examples/walk/storyboard.json   # about 2.5 minutes
+inkreel build examples/walk/storyboard.json   # about 4 minutes
 ```
 
 To change the video, edit **`examples/walk/script.json`** and re-run the last
 three steps. Each line has:
 
 - `say`: the words
-- `tone`: the delivery. Options: `hook`, `flat`, `deadpan`, `excited`,
-  `punchy`, `brisk`, `amazed`, `emphatic`, `story`, `warm`, `closer`. They're
-  defined at the top of `make_voiceover.py`.
+- `tone`: the delivery. Options: `hook`, `hushed` (leaning in), `data`
+  (walking through numbers), `reveal` (slow and heavy), `awe`, `explain`,
+  `flat`, `deadpan`, `excited`, `punchy`, `brisk`, `amazed`, `emphatic`,
+  `story`, `warm`, `closer`. They're defined at the top of
+  `make_voiceover.py`. `pause_after` adds silence after a line (the beat
+  after a reveal).
 - `shots`: what's on screen while it's said. A shot's `"at": "some words"`
-  cuts to it on those words. Its caption is whatever's spoken during it,
+  cuts to it on those words. `"image": "sim_chart/11"` uses a single frame of
+  a flipbook, which is handy for holding a finished chart. Its caption is whatever's spoken during it,
   unless you give `"text"`.
 
 Lines are spoken one at a time so each gets its own delivery, and cuts land on
 the audible word. The voice is loudness-normalised to about -14 LUFS, the
 level short-video apps play at.
 
+The music is a quiet synthesized pad (`sfx/pad.wav`, original, made by
+`make_art.py`), played as the ambient track about 20 dB under the voice.
+
 Honest caveat: it's a good synthetic voice, not a person. Your own voice,
-recorded on a phone in a quiet room, will beat it. Music isn't included
-either: add a trending sound inside TikTok/Reels/Shorts at low volume.
+recorded on a phone in a quiet room, will beat it, especially on the slow
+"reveal" lines.
 
 ### The minimal demo
 

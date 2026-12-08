@@ -4,40 +4,42 @@
   "lead": 0.06,
   "tail": 0.9,
   "lines": [
-    {"say": "Why can't you think... at your desk?", "tone": "hook", "pause_after": 0.2, "shots": [{"image": "desk_stuck", "fps": 3, "camera": "push_in", "sfx": "thud", "text": "Why can't you\n*think*...", "text_size": 1.35}, {"at": "at your desk", "image": "nothing", "fps": 3, "camera": "punch_in", "sfx": "thud", "text": "...at your *desk*?", "text_size": 1.35}]},
+    {"say": "Why can't you think... at your desk?", "tone": "hook", "pause_after": 0.25, "shots": [{"image": "desk_stuck", "fps": 3, "camera": "push_in", "sfx": "thud", "text": "Why can't you\n*think*...", "text_size": 1.35}, {"at": "at your desk", "image": "nothing", "fps": 3, "camera": "punch_in", "sfx": "thud", "text": "...at your *desk*?", "text_size": 1.35}]},
 
-    {"say": "Your best ideas come in the shower. On a walk. Never at your desk.", "tone": "brisk", "shots": [{"image": "shower", "flip": "once", "fps": 10, "sfx": "pop"}, {"at": "On a walk", "image": "ideas", "flip": "once", "fps": 12}, {"at": "Never", "image": "desk_stuck", "fps": 3, "camera": "pull_out", "text": "Never at your *desk*."}]},
+    {"say": "Harvard pinged two thousand people's phones at random moments, with one question.", "tone": "hushed", "shots": [{"image": "harvard", "camera": "push_in", "text": "Harvard, 2010: 2,250 people"}, {"at": "at random", "image": "phone_ping", "fps": 10, "camera": "push_in", "sfx": "tick", "text": "Random moments. One question."}]},
 
-    {"say": "Here's why.", "tone": "punchy", "shots": [{"image": "here_why", "camera": "punch_in", "sfx": "whoosh"}]},
+    {"say": "Are you thinking about something else?", "tone": "awe", "pause_after": 0.15, "shots": [{"image": "phone_ping", "fps": 10, "camera": "punch_in", "text": ""}]},
 
-    {"say": "When you force it, your brain locks onto the first idea and keeps circling it.", "tone": "brisk", "shots": [{"image": "stare", "fps": 10, "camera": "push_in", "text": "When you force it..."}, {"at": "your brain", "image": "fixation", "fps": 10, "text": "...you lock onto idea #1 and circle it."}]},
+    {"say": "Almost half the time... the answer was yes.", "tone": "reveal", "pause_after": 0.45, "shots": [{"image": "mind_donut", "flip": "once", "fps": 6, "camera": "push_in", "sfx": "riser", "text": ""}, {"at": "the answer", "image": "mind_donut/09", "camera": "punch_in", "sfx": "ding", "text": "Almost *half* the time."}]},
 
-    {"say": "Psychologists call it fixation.", "tone": "punchy", "shots": [{"image": "fixation_stamp", "camera": "punch_in", "sfx": "thud", "text": "Psychologists call it *fixation*."}]},
+    {"say": "Your brain is built to wander. At a desk, you force it, and circle your first idea.", "tone": "explain", "shots": [{"image": "daydream", "flip": "once", "fps": 8}, {"at": "At a desk", "image": "stare", "fps": 10, "camera": "push_in", "text": "At a desk, you *force* it..."}, {"at": "and circle", "image": "fixation", "fps": 10, "camera": "push_in", "text": "...and *circle* idea #1."}]},
 
-    {"say": "New ideas lean on your default mode network, which switches on when your mind wanders.", "tone": "explain", "shots": [{"image": "dmn", "flip": "once", "fps": 8, "text": "New ideas lean on your *default mode network*"}, {"at": "which switches", "image": "daydream", "flip": "once", "fps": 8, "text": "It switches on when your mind *wanders*."}]},
+    {"say": "Now picture every idea you could have, as a map.", "tone": "hushed", "shots": [{"image": "idea_space", "camera": "push_in", "sfx": "whoosh", "text": "A simple model: every idea\nyou could have"}]},
 
-    {"say": "The fix? Give your body something easy to do.", "tone": "brisk", "shots": [{"image": "easy_tasks", "fps": 4, "camera": "push_in", "sfx": "whoosh"}]},
+    {"say": "A focused mind circles its first idea.", "tone": "data", "shots": [{"image": "search_focused", "flip": "once", "fps": 6, "camera": "none"}]},
 
-    {"say": "In a twenty twelve study, an easy, boring break beat simply resting.", "tone": "story", "shots": [{"image": "study2012", "flip": "once", "fps": 5, "camera": "push_in", "text": "2012: an easy, boring break beat resting."}]},
+    {"say": "A wandering mind drifts... and then leaps.", "tone": "data", "shots": [{"image": "search_wander", "flip": "once", "fps": 6, "camera": "none"}]},
 
-    {"say": "And walking is the perfect easy task.", "tone": "punchy", "shots": [{"image": "walk_out", "fps": 12, "camera": "pan_right"}]},
+    {"say": "Run each search a thousand times, and watch.", "tone": "data", "pause_after": 0.3, "shots": [{"image": "sim_chart", "flip": "once", "fps": 5, "camera": "none", "sfx": "riser", "text": "1,000 runs each"}]},
 
-    {"say": "Stanford found it boosted creative output by about sixty percent.", "tone": "punchy", "shots": [{"image": "stanford", "camera": "punch_in", "text": "Stanford, 2014"}, {"at": "about sixty", "image": "plus60", "camera": "punch_in", "sfx": "ding", "text": "about *+60%*"}]},
+    {"say": "The wandering mind finds over forty percent more ideas. In the same time.", "tone": "reveal", "pause_after": 0.4, "shots": [{"image": "sim_chart/11", "camera": "punch_in", "sfx": "ding", "text": "*+43%* more ideas"}, {"at": "In the same", "image": "sim_chart/11", "camera": "push_in", "text": "Same time."}]},
 
-    {"say": "Even on a treadmill, facing a blank wall.", "tone": "amazed", "shots": [{"image": "blank_wall", "fps": 12, "camera": "pull_out"}]},
+    {"say": "That's a toy model. But Stanford tested the real thing.", "tone": "brisk", "shots": [{"image": "stanford", "camera": "punch_in", "sfx": "whoosh", "text": "Toy model. Now the *real* thing:"}]},
 
-    {"say": "The catch? It helps you come up with ideas, not pick the right one.", "tone": "brisk", "shots": [{"image": "generate_vs_pick", "camera": "push_in", "sfx": "pop", "text": "Ideas: yes. The right answer: no."}]},
+    {"say": "People came up with sixty percent more ideas walking than sitting.", "tone": "punchy", "shots": [{"image": "walk_chart", "flip": "once", "fps": 8, "camera": "push_in", "text": ""}, {"at": "walking", "image": "walk_chart/07", "camera": "punch_in", "sfx": "ding", "text": "*+60%* walking vs sitting"}]},
 
-    {"say": "So brainstorm on your feet. Decide at your desk.", "tone": "emphatic", "shots": [{"image": "feet", "fps": 12, "camera": "punch_in", "text": "Brainstorm on your *feet*."}, {"at": "Decide", "image": "desk_decide", "flip": "once", "fps": 4, "camera": "push_in", "text": "Decide at your *desk*."}]},
+    {"say": "Even on a treadmill. Facing a blank wall.", "tone": "awe", "shots": [{"image": "treadmill", "fps": 12, "camera": "push_in"}, {"at": "Facing", "image": "blank_wall", "fps": 12, "camera": "pull_out"}]},
 
-    {"say": "Steve Jobs.", "tone": "story", "pause_after": 0.12, "shots": [{"image": "jobs", "fps": 12, "camera": "pan_right", "sfx": "whoosh", "text": ""}]},
+    {"say": "But it didn't help them find the one right answer.", "tone": "brisk", "pause_after": 0.25, "shots": [{"image": "generate_vs_pick", "camera": "push_in", "sfx": "pop", "text": "...but not the one *right* answer."}]},
 
-    {"say": "Charles Darwin.", "tone": "story", "pause_after": 0.12, "shots": [{"image": "darwin", "fps": 10, "camera": "pan_left", "text": ""}]},
+    {"say": "Because thinking has two halves.", "tone": "reveal", "pause_after": 0.3, "shots": [{"image": "two_halves", "camera": "push_in", "sfx": "riser", "text": ""}]},
 
-    {"say": "Beethoven. All walked to think.", "tone": "story", "shots": [{"image": "beethoven", "fps": 12, "camera": "push_in", "text": "All walked to *think*."}]},
+    {"say": "Wander to find ideas. Focus to pick one.", "tone": "emphatic", "shots": [{"image": "feet", "fps": 12, "camera": "punch_in", "text": "*Wander* to find ideas."}, {"at": "Focus", "image": "desk_decide", "flip": "once", "fps": 4, "camera": "push_in", "text": "*Focus* to pick one."}]},
 
-    {"say": "Next time you're stuck...", "tone": "warm", "pause_after": 0.15, "shots": [{"image": "desk_stuck", "fps": 3, "camera": "pull_out"}]},
+    {"say": "Darwin had a thinking path. Beethoven walked with music paper. Jobs took meetings on foot.", "tone": "story", "shots": [{"image": "darwin", "fps": 10, "camera": "pan_left", "sfx": "whoosh", "text": "Darwin: a *thinking path*"}, {"at": "Beethoven", "image": "beethoven", "fps": 12, "camera": "push_in", "text": "Beethoven: walks + music paper"}, {"at": "Jobs", "image": "jobs", "fps": 12, "camera": "pan_right", "text": "Jobs: meetings *on foot*"}]},
 
-    {"say": "don't think harder. Go for a walk.", "tone": "closer", "shots": [{"image": "stare", "fps": 10, "camera": "punch_in", "text": "Don't think *harder*."}, {"at": "Go for", "image": "door", "fps": 12, "camera": "punch_in", "sfx": "whoosh", "text": "Go for a *walk*."}]}
+    {"say": "So next time you're out of ideas...", "tone": "warm", "pause_after": 0.2, "shots": [{"image": "desk_stuck", "fps": 3, "camera": "pull_out"}]},
+
+    {"say": "stop staring. Take a walk.", "tone": "closer", "shots": [{"image": "stare", "fps": 10, "camera": "punch_in", "text": "Stop *staring*."}, {"at": "Take", "image": "door", "fps": 12, "camera": "punch_in", "sfx": "whoosh", "text": "Take a *walk*."}]}
   ]
 }

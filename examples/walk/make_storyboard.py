@@ -104,9 +104,10 @@ def main():
 
     board = {
         "voiceover": "audio/voiceover.wav",
+        "ambient": "sfx/pad.wav",
         "loop": True,
         # Captions here are the voiceover itself: people hear them as they read.
-        "settings": {"captions": True, "loop_fade": 0.4, "target_seconds": 35, "sfx_db": -14},
+        "settings": {"captions": True, "loop_fade": 0.4, "target_seconds": 55, "sfx_db": -14},
         "shots": shots,
     }
     out = HERE / "storyboard.json"

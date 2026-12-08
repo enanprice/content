@@ -49,6 +49,10 @@ TONES = {
     "story":    {"rate": "+14%", "pitch": "+3Hz",  "volume": "+0%"},   # rattling off examples
     "warm":     {"rate": "-8%",  "pitch": "-4Hz",  "volume": "-4%"},   # leaning in
     "closer":   {"rate": "-2%",  "pitch": "-10Hz", "volume": "+8%"},   # the sign-off
+    "hushed":   {"rate": "-6%",  "pitch": "-6Hz",  "volume": "-14%"},  # leaning in, telling a secret
+    "data":     {"rate": "+6%",  "pitch": "-2Hz",  "volume": "+0%"},   # walking through the numbers
+    "reveal":   {"rate": "-16%", "pitch": "-10Hz", "volume": "+6%"},   # slow and heavy: the finding
+    "awe":      {"rate": "-8%",  "pitch": "+8Hz",  "volume": "-4%"},   # "wait... really?"
 }
 
 

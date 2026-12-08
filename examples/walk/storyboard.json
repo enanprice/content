@@ -1,10 +1,11 @@
 {
  "voiceover": "audio/voiceover.wav",
+ "ambient": "sfx/pad.wav",
  "loop": true,
  "settings": {
   "captions": true,
   "loop_fade": 0.4,
-  "target_seconds": 35,
+  "target_seconds": 55,
   "sfx_db": -14
  },
  "shots": [
@@ -31,7 +32,7 @@
     "stills/nothing/03.png"
    ],
    "start": 1.267,
-   "end": 2.267,
+   "end": 2.3,
    "camera": "punch_in",
    "text": "...at your *desk*?",
    "fps": 3,
@@ -40,135 +41,70 @@
   },
   {
    "id": "S03",
-   "image": [
-    "stills/shower/00.png",
-    "stills/shower/01.png",
-    "stills/shower/02.png",
-    "stills/shower/03.png",
-    "stills/shower/04.png",
-    "stills/shower/05.png",
-    "stills/shower/06.png",
-    "stills/shower/07.png"
-   ],
-   "start": 2.267,
-   "end": 3.967,
-   "camera": "none",
-   "text": "Your best ideas come in the shower.",
-   "fps": 10,
-   "flip": "once",
-   "sfx": "sfx/pop.wav"
+   "image": "stills/harvard.png",
+   "start": 2.3,
+   "end": 4.367,
+   "camera": "push_in",
+   "text": "Harvard, 2010: 2,250 people"
   },
   {
    "id": "S04",
    "image": [
-    "stills/ideas/00.png",
-    "stills/ideas/01.png",
-    "stills/ideas/02.png",
-    "stills/ideas/03.png",
-    "stills/ideas/04.png",
-    "stills/ideas/05.png",
-    "stills/ideas/06.png",
-    "stills/ideas/07.png",
-    "stills/ideas/08.png",
-    "stills/ideas/09.png",
-    "stills/ideas/10.png",
-    "stills/ideas/11.png",
-    "stills/ideas/12.png",
-    "stills/ideas/13.png"
+    "stills/phone_ping/00.png",
+    "stills/phone_ping/01.png",
+    "stills/phone_ping/02.png"
    ],
-   "start": 3.967,
-   "end": 4.833,
-   "camera": "none",
-   "text": "On a walk.",
-   "fps": 12,
-   "flip": "once"
+   "start": 4.367,
+   "end": 6.5,
+   "camera": "push_in",
+   "text": "Random moments. One question.",
+   "fps": 10,
+   "sfx": "sfx/tick.wav"
   },
   {
    "id": "S05",
    "image": [
-    "stills/desk_stuck/00.png",
-    "stills/desk_stuck/01.png"
+    "stills/phone_ping/00.png",
+    "stills/phone_ping/01.png",
+    "stills/phone_ping/02.png"
    ],
-   "start": 4.833,
-   "end": 5.867,
-   "camera": "pull_out",
-   "text": "Never at your *desk*.",
-   "fps": 3
+   "start": 6.5,
+   "end": 8.233,
+   "camera": "punch_in",
+   "fps": 10
   },
   {
    "id": "S06",
-   "image": "stills/here_why.png",
-   "start": 5.867,
-   "end": 6.467,
-   "camera": "punch_in",
-   "text": "Here's why.",
-   "sfx": "sfx/whoosh.wav"
+   "image": [
+    "stills/mind_donut/00.png",
+    "stills/mind_donut/01.png",
+    "stills/mind_donut/02.png",
+    "stills/mind_donut/03.png",
+    "stills/mind_donut/04.png",
+    "stills/mind_donut/05.png",
+    "stills/mind_donut/06.png",
+    "stills/mind_donut/07.png",
+    "stills/mind_donut/08.png",
+    "stills/mind_donut/09.png"
+   ],
+   "start": 8.233,
+   "end": 9.633,
+   "camera": "push_in",
+   "fps": 6,
+   "flip": "once",
+   "sfx": "sfx/riser.wav"
   },
   {
    "id": "S07",
-   "image": [
-    "stills/stare/00.png",
-    "stills/stare/01.png",
-    "stills/stare/02.png",
-    "stills/stare/03.png",
-    "stills/stare/04.png",
-    "stills/stare/05.png",
-    "stills/stare/06.png"
-   ],
-   "start": 6.467,
-   "end": 7.267,
-   "camera": "push_in",
-   "text": "When you force it...",
-   "fps": 10
+   "image": "stills/mind_donut/09.png",
+   "start": 9.633,
+   "end": 11.4,
+   "camera": "punch_in",
+   "text": "Almost *half* the time.",
+   "sfx": "sfx/ding.wav"
   },
   {
    "id": "S08",
-   "image": [
-    "stills/fixation/00.png",
-    "stills/fixation/01.png",
-    "stills/fixation/02.png",
-    "stills/fixation/03.png",
-    "stills/fixation/04.png",
-    "stills/fixation/05.png",
-    "stills/fixation/06.png",
-    "stills/fixation/07.png"
-   ],
-   "start": 7.267,
-   "end": 10.067,
-   "camera": "none",
-   "text": "...you lock onto idea #1 and circle it.",
-   "fps": 10
-  },
-  {
-   "id": "S09",
-   "image": "stills/fixation_stamp.png",
-   "start": 10.067,
-   "end": 11.733,
-   "camera": "punch_in",
-   "text": "Psychologists call it *fixation*.",
-   "sfx": "sfx/thud.wav"
-  },
-  {
-   "id": "S10",
-   "image": [
-    "stills/dmn/00.png",
-    "stills/dmn/01.png",
-    "stills/dmn/02.png",
-    "stills/dmn/03.png",
-    "stills/dmn/04.png",
-    "stills/dmn/05.png",
-    "stills/dmn/06.png",
-    "stills/dmn/07.png"
-   ],
-   "start": 11.733,
-   "end": 14.2,
-   "camera": "none",
-   "text": "New ideas lean on your *default mode network*",
-   "fps": 8,
-   "flip": "once"
-  },
-  {
-   "id": "S11",
    "image": [
     "stills/daydream/00.png",
     "stills/daydream/01.png",
@@ -183,79 +119,200 @@
     "stills/daydream/10.png",
     "stills/daydream/11.png"
    ],
-   "start": 14.2,
-   "end": 16.067,
+   "start": 11.4,
+   "end": 13.0,
    "camera": "none",
-   "text": "It switches on when your mind *wanders*.",
+   "text": "Your brain is built to wander.",
    "fps": 8,
    "flip": "once"
   },
   {
+   "id": "S09",
+   "image": [
+    "stills/stare/00.png",
+    "stills/stare/01.png",
+    "stills/stare/02.png",
+    "stills/stare/03.png",
+    "stills/stare/04.png",
+    "stills/stare/05.png",
+    "stills/stare/06.png"
+   ],
+   "start": 13.0,
+   "end": 14.733,
+   "camera": "push_in",
+   "text": "At a desk, you *force* it...",
+   "fps": 10
+  },
+  {
+   "id": "S10",
+   "image": [
+    "stills/fixation/00.png",
+    "stills/fixation/01.png",
+    "stills/fixation/02.png",
+    "stills/fixation/03.png",
+    "stills/fixation/04.png",
+    "stills/fixation/05.png",
+    "stills/fixation/06.png",
+    "stills/fixation/07.png"
+   ],
+   "start": 14.733,
+   "end": 16.233,
+   "camera": "push_in",
+   "text": "...and *circle* idea #1.",
+   "fps": 10
+  },
+  {
+   "id": "S11",
+   "image": "stills/idea_space.png",
+   "start": 16.233,
+   "end": 19.133,
+   "camera": "push_in",
+   "text": "A simple model: every idea\nyou could have",
+   "sfx": "sfx/whoosh.wav"
+  },
+  {
    "id": "S12",
    "image": [
-    "stills/easy_tasks/00.png",
-    "stills/easy_tasks/01.png",
-    "stills/easy_tasks/02.png"
+    "stills/search_focused/00.png",
+    "stills/search_focused/01.png",
+    "stills/search_focused/02.png",
+    "stills/search_focused/03.png",
+    "stills/search_focused/04.png",
+    "stills/search_focused/05.png",
+    "stills/search_focused/06.png",
+    "stills/search_focused/07.png",
+    "stills/search_focused/08.png",
+    "stills/search_focused/09.png",
+    "stills/search_focused/10.png",
+    "stills/search_focused/11.png"
    ],
-   "start": 16.067,
-   "end": 18.4,
-   "camera": "push_in",
-   "text": "The fix? Give your body something easy to do.",
-   "fps": 4,
-   "sfx": "sfx/whoosh.wav"
+   "start": 19.133,
+   "end": 21.467,
+   "camera": "none",
+   "text": "A focused mind circles its first idea.",
+   "fps": 6,
+   "flip": "once"
   },
   {
    "id": "S13",
    "image": [
-    "stills/study2012/00.png",
-    "stills/study2012/01.png",
-    "stills/study2012/02.png",
-    "stills/study2012/03.png"
+    "stills/search_wander/00.png",
+    "stills/search_wander/01.png",
+    "stills/search_wander/02.png",
+    "stills/search_wander/03.png",
+    "stills/search_wander/04.png",
+    "stills/search_wander/05.png",
+    "stills/search_wander/06.png",
+    "stills/search_wander/07.png",
+    "stills/search_wander/08.png",
+    "stills/search_wander/09.png",
+    "stills/search_wander/10.png",
+    "stills/search_wander/11.png"
    ],
-   "start": 18.4,
-   "end": 21.967,
-   "camera": "push_in",
-   "text": "2012: an easy, boring break beat resting.",
-   "fps": 5,
+   "start": 21.467,
+   "end": 23.667,
+   "camera": "none",
+   "text": "A wandering mind drifts... and then leaps.",
+   "fps": 6,
    "flip": "once"
   },
   {
    "id": "S14",
    "image": [
-    "stills/walk_out/00.png",
-    "stills/walk_out/01.png",
-    "stills/walk_out/02.png",
-    "stills/walk_out/03.png",
-    "stills/walk_out/04.png",
-    "stills/walk_out/05.png",
-    "stills/walk_out/06.png",
-    "stills/walk_out/07.png"
+    "stills/sim_chart/00.png",
+    "stills/sim_chart/01.png",
+    "stills/sim_chart/02.png",
+    "stills/sim_chart/03.png",
+    "stills/sim_chart/04.png",
+    "stills/sim_chart/05.png",
+    "stills/sim_chart/06.png",
+    "stills/sim_chart/07.png",
+    "stills/sim_chart/08.png",
+    "stills/sim_chart/09.png",
+    "stills/sim_chart/10.png",
+    "stills/sim_chart/11.png"
    ],
-   "start": 21.967,
-   "end": 24.033,
-   "camera": "pan_right",
-   "text": "And walking is the perfect easy task.",
-   "fps": 12
+   "start": 23.667,
+   "end": 26.267,
+   "camera": "none",
+   "text": "1,000 runs each",
+   "fps": 5,
+   "flip": "once",
+   "sfx": "sfx/riser.wav"
   },
   {
    "id": "S15",
-   "image": "stills/stanford.png",
-   "start": 24.033,
-   "end": 26.167,
+   "image": "stills/sim_chart/11.png",
+   "start": 26.267,
+   "end": 30.367,
    "camera": "punch_in",
-   "text": "Stanford, 2014"
-  },
-  {
-   "id": "S16",
-   "image": "stills/plus60.png",
-   "start": 26.167,
-   "end": 27.433,
-   "camera": "punch_in",
-   "text": "about *+60%*",
+   "text": "*+43%* more ideas",
    "sfx": "sfx/ding.wav"
   },
   {
+   "id": "S16",
+   "image": "stills/sim_chart/11.png",
+   "start": 30.367,
+   "end": 31.967,
+   "camera": "push_in",
+   "text": "Same time."
+  },
+  {
    "id": "S17",
+   "image": "stills/stanford.png",
+   "start": 31.967,
+   "end": 34.633,
+   "camera": "punch_in",
+   "text": "Toy model. Now the *real* thing:",
+   "sfx": "sfx/whoosh.wav"
+  },
+  {
+   "id": "S18",
+   "image": [
+    "stills/walk_chart/00.png",
+    "stills/walk_chart/01.png",
+    "stills/walk_chart/02.png",
+    "stills/walk_chart/03.png",
+    "stills/walk_chart/04.png",
+    "stills/walk_chart/05.png",
+    "stills/walk_chart/06.png",
+    "stills/walk_chart/07.png"
+   ],
+   "start": 34.633,
+   "end": 36.8,
+   "camera": "push_in",
+   "fps": 8,
+   "flip": "once"
+  },
+  {
+   "id": "S19",
+   "image": "stills/walk_chart/07.png",
+   "start": 36.8,
+   "end": 37.867,
+   "camera": "punch_in",
+   "text": "*+60%* walking vs sitting",
+   "sfx": "sfx/ding.wav"
+  },
+  {
+   "id": "S20",
+   "image": [
+    "stills/treadmill/00.png",
+    "stills/treadmill/01.png",
+    "stills/treadmill/02.png",
+    "stills/treadmill/03.png",
+    "stills/treadmill/04.png",
+    "stills/treadmill/05.png",
+    "stills/treadmill/06.png",
+    "stills/treadmill/07.png"
+   ],
+   "start": 37.867,
+   "end": 39.167,
+   "camera": "push_in",
+   "text": "Even on a treadmill.",
+   "fps": 12
+  },
+  {
+   "id": "S21",
    "image": [
     "stills/blank_wall/00.png",
     "stills/blank_wall/01.png",
@@ -266,23 +323,31 @@
     "stills/blank_wall/06.png",
     "stills/blank_wall/07.png"
    ],
-   "start": 27.433,
-   "end": 29.6,
+   "start": 39.167,
+   "end": 40.5,
    "camera": "pull_out",
-   "text": "Even on a treadmill, facing a blank wall.",
+   "text": "Facing a blank wall.",
    "fps": 12
   },
   {
-   "id": "S18",
+   "id": "S22",
    "image": "stills/generate_vs_pick.png",
-   "start": 29.6,
-   "end": 32.833,
+   "start": 40.5,
+   "end": 42.567,
    "camera": "push_in",
-   "text": "Ideas: yes. The right answer: no.",
+   "text": "...but not the one *right* answer.",
    "sfx": "sfx/pop.wav"
   },
   {
-   "id": "S19",
+   "id": "S23",
+   "image": "stills/two_halves.png",
+   "start": 42.567,
+   "end": 44.467,
+   "camera": "push_in",
+   "sfx": "sfx/riser.wav"
+  },
+  {
+   "id": "S24",
    "image": [
     "stills/feet/00.png",
     "stills/feet/01.png",
@@ -293,45 +358,27 @@
     "stills/feet/06.png",
     "stills/feet/07.png"
    ],
-   "start": 32.833,
-   "end": 34.6,
+   "start": 44.467,
+   "end": 46.067,
    "camera": "punch_in",
-   "text": "Brainstorm on your *feet*.",
+   "text": "*Wander* to find ideas.",
    "fps": 12
   },
   {
-   "id": "S20",
+   "id": "S25",
    "image": [
     "stills/desk_decide/00.png",
     "stills/desk_decide/01.png"
    ],
-   "start": 34.6,
-   "end": 35.933,
+   "start": 46.067,
+   "end": 47.4,
    "camera": "push_in",
-   "text": "Decide at your *desk*.",
+   "text": "*Focus* to pick one.",
    "fps": 4,
    "flip": "once"
   },
   {
-   "id": "S21",
-   "image": [
-    "stills/jobs/00.png",
-    "stills/jobs/01.png",
-    "stills/jobs/02.png",
-    "stills/jobs/03.png",
-    "stills/jobs/04.png",
-    "stills/jobs/05.png",
-    "stills/jobs/06.png",
-    "stills/jobs/07.png"
-   ],
-   "start": 35.933,
-   "end": 36.933,
-   "camera": "pan_right",
-   "fps": 12,
-   "sfx": "sfx/whoosh.wav"
-  },
-  {
-   "id": "S22",
+   "id": "S26",
    "image": [
     "stills/darwin/00.png",
     "stills/darwin/01.png",
@@ -342,13 +389,15 @@
     "stills/darwin/06.png",
     "stills/darwin/07.png"
    ],
-   "start": 36.933,
-   "end": 37.767,
+   "start": 47.4,
+   "end": 48.867,
    "camera": "pan_left",
-   "fps": 10
+   "text": "Darwin: a *thinking path*",
+   "fps": 10,
+   "sfx": "sfx/whoosh.wav"
   },
   {
-   "id": "S23",
+   "id": "S27",
    "image": [
     "stills/beethoven/00.png",
     "stills/beethoven/01.png",
@@ -359,26 +408,44 @@
     "stills/beethoven/06.png",
     "stills/beethoven/07.png"
    ],
-   "start": 37.767,
-   "end": 39.467,
+   "start": 48.867,
+   "end": 50.633,
    "camera": "push_in",
-   "text": "All walked to *think*.",
+   "text": "Beethoven: walks + music paper",
    "fps": 12
   },
   {
-   "id": "S24",
+   "id": "S28",
+   "image": [
+    "stills/jobs/00.png",
+    "stills/jobs/01.png",
+    "stills/jobs/02.png",
+    "stills/jobs/03.png",
+    "stills/jobs/04.png",
+    "stills/jobs/05.png",
+    "stills/jobs/06.png",
+    "stills/jobs/07.png"
+   ],
+   "start": 50.633,
+   "end": 52.167,
+   "camera": "pan_right",
+   "text": "Jobs: meetings *on foot*",
+   "fps": 12
+  },
+  {
+   "id": "S29",
    "image": [
     "stills/desk_stuck/00.png",
     "stills/desk_stuck/01.png"
    ],
-   "start": 39.467,
-   "end": 40.633,
+   "start": 52.167,
+   "end": 54.133,
    "camera": "pull_out",
-   "text": "Next time you're stuck...",
+   "text": "So next time you're out of ideas...",
    "fps": 3
   },
   {
-   "id": "S25",
+   "id": "S30",
    "image": [
     "stills/stare/00.png",
     "stills/stare/01.png",
@@ -388,14 +455,14 @@
     "stills/stare/05.png",
     "stills/stare/06.png"
    ],
-   "start": 40.633,
-   "end": 41.767,
+   "start": 54.133,
+   "end": 55.233,
    "camera": "punch_in",
-   "text": "Don't think *harder*.",
+   "text": "Stop *staring*.",
    "fps": 10
   },
   {
-   "id": "S26",
+   "id": "S31",
    "image": [
     "stills/door/00.png",
     "stills/door/01.png",
@@ -406,10 +473,10 @@
     "stills/door/06.png",
     "stills/door/07.png"
    ],
-   "start": 41.767,
-   "end": 43.733,
+   "start": 55.233,
+   "end": 57.0,
    "camera": "punch_in",
-   "text": "Go for a *walk*.",
+   "text": "Take a *walk*.",
    "fps": 12,
    "sfx": "sfx/whoosh.wav"
   }

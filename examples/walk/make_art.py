@@ -499,6 +499,25 @@ def scene_ideas(i):
     return c
 
 
+def study_card(place, year, lines, footer=None):
+    c = Canvas((222, 230, 224))
+    c.rect((150, 620, 1090, 1960), fill=SHEET, width=8, radius=18)
+    for y in range(700, 1920, 52):
+        c.line([(175, y), (1065, y)], (205, 215, 225), 3)
+    c.text((W / 2, 780), place, 130, INK)
+    c.text((W / 2, 930), year, 150, RED)
+    c.line([(330, 1030), (910, 1030)], INK, 7)
+    for k, line in enumerate(lines):
+        c.text((W / 2, 1150 + k * 110), line, 80 if k == 0 else 76, BLUE)
+    c.circle(W / 2, 1640, 150, outline=RED, width=10)
+    c.text((W / 2, 1640), "?", 200, RED)
+    return c
+
+
+def scene_harvard():
+    return study_card("HARVARD", "2010", ["Experiment:", "where does your mind", "go all day?"])
+
+
 def scene_stanford():
     c = Canvas((222, 230, 224))
     c.rect((150, 620, 1090, 1960), fill=SHEET, width=8, radius=18)
@@ -974,6 +993,273 @@ def sfx_thud():
 
 
 # ---------------------------------------------------------------------------
+# the "discovery" scenes: data, charts and a model, in a researcher's notebook
+
+
+SOFT_BLUE = (196, 212, 236)
+SOFT_RED = (238, 200, 196)
+
+
+def notebook(c, title=None):
+    """Grid paper, like a lab notebook."""
+    c.rect((0, 0, W, H), fill=SHEET, outline=None, width=0)
+    for x in range(0, W, 46):
+        c.line([(x, 0), (x, H)], (226, 232, 238), 2)
+    for y in range(0, H, 46):
+        c.line([(0, y), (W, y)], (226, 232, 238), 2)
+    if title:
+        c.text((W / 2, 680), title, 72, INK)
+
+
+def footnote(c, text):
+    c.text((W / 2, 1985), text, 46, (110, 110, 110))
+
+
+def model_tag(c):
+    c.rect((W - 380, 1830, W - 60, 1920), outline=RED, width=6, radius=10)
+    c.text((W - 220, 1875), "TOY MODEL", 52, RED)
+
+
+def scene_phone_ping(i):
+    """Random moments: the phone buzzes with the study's question."""
+    c = Canvas((60, 66, 80))
+    dx = (-10, 10, 0)[i % 3]
+    px0, py0, px1, py1 = 260 + dx, 640, 980 + dx, 2000
+    c.rect((px0, py0, px1, py1), fill=(25, 25, 28), width=8, radius=60)
+    c.rect((px0 + 30, py0 + 80, px1 - 30, py1 - 80), fill=(70, 82, 110), outline=None, width=0, radius=20)
+    c.rect((px0 + 60, 900, px1 - 60, 1420), fill=SHEET, width=6, radius=26)
+    for k, line in enumerate(["Are you thinking about", "something other than", "what you're doing?"]):
+        c.text(((px0 + px1) / 2, 990 + k * 80), line, 60, INK)
+    for k, (word, col) in enumerate((("Yes", BLUE), ("No", (120, 120, 120)))):
+        bx = px0 + 120 + k * 260
+        c.rect((bx, 1250, bx + 220, 1350), fill=col, outline=None, width=0, radius=20)
+        c.text((bx + 110, 1300), word, 60, SHEET)
+    if i % 3 != 2:  # buzz marks
+        for side in (-1, 1):
+            x = (px0 if side < 0 else px1) + side * 40
+            for k in range(3):
+                c.line([(x + side * k * 26, 1000 + k * 30), (x + side * k * 26, 1120 + k * 30)], (230, 230, 230), 8)
+    return c
+
+
+def scene_mind_donut(i, n=10):
+    """46.9% of waking moments: mind wandering (Killingsworth & Gilbert 2010)."""
+    c = Canvas(SHEET)
+    notebook(c, "When the phone buzzed...")
+    k = (i + 1) / n
+    k = 1 - (1 - k) ** 3
+    share = 0.469 * k
+    cx, cy, r = W / 2, 1180, 340
+    c.circle(cx, cy, r, fill=SOFT_BLUE, width=8)
+    c.pie(cx, cy, r, -90, -90 + 360 * share, RED)
+    c.circle(cx, cy, 205, fill=SHEET, width=8)
+    c.arc(cx, cy, r, 0, 360, INK, 8)
+    c.text((cx, cy - 20), f"{share * 100:.1f}%", 130, RED)
+    c.text((cx, cy + 80), "mind wandering", 56, INK)
+    c.text((W / 2, 1640), "of waking moments", 70, INK)
+    footnote(c, "Killingsworth & Gilbert, Science 2010 · 2,250 people")
+    return c
+
+
+SQUARE = (140, 740, 1100, 1700)  # where idea space is drawn
+
+
+def to_px(x, y):
+    x0, y0, x1, y1 = SQUARE
+    return x0 + x * (x1 - x0), y0 + y * (y1 - y0)
+
+
+def draw_idea_space(c, found=()):
+    c.rect(SQUARE, fill=(250, 248, 242), width=6, radius=8)
+    for k, (x, y) in enumerate(MODEL_PTS):
+        px, py = to_px(x, y)
+        if k in found:
+            c.circle(px, py, 11, fill=BULB, width=3)
+        else:
+            c.circle(px, py, 5, fill=GREY_IDEA, outline=None)
+
+
+def found_set(points):
+    out = set()
+    for x, y in points:
+        for k, (ix, iy) in enumerate(MODEL_PTS):
+            if (ix - x) ** 2 + (iy - y) ** 2 <= idea_model.RADIUS ** 2:
+                out.add(k)
+    return out
+
+
+def scene_idea_space():
+    c = Canvas(SHEET)
+    notebook(c, "Every idea you could have")
+    draw_idea_space(c)
+    sx, sy = to_px(*idea_model.START)
+    bulb(c, sx, sy - 10, r=34)
+    c.text((sx, sy + 90), "idea #1", 56, INK)
+    model_tag(c)
+    return c
+
+
+def scene_search(i, kind, n=12):
+    c = Canvas(SHEET)
+    title = "Focused: circling" if kind == "focused" else "Wandering: roaming"
+    notebook(c, title)
+    full = EXAMPLE_PATHS[kind]
+    upto = max(2, int(len(full) * (i + 1) / n))
+    pts = full[:upto]
+    found = found_set(pts)
+    draw_idea_space(c, found)
+    color = RED if kind == "focused" else BLUE
+    c.line([to_px(x, y) for x, y in pts], color, 5)
+    hx, hy = to_px(*pts[-1])
+    c.circle(hx, hy, 16, fill=color, width=4)
+    c.text((W / 2, 1790), f"ideas found: {len(found)}", 80, color)
+    model_tag(c)
+    return c
+
+
+def scene_search_focused(i):
+    return scene_search(i, "focused")
+
+
+def scene_search_wander(i):
+    return scene_search(i, "wandering")
+
+
+def scene_sim_chart(i, n=12):
+    """Ideas found vs time, mean and 10-90% band, over 1,000 runs of each."""
+    c = Canvas(SHEET)
+    notebook(c, "1,000 searches of each kind")
+    x0, y0, x1, y1 = 230, 800, 1060, 1600
+    ymax = 100
+    steps = idea_model.STEPS
+    upto = max(2, int((steps + 1) * (i + 1) / n))
+    c.line([(x0, y0 - 20), (x0, y1), (x1 + 20, y1)], INK, 7)
+    for v in (0, 25, 50, 75, 100):
+        y = y1 - (y1 - y0) * v / ymax
+        c.line([(x0 - 16, y), (x0, y)], INK, 5)
+        c.text((x0 - 30, y), str(v), 42, INK, anchor="rm")
+    c.text((x0 - 120, (y0 + y1) / 2 - 330), "ideas", 50, INK)
+    c.text(((x0 + x1) / 2, y1 + 70), "time spent searching →", 52, INK)
+
+    def xy(t, v):
+        return x0 + (x1 - x0) * t / steps, y1 - (y1 - y0) * v / ymax
+
+    for kind, line_col, band_col in (("focused", RED, SOFT_RED), ("wandering", BLUE, SOFT_BLUE)):
+        r = MODEL_RESULTS[kind]
+        top = [xy(t, r["hi"][t]) for t in range(upto)]
+        bottom = [xy(t, r["lo"][t]) for t in reversed(range(upto))]
+        c.poly(top + bottom, fill=band_col, outline=None)
+    for kind, line_col in (("focused", RED), ("wandering", BLUE)):
+        r = MODEL_RESULTS[kind]
+        c.line([xy(t, r["mean"][t]) for t in range(upto)], line_col, 9)
+    if upto >= steps:
+        fy = xy(steps, MODEL_RESULTS["focused"]["mean"][-1])[1]
+        wy = xy(steps, MODEL_RESULTS["wandering"]["mean"][-1])[1]
+        c.text((x1 - 10, wy - 50), "wandering", 54, BLUE, anchor="rm")
+        c.text((x1 - 10, fy + 55), "focused", 54, RED, anchor="rm")
+        c.text((W / 2, 1780), f"+{(MODEL_RATIO - 1) * 100:.0f}% more ideas, same time", 72, INK)
+    model_tag(c)
+    return c
+
+
+def scene_walk_chart(i, n=8):
+    """Stanford 2014: creative output, sitting vs walking (+60% on average)."""
+    c = Canvas(SHEET)
+    notebook(c, "Real experiment: creative output")
+    base, left = 1600, 250
+    c.line([(left, 820), (left, base), (1000, base)], INK, 9)
+    k = 1 - (1 - min(1.0, (i + 1) / n)) ** 3
+    full = 640
+    c.rect((340, base - full / 1.6 * k, 560, base), fill=(190, 190, 190), width=8)
+    c.rect((700, base - full * k, 920, base), fill=(110, 145, 205), width=8)
+    c.text((450, base + 70), "sitting", 66, INK)
+    c.text((810, base + 70), "walking", 66, INK)
+    if i >= n - 1:
+        c.text((810, base - full - 70), "+60%", 96, RED)
+    footnote(c, "Oppezzo & Schwartz, Stanford 2014 · average increase")
+    return c
+
+
+def scene_two_halves():
+    """The reframe: thinking has two halves."""
+    c = Canvas(SHEET)
+    notebook(c, "Thinking has two halves")
+    focus, wander = EXAMPLE_PATHS["focused"], EXAMPLE_PATHS["wandering"]
+    for (x0, name, sub, pts, col) in ((80, "WANDER", "to find ideas", wander, BLUE),
+                                      (650, "FOCUS", "to pick one", focus, RED)):
+        c.rect((x0, 790, x0 + 510, 1700), fill=(250, 248, 242), width=7, radius=16)
+        c.text((x0 + 255, 880), name, 96, col)
+        bx0, by0, size = x0 + 45, 960, 420
+        c.line([(bx0 + x * size, by0 + y * size) for x, y in pts], col, 4)
+        c.text((x0 + 255, 1500), sub, 64, INK)
+    c.text((W / 2, 1830), "walk  ·  desk", 76, INK)
+    return c
+
+
+try:
+    import idea_model
+except ImportError:  # run from the repo root
+    sys.path.insert(0, str(HERE))
+    import idea_model
+MODEL_PTS = idea_model.ideas()
+_, MODEL_RESULTS, MODEL_RATIO = idea_model.run()
+_f, _w = idea_model.example_paths()
+EXAMPLE_PATHS = {"focused": _f, "wandering": _w}
+
+
+def sfx_riser():
+    """Rising filtered noise and tone, about 2 s: builds into the reveal."""
+    rng = random.Random(6)
+    out, lp, ph = [], 0.0, 0.0
+    n = int(2.0 * RATE)
+    for k in range(n):
+        t = k / n
+        lp += (0.01 + 0.3 * t * t) * (rng.uniform(-1, 1) - lp)
+        ph += 2 * math.pi * (180 + 520 * t * t) / RATE
+        out.append((lp * 0.8 + 0.25 * math.sin(ph)) * t ** 1.5)
+    return out
+
+
+def write_pad(path, seconds=75, rate=24000):
+    """A slow, warm synth pad (original): four suspended chords, 8 s each."""
+    try:
+        import numpy as np
+    except ImportError:
+        print("  skip  music pad (needs numpy:  pip install numpy)")
+        return
+    chords = [
+        (110.0, 164.81, 246.94, 329.63, 493.88),   # A sus/add9 colour
+        (87.31, 130.81, 220.0, 329.63, 392.0),     # F maj7-ish
+        (130.81, 196.0, 293.66, 392.0, 587.33),    # C add9
+        (98.0, 146.83, 220.0, 293.66, 440.0),      # G sus
+    ]
+    t = np.arange(int(seconds * rate)) / rate
+    out = np.zeros_like(t)
+    seg = 8.0
+    for k in range(int(seconds / seg) + 1):
+        notes = chords[k % len(chords)]
+        start = k * seg
+        env = np.clip((t - start + 2) / 3, 0, 1) * np.clip((start + seg + 2 - t) / 3, 0, 1)
+        if not env.any():
+            continue
+        for f in notes:
+            for detune in (-0.0018, 0.0, 0.0021):
+                out += env * np.sin(2 * np.pi * f * (1 + detune) * t + k) * (0.6 if f < 120 else 1.0)
+    out *= 0.85 + 0.15 * np.sin(2 * np.pi * 0.11 * t)  # slow breathing
+    # gentle low-pass (moving average) to take the edge off
+    kernel = np.ones(9) / 9
+    out = np.convolve(out, kernel, mode="same")
+    out /= np.max(np.abs(out)) + 1e-9
+    data = (out * 0.85 * 32767).astype("<i2").tobytes()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(rate)
+        w.writeframes(data)
+
+
+# ---------------------------------------------------------------------------
 # sound effects (48 kHz mono, synthesised)
 
 
@@ -1036,7 +1322,8 @@ def sfx_scribble():
 
 
 SINGLES = {"stanford": scene_stanford, "plus60": scene_plus60, "here_why": scene_here_why,
-           "fixation_stamp": scene_fixation_stamp, "generate_vs_pick": scene_generate_vs_pick}
+           "fixation_stamp": scene_fixation_stamp, "generate_vs_pick": scene_generate_vs_pick,
+           "idea_space": scene_idea_space, "harvard": scene_harvard, "two_halves": scene_two_halves}
 FLIPBOOKS = {  # name: (function, number of frames)
     "desk_stuck": (scene_desk_stuck, 2),
     "stare": (scene_stare, 7),
@@ -1064,9 +1351,15 @@ FLIPBOOKS = {  # name: (function, number of frames)
     "easy_tasks": (scene_easy_tasks, 3),
     "study2012": (scene_study2012, 4),
     "desk_decide": (scene_desk_decide, 2),
+    "phone_ping": (scene_phone_ping, 3),
+    "mind_donut": (scene_mind_donut, 10),
+    "search_focused": (scene_search_focused, 12),
+    "search_wander": (scene_search_wander, 12),
+    "sim_chart": (scene_sim_chart, 12),
+    "walk_chart": (scene_walk_chart, 8),
 }
 SOUNDS = {"whoosh": sfx_whoosh, "pop": sfx_pop, "tick": sfx_tick, "ding": sfx_ding,
-          "scribble": sfx_scribble, "thud": sfx_thud}
+          "scribble": sfx_scribble, "thud": sfx_thud, "riser": sfx_riser}
 
 
 def main():
@@ -1098,6 +1391,12 @@ def main():
             continue
         write_wav(path, make())
         made += 1
+    pad = HERE / "sfx" / "pad.wav"
+    if pad.exists() and not FORCE:
+        skipped += 1
+    elif not only:
+        write_pad(pad)
+        made += pad.exists()
     print(f"made {made} files, skipped {skipped} that already existed (use --force to redraw)")
 
 
