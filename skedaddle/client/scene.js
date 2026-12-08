@@ -13,7 +13,7 @@
 // next zone only, so a frame is a handful of drawImage calls plus the live parts.
 import { mulberry32, hashString } from "../shared/rng.js";
 import { createRunner, drawHat, HIP_H } from "./runner.js";
-import { ZONES, zoneIndex, paintZone, WIPES } from "./zones.js";
+import { ZONES, zoneIndex, paintZoneSteps, WIPES } from "./zones.js";
 import { VEHICLES, drawVehicle } from "./vehicles.js";
 import { TAU, clamp, lerp, layer, grain, blob, texture } from "./paint.js";
 
@@ -31,11 +31,13 @@ export { ZONES, zoneIndex };
 export function createScene(canvas, { reduced = false } = {}) {
   const ctx = canvas.getContext("2d", { alpha: false });
   const runner = createRunner();
-  let W = 1, H = 1, dpr = 1, maxDpr = 1.5, tileScale = 1, TW = 1200;
+  let W = 1, H = 1, dpr = 1, maxDpr = 1.25, tileScale = 1, TW = 1200;
+  // Render scales to fall back through when frames run long (laptops with built-in graphics, older phones).
+  const STEPS = [1.25, 1, 0.8];
   let floorY = 400, rh = 120, rhRaw = 120, u = 1.2;
   let boulderTex = null, boulderShade = null, vignette = null, redVignette = null;
   let light = null, lctx = null;
-  const art = new Map();
+  const art = new Map(), painting = new Map();
   let ready = false;
   const ripples = [];
 
@@ -58,8 +60,9 @@ export function createScene(canvas, { reduced = false } = {}) {
   function resize() {
     const r = canvas.getBoundingClientRect();
     W = Math.max(1, r.width); H = Math.max(1, r.height);
+    // The art is painted soft, so past ~2.4 million pixels extra resolution costs frames and buys nothing.
     dpr = Math.min(window.devicePixelRatio || 1, maxDpr);
-    if (W * H * dpr * dpr > 4_200_000) dpr = Math.max(1, Math.sqrt(4_200_000 / (W * H)));
+    if (W * H * dpr * dpr > 2_400_000) dpr = Math.max(Math.min(1, maxDpr), Math.sqrt(2_400_000 / (W * H)));
     canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
     tileScale = Math.min(dpr, 1.25);
     if (!light) { light = document.createElement("canvas"); lctx = light.getContext("2d"); }
@@ -80,7 +83,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     rh = Math.round(Math.min(rhRaw, Math.max(70, W * 0.36)));
     u = rh / 100;
     TW = Math.round(clamp(W, 1000, 1600));
-    art.clear();
+    art.clear(); painting.clear();
     if (!W || !H) return;
     makeBoulder();
     vignette = makeVignette([0, 0, 0], 0.62);
@@ -94,27 +97,60 @@ export function createScene(canvas, { reduced = false } = {}) {
     ready = true;
   }
 
-  function getArt(i) {
-    if (art.has(i)) return art.get(i);
+  const zoneOpts = () => ({ W, H, TW, floorY, rh, u, scale: tileScale });
+  function store(i, a) {
+    painting.delete(i);
     for (const k of [...art.keys()]) if (k !== st.zi && k !== i && art.size >= 2) art.delete(k);
-    const a = paintZone(ZONES[i].id, { W, H, TW, floorY, rh, u, scale: tileScale });
     art.set(i, a);
+    settle(a);
     return a;
   }
+  /** A zone's art, painted now if it isn't ready (finishing a background paint if one is under way). */
+  function getArt(i) {
+    if (art.has(i)) return art.get(i);
+    const steps = painting.get(i) || paintZoneSteps(ZONES[i].id, zoneOpts());
+    for (;;) { const r = steps.next(); if (r.done) return store(i, r.value); }
+  }
   /**
-   * Paint a zone ahead of time. Recording the paint is quick; the browser rasterises a tile the
-   * first time it's drawn, which is the slow part, so each layer is pushed through a 1px canvas
-   * on its own frame rather than all at once when the zone appears.
+   * Recording a zone's paint is quick; the browser rasterises each tile the first time it's drawn,
+   * which is the slow part. So each layer is pushed through a small probe canvas on its own tick
+   * rather than all at once when the zone appears. The probe also finds the band of rows the layer
+   * actually covers (a ground strip is the bottom sixth of the screen), so each frame only draws
+   * that band instead of a whole screen of transparent pixels.
    */
-  const tiny = document.createElement("canvas"); tiny.width = tiny.height = 1;
+  const probe = document.createElement("canvas");
+  const pctx = probe.getContext("2d", { willReadFrequently: true });
+  function measure(L) {
+    if (L.band) return;
+    const pw = 48, ph = Math.max(8, Math.ceil(L.h / 6));
+    probe.width = pw; probe.height = ph;
+    pctx.clearRect(0, 0, pw, ph);
+    pctx.drawImage(L.c, 0, 0, pw, ph);
+    const d = pctx.getImageData(0, 0, pw, ph).data;
+    let first = -1, last = -1;
+    for (let y = 0; y < ph; y++) {
+      for (let x = 0; x < pw; x++) if (d[(y * pw + x) * 4 + 3]) { if (first < 0) first = y; last = y; break; }
+    }
+    if (first < 0) { L.band = [0, 0]; return; }
+    const top = Math.max(0, (first - 1) * L.h / ph), bottom = Math.min(L.h, (last + 2) * L.h / ph);
+    L.band = [Math.floor(top), Math.ceil(bottom)];
+  }
+  function settle(a) {
+    const queue = [...a.layers, ...(a.post || []), ...a.fore].map(l => l.L);
+    const step = () => { const L = queue.shift(); if (!L) return; if ([...art.values()].includes(a)) measure(L); setTimeout(step, 30); };
+    setTimeout(step, 30);
+  }
+  /** Paint the next zone ahead of time, one layer per tick, so the sprint into it doesn't stutter. */
   function warm(i) {
-    if (i < 0 || i >= ZONES.length || art.has(i)) return;
-    setTimeout(() => {
-      if (!ready || art.has(i)) return;
-      const a = getArt(i), queue = [...a.layers, ...(a.post || []), ...a.fore].map(l => l.L.c);
-      const step = () => { const c = queue.shift(); if (!c) return; tiny.getContext("2d").drawImage(c, 0, 0, 1, 1); setTimeout(step, 30); };
-      setTimeout(step, 30);
-    }, 60);
+    if (i < 0 || i >= ZONES.length || art.has(i) || painting.has(i)) return;
+    const steps = paintZoneSteps(ZONES[i].id, zoneOpts());
+    painting.set(i, steps);
+    const step = () => {
+      if (painting.get(i) !== steps) return;           // finished on demand, or the screen was resized
+      const r = steps.next();
+      if (r.done) store(i, r.value); else setTimeout(step, 24);
+    };
+    setTimeout(step, 60);
   }
 
   function makeVignette(c, strength) {
@@ -336,7 +372,10 @@ export function createScene(canvas, { reduced = false } = {}) {
   // ---------- draw ----------
   function tiled(L, f) {
     const shift = ((st.x * f) % TW + TW) % TW;
-    for (let x = -shift; x < W; x += TW) ctx.drawImage(L.c, x, 0, TW, H);
+    const [top, bottom] = L.band || [0, H];
+    if (bottom <= top) return;
+    const sy = top * L.c.height / L.h, sh = (bottom - top) * L.c.height / L.h;
+    for (let x = -shift; x < W; x += TW) ctx.drawImage(L.c, 0, sy, L.c.width, sh, x, top, TW, bottom - top);
   }
   /** Screen positions of a tile-space point on a layer with parallax factor f. */
   function repeats(x, f, margin = 150) {
@@ -613,7 +652,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     async prepare() {
       resize();
       const a = getArt(st.zi);
-      for (const l of [...a.layers, ...(a.post || []), ...a.fore]) { tiny.getContext("2d").drawImage(l.L.c, 0, 0, 1, 1); await new Promise(r => setTimeout(r, 0)); }
+      for (const l of [...a.layers, ...(a.post || []), ...a.fore]) { measure(l.L); await new Promise(r => setTimeout(r, 0)); }
     },
     /** Put the explorer in the zone for this round (1-20), standing still with the boulder behind. */
     jumpTo(round) {
@@ -623,10 +662,11 @@ export function createScene(canvas, { reduced = false } = {}) {
       restBoulder();
       warm(zoneIndex(round + 1));
     },
-    /** Drop to 1x rendering when frames run long (called by the main loop). */
+    /** Step down a render scale when frames run long (called by the main loop). */
     degrade() {
-      if (maxDpr <= 1) return false;
-      maxDpr = 1; resize(); return true;
+      const next = STEPS.find(s => s < Math.min(maxDpr, dpr) - 0.01);
+      if (!next) return false;
+      maxDpr = next; resize(); return true;
     },
     setRound(round) {
       st.round = round;

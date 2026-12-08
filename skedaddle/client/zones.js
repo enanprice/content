@@ -33,15 +33,23 @@ export const WIPES = {
  * { layers: [{ L, f }], fore: [{ L, f }], lights: [{ layer, x, y, kind }], ... } where f is the
  * parallax factor (1 moves with the ground) and lights are in the coordinates of their layer's tile.
  */
-export function paintZone(id, o) {
+/**
+ * Paint a zone a layer at a time: each next() paints one layer, and the last returns the art.
+ * Lets the scene spread the work over several frames instead of freezing for one long one.
+ */
+export function paintZoneSteps(id, o) {
   const rnd = mulberry32(hashString("zone:" + id + ":" + Math.round(o.rh)));
-  const P = PAINTERS[id];
-  return P({ ...o, rnd, G: grain(rnd) });
+  return PAINTERS[id]({ ...o, rnd, G: grain(rnd) });
+}
+/** Paint a zone in one go (when it's needed on screen right now). */
+export function paintZone(id, o) {
+  const steps = paintZoneSteps(id, o);
+  for (;;) { const r = steps.next(); if (r.done) return r.value; }
 }
 
 const PAINTERS = {
   // ---------------------------------------------------------------- temple
-  temple(o) {
+  *temple(o) {
     const { H, TW, floorY, rh, u, rnd, G } = o, s = o.scale;
     const ceil = Math.min(floorY - rh * 3.1, H * 0.1);
     const stone = rgb("#7a6347"), dark = rgb("#2a2118");
@@ -58,6 +66,7 @@ const PAINTERS = {
     b.fillStyle = vgrad(b, floorY - rh * 0.6, floorY + 10, [[0, "rgba(60,50,40,0)"], [1, "rgba(60,50,40,0.5)"]]); b.fillRect(0, 0, TW, H);
 
     // Wall: carved sandstone blocks with a relief frieze, doorways cut through, torches.
+    yield;
     const wall = layer(TW, H, s), g = wall.g;
     g.fillStyle = css(stone, 1, 0.3); g.fillRect(0, ceil, TW, floorY - ceil);
     const bh = 26 * u;
@@ -124,6 +133,7 @@ const PAINTERS = {
     }
 
     // Near: floor slabs, a lintel overhead, two carved pillars, rubble.
+    yield;
     const near = layer(TW, H, s), n = near.g;
     n.fillStyle = vgrad(n, floorY, H, [[0, css(stone, 1, 0.75)], [0.05, css(stone, 1, 0.5)], [0.4, css(dark, 1, 0.6)], [1, "#060504"]]);
     n.fillRect(0, floorY, TW, H - floorY);
@@ -153,6 +163,7 @@ const PAINTERS = {
     }
 
     // Fore: dark pillar silhouettes and roots.
+    yield;
     const fore = layer(TW, H, s * 0.75), f = fore.g;
     // Only overhead: a broken lintel and roots. Nothing in the foreground may hide the explorer.
     f.fillStyle = "#050403"; blob(f, TW * 0.35, Math.min(ceil, H * 0.1) - 10 * u, 120 * u, 34 * u, rnd, 9, 0.3); f.fill();
@@ -161,7 +172,7 @@ const PAINTERS = {
   },
 
   // ---------------------------------------------------------------- cavern
-  cavern(o) {
+  *cavern(o) {
     const { H, TW, floorY, rh, u, rnd, G } = o, s = o.scale;
     const rockC = rgb("#4e4b52"), warm = rgb("#5d5048");
     const back = layer(TW, H, s * 0.75), b = back.g;
@@ -170,6 +181,7 @@ const PAINTERS = {
     glow(b, TW * 0.6, floorY - rh * 1.4, rh * 1.6, "rgba(60,110,140,0.12)");
 
     // Far: rock walls with glowing crystal clusters.
+    yield;
     const far = layer(TW, H, s), g = far.g, lights = [];
     const yTop = ridge(g, TW, floorY - rh * 2.6, rh * 1.4, floorY + 4, css(rockC, 1, 0.42), rnd);
     for (let k = 0; k < 40; k++) { const x = rnd() * TW; g.fillStyle = css(rnd() < 0.5 ? rockC : warm, 0.6, 0.3 + rnd() * 0.35); blob(g, x, lerp(yTop(x), floorY, rnd()), (14 + rnd() * 40) * u, (8 + rnd() * 26) * u, rnd); g.fill(); }
@@ -194,6 +206,7 @@ const PAINTERS = {
     }
 
     // Mid: stalagmites and stalactites.
+    yield;
     const mid = layer(TW, H, s), m = mid.g;
     const top = Math.min(floorY - rh * 3.1, H * 0.1);
     m.fillStyle = "#07070a"; m.fillRect(0, 0, TW, Math.max(0, top + 20 * u));
@@ -215,6 +228,7 @@ const PAINTERS = {
     texture(m, G, 0, 0, TW, floorY, "overlay", 0.3);
 
     // Near: rough floor with puddles.
+    yield;
     const near = layer(TW, H, s), n = near.g;
     n.fillStyle = vgrad(n, floorY - 4 * u, H, [[0, css(rockC, 1, 0.6)], [0.06, css(rockC, 1, 0.38)], [1, "#030304"]]);
     n.beginPath(); n.moveTo(0, H);
@@ -228,6 +242,7 @@ const PAINTERS = {
     for (let k = 0; k < 26; k++) rock(n, rnd() * TW, floorY + rnd() * 6 * u, (3 + rnd() * 10) * u, (2 + rnd() * 5) * u, rockC, rnd, 0.7);
     texture(n, G, 0, floorY, TW, H - floorY, "overlay", 0.35);
 
+    yield;
     const fore = layer(TW, H, s * 0.75), f = fore.g;
     for (let k = 0; k < 3; k++) {
       const x = rnd() * TW, w = (24 + rnd() * 30) * u, len = (80 + rnd() * 160) * u;
@@ -238,7 +253,7 @@ const PAINTERS = {
   },
 
   // ---------------------------------------------------------------- jungle
-  jungle(o) {
+  *jungle(o) {
     const { H, TW, floorY, rh, u, rnd, G } = o, s = o.scale;
     const pal = ["#2f5a24", "#3f6e2b", "#4f7f33", "#284a1f", "#5d8c3a"].map(rgb);
     const bark = rgb("#5b4632");
@@ -248,6 +263,7 @@ const PAINTERS = {
     ridge(b, TW, floorY - rh * 1.6, rh * 0.9, H, "rgba(140,170,130,0.75)", rnd, [[5, 1], [13, 0.5], [31, 0.25]]);
     ridge(b, TW, floorY - rh * 1.0, rh * 0.7, H, "rgba(110,145,100,0.85)", rnd, [[7, 1], [17, 0.5], [41, 0.25]]);
 
+    yield;
     const far = layer(TW, H, s * 0.8), g = far.g;
     const hazePal = pal.map(c => mix(c, [175, 200, 160], 0.55));
     for (let k = 0; k < 9; k++) {
@@ -256,6 +272,7 @@ const PAINTERS = {
     }
     g.fillStyle = vgrad(g, floorY - rh * 2, floorY, [[0, "rgba(215,225,195,0)"], [1, "rgba(215,225,195,0.55)"]]); g.fillRect(0, 0, TW, floorY);
 
+    yield;
     const mid = layer(TW, H, s), m = mid.g;
     for (let k = 0; k < 6; k++) {
       const x = (k + rnd() * 0.5) * TW / 6, h = rh * (2.8 + rnd() * 1.2);
@@ -274,6 +291,7 @@ const PAINTERS = {
     for (let k = 0; k < 22; k++) { const x = rnd() * TW; wrap(TW, x, rh * 0.6, xx => bush(m, xx, floorY - 6 * u, rh * (0.3 + rnd() * 0.35), pal, rnd, 34, 0.85)); }
     texture(m, G, 0, 0, TW, floorY, "overlay", 0.18);
 
+    yield;
     const near = layer(TW, H, s), n = near.g;
     const dirt = rgb("#6d5135");
     n.fillStyle = vgrad(n, floorY - 3 * u, H, [[0, css(dirt, 1, 1.15)], [0.05, css(dirt, 1, 0.85)], [0.35, css(dirt, 1, 0.45)], [1, "#140f09"]]);
@@ -289,6 +307,7 @@ const PAINTERS = {
     for (let k = 0; k < 20; k++) rock(n, rnd() * TW, floorY + rnd() * 20 * u, (3 + rnd() * 7) * u, (2 + rnd() * 4) * u, rgb("#7a7364"), rnd);
     grass(n, 0, TW, floorY + 1, 9 * u, ["#4f7f33", "#3f6e2b", "#6a8f3a"].map(c => c), rnd, 0.35);
 
+    yield;
     const fore = layer(TW, H, s * 0.8), f = fore.g;
     const darkPal = pal.map(c => mix(c, [5, 15, 5], 0.6));
     for (let k = 0; k < 3; k++) { const x = rnd() * TW; wrap(TW, x, rh, xx => bush(f, xx, H + 10 * u, rh * (0.6 + rnd() * 0.4), darkPal, rnd, 40, 1)); }
@@ -297,7 +316,7 @@ const PAINTERS = {
   },
 
   // ---------------------------------------------------------------- river
-  river(o) {
+  *river(o) {
     const { H, TW, floorY, rh, u, rnd, G } = o, s = o.scale;
     const bank = floorY - rh * 1.05;
     const pal = ["#2e5526", "#3d6a2e", "#4b7a36", "#24441c"].map(rgb);
@@ -307,6 +326,7 @@ const PAINTERS = {
     ridge(b, TW, bank - rh * 1.1, rh * 1.0, H, "rgba(120,150,150,0.8)", rnd, [[3, 1], [8, 0.45], [21, 0.2]]);
     ridge(b, TW, bank - rh * 0.5, rh * 0.6, H, "rgba(96,130,110,0.9)", rnd, [[5, 1], [13, 0.4]]);
 
+    yield;
     const far = layer(TW, H, s * 0.8), g = far.g;
     for (let k = 0; k < 16; k++) { const x = rnd() * TW; wrap(TW, x, rh * 0.6, xx => bush(g, xx, bank - rh * (0.15 + rnd() * 0.4), rh * (0.4 + rnd() * 0.4), pal.map(c => mix(c, [150, 180, 150], 0.35)), rnd, 30, 0.95)); }
     for (let k = 0; k < 5; k++) { const x = rnd() * TW; wrap(TW, x, rh, xx => tree(g, xx, bank, rh * (1.6 + rnd()), 9 * u, rgb("#6d5a48"), pal.map(c => mix(c, [150, 180, 150], 0.3)), rnd)); }
@@ -314,6 +334,7 @@ const PAINTERS = {
     // Mist sitting on the water.
     g.fillStyle = vgrad(g, bank - rh * 0.6, bank + 4 * u, [[0, "rgba(230,235,225,0)"], [1, "rgba(230,235,225,0.6)"]]); g.fillRect(0, bank - rh * 0.6, TW, rh * 0.6 + 4 * u);
 
+    yield;
     const mid = layer(TW, H, s), m = mid.g;
     const stone = rgb("#6b6a62");
     for (let k = 0; k < 6; k++) {
@@ -328,8 +349,10 @@ const PAINTERS = {
       });
     }
     // Near: reeds along the near edge and drifting leaves.
+    yield;
     const near = layer(TW, H, s), n = near.g;
     for (let k = 0; k < 7; k++) { const x = rnd() * TW; wrap(TW, x, 30 * u, xx => { n.fillStyle = "rgba(60,110,50,0.9)"; n.beginPath(); n.ellipse(xx, floorY + (18 + rnd() * 30) * u, (6 + rnd() * 8) * u, (2 + rnd() * 2) * u, 0, 0, TAU); n.fill(); }); }
+    yield;
     const fore = layer(TW, H, s * 0.8), f = fore.g;
     for (let k = 0; k < 5; k++) {
       const x = rnd() * TW;
@@ -339,19 +362,22 @@ const PAINTERS = {
   },
 
   // ---------------------------------------------------------------- jeep track
-  jeep(o) {
+  *jeep(o) {
     const { H, TW, floorY, rh, u, rnd, G } = o, s = o.scale;
     const pal = ["#3a6b2a", "#4c7d33", "#5e8f3c", "#2d5521"].map(rgb);
     const back = layer(TW, H, s * 0.6), b = back.g;
     b.fillStyle = vgrad(b, 0, floorY, [[0, "#5e9dd0"], [0.6, "#a9cde0"], [1, "#e2e8d8"]]); b.fillRect(0, 0, TW, H);
     glow(b, TW * 0.25, floorY - rh * 3, rh * 1.5, "rgba(255,252,230,0.9)");
     for (let k = 0; k < 7; k++) cloud(b, rnd() * TW, floorY - rh * (2 + rnd() * 1.6), rh * (1 + rnd()), rh * 0.4, rnd, "rgba(255,255,255,0.95)", "rgba(215,225,235,0.5)");
+    yield;
     const far = layer(TW, H, s * 0.6), g = far.g;
     ridge(g, TW, floorY - rh * 1.5, rh * 1.4, H, "#8fa9b5", rnd, [[2, 1], [5, 0.5], [13, 0.2]]);
     ridge(g, TW, floorY - rh * 0.9, rh * 0.9, H, "#6f9179", rnd, [[3, 1], [9, 0.4], [23, 0.2]]);
+    yield;
     const far2 = layer(TW, H, s * 0.8), g2 = far2.g;
     for (let k = 0; k < 30; k++) { const x = rnd() * TW; wrap(TW, x, rh * 0.6, xx => bush(g2, xx, floorY - rh * (0.2 + rnd() * 0.25), rh * (0.35 + rnd() * 0.35), pal.map(c => mix(c, [140, 170, 150], 0.4)), rnd, 26, 1)); }
     g2.fillStyle = "rgba(85,120,70,1)"; g2.fillRect(0, floorY - rh * 0.25, TW, rh * 0.3);
+    yield;
     const mid = layer(TW, H, s), m = mid.g;
     for (let k = 0; k < 5; k++) {
       const x = rnd() * TW, h = rh * (1.5 + rnd() * 1.1), tx = x + (rnd() - 0.4) * 40 * u;
@@ -362,6 +388,7 @@ const PAINTERS = {
       });
     }
     for (let k = 0; k < 16; k++) { const x = rnd() * TW; wrap(TW, x, rh * 0.5, xx => bush(m, xx, floorY - 8 * u, rh * (0.25 + rnd() * 0.3), pal, rnd, 30, 0.95)); }
+    yield;
     const near = layer(TW, H, s), n = near.g;
     const road = rgb("#a07b52");
     n.fillStyle = vgrad(n, floorY - 6 * u, floorY + 24 * u, [[0, css(road, 1, 1.1)], [1, css(road, 1, 0.8)]]); n.fillRect(0, floorY - 6 * u, TW, 30 * u);
@@ -372,13 +399,14 @@ const PAINTERS = {
     for (let k = 0; k < 4; k++) { n.fillStyle = "rgba(90,70,45,0.55)"; n.beginPath(); n.ellipse(rnd() * TW, floorY + 6 * u, (14 + rnd() * 20) * u, 2.5 * u, 0, 0, TAU); n.fill(); }
     grass(n, 0, TW, floorY - 5 * u, 10 * u, ["#5e8f3c", "#4c7d33", "#7a9a48"], rnd, 0.4);
     grass(n, 0, TW, floorY + 26 * u, 14 * u, ["#4c7d33", "#3a6b2a", "#6a8f3a"], rnd, 0.5);
+    yield;
     const fore = layer(TW, H, s * 0.8), f = fore.g;
     for (let k = 0; k < 4; k++) { const x = rnd() * TW; wrap(TW, x, rh, xx => bush(f, xx, H + 5 * u, rh * (0.45 + rnd() * 0.4), pal.map(c => mix(c, [0, 10, 0], 0.55)), rnd, 36, 1)); }
     return { layers: [{ L: back, f: 0.04 }, { L: far, f: 0.12 }, { L: far2, f: 0.35 }, { L: mid, f: 0.65 }, { L: near, f: 1 }], fore: [{ L: fore, f: 1.7 }], lights: [], floor: floorY };
   },
 
   // ---------------------------------------------------------------- gorge and rope bridge
-  gorge(o) {
+  *gorge(o) {
     const { H, TW, floorY, rh, u, rnd, G } = o, s = o.scale;
     const red = rgb("#a8603a"), sand = rgb("#c9925c");
     const back = layer(TW, H, s * 0.6), b = back.g;
@@ -394,6 +422,7 @@ const PAINTERS = {
       for (let k = 0; k < 5; k++) { b.fillStyle = `rgba(120,60,40,${0.08 + rnd() * 0.06})`; b.fillRect(0, cap + (k + 1) * amp * 0.12, TW, 2 * u); }
     }
     // Far: the gorge walls with strata, a waterfall, the river far below.
+    yield;
     const far = layer(TW, H, s * 0.85), g = far.g;
     const deep = floorY + rh * 2.2;
     g.fillStyle = vgrad(g, floorY - rh * 0.6, deep, [[0, css(red, 1, 0.9)], [1, css(red, 1, 0.35)]]);
@@ -413,6 +442,7 @@ const PAINTERS = {
     g.fillStyle = vgrad(g, floorY, deep + 40 * u, [[0, "rgba(235,225,215,0)"], [1, "rgba(235,225,215,0.55)"]]); g.fillRect(0, floorY, TW, deep + 40 * u - floorY);
 
     // Mid: near cliff spires fading into mist below.
+    yield;
     const mid = layer(TW, H, s), m = mid.g;
     for (let k = 0; k < 3; k++) {
       const x = (k + 0.2 + rnd() * 0.5) * TW / 3, w = rh * (0.6 + rnd() * 0.5), top = floorY - rh * (0.4 + rnd() * 1.6);
@@ -439,6 +469,7 @@ const PAINTERS = {
     m.fillStyle = vgrad(m, floorY + rh * 0.3, H, [[0, "rgba(240,232,222,0)"], [1, "rgba(240,232,222,0.85)"]]); m.fillRect(0, floorY, TW, H - floorY);
 
     // Near: the rope bridge. Planks, two rope rails, posts at each span's ends.
+    yield;
     const near = layer(TW, H, s), n = near.g;
     const span = TW / 2, railY = floorY - rh * 0.5;
     const plank = rgb("#7a5a3a");
@@ -462,6 +493,7 @@ const PAINTERS = {
       n.fillStyle = pg; n.fillRect(x0 - 5 * u, railY - 14 * u, 10 * u, floorY + 30 * u - railY);
       n.fillStyle = "#3c2a18"; n.fillRect(x0 - 6 * u, railY - 3 * u, 12 * u, 4 * u);
     }
+    yield;
     const fore = layer(TW, H, s * 0.7), f = fore.g;
     for (let k = 0; k < 5; k++) { const x = rnd() * TW; glow(f, x, floorY + rh * (0.4 + rnd() * 0.6), rh * (0.8 + rnd() * 0.6), "rgba(245,240,232,0.5)"); }
     for (let k = 0; k < 4; k++) vine(f, rnd() * TW, -10, rh * (0.6 + rnd()), rnd, "#2c3a1c", "#3a5226", 2.4 * u);
@@ -469,7 +501,7 @@ const PAINTERS = {
   },
 
   // ---------------------------------------------------------------- mine
-  mine(o) {
+  *mine(o) {
     const { H, TW, floorY, rh, u, rnd, G } = o, s = o.scale;
     const rockC = rgb("#4f4237"), wood = rgb("#6b4c2e");
     const top = Math.min(floorY - rh * 2.4, H * 0.16);
@@ -477,6 +509,7 @@ const PAINTERS = {
     b.fillStyle = "#050403"; b.fillRect(0, 0, TW, H);
     for (let x = 30; x < TW; x += 120 * u) { b.strokeStyle = "rgba(90,65,40,0.35)"; b.lineWidth = 5 * u; b.strokeRect(x, top + rh * 0.9, 50 * u, floorY - top - rh * 0.9); }
     glow(b, TW * 0.5, floorY - rh, rh * 1.4, "rgba(255,150,60,0.08)");
+    yield;
     const far = layer(TW, H, s), g = far.g;
     g.fillStyle = css(rockC, 1, 0.45); g.fillRect(0, top - 20 * u, TW, floorY - top + 20 * u);
     for (let k = 0; k < 70; k++) { g.fillStyle = css(rockC, 0.7, 0.3 + rnd() * 0.45); blob(g, rnd() * TW, lerp(top, floorY, rnd()), (10 + rnd() * 30) * u, (6 + rnd() * 18) * u, rnd); g.fill(); }
@@ -490,6 +523,7 @@ const PAINTERS = {
     texture(g, G, 0, top - 20 * u, TW, floorY - top + 20 * u, "overlay", 0.5);
     g.fillStyle = "#060504"; g.fillRect(0, 0, TW, top - 20 * u);
     ridge(g, TW, top, 24 * u, -10, "#060504", rnd);
+    yield;
     const mid = layer(TW, H, s), m = mid.g, lights = [];
     const frame = 260 * u;
     for (let x = frame * 0.3; x < TW + frame; x += frame) {
@@ -512,12 +546,14 @@ const PAINTERS = {
       lights.push({ layer: 2, x: xx + frame * 0.27, y: top + 26 * u, kind: "lantern" });
       if (xx + frame * 0.27 > TW) lights[lights.length - 1].x -= TW;
     }
+    yield;
     const near = layer(TW, H, s), n = near.g;
     n.fillStyle = vgrad(n, floorY - 4 * u, H, [[0, "#3e342a"], [0.2, "#211b15"], [1, "#050403"]]); n.fillRect(0, floorY - 4 * u, TW, H);
     for (let k = 0; k < 140; k++) rock(n, rnd() * TW, floorY + (2 + rnd() * 16) * u, (1 + rnd() * 3) * u, (0.8 + rnd() * 1.6) * u, rgb("#6a5c4e"), rnd, 0.8);
     for (let x = 0; x < TW; x += 22 * u) { n.fillStyle = "#3a281a"; n.fillRect(x, floorY + 3 * u, 14 * u, 5 * u); n.fillStyle = "rgba(255,220,170,0.12)"; n.fillRect(x, floorY + 3 * u, 14 * u, 1 * u); }
     n.fillStyle = vgrad(n, floorY - 2 * u, floorY + 3 * u, [[0, "#c9c2b8"], [0.3, "#77706a"], [1, "#2a2724"]]); n.fillRect(0, floorY - 2 * u, TW, 5 * u);
     texture(n, G, 0, floorY, TW, H - floorY, "overlay", 0.4);
+    yield;
     const fore = layer(TW, H, s * 0.7), f = fore.g;
     f.fillStyle = "#040302"; f.fillRect(TW * 0.6 - 40 * u, top - 34 * u, 120 * u, 18 * u);
     for (let k = 0; k < 4; k++) { f.strokeStyle = "#0a0806"; f.lineWidth = 1.5 * u; f.beginPath(); f.moveTo(TW * 0.6 + k * 25 * u, top - 16 * u); f.quadraticCurveTo(TW * 0.6 + k * 25 * u + 6 * u, top + 20 * u, TW * 0.6 + k * 25 * u + 12 * u, top - 16 * u); f.stroke(); }
@@ -525,7 +561,7 @@ const PAINTERS = {
   },
 
   // ---------------------------------------------------------------- airstrip
-  airstrip(o) {
+  *airstrip(o) {
     const { H, TW, floorY, rh, u, rnd, G } = o, s = o.scale;
     const horizon = floorY - rh * 0.55;
     const back = layer(TW, H, s * 0.6), b = back.g;
@@ -545,6 +581,7 @@ const PAINTERS = {
       });
     }
     ridge(b, TW, horizon - rh * 0.35, rh * 0.6, H, "rgba(120,70,90,0.85)", rnd, [[2, 1], [6, 0.4], [17, 0.2]]);
+    yield;
     const far = layer(TW, H, s * 0.8), g = far.g;
     ridge(g, TW, horizon - 4 * u, rh * 0.25, H, "#6b4632", rnd, [[3, 1], [11, 0.3]]);
     const acacia = (G2, x, base, h, col) => {
@@ -553,6 +590,7 @@ const PAINTERS = {
       G2.fillStyle = col; G2.beginPath(); G2.ellipse(x + h * 0.02, base - h * 0.92, h * 0.55, h * 0.12, 0, 0, TAU); G2.fill();
     };
     for (let k = 0; k < 6; k++) { const x = rnd() * TW; wrap(TW, x, rh * 0.4, xx => acacia(g, xx, horizon, rh * (0.4 + rnd() * 0.3), "#3e2620")); }
+    yield;
     const mid = layer(TW, H, s), m = mid.g;
     m.fillStyle = vgrad(m, horizon, floorY, [[0, "#b88a4a"], [1, "#9a7036"]]); m.fillRect(0, horizon, TW, floorY - horizon + 4);
     grass(m, 0, TW, horizon + 6 * u, 10 * u, ["#c99a52", "#b3833e", "#d8ae64"], rnd, 0.6, 0.25);
@@ -566,6 +604,7 @@ const PAINTERS = {
     m.strokeStyle = "#3a2e26"; m.lineWidth = 2 * u; m.beginPath(); m.moveTo(wx, horizon + 14 * u); m.lineTo(wx, horizon - rh * 0.6); m.stroke();
     for (let k = 0; k < 4; k++) { m.fillStyle = k % 2 ? "#f0ece0" : "#e0582c"; m.beginPath(); const x0 = wx + k * 8 * u; m.moveTo(x0, horizon - rh * 0.6 - (5 - k) * u); m.lineTo(x0 + 8 * u, horizon - rh * 0.6 - (4.5 - k) * u + 2 * u); m.lineTo(x0 + 8 * u, horizon - rh * 0.6 + (4.5 - k) * u); m.lineTo(x0, horizon - rh * 0.6 + (5 - k) * u); m.fill(); }
     for (let k = 0; k < 3; k++) { const dx = TW * 0.8 + k * 13 * u; m.fillStyle = k === 1 ? "#5a2e22" : "#3c4a5a"; m.fillRect(dx, horizon + 2 * u, 11 * u, 15 * u); m.fillStyle = "rgba(255,210,160,0.3)"; m.fillRect(dx, horizon + 2 * u, 2 * u, 15 * u); }
+    yield;
     const near = layer(TW, H, s), n = near.g;
     n.fillStyle = vgrad(n, floorY - 8 * u, H, [[0, "#a7843f"], [0.1, "#8b6a2e"], [0.5, "#5a431c"], [1, "#1d150a"]]); n.fillRect(0, floorY - 8 * u, TW, H);
     for (let x = 0; x < TW; x += 120 * u) { n.fillStyle = "rgba(255,230,160,0.07)"; n.fillRect(x, floorY - 8 * u, 60 * u, H); }
@@ -573,6 +612,7 @@ const PAINTERS = {
     texture(n, G, 0, floorY - 8 * u, TW, H, "overlay", 0.5);
     grass(n, 0, TW, floorY - 7 * u, 8 * u, ["#c99a52", "#a67c3a", "#dcb46a"], rnd, 0.5, 0.3);
     grass(n, 0, TW, floorY + 22 * u, 12 * u, ["#a67c3a", "#8b6a2e", "#c99a52"], rnd, 0.6, 0.3);
+    yield;
     const fore = layer(TW, H, s * 0.8), f = fore.g;
     for (let k = 0; k < 5; k++) { const x = rnd() * TW; grass(f, x - 50 * u, x + 50 * u, H + 4, rh * 0.5, ["#3a2614", "#4a3018", "#2c1d10"], rnd, 0.35, 0.35); }
     return { layers: [{ L: back, f: 0.03 }, { L: far, f: 0.15 }, { L: mid, f: 0.45 }, { L: near, f: 1 }], fore: [{ L: fore, f: 1.7 }], lights: [], floor: floorY, sun: { x: 0.68, y: horizon - rh * 0.35 } };
