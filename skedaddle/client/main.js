@@ -15,7 +15,7 @@ import { createAudio } from "./audio.js";
 export const S = Object.freeze({
   LOADING: "LOADING", INTRO: "INTRO", COUNTDOWN: "COUNTDOWN", QUESTION_ACTIVE: "QUESTION_ACTIVE",
   ANSWER_PENDING: "ANSWER_PENDING", ANSWER_CORRECT_TRANSITION: "ANSWER_CORRECT_TRANSITION",
-  CRUSHED: "CRUSHED", ESCAPED: "ESCAPED", RESULTS: "RESULTS"
+  CRUSHED: "CRUSHED", ESCAPED: "ESCAPED", RESULTS: "RESULTS", TOUR: "TOUR"
 });
 
 const $ = id => document.getElementById(id);
@@ -38,7 +38,7 @@ window.__skedaddle = { get state() { return state; }, get game() { return game; 
 function setState(next) {
   state = next;
   document.body.dataset.state = next;
-  document.body.classList.toggle("playing", [S.COUNTDOWN, S.QUESTION_ACTIVE, S.ANSWER_PENDING, S.ANSWER_CORRECT_TRANSITION, S.CRUSHED, S.ESCAPED].includes(next));
+  document.body.classList.toggle("playing", [S.COUNTDOWN, S.QUESTION_ACTIVE, S.ANSWER_PENDING, S.ANSWER_CORRECT_TRANSITION, S.CRUSHED, S.ESCAPED, S.TOUR].includes(next));
 }
 
 // ---------- small UI helpers ----------
@@ -496,6 +496,63 @@ function copyShare() {
   else fallback();
 }
 
+// ---------- preview tour: every zone, the take-off and a crash, with no questions ----------
+// Only in builds that ask for it (?preview in the address, or data-preview on <html>).
+const PREVIEW = /[?&#]preview\b/.test(location.href) || document.documentElement.dataset.preview === "1";
+const TOUR_STOPS = [
+  [1, "Stages 1–3: out of the temple"], [4, "Stages 4–5: through the caves"], [6, "Stages 6–7: into the jungle"],
+  [8, "Stages 8–9: across the river"], [10, "Stages 10–12: in the jeep"], [13, "Stages 13–14: over the rope bridge"],
+  [15, "Stages 15–17: down the mine in a cart"], [18, "Stages 18–20: to the plane"], [20, "Get stage 20 right and you take off"]
+];
+async function tour() {
+  if (state !== S.INTRO) return;
+  audio.unlock(); setMute();
+  setState(S.TOUR);
+  $("intro").hidden = true; $("results").hidden = true;
+  showPlay(true); resetAnswer(); lockAnswer();
+  input.placeholder = "Preview: nothing to type";
+  const show = (r, text) => {
+    setChamber(r, r - 1, r > 1);
+    $("q-tier").textContent = "preview"; $("q-cat").textContent = scene.zoneFor(r).name;
+    $("q-text").textContent = text; $("play").classList.remove("away");
+    say(text);
+  };
+  // The boulder closes in from the start of the clock to `to` (1 = far, 0 = caught) over `ms`.
+  const chase = async (r, ms, to) => {
+    scene.setRound(r); scene.question(1, ms);
+    $("timer").classList.add("show");
+    const t0 = performance.now();
+    for (let k = 0; k < 1; k = (performance.now() - t0) / ms) {
+      const frac = 1 - (1 - to) * k;
+      scene.setTimer(frac, to > 0 ? 15000 : ms * (1 - k));
+      $("timer-num").textContent = Math.max(0, Math.ceil(15 * frac));
+      await sleep(40);
+    }
+    $("timer").classList.remove("show");
+  };
+  scene.jumpTo(1); scene.countdown(); await sleep(800);
+  for (let i = 0; i < TOUR_STOPS.length; i++) {
+    const [r, text] = TOUR_STOPS[i];
+    show(r, text);
+    await chase(r, 2800, 0.4);
+    if (state !== S.TOUR) return;
+    audio.play("chime");
+    $("play").classList.add("away");
+    if (i < TOUR_STOPS.length - 1) await scene.correct(TOUR_STOPS[i + 1][0]);
+  }
+  await scene.escape(); audio.play("fanfare");
+  await sleep(2200);
+  // And what running out of time looks like.
+  scene.clearFade(); scene.jumpTo(11);
+  show(11, "And if the clock runs out…");
+  await chase(11, 2400, 0);
+  audio.grindStop();
+  await scene.crush();
+  await sleep(900);
+  scene.clearFade(); showPlay(false);
+  await loadSession();
+}
+
 async function startPractice() {
   audio.unlock(); setMute();
   let pool;
@@ -572,6 +629,7 @@ scene.onEvent = (name, arg) => {
   else if (name === "daylight") audio.play("daylight");
 };
 $("start").addEventListener("click", onStart);
+$("tour").addEventListener("click", tour);
 $("practice-start").addEventListener("click", startPractice);
 $("practice").addEventListener("click", startPractice);
 $("back-daily").addEventListener("click", backToDaily);
@@ -626,6 +684,7 @@ async function boot() {
     const ribbon = $("demo-ribbon"), fit = () => document.body.style.setProperty("--ribbon-h", `${ribbon.offsetHeight}px`);
     requestAnimationFrame(fit); addEventListener("resize", fit);
   }
+  if (PREVIEW) $("tour").hidden = false;
   if (api.mode === "demo") { $("demo-ribbon").hidden = false; $("mode-badge").hidden = false; $("mode-badge").textContent = "Demo"; }
   await loadSession();
 }

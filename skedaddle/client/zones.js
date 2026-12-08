@@ -106,7 +106,7 @@ const PAINTERS = {
     const doors = [TW * 0.22, TW * 0.72];
     for (const dx of doors) {
       const w = rh * 0.85, h = rh * 1.45, x0 = dx - w / 2;
-      g.save(); g.globalCompositeOperation = "destination-out";
+      g.save(); g.globalCompositeOperation = "destination-out"; g.fillStyle = "#000";
       g.beginPath(); g.moveTo(x0, floorY); g.lineTo(x0, floorY - h + w * 0.25); g.lineTo(dx, floorY - h - w * 0.1); g.lineTo(x0 + w, floorY - h + w * 0.25); g.lineTo(x0 + w, floorY); g.fill();
       g.restore();
       // Corbelled frame.
@@ -154,8 +154,8 @@ const PAINTERS = {
 
     // Fore: dark pillar silhouettes and roots.
     const fore = layer(TW, H, s * 0.75), f = fore.g;
-    f.fillStyle = "#050403"; f.fillRect(TW * 0.35, -10, 52 * u, H + 20);
-    f.fillStyle = "rgba(255,160,80,0.07)"; f.fillRect(TW * 0.35 + 49 * u, -10, 3 * u, H + 20);
+    // Only overhead: a broken lintel and roots. Nothing in the foreground may hide the explorer.
+    f.fillStyle = "#050403"; blob(f, TW * 0.35, Math.min(ceil, H * 0.1) - 10 * u, 120 * u, 34 * u, rnd, 9, 0.3); f.fill();
     for (let k = 0; k < 6; k++) vine(f, rnd() * TW, -5, (30 + rnd() * 70) * u, rnd, "#0b0906", "#0f0d08", 2.2 * u);
     return { layers: [{ L: back, f: 0.35 }, { L: wall, f: 0.72 }, { L: near, f: 1 }], fore: [{ L: fore, f: 1.45 }], lights, floor: floorY };
   },
@@ -333,7 +333,7 @@ const PAINTERS = {
     const fore = layer(TW, H, s * 0.8), f = fore.g;
     for (let k = 0; k < 5; k++) {
       const x = rnd() * TW;
-      wrap(TW, x, 60 * u, xx => { for (let j = 0; j < 14; j++) { const bx = xx + (rnd() - 0.5) * 50 * u, hh = rh * (0.5 + rnd() * 0.7); f.strokeStyle = rnd() < 0.5 ? "#1f3a18" : "#2c4c1f"; f.lineWidth = (1.5 + rnd() * 2) * u; f.beginPath(); f.moveTo(bx, H + 5); f.quadraticCurveTo(bx, H - hh * 0.6, bx + (rnd() - 0.3) * 30 * u, H - hh); f.stroke(); } });
+      wrap(TW, x, 60 * u, xx => { for (let j = 0; j < 14; j++) { const bx = xx + (rnd() - 0.5) * 50 * u, hh = rh * (0.25 + rnd() * 0.35); f.strokeStyle = rnd() < 0.5 ? "#1f3a18" : "#2c4c1f"; f.lineWidth = (1.5 + rnd() * 2) * u; f.beginPath(); f.moveTo(bx, H + 5); f.quadraticCurveTo(bx, H - hh * 0.6, bx + (rnd() - 0.3) * 30 * u, H - hh); f.stroke(); } });
     }
     return { layers: [{ L: back, f: 0.08 }, { L: far, f: 0.28 }, { L: mid, f: 0.6 }], post: [{ L: near, f: 1 }], fore: [{ L: fore, f: 1.6 }], lights: [], floor: floorY, water: { bank, line: floorY - 14 * u } };
   },
@@ -519,8 +519,8 @@ const PAINTERS = {
     n.fillStyle = vgrad(n, floorY - 2 * u, floorY + 3 * u, [[0, "#c9c2b8"], [0.3, "#77706a"], [1, "#2a2724"]]); n.fillRect(0, floorY - 2 * u, TW, 5 * u);
     texture(n, G, 0, floorY, TW, H - floorY, "overlay", 0.4);
     const fore = layer(TW, H, s * 0.7), f = fore.g;
-    f.fillStyle = "#040302"; f.fillRect(TW * 0.6, -10, 18 * u, H + 20); f.fillRect(TW * 0.6 - 40 * u, top - 30 * u, 98 * u, 14 * u);
-    f.fillStyle = "rgba(255,170,90,0.1)"; f.fillRect(TW * 0.6 + 16 * u, -10, 2 * u, H + 20);
+    f.fillStyle = "#040302"; f.fillRect(TW * 0.6 - 40 * u, top - 34 * u, 120 * u, 18 * u);
+    for (let k = 0; k < 4; k++) { f.strokeStyle = "#0a0806"; f.lineWidth = 1.5 * u; f.beginPath(); f.moveTo(TW * 0.6 + k * 25 * u, top - 16 * u); f.quadraticCurveTo(TW * 0.6 + k * 25 * u + 6 * u, top + 20 * u, TW * 0.6 + k * 25 * u + 12 * u, top - 16 * u); f.stroke(); }
     return { layers: [{ L: back, f: 0.3 }, { L: far, f: 0.6 }, { L: mid, f: 0.85 }, { L: near, f: 1 }], fore: [{ L: fore, f: 1.5 }], lights, floor: floorY };
   },
 

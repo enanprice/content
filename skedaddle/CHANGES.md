@@ -1,6 +1,6 @@
 # CHANGES: Unearthed → SKEDADDLE
 
-The old game (Unearthed: name someone born in a given decade, dig for points) has been replaced by SKEDADDLE, a daily 20-question trivia run between closing spike walls. This file records what existed before, what happened to each piece, every judgement call I made where the brief was ambiguous, and what's still missing.
+The old game (Unearthed: name someone born in a given decade, dig for points) has been replaced by SKEDADDLE, a daily 20-question trivia run with a boulder behind you (spike walls until 8 December). This file records what existed before, what happened to each piece, every judgement call I made where the brief was ambiguous, and what's still missing.
 
 ## 1. Audit of the old site
 
@@ -181,11 +181,26 @@ The owner asked for each day to climb in difficulty on real evidence, with a spr
 - **Self-titled albums are right answers again.** The build had been dropping any album named after its band, so "Led Zeppelin IV" was being marked wrong.
 - 8 December is untouched. The days from 9 December were re-dealt.
 
-## 12. Removed
+## 12. The boulder chase (from 9 December)
+
+The owner asked for a more detailed, more realistic look, with the whole site about an explorer running, and each stretch of the 20 questions fleeing something constant in a different way: a cave chased by a boulder, then the jungle, a river, a car and so on.
+
+- **One pursuer, eight ways of fleeing.** The boulder is always there. Temple (stages 1–3) and caves (4–5) on foot, jungle (6–7), swimming the river (8–9), a jeep (10–12), a rope bridge (13–14), a mine cart (15–17), and an airstrip where the explorer is already in a biplane (18–20). Getting stage 20 right is the take-off.
+- **The boulder is the clock.** Its distance behind the explorer is the time left, so the old spike walls' job is unchanged. A right answer is a burst of speed that leaves it behind; between stages it rolls back into view. A wrong guess is a stumble, not a step closer.
+- **Losing stays non-graphic.** The explorer turns to look, goes to a silhouette, and the boulder rolls over the spot; the sun helmet flutters down (or floats, in the river), a jeep or cart wheel bounces away, and the screen goes dark.
+- **What "realistic" means here.** It's a painted, layered look, not photographs: every zone has four or five parallax layers drawn in code (stone with grain, carved friezes, foliage built leaf by leaf, mist, strata, water with moving ripples, a waterfall, torch and lantern light), plus live flames, sun rays, dust, spray and sparks. Photographs would need licensed images and wouldn't move.
+- **Original characters only.** The explorer wears a sun helmet and the red scarf from before; no fedora, no whip, nothing lifted from a film.
+- **Nothing in the foreground covers the explorer.** The first version had dark pillars sweeping past that could hide them mid-question; they're gone.
+- **Performance.** A zone takes 50–90 ms to paint on a laptop CPU, and the browser rasterises tiles the first time they're drawn, which is the slow part. So the next zone is painted during the sprint one question ahead, and its layers are rasterised one per frame. The worst stall in a full run in software rendering was 100 ms, during a transition. Only two zones are kept in memory.
+- **Phones.** On narrow screens the explorer is sized to the width, and vehicles shrink further, so the boulder always has room to close in.
+- **Words.** Chambers are stages, the maze is the run, and the walls are the boulder throughout, including the page description and the share image.
+- **Preview.** Add `?preview` to the address and the start screen offers *Preview the whole route*: every zone, the take-off and a crash in under a minute, with no questions.
+
+## 13. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 13. Known limits
+## 14. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.

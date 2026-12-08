@@ -36,7 +36,7 @@ function render() {
   $("qs").innerHTML = qs.length ? qs.map(q => {
     const answers = q.answers.map(a => [a].flat());
     return `<li class="q">
-      <p class="meta">Chamber ${q.round} · ${esc(q.difficulty)} · ${esc(q.category)}</p>
+      <p class="meta">Stage ${q.round} · ${esc(q.difficulty)} · ${esc(q.category)}</p>
       <p class="prompt">${esc(q.question)} <span class="count">· ${answers.length} answer${answers.length === 1 ? "" : "s"}</span></p>
       <ul class="list">${answers.map(([main, ...alt]) => `<li>${esc(main)}${alt.length ? ` <small>(${alt.map(esc).join(", ")})</small>` : ""}</li>`).join("")}</ul>
       ${q.explanation ? `<p class="why">${esc(q.explanation)}</p>` : ""}

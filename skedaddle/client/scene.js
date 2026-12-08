@@ -101,8 +101,21 @@ export function createScene(canvas, { reduced = false } = {}) {
     art.set(i, a);
     return a;
   }
-  /** Paint a zone a little later, off the critical path. */
-  function warm(i) { if (i >= 0 && i < ZONES.length && !art.has(i)) setTimeout(() => { if (ready) getArt(i); }, 300); }
+  /**
+   * Paint a zone ahead of time. Recording the paint is quick; the browser rasterises a tile the
+   * first time it's drawn, which is the slow part, so each layer is pushed through a 1px canvas
+   * on its own frame rather than all at once when the zone appears.
+   */
+  const tiny = document.createElement("canvas"); tiny.width = tiny.height = 1;
+  function warm(i) {
+    if (i < 0 || i >= ZONES.length || art.has(i)) return;
+    setTimeout(() => {
+      if (!ready || art.has(i)) return;
+      const a = getArt(i), queue = [...a.layers, ...(a.post || []), ...a.fore].map(l => l.L.c);
+      const step = () => { const c = queue.shift(); if (!c) return; tiny.getContext("2d").drawImage(c, 0, 0, 1, 1); setTimeout(step, 30); };
+      setTimeout(step, 30);
+    }, 60);
+  }
 
   function makeVignette(c, strength) {
     const L = layer(W, H, 1), g = L.g;
@@ -193,7 +206,6 @@ export function createScene(canvas, { reduced = false } = {}) {
     st.zi = clamp(i, 0, ZONES.length - 1);
     runner.setMode(mode());
     getArt(st.zi);
-    warm(st.zi + 1);
   }
 
   // ---------- particles ----------
@@ -600,8 +612,8 @@ export function createScene(canvas, { reduced = false } = {}) {
     /** Build the scenery up front so START isn't enabled until the first frame is cheap. */
     async prepare() {
       resize();
-      await new Promise(r => setTimeout(r, 0));
-      warm(st.zi + 1);
+      const a = getArt(st.zi);
+      for (const l of [...a.layers, ...(a.post || []), ...a.fore]) { tiny.getContext("2d").drawImage(l.L.c, 0, 0, 1, 1); await new Promise(r => setTimeout(r, 0)); }
     },
     /** Put the explorer in the zone for this round (1-20), standing still with the boulder behind. */
     jumpTo(round) {
@@ -609,6 +621,7 @@ export function createScene(canvas, { reduced = false } = {}) {
       setZone(zoneIndex(round));
       st.v = st.vT = 0;
       restBoulder();
+      warm(zoneIndex(round + 1));
     },
     /** Drop to 1x rendering when frames run long (called by the main loop). */
     degrade() {
@@ -619,7 +632,6 @@ export function createScene(canvas, { reduced = false } = {}) {
       st.round = round;
       const z = zoneIndex(round);
       if (z !== st.zi) { setZone(z); st.b.gap = gapOff(); st.b.mode = "away"; }
-      warm(zoneIndex(round + 1));
     },
     update, draw,
 
@@ -648,7 +660,6 @@ export function createScene(canvas, { reduced = false } = {}) {
         b.y = 0; b.landed = true;
         moveBoulder(gapFor(frac), 0.8, "out", "chase");
       }
-      warm(zoneIndex(st.round + 1));
     },
     /** Called every frame while the clock runs: frac is time left / time limit. */
     setTimer(frac, remainingMs) {
@@ -665,6 +676,8 @@ export function createScene(canvas, { reduced = false } = {}) {
       runner.setState("sprint");
       st.vT = speed() * 1.9; st.vEase = 4;
       moveBoulder(gapOff(), 1.1, "in", "away");
+      // Paint the zone after the next question now, while everything is moving anyway.
+      warm(zoneIndex(nextRound + 1));
       const nz = zoneIndex(nextRound);
       if (nz !== st.zi) {
         await wait(0.4);
