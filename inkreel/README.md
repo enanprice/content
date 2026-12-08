@@ -35,9 +35,18 @@ If you'd rather not install anything, `pip install Pillow` and use
 
 ### The real example: "take a walk" (32 s, 22 cuts, voiceover)
 
-`examples/walk/` is a complete short. It opens "Why can't you think at your
-desk?", shows the Stanford 2014 walking study happening, uses Steve Jobs,
-Darwin and Beethoven as examples, and ends "...take a walk." Four steps:
+`examples/walk/` is a complete 44-second explainer. It opens "Why can't you
+*think*... at your desk?" and answers it:
+
+- fixation (your brain circles its first idea)
+- the default mode network (it switches on when your mind wanders)
+- a 2012 study: an easy, boring break beat resting
+- Stanford 2014: walking gave about +60% creative output, even facing a blank
+  wall, but it didn't help with finding the single right answer
+
+The rule it lands on is "brainstorm on your feet, decide at your desk". Then
+come Jobs, Darwin and Beethoven, and the close: "Don't think harder. Go for a
+walk." Four steps:
 
 ```bash
 pip install edge-tts                          # only for the voiceover step
@@ -110,7 +119,8 @@ File paths are relative to the storyboard file, not to where you run the command
 | `shots[].sfx` | no | a sound file that plays as the shot starts (whoosh, pop...) |
 | `shots[].start`, `end` | yes | seconds. Shots must run back to back from 0, with no gaps and no overlaps |
 | `shots[].camera` | no (`none`) | `push_in`, `pull_out`, `punch_in`, `pan_left`, `pan_right`, `none` |
-| `shots[].text` | no | at most 2 lines on screen. Wrapped for you; `\n` forces a break |
+| `shots[].text` | no | at most 2 lines on screen. Wrapped for you; `\n` forces a break; `*word*` inks a word in the accent colour |
+| `shots[].text_size` | no (1.0) | make one card bigger (e.g. 1.35 for a hook). Must still fit 2 lines |
 | `shots[].text_start`, `text_end` | no | seconds (same clock as `start`/`end`). Show the text for only part of the shot. Must sit inside the shot |
 | `settings` | no | override any setting below |
 
@@ -132,7 +142,7 @@ Put any of these in a `"settings"` block in your storyboard. For example,
 | `side_margin` | 0.08 | text box keeps this fraction of width clear on each side |
 | `text_position` | `"top"` | where the box sits in the safe area: `top`, `middle`, `bottom` |
 | `font`, `font_size` | Patrick Hand, 84 | any .ttf/.otf path. Bigger font = fewer words fit in 2 lines |
-| `ink`, `paper` | `#1B1B1B`, `#F4EFE6` | text and box colours |
+| `ink`, `paper`, `accent` | `#1B1B1B`, `#F4EFE6`, `#B83A2E` | text, box and *emphasis* colours |
 | `zoom` | 1.12 | how far push_in/pull_out travel |
 | `pan_zoom`, `pan_max_travel` | 1.15, 0.30 | zoom used while panning, and the longest pan (fraction of width) |
 | `ambient_db` | -20 | ambient level relative to its file |

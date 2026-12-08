@@ -37,7 +37,8 @@ RATE = 48000
 
 # Tone presets: speed, pitch and loudness changes from the voice's normal read.
 TONES = {
-    "hook":     {"rate": "+8%",  "pitch": "+8Hz",  "volume": "+0%"},   # curious question
+    "hook":     {"rate": "-6%",  "pitch": "+6Hz",  "volume": "+12%"},  # slow, loud, leaning on it
+    "explain":  {"rate": "+10%", "pitch": "+2Hz",  "volume": "+0%"},   # teacher, clear and quick
     "flat":     {"rate": "-4%",  "pitch": "-10Hz", "volume": "-8%"},   # bored, low energy
     "deadpan":  {"rate": "-14%", "pitch": "-16Hz", "volume": "-10%"},  # the dead stop
     "excited":  {"rate": "+18%", "pitch": "+10Hz", "volume": "+5%"},   # lift-off

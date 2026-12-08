@@ -95,7 +95,7 @@ def main():
                  "camera": shot.get("camera", "none")}
         if caption.strip():
             entry["text"] = caption.strip()
-        for key in ("fps", "flip"):
+        for key in ("fps", "flip", "text_size"):
             if key in shot:
                 entry[key] = shot[key]
         if "sfx" in shot:

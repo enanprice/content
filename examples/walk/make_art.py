@@ -374,7 +374,7 @@ def phase_of(i, frames=WALK_FRAMES):
     return 2 * math.pi * (i % frames) / frames
 
 
-DESK_ZOOM, DESK_FOCUS = 1.45, (760, 1330)  # tight shot of the person at the desk
+DESK_ZOOM, DESK_FOCUS = 1.45, (760, 1220)  # tight shot of the person at the desk
 
 
 def scene_desk_stuck(i):
@@ -729,6 +729,251 @@ def scene_door(i):
 
 
 # ---------------------------------------------------------------------------
+# the "why" scenes
+
+
+PINK = (238, 176, 186)
+PINK_DARK = (205, 130, 145)
+GREEN = (70, 140, 80)
+GREY_IDEA = (200, 200, 196)
+
+
+def bulb(c, x, y, r=52, lit=True):
+    c.circle(x, y, r, fill=BULB if lit else GREY_IDEA, width=7)
+    c.rect((x - r * 0.46, y + r * 0.85, x + r * 0.46, y + r * 1.6), fill=(170, 170, 170), width=6, radius=6)
+    if lit:
+        for a in range(0, 360, 60):
+            ra = math.radians(a)
+            c.line([(x + r * 1.35 * math.cos(ra), y + r * 1.35 * math.sin(ra)),
+                    (x + r * 1.75 * math.cos(ra), y + r * 1.75 * math.sin(ra))], INK, 6)
+
+
+def brain(c, cx, cy, r):
+    """A cartoon brain, side view: lumpy outline, folds, a little stem."""
+    c.poly([(cx - r * 0.1, cy + r * 0.6), (cx + r * 0.1, cy + r * 1.05), (cx + r * 0.3, cy + r * 1.0),
+            (cx + r * 0.25, cy + r * 0.55)], fill=PINK_DARK, width=7)
+    pts = []
+    for k in range(72):
+        a = 2 * math.pi * k / 72
+        bump = 1 + 0.05 * math.sin(9 * a)
+        pts.append((cx + r * 1.25 * bump * math.cos(a), cy + r * 0.85 * bump * math.sin(a)))
+    c.poly(pts, fill=PINK, width=8)
+    rng = random.Random(9)
+    for _ in range(9):  # folds
+        x0 = cx + rng.uniform(-0.9, 0.7) * r
+        y0 = cy + rng.uniform(-0.55, 0.4) * r
+        fold = [(x0 + t * 14, y0 + 16 * math.sin(t * 0.9)) for t in range(10)]
+        c.line(fold, PINK_DARK, 7)
+    c.line([(cx - r * 1.1, cy + r * 0.05), (cx + r * 1.1, cy - r * 0.05)], PINK_DARK, 6)
+
+
+def scene_shower(i):
+    """Head and shoulders in the shower; water falls; the idea arrives."""
+    c = Canvas((206, 226, 232))
+    for x in range(0, W, 150):
+        c.line([(x, 0), (x, H)], (184, 206, 214), 4)
+    for y in range(0, H, 150):
+        c.line([(0, y), (W, y)], (184, 206, 214), 4)
+    c.line([(1000, 560), (1000, 700), (860, 760)], (150, 150, 155), 22)
+    c.ellipse((760, 740, 940, 800), fill=(170, 170, 175), width=7)
+    rng = random.Random(i)
+    for k in range(16):  # falling water, different each frame
+        x = 780 + k * 10 + rng.uniform(-6, 6)
+        y0 = 820 + ((i * 70 + k * 53) % 200)
+        c.line([(x, y0), (x - 30, y0 + 120)], (120, 170, 220), 5)
+    for k in range(5):  # steam, behind the person
+        x = 120 + k * 250
+        c.arc(x, 1950 - (i * 25 + k * 60) % 300, 60, 200, 340, (240, 246, 248), 10)
+    # shoulders (rounded) + neck + head
+    c.rect((360, 1560, 900, H + 200), fill=SKIN, width=8, radius=170)
+    c.rect((570, 1400, 680, 1600), fill=SKIN, outline=None, width=0)
+    c.line([(570, 1420), (570, 1570)], INK, 7)
+    c.line([(680, 1420), (680, 1570)], INK, 7)
+    head(c, 620, 1270, 150, Look(hair="short", hair_color=(70, 50, 35)), mood="bright" if i >= 3 else "calm")
+    if i >= 3:
+        bulb(c, 380, 960, r=60 + min(3, i - 3) * 8)
+    return c
+
+
+def scene_here_why():
+    c = Canvas(SHEET)
+    brain(c, W / 2, 1180, 330)
+    c.circle(W / 2 + 330, 820, 110, fill=SHEET, outline=RED, width=10)
+    c.text((W / 2 + 330, 820), "?", 170, RED)
+    return c
+
+
+def scene_fixation(i):
+    """One idea, an arrow circling it; the other ideas sit grey and out of reach."""
+    c = Canvas(WALL)
+    for x, y in ((230, 760), (1010, 820), (190, 1560), (1040, 1520), (620, 1880), (1060, 1180)):
+        bulb(c, x, y, r=40, lit=False)
+    cx, cy = W / 2, 1200
+    bulb(c, cx, cy - 40, r=80)
+    r = 260
+    start = (i * 45) % 360
+    c.arc(cx, cy, r, start, start + 290, RED, 14)
+    a = math.radians(start + 290)
+    tip = (cx + r * math.cos(a), cy + r * math.sin(a))
+    back = math.radians(start + 270)
+    for side in (-1, 1):
+        wing = (tip[0] - 50 * math.cos(back + side * 0.6) * 0 + side * 0, tip[1])
+    tx, ty = -math.sin(a), math.cos(a)  # direction of travel
+    c.poly([(tip[0] + tx * 50, tip[1] + ty * 50),
+            (tip[0] - tx * 10 + math.cos(a) * 40, tip[1] - ty * 10 + math.sin(a) * 40),
+            (tip[0] - tx * 10 - math.cos(a) * 40, tip[1] - ty * 10 - math.sin(a) * 40)],
+           fill=RED, width=5)
+    c.text((cx, 1620), "idea #1", 80, INK)
+    return c
+
+
+def scene_fixation_stamp():
+    c = Canvas(SHEET)
+    c.rect((140, 980, 1102, 1340), outline=RED, width=16, radius=20)
+    c.text((W / 2, 1160), "FIXATION", 190, RED)
+    c.text((W / 2, 1460), "stuck on your first idea", 76, INK)
+    return c
+
+
+DMN_NODES = [(-0.85, -0.15), (-0.55, 0.25), (0.05, -0.45), (0.15, 0.1), (0.75, -0.2), (0.6, 0.35)]
+
+
+def scene_dmn(i):
+    """The default mode network lighting up, node by node."""
+    c = Canvas((232, 228, 240))
+    cx, cy, r = W / 2, 1180, 360
+    brain(c, cx, cy, r)
+    nodes = [(cx + x * r, cy + y * r) for x, y in DMN_NODES]
+    on = min(len(nodes), i + 1)
+    for a in range(on):
+        for b in range(a):
+            c.line([nodes[a], nodes[b]], (240, 200, 60), 8)
+    for k, (x, y) in enumerate(nodes):
+        c.circle(x, y, 34 if k < on else 22, fill=BULB if k < on else PINK_DARK, width=6)
+    c.text((W / 2, 1720), "default mode network", 88, BLUE)
+    return c
+
+
+def scene_daydream(i):
+    """Mind wandering: loose ideas drift, then join up."""
+    c = Canvas(SKY)
+    outdoors(c, 0.0, trees=False)
+    walker(c, 420, phase_of(i), mood="bright", scale=1.0)
+    c.ellipse((560, 640, 1180, 1140), fill=SHEET, width=8)
+    for bx, by, r in ((520, 1180, 18), (560, 1130, 26)):
+        c.circle(bx, by, r, fill=SHEET, width=6)
+    pts = [(700, 760), (1000, 790), (760, 1010), (1060, 980), (880, 900)]
+    drift = [(math.sin(i * 0.8 + k) * 18, math.cos(i * 0.7 + k) * 14) for k in range(5)]
+    pts = [(x + dx, y + dy) for (x, y), (dx, dy) in zip(pts, drift)]
+    links = min(4, i // 2)
+    for k in range(links):
+        c.line([pts[k], pts[4]], (240, 200, 60), 7)
+    shapes = ["star", "note", "gear", "drop", "bulb"]
+    for k, ((x, y), kind) in enumerate(zip(pts, shapes)):
+        if kind == "bulb":
+            bulb(c, x, y, r=40, lit=links >= 4)
+        elif kind == "star":
+            star = [(x + (38 if j % 2 == 0 else 16) * math.cos(math.radians(j * 36 - 90)),
+                     y + (38 if j % 2 == 0 else 16) * math.sin(math.radians(j * 36 - 90))) for j in range(10)]
+            c.poly(star, fill=(250, 200, 80), width=5)
+        elif kind == "note":
+            c.circle(x, y + 20, 18, fill=INK, outline=None)
+            c.line([(x + 16, y + 20), (x + 16, y - 40), (x + 44, y - 30)], INK, 7)
+        elif kind == "gear":
+            c.circle(x, y, 30, fill=(150, 160, 175), width=6)
+            c.circle(x, y, 10, fill=SHEET, width=4)
+        else:
+            c.poly([(x, y - 36), (x + 24, y + 8), (x, y + 30), (x - 24, y + 8)], fill=(120, 170, 220), width=5)
+    return c
+
+
+def scene_easy_tasks(i):
+    """Washing up, showering, walking: easy things for the body."""
+    if i % 3 == 1:
+        c = scene_shower(5)
+        name = "showering"
+    elif i % 3 == 2:
+        c = scene_walk_out(2)
+        name = "walking"
+    else:
+        c = Canvas((214, 226, 220))
+        c.rect((0, 1300, W, H), fill=(190, 196, 200), outline=None, width=0)
+        c.rect((180, 1180, 1062, 1420), fill=(160, 170, 178), width=8, radius=20)   # sink
+        for k in range(14):
+            x = 250 + k * 56 + (k % 3) * 8
+            c.circle(x, 1180 - (k % 4) * 30, 24 + (k % 3) * 8, fill=(246, 250, 252), width=4)
+        c.ellipse((430, 1000, 820, 1200), fill=SHEET, width=8)                       # plate
+        c.ellipse((520, 1060, 730, 1140), outline=(200, 200, 200), width=6)
+        c.limb([(120, 1500), (330, 1220), (460, 1100)], SKIN, 70)                   # arm + sponge
+        c.rect((440, 1050, 560, 1120), fill=(250, 214, 92), width=6, radius=10)
+        name = "washing up"
+    c.rect((W / 2 - 230, 1840, W / 2 + 230, 1940), fill=SHEET, width=6, radius=14)
+    c.text((W / 2, 1890), name, 64, INK)
+    return c
+
+
+def scene_study2012(i):
+    """2012 study: an easy, boring break beat simply resting."""
+    c = Canvas((222, 230, 224))
+    c.rect((110, 620, 1132, 1980), fill=SHEET, width=8, radius=18)
+    c.text((W / 2, 730), "2012 STUDY", 100, INK)
+    c.line([(330, 810), (910, 810)], INK, 6)
+    rows = [("break: just rest", 1050, 3, 3, INK, "no change"),
+            ("break: easy, boring task", 1520, 3, 3 + min(1, i), GREEN, "more creative")]
+    for label_text, y, before, after, color, verdict in rows:
+        c.text((W / 2, y - 120), label_text, 70, INK)
+        for k in range(6):
+            bulb(c, 230 + k * 155, y + 40, r=40, lit=k < after)
+        c.text((W / 2, y + 190), verdict, 74, color)
+    return c
+
+
+def scene_generate_vs_pick():
+    """The catch: walking helps you come up with ideas, not pick the right one."""
+    c = Canvas((222, 230, 224))
+    c.text((W / 2, 700), "THE CATCH", 110, RED)
+    for (x0, title1, title2, good) in ((90, "come up", "with ideas", True), (650, "pick the", "right one", False)):
+        c.rect((x0, 820, x0 + 500, 1780), fill=SHEET, width=8, radius=18)
+        c.text((x0 + 250, 920), title1, 72, INK)
+        c.text((x0 + 250, 1000), title2, 72, INK)
+        if good:
+            for k, (dx, dy) in enumerate(((-120, 1180), (0, 1240), (120, 1180), (-70, 1380), (80, 1390))):
+                bulb(c, x0 + 250 + dx, dy, r=40)
+            c.line([(x0 + 170, 1600), (x0 + 230, 1670), (x0 + 350, 1520)], GREEN, 22)
+        else:
+            for rr, col in ((150, RED), (100, SHEET), (55, RED)):
+                c.circle(x0 + 250, 1260, rr, fill=col, width=6)
+            c.text((x0 + 250, 1600), "no boost", 76, INK)
+    c.text((W / 2, 1880), "(walking)", 60, INK)
+    return c
+
+
+def scene_desk_decide(i):
+    """Back at the desk, calm, ticking the best idea."""
+    c = Canvas(WALL)
+    office(c)
+    desk(c)
+    sitter(c, 520, slump=0.0, mood="bright", hand_on_head=False)
+    c.zoom(DESK_ZOOM, DESK_FOCUS)
+    c.rect((620, 760, 1080, 1100), fill=SHEET, width=7, radius=10)
+    for k in range(3):
+        c.line([(680, 830 + k * 90), (930, 830 + k * 90)], BLUE, 8)
+    if i >= 1:
+        c.line([(960, 920), (995, 960), (1050, 880)], GREEN, 14)
+    return c
+
+
+def sfx_thud():
+    out = []
+    ph = 0.0
+    for k in range(int(0.45 * RATE)):
+        t = k / RATE
+        ph += 2 * math.pi * (95 * math.exp(-t * 6) + 42) / RATE
+        out.append(math.sin(ph) * math.exp(-t * 9) + (random.uniform(-1, 1) * 0.3 * math.exp(-t * 80)))
+    return out
+
+
+# ---------------------------------------------------------------------------
 # sound effects (48 kHz mono, synthesised)
 
 
@@ -790,7 +1035,8 @@ def sfx_scribble():
 # ---------------------------------------------------------------------------
 
 
-SINGLES = {"stanford": scene_stanford, "plus60": scene_plus60}
+SINGLES = {"stanford": scene_stanford, "plus60": scene_plus60, "here_why": scene_here_why,
+           "fixation_stamp": scene_fixation_stamp, "generate_vs_pick": scene_generate_vs_pick}
 FLIPBOOKS = {  # name: (function, number of frames)
     "desk_stuck": (scene_desk_stuck, 2),
     "stare": (scene_stare, 7),
@@ -811,9 +1057,16 @@ FLIPBOOKS = {  # name: (function, number of frames)
     "darwin": (scene_darwin, WALK_FRAMES),
     "beethoven": (scene_beethoven, WALK_FRAMES),
     "door": (scene_door, WALK_FRAMES),
+    "shower": (scene_shower, 8),
+    "fixation": (scene_fixation, 8),
+    "dmn": (scene_dmn, 8),
+    "daydream": (scene_daydream, 12),
+    "easy_tasks": (scene_easy_tasks, 3),
+    "study2012": (scene_study2012, 4),
+    "desk_decide": (scene_desk_decide, 2),
 }
 SOUNDS = {"whoosh": sfx_whoosh, "pop": sfx_pop, "tick": sfx_tick, "ding": sfx_ding,
-          "scribble": sfx_scribble}
+          "scribble": sfx_scribble, "thud": sfx_thud}
 
 
 def main():
