@@ -10,6 +10,8 @@ import { loadAllDays, loadPractice } from "../server/questions-store.js";
 import { brand } from "../server/server.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+// Where the demo is published, for search engines and share previews. Override with SITE_URL=...
+const SITE = (process.env.SITE_URL || "https://enanprice.github.io/skedaddle/").replace(/\/?$/, "/");
 const OUT = join(ROOT, "dist", "demo");
 rmSync(OUT, { recursive: true, force: true });
 for (const dir of ["client", "shared"]) {
@@ -17,7 +19,40 @@ for (const dir of ["client", "shared"]) {
   for (const f of readdirSync(join(ROOT, dir))) if (/\.(js|css)$/.test(f)) copyFileSync(join(ROOT, dir, f), join(OUT, dir, f));
 }
 copyFileSync(join(ROOT, "favicon.svg"), join(OUT, "favicon.svg"));
-for (const page of ["index.html", "answers.html"]) writeFileSync(join(OUT, page), brand(readFileSync(join(ROOT, page), "utf8")));
+for (const page of ["index.html", "answers.html"]) writeFileSync(join(OUT, page), brand(readFileSync(join(ROOT, page), "utf8")).replace("<!--SITE-->", siteTags()));
+copyFileSync(join(ROOT, "og.png"), join(OUT, "og.png"));
+// Search engines: a sitemap with the one page worth listing (answers.html is noindex).
+writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>${SITE}</loc><changefreq>daily</changefreq></url>
+</urlset>
+`);
+function siteTags() {
+  const data = {
+    "@context": "https://schema.org",
+    "@type": ["VideoGame", "WebApplication"],
+    name: "Skedaddle",
+    alternateName: ["SKEDADDLE", "Skedaddle trivia", "Skedaddle daily trivia game"],
+    url: SITE,
+    image: SITE + "og.png",
+    description: "A free daily trivia game: 20 questions, one run a day. Type any right answer before the spike walls close.",
+    genre: ["Trivia", "Quiz", "Puzzle"],
+    gamePlatform: "Web browser",
+    applicationCategory: "GameApplication",
+    operatingSystem: "Any",
+    inLanguage: "en-GB",
+    isAccessibleForFree: true,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "GBP" }
+  };
+  return [
+    `<link rel="canonical" href="${SITE}">`,
+    `<meta property="og:url" content="${SITE}">`,
+    `<meta property="og:image" content="${SITE}og.png">`,
+    `<meta property="og:image:width" content="1200">`,
+    `<meta property="og:image:height" content="630">`,
+    `<script type="application/ld+json">${JSON.stringify(data)}</script>`
+  ].join("\n");
+}
 const DAYS = loadAllDays(join(ROOT, "data", "questions"));
 const PRACTICE = loadPractice(join(ROOT, "data", "practice.json"));
 writeFileSync(join(OUT, "client", "demo-data.js"),
