@@ -170,11 +170,22 @@ The owner: "these niche names are way too niche… its all about literature and 
 - **About 190 new hand-written lists outside the arts**, in two batches: Chinese zodiac, Greek letters, US state capitals, English counties, eight-thousanders, the triathlon, football positions, the Big Three in tennis, Apollo 11, DNA bases, Soviet leaders, Labour prime ministers, cocktails, penguins, the Fantastic Four, perfect numbers and so on. Each passed the Wikipedia check; the British hibernating mammals and the royal houses didn't, and were dropped rather than forced.
 - **The result over 34 days:** geography 199, film and music 167 (about 5 a day), history 66, sport 66, science 56, words 36, ideas 23, books 21, food 21, maths 13, nature 7, art 5. Today, 7 December, was dealt again.
 
-## 11. Removed
+## 11. Rated difficulty and a stricter mix (9 December onwards)
+
+The owner asked for each day to climb in difficulty on real evidence, with a spread of general knowledge.
+
+- **One scale for every question.** Pageviews measured fame, not whether someone can type an answer in 15 seconds, and hand-written and generated questions sat on scales that didn't agree. Every one of the 1,213 bank questions now has an ease rating from 1 to 9 (`data/bank/ease.json`), judged one question at a time for a typical UK adult. "A country that borders Germany" is 9; "A Mayor of London" is 9; "An album by Led Zeppelin" is 6; "A member of Metallica" is 3; "One of the Three Graces" is 1. Rated 1 means hardly anyone could, so those are dropped. Readership now only breaks ties. The hand tiers and the `PLACE` overrides no longer decide anything.
+- **Strictly ascending days.** Question 1 is the easiest of the day and question 20 the hardest.
+- **At most four questions a day from any category,** geography and film/music included. Before, those two took 11 of every 20.
+- **The cost:** that cap means the bank now runs to 2 January rather than 10 January. The bank has plenty of geography and film; it's short of everything else. More hand-written lists in history, science, food, sport, nature and words are what extend it.
+- **Self-titled albums are right answers again.** The build had been dropping any album named after its band, so "Led Zeppelin IV" was being marked wrong.
+- 8 December is untouched. The days from 9 December were re-dealt.
+
+## 12. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 12. Known limits
+## 13. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.
@@ -183,6 +194,7 @@ The owner: "these niche names are way too niche… its all about literature and 
 - Typed answers are harder than multiple choice. Expect fewer escapes and more "I knew that!" moments. If players feel cheated, the first things to tune are the `accept` lists and the brutal-tier questions, not the matcher's tolerance.
 - Generated lists are as complete as Wikidata plus the fixes. A missing film or album means a right answer marked wrong; a wrong one Wikidata includes (Planes as a Pixar film) is accepted. Both are fixed in `scripts/bank/fixes.js`, and `/admin` is where reports would show up.
 - Lists that can change (filmographies, band line-ups, office holders) are correct as of December 2026; rebuild the bank occasionally.
-- The bank covers 34 days (to 9 January 2027). The limit is no longer the size of the bank but the supply of non-film, non-geography questions: the category caps stop a day filling up with directors. Every 20 hand-written lists outside film and music add roughly 4 days. Add them and run the two bank scripts before it runs out; if it does run out, the game falls back to reusing finished days rather than breaking.
+- The bank covers the days to 2 January 2027. The limit is no longer the size of the bank but the supply of non-film, non-geography questions: the category caps stop a day filling up with directors. Every 20 hand-written lists outside film and music add roughly 4 days. Add them and run the two bank scripts before it runs out; if it does run out, the game falls back to reusing finished days rather than breaking.
 - The matcher is English-only: number words, plurals and articles are English rules.
 - Question difficulty before launch rests on two loose proxies (answer word frequency and topic pageviews) plus my judgement, and the freshness check only catches clichés that reuse the same answer and some of the same words. Until a few hundred people have played, the order of chambers 6–15 especially is an educated guess.
+

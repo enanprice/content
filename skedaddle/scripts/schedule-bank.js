@@ -3,10 +3,11 @@
 //
 //   npm run schedule-bank -- [first day] [number of days]   (defaults: the day after the last day file, as many as the bank fills)
 //
-// 1. Tiers. Every day needs five easy, five medium, five hard and five brutal questions. Hand-written
-//    lists keep the tier they were written for; the generated ones fill the rest of each tier in
-//    order of familiarity, best known first. So the cut between tiers is wherever the bank's own
-//    spread puts it, and the hardest days are no harder than the easiest days.
+// 1. Tiers. Every day needs five easy, five medium, five hard and five brutal questions. Every
+//    question is ranked by its ease rating (data/bank/ease.json: how likely a UK adult is to type a
+//    right answer within the clock, 1 to 9, judged one question at a time), with Wikipedia readership
+//    only breaking ties, and the tiers are filled in that order. Rated 1 means almost nobody could:
+//    those are left out.
 // 2. Bands. Each tier is sorted by familiarity and cut into five bands; every day takes one question
 //    from each band, in band order. That makes rounds 1 to 20 a steady slope on every day, rather
 //    than some days getting all the easy questions in a tier.
@@ -24,16 +25,16 @@ import { CONFIG } from "../shared/config.js";
 import { addDays } from "../shared/date.js";
 import { seededShuffle } from "../shared/rng.js";
 import { validateAll, validateDay } from "../shared/questions.js";
-import { PLACE, PROMPT, FAMILIAR_COUNTRIES } from "./bank/fixes.js";
+import { PROMPT, FAMILIAR_COUNTRIES } from "./bank/fixes.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data");
 const TIERS = CONFIG.TIERS.map(t => t.name);
 const PER_TIER = 5, PRACTICE_PER_TIER = 5, MAX_PER_FAMILY = 2;
-// At most this many questions a day from one category: films, music, books and art would otherwise
-// take over, because they're the easiest lists to generate.
-const CATEGORY_CAP = { "music & film": 5, books: 1, "art & design": 1 };
-const MAX_PER_CATEGORY = c => CATEGORY_CAP[c] ?? 6;
+// At most this many questions a day from one category. Geography and films/music are the easiest
+// lists to generate and would otherwise fill half of every day.
+const CATEGORY_CAP = { geography: 4, "music & film": 4, books: 1, "art & design": 1 };
+const MAX_PER_CATEGORY = c => CATEGORY_CAP[c] ?? 4;
 // Films, music, books and art only about names most people would recognise: at least this many
 // English Wikipedia readers a month (Hemingway 188,000; Cézanne 24,000, left out).
 const ARTS = new Set(["director", "actor", "studio", "album", "band", "opera", "author", "painter", "architect"]);
@@ -55,9 +56,6 @@ const first = process.argv[2] || (after > "2026-12-07" ? after : "2026-12-07");
 // Questions already on a day file are held back: the bank's hand-written lists include ones that ran
 // before the bank existed, and nobody should meet the same prompt twice within a few weeks.
 const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-const giveaway = q => { const lang = (q.question.match(/where (\S+) is/) || [])[1] || "";
-  const stem = lang.slice(0, 3).toLowerCase();
-  return lang.length >= 4 && q.answers.some(a => [a].flat()[0].toLowerCase().split(/\s+/).some(w => w.startsWith(stem))); };
 const used = new Set(dayFiles
   .flatMap(f => JSON.parse(readFileSync(join(DATA, "questions", f), "utf8")).map(q => norm(q.question))));
 // The practice set is public, so its questions are held back too, and a practice set that already
@@ -66,12 +64,14 @@ const practiceFile = join(DATA, "practice.json");
 const oldPractice = existsSync(practiceFile) ? JSON.parse(readFileSync(practiceFile, "utf8")) : [];
 const keepPractice = oldPractice.length > 0 && oldPractice.every(q => q.bankId);
 for (const q of oldPractice) used.add(norm(q.question));
+// Ease ratings (1-9). The ratings replace the tiers hand-written lists were written with and the
+// hand placements in fixes.js: one scale for every question beats three that don't agree.
+const EASE = JSON.parse(readFileSync(join(DATA, "bank", "ease.json"), "utf8"));
 const all = JSON.parse(readFileSync(join(DATA, "bank.json"), "utf8"))
-  .map(q => ({ ...q, ...(PLACE[q.id] ? { tier: PLACE[q.id] } : {}), ...(PROMPT[q.id] ? { question: PROMPT[q.id] } : {}) }))
-  // "A country where Swedish is an official language" gives its answer away (Sweden), however
-  // little-read the language's article is.
-  .map(q => q.family === "language" && !q.tier && giveaway(q) ? { ...q, tier: "easy" } : q);
-const bank = all.filter(q => !used.has(norm(q.question)));
+  .map(({ tier, ...q }) => ({ ...q, ...(PROMPT[q.id] ? { question: PROMPT[q.id] } : {}) }));
+const unrated = all.filter(q => !(q.id in EASE)).map(q => q.id);
+if (unrated.length) { console.error(`No ease rating for ${unrated.length} questions (add them to data/bank/ease.json): ${unrated.slice(0, 10).join(", ")}`); process.exit(1); }
+const bank = all.filter(q => !used.has(norm(q.question)) && EASE[q.id] > 1);
 
 // ---------- rank: how well known is each question? ----------
 // The bank's raw score adds the answers' reach (Wikipedia language editions), but every country is
@@ -100,8 +100,13 @@ const subjectScore = q => {
 // famous author or director without being able to name a book or film, and an Oscar decade asks you
 // to place winners in time. Actors' films are the easiest answers to reach. Judgement, not measurement.
 const RECALL = { actor: -0.2, album: 0.15, director: 0.4, author: 0.35, oscar: 1.0, nobel: 0.7, painter: 0.4, architect: 0.5, opera: 0.5 };
-for (const q of bank) q.familiarity = Math.round((LETTERS.includes(q.family) ? 5.4 + 0.3 * Math.log2(q.answers.length)
-  : subjectScore(q) + within(q) - (REFERENCE[q.family] || 0) - (RECALL[q.family] || 0)) * 100) / 100;
+for (const q of bank) {
+  q.readership = Math.round((LETTERS.includes(q.family) ? 5.4 + 0.3 * Math.log2(q.answers.length)
+    : subjectScore(q) + within(q) - (REFERENCE[q.family] || 0) - (RECALL[q.family] || 0)) * 100) / 100;
+  // The rank: the ease rating, with readership worth at most 0.3 either way to order equal ratings.
+  q.ease = EASE[q.id];
+  q.familiarity = Math.round((q.ease + Math.max(-0.3, Math.min(0.3, (q.readership - 5.3) / 5))) * 100) / 100;
+}
 
 // ---------- choose the questions ----------
 function spread(xs, n) {
@@ -235,7 +240,8 @@ plan.forEach((qs, d) => {
   const date = addDays(first, d);
   const file = join(DATA, "questions", `${date}.json`);
   if (existsSync(file)) { kept++; return; }
-  qs.sort((a, b) => TIERS.indexOf(a.difficulty) - TIERS.indexOf(b.difficulty) || a.band.localeCompare(b.band));
+  // Strictly easiest first: by tier, then by rank within it.
+  qs.sort((a, b) => TIERS.indexOf(a.difficulty) - TIERS.indexOf(b.difficulty) || b.familiarity - a.familiarity);
   files[file] = qs.map((q, i) => {
     const id = `${date}-r${String(i + 1).padStart(2, "0")}`;
     const full = { ...q, id, date, round: i + 1, bankId: q.id };

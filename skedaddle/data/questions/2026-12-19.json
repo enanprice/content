@@ -5,363 +5,53 @@
     "round": 1,
     "difficulty": "easy",
     "category": "geography",
-    "question": "A national capital city beginning with A",
+    "question": "A country that borders Spain",
     "answers": [
       [
-        "Athens",
-        "Athenae",
-        "Athens city"
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
       ],
       [
-        "Amsterdam",
-        "Mokum",
-        "A'dam"
+        "United Kingdom",
+        "UK",
+        "Britain",
+        "Great Britain",
+        "Northern Ireland",
+        "GB",
+        "GBR",
+        "G. B.",
+        "G. B. R.",
+        "G.B.",
+        "G.B.R.",
+        "U. K.",
+        "U.K.",
+        "the UK",
+        "the United Kingdom",
+        "G B",
+        "Great Britain and Northern Ireland",
+        "U K"
       ],
       [
-        "Ankara",
-        "Angora",
-        "Ancyra"
+        "Portugal",
+        "República Portuguesa",
+        "POR",
+        "Portuguese Republic",
+        "PT",
+        "PRT"
       ],
       [
-        "Astana",
-        "Nur-Sultan",
-        "Akmolinsk",
-        "Aqmola",
-        "Akmola",
-        "Tselinograd"
-      ],
-      "Algiers",
-      [
-        "Accra",
-        "Akra"
-      ],
-      [
-        "Abuja",
-        "ABJ",
-        "ABV",
-        "FCT",
-        "Federal Capital Territory"
-      ],
-      [
-        "Addis Ababa",
-        "Addis Abäba",
-        "Finfinne",
-        "Addis Abeba"
-      ],
-      [
-        "Amman",
-        "Philadelphia",
-        "Ammon",
-        "Aman",
-        "Mint of Philadelphia",
-        "ʿAmmān"
-      ],
-      "Andorra la Vella",
-      [
-        "Abu Dhabi",
-        "Abū Dhabi",
-        "Abudhabi"
-      ],
-      [
-        "Ashgabat",
-        "'Ishqabad",
-        "`Ishqabad",
-        "`Ishqábád",
-        "Ak-Gaudan",
-        "Aschchabad",
-        "Ashabad",
-        "Ashkabad",
-        "Ashkabat",
-        "Ashqabad",
-        "Askabad",
-        "Askhabad",
-        "Ishqabad",
-        "Ishqabat",
-        "Konjikala",
-        "Asgabat",
-        "Ašgabat",
-        "Aşgabat",
-        "Ashgabad",
-        "Ashkhabad",
-        "Poltoratsk"
-      ],
-      [
-        "Asunción",
-        "Nuestra Señora Santa María de la Asunción",
-        "Assumption",
-        "Asu",
-        "Asuncion"
-      ],
-      [
-        "Asmara",
-        "Asmera"
-      ],
-      [
-        "Antananarivo",
-        "Analamanga",
-        "Iarivo",
-        "Tananarive"
-      ],
-      "Apia",
-      "Aden"
-    ],
-    "reject": [
-      "Angola",
-      "Asia",
-      "Ajman"
-    ],
-    "explanation": "17 answers, including Athens, Amsterdam, Ankara, Astana, Algiers, Accra.",
-    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
-    "bankId": "capital-letter-a"
-  },
-  {
-    "id": "2026-12-19-r02",
-    "date": "2026-12-19",
-    "round": 2,
-    "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film starring Jack Nicholson",
-    "answers": [
-      [
-        "The Departed",
-        "Departed"
-      ],
-      "One Flew Over the Cuckoo's Nest",
-      [
-        "The Shining",
-        "Shining"
-      ],
-      "Batman",
-      "Chinatown",
-      "As Good as It Gets",
-      "Terms of Endearment",
-      "Easy Rider",
-      [
-        "A Few Good Men",
-        "Few Good Men"
-      ],
-      [
-        "The Bucket List",
-        "Bucket List"
-      ],
-      "About Schmidt",
-      "Mars Attacks!",
-      [
-        "Reds",
-        "'' Reds ''"
-      ],
-      "Five Easy Pieces",
-      "Prizzi's Honor",
-      "Anger Management",
-      [
-        "The Witches of Eastwick",
-        "Witches of Eastwick"
-      ],
-      [
-        "The Postman Always Rings Twice",
-        "Postman Always Rings Twice"
-      ],
-      [
-        "The Last Detail",
-        "Last Detail"
-      ],
-      "How Do You Know",
-      "Something's Gotta Give",
-      "Broadcast News",
-      "Heartburn",
-      "Wolf",
-      [
-        "The Passenger",
-        "Passenger"
-      ],
-      [
-        "The Last Tycoon",
-        "Last Tycoon"
-      ],
-      [
-        "The Little Shop of Horrors",
-        "Little Shop of Horrors"
-      ],
-      "Hoffa",
-      "Carnal Knowledge",
-      [
-        "The Pledge",
-        "Pledge"
-      ],
-      [
-        "The Missouri Breaks",
-        "Missouri Breaks"
-      ],
-      "Ironweed",
-      "Tommy",
-      [
-        "The Two Jakes",
-        "Two Jakes"
-      ],
-      "Goin' South",
-      "Ragtime",
-      [
-        "The Raven",
-        "Raven"
-      ],
-      "Blood and Wine",
-      "Man Trouble",
-      "On a Clear Day You Can See Forever",
-      [
-        "The Crossing Guard",
-        "Crossing Guard"
-      ],
-      [
-        "The Terror",
-        "Terror"
-      ],
-      [
-        "The St. Valentine's Day Massacre",
-        "St. Valentine's Day Massacre"
-      ],
-      [
-        "The Fortune",
-        "Fortune"
-      ],
-      "Ride in the Whirlwind",
-      [
-        "The Border",
-        "Border"
-      ],
-      [
-        "The King of Marvin Gardens",
-        "King of Marvin Gardens"
-      ],
-      [
-        "Stanley Kubrick: A Life in Pictures",
-        "Stanley Kubrick",
-        "A Life in Pictures"
-      ],
-      "Psych-Out",
-      [
-        "Hells Angels on Wheels",
-        "Hell's Angels on Wheels"
-      ],
-      "I'm Still Here",
-      "Inside Deep Throat",
-      [
-        "The Shooting",
-        "Shooting"
-      ],
-      [
-        "The Wild Ride",
-        "Wild Ride"
-      ],
-      [
-        "The Cry Baby Killer",
-        "Cry Baby Killer"
-      ],
-      [
-        "The Evening Star",
-        "Evening Star"
-      ],
-      "Ensign Pulver",
-      [
-        "Roman Polanski: Wanted and Desired",
-        "Roman Polanski",
-        "Wanted and Desired"
-      ],
-      "Back Door to Hell",
-      [
-        "The Rebel Rousers",
-        "Rebel Rousers"
-      ],
-      [
-        "A Safe Place",
-        "Safe Place"
-      ],
-      "Flight to Fury",
-      "Too Soon to Love",
-      [
-        "The Broken Land",
-        "Broken Land"
-      ],
-      [
-        "A Decade Under the Influence",
-        "Decade Under the Influence"
-      ],
-      "Terror in the Aisles",
-      "Junket Whore",
-      [
-        "Corman's World: Exploits of a Hollywood Rebel",
-        "Corman's World",
-        "Exploits of a Hollywood Rebel"
-      ]
-    ],
-    "reject": [
-      "Windrider",
-      "The Bag Man",
-      "The Shootist"
-    ],
-    "explanation": "68 answers, including The Departed, One Flew Over the Cuckoo's Nest, The Shining, Batman, Chinatown, As Good as It Gets.",
-    "source": "https://en.wikipedia.org/wiki/Jack_Nicholson_filmography",
-    "bankId": "actor-jack-nicholson"
-  },
-  {
-    "id": "2026-12-19-r03",
-    "date": "2026-12-19",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "geography",
-    "question": "A country that borders France",
-    "answers": [
-      [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
-      ],
-      [
-        "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
-      ],
-      [
-        "Spain",
-        "ES",
-        "Kingdom of Spain",
-        "ESP"
-      ],
-      [
-        "Brazil",
-        "BR",
-        "Federative Republic of Brazil",
-        "Brasil",
-        "BRA"
-      ],
-      [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
-      ],
-      [
-        "Belgium",
-        "BEL",
-        "BE",
-        "Kingdom of Belgium"
-      ],
-      [
-        "Luxembourg",
-        "LU",
-        "LUX",
-        "Grand Duchy of Luxembourg",
-        "Luxemburg"
+        "Morocco",
+        "al-Maġrib",
+        "Kingdom of Morocco",
+        "Lmaġrib",
+        "Maroc",
+        "Marocco",
+        "MA",
+        "MAR"
       ],
       [
         "Andorra",
@@ -369,48 +59,78 @@
         "AD",
         "Principality of Andorra",
         "Principality of the Valleys of Andorra"
-      ],
-      [
-        "Monaco",
-        "MC",
-        "MCO",
-        "Fort-Hercule",
-        "Mùnegu",
-        "Principality and Diocese of Monaco",
-        "Principality of Monaco",
-        "Principato di Monaco",
-        "Principatu de Mu̍negu",
-        "Prinçipatu de Mùnegu",
-        "Principauté de Monaco",
-        "MON"
-      ],
-      [
-        "Suriname",
-        "Surinam",
-        "SR",
-        "Dutch Guiana",
-        "Republic of Surinam",
-        "Republic of Suriname",
-        "Surrinam",
-        "SUR"
-      ],
-      [
-        "Netherlands",
-        "Kingdom of the Netherlands",
-        "Holland",
-        "The Netherlands",
-        "Koninkrijk der Nederlanden",
-        "Reino Hulandes",
-        "the Netherlands",
-        "NL",
-        "Nederlanden",
-        "NED",
-        "Kingdom of Netherlands"
       ]
     ],
-    "explanation": "11 neighbours: Italy, Germany, Spain, Brazil, Switzerland, Belgium and 5 more.",
-    "source": "https://en.wikipedia.org/wiki/France",
-    "bankId": "borders-france"
+    "explanation": "5 neighbours: France, United Kingdom, Portugal, Morocco and Andorra.",
+    "source": "https://en.wikipedia.org/wiki/Spain",
+    "bankId": "borders-spain"
+  },
+  {
+    "id": "2026-12-19-r02",
+    "date": "2026-12-19",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "history",
+    "question": "A Labour prime minister",
+    "answers": [
+      [
+        "Tony Blair",
+        "Blair"
+      ],
+      [
+        "Gordon Brown",
+        "Brown"
+      ],
+      [
+        "Keir Starmer",
+        "Starmer"
+      ],
+      [
+        "Clement Attlee",
+        "Attlee"
+      ],
+      [
+        "Harold Wilson",
+        "Wilson"
+      ],
+      [
+        "James Callaghan",
+        "Callaghan"
+      ],
+      [
+        "Ramsay MacDonald",
+        "MacDonald"
+      ]
+    ],
+    "reject": [
+      "Neil Kinnock",
+      "Jeremy Corbyn",
+      "Michael Foot"
+    ],
+    "explanation": "Tony Blair, Gordon Brown, Keir Starmer, Clement Attlee, Harold Wilson, James Callaghan and Ramsay MacDonald.",
+    "source": "https://en.wikipedia.org/wiki/Labour_Party_(UK)",
+    "bankId": "hand-labour-prime-minister"
+  },
+  {
+    "id": "2026-12-19-r03",
+    "date": "2026-12-19",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "A state of matter",
+    "answers": [
+      "Gas",
+      "Liquid",
+      "Solid",
+      [
+        "Bose–Einstein condensate",
+        "Bose-Einstein condensate"
+      ],
+      "Plasma"
+    ],
+    "explanation": "Solid, liquid and gas, plus plasma.",
+    "source": "https://en.wikipedia.org/wiki/State_of_matter",
+    "bankId": "hand-state-of-matter"
   },
   {
     "id": "2026-12-19-r04",
@@ -418,751 +138,652 @@
     "round": 4,
     "difficulty": "easy",
     "category": "sport & games",
-    "question": "A club in English football's 'Big Six'",
+    "question": "A court card in a standard pack",
     "answers": [
-      "Liverpool",
-      "Arsenal",
-      "Chelsea",
+      "King",
       [
-        "Manchester City",
-        "Man City",
-        "City"
+        "Jack",
+        "Knave"
       ],
-      [
-        "Manchester United",
-        "Man United",
-        "Man Utd",
-        "United"
-      ],
-      [
-        "Tottenham Hotspur",
-        "Tottenham",
-        "Spurs"
-      ]
+      "Queen"
     ],
     "reject": [
-      "Everton",
-      "Newcastle United",
-      "Aston Villa"
+      "Ace",
+      "Joker"
     ],
-    "explanation": "Liverpool, Arsenal, Chelsea, Manchester City, Manchester United and Tottenham Hotspur.",
-    "source": "https://en.wikipedia.org/wiki/Big_Six_(English_football)",
-    "bankId": "hand-club-in-english-footballs-big-six"
+    "explanation": "Jack, queen and king. The ace isn't a court card.",
+    "source": "https://en.wikipedia.org/wiki/Face_card",
+    "bankId": "hand-court-card-in-a-standard-pack"
   },
   {
     "id": "2026-12-19-r05",
     "date": "2026-12-19",
     "round": 5,
     "difficulty": "easy",
-    "category": "nature",
-    "question": "A species of bear",
+    "category": "music & film",
+    "question": "A film starring Robin Williams",
     "answers": [
-      "Polar bear",
+      "Dead Poets Society",
+      "Good Will Hunting",
+      "Jumanji",
       [
-        "Giant panda",
-        "Panda"
+        "A.I. Artificial Intelligence",
+        "A.I.",
+        "AI",
+        "Artificial Intelligence",
+        "A.I.: Artificial Intelligence",
+        "Artificial Intelligence: A.I."
+      ],
+      "Night at the Museum",
+      "Mrs. Doubtfire",
+      "Good Morning, Vietnam",
+      [
+        "Night at the Museum: Battle of the Smithsonian",
+        "Night at the Museum 2",
+        "Night at the Museum",
+        "Battle of the Smithsonian"
+      ],
+      "Insomnia",
+      "Hook",
+      [
+        "Night at the Museum: Secret of the Tomb",
+        "Night at the Museum",
+        "Secret of the Tomb"
+      ],
+      "What Dreams May Come",
+      "Awakenings",
+      [
+        "The Fisher King",
+        "Fisher King"
+      ],
+      "August Rush",
+      "One Hour Photo",
+      "Bicentennial Man",
+      [
+        "The Birdcage",
+        "Birdcage"
       ],
       [
-        "Brown bear",
-        "Grizzly",
-        "Grizzly bear",
-        "Kodiak bear"
+        "The Adventures of Baron Munchausen",
+        "Adventures of Baron Munchausen"
       ],
       [
-        "American black bear",
-        "Black bear"
+        "The Butler",
+        "Butler",
+        "Lee Daniels' The Butler"
+      ],
+      "Deconstructing Harry",
+      [
+        "The Big Wedding",
+        "The Wedding",
+        "Big Wedding",
+        "Gently Down the Stream"
+      ],
+      "Popeye",
+      "Patch Adams",
+      "RV",
+      "Flubber",
+      "Jack",
+      "To Wong Foo, Thanks for Everything! Julie Newmar",
+      "World's Greatest Dad",
+      "Nine Months",
+      [
+        "The World According to Garp",
+        "World According to Garp"
+      ],
+      "License to Wed",
+      "Dead Again",
+      "Moscow on the Hudson",
+      "Hamlet",
+      "Cadillac Man",
+      "Old Dogs",
+      "Noel",
+      "Man of the Year",
+      [
+        "The Final Cut",
+        "Final Cut"
       ],
       [
-        "Asian black bear",
-        "Moon bear"
+        "The Angriest Man in Brooklyn",
+        "92 Minutes",
+        "Angriest Man in Brooklyn"
       ],
-      "Sun bear",
-      "Sloth bear",
+      "Jakob the Liar",
+      "Fathers' Day",
+      "Toys",
+      "Death to Smoochy",
       [
-        "Spectacled bear",
-        "Andean bear"
-      ]
+        "The Big White",
+        "Big White"
+      ],
+      [
+        "The Secret Agent",
+        "Secret Agent",
+        "Joseph Conrad's The Secret Agent"
+      ],
+      "Club Paradise",
+      [
+        "A Merry Friggin' Christmas",
+        "A Merry Christmas Miracle",
+        "Merry Friggin' Christmas"
+      ],
+      [
+        "The Aristocrats",
+        "Aristocrats"
+      ],
+      "House of D",
+      "Being Human",
+      "Boulevard",
+      [
+        "The Night Listener",
+        "Night Listener"
+      ],
+      [
+        "The Prince and the Pauper",
+        "Crossed Swords",
+        "Prince and the Pauper"
+      ],
+      "Shrink",
+      [
+        "The Face of Love",
+        "Face of Love"
+      ],
+      [
+        "The Best of Times",
+        "Best of Times"
+      ],
+      [
+        "The Survivors",
+        "Survivors"
+      ],
+      "Shakes the Clown",
+      [
+        "Dear America: Letters Home from Vietnam",
+        "Dear America",
+        "Letters Home from Vietnam"
+      ],
+      "Waking Sleeping Beauty",
+      "Seize the Day",
+      "Junket Whore",
+      [
+        "Can I Do It... 'Til I Need Glasses?",
+        "Can I Do It 'Till I Need Glasses?"
+      ],
+      "Certifiably Jonathan",
+      "Dreams with Sharp Teeth",
+      "Stage Left",
+      "Who Is Harry Nilsson (And Why Is Everybody Talkin' About Him)?",
+      "I'm from Hollywood",
+      [
+        "Richard Pryor: Omit the Logic",
+        "Richard Pryor",
+        "Omit the Logic"
+      ],
+      "Altman"
     ],
-    "reject": [
-      "Koala",
-      "Red panda"
-    ],
-    "explanation": "Eight: brown, American black, Asian black, polar, giant panda, sloth, sun and spectacled. Koalas aren't bears.",
-    "source": "https://en.wikipedia.org/wiki/Bear",
-    "bankId": "hand-species-of-bear"
+    "explanation": "72 answers, including Dead Poets Society, Good Will Hunting, Jumanji, A.I. Artificial Intelligence, Night at the Museum, Mrs. Doubtfire.",
+    "source": "https://en.wikipedia.org/wiki/Robin_Williams",
+    "bankId": "actor-robin-williams"
   },
   {
     "id": "2026-12-19-r06",
     "date": "2026-12-19",
     "round": 6,
     "difficulty": "medium",
-    "category": "history",
-    "question": "One of the Axis powers in the Second World War",
+    "category": "books",
+    "question": "A book by Mary Shelley",
     "answers": [
-      "Japan",
-      "Italy",
       [
-        "Germany",
-        "Nazi Germany"
+        "Frankenstein",
+        "Frankenstein; or, The Modern Prometheus",
+        "The Modern Prometheus",
+        "1818 Frankenstein"
       ],
-      "Finland",
-      "Bulgaria",
-      "Hungary",
-      "Croatia",
-      "Thailand",
-      "Romania",
-      "Slovakia"
+      [
+        "The Last Man",
+        "Last Man"
+      ],
+      "Valperga",
+      "Proserpine",
+      "The Fortunes of Perkin Warbeck",
+      "Lodore",
+      "Mathilda",
+      "Falkner",
+      "Midas",
+      "The Invisible Girl",
+      "The Mortal Immortal",
+      "The Evil Eye",
+      "Transformation",
+      "Ferdinando Eboli"
     ],
     "reject": [
-      "Austria",
-      "Spain"
+      "Matilda"
     ],
-    "explanation": "Germany, Italy and Japan, plus Hungary, Romania, Bulgaria and others.",
-    "source": "https://en.wikipedia.org/wiki/Axis_powers",
-    "bankId": "hand-one-of-the-axis-powers-in-the-second-world-war"
+    "explanation": "14 answers, including Frankenstein, The Last Man, Valperga, Proserpine, The Fortunes of Perkin Warbeck, Lodore.",
+    "source": "https://en.wikipedia.org/wiki/Mary_Shelley_bibliography",
+    "bankId": "author-mary-shelley"
   },
   {
     "id": "2026-12-19-r07",
     "date": "2026-12-19",
     "round": 7,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A country that borders Turkey",
+    "category": "words",
+    "question": "A part of speech",
     "answers": [
-      [
-        "Greece",
-        "GR",
-        "Hellas",
-        "Hellenic Republic",
-        "Greek Republic",
-        "GRC",
-        "GRE",
-        "Ellada"
-      ],
-      [
-        "Iran",
-        "IRI",
-        "IR",
-        "IRN",
-        "Islamic Rep. Iran",
-        "Islamic Republic of Iran"
-      ],
-      [
-        "Azerbaijan",
-        "Azərbaycan",
-        "Azərbaycan Respublikası",
-        "Republic of Azerbaijan",
-        "AZ",
-        "AZE"
-      ],
-      [
-        "Bulgaria",
-        "Republic of Bulgaria",
-        "BG",
-        "BGR",
-        "BUL",
-        "Bulgarian Republic"
-      ],
-      [
-        "Armenia",
-        "AM",
-        "Hayastani Hanrapetut’yun",
-        "Republic of Armenia",
-        "ARM",
-        "Hayastan"
-      ],
-      [
-        "Georgia",
-        "Sakartvelo",
-        "Republic of Georgia",
-        "GE",
-        "GEO"
-      ],
-      [
-        "Iraq",
-        "IQ",
-        "Republic of Iraq",
-        "IRQ"
-      ],
-      [
-        "Syria",
-        "SYR",
-        "Sūriyā",
-        "Syrian Arab Republic",
-        "SY"
-      ]
+      "Verb",
+      "Noun",
+      "Adjective",
+      "Pronoun",
+      "Adverb",
+      "Interjection",
+      "Preposition",
+      "Determiner",
+      "Conjunction",
+      "Article"
     ],
-    "explanation": "8 neighbours: Greece, Iran, Azerbaijan, Bulgaria, Armenia, Georgia, Iraq and Syria.",
-    "source": "https://en.wikipedia.org/wiki/Turkey",
-    "bankId": "borders-turkey"
+    "explanation": "Nouns, verbs, adjectives, adverbs, pronouns, prepositions, conjunctions and interjections.",
+    "source": "https://en.wikipedia.org/wiki/Part_of_speech",
+    "bankId": "hand-part-of-speech"
   },
   {
     "id": "2026-12-19-r08",
     "date": "2026-12-19",
     "round": 8,
     "difficulty": "medium",
-    "category": "history",
-    "question": "A leader of the Soviet Union",
+    "category": "music & film",
+    "question": "A film starring Robert De Niro",
     "answers": [
       [
-        "Vladimir Lenin",
-        "Lenin"
+        "The Godfather Part II",
+        "Godfather Part II"
+      ],
+      "Taxi Driver",
+      "Joker",
+      [
+        "Goodfellas",
+        "GoodFellas",
+        "Wise Guy"
       ],
       [
-        "Joseph Stalin",
-        "Stalin"
+        "The Deer Hunter",
+        "Deer Hunter"
+      ],
+      "Once Upon a Time in America",
+      "Raging Bull",
+      "Heat",
+      "Silver Linings Playbook",
+      "American Hustle",
+      "Casino",
+      [
+        "The Untouchables",
+        "Untouchables"
       ],
       [
-        "Mikhail Gorbachev",
-        "Gorbachev"
+        "The Irishman",
+        "I Heard You Paint Houses",
+        "Irishman"
+      ],
+      "Cape Fear",
+      [
+        "The Mission",
+        "Mission"
+      ],
+      "Jackie Brown",
+      "Brazil",
+      "Stardust",
+      "Wag the Dog",
+      "Killers of the Flower Moon",
+      "Meet the Parents",
+      "Mean Streets",
+      "Meet the Fockers",
+      "1900",
+      [
+        "The King of Comedy",
+        "King of Comedy"
+      ],
+      "Joy",
+      [
+        "The Intern",
+        "Intern"
+      ],
+      "Machete",
+      "Ronin",
+      "This Boy's Life",
+      "Analyze This",
+      [
+        "Marvin's Room",
+        "Marvins Room"
+      ],
+      "Limitless",
+      "Little Fockers",
+      "Sleepers",
+      [
+        "A Bronx Tale",
+        "Bronx Tale",
+        "The Bronx Tale"
       ],
       [
-        "Nikita Khrushchev",
-        "Khrushchev"
+        "The Family",
+        "Family",
+        "We're A Nice Normal Family"
+      ],
+      "Angel Heart",
+      "Awakenings",
+      [
+        "The Good Shepherd",
+        "Good Shepherd"
+      ],
+      "New York, New York",
+      "New Year's Eve",
+      [
+        "Arthur and the Minimoys",
+        "Arthur and the Invisibles"
       ],
       [
-        "Leonid Brezhnev",
-        "Brezhnev"
+        "The Score",
+        "Score"
+      ],
+      "Righteous Kill",
+      "Midnight Run",
+      "Killer Elite",
+      "Hide and Seek",
+      "Backdraft",
+      "Men of Honor",
+      "Dirty Grandpa",
+      [
+        "Mary Shelley's Frankenstein",
+        "Frankenstein"
       ],
       [
-        "Yuri Andropov",
-        "Andropov"
+        "The Big Wedding",
+        "The Wedding",
+        "Big Wedding",
+        "Gently Down the Stream"
+      ],
+      "Cop Land",
+      "Amsterdam",
+      "Analyze That",
+      "Grudge Match",
+      "We're No Angels",
+      "Great Expectations",
+      [
+        "The Last Tycoon",
+        "Last Tycoon"
       ],
       [
-        "Konstantin Chernenko",
-        "Chernenko"
+        "The Fan",
+        "Fan"
+      ],
+      "15 Minutes",
+      "Everybody's Fine",
+      "Last Vegas",
+      "Showtime",
+      "Mad Dog and Glory",
+      [
+        "The Adventures of Rocky and Bullwinkle",
+        "Adventures of Rocky and Bullwinkle"
       ],
       [
-        "Georgy Malenkov",
-        "Malenkov"
-      ]
+        "The War with Grandpa",
+        "War with Grandpa"
+      ],
+      "Falling in Love",
+      [
+        "Heist",
+        "Bus 657"
+      ],
+      [
+        "What Just Happened",
+        "What Just Happened?"
+      ],
+      "Stone",
+      [
+        "Killing Season",
+        "Shrapnel"
+      ],
+      [
+        "City by the Sea",
+        "Mark of a Murderer"
+      ],
+      "Godsend",
+      "The Whisper Man",
+      [
+        "Focker In-Law",
+        "Focker-in-Law"
+      ],
+      [
+        "One Hundred and One Nights",
+        "A Hundred and One Nights",
+        "Les Cent et Une Nuits de Simon Cinema",
+        "Les Cent et Une Nuits de Simon Cinéma"
+      ],
+      "Red Lights",
+      "Flawless",
+      "Freelancers",
+      "True Confessions",
+      [
+        "The Bridge of San Luis Rey",
+        "Bridge of San Luis Rey"
+      ],
+      "Jacknife",
+      [
+        "Three Rooms in Manhattan",
+        "Trois Chambres a Manhattan",
+        "Trois Chambres à Manhattan"
+      ],
+      "Hi, Mom!",
+      [
+        "Stanley & Iris",
+        "Stanley and Iris"
+      ],
+      "Guilty by Suspicion",
+      "Night and the City",
+      "The Comeback Trail",
+      "The Alto Knights",
+      "Bang the Drum Slowly",
+      [
+        "The Bag Man",
+        "Motel",
+        "The Carrier"
+      ],
+      "Being Flynn",
+      "Bloody Mama",
+      [
+        "Ezra",
+        "Inappropriate Behavior"
+      ],
+      "Greetings",
+      "Hands of Stone",
+      [
+        "The Ages of Love",
+        "Manual of Love 3",
+        "Manuale d'amore 3"
+      ],
+      "Mistress",
+      [
+        "The Man Who Saved the World",
+        "Man Who Saved the World"
+      ],
+      "Born to Win",
+      "About My Father",
+      [
+        "Savage Salvation",
+        "Wash Me in the River"
+      ],
+      [
+        "The Wizard of Lies",
+        "Wizard of Lies"
+      ],
+      "9/11",
+      "Tin Soldier",
+      [
+        "The Audition",
+        "Audition"
+      ],
+      [
+        "The Comedian",
+        "Comedian"
+      ],
+      [
+        "The Wedding Party",
+        "Wedding Party"
+      ],
+      [
+        "The Gang That Couldn't Shoot Straight",
+        "Gang That Couldn't Shoot Straight"
+      ],
+      "Sam's Song",
+      [
+        "Dear America: Letters Home from Vietnam",
+        "Dear America",
+        "Letters Home from Vietnam"
+      ],
+      "Jennifer on My Mind",
+      [
+        "Hearts of Darkness: A Filmmaker's Apocalypse",
+        "Hearts of Darkness",
+        "A Filmmaker's Apocalypse"
+      ],
+      [
+        "The Young Wolves",
+        "Young Wolves"
+      ],
+      [
+        "The Godfather Saga",
+        "Godfather Saga",
+        "The Godfather Epic",
+        "The Godfather Novella",
+        "The Godfather: A Novel for Television"
+      ],
+      [
+        "Lenny Bruce: Swear to Tell the Truth",
+        "Lenny Bruce",
+        "Swear to Tell the Truth"
+      ],
+      "Terror in the Aisles",
+      [
+        "The Swap",
+        "Swap"
+      ],
+      "Father of the Bride Part 3",
+      [
+        "I Knew It Was You",
+        "I Knew It Was You: Rediscovering John Cazale",
+        "Rediscovering John Cazale"
+      ],
+      "Junket Whore",
+      [
+        "Mr. Warmth: The Don Rickles Project",
+        "Mr. Warmth",
+        "The Don Rickles Project"
+      ],
+      "Lennon or McCartney",
+      [
+        "The Book That Wrote Itself",
+        "Book That Wrote Itself"
+      ],
+      [
+        "Corman's World: Exploits of a Hollywood Rebel",
+        "Corman's World",
+        "Exploits of a Hollywood Rebel"
+      ],
+      [
+        "Saturday Night Live 50th Anniversary Special",
+        "SNL 50",
+        "SNL 50th Anniversary Special",
+        "SNL50"
+      ],
+      "Ellis",
+      [
+        "The Irishman: In Conversation",
+        "The Irishman",
+        "In Conversation"
+      ],
+      "LA Originals"
     ],
     "reject": [
-      "Putin",
-      "Yeltsin",
-      "Trotsky"
+      "Elvis",
+      "Once Upon a Time in Mexico",
+      "The Big Man",
+      "Macbeth",
+      "The Missing",
+      "The Godfather Part III",
+      "Batman",
+      "S.W.A.T.",
+      "Main Street",
+      "The Courier",
+      "Jackie"
     ],
-    "explanation": "Vladimir Lenin, Joseph Stalin, Mikhail Gorbachev, Nikita Khrushchev, Leonid Brezhnev, Yuri Andropov, Konstantin Chernenko and Georgy Malenkov.",
-    "source": "https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union",
-    "bankId": "hand-leader-of-the-soviet-union"
+    "explanation": "131 answers, including The Godfather Part II, Taxi Driver, Joker, Goodfellas, The Deer Hunter, Once Upon a Time in America.",
+    "source": "https://en.wikipedia.org/wiki/Robert_De_Niro_filmography",
+    "bankId": "actor-robert-de-niro"
   },
   {
     "id": "2026-12-19-r09",
     "date": "2026-12-19",
     "round": 9,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A weapon in the board game Cluedo",
+    "category": "history",
+    "question": "A Chancellor of Germany since 1949",
     "answers": [
-      "Rope",
       [
-        "Dagger",
-        "Knife"
+        "Angela Merkel",
+        "Merkel"
       ],
       [
-        "Revolver",
-        "Gun",
-        "Pistol"
-      ],
-      "Candlestick",
-      [
-        "Lead pipe",
-        "Lead piping",
-        "Pipe"
+        "Konrad Adenauer",
+        "Adenauer"
       ],
       [
-        "Spanner",
-        "Wrench"
+        "Helmut Kohl",
+        "Kohl"
+      ],
+      [
+        "Olaf Scholz",
+        "Scholz"
+      ],
+      [
+        "Willy Brandt",
+        "Brandt"
+      ],
+      [
+        "Gerhard Schröder",
+        "Schroder",
+        "Schröder"
+      ],
+      [
+        "Helmut Schmidt",
+        "Schmidt"
+      ],
+      [
+        "Friedrich Merz",
+        "Merz"
+      ],
+      [
+        "Ludwig Erhard",
+        "Erhard"
+      ],
+      [
+        "Kurt Georg Kiesinger",
+        "Kiesinger"
       ]
     ],
     "reject": [
-      "Poison"
+      "Hitler",
+      "Bismarck"
     ],
-    "explanation": "Candlestick, dagger, lead pipe, revolver, rope and spanner.",
-    "source": "https://en.wikipedia.org/wiki/Cluedo",
-    "bankId": "hand-weapon-in-the-board-game-cluedo"
+    "explanation": "10 answers, including Angela Merkel, Konrad Adenauer, Helmut Kohl, Olaf Scholz, Willy Brandt, Gerhard Schröder.",
+    "source": "https://en.wikipedia.org/wiki/Chancellor_of_Germany",
+    "bankId": "hand-chancellor-of-germany-since-1949"
   },
   {
     "id": "2026-12-19-r10",
     "date": "2026-12-19",
     "round": 10,
     "difficulty": "medium",
-    "category": "books",
-    "question": "A book by Ernest Hemingway",
-    "answers": [
-      "The Old Man and the Sea",
-      "For Whom the Bell Tolls",
-      [
-        "A Farewell to Arms",
-        "Caporetto"
-      ],
-      [
-        "The Sun Also Rises",
-        "Fiesta"
-      ],
-      "To Have and Have Not",
-      "A Moveable Feast",
-      [
-        "The Snows of Kilimanjaro",
-        "The Snows of Kilimanjaro and Other Stories"
-      ],
-      [
-        "For sale: baby shoes, never worn",
-        "For sale",
-        "baby shoes, never worn"
-      ],
-      "Across the River and into the Trees",
-      "In Our Time",
-      "The Killers",
-      "Indian Camp",
-      "Men Without Women",
-      "The Short Happy Life of Francis Macomber",
-      "The Torrents of Spring",
-      "Cat in the Rain",
-      "Big Two-Hearted River",
-      "Winner Take Nothing",
-      "The Undefeated",
-      "Hills Like White Elephants",
-      "The Fifth Column and the First Forty-Nine Stories",
-      "A Day's Wait",
-      "Fifty Grand",
-      "The Nick Adams Stories",
-      "Three Stories and Ten Poems",
-      "A Very Short Story",
-      "In Another Country",
-      "88 Poems",
-      "The Capital of the World",
-      "Under Kilimanjaro",
-      [
-        "Che Ti Dice La Patria?",
-        "What does the homeland say?"
-      ],
-      "My Old Man",
-      "On the Quai at Smyrna",
-      "Up in Michigan",
-      "Soldier's Home",
-      "A Way You'll Never Be",
-      "The Battler",
-      "The Doctor and the Doctor's Wife",
-      "The End of Something",
-      "The Revolutionist",
-      "A Canary for One",
-      [
-        "Ten Indians",
-        "Ten indians"
-      ],
-      "Cross Country Snow",
-      "A Simple Enquiry",
-      "Now I Lay Me",
-      "The Gambler, the Nun, and the Radio",
-      "Out of Season",
-      [
-        "A Natural History of the Dead",
-        "Natural History of the Dead"
-      ],
-      "Dateline: Toronto",
-      "On Writing",
-      [
-        "Complete Poems",
-        "The Complete Poems"
-      ],
-      "The Fifth Column and Four Stories of the Spanish Civil War",
-      "An Alpine Idyll",
-      "A Pursuit Race",
-      "Banal Story",
-      "The Three-Day Blow",
-      [
-        "Today Is Friday",
-        "Today is Friday"
-      ]
-    ],
-    "reject": [
-      "The Cat in the Hat",
-      "Farewell to Legs"
-    ],
-    "explanation": "58 answers, including The Old Man and the Sea, For Whom the Bell Tolls, A Farewell to Arms, The Sun Also Rises, To Have and Have Not, A Moveable Feast.",
-    "source": "https://en.wikipedia.org/wiki/Ernest_Hemingway_bibliography",
-    "bankId": "author-ernest-hemingway"
-  },
-  {
-    "id": "2026-12-19-r11",
-    "date": "2026-12-19",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "music & film",
-    "question": "A member of Kiss",
-    "answers": [
-      [
-        "Gene Simmons",
-        "Chaim Witz",
-        "Haim Witz",
-        "Simmons"
-      ],
-      [
-        "Paul Stanley",
-        "Stanley Bert Eisen",
-        "Stanley Eisen",
-        "Stanley Harvey Eisen",
-        "Stanley"
-      ],
-      [
-        "Ace Frehley",
-        "Space Ace",
-        "Paul Daniel Frehley",
-        "Frehley"
-      ],
-      [
-        "Eric Carr",
-        "Paul Caravello",
-        "Paul Charles Caravello",
-        "Carr"
-      ],
-      [
-        "Tommy Thayer",
-        "The Spaceman",
-        "Thomas Cunningham Thayer",
-        "Thayer"
-      ],
-      [
-        "Eric Singer",
-        "Singer"
-      ],
-      [
-        "Peter Criss",
-        "Peter George Criscuola",
-        "Peter George John Criscuola",
-        "George Peter John Criscuola",
-        "Criss"
-      ],
-      [
-        "Bruce Kulick",
-        "Bruce H. Kulick",
-        "Bruce Howard Kulick",
-        "Kulick"
-      ],
-      [
-        "Mark St. John",
-        "Mark Leslie Norton",
-        "John"
-      ]
-    ],
-    "explanation": "9 answers, including Gene Simmons, Paul Stanley, Ace Frehley, Eric Carr, Tommy Thayer, Eric Singer.",
-    "source": "https://en.wikipedia.org/wiki/Kiss_(band)",
-    "bankId": "band-kiss-band"
-  },
-  {
-    "id": "2026-12-19-r12",
-    "date": "2026-12-19",
-    "round": 12,
-    "difficulty": "hard",
-    "category": "music & film",
-    "question": "An album by Led Zeppelin",
-    "answers": [
-      "Physical Graffiti",
-      "Houses of the Holy",
-      "Presence",
-      "In Through the Out Door",
-      "Coda",
-      "The Song Remains the Same",
-      "How the West Was Won",
-      "BBC Sessions",
-      "Mothership",
-      "Celebration Day",
-      [
-        "The Complete Studio Recordings",
-        "Complete Studio Recordings"
-      ],
-      "Earls Court 1975",
-      "Knebworth Festival 1979",
-      [
-        "Listen to This, Eddie",
-        "Listen to This Eddie"
-      ],
-      "Destroyer",
-      "Live on Blueberry Hill",
-      "For Badgeholders Only",
-      "Burn Like a Candle",
-      "Live E.P."
-    ],
-    "reject": [
-      "Celebration"
-    ],
-    "explanation": "19 answers, including Physical Graffiti, Houses of the Holy, Presence, In Through the Out Door, Coda, The Song Remains the Same.",
-    "source": "https://en.wikipedia.org/wiki/Led_Zeppelin_discography",
-    "bankId": "album-led-zeppelin"
-  },
-  {
-    "id": "2026-12-19-r13",
-    "date": "2026-12-19",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film directed by J. J. Abrams",
-    "answers": [
-      [
-        "Star Wars: The Force Awakens",
-        "Star Wars: Episode VII – The Force Awakens",
-        "TFA",
-        "Force Awakens",
-        "Star Wars 7",
-        "Star Wars VII",
-        "Star Wars: Episode 7",
-        "Star Wars: Episode VII",
-        "Star Wars: TFA",
-        "The Force Awakens",
-        "Star Wars Episode VII: The Force Awakens",
-        "Star Wars"
-      ],
-      [
-        "Star Trek",
-        "Star Trek 11",
-        "Star Trek: The Future Begins",
-        "Star Trek 2009",
-        "Star Trek XI"
-      ],
-      [
-        "Star Trek Into Darkness",
-        "Star Trek: Into Darkness",
-        "STID",
-        "Star Trek 12",
-        "Star Trek XII"
-      ],
-      [
-        "Star Wars: The Rise of Skywalker",
-        "Star Wars: Episode IX – The Rise of Skywalker",
-        "TROS",
-        "Rise of Skywalker",
-        "Star Wars Episode IX",
-        "Star Wars: Episode IX",
-        "The Rise of Skywalker",
-        "Star Wars"
-      ],
-      [
-        "Mission: Impossible III",
-        "M:I3",
-        "Mission: Impossible 3",
-        "Impossible III"
-      ],
-      [
-        "Super 8",
-        "Super Eight"
-      ],
-      [
-        "Pilot",
-        "Lost pilot"
-      ],
-      "The Great Beyond"
-    ],
-    "reject": [
-      "Starman",
-      "Mission: Impossible"
-    ],
-    "explanation": "Star Wars: The Force Awakens, Star Trek, Star Trek Into Darkness, Star Wars: The Rise of Skywalker, Mission: Impossible III, Super 8, Pilot and The Great Beyond.",
-    "source": "https://en.wikipedia.org/wiki/J._J._Abrams",
-    "bankId": "director-j-j-abrams"
-  },
-  {
-    "id": "2026-12-19-r14",
-    "date": "2026-12-19",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "sport & games",
-    "question": "A Wimbledon women's singles champion of the 1990s",
-    "answers": [
-      [
-        "Martina Navratilova",
-        "Navratilova"
-      ],
-      [
-        "Steffi Graf",
-        "Graf"
-      ],
-      [
-        "Martina Hingis",
-        "Hingis"
-      ],
-      [
-        "Lindsay Davenport",
-        "Davenport"
-      ],
-      [
-        "Jana Novotná",
-        "Novotna",
-        "Jana Novotna"
-      ],
-      [
-        "Conchita Martínez",
-        "Conchita Martinez",
-        "Martinez"
-      ]
-    ],
-    "reject": [
-      "Monica Seles"
-    ],
-    "explanation": "Steffi Graf won five; Navratilova, Martínez, Hingis, Novotná and Davenport one each.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Wimbledon_ladies'_singles_champions",
-    "bankId": "hand-wimbledon-womens-singles-champion-of-the-1990s"
-  },
-  {
-    "id": "2026-12-19-r15",
-    "date": "2026-12-19",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "maths & logic",
-    "question": "A Platonic solid",
-    "answers": [
-      [
-        "Cube",
-        "Hexahedron"
-      ],
-      "Tetrahedron",
-      "Dodecahedron",
-      "Octahedron",
-      "Icosahedron"
-    ],
-    "reject": [
-      "Sphere",
-      "Pyramid"
-    ],
-    "explanation": "Tetrahedron, cube, octahedron, dodecahedron and icosahedron.",
-    "source": "https://en.wikipedia.org/wiki/Platonic_solid",
-    "bankId": "hand-platonic-solid"
-  },
-  {
-    "id": "2026-12-19-r16",
-    "date": "2026-12-19",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film starring Adam Sandler",
-    "answers": [
-      "50 First Dates",
-      "Click",
-      "Pixels",
-      "Just Go with It",
-      "Grown Ups",
-      "You Don't Mess with the Zohan",
-      "Anger Management",
-      [
-        "The Hot Chick",
-        "Hot Chick"
-      ],
-      "Big Daddy",
-      "Happy Gilmore",
-      "Grown Ups 2",
-      "Blended",
-      [
-        "I Now Pronounce You Chuck & Larry",
-        "I Now Pronounce You Chuck and Larry"
-      ],
-      "Uncut Gems",
-      "Jack and Jill",
-      [
-        "The Longest Yard",
-        "Longest Yard"
-      ],
-      "Bedtime Stories",
-      "Funny People",
-      "Murder Mystery",
-      "That's My Boy",
-      "Mr. Deeds",
-      "Spanglish",
-      [
-        "The Wedding Singer",
-        "'' The Wedding Singer ''",
-        "Wedding Singer"
-      ],
-      "Little Nicky",
-      "Punch-Drunk Love",
-      "Reign Over Me",
-      "Jay Kelly",
-      "Airheads",
-      "Coneheads",
-      [
-        "The Animal",
-        "Animal"
-      ],
-      [
-        "The Waterboy",
-        "Waterboy"
-      ],
-      "Billy Madison",
-      "Spaceman",
-      [
-        "Deuce Bigalow: Male Gigolo",
-        "Deuce Bigalow",
-        "Male Gigolo"
-      ],
-      [
-        "The Cobbler",
-        "Cobbler"
-      ],
-      [
-        "Deuce Bigalow: European Gigolo",
-        "Deuce Bigalow",
-        "European Gigolo"
-      ],
-      "Men, Women & Children",
-      "Hubie Halloween",
-      "Hustle",
-      "Happy Gilmore 2",
-      [
-        "The Ridiculous 6",
-        "Ridiculous 6",
-        "Ridiculous Six",
-        "The Ridiculous Six"
-      ],
-      [
-        "The Meyerowitz Stories",
-        "Meyerowitz Stories",
-        "The Meyerowitz Stories: New and Selected",
-        "Yeh Din Ka Kissa"
-      ],
-      "Bulletproof",
-      [
-        "The Do-Over",
-        "The Do Over",
-        "Do-Over"
-      ],
-      [
-        "Bucky Larson: Born to Be a Star",
-        "Bucky Larson",
-        "Born to Be a Star"
-      ],
-      "Mixed Nuts",
-      "Murder Mystery 2",
-      "Sandy Wexler",
-      "Top Five",
-      [
-        "The Week Of",
-        "Week Of"
-      ],
-      "You Are So Not Invited to My Bat Mitzvah",
-      "Dirty Work",
-      [
-        "Going Overboard",
-        "Babes Ahoy"
-      ],
-      "Shakes the Clown",
-      "Grown Ups 3",
-      "Time Out",
-      [
-        "Skavabölen pojat",
-        "Last Cowboy Standing"
-      ],
-      "I Am Chris Farley"
-    ],
-    "explanation": "58 answers, including 50 First Dates, Click, Pixels, Just Go with It, Grown Ups, You Don't Mess with the Zohan.",
-    "source": "https://en.wikipedia.org/wiki/Adam_Sandler_filmography",
-    "bankId": "actor-adam-sandler"
-  },
-  {
-    "id": "2026-12-19-r17",
-    "date": "2026-12-19",
-    "round": 17,
-    "difficulty": "brutal",
     "category": "geography",
-    "question": "A country the Indus flows through",
+    "question": "A country that borders Nepal",
     "answers": [
       [
         "India",
@@ -1192,180 +813,426 @@
         "The PRC",
         "the People's Republic of China",
         "Zhongguo"
-      ],
-      [
-        "Pakistan",
-        "PK",
-        "Islamic Republic of Pakistan",
-        "Republic of Pakistan",
-        "PAK",
-        "Hồi Quốc",
-        "Tây Hồi"
       ]
     ],
     "reject": [
       "Indian"
     ],
-    "explanation": "India, China and Pakistan.",
-    "source": "https://en.wikipedia.org/wiki/Indus_River",
-    "bankId": "river-indus-river"
+    "explanation": "2 neighbours: India and China.",
+    "source": "https://en.wikipedia.org/wiki/Nepal",
+    "bankId": "borders-nepal"
+  },
+  {
+    "id": "2026-12-19-r11",
+    "date": "2026-12-19",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "history",
+    "question": "One of the New Seven Wonders of the World",
+    "answers": [
+      [
+        "Great Wall of China",
+        "Great Wall"
+      ],
+      [
+        "Taj Mahal",
+        "Taj"
+      ],
+      "Machu Picchu",
+      [
+        "Colosseum",
+        "Coliseum"
+      ],
+      "Petra",
+      [
+        "Chichen Itza",
+        "Chichén Itzá"
+      ],
+      [
+        "Christ the Redeemer",
+        "Cristo Redentor"
+      ]
+    ],
+    "reject": [
+      "Eiffel Tower",
+      "Stonehenge"
+    ],
+    "explanation": "Chosen by public vote in 2007.",
+    "source": "https://en.wikipedia.org/wiki/New_7_Wonders_of_the_World",
+    "bankId": "hand-one-of-the-new-seven-wonders-of-the-world"
+  },
+  {
+    "id": "2026-12-19-r12",
+    "date": "2026-12-19",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "ideas & mind",
+    "question": "A day of the week named after a celestial body",
+    "answers": [
+      "Sunday",
+      "Monday",
+      "Saturday"
+    ],
+    "reject": [
+      "Tuesday",
+      "Friday"
+    ],
+    "explanation": "Sunday, Monday and Saturday (Saturn).",
+    "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+    "bankId": "hand-day-of-the-week-named-after-a-celestial-body"
+  },
+  {
+    "id": "2026-12-19-r13",
+    "date": "2026-12-19",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country the Colorado flows through",
+    "answers": [
+      [
+        "United States",
+        "USA",
+        "US",
+        "America",
+        "United States of America",
+        "the United States",
+        "the USA",
+        "the States",
+        "the U.S.",
+        "the U.S. of A",
+        "the U.S. of America",
+        "Murica",
+        "Merica",
+        "U.S.A.",
+        "the U.S.A.",
+        "the United States of America",
+        "the US",
+        "the US of A",
+        "the US of America",
+        "U. S.",
+        "U. S. A.",
+        "U.S. of America",
+        "US of A",
+        "US of America",
+        "U.S.",
+        "EUA",
+        "'Murica"
+      ],
+      [
+        "Mexico",
+        "United States of Mexico",
+        "United Mexican States",
+        "MXN",
+        "MX",
+        "Mexican Republic",
+        "Mexican United States",
+        "US of M",
+        "MEX"
+      ]
+    ],
+    "reject": [
+      "Africa"
+    ],
+    "explanation": "United States and Mexico.",
+    "source": "https://en.wikipedia.org/wiki/Colorado_River",
+    "bankId": "river-colorado-river"
+  },
+  {
+    "id": "2026-12-19-r14",
+    "date": "2026-12-19",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "history",
+    "question": "A beach in the D-Day landings",
+    "answers": [
+      "Gold",
+      "Utah",
+      "Sword",
+      "Omaha",
+      "Juno"
+    ],
+    "explanation": "Utah and Omaha (American), Gold and Sword (British) and Juno (Canadian).",
+    "source": "https://en.wikipedia.org/wiki/Normandy_landings",
+    "bankId": "hand-beach-in-the-d-day-landings"
+  },
+  {
+    "id": "2026-12-19-r15",
+    "date": "2026-12-19",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country with an Adriatic coastline",
+    "answers": [
+      "Italy",
+      "Albania",
+      "Croatia",
+      [
+        "Bosnia and Herzegovina",
+        "Bosnia"
+      ],
+      "Slovenia",
+      "Montenegro"
+    ],
+    "reject": [
+      "Greece",
+      "Serbia",
+      "Slovakia",
+      "Albany"
+    ],
+    "explanation": "Italy, Slovenia, Croatia, Bosnia and Herzegovina, Montenegro and Albania.",
+    "source": "https://en.wikipedia.org/wiki/Adriatic_Sea",
+    "bankId": "hand-country-with-an-adriatic-coastline"
+  },
+  {
+    "id": "2026-12-19-r16",
+    "date": "2026-12-19",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "food & drink",
+    "question": "A whisky region of Scotland",
+    "answers": [
+      "Islay",
+      [
+        "Highland",
+        "Highlands"
+      ],
+      [
+        "Lowland",
+        "Lowlands"
+      ],
+      "Campbeltown",
+      "Speyside"
+    ],
+    "explanation": "Islay, Highland, Lowland, Campbeltown and Speyside.",
+    "source": "https://en.wikipedia.org/wiki/Scotch_whisky",
+    "bankId": "hand-whisky-region-of-scotland"
+  },
+  {
+    "id": "2026-12-19-r17",
+    "date": "2026-12-19",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "music & film",
+    "question": "A member of Duran Duran",
+    "answers": [
+      [
+        "Simon Le Bon",
+        "Simon leBon",
+        "Simon John Charles Le Bon",
+        "Bon",
+        "Le Bon"
+      ],
+      [
+        "John Taylor",
+        "Nigel Taylor",
+        "John Nigel Taylor",
+        "Nigel John Taylor",
+        "Taylor"
+      ],
+      [
+        "Andy Taylor",
+        "Andrew Taylor",
+        "Andrew Arthur Taylor",
+        "Taylor"
+      ],
+      [
+        "Nick Rhodes",
+        "Nicholas James Bates",
+        "Rhodes"
+      ],
+      [
+        "Roger Taylor",
+        "Roger Andrew Taylor",
+        "Taylor"
+      ],
+      [
+        "Sterling Campbell",
+        "Campbell"
+      ],
+      [
+        "Warren Cuccurullo",
+        "Warren Bruce Cuccurullo",
+        "Cuccurullo"
+      ],
+      [
+        "Stephen Duffy",
+        "Duffy",
+        "Stephen 'Tin Tin' Duffy",
+        "Tin Tin",
+        "Stephen Anthony James Duffy",
+        "Stephen Tin Tin Duffy"
+      ]
+    ],
+    "explanation": "Simon Le Bon, John Taylor, Andy Taylor, Nick Rhodes, Roger Taylor, Sterling Campbell, Warren Cuccurullo and Stephen Duffy.",
+    "source": "https://en.wikipedia.org/wiki/Duran_Duran",
+    "bankId": "band-duran-duran"
   },
   {
     "id": "2026-12-19-r18",
     "date": "2026-12-19",
     "round": 18,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders Illinois",
+    "category": "music & film",
+    "question": "A Best Actress Oscar winner in the 2020s",
     "answers": [
       [
-        "Indiana",
-        "Hoosier State",
-        "Ind.",
-        "State of Indiana",
-        "US-IN",
-        "IN"
+        "Emma Stone",
+        "Emily Jean Stone",
+        "Emily Stone",
+        "Emily Jean",
+        "Stone"
       ],
       [
-        "Wisconsin",
-        "WI",
-        "Badger State",
-        "State of Wisconsin",
-        "US-WI",
-        "Wis."
+        "Renée Zellweger",
+        "Renée Kathleen Zellweger",
+        "Renee Zellweger",
+        "Renee Kathleen Zellweger",
+        "Renée Kathleen Zellweiger",
+        "Zellweger"
       ],
       [
-        "Michigan",
-        "Wolverine State",
-        "Great Lakes State",
-        "Mich.",
-        "State of Michigan",
-        "US-MI",
-        "MI"
+        "Frances McDormand",
+        "Cynthia Ann Smith",
+        "Frances Louise McDormand",
+        "McDormand"
       ],
       [
-        "Iowa",
-        "IA",
-        "Hawk-eye State",
-        "State of Iowa",
-        "The Land Between Two Rivers",
-        "US-IA"
+        "Michelle Yeoh",
+        "Michelle Khan",
+        "Michelle Yeoh Choo Kheng",
+        "Michelle Yeoh Choo-Kheng",
+        "Michelle Yeoh Chu-Kheng",
+        "Tan Sri Michelle Yeoh",
+        "Yang Ziqiong",
+        "Yeoh"
       ],
       [
-        "Missouri",
-        "MO",
-        "Mo.",
-        "State of Missouri",
-        "The Show Me State",
-        "US-MO"
+        "Jessica Chastain",
+        "Jessica Michelle Chastain",
+        "Jessica Michelle Howard",
+        "Chastain"
       ],
       [
-        "Kentucky",
-        "KY",
-        "Bluegrass State",
-        "Commonwealth of Kentucky",
-        "Ky.",
-        "US-KY"
+        "Olivia Colman",
+        "Sarah Caroline Olivia Sinclair-Colman",
+        "Sarah Caroline Olivia Colman",
+        "Colman"
+      ],
+      [
+        "Mikey Madison",
+        "Mikaela Madison",
+        "Mikaela Madison Rosberg",
+        "Madison"
+      ],
+      [
+        "Jessie Buckley",
+        "Jessie Noelle Buckley",
+        "Buckley"
       ]
     ],
-    "reject": [
-      "India",
-      "Indian"
-    ],
-    "explanation": "Indiana, Wisconsin, Michigan, Iowa, Missouri and Kentucky.",
-    "source": "https://en.wikipedia.org/wiki/Illinois",
-    "bankId": "us-border-illinois"
+    "explanation": "Emma Stone, Renée Zellweger, Frances McDormand, Michelle Yeoh, Jessica Chastain, Olivia Colman, Mikey Madison and Jessie Buckley.",
+    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actress",
+    "bankId": "oscar-academy-award-for-best-actress-2020"
   },
   {
     "id": "2026-12-19-r19",
     "date": "2026-12-19",
     "round": 19,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country the Tigris flows through",
+    "category": "music & film",
+    "question": "A film directed by David Lynch",
     "answers": [
       [
-        "Turkey",
-        "Türkiye",
-        "Turkiye",
-        "TR",
-        "Republic of Turkey",
-        "Republic of Türkiye",
-        "TUR"
+        "Mulholland Drive",
+        "Mulholland Dr."
+      ],
+      "Dune",
+      "Blue Velvet",
+      "The Elephant Man",
+      "Eraserhead",
+      "Lost Highway",
+      "Wild at Heart",
+      [
+        "Twin Peaks: Fire Walk with Me",
+        "Twin Peaks",
+        "Fire Walk with Me"
       ],
       [
-        "Iraq",
-        "IQ",
-        "Republic of Iraq",
-        "IRQ"
+        "The Straight Story",
+        "Straight Story"
+      ],
+      "Inland Empire",
+      [
+        "To Each His Own Cinema",
+        "Chacun son cinema",
+        "Chacun son cinéma"
       ],
       [
-        "Syria",
-        "SYR",
-        "Sūriyā",
-        "Syrian Arab Republic",
-        "SY"
-      ]
+        "Lumière and Company",
+        "Lumiere and Company",
+        "Lumiere et Compagnie",
+        "Lumière et Compagnie"
+      ],
+      "Rabbits",
+      [
+        "Pilot",
+        "Twin Peaks pilot"
+      ],
+      "Industrial Symphony No. 1",
+      "DumbLand",
+      [
+        "Six Men Getting Sick",
+        "Six Figures Getting Sick"
+      ],
+      "Hotel Room",
+      "What Did Jack Do?",
+      [
+        "Twin Peaks: The Missing Pieces",
+        "Twin Peaks",
+        "The Missing Pieces"
+      ],
+      [
+        "The French as Seen by...",
+        "The French as Seen By...",
+        "French as Seen By..."
+      ],
+      "Boat",
+      "Lady Blue Shanghai",
+      "Ronnie Rocket",
+      [
+        "Darkened Room",
+        "The Darkened Room"
+      ],
+      "Absurda",
+      [
+        "Duran Duran: Unstaged",
+        "Duran Duran"
+      ],
+      "Idem Paris",
+      "Bug Crawls"
     ],
     "reject": [
-      "Iran"
+      "The Brat"
     ],
-    "explanation": "Turkey, Iraq and Syria.",
-    "source": "https://en.wikipedia.org/wiki/Tigris",
-    "bankId": "river-tigris"
+    "explanation": "29 answers, including Mulholland Drive, Dune, Blue Velvet, The Elephant Man, Eraserhead, Lost Highway.",
+    "source": "https://en.wikipedia.org/wiki/David_Lynch_filmography",
+    "bankId": "director-david-lynch"
   },
   {
     "id": "2026-12-19-r20",
     "date": "2026-12-19",
     "round": 20,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Joni Mitchell",
+    "category": "ideas & mind",
+    "question": "One of the four humours of ancient medicine",
     "answers": [
-      "Blue",
-      "Court and Spark",
-      "The Hissing of Summer Lawns",
-      [
-        "Ladies of the Canyon",
-        "RS 6376"
-      ],
-      "Hejira",
-      "Song to a Seagull",
-      "Clouds",
-      "For the Roses",
-      "Mingus",
-      "Don Juan's Reckless Daughter",
-      "Wild Things Run Fast",
-      "Night Ride Home",
-      "Shadows and Light",
-      "Miles of Aisles",
-      "Both Sides Now",
-      "Taming the Tiger",
-      "Chalk Mark in a Rain Storm",
-      "Dog Eat Dog",
-      "Turbulent Indigo",
-      "Shine",
-      "Travelogue",
-      "Hits",
-      "Amchitka",
-      "Dreamland",
-      "Misses",
-      "Songs of a Prairie Girl",
-      "The Beginning of Survival",
-      "The Reprise Albums",
-      "Live at Canterbury House – 1967",
-      "Early Joni – 1963",
-      "Live at Carnegie Hall – 1969",
-      [
-        "The Asylum Albums",
-        "The Asylum Albums (1972–1975)"
-      ]
+      "Blood",
+      "Phlegm",
+      "Yellow bile",
+      "Black bile"
     ],
-    "reject": [
-      "Live at Carnegie Hall 1963"
-    ],
-    "explanation": "32 answers, including Blue, Court and Spark, The Hissing of Summer Lawns, Ladies of the Canyon, Hejira, Song to a Seagull.",
-    "source": "https://en.wikipedia.org/wiki/Joni_Mitchell_discography",
-    "bankId": "album-joni-mitchell"
+    "explanation": "Blood, yellow bile, black bile and phlegm.",
+    "source": "https://en.wikipedia.org/wiki/Humorism",
+    "bankId": "hand-one-of-the-four-humours-of-ancient-medicine"
   }
 ]

@@ -51,18 +51,20 @@ This is the rule that matters most. A missing answer means a player types someth
 
 ## How difficulty is measured
 
-Before anyone has played, each question gets a **familiarity** score (higher is easier):
+Before anyone has played, every question in the bank gets an **ease rating** from 1 to 9 in `data/bank/ease.json`: the chance a typical UK adult types one right answer before the clock runs out.
 
-> log10(monthly English Wikipedia readers of the subject) + how well known its answers are within its own family (0 to 1) − a reference allowance
+- **9:** nearly everyone (a country that borders Germany, a Mayor of London).
+- **7:** most people (a US president before Lincoln).
+- **5:** about half.
+- **3:** a minority (a member of Metallica, the prime minister of Japan).
+- **2:** specialists (an album by Joni Mitchell).
+- **1:** almost nobody (one of the Three Graces). These are never scheduled.
 
-- **The subject's readership does most of the work.** Brad Pitt (millions a month) is easy; Andrea Arnold (thousands) is brutal.
-- **The answers break ties within a family.** Pink Floyd's albums are better known than Sade's, measured by how many language editions of Wikipedia cover the three best-known ones (Wikidata "sitelinks"). This only compares like with like, because every country is in every language: compared across families, "A country that borders Mauritania" outscored "An album by Pink Floyd". (Pageviews for every answer would be better, but the pageview service allows about a request a second, which is hours for thirty thousand answers.)
-- **The reference allowance** (0.2 to 0.5) is taken off subjects people read as reference rather than because they know them well: countries as neighbours, rivers, US states. Mauritania's article gets 100,000 readers a month, but few of them could name its neighbours.
-- **Recall penalties** (judgement, in `scripts/schedule-bank.js`): naming a book by a famous author, a film by a director or an Oscar winner from a decade is harder than the subject's fame suggests, so those families lose 0.15 to 1.0; actors' films gain 0.2. For questions about someone's works, the best-known answer's own readership is averaged in, weighted toward the weaker of subject and answer.
-- **Placement by hand** (`PLACE` in `scripts/bank/fixes.js`): after every rebuild, read the easy tier. Anything you wouldn't put in chambers 1 to 5 (Hemingway's books, Paul Thomas Anderson's films, members of the Eagles) goes in `PLACE` with the tier it belongs in. Language prompts that give the answer away ("A country where Swedish is…") go to easy automatically.
-- **Letter prompts** ("A country whose name begins with Z") have no subject, so they rank by how many answers there are.
+Rate the question, not the subject. Plenty of people know Hemingway who couldn't name one of his books, and Mauritania is a familiar name but few people could name its neighbours. Rate for a UK player: US states, US presidents and American bands play harder here than their fame suggests. A question with no rating stops `schedule-bank`, so new lists need one.
 
-`schedule-bank` turns that into tiers. Hand-written questions keep the tier they were written for; the generated ones fill the rest of each tier in order of familiarity, best known first. Each tier is then cut into five bands, and every day takes one question from each band in order, so every day has the same steady slope from chamber 1 to chamber 20. No day gets more than two questions from the same family, two about the same subject, more than five from film and music, more than one book or art question, or more than six from any other category.
+The old readership measure is still worked out: log10 of the subject's monthly Wikipedia readers, plus how well known its answers are within the family, minus allowances for reference subjects and hard recall. It now only breaks ties between equal ratings, worth at most 0.3 either way.
+
+`schedule-bank` ranks every question by that score and fills the tiers in order, easiest first. Each tier is then cut into five bands, every day takes one question from each band, and the day is sorted so that chamber 1 is its easiest question and chamber 20 its hardest. No day gets more than two questions from the same family, two about the same subject, one book or art question, or four from any other category.
 
 Three filters keep names familiar: arts subjects (directors, actors, bands, albums, authors, painters, architects) need 100,000 monthly readers to be used at all; "A country that borders X" is only asked about countries in `FAMILIAR_COUNTRIES` (`scripts/bank/fixes.js`); and Oscar questions start in 1990. The arts are capped because they generate easily and would otherwise crowd everything out. **The bank runs out of days when it runs out of questions that aren't about film, music or geography**, so that's where new hand-written lists help most.
 

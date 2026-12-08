@@ -4,37 +4,261 @@
     "date": "2026-12-20",
     "round": 1,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A country whose name begins with A",
+    "category": "history",
+    "question": "A Conservative prime minister since 1979",
     "answers": [
       [
-        "Australia",
-        "Aussieland",
-        "New Hollandia",
-        "Stralia",
-        "The Commonwealth of Australia",
-        "Down Under",
-        "Oz",
-        "Stria",
-        "Commonwealth of Australia",
-        "New Holland",
-        "Straya",
-        "Nova Hollandia",
-        "AU",
-        "AUS",
-        "'Straya"
+        "Margaret Thatcher",
+        "Thatcher"
       ],
       [
-        "Albania",
-        "AL",
-        "Republic of Albania",
-        "People's Republic of Albania",
-        "People's Socialist Republic of Albania",
-        "Republika Popullore e Shqiperise",
-        "Republika Popullore Socialiste e Shqiperise",
-        "Shqipërisë",
-        "ALB",
-        "Republika e Shqipërisë"
+        "David Cameron",
+        "Cameron"
+      ],
+      [
+        "Boris Johnson",
+        "Johnson"
+      ],
+      [
+        "Theresa May",
+        "May"
+      ],
+      [
+        "Rishi Sunak",
+        "Sunak"
+      ],
+      [
+        "Liz Truss",
+        "Truss"
+      ],
+      [
+        "John Major",
+        "Major"
+      ]
+    ],
+    "reject": [
+      "Tony Blair",
+      "Gordon Brown",
+      "Kemi Badenoch"
+    ],
+    "explanation": "Margaret Thatcher, David Cameron, Boris Johnson, Theresa May, Rishi Sunak, Liz Truss and John Major.",
+    "source": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_the_United_Kingdom",
+    "bankId": "hand-conservative-prime-minister-since-1979"
+  },
+  {
+    "id": "2026-12-20-r02",
+    "date": "2026-12-20",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A club that won the Premier League before 2026",
+    "answers": [
+      "Liverpool",
+      "Arsenal",
+      [
+        "Manchester United",
+        "Man United",
+        "Man Utd"
+      ],
+      [
+        "Blackburn Rovers",
+        "Blackburn"
+      ],
+      "Chelsea",
+      [
+        "Manchester City",
+        "Man City"
+      ],
+      [
+        "Leicester City",
+        "Leicester"
+      ]
+    ],
+    "reject": [
+      "Tottenham Hotspur",
+      "Tottenham",
+      "Spurs",
+      "Newcastle United"
+    ],
+    "explanation": "Seven clubs since 1992-93, including Blackburn in 1995 and Leicester in 2016.",
+    "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+    "bankId": "hand-club-that-won-the-premier-league-before-2026"
+  },
+  {
+    "id": "2026-12-20-r03",
+    "date": "2026-12-20",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "A vitamin, by its letter",
+    "answers": [
+      [
+        "Vitamin C",
+        "C"
+      ],
+      [
+        "Vitamin A",
+        "A"
+      ],
+      [
+        "Vitamin D",
+        "D"
+      ],
+      [
+        "Vitamin K",
+        "K"
+      ],
+      [
+        "Vitamin E",
+        "E"
+      ],
+      [
+        "Vitamin B",
+        "B"
+      ]
+    ],
+    "explanation": "A, the B group, C, D, E and K.",
+    "source": "https://en.wikipedia.org/wiki/Vitamin",
+    "bankId": "hand-vitamin-by-its-letter"
+  },
+  {
+    "id": "2026-12-20-r04",
+    "date": "2026-12-20",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "maths & logic",
+    "question": "A square number under 50",
+    "answers": [
+      "1",
+      "4",
+      "9",
+      "16",
+      "25",
+      "36",
+      "49"
+    ],
+    "reject": [
+      "2",
+      "8",
+      "50"
+    ],
+    "explanation": "1, 4, 9, 16, 25, 36 and 49.",
+    "source": "https://en.wikipedia.org/wiki/Square_number",
+    "bankId": "hand-square-number-under-50"
+  },
+  {
+    "id": "2026-12-20-r05",
+    "date": "2026-12-20",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A British Formula One world champion before 2026",
+    "answers": [
+      [
+        "Lewis Hamilton",
+        "Hamilton"
+      ],
+      [
+        "Jenson Button",
+        "Button"
+      ],
+      [
+        "Jackie Stewart",
+        "Stewart"
+      ],
+      [
+        "Lando Norris",
+        "Norris"
+      ],
+      "Damon Hill",
+      [
+        "James Hunt",
+        "Hunt"
+      ],
+      [
+        "Nigel Mansell",
+        "Mansell"
+      ],
+      [
+        "Mike Hawthorn",
+        "Hawthorn"
+      ],
+      [
+        "Jim Clark",
+        "Clark"
+      ],
+      "Graham Hill",
+      [
+        "John Surtees",
+        "Surtees"
+      ]
+    ],
+    "reject": [
+      "Stirling Moss",
+      "David Coulthard"
+    ],
+    "explanation": "Eleven, from Mike Hawthorn in 1958 to Lando Norris in 2025. Stirling Moss never won it.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
+    "bankId": "hand-british-formula-one-world-champion-before-2026"
+  },
+  {
+    "id": "2026-12-20-r06",
+    "date": "2026-12-20",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "history",
+    "question": "A queen regnant of England or Britain",
+    "answers": [
+      "Elizabeth II",
+      "Elizabeth I",
+      [
+        "Mary I",
+        "Bloody Mary"
+      ],
+      [
+        "Lady Jane Grey",
+        "Jane Grey",
+        "Jane"
+      ],
+      "Mary II",
+      [
+        "Anne",
+        "Queen Anne"
+      ],
+      [
+        "Victoria",
+        "Queen Victoria"
+      ],
+      [
+        "Matilda",
+        "Empress Matilda"
+      ]
+    ],
+    "reject": [
+      "Catherine of Aragon",
+      "Anne Boleyn"
+    ],
+    "explanation": "Elizabeth II, Elizabeth I, Mary I, Lady Jane Grey, Mary II, Anne, Victoria and Matilda.",
+    "source": "https://en.wikipedia.org/wiki/Monarchy_of_the_United_Kingdom",
+    "bankId": "hand-queen-regnant-of-england-or-britain"
+  },
+  {
+    "id": "2026-12-20-r07",
+    "date": "2026-12-20",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "words",
+    "question": "A country where Arabic is an official language",
+    "answers": [
+      [
+        "Egypt",
+        "Misr",
+        "Republic of Egypt",
+        "Arab Rep. Egypt",
+        "Arab Republic of Egypt",
+        "Rep. Egypt",
+        "EG",
+        "EGY"
       ],
       [
         "Algeria",
@@ -44,28 +268,6 @@
         "ALG",
         "DZ",
         "DZA"
-      ],
-      [
-        "Argentina",
-        "ARG",
-        "Argentine Republic",
-        "AR",
-        "Republic of Argentina",
-        "Republica Argentina"
-      ],
-      [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
-      ],
-      [
-        "Azerbaijan",
-        "Azərbaycan",
-        "Azərbaycan Respublikası",
-        "Republic of Azerbaijan",
-        "AZ",
-        "AZE"
       ],
       [
         "Afghanistan",
@@ -80,299 +282,205 @@
         "AFG"
       ],
       [
-        "Armenia",
-        "AM",
-        "Hayastani Hanrapetut’yun",
-        "Republic of Armenia",
-        "ARM",
-        "Hayastan"
+        "Saudi Arabia",
+        "Kingdom of Saudi Arabia",
+        "Saudi",
+        "SA",
+        "SAU",
+        "KSA"
       ],
       [
-        "Andorra",
-        "AND",
-        "AD",
-        "Principality of Andorra",
-        "Principality of the Valleys of Andorra"
+        "Iraq",
+        "IQ",
+        "Republic of Iraq",
+        "IRQ"
       ],
       [
-        "Angola",
-        "AO",
-        "Ngola",
-        "ANG",
-        "Republic of Angola",
-        "AGO"
+        "Syria",
+        "SYR",
+        "Sūriyā",
+        "Syrian Arab Republic",
+        "SY"
       ],
       [
-        "Antigua and Barbuda",
-        "AG",
-        "Antigua-Barbuda",
-        "ANT",
-        "ATG",
-        "A&B",
-        "Antigua & Barbuda",
-        "Antigua–Barbuda"
-      ]
-    ],
-    "reject": [
-      "Syria",
-      "Somalia",
-      "Alberta",
-      "Albany",
-      "Austin",
-      "Asturias"
-    ],
-    "explanation": "11 answers, including Australia, Albania, Algeria, Argentina, Austria, Azerbaijan.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-a"
-  },
-  {
-    "id": "2026-12-20-r02",
-    "date": "2026-12-20",
-    "round": 2,
-    "difficulty": "easy",
-    "category": "music & film",
-    "question": "A member of Led Zeppelin",
-    "answers": [
-      [
-        "Jimmy Page",
-        "Jim Page",
-        "James Patrick Page",
-        "Page",
-        "Jimmy"
+        "Sudan",
+        "al-Sudan",
+        "as-Sudan",
+        "as-Sūdān",
+        "North Sudan",
+        "Republic of Sudan",
+        "Republic of the Sudan",
+        "Soudan",
+        "SUD",
+        "the Sudan"
       ],
       [
-        "Robert Plant",
-        "R. A. Plant",
-        "Robert Anthony Plant",
-        "Plant",
-        "Robert"
+        "Morocco",
+        "al-Maġrib",
+        "Kingdom of Morocco",
+        "Lmaġrib",
+        "Maroc",
+        "Marocco",
+        "MA",
+        "MAR"
       ],
       [
-        "John Bonham",
-        "Bonzo",
-        "John Henry Bonham",
-        "Bonham"
+        "Libya",
+        "LBA",
+        "State of Libya",
+        "LBY",
+        "LY"
       ],
       [
-        "John Paul Jones",
-        "John Baldwin",
-        "Jones",
-        "Jonesy",
-        "John Richard Baldwin",
-        "JPJ"
+        "Lebanon",
+        "Lebanese Republic",
+        "Lubnan",
+        "Republic of Lebanon",
+        "State of Lebanon",
+        "LB",
+        "LBN"
       ],
       [
-        "Jason Bonham",
-        "Jason John Bonham",
-        "Bonham",
-        "Jason"
-      ]
-    ],
-    "reject": [
-      "Bono"
-    ],
-    "explanation": "Jimmy Page, Robert Plant, John Bonham, John Paul Jones and Jason Bonham.",
-    "source": "https://en.wikipedia.org/wiki/Led_Zeppelin",
-    "bankId": "band-led-zeppelin"
-  },
-  {
-    "id": "2026-12-20-r03",
-    "date": "2026-12-20",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A Formula One world champion between 2005 and 2025",
-    "answers": [
-      [
-        "Fernando Alonso",
-        "Alonso"
+        "Tunisia",
+        "TUN",
+        "TN",
+        "Republic of Tunisia",
+        "Tunisian Republic"
       ],
       [
-        "Lewis Hamilton",
-        "Hamilton"
+        "Somalia",
+        "Federal Republic of Somalia"
       ],
       [
-        "Max Verstappen",
-        "Verstappen"
+        "United Arab Emirates",
+        "UAE",
+        "ARE",
+        "the Emirates",
+        "the U.A.E.",
+        "the UAE",
+        "U.A.E.",
+        "Emirates",
+        "the United Arab Emirates",
+        "AE"
       ],
       [
-        "Sebastian Vettel",
-        "Vettel"
+        "Chad",
+        "GUM",
+        "CHA",
+        "TD",
+        "Republic of Chad",
+        "TCD"
       ],
       [
-        "Kimi Räikkönen",
-        "Raikkonen",
-        "Kimi Raikkonen"
+        "Yemen",
+        "Rep. Yemen",
+        "Republic of Yemen",
+        "YE",
+        "YEM"
       ],
       [
-        "Jenson Button",
-        "Button"
-      ],
-      "Nico Rosberg",
-      [
-        "Lando Norris",
-        "Norris"
-      ]
-    ],
-    "reject": [
-      "Michael Schumacher"
-    ],
-    "explanation": "Alonso, Räikkönen, Hamilton, Button, Vettel, Nico Rosberg, Verstappen and, in 2025, Lando Norris.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
-    "bankId": "hand-formula-one-world-champion-between-2005-and-2025"
-  },
-  {
-    "id": "2026-12-20-r04",
-    "date": "2026-12-20",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A position in a football team",
-    "answers": [
-      [
-        "Midfielder",
-        "Midfield"
+        "Jordan",
+        "HKJ",
+        "Yarden",
+        "Giordania",
+        "Hashemite Kingdom of Jordan",
+        "ISO 3166-1:JO",
+        "Kingdom of Jordan",
+        "State of Jordan",
+        "JO",
+        "JOR"
       ],
       [
-        "Goalkeeper",
-        "Keeper",
-        "Goalie"
+        "Eritrea",
+        "ERI",
+        "Ertrā",
+        "Iritriyā",
+        "State of Eritrea",
+        "ER",
+        "IRI"
       ],
       [
-        "Defender",
-        "Full-back",
-        "Centre-back",
-        "Centre back"
+        "Bahrain",
+        "BH",
+        "BAH",
+        "Bahrein Islands",
+        "Dawlat al-Bahrain",
+        "ISO 3166-1:BH",
+        "Kingdom of Bahrain",
+        "Mamlakat al-Baḥrayn",
+        "BHR",
+        "Bahrein"
       ],
       [
-        "Forward",
-        "Striker",
-        "Winger",
-        "Attacker"
-      ]
-    ],
-    "explanation": "Midfielder, Goalkeeper, Defender and Forward.",
-    "source": "https://en.wikipedia.org/wiki/Association_football_positions",
-    "bankId": "hand-position-in-a-football-team"
-  },
-  {
-    "id": "2026-12-20-r05",
-    "date": "2026-12-20",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "science",
-    "question": "A type of human tooth",
-    "answers": [
-      "Incisor",
-      [
-        "Premolar",
-        "Bicuspid"
+        "Mauritania",
+        "Agawej",
+        "Gannaar",
+        "Gànnaar",
+        "Islamic Republic of Mauritania",
+        "Mauretania",
+        "Moritani",
+        "Muritanya",
+        "Murutaane",
+        "MR",
+        "MRT",
+        "MTN"
       ],
       [
-        "Canine",
-        "Eye tooth"
+        "Kuwait",
+        "State of Kuwait",
+        "KUW",
+        "KW",
+        "KWT"
       ],
       [
-        "Molar",
-        "Wisdom tooth"
-      ]
-    ],
-    "explanation": "Incisors, canines, premolars and molars.",
-    "source": "https://en.wikipedia.org/wiki/Human_tooth",
-    "bankId": "hand-type-of-human-tooth"
-  },
-  {
-    "id": "2026-12-20-r06",
-    "date": "2026-12-20",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "geography",
-    "question": "A country with a Mediterranean coastline",
-    "answers": [
-      "Turkey",
-      "France",
-      "Italy",
-      "Spain",
-      [
-        "United Kingdom",
-        "UK",
-        "Gibraltar"
+        "Djibouti",
+        "DJ",
+        "DJI",
+        "Jabuuti",
+        "Gabuuti",
+        "Jībūtī",
+        "Republic of Djibouti"
       ],
-      "Egypt",
-      "Albania",
-      "Israel",
-      "Greece",
-      "Algeria",
-      "Croatia",
       [
-        "Bosnia and Herzegovina",
-        "Bosnia"
+        "Oman",
+        "Uman",
+        "Sultanate of Oman",
+        "OM",
+        "OMN"
       ],
-      "Syria",
-      "Morocco",
-      "Libya",
-      "Slovenia",
-      "Lebanon",
-      "Tunisia",
-      "Malta",
-      "Cyprus",
-      "Montenegro",
-      "Monaco",
+      [
+        "Qatar",
+        "State of Qatar",
+        "QA",
+        "QAT"
+      ],
+      [
+        "Comoros",
+        "the Comoros",
+        "KM",
+        "al-Ittiḥād al-Qumurī",
+        "Juzur al-Qamar",
+        "Juzur al-Qumur",
+        "Massiwa ya komori",
+        "ouvoimoja wakomori",
+        "Udzima wa Komori",
+        "Union des Comores",
+        "Union of the Comoros",
+        "COM"
+      ],
       [
         "Palestine",
-        "Gaza"
+        "State of Palestine",
+        "PSE"
       ]
     ],
     "reject": [
-      "Portugal",
-      "Jordan",
-      "Slovakia",
-      "Alberta",
-      "Albany"
+      "Iran",
+      "Alberta"
     ],
-    "explanation": "21 countries, from Spain and Morocco round to Turkey and Egypt.",
-    "source": "https://en.wikipedia.org/wiki/Mediterranean_Sea",
-    "bankId": "hand-country-with-a-mediterranean-coastline"
-  },
-  {
-    "id": "2026-12-20-r07",
-    "date": "2026-12-20",
-    "round": 7,
-    "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A Formula One team in the 2025 season",
-    "answers": [
-      "Ferrari",
-      "Aston Martin",
-      "McLaren",
-      [
-        "Red Bull",
-        "Red Bull Racing"
-      ],
-      [
-        "Racing Bulls",
-        "RB",
-        "VCARB"
-      ],
-      "Mercedes",
-      "Alpine",
-      "Williams",
-      "Haas",
-      [
-        "Sauber",
-        "Kick Sauber",
-        "Stake"
-      ]
-    ],
-    "reject": [
-      "Renault",
-      "Toyota",
-      "Lotus",
-      "Audi"
-    ],
-    "explanation": "10 answers, including Ferrari, Aston Martin, McLaren, Red Bull, Racing Bulls, Mercedes.",
-    "source": "https://en.wikipedia.org/wiki/2025_Formula_One_World_Championship",
-    "bankId": "hand-formula-one-team-in-the-2025-season"
+    "explanation": "25 answers, including Egypt, Algeria, Afghanistan, Saudi Arabia, Iraq, Syria.",
+    "source": "https://en.wikipedia.org/wiki/Arabic",
+    "bankId": "language-arabic"
   },
   {
     "id": "2026-12-20-r08",
@@ -380,574 +488,578 @@
     "round": 8,
     "difficulty": "medium",
     "category": "geography",
-    "question": "A colour in the Jamaican flag",
+    "question": "A US state beginning with M",
     "answers": [
       [
-        "Gold",
-        "Yellow"
+        "Massachusetts",
+        "MA",
+        "Mass.",
+        "Bay State",
+        "Commonwealth of Massachusetts",
+        "6th State",
+        "Commonwealth of MA",
+        "Massachusetts state",
+        "Masshole Commonwealth",
+        "State of Massachusetts",
+        "Taxachusetts",
+        "The Bay State",
+        "The Commonwealth of Massachusetts",
+        "US-MA"
       ],
-      "Black",
-      "Green"
+      [
+        "Maryland",
+        "US-MD",
+        "Md.",
+        "MD",
+        "Old Line State",
+        "State of Maryland"
+      ],
+      [
+        "Michigan",
+        "Wolverine State",
+        "Great Lakes State",
+        "Mich.",
+        "State of Michigan",
+        "US-MI",
+        "MI"
+      ],
+      [
+        "Minnesota",
+        "Minn.",
+        "North Star State",
+        "State of Minnesota",
+        "US-MN",
+        "MN"
+      ],
+      [
+        "Missouri",
+        "MO",
+        "Mo.",
+        "State of Missouri",
+        "The Show Me State",
+        "US-MO"
+      ],
+      [
+        "Mississippi",
+        "MS",
+        "Magnolia State",
+        "Miss.",
+        "State of Mississippi",
+        "US-MS"
+      ],
+      [
+        "Maine",
+        "ME",
+        "State of Maine",
+        "The Pine Tree State",
+        "US-ME"
+      ],
+      [
+        "Montana",
+        "MT",
+        "Mont.",
+        "Big Sky Country",
+        "State of Montana",
+        "Treasure State",
+        "US-MT"
+      ]
     ],
-    "reject": [
-      "Red"
-    ],
-    "explanation": "Black, green and gold.",
-    "source": "https://en.wikipedia.org/wiki/Flag_of_Jamaica",
-    "bankId": "hand-colour-in-the-jamaican-flag"
+    "explanation": "Massachusetts, Maryland, Michigan, Minnesota, Missouri, Mississippi, Maine and Montana.",
+    "source": "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States",
+    "bankId": "us-letter-m"
   },
   {
     "id": "2026-12-20-r09",
     "date": "2026-12-20",
     "round": 9,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A chemical element in table salt",
+    "category": "books",
+    "question": "A book by Stephen King",
     "answers": [
-      "Sodium",
-      "Chlorine"
+      "It",
+      "The Shining",
+      "Carrie",
+      "The Stand",
+      "Misery",
+      [
+        "'Salem's Lot",
+        "Salem's Lot"
+      ],
+      "The Green Mile",
+      "Pet Sematary",
+      "The Dead Zone",
+      "Firestarter",
+      "11/22/63",
+      "Cujo",
+      "Cell",
+      "Christine",
+      "Under the Dome",
+      "The Eyes of the Dragon",
+      "Needful Things",
+      "The Long Walk",
+      "The Running Man",
+      "Bag of Bones",
+      [
+        "The Dark Tower: The Gunslinger",
+        "The Gunslinger",
+        "The Dark Tower"
+      ],
+      [
+        "Doctor Sleep",
+        "Dr. Sleep"
+      ],
+      "Thinner",
+      "Night Shift",
+      "The Tommyknockers",
+      "Rage",
+      "Dreamcatcher",
+      "The Dark Half",
+      "Dolores Claiborne",
+      "Different Seasons",
+      "Hearts in Atlantis",
+      "Mr. Mercedes",
+      [
+        "Everything's Eventual",
+        "Everything's Eventual: 14 Dark Tales"
+      ],
+      "Gerald's Game",
+      "Desperation",
+      "The Girl Who Loved Tom Gordon",
+      "Insomnia",
+      "Lisey's Story",
+      [
+        "The Dark Tower II: The Drawing of the Three",
+        "The Dark Tower II",
+        "The Drawing of the Three"
+      ],
+      [
+        "Cycle of the Werewolf",
+        "The Argent family"
+      ],
+      [
+        "Rita Hayworth and Shawshank Redemption",
+        "The Shawshank Redemption",
+        "Hope Springs Eternal",
+        "Shawshank Redemption"
+      ],
+      "The Talisman",
+      [
+        "The Dark Tower IV: Wizard and Glass",
+        "Wizard and Glass",
+        "The Dark Tower IV"
+      ],
+      [
+        "The Body",
+        "Fall from Innocence"
+      ],
+      [
+        "The Dark Tower: The Wind Through the Keyhole",
+        "The Wind Through the Keyhole",
+        "The Dark Tower"
+      ],
+      "Rose Madder",
+      "Skeleton Crew",
+      [
+        "The Dark Tower III: The Waste Lands",
+        "The Dark Tower III",
+        "The Waste Lands"
+      ],
+      [
+        "Black House",
+        "Talisman 2"
+      ],
+      [
+        "The Dark Tower V: Wolves of the Calla",
+        "The Dark Tower V",
+        "Wolves of the Calla"
+      ],
+      "Blaze",
+      "Duma Key",
+      "Full Dark, No Stars",
+      "From a Buick 8",
+      "Joyland",
+      [
+        "The Dark Tower VII: The Dark Tower",
+        "The Dark Tower",
+        "The Dark Tower VII"
+      ],
+      [
+        "The Dark Tower VI: Song of Susannah",
+        "Song of Susannah",
+        "The Dark Tower VI"
+      ],
+      "Roadwork",
+      "Nightmares & Dreamscapes",
+      "Just After Sunset",
+      "The Mist",
+      "Finders Keepers",
+      "Four Past Midnight",
+      "Children of the Corn",
+      "Revival",
+      "End of Watch",
+      "The Institute",
+      [
+        "The Colorado Kid",
+        "Colorado Kid"
+      ],
+      [
+        "Apt Pupil",
+        "Summer of Corruption"
+      ],
+      "The Regulators",
+      "The Outsider",
+      "1408",
+      "The Bazaar of Bad Dreams",
+      "Billy Summers",
+      [
+        "You Like It Darker",
+        "You Like It Darker: Stories"
+      ],
+      "The Little Sisters of Eluria",
+      "Sleeping Beauties",
+      "The Langoliers",
+      "The Man in the Black Suit",
+      "I Am the Doorway",
+      "Elevation",
+      "Later",
+      "Riding the Bullet",
+      "American Vampire",
+      "The Mangler",
+      "The Boogeyman",
+      "If It Bleeds",
+      [
+        "The Breathing Method",
+        "A Winter's Tale"
+      ],
+      "The Monkey",
+      "The Jaunt",
+      "Jerusalem's Lot",
+      "The Ledge",
+      "Secret Window, Secret Garden",
+      "Trucks",
+      "Gwendy's Button Box",
+      "Here There Be Tygers",
+      "The Plant",
+      "Quitters, Inc.",
+      "Mile 81",
+      "Autopsy Room Four",
+      "The Lawnmower Man",
+      "Battleground",
+      "One for the Road",
+      "Fairy Tale",
+      "In the Tall Grass",
+      "Mrs. Todd's Shortcut",
+      "The Wedding Gig",
+      "Sometimes They Come Back",
+      "The Gingerbread Girl",
+      "Dolan's Cadillac",
+      "Big Driver",
+      "The Library Policeman",
+      "Word Processor of the Gods",
+      "The Woman in the Room",
+      "Graveyard Shift",
+      "Holly",
+      "The Last Rung on the Ladder",
+      [
+        "Lunch at the Gotham Café",
+        "Gotham Cafe",
+        "Gotham Café",
+        "Lunch at the Gotham Cafe"
+      ],
+      [
+        "The Death of Jack Hamilton",
+        "Death of Jack Hamilton"
+      ],
+      "Cain Rose Up",
+      "Willa",
+      "Ur",
+      "Six Stories",
+      "1922",
+      "Fair Extension",
+      "The Bachman Books",
+      "The Night Flier",
+      "Blockade Billy",
+      "The Ballad of the Flexible Bullet",
+      "Strawberry Spring",
+      "The End of the Whole Mess",
+      "The Man Who Loved Flowers",
+      "In the Deathroom",
+      "Gray Matter",
+      "Suffer the Little Children",
+      "Never Flinch",
+      "The Raft",
+      [
+        "The Reach",
+        "Do The Dead Sing?"
+      ],
+      "People, Places and Things",
+      "Legends",
+      "Luckey Quarter",
+      "The Things They Left Behind",
+      "The Sun Dog",
+      "A Good Marriage",
+      "All That You Love Will Be Carried Away",
+      "Night Surf",
+      "Gramma",
+      "The House on Maple Street",
+      "Home Delivery",
+      "Harvey's Dream",
+      "Survivor Type",
+      "Crouch End",
+      "N.",
+      "The Road Virus Heads North",
+      "The Fifth Step",
+      [
+        "Other Worlds Than These",
+        "Talisman 3"
+      ],
+      "Premium Harmony",
+      "Stationary Bike",
+      "Squad D",
+      "A Face in the Crowd",
+      "Ayana",
+      "Morning Deliveries",
+      "The Doctor's Case",
+      [
+        "Paranoid: A Chant",
+        "A Chant"
+      ],
+      "Chattery Teeth",
+      "The Cat from Hell",
+      "Sneakers",
+      "The Moving Finger",
+      "Umney's Last Case",
+      "You Know They Got a Hell of a Band",
+      "The Man Who Would Not Shake Hands",
+      "Dedication",
+      "L. T.'s Theory of Pets",
+      "Morality",
+      "Popsy",
+      "Rainy Season",
+      "Sorry, Right Number",
+      "The New York Times at Special Bargain Rates",
+      "Gwendy's Final Task",
+      "Two Talented Bastids",
+      "The Dune",
+      [
+        "Weeds",
+        "The Lonesome Death of Jordy Verrill"
+      ],
+      [
+        "I Know What You Need",
+        "I know What You Need"
+      ],
+      "Memory",
+      "Slade",
+      "A Very Tight Place",
+      "Beachworld",
+      "Graduation Afternoon",
+      "That Feeling, You Can Only Say What It Is in French",
+      "Heroes for Hope",
+      "Mute",
+      "My Pretty Pony",
+      "Nona",
+      "Rest Stop",
+      "The Fifth Quarter",
+      "The Reaper's Image",
+      "The Ten O'Clock People",
+      "Uncle Otto's Truck",
+      "Under the Weather",
+      "The Crate",
+      [
+        "Herman Wouk Is Still Alive",
+        "Herman Wouk is Still Alive"
+      ],
+      "The Old Dude's Ticker",
+      "The Night of the Tiger",
+      [
+        "Dark Visions",
+        "Night Visions 5"
+      ],
+      [
+        "Big Wheels: A Tale of the Laundry Game",
+        "Big Wheels: A Tale of the Laundry Game (Milkman No. 2)",
+        "Big Wheels",
+        "A Tale of the Laundry Game"
+      ],
+      "For Owen",
+      "It Grows on You",
+      "The Beggar and the Diamond",
+      "The Blue Air Compressor",
+      "The Bone Church",
+      "The Gunslinger",
+      "The Gunslinger and the Dark Man",
+      "Red Screen",
+      "Willie the Weirdo",
+      "The Answer Man",
+      "The Dreamers",
+      "The Oracle and the Mountains",
+      "The Reploids",
+      "The Slow Mutants",
+      "The Way Station",
+      "Throttle",
+      "The Dark Man",
+      "Guns",
+      "Nightmares in the Sky",
+      "That Bus Is Another World",
+      "Bad Little Kid",
+      "Batman and Robin Have an Altercation",
+      "A Death",
+      "Mister Yummy",
+      "Afterlife",
+      "Tommy",
+      "Obits",
+      "Summer Thunder",
+      "The Little Green God of Agony",
+      "Drunken Fireworks",
+      "Cookie Jar",
+      "Rat",
+      "Secret Windows",
+      [
+        "Before the Play",
+        "The Shining Prologue"
+      ],
+      [
+        "After the Play",
+        "The Shining Epilogue"
+      ],
+      "Brooklyn August",
+      "Road Rage",
+      "The New Lieutenant's Rap",
+      "Laurie",
+      "The Music Room",
+      "The Turbulence Expert",
+      "Never Look Behind You",
+      "Stud City",
+      "The Revenge of Lard Ass Hogan",
+      "Rattlesnakes",
+      "Finn",
+      "The End Times",
+      "The Revelations of 'Becka Paulson",
+      "On Slide Inn Road",
+      "The Glass Floor"
     ],
     "reject": [
-      "Potassium",
-      "Calcium"
+      "Bleak House",
+      "Boy",
+      "The Dream",
+      "After the Ball",
+      "The Long War",
+      "Skeleton Key"
     ],
-    "explanation": "Sodium and chlorine.",
-    "source": "https://en.wikipedia.org/wiki/Sodium_chloride",
-    "bankId": "hand-chemical-element-in-table-salt"
+    "explanation": "257 answers, including It, The Shining, Carrie, The Stand, Misery, 'Salem's Lot.",
+    "source": "https://en.wikipedia.org/wiki/Stephen_King_bibliography",
+    "bankId": "author-stephen-king"
   },
   {
     "id": "2026-12-20-r10",
     "date": "2026-12-20",
     "round": 10,
     "difficulty": "medium",
-    "category": "maths & logic",
-    "question": "An imperial unit of weight",
+    "category": "geography",
+    "question": "A country on the Scandinavian Peninsula",
     "answers": [
-      "Stone",
-      [
-        "Ounce",
-        "Oz"
-      ],
-      "Grain",
-      "Hundredweight",
-      "Ton",
-      [
-        "Pound",
-        "Lb"
-      ],
-      [
-        "Dram",
-        "Drachm"
-      ]
+      "Finland",
+      "Norway",
+      "Sweden"
     ],
     "reject": [
-      "Gram",
-      "Kilogram",
-      "Gallon"
+      "Denmark",
+      "Iceland"
     ],
-    "explanation": "Stone, Ounce, Grain, Hundredweight, Ton, Pound and Dram.",
-    "source": "https://en.wikipedia.org/wiki/Imperial_units",
-    "bankId": "hand-imperial-unit-of-weight"
+    "explanation": "Norway and Sweden, plus a sliver of Finland.",
+    "source": "https://en.wikipedia.org/wiki/Scandinavian_Peninsula",
+    "bankId": "hand-country-on-the-scandinavian-peninsula"
   },
   {
     "id": "2026-12-20-r11",
     "date": "2026-12-20",
     "round": 11,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Azerbaijan",
+    "category": "music & film",
+    "question": "A member of Genesis",
     "answers": [
       [
-        "Turkey",
-        "Türkiye",
-        "Turkiye",
-        "TR",
-        "Republic of Turkey",
-        "Republic of Türkiye",
-        "TUR"
+        "Phil Collins",
+        "Collins",
+        "Philip David Charles Collins",
+        "Philip David Charles \"Phil\" Collins"
       ],
       [
-        "Russia",
-        "Russian Federation",
-        "RU",
-        "RF",
-        "RUS"
+        "Peter Gabriel",
+        "Peter B. Gabriel",
+        "Peter Brian Gabriel",
+        "Gabriel"
       ],
       [
-        "Iran",
-        "IRI",
-        "IR",
-        "IRN",
-        "Islamic Rep. Iran",
-        "Islamic Republic of Iran"
+        "Steve Hackett",
+        "Stephen Hackett",
+        "Stephen Richard Hackett",
+        "Hackett"
       ],
       [
-        "Armenia",
-        "AM",
-        "Hayastani Hanrapetut’yun",
-        "Republic of Armenia",
-        "ARM",
-        "Hayastan"
+        "Bill Bruford",
+        "William Bruford",
+        "William Scott Bruford",
+        "Bruford"
       ],
       [
-        "Georgia",
-        "Sakartvelo",
-        "Republic of Georgia",
-        "GE",
-        "GEO"
+        "Mike Rutherford",
+        "Michael Rutherford",
+        "Michael John Cloete Crawford Rutherford",
+        "Rutherford"
+      ],
+      [
+        "Tony Banks",
+        "Anthony George \"Tony\" Banks",
+        "Anthony George Banks",
+        "Banks"
+      ],
+      [
+        "Ray Wilson",
+        "Raymond Wilson",
+        "Wilson"
+      ],
+      [
+        "Anthony Phillips",
+        "Ant Phillips",
+        "Anthony Edwin Phillips",
+        "Phillips"
+      ],
+      [
+        "Chester Thompson",
+        "Thompson"
+      ],
+      [
+        "Daryl Stuermer",
+        "Stuermer"
+      ],
+      [
+        "John Mayhew",
+        "Mayhew"
+      ],
+      [
+        "Chris Stewart",
+        "Christopher Stewart",
+        "Stewart"
+      ],
+      [
+        "Nir Z",
+        "Nir Zidkyahu"
       ]
     ],
     "reject": [
-      "Iraq"
+      "Steve Mackey"
     ],
-    "explanation": "5 neighbours: Turkey, Russia, Iran, Armenia and Georgia.",
-    "source": "https://en.wikipedia.org/wiki/Azerbaijan",
-    "bankId": "borders-azerbaijan"
+    "explanation": "13 answers, including Phil Collins, Peter Gabriel, Steve Hackett, Bill Bruford, Mike Rutherford, Tony Banks.",
+    "source": "https://en.wikipedia.org/wiki/Genesis_(band)",
+    "bankId": "band-genesis-band"
   },
   {
     "id": "2026-12-20-r12",
     "date": "2026-12-20",
     "round": 12,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Cameron Diaz",
-    "answers": [
-      "Gangs of New York",
-      [
-        "The Mask",
-        "Mask"
-      ],
-      "Vanilla Sky",
-      "Being John Malkovich",
-      "Fear and Loathing in Las Vegas",
-      [
-        "The Holiday",
-        "Holiday"
-      ],
-      [
-        "Knight and Day",
-        "Knight & Day"
-      ],
-      "There's Something About Mary",
-      "Charlie's Angels",
-      "Bad Teacher",
-      "My Best Friend's Wedding",
-      [
-        "Charlie's Angels: Full Throttle",
-        "Charlie's Angels",
-        "Full Throttle"
-      ],
-      "Any Given Sunday",
-      "What to Expect When You're Expecting",
-      [
-        "The Other Woman",
-        "Other Woman"
-      ],
-      [
-        "The Counselor",
-        "Counselor"
-      ],
-      [
-        "The Green Hornet",
-        "Green Hornet"
-      ],
-      "What Happens in Vegas",
-      "Annie",
-      "My Sister's Keeper",
-      "Sex Tape",
-      [
-        "The Sweetest Thing",
-        "Sweetest Thing"
-      ],
-      "In Her Shoes",
-      "Very Bad Things",
-      "Back in Action",
-      [
-        "The Box",
-        "Box"
-      ],
-      "She's the One",
-      [
-        "A Life Less Ordinary",
-        "Life Less Ordinary"
-      ],
-      "Gambit",
-      "Things You Can Tell Just by Looking at Her",
-      "Head Above Water",
-      "Feeling Minnesota",
-      [
-        "The Last Supper",
-        "Last Supper"
-      ],
-      "Slackers",
-      [
-        "The Invisible Circus",
-        "Invisible Circus"
-      ],
-      [
-        "The Unbelievers",
-        "Unbelievers"
-      ],
-      "Keys to Tulsa",
-      "Outcome",
-      "My Date with Drew",
-      "Bad Day",
-      "Welcome to Hollywood",
-      "Far Far Away Idol",
-      [
-        "Untitled Stephen Merchant film",
-        "untitled Stephen Merchant film"
-      ]
-    ],
-    "reject": [
-      "Mank"
-    ],
-    "explanation": "43 answers, including Gangs of New York, The Mask, Vanilla Sky, Being John Malkovich, Fear and Loathing in Las Vegas, The Holiday.",
-    "source": "https://en.wikipedia.org/wiki/Cameron_Diaz_filmography",
-    "bankId": "actor-cameron-diaz"
-  },
-  {
-    "id": "2026-12-20-r13",
-    "date": "2026-12-20",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "books",
-    "question": "A book by Mark Twain",
-    "answers": [
-      [
-        "The Adventures of Tom Sawyer",
-        "Tom Sawyer"
-      ],
-      [
-        "Adventures of Huckleberry Finn",
-        "Huckleberry Finn",
-        "The Adventures of Huckleberry Finn"
-      ],
-      "The Prince and the Pauper",
-      "A Connecticut Yankee in King Arthur's Court",
-      "The Mysterious Stranger",
-      "Tom Sawyer, Detective",
-      [
-        "Pudd'nhead Wilson",
-        "The Tragedy of Pudd'nhead Wilson",
-        "Puddinhead Wilson"
-      ],
-      "Letters from the Earth",
-      "The Celebrated Jumping Frog of Calaveras County",
-      "Roughing It",
-      "The War Prayer",
-      [
-        "The Gilded Age: A Tale of Today",
-        "The Gilded Age",
-        "A Tale of Today"
-      ],
-      [
-        "Extracts from Adam's Diary",
-        "Extracts from Adam’s Diary"
-      ],
-      "Eve's Diary",
-      "A Tramp Abroad",
-      "A Murder, a Mystery, and a Marriage",
-      "Following the Equator",
-      "The Stolen White Elephant",
-      "The American Claimant",
-      "A Literary Nightmare",
-      "Is He Dead?",
-      "A Dog's Tale",
-      "The Man That Corrupted Hadleyburg",
-      "Concerning the Jews",
-      "1601",
-      "Sketches New and Old",
-      "Cannibalism in the Cars",
-      "Christian Science",
-      "What Is Man?",
-      "Mark Twain's (Burlesque) Autobiography and First Romance",
-      "Letters from Hawaii",
-      [
-        "Advice for Good Little Girls",
-        "Advice to Little Girls"
-      ],
-      "Luck",
-      "Merry Tales",
-      "My Platonic Sweetheart",
-      "The $30,000 Bequest and Other Stories",
-      "The Private History of a Campaign That Failed",
-      [
-        "A Double Barrelled Detective Story",
-        "A Double-Barrelled Detective Story"
-      ],
-      "Jap Herron",
-      "The Curious Republic of Gondour",
-      "Hellfire Hotchkiss",
-      "Mark Twain's Library of Humor",
-      "Old Times on the Mississippi"
-    ],
-    "explanation": "43 answers, including The Adventures of Tom Sawyer, Adventures of Huckleberry Finn, The Prince and the Pauper, A Connecticut Yankee in King Arthur's Court, The Mysterious Stranger, Tom Sawyer, Detective.",
-    "source": "https://en.wikipedia.org/wiki/Mark_Twain_bibliography",
-    "bankId": "author-mark-twain"
-  },
-  {
-    "id": "2026-12-20-r14",
-    "date": "2026-12-20",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "history",
-    "question": "A Stuart monarch of England",
-    "answers": [
-      "Mary II",
-      [
-        "James I",
-        "James VI"
-      ],
-      [
-        "William III",
-        "William of Orange"
-      ],
-      [
-        "Anne",
-        "Queen Anne"
-      ],
-      "Charles II",
-      "Charles I",
-      "James II"
-    ],
-    "reject": [
-      "George I",
-      "Elizabeth I",
-      "Mary I"
-    ],
-    "explanation": "Mary II, James I, William III, Anne, Charles II, Charles I and James II.",
-    "source": "https://en.wikipedia.org/wiki/House_of_Stuart",
-    "bankId": "hand-stuart-monarch-of-england"
-  },
-  {
-    "id": "2026-12-20-r15",
-    "date": "2026-12-20",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "science",
-    "question": "A major tectonic plate",
-    "answers": [
-      [
-        "Pacific Plate",
-        "Pacific"
-      ],
-      [
-        "North American Plate",
-        "North American"
-      ],
-      [
-        "Eurasian Plate",
-        "Eurasian"
-      ],
-      [
-        "African Plate",
-        "African"
-      ],
-      [
-        "Antarctic Plate",
-        "Antarctic"
-      ],
-      [
-        "Indo-Australian Plate",
-        "Indo-Australian",
-        "Australian Plate",
-        "Australian"
-      ],
-      [
-        "South American Plate",
-        "South American"
-      ],
-      [
-        "Indian Plate",
-        "Indian"
-      ]
-    ],
-    "explanation": "Pacific Plate, North American Plate, Eurasian Plate, African Plate, Antarctic Plate, Indo-Australian Plate, South American Plate and Indian Plate.",
-    "source": "https://en.wikipedia.org/wiki/List_of_tectonic_plates",
-    "bankId": "hand-major-tectonic-plate"
-  },
-  {
-    "id": "2026-12-20-r16",
-    "date": "2026-12-20",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film starring Cary Grant",
-    "answers": [
-      "North by Northwest",
-      "Charade",
-      "Notorious",
-      "Bringing Up Baby",
-      [
-        "The Philadelphia Story",
-        "Philadelphia Story"
-      ],
-      "To Catch a Thief",
-      "Suspicion",
-      [
-        "The Awful Truth",
-        "Awful Truth"
-      ],
-      "His Girl Friday",
-      [
-        "An Affair to Remember",
-        "Affair to Remember"
-      ],
-      "Arsenic and Old Lace",
-      "Trumbo",
-      [
-        "She Done Him Wrong",
-        "Lady Lou"
-      ],
-      "Monkey Business",
-      "Only Angels Have Wings",
-      [
-        "The Bishop's Wife",
-        "Bishop's Wife"
-      ],
-      [
-        "The Talk of the Town",
-        "Talk of the Town"
-      ],
-      "Operation Petticoat",
-      [
-        "The Pride and the Passion",
-        "Pride and the Passion"
-      ],
-      "Father Goose",
-      "Gunga Din",
-      "My Favorite Wife",
-      [
-        "Blonde Venus",
-        "'' Blonde Venus ''"
-      ],
-      "Holiday",
-      "Indiscreet",
-      "Penny Serenade",
-      "Alice in Wonderland",
-      "Dead Men Don't Wear Plaid",
-      [
-        "The Grass Is Greener",
-        "Grass Is Greener"
-      ],
-      [
-        "The Bachelor and the Bobby-Soxer",
-        "Bachelor and the Bobby-Soxer",
-        "Bachelor Knight"
-      ],
-      "That Touch of Mink",
-      "Mr. Blandings Builds His Dream House",
-      "None but the Lonely Heart",
-      "Topper",
-      "I Was a Male War Bride",
-      "Houseboat",
-      [
-        "Destination Tokyo",
-        "Destination Tokio"
-      ],
-      [
-        "I'm No Angel",
-        "'''''I'm No Angel'''''"
-      ],
-      "Sylvia Scarlett",
-      "Once Upon a Honeymoon",
-      "That's Entertainment!",
-      "Night and Day",
-      "People Will Talk",
-      "Walk, Don't Run",
-      [
-        "Suzy",
-        "'' Suzy ''"
-      ],
-      "Crisis",
-      "Room for One More",
-      "Every Girl Should Be Married",
-      [
-        "The Toast of New York",
-        "Toast of New York"
-      ],
-      [
-        "The Howards of Virginia",
-        "Howards of Virginia"
-      ],
-      "In Name Only",
-      "Without Reservations",
-      "Ladies Should Listen",
-      "Dream Wife",
-      "Topper Takes a Trip",
-      "Kiss Them for Me",
-      "Big Brown Eyes",
-      [
-        "The Eagle and the Hawk",
-        "Eagle and the Hawk"
-      ],
-      [
-        "Kiss and Make-Up",
-        "Kiss and Make Up"
-      ],
-      "Devil and the Deep",
-      "This Is Elvis",
-      "Mr. Lucky",
-      "Hot Saturday",
-      "This Is the Night",
-      [
-        "Thirty-Day Princess",
-        "Thirty Day Princess"
-      ],
-      "Born to Be Bad",
-      "Wings in the Dark",
-      "Sinners in the Sun",
-      "Enter Madame",
-      [
-        "The Last Outpost",
-        "Last Outpost"
-      ],
-      [
-        "The Amazing Quest of Ernest Bliss",
-        "Amazing Quest of Ernest Bliss",
-        "The Amazing Adventure"
-      ],
-      "Merrily We Go to Hell",
-      "Madame Butterfly",
-      "Wedding Present",
-      "Brother, Can You Spare a Dime?",
-      "Once Upon a Time",
-      [
-        "The Woman Accused",
-        "Woman Accused"
-      ],
-      [
-        "Nearest to Heaven",
-        "Au plus près du paradis"
-      ],
-      [
-        "When You're in Love",
-        "Interlude"
-      ],
-      [
-        "Canciones para después de una guerra",
-        "Canciones para despues de una guerra"
-      ],
-      "Gambling Ship",
-      "Terror in the Aisles",
-      "Singapore Sue",
-      [
-        "Road to Victory",
-        "The Road to Victory"
-      ],
-      "George White's Scandals",
-      "Hollywood Without Make-Up"
-    ],
-    "explanation": "86 answers, including North by Northwest, Charade, Notorious, Bringing Up Baby, The Philadelphia Story, To Catch a Thief.",
-    "source": "https://en.wikipedia.org/wiki/Cary_Grant",
-    "bankId": "actor-cary-grant"
-  },
-  {
-    "id": "2026-12-20-r17",
-    "date": "2026-12-20",
-    "round": 17,
-    "difficulty": "brutal",
     "category": "history",
     "question": "A President of South Africa",
     "answers": [
@@ -997,25 +1109,269 @@
     "bankId": "office-a-president-of-south-africa"
   },
   {
+    "id": "2026-12-20-r13",
+    "date": "2026-12-20",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "science",
+    "question": "One of the three main types of rock",
+    "answers": [
+      "Igneous",
+      "Sedimentary",
+      "Metamorphic"
+    ],
+    "explanation": "Igneous, sedimentary and metamorphic.",
+    "source": "https://en.wikipedia.org/wiki/Rock_(geology)",
+    "bankId": "hand-one-of-the-three-main-types-of-rock"
+  },
+  {
+    "id": "2026-12-20-r14",
+    "date": "2026-12-20",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "nature",
+    "question": "A member of the camel family",
+    "answers": [
+      "Llama",
+      [
+        "Dromedary",
+        "Arabian camel",
+        "Camel"
+      ],
+      [
+        "Bactrian camel",
+        "Bactrian"
+      ],
+      "Guanaco",
+      [
+        "Vicuña",
+        "Vicuna"
+      ],
+      "Alpaca"
+    ],
+    "reject": [
+      "Giraffe"
+    ],
+    "explanation": "Llama, Dromedary, Bactrian camel, Guanaco, Vicuña and Alpaca.",
+    "source": "https://en.wikipedia.org/wiki/Camelid",
+    "bankId": "hand-member-of-the-camel-family"
+  },
+  {
+    "id": "2026-12-20-r15",
+    "date": "2026-12-20",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country that borders Slovenia",
+    "answers": [
+      [
+        "Italy",
+        "Italia",
+        "ITA",
+        "Italian Republic",
+        "Republic of Italy",
+        "IT"
+      ],
+      [
+        "Austria",
+        "Republic of Austria",
+        "AT",
+        "AUT"
+      ],
+      [
+        "Hungary",
+        "HU",
+        "HUN"
+      ],
+      [
+        "Croatia",
+        "RH",
+        "HR",
+        "Republic of Croatia",
+        "CRO",
+        "HRV"
+      ]
+    ],
+    "reject": [
+      "Australia",
+      "Austin",
+      "Asturias"
+    ],
+    "explanation": "4 neighbours: Italy, Austria, Hungary and Croatia.",
+    "source": "https://en.wikipedia.org/wiki/Slovenia",
+    "bankId": "borders-slovenia"
+  },
+  {
+    "id": "2026-12-20-r16",
+    "date": "2026-12-20",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "food & drink",
+    "question": "A spice in Chinese five-spice powder",
+    "answers": [
+      [
+        "Cinnamon",
+        "Cassia",
+        "Chinese cinnamon"
+      ],
+      [
+        "Sichuan pepper",
+        "Szechuan pepper",
+        "Sichuan peppercorns"
+      ],
+      [
+        "Cloves",
+        "Clove"
+      ],
+      [
+        "Star anise",
+        "Anise"
+      ],
+      [
+        "Fennel seeds",
+        "Fennel"
+      ]
+    ],
+    "reject": [
+      "Ginger",
+      "Cumin"
+    ],
+    "explanation": "Cinnamon, Sichuan pepper, Cloves, Star anise and Fennel seeds.",
+    "source": "https://en.wikipedia.org/wiki/Five-spice_powder",
+    "bankId": "hand-spice-in-chinese-five-spice-powder"
+  },
+  {
+    "id": "2026-12-20-r17",
+    "date": "2026-12-20",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "music & film",
+    "question": "An album by U2",
+    "answers": [
+      "The Joshua Tree",
+      "Boy",
+      "October",
+      "Achtung Baby",
+      "No Line on the Horizon",
+      "All That You Can't Leave Behind",
+      "War",
+      "How to Dismantle an Atomic Bomb",
+      "The Unforgettable Fire",
+      "Rattle and Hum",
+      "Zooropa",
+      "Pop",
+      "Songs of Innocence",
+      "Songs of Experience",
+      "Under a Blood Red Sky",
+      "U218 Singles",
+      [
+        "The Best of 1990–2000",
+        "The Best of 1990-2000"
+      ],
+      "The Best of 1980–1990",
+      "Songs of Surrender",
+      "7",
+      "The Complete U2",
+      [
+        "U2.Communication",
+        "U2.COMmunication"
+      ],
+      "The Million Dollar Hotel",
+      "Carnaval de Luz",
+      [
+        "Melon: Remixes for Propaganda",
+        "Remixes for Propaganda"
+      ],
+      [
+        "Zoo TV: Live from Sydney",
+        "Zoo TV",
+        "Live from Sydney"
+      ],
+      [
+        "PopMart: Live from Mexico City",
+        "Live from Mexico City"
+      ],
+      [
+        "Elevation 2001: Live from Boston",
+        "Elevation 2001",
+        "Live from Boston"
+      ],
+      [
+        "Live from Paris",
+        "Live from Paris – Hippodrome de Vincennes, Paris, 4th July 1987"
+      ],
+      "U22",
+      "Medium, Rare & Remastered",
+      "Duals",
+      "Artificial Horizon",
+      "Zoo TV Live",
+      "Live from the Point Depot",
+      [
+        "From the Ground Up: Edge's Picks from U2360°",
+        "From the Ground Up",
+        "Edge's Picks from U2360°"
+      ],
+      [
+        "In the Name of Love: Artists United for Africa",
+        "In the Name of Love",
+        "Artists United for Africa"
+      ],
+      "Early Demos"
+    ],
+    "reject": [
+      "Complete"
+    ],
+    "explanation": "38 answers, including The Joshua Tree, Boy, October, Achtung Baby, No Line on the Horizon, All That You Can't Leave Behind.",
+    "source": "https://en.wikipedia.org/wiki/U2_discography",
+    "bankId": "album-u2"
+  },
+  {
     "id": "2026-12-20-r18",
     "date": "2026-12-20",
     "round": 18,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Dua Lipa",
+    "category": "geography",
+    "question": "A member of the European Free Trade Association (EFTA)",
     "answers": [
-      "Future Nostalgia",
-      "Radical Optimism",
-      "Club Future Nostalgia",
       [
-        "Live from the Royal Albert Hall",
-        "Live at the Royal Albert Hall"
+        "Norway",
+        "NOR",
+        "NO",
+        "Kingdom of Norway"
       ],
-      "Deezer Sessions"
+      [
+        "Switzerland",
+        "Swiss",
+        "CH",
+        "Confoederatio Helvetica",
+        "SUI",
+        "Swiss Confederation",
+        "CHE",
+        "Schweizerische Eidgenossenschaft"
+      ],
+      [
+        "Iceland",
+        "Ysland",
+        "Icelandic republic",
+        "Isl.",
+        "Republic of Iceland",
+        "IS",
+        "ISL"
+      ],
+      [
+        "Liechtenstein",
+        "FL",
+        "Principality of Liechtenstein",
+        "LI",
+        "LIE"
+      ]
     ],
-    "explanation": "Future Nostalgia, Radical Optimism, Club Future Nostalgia, Live from the Royal Albert Hall and Deezer Sessions.",
-    "source": "https://en.wikipedia.org/wiki/Dua_Lipa_discography",
-    "bankId": "album-dua-lipa"
+    "reject": [
+      "Ireland"
+    ],
+    "explanation": "Norway, Switzerland, Iceland and Liechtenstein.",
+    "source": "https://en.wikipedia.org/wiki/European_Free_Trade_Association",
+    "bankId": "org-a-member-of-the-european-free-trade-association-efta"
   },
   {
     "id": "2026-12-20-r19",
@@ -1023,73 +1379,123 @@
     "round": 19,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "An album by Kate Bush",
+    "question": "A member of Beastie Boys",
     "answers": [
-      "Hounds of Love",
       [
-        "The Kick Inside",
-        "EMC 3223"
+        "Rick Rubin",
+        "Rubin",
+        "DJ Double R",
+        "Frederick Jay Rubin",
+        "Frederick Rubin"
       ],
-      "The Dreaming",
-      "Never for Ever",
       [
-        "Lionheart",
-        "EMA 787"
+        "Adam Yauch",
+        "MCA",
+        "MC Adam",
+        "Nathanial Hörnblowér",
+        "Adam Nathaniel Yauch",
+        "Yauch"
       ],
-      "50 Words for Snow",
-      "The Sensual World",
-      "Aerial",
-      "The Red Shoes",
-      "Director's Cut",
-      "The Whole Story",
-      "Live at Hammersmith Odeon",
-      "Before the Dawn",
       [
-        "This Woman's Work: Anthology 1978–1990",
-        "This Woman's Work",
-        "Anthology 1978–1990"
+        "Ad-Rock",
+        "Adam Horowitz",
+        "41 Small Stars",
+        "Ad Rock",
+        "Adam Horovitz",
+        "Adam O'Keefe",
+        "DJ Ham & Cheese On Rye",
+        "King Ad-Rock",
+        "Adam Keefe Horovitz"
       ],
-      "The Other Sides"
+      [
+        "Mike D",
+        "Michael Diamond",
+        "Michael Louis Diamond"
+      ],
+      [
+        "Money Mark",
+        "Mark Ramos Nishita",
+        "Mark"
+      ],
+      [
+        "Eric Bobo",
+        "Eric \"Bobo\" Correa",
+        "Eric Correa",
+        "Bobo"
+      ],
+      [
+        "Mix Master Mike",
+        "Michael Schwartz",
+        "Mixmaster Mike",
+        "Mike"
+      ],
+      [
+        "John Berry",
+        "John Berry IV",
+        "Berry"
+      ],
+      [
+        "Doctor Dré",
+        "Andre A. Brown",
+        "Doctor Dre",
+        "Dré"
+      ],
+      [
+        "DJ Hurricane",
+        "Wendell Fite",
+        "Wendell Timothy Fite",
+        "Hurricane"
+      ],
+      [
+        "Kate Schellenbach",
+        "Schellenbach"
+      ],
+      [
+        "Alfredo Ortiz",
+        "Ortiz"
+      ]
     ],
-    "explanation": "15 answers, including Hounds of Love, The Kick Inside, The Dreaming, Never for Ever, Lionheart, 50 Words for Snow.",
-    "source": "https://en.wikipedia.org/wiki/Kate_Bush_discography",
-    "bankId": "album-kate-bush"
+    "reject": [
+      "Bono"
+    ],
+    "explanation": "12 answers, including Rick Rubin, Adam Yauch, Ad-Rock, Mike D, Money Mark, Eric Bobo.",
+    "source": "https://en.wikipedia.org/wiki/Beastie_Boys",
+    "bankId": "band-beastie-boys"
   },
   {
     "id": "2026-12-20-r20",
     "date": "2026-12-20",
     "round": 20,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country the Orange flows through",
+    "category": "music & film",
+    "question": "A film directed by Sofia Coppola",
     "answers": [
+      "Lost in Translation",
+      "Marie Antoinette",
       [
-        "South Africa",
-        "SA",
-        "RSA",
-        "R.S.A.",
-        "Republic of South Africa",
-        "ZA",
-        "ZAF"
+        "The Virgin Suicides",
+        "Virgin Suicides"
       ],
       [
-        "Namibia",
-        "Republic of Namibia",
-        "NA",
-        "NAM"
+        "The Bling Ring",
+        "Bling Ring"
       ],
       [
-        "Lesotho",
-        "Kingdom of Lesotho",
-        "LES",
-        "The Mountain Kingdom"
-      ]
+        "The Beguiled",
+        "Beguiled"
+      ],
+      "Priscilla",
+      "Somewhere",
+      "On the Rocks",
+      [
+        "A Very Murray Christmas",
+        "Very Murray Christmas"
+      ],
+      "Lick the Star",
+      "Marc by Sofia"
     ],
-    "reject": [
-      "South America"
-    ],
-    "explanation": "South Africa, Namibia and Lesotho.",
-    "source": "https://en.wikipedia.org/wiki/Orange_River",
-    "bankId": "river-orange-river"
+    "explanation": "11 answers, including Lost in Translation, Marie Antoinette, The Virgin Suicides, The Bling Ring, The Beguiled, Priscilla.",
+    "source": "https://en.wikipedia.org/wiki/Sofia_Coppola",
+    "bankId": "director-sofia-coppola"
   }
 ]

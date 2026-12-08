@@ -90,7 +90,9 @@ async function generated() {
     for (const q of qs) {
       if (DROP[q.id]) continue;
       if (REMOVE[q.id]) q.answers = q.answers.filter(a => !REMOVE[q.id].includes(a.display));
-      const subject = ["director", "actor", "album", "author", "painter", "architect", "opera", "band"].includes(q.family) ? q.topic : null;
+      // Albums are left alone: a self-titled album ("Led Zeppelin IV", "Taylor Swift") is a right answer, and marking it
+      // wrong is worse than the prompt hinting at it.
+      const subject = ["director", "actor", "author", "painter", "architect", "opera", "band"].includes(q.family) ? q.topic : null;
       out.push(self(q, subject));
     }
   }

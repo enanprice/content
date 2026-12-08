@@ -4,253 +4,359 @@
     "date": "2026-12-27",
     "round": 1,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film starring Anne Hathaway",
+    "category": "sport & games",
+    "question": "A city that has hosted the Summer Olympics",
     "answers": [
-      "Interstellar",
-      "Brokeback Mountain",
-      "Alice in Wonderland",
+      "Paris",
+      "London",
+      "Rome",
+      "Moscow",
+      "Berlin",
+      "Beijing",
+      "Tokyo",
       [
-        "The Dark Knight Rises",
-        "Dark Knight Rises"
+        "Rio de Janeiro",
+        "Rio"
       ],
+      "Helsinki",
+      "Athens",
+      "Amsterdam",
       [
-        "The Odyssey",
-        "Odyssey"
+        "Los Angeles",
+        "LA"
       ],
-      "The Devil Wears Prada",
+      "Stockholm",
+      "Sydney",
+      "Mexico City",
+      "Seoul",
+      "Barcelona",
+      "Munich",
+      "Melbourne",
+      "Atlanta",
+      "Montreal",
+      "Antwerp",
       [
-        "Alice Through the Looking Glass",
-        "Through the Looking Glass",
-        "Alice in Wonderland 2"
-      ],
-      [
-        "Les Misérables",
-        "Les Miserables",
-        "Miserables",
-        "Misérables"
-      ],
-      "Valentine's Day",
-      [
-        "The Princess Diaries",
-        "Princess Diaries"
-      ],
-      [
-        "Ocean's 8",
-        "Ocean's Eight",
-        "Oceans 8",
-        "Oceans Eight"
-      ],
-      [
-        "The Intern",
-        "Intern"
-      ],
-      "Get Smart",
-      "Bride Wars",
-      [
-        "The Princess Diaries 2: Royal Engagement",
-        "Princess Diaries 2: Royal Engagement",
-        "The Princess Diaries 2",
-        "Royal Engagement"
-      ],
-      [
-        "Don Jon",
-        "Don Juan",
-        "Don John",
-        "Don Jon's Addiction"
-      ],
-      [
-        "Love & Other Drugs",
-        "Love and Other Drugs",
-        "Love And Other Drugs"
-      ],
-      "Becoming Jane",
-      "The Devil Wears Prada 2",
-      [
-        "The Witches",
-        "Witches",
-        "Roald Dahl's The Witches"
-      ],
-      "One Day",
-      "Rachel Getting Married",
-      [
-        "The End of Oak Street",
-        "Flowervale Street"
-      ],
-      [
-        "The Hustle",
-        "Nasty Women"
-      ],
-      "Ella Enchanted",
-      [
-        "Dark Waters",
-        "Dry Run"
-      ],
-      "Passengers",
-      "Serenity",
-      "Verity",
-      "Havoc",
-      "The Idea of You",
-      "Colossal",
-      "Locked Down",
-      "Armageddon Time",
-      "Nicholas Nickleby",
-      "She Came to Me",
-      "Mother Mary",
-      "The Last Thing He Wanted",
-      [
-        "Mothers' Instinct",
-        "Mothers’ Instinct"
-      ],
-      [
-        "The Other Side of Heaven",
-        "Other Side of Heaven"
-      ],
-      "Eileen",
-      "Song One",
-      [
-        "Get Smart's Bruce and Lloyd: Out of Control",
-        "Get Smart's Bruce and Lloyd Out of Control",
-        "Get Smart's Bruce and Lloyd",
-        "Out of Control"
-      ],
-      "Alone at Dawn",
-      [
-        "Valentino: The Last Emperor",
-        "The Last Emperor"
+        "St. Louis",
+        "St Louis",
+        "Saint Louis"
       ]
     ],
     "reject": [
-      "Dark Matter",
-      "Mother's Day"
+      "Manchester",
+      "Madrid",
+      "Istanbul"
     ],
-    "explanation": "45 answers, including Interstellar, Brokeback Mountain, Alice in Wonderland, The Dark Knight Rises, The Odyssey, The Devil Wears Prada.",
-    "source": "https://en.wikipedia.org/wiki/Anne_Hathaway",
-    "bankId": "actor-anne-hathaway"
+    "explanation": "23 cities; London, Paris, Athens, Los Angeles and Tokyo more than once.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities",
+    "bankId": "hand-city-that-has-hosted-the-summer-olympics"
   },
   {
     "id": "2026-12-27-r02",
     "date": "2026-12-27",
     "round": 2,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A national capital city beginning with G",
+    "category": "history",
+    "question": "A Japanese city hit by an atomic bomb",
     "answers": [
-      [
-        "Gaborone",
-        "Gabs",
-        "Gaberones",
-        "Motse-Mshate"
-      ],
-      [
-        "Guatemala City",
-        "Guatemala",
-        "City of Guatemala",
-        "Guate",
-        "New Guatemala of Assumption",
-        "Nueva Guatemala de la Asunción",
-        "Ciudad de Guatemala"
-      ],
-      [
-        "Georgetown",
-        "Georgetown, Guyana",
-        "Garden City of the Caribbean"
-      ],
-      [
-        "Gitega",
-        "Kitega"
-      ]
+      "Hiroshima",
+      "Nagasaki"
     ],
-    "explanation": "Gaborone, Guatemala City, Georgetown and Gitega.",
-    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
-    "bankId": "capital-letter-g"
+    "reject": [
+      "Tokyo",
+      "Kyoto"
+    ],
+    "explanation": "Hiroshima and Nagasaki, in August 1945.",
+    "source": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+    "bankId": "hand-japanese-city-hit-by-an-atomic-bomb"
   },
   {
     "id": "2026-12-27-r03",
     "date": "2026-12-27",
     "round": 3,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A Benelux country",
+    "category": "sport & games",
+    "question": "A country that has hosted the men's FIFA World Cup",
     "answers": [
-      "Belgium",
+      "France",
       [
-        "Netherlands",
-        "Holland",
-        "The Netherlands"
+        "United States",
+        "USA",
+        "US",
+        "America"
       ],
-      "Luxembourg"
+      "Russia",
+      "Japan",
+      "Italy",
+      [
+        "Germany",
+        "West Germany"
+      ],
+      "Mexico",
+      "Canada",
+      "Spain",
+      "Brazil",
+      "Switzerland",
+      "Chile",
+      "Argentina",
+      "Sweden",
+      "South Africa",
+      [
+        "South Korea",
+        "Korea"
+      ],
+      [
+        "England",
+        "United Kingdom",
+        "UK"
+      ],
+      "Uruguay",
+      "Qatar"
     ],
     "reject": [
-      "Denmark"
+      "Australia"
     ],
-    "explanation": "Belgium, the Netherlands and Luxembourg.",
-    "source": "https://en.wikipedia.org/wiki/Benelux",
-    "bankId": "hand-benelux-country"
+    "explanation": "From Uruguay in 1930 to Canada, Mexico and the US in 2026.",
+    "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts",
+    "bankId": "hand-country-that-has-hosted-the-mens-fifa-world-cup"
   },
   {
     "id": "2026-12-27-r04",
     "date": "2026-12-27",
     "round": 4,
     "difficulty": "easy",
-    "category": "science",
-    "question": "An astronaut on Apollo 11",
+    "category": "words",
+    "question": "A Shakespeare tragedy",
     "answers": [
+      "Julius Caesar",
+      "Hamlet",
+      "Romeo and Juliet",
+      "Macbeth",
+      "Othello",
       [
-        "Neil Armstrong",
-        "Armstrong"
+        "King Lear",
+        "Lear"
       ],
-      [
-        "Buzz Aldrin",
-        "Aldrin",
-        "Edwin Aldrin"
-      ],
-      [
-        "Michael Collins",
-        "Collins"
-      ]
+      "Antony and Cleopatra",
+      "Coriolanus",
+      "Titus Andronicus",
+      "Timon of Athens",
+      "Troilus and Cressida"
     ],
     "reject": [
-      "Yuri Gagarin",
-      "John Glenn"
+      "The Tempest"
     ],
-    "explanation": "Neil Armstrong, Buzz Aldrin and Michael Collins.",
-    "source": "https://en.wikipedia.org/wiki/Apollo_11",
-    "bankId": "hand-astronaut-on-apollo-11"
+    "explanation": "Hamlet, Macbeth, Othello, King Lear and Romeo and Juliet among them.",
+    "source": "https://en.wikipedia.org/wiki/Shakespearean_tragedy",
+    "bankId": "hand-shakespeare-tragedy"
   },
   {
     "id": "2026-12-27-r05",
     "date": "2026-12-27",
     "round": 5,
     "difficulty": "easy",
-    "category": "food & drink",
-    "question": "A topping on a pizza Margherita",
+    "category": "books",
+    "question": "A book by George Orwell",
     "answers": [
       [
-        "Tomato",
-        "Tomatoes",
-        "Tomato sauce"
+        "Nineteen Eighty-Four",
+        "1984"
       ],
-      "Basil",
-      "Olive oil",
       [
-        "Mozzarella",
-        "Cheese"
-      ]
+        "Animal Farm",
+        "Animal Farm: A Fairy Story",
+        "The Animal Farm"
+      ],
+      "Homage to Catalonia",
+      "Down and Out in Paris and London",
+      "Burmese Days",
+      "Coming Up for Air",
+      "Keep the Aspidistra Flying",
+      "A Clergyman's Daughter",
+      [
+        "Politics and the English Language",
+        "\"Politics and the English Language\""
+      ],
+      "Shooting an Elephant",
+      "A Nice Cup of Tea",
+      "Why I Write",
+      "Notes on Nationalism",
+      "Critical Essays",
+      "Decline of the English Murder",
+      "Inside the Whale and Other Essays"
     ],
-    "reject": [
-      "Pepperoni",
-      "Ham"
-    ],
-    "explanation": "Tomato, mozzarella and basil: the colours of the Italian flag.",
-    "source": "https://en.wikipedia.org/wiki/Pizza_Margherita",
-    "bankId": "hand-topping-on-a-pizza-margherita"
+    "explanation": "16 answers, including Nineteen Eighty-Four, Animal Farm, Homage to Catalonia, Down and Out in Paris and London, Burmese Days, Coming Up for Air.",
+    "source": "https://en.wikipedia.org/wiki/George_Orwell_bibliography",
+    "bankId": "author-george-orwell"
   },
   {
     "id": "2026-12-27-r06",
     "date": "2026-12-27",
     "round": 6,
     "difficulty": "medium",
+    "category": "history",
+    "question": "A US president who was assassinated",
+    "answers": [
+      [
+        "Abraham Lincoln",
+        "Lincoln"
+      ],
+      [
+        "John F. Kennedy",
+        "Kennedy",
+        "JFK",
+        "John Kennedy"
+      ],
+      [
+        "William McKinley",
+        "McKinley"
+      ],
+      [
+        "James Garfield",
+        "Garfield",
+        "James A. Garfield"
+      ]
+    ],
+    "reject": [
+      "Ronald Reagan",
+      "Donald Trump"
+    ],
+    "explanation": "Lincoln, Garfield, McKinley and Kennedy.",
+    "source": "https://en.wikipedia.org/wiki/List_of_United_States_presidential_assassination_attempts_and_plots",
+    "bankId": "hand-us-president-who-was-assassinated"
+  },
+  {
+    "id": "2026-12-27-r07",
+    "date": "2026-12-27",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "food & drink",
+    "question": "An ingredient in a classic martini",
+    "answers": [
+      "Gin",
+      [
+        "Vermouth",
+        "Dry vermouth"
+      ]
+    ],
+    "reject": [
+      "Vodka"
+    ],
+    "explanation": "Gin and vermouth (vodka makes it a vodka martini).",
+    "source": "https://en.wikipedia.org/wiki/Martini_(cocktail)",
+    "bankId": "hand-ingredient-in-a-classic-martini"
+  },
+  {
+    "id": "2026-12-27-r08",
+    "date": "2026-12-27",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "words",
+    "question": "A country where Swedish is an official language",
+    "answers": [
+      [
+        "Finland",
+        "Suomi",
+        "Finnia",
+        "Land of Thousand Lakes",
+        "Republic of Finland",
+        "Republiken Finland",
+        "Suomen tasavalta",
+        "FI",
+        "FIN"
+      ],
+      [
+        "Sweden",
+        "Kingdom of Sweden",
+        "SE",
+        "Swedish Kingdom",
+        "SWE"
+      ]
+    ],
+    "explanation": "Finland and Sweden.",
+    "source": "https://en.wikipedia.org/wiki/Swedish_language",
+    "bankId": "language-swedish"
+  },
+  {
+    "id": "2026-12-27-r09",
+    "date": "2026-12-27",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "history",
+    "question": "A leader of the Soviet Union",
+    "answers": [
+      [
+        "Vladimir Lenin",
+        "Lenin"
+      ],
+      [
+        "Joseph Stalin",
+        "Stalin"
+      ],
+      [
+        "Mikhail Gorbachev",
+        "Gorbachev"
+      ],
+      [
+        "Nikita Khrushchev",
+        "Khrushchev"
+      ],
+      [
+        "Leonid Brezhnev",
+        "Brezhnev"
+      ],
+      [
+        "Yuri Andropov",
+        "Andropov"
+      ],
+      [
+        "Konstantin Chernenko",
+        "Chernenko"
+      ],
+      [
+        "Georgy Malenkov",
+        "Malenkov"
+      ]
+    ],
+    "reject": [
+      "Putin",
+      "Yeltsin",
+      "Trotsky"
+    ],
+    "explanation": "Vladimir Lenin, Joseph Stalin, Mikhail Gorbachev, Nikita Khrushchev, Leonid Brezhnev, Yuri Andropov, Konstantin Chernenko and Georgy Malenkov.",
+    "source": "https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union",
+    "bankId": "hand-leader-of-the-soviet-union"
+  },
+  {
+    "id": "2026-12-27-r10",
+    "date": "2026-12-27",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "A type of human tooth",
+    "answers": [
+      "Incisor",
+      [
+        "Premolar",
+        "Bicuspid"
+      ],
+      [
+        "Canine",
+        "Eye tooth"
+      ],
+      [
+        "Molar",
+        "Wisdom tooth"
+      ]
+    ],
+    "explanation": "Incisors, canines, premolars and molars.",
+    "source": "https://en.wikipedia.org/wiki/Human_tooth",
+    "bankId": "hand-type-of-human-tooth"
+  },
+  {
+    "id": "2026-12-27-r11",
+    "date": "2026-12-27",
+    "round": 11,
+    "difficulty": "hard",
     "category": "sport & games",
     "question": "A Formula One world champion of the 1990s",
     "answers": [
@@ -289,660 +395,459 @@
     "bankId": "hand-formula-one-world-champion-of-the-1990s"
   },
   {
-    "id": "2026-12-27-r07",
-    "date": "2026-12-27",
-    "round": 7,
-    "difficulty": "medium",
-    "category": "geography",
-    "question": "A country the Andes run through",
-    "answers": [
-      "Chile",
-      "Argentina",
-      "Colombia",
-      "Venezuela",
-      "Peru",
-      "Ecuador",
-      "Bolivia"
-    ],
-    "reject": [
-      "Brazil",
-      "Uruguay",
-      "Paraguay",
-      "Colombo",
-      "Columbia"
-    ],
-    "explanation": "Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina.",
-    "source": "https://en.wikipedia.org/wiki/Andes",
-    "bankId": "hand-country-the-andes-run-through"
-  },
-  {
-    "id": "2026-12-27-r08",
-    "date": "2026-12-27",
-    "round": 8,
-    "difficulty": "medium",
-    "category": "history",
-    "question": "A Labour prime minister",
-    "answers": [
-      [
-        "Tony Blair",
-        "Blair"
-      ],
-      [
-        "Gordon Brown",
-        "Brown"
-      ],
-      [
-        "Keir Starmer",
-        "Starmer"
-      ],
-      [
-        "Clement Attlee",
-        "Attlee"
-      ],
-      [
-        "Harold Wilson",
-        "Wilson"
-      ],
-      [
-        "James Callaghan",
-        "Callaghan"
-      ],
-      [
-        "Ramsay MacDonald",
-        "MacDonald"
-      ]
-    ],
-    "reject": [
-      "Neil Kinnock",
-      "Jeremy Corbyn",
-      "Michael Foot"
-    ],
-    "explanation": "Tony Blair, Gordon Brown, Keir Starmer, Clement Attlee, Harold Wilson, James Callaghan and Ramsay MacDonald.",
-    "source": "https://en.wikipedia.org/wiki/Labour_Party_(UK)",
-    "bankId": "hand-labour-prime-minister"
-  },
-  {
-    "id": "2026-12-27-r09",
-    "date": "2026-12-27",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "science",
-    "question": "A bone in the human leg",
-    "answers": [
-      [
-        "Femur",
-        "Thigh bone"
-      ],
-      [
-        "Tibia",
-        "Shin bone",
-        "Shinbone"
-      ],
-      [
-        "Patella",
-        "Kneecap",
-        "Knee cap"
-      ],
-      "Fibula"
-    ],
-    "reject": [
-      "Humerus",
-      "Ulna"
-    ],
-    "explanation": "The femur, the patella, and the tibia and fibula below the knee.",
-    "source": "https://en.wikipedia.org/wiki/Human_leg",
-    "bankId": "hand-bone-in-the-human-leg"
-  },
-  {
-    "id": "2026-12-27-r10",
-    "date": "2026-12-27",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "maths & logic",
-    "question": "A polygon named for its number of sides (3 to 10)",
-    "answers": [
-      "Triangle",
-      "Quadrilateral",
-      "Pentagon",
-      "Hexagon",
-      "Octagon",
-      [
-        "Heptagon",
-        "Septagon"
-      ],
-      "Decagon",
-      [
-        "Nonagon",
-        "Enneagon"
-      ]
-    ],
-    "reject": [
-      "Square",
-      "Rectangle"
-    ],
-    "explanation": "Triangle, Quadrilateral, Pentagon, Hexagon, Octagon, Heptagon, Decagon and Nonagon.",
-    "source": "https://en.wikipedia.org/wiki/Polygon",
-    "bankId": "hand-polygon-named-for-its-number-of-sides-3-to-10"
-  },
-  {
-    "id": "2026-12-27-r11",
-    "date": "2026-12-27",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "sport & games",
-    "question": "A British Formula One world champion before 2026",
-    "answers": [
-      [
-        "Lewis Hamilton",
-        "Hamilton"
-      ],
-      [
-        "Jenson Button",
-        "Button"
-      ],
-      [
-        "Jackie Stewart",
-        "Stewart"
-      ],
-      [
-        "Lando Norris",
-        "Norris"
-      ],
-      "Damon Hill",
-      [
-        "James Hunt",
-        "Hunt"
-      ],
-      [
-        "Nigel Mansell",
-        "Mansell"
-      ],
-      [
-        "Mike Hawthorn",
-        "Hawthorn"
-      ],
-      [
-        "Jim Clark",
-        "Clark"
-      ],
-      "Graham Hill",
-      [
-        "John Surtees",
-        "Surtees"
-      ]
-    ],
-    "reject": [
-      "Stirling Moss",
-      "David Coulthard"
-    ],
-    "explanation": "Eleven, from Mike Hawthorn in 1958 to Lando Norris in 2025. Stirling Moss never won it.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
-    "bankId": "hand-british-formula-one-world-champion-before-2026"
-  },
-  {
     "id": "2026-12-27-r12",
     "date": "2026-12-27",
     "round": 12,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Dwayne Johnson",
+    "category": "sport & games",
+    "question": "An event in the heptathlon",
     "answers": [
+      "High jump",
+      "Long jump",
       [
-        "Furious 7",
-        "Fast & Furious 7",
-        "Fast & the Furious 7",
-        "Fast and Furious 7",
-        "Fast and the Furious 7",
-        "Furious Seven"
+        "Shot put",
+        "Shot"
       ],
       [
-        "Fast Five",
-        "Fast & Furious 5",
-        "Fast & Furious 5: Rio Heist"
+        "Javelin throw",
+        "Javelin"
       ],
       [
-        "The Fate of the Furious",
-        "F8",
-        "F8 of the Furious",
-        "Fast & Furious 8",
-        "Fast 8",
-        "Fast and Furious 8",
-        "Fate of the Furious",
-        "Furious 8"
+        "200 metres",
+        "200m"
       ],
       [
-        "The Mummy Returns",
-        "Mummy Returns"
+        "800 metres",
+        "800m"
       ],
       [
-        "Fast & Furious 6",
-        "F&F 6",
-        "Fast Six",
-        "FF6"
-      ],
-      [
-        "Jumanji: Welcome to the Jungle",
-        "Jumanji",
-        "Welcome to the Jungle",
-        "Jumanji - Welcome to the Jungle",
-        "Jumanji 2",
-        "Jumanji Welcome to the Jungle"
-      ],
-      [
-        "Hobbs & Shaw",
-        "Fast & Furious Presents: Hobbs & Shaw",
-        "Fast & Furious Presents: Hobbs and Shaw",
-        "Fast and Furious Presents: Hobbs & Shaw",
-        "Fast and Furious Presents: Hobbs and Shaw",
-        "Hobbs and Shaw"
-      ],
-      [
-        "Jumanji: The Next Level",
-        "Jumanji 3",
-        "The Next Level"
-      ],
-      "San Andreas",
-      "Baywatch",
-      "Black Adam",
-      [
-        "The Scorpion King",
-        "Scorpion King"
-      ],
-      "Get Smart",
-      [
-        "G.I. Joe: Retaliation",
-        "G.I. Joe 2",
-        "G.I. Joe"
-      ],
-      "Hercules",
-      "Doom",
-      "Central Intelligence",
-      [
-        "The Rundown",
-        "Rundown"
-      ],
-      "Rampage",
-      [
-        "The Other Guys",
-        "Other Guys"
-      ],
-      [
-        "Journey 2: The Mysterious Island",
-        "Journey 2",
-        "The Mysterious Island"
-      ],
-      "Pain & Gain",
-      "Jungle Cruise",
-      [
-        "Skyscraper",
-        "Sky Scraper"
-      ],
-      "Red One",
-      "Red Notice",
-      [
-        "Moana",
-        "Oceania",
-        "Vaiana"
-      ],
-      [
-        "Race to Witch Mountain",
-        "Witch Mountain"
-      ],
-      "Snitch",
-      "Faster",
-      [
-        "The Game Plan",
-        "Game Plan"
-      ],
-      "Be Cool",
-      "Walking Tall",
-      "Tooth Fairy",
-      "Southland Tales",
-      "You Again",
-      "The Smashing Machine",
-      "Empire State",
-      "Jem and the Holograms",
-      [
-        "Jumanji: Open World",
-        "Open World"
-      ],
-      "Gridiron Gang",
-      "Fighting with My Family",
-      [
-        "Reno 911!: Miami",
-        "Reno 911!"
-      ],
-      [
-        "Fast Forever",
-        "Fast and Furious XI",
-        "Fast X: Part 2",
-        "Fast 11",
-        "Fast XI"
-      ],
-      [
-        "Why Did I Get Married Too?",
-        "Tyler Perry's Why Did I Get Married Too?"
-      ],
-      "Beyond the Mat",
-      "Longshot",
-      "Lennon or McCartney",
-      [
-        "A Trip to Unicorn Island",
-        "Trip to Unicorn Island"
+        "100 metres hurdles",
+        "100m hurdles",
+        "Hurdles"
       ]
     ],
     "reject": [
-      "Snatch",
-      "The Bad Batch",
-      "Ocean's 8",
-      "The Doors",
-      "Rampart"
+      "Pole vault",
+      "Discus",
+      "Triple jump"
     ],
-    "explanation": "49 answers, including Furious 7, Fast Five, The Fate of the Furious, The Mummy Returns, Fast & Furious 6, Jumanji: Welcome to the Jungle.",
-    "source": "https://en.wikipedia.org/wiki/Dwayne_Johnson_filmography",
-    "bankId": "actor-dwayne-johnson"
+    "explanation": "High jump, Long jump, Shot put, Javelin throw, 200 metres, 800 metres and 100 metres hurdles.",
+    "source": "https://en.wikipedia.org/wiki/Heptathlon",
+    "bankId": "hand-event-in-the-heptathlon"
   },
   {
     "id": "2026-12-27-r13",
     "date": "2026-12-27",
     "round": 13,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film directed by Clint Eastwood",
+    "category": "science",
+    "question": "A type of cloud",
     "answers": [
-      "Million Dollar Baby",
-      "Unforgiven",
-      "Gran Torino",
-      "Mystic River",
-      "American Sniper",
-      "Letters from Iwo Jima",
-      "Changeling",
-      [
-        "The Bridges of Madison County",
-        "Bridges of Madison County"
-      ],
-      [
-        "Sully",
-        "Sully: Miracle on the Hudson"
-      ],
-      [
-        "J. Edgar",
-        "'' J. Edgar ''"
-      ],
-      "Invictus",
-      "Absolute Power",
-      [
-        "The Outlaw Josey Wales",
-        "Outlaw Josey Wales"
-      ],
-      "Flags of Our Fathers",
-      [
-        "A Perfect World",
-        "Perfect World"
-      ],
-      "Sudden Impact",
-      "Space Cowboys",
-      [
-        "The Eiger Sanction",
-        "Eiger Sanction"
-      ],
-      "Pale Rider",
-      "Blood Work",
-      "Heartbreak Ridge",
-      "Hereafter",
-      "Firefox",
-      "The Mule",
-      "High Plains Drifter",
-      [
-        "The 15:17 to Paris",
-        "15:17 to Paris",
-        "The 1517 to Paris"
-      ],
-      [
-        "Richard Jewell",
-        "The Ballad of Richard Jewell"
-      ],
-      "True Crime",
-      "White Hunter Black Heart",
-      "Play Misty for Me",
-      [
-        "The Gauntlet",
-        "Gauntlet"
-      ],
-      "Bronco Billy",
-      "Midnight in the Garden of Good and Evil",
-      "Jersey Boys",
-      "Bird",
-      "Cry Macho",
-      [
-        "Juror No. 2",
-        "Juror #2",
-        "Juror number 2"
-      ],
-      [
-        "The Rookie",
-        "Rookie"
-      ],
-      [
-        "Honkytonk Man",
-        "Honky Tonk Man"
-      ],
-      "Breezy",
-      "Piano Blues"
+      "Cirrus",
+      "Cirrocumulus",
+      "Cirrostratus",
+      "Altocumulus",
+      "Altostratus",
+      "Nimbostratus",
+      "Stratocumulus",
+      "Stratus",
+      "Cumulus",
+      "Cumulonimbus"
     ],
-    "explanation": "41 answers, including Million Dollar Baby, Unforgiven, Gran Torino, Mystic River, American Sniper, Letters from Iwo Jima.",
-    "source": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
-    "bankId": "director-clint-eastwood"
+    "reject": [
+      "Nimbus"
+    ],
+    "explanation": "10 answers, including Cirrus, Cirrocumulus, Cirrostratus, Altocumulus, Altostratus, Nimbostratus.",
+    "source": "https://en.wikipedia.org/wiki/List_of_cloud_types",
+    "bankId": "hand-type-of-cloud"
   },
   {
     "id": "2026-12-27-r14",
     "date": "2026-12-27",
     "round": 14,
     "difficulty": "hard",
-    "category": "words",
-    "question": "A day of the week named after a Norse god",
+    "category": "music & film",
+    "question": "A film starring Sigourney Weaver",
     "answers": [
-      "Tuesday",
-      "Thursday",
-      "Friday",
-      "Wednesday"
+      [
+        "Avatar",
+        "Avatar 1",
+        "James Cameron's Avatar"
+      ],
+      "Alien",
+      [
+        "Avatar: The Way of Water",
+        "Avatar II",
+        "Avatar 2",
+        "Avatar 2: The Way of Water",
+        "The Way of Water"
+      ],
+      "Aliens",
+      "Annie Hall",
+      [
+        "Ghostbusters",
+        "Ghostbusters: Answer the Call"
+      ],
+      [
+        "Avatar: Fire and Ash",
+        "Avatar 3",
+        "Avatar III",
+        "Fire and Ash"
+      ],
+      [
+        "Alien 3",
+        "Alien III",
+        "Alien3",
+        "Alien³",
+        "ALIEN³"
+      ],
+      [
+        "The Village",
+        "Village"
+      ],
+      [
+        "Alien Resurrection",
+        "Alien: Resurrection"
+      ],
+      [
+        "Exodus: Gods and Kings",
+        "Gods and Kings"
+      ],
+      [
+        "The Cabin in the Woods",
+        "Cabin in the Woods"
+      ],
+      "Chappie",
+      [
+        "Ghostbusters II",
+        "Ghostbusters 2"
+      ],
+      [
+        "1492: Conquest of Paradise",
+        "1492 – Conquest of Paradise",
+        "Conquest of Paradise"
+      ],
+      [
+        "Ghostbusters: Afterlife",
+        "Ghostbusters 3",
+        "Ghostbusters Afterlife",
+        "Ghostbusters: From Beyond",
+        "Ghostbusters: Legacy"
+      ],
+      "Working Girl",
+      [
+        "The Year of Living Dangerously",
+        "Year of Living Dangerously"
+      ],
+      "Abduction",
+      "Vantage Point",
+      "Galaxy Quest",
+      "Prayers for Bobby",
+      "Gorillas in the Mist",
+      [
+        "A Monster Calls",
+        "Monster Calls"
+      ],
+      "Dave",
+      "Paul",
+      [
+        "The Mandalorian and Grogu",
+        "The Mandalorian & Grogu",
+        "Star Wars: The Mandalorian and Grogu",
+        "Mandalorian & Grogu"
+      ],
+      "Copycat",
+      [
+        "The Ice Storm",
+        "Ice Storm"
+      ],
+      [
+        "The Cold Light of Day",
+        "Luz fría del día"
+      ],
+      "Heartbreakers",
+      "Infamous",
+      "Be Kind Rewind",
+      "Holes",
+      [
+        "Death and the Maiden",
+        "Death and Maiden"
+      ],
+      [
+        "Avatar 4",
+        "Avatar IV"
+      ],
+      "Baby Mama",
+      "The Gorge",
+      "You Again",
+      "Red Lights",
+      [
+        "The Meyerowitz Stories",
+        "Meyerowitz Stories",
+        "The Meyerowitz Stories: New and Selected",
+        "Yeh Din Ka Kissa"
+      ],
+      "Snow Cake",
+      [
+        "Snow White: A Tale of Terror",
+        "Snow White",
+        "A Tale of Terror"
+      ],
+      "Rampart",
+      "Eyewitness",
+      "My Salinger Year",
+      "Cedar Rapids",
+      "Imaginary Heroes",
+      [
+        "A Map of the World",
+        "Map of the World"
+      ],
+      "Deal of the Century",
+      "Call Jane",
+      [
+        "The Beatles: Eight Days a Week",
+        "Beatles: Eight Days a Week",
+        "The Beatles",
+        "Eight Days a Week"
+      ],
+      "Half Moon Street",
+      "Dust Bunny",
+      "Master Gardener",
+      [
+        "The Assignment",
+        "Revenger",
+        "Tomboy",
+        "Lady Guy",
+        "Tomboy: A Revenger's Tale"
+      ],
+      "Vamps",
+      [
+        "The Girl in the Park",
+        "Girl in the Park"
+      ],
+      "Jeffrey",
+      [
+        "The TV Set",
+        "TV Set"
+      ],
+      "Crazy on the Outside",
+      "Company Man",
+      "The Good House",
+      "Tadpole",
+      [
+        "Ingrid Bergman: In Her Own Words",
+        "Ingrid Bergman",
+        "In Her Own Words"
+      ],
+      "Rakka",
+      [
+        "One Woman or Two",
+        "Une Femme ou Deux",
+        "Femme ou Deux",
+        "Une femme ou deux"
+      ],
+      "Terror in the Aisles",
+      "Big Bad Love"
     ],
     "reject": [
-      "Saturday",
-      "Sunday",
-      "Monday"
+      "The Villain",
+      "Chaplin",
+      "Rampage",
+      "The Heartbreak Kid"
     ],
-    "explanation": "Tuesday (Týr), Wednesday (Odin), Thursday (Thor) and Friday (Frigg).",
-    "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
-    "bankId": "hand-day-of-the-week-named-after-a-norse-god"
+    "explanation": "70 answers, including Avatar, Alien, Avatar: The Way of Water, Aliens, Annie Hall, Ghostbusters.",
+    "source": "https://en.wikipedia.org/wiki/Sigourney_Weaver",
+    "bankId": "actor-sigourney-weaver"
   },
   {
     "id": "2026-12-27-r15",
     "date": "2026-12-27",
     "round": 15,
     "difficulty": "hard",
-    "category": "science",
-    "question": "An element that is liquid at room temperature",
+    "category": "geography",
+    "question": "A country that borders Cambodia",
     "answers": [
-      "Bromine",
-      "Mercury"
+      [
+        "Vietnam",
+        "Viet Nam",
+        "VNM",
+        "SRV",
+        "VN",
+        "VIE",
+        "Socialist Republic of Viet Nam",
+        "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+        "Socialist Republic of Vietnam",
+        "Việt Nam"
+      ],
+      [
+        "Thailand",
+        "Thai",
+        "Siam",
+        "TH",
+        "Kingdom of Siam",
+        "Kingdom of Thailand",
+        "THA",
+        "The Kingdom of Siam",
+        "The Kingdom of Thailand",
+        "Prathet Thai",
+        "Ratcha-anachak Thai"
+      ],
+      [
+        "Laos",
+        "Lao",
+        "LA",
+        "Lao PDR",
+        "Lao People's Democratic Republic",
+        "LAO"
+      ]
     ],
     "reject": [
-      "Water",
-      "Gallium"
+      "Vienna"
     ],
-    "explanation": "Only two: mercury and bromine.",
-    "source": "https://en.wikipedia.org/wiki/Bromine",
-    "bankId": "hand-element-that-is-liquid-at-room-temperature"
+    "explanation": "3 neighbours: Vietnam, Thailand and Laos.",
+    "source": "https://en.wikipedia.org/wiki/Cambodia",
+    "bankId": "borders-cambodia"
   },
   {
     "id": "2026-12-27-r16",
     "date": "2026-12-27",
     "round": 16,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country with a coastline on the Persian Gulf",
+    "category": "history",
+    "question": "A President of the European Commission",
     "answers": [
-      "Iran",
-      "Saudi Arabia",
-      "Iraq",
       [
-        "United Arab Emirates",
-        "UAE"
+        "Ursula von der Leyen",
+        "Rose Ladson",
+        "Ursula Gertrud Albrecht",
+        "Ursula Gertrud von der Leyen",
+        "Ursula Albrecht",
+        "Ursula Von der Leyen",
+        "Zensursula",
+        "Ursula Leyen",
+        "Leyen",
+        "der Leyen"
       ],
-      "Bahrain",
-      "Kuwait",
-      "Oman",
-      "Qatar"
+      [
+        "Romano Prodi",
+        "Romano Antonio Prodi",
+        "Prodi"
+      ],
+      [
+        "Jean-Claude Juncker",
+        "Juncker"
+      ],
+      [
+        "José Manuel Barroso",
+        "José Manuel Durão Barroso",
+        "José Barroso",
+        "Jose Manuel Durao Barroso",
+        "Barroso",
+        "Durão Barroso",
+        "Jose Barroso",
+        "Jose Manuel Barroso"
+      ],
+      [
+        "Jacques Delors",
+        "Jacques Lucien Jean Delors",
+        "Delors"
+      ],
+      [
+        "Jacques Santer",
+        "Santer"
+      ],
+      [
+        "Gaston Thorn",
+        "Gaston Egmond Thorn",
+        "Thorn"
+      ],
+      [
+        "Walter Hallstein",
+        "Hallstein"
+      ],
+      [
+        "Roy Jenkins",
+        "Baron Jenkins of Hillhead",
+        "Lord Jenkins of Hillhead",
+        "Roy Harris Jenkins",
+        "Jenkins"
+      ],
+      [
+        "Manuel Marín",
+        "Manuel Marin",
+        "Manuel Marín González",
+        "Marín"
+      ],
+      [
+        "Jean Rey",
+        "Rey"
+      ],
+      [
+        "Sicco Mansholt",
+        "Sicco Leendert Mansholt",
+        "Mansholt"
+      ],
+      [
+        "François-Xavier Ortoli",
+        "Ortoli"
+      ],
+      [
+        "Franco Maria Malfatti",
+        "Franco Maria Malfatti di Monte Tretto",
+        "Malfatti"
+      ]
     ],
     "reject": [
-      "Yemen",
-      "Jordan"
+      "Thor"
     ],
-    "explanation": "Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, the UAE and Oman.",
-    "source": "https://en.wikipedia.org/wiki/Persian_Gulf",
-    "bankId": "hand-country-with-a-coastline-on-the-persian-gulf"
+    "explanation": "14 answers, including Ursula von der Leyen, Romano Prodi, Jean-Claude Juncker, José Manuel Barroso, Jacques Delors, Jacques Santer.",
+    "source": "https://en.wikipedia.org/wiki/President_of_the_European_Commission",
+    "bankId": "office-a-president-of-the-european-commission"
   },
   {
     "id": "2026-12-27-r17",
     "date": "2026-12-27",
     "round": 17,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film directed by Woody Allen",
-    "answers": [
-      "Annie Hall",
-      "Midnight in Paris",
-      "Manhattan",
-      "Hannah and Her Sisters",
-      "Vicky Cristina Barcelona",
-      "Blue Jasmine",
-      [
-        "The Purple Rose of Cairo",
-        "Purple Rose of Cairo"
-      ],
-      "Match Point",
-      "Crimes and Misdemeanors",
-      "Sleeper",
-      "Bullets Over Broadway",
-      "Everyone Says I Love You",
-      "Zelig",
-      "Celebrity",
-      "Manhattan Murder Mystery",
-      "Take the Money and Run",
-      "Mighty Aphrodite",
-      "Magic in the Moonlight",
-      "To Rome with Love",
-      "Love and Death",
-      "Café Society",
-      "Deconstructing Harry",
-      "Bananas",
-      "Radio Days",
-      "You Will Meet a Tall Dark Stranger",
-      "Irrational Man",
-      [
-        "The Curse of the Jade Scorpion",
-        "Curse of the Jade Scorpion"
-      ],
-      "Scoop",
-      "Broadway Danny Rose",
-      "Cassandra's Dream",
-      "Husbands and Wives",
-      "A Rainy Day in New York",
-      "Whatever Works",
-      "Sweet and Lowdown",
-      "Interiors",
-      "Stardust Memories",
-      "Alice",
-      "Wonder Wheel",
-      [
-        "A Midsummer Night's Sex Comedy",
-        "Midsummer Night's Sex Comedy"
-      ],
-      "Shadows and Fog",
-      "Hollywood Ending",
-      "Small Time Crooks",
-      "Anything Else",
-      "What's Up, Tiger Lily?",
-      "New York Stories",
-      "Melinda and Melinda",
-      "Another Woman",
-      "September",
-      "Rifkin's Festival",
-      "Don't Drink the Water",
-      [
-        "Coup de Chance",
-        "Coup de chance"
-      ],
-      [
-        "Men of Crisis: The Harvey Wallinger Story",
-        "Men of Crisis",
-        "The Harvey Wallinger Story"
-      ]
-    ],
-    "explanation": "52 answers, including Annie Hall, Midnight in Paris, Manhattan, Hannah and Her Sisters, Vicky Cristina Barcelona, Blue Jasmine.",
-    "source": "https://en.wikipedia.org/wiki/Woody_Allen_filmography",
-    "bankId": "director-woody-allen"
-  },
-  {
-    "id": "2026-12-27-r18",
-    "date": "2026-12-27",
-    "round": 18,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Harry Styles",
-    "answers": [
-      "Fine Line",
-      "Harry's House",
-      [
-        "Kiss All the Time. Disco, Occasionally",
-        "Kiss All the Time. Disco, Occasionally."
-      ]
-    ],
-    "explanation": "Fine Line, Harry's House and Kiss All the Time. Disco, Occasionally.",
-    "source": "https://en.wikipedia.org/wiki/Harry_Styles_discography",
-    "bankId": "album-harry-styles"
-  },
-  {
-    "id": "2026-12-27-r19",
-    "date": "2026-12-27",
-    "round": 19,
-    "difficulty": "brutal",
     "category": "geography",
-    "question": "A country that borders Panama",
+    "question": "A US state that borders Michigan",
     "answers": [
       [
-        "Colombia",
-        "Colombiá",
-        "Republic of Colombia",
-        "The Republic of Colombia",
-        "COL",
-        "CO"
+        "Illinois",
+        "Prairie State",
+        "Land of Lincoln",
+        "IL",
+        "Ill.",
+        "Ills.",
+        "Lincoln State",
+        "State of Illinois",
+        "The Land of Lincoln",
+        "The Prairie State",
+        "US-IL"
       ],
       [
-        "Costa Rica",
-        "CRI",
-        "Republic of Costa Rica",
-        "CR",
-        "CRC"
-      ]
-    ],
-    "reject": [
-      "Colombo",
-      "Columbia"
-    ],
-    "explanation": "2 neighbours: Colombia and Costa Rica.",
-    "source": "https://en.wikipedia.org/wiki/Panama",
-    "bankId": "borders-panama"
-  },
-  {
-    "id": "2026-12-27-r20",
-    "date": "2026-12-27",
-    "round": 20,
-    "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders North Dakota",
-    "answers": [
+        "Ohio",
+        "OH",
+        "Buckeye State",
+        "State of Ohio",
+        "US-OH"
+      ],
+      [
+        "Indiana",
+        "Hoosier State",
+        "Ind.",
+        "State of Indiana",
+        "US-IN",
+        "IN"
+      ],
+      [
+        "Wisconsin",
+        "WI",
+        "Badger State",
+        "State of Wisconsin",
+        "US-WI",
+        "Wis."
+      ],
       [
         "Minnesota",
         "Minn.",
@@ -950,31 +855,192 @@
         "State of Minnesota",
         "US-MN",
         "MN"
-      ],
-      [
-        "Montana",
-        "MT",
-        "Mont.",
-        "Big Sky Country",
-        "State of Montana",
-        "Treasure State",
-        "US-MT"
-      ],
-      [
-        "South Dakota",
-        "SD",
-        "S. Dak.",
-        "S. Dakota",
-        "S.D.",
-        "SoDak",
-        "State of South Dakota",
-        "The Coyote State",
-        "The Mount Rushmore State",
-        "US-SD"
       ]
     ],
-    "explanation": "Minnesota, Montana and South Dakota.",
-    "source": "https://en.wikipedia.org/wiki/North_Dakota",
-    "bankId": "us-border-north-dakota"
+    "reject": [
+      "India",
+      "Indian",
+      "Lincolnshire"
+    ],
+    "explanation": "Illinois, Ohio, Indiana, Wisconsin and Minnesota.",
+    "source": "https://en.wikipedia.org/wiki/Michigan",
+    "bankId": "us-border-michigan"
+  },
+  {
+    "id": "2026-12-27-r18",
+    "date": "2026-12-27",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A US state that borders Ohio",
+    "answers": [
+      [
+        "Pennsylvania",
+        "PA",
+        "Commonwealth of Pennsylvania",
+        "Keystone State",
+        "Pa.",
+        "Penna.",
+        "State of Pennsylvania",
+        "US-PA"
+      ],
+      [
+        "Indiana",
+        "Hoosier State",
+        "Ind.",
+        "State of Indiana",
+        "US-IN",
+        "IN"
+      ],
+      [
+        "Michigan",
+        "Wolverine State",
+        "Great Lakes State",
+        "Mich.",
+        "State of Michigan",
+        "US-MI",
+        "MI"
+      ],
+      [
+        "Kentucky",
+        "KY",
+        "Bluegrass State",
+        "Commonwealth of Kentucky",
+        "Ky.",
+        "US-KY"
+      ],
+      [
+        "West Virginia",
+        "WV",
+        "Almost Heaven",
+        "State of West Virginia",
+        "The Mountain State",
+        "US-WV",
+        "W. Va.",
+        "W.Va."
+      ]
+    ],
+    "reject": [
+      "India",
+      "Indian"
+    ],
+    "explanation": "Pennsylvania, Indiana, Michigan, Kentucky and West Virginia.",
+    "source": "https://en.wikipedia.org/wiki/Ohio",
+    "bankId": "us-border-ohio"
+  },
+  {
+    "id": "2026-12-27-r19",
+    "date": "2026-12-27",
+    "round": 19,
+    "difficulty": "brutal",
+    "category": "music & film",
+    "question": "An album by Mariah Carey",
+    "answers": [
+      "Mariah Carey",
+      [
+        "Merry Christmas",
+        "CK 64222"
+      ],
+      "Emotions",
+      "E=MC²",
+      "Music Box",
+      "Memoirs of an Imperfect Angel",
+      "Daydream",
+      "Butterfly",
+      "Rainbow",
+      "The Emancipation of Mimi",
+      "Glitter",
+      "Charmbracelet",
+      "Merry Christmas II You",
+      [
+        "The Ballads",
+        "LoveSongs"
+      ],
+      [
+        "Number 1's",
+        "#1's"
+      ],
+      "The Remixes",
+      "Greatest Hits",
+      [
+        "Me. I Am Mariah... The Elusive Chanteuse",
+        "Me. I Am Mariah… The Elusive Chanteuse"
+      ],
+      [
+        "Number 1 to Infinity",
+        "#1 to Infinity",
+        "Mariah Carey Number 1 to Infinity"
+      ],
+      "Caution",
+      "The Rarities",
+      "The Adventures of Mimi",
+      "Here for It All",
+      "Here Is Mariah Carey",
+      [
+        "Fantasy: Mariah Carey at Madison Square Garden",
+        "Mariah Carey at Madison Square Garden"
+      ],
+      "The Essential Mariah Carey",
+      "Around the World",
+      "MTV Unplugged +3",
+      "VH1 Divas",
+      "Japan Best"
+    ],
+    "reject": [
+      "Greatest Hits II",
+      "The Remix",
+      "Live Songs"
+    ],
+    "explanation": "30 answers, including Mariah Carey, Merry Christmas, Emotions, E=MC², Music Box, Memoirs of an Imperfect Angel.",
+    "source": "https://en.wikipedia.org/wiki/Mariah_Carey_discography",
+    "bankId": "album-mariah-carey"
+  },
+  {
+    "id": "2026-12-27-r20",
+    "date": "2026-12-27",
+    "round": 20,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A country the Sava flows through",
+    "answers": [
+      [
+        "Croatia",
+        "RH",
+        "HR",
+        "Republic of Croatia",
+        "CRO",
+        "HRV"
+      ],
+      [
+        "Serbia",
+        "Republika Srbija",
+        "RS",
+        "Republic of Serbia"
+      ],
+      [
+        "Bosnia and Herzegovina",
+        "Bosnia",
+        "B&H",
+        "Bosnia & Herzegovina",
+        "Bosnia and Hercegovina",
+        "Bosnia-Herzegovina",
+        "BiH"
+      ],
+      [
+        "Slovenia",
+        "SI",
+        "Slovenija",
+        "Republika Slovenija",
+        "Republic of Slovenia",
+        "SLO",
+        "SVN"
+      ]
+    ],
+    "reject": [
+      "Slovakia"
+    ],
+    "explanation": "Croatia, Serbia, Bosnia and Herzegovina and Slovenia.",
+    "source": "https://en.wikipedia.org/wiki/Sava",
+    "bankId": "river-sava"
   }
 ]
