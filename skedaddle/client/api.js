@@ -57,28 +57,20 @@ function local(service, playerId, extra) {
 }
 
 function demo({ DAYS, PRACTICE }) {
-  // The key changes when a day's questions are replaced, so a run saved against the old questions
-  // doesn't lock the player out of the new ones. Runs on days that didn't change are carried over.
-  const KEY = "skedaddle-demo-runs-2", OLD = "skedaddle-demo-runs", UNCHANGED_UNTIL = "2026-12-05";
+  // RESET wipes every saved run from RESET_FROM on, once per browser, whichever build saved it. Bump
+  // RESET (and set RESET_FROM) whenever days that may already have been played get new questions.
+  const KEY = "skedaddle-demo-runs", RESET = "2026-12-08 new bank", RESET_FROM = "2026-12-06";
   let runs = {};
-  try {
-    const saved = localStorage.getItem(KEY);
-    if (saved) runs = JSON.parse(saved);
-    else for (const [k, r] of Object.entries(JSON.parse(localStorage.getItem(OLD) || "{}"))) if (r && r.date <= UNCHANGED_UNTIL) runs[k] = r;
-  } catch { runs = {}; }
+  try { runs = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch { runs = {}; }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(runs)); } catch { /* private mode */ } };
-  // "?reset" forgets today's run in this browser, so the owner can replay the day. The demo isn't
-  // cheat-proof anyway (the answers ship with the page), so this gives nothing away.
   try {
-    const url = new URL(location.href);
-    if (url.searchParams.has("reset")) {
-      const today = londonDate(Date.now());
-      for (const k of Object.keys(runs)) if (runs[k].date === today) delete runs[k];
+    if (localStorage.getItem("skedaddle-demo-reset") !== RESET) {
+      for (const k of Object.keys(runs)) if (!runs[k] || !(runs[k].date < RESET_FROM)) delete runs[k];
       save();
-      url.searchParams.delete("reset");
-      history.replaceState(null, "", url.pathname + url.search + url.hash);
+      localStorage.removeItem("skedaddle-demo-runs-2");
+      localStorage.setItem("skedaddle-demo-reset", RESET);
     }
-  } catch { /* no location (tests) */ }
+  } catch { /* private mode */ }
   const store = {
     get: (d, p) => runs[`${d}|${p}`] || null,
     put: r => { runs[`${r.date}|${r.playerId}`] = r; save(); return r; },
