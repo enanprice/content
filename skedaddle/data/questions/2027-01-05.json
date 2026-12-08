@@ -202,119 +202,166 @@
     "date": "2027-01-05",
     "round": 2,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A country whose name begins with H",
+    "category": "music & film",
+    "question": "A member of Fleetwood Mac",
     "answers": [
       [
-        "Hungary",
-        "HU",
-        "HUN"
+        "Stevie Nicks",
+        "Stephanie Lynn Nicks",
+        "Stephanie Nicks",
+        "Nicks"
       ],
       [
-        "Vatican City",
-        "Vatican",
-        "Holy See",
-        "VA",
-        "VAT",
-        "Civitas Vaticana",
-        "The Vatican",
-        "Papal State",
-        "Città del Vaticano",
-        "State of Vatican City",
-        "Stato della Città del Vaticano",
-        "Status Civitatis Vaticanae",
-        "Vatican City State"
+        "Peter Green",
+        "Peter Blue",
+        "Peter Greenbaum",
+        "Green"
       ],
       [
-        "Honduras",
-        "HN",
-        "HND",
-        "HON",
-        "Honduran Republic",
-        "Republic of Honduras"
+        "Christine McVie",
+        "Christine Anne McVie",
+        "Christine Perfect",
+        "Christy McVie",
+        "McVie"
       ],
       [
-        "Haiti",
-        "Hayti",
-        "HAI",
-        "Ayiti",
-        "Haitian Republic",
-        "Republic of Haiti",
-        "HT",
-        "HTI"
+        "Lindsey Buckingham",
+        "Lindsey Adams Buckingham",
+        "Buckingham"
       ],
       [
-        "Netherlands",
-        "Kingdom of the Netherlands",
-        "Holland",
-        "The Netherlands",
-        "Koninkrijk der Nederlanden",
-        "Reino Hulandes",
-        "the Netherlands",
-        "NL",
-        "Nederlanden",
-        "NED",
-        "Kingdom of Netherlands"
+        "Mick Fleetwood",
+        "Michael John Kells Fleetwood",
+        "Fleetwood"
+      ],
+      [
+        "Neil Finn",
+        "Neil Mullane Finn",
+        "Finn"
+      ],
+      [
+        "John McVie",
+        "John Graham McVie",
+        "McVie"
+      ],
+      [
+        "Mike Campbell",
+        "Michael Campbell",
+        "Michael W. Campbell",
+        "Michael Wayne Campbell",
+        "Campbell"
+      ],
+      [
+        "Bob Welch",
+        "Welch"
+      ],
+      [
+        "Danny Kirwan",
+        "Daniel David Kirwan",
+        "Kirwan"
+      ],
+      [
+        "Jeremy Spencer",
+        "Jeremy Cedric Spencer",
+        "Spencer"
+      ],
+      [
+        "Bob Weston",
+        "Robert Joseph Weston",
+        "Weston"
       ]
     ],
     "reject": [
-      "Honiara"
+      "Nico"
     ],
-    "explanation": "Hungary, Vatican City, Honduras, Haiti and Netherlands.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-h"
+    "explanation": "12 answers, including Stevie Nicks, Peter Green, Christine McVie, Lindsey Buckingham, Mick Fleetwood, Neil Finn.",
+    "source": "https://en.wikipedia.org/wiki/Fleetwood_Mac",
+    "bankId": "band-fleetwood-mac"
   },
   {
     "id": "2027-01-05-r03",
     "date": "2027-01-05",
     "round": 3,
     "difficulty": "easy",
-    "category": "words",
-    "question": "A country where Italian is an official language",
+    "category": "music & film",
+    "question": "A film starring Margot Robbie",
     "answers": [
       [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
+        "The Wolf of Wall Street",
+        "Wolf of Wall Street"
       ],
       [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
+        "Barbie",
+        "Barbie The Movie",
+        "Barbie: The Movie"
       ],
       [
-        "Vatican City",
-        "Vatican",
-        "Holy See",
-        "VA",
-        "VAT",
-        "Civitas Vaticana",
-        "The Vatican",
-        "Papal State",
-        "Città del Vaticano",
-        "State of Vatican City",
-        "Stato della Città del Vaticano",
-        "Status Civitatis Vaticanae",
-        "Vatican City State"
+        "Once Upon a Time in Hollywood",
+        "Once In Hollywood",
+        "Once Upon a Time in ... Hollywood",
+        "Once Upon a Time... In Hollywood",
+        "OUATIH"
+      ],
+      "Suicide Squad",
+      [
+        "The Suicide Squad",
+        "Suicide Squad 2"
       ],
       [
-        "San Marino",
-        "SM",
-        "Most Serene Republic of San Marino",
-        "SMR"
-      ]
+        "The Big Short",
+        "Big Short"
+      ],
+      [
+        "Birds of Prey",
+        "Harley Quinn: Birds of Prey"
+      ],
+      [
+        "I, Tonya",
+        "I Tonya"
+      ],
+      [
+        "The Legend of Tarzan",
+        "Legend of Tarzan"
+      ],
+      "About Time",
+      "Asteroid City",
+      "Babylon",
+      "Focus",
+      "Bombshell",
+      [
+        "Wuthering Heights",
+        "“Wuthering Heights”"
+      ],
+      "Amsterdam",
+      "Mary Queen of Scots",
+      [
+        "Suite Française",
+        "Suite française"
+      ],
+      "A Big Bold Beautiful Journey",
+      [
+        "Whiskey Tango Foxtrot",
+        "Fun House",
+        "The Taliban Shuffle"
+      ],
+      "Goodbye Christopher Robin",
+      "Z for Zachariah",
+      "Terminal",
+      "Dreamland",
+      [
+        "Untitled Ocean's Eleven prequel",
+        "untitled Ocean's Eleven prequel",
+        "Oceans"
+      ],
+      "I.C.U."
     ],
-    "explanation": "Italy, Switzerland, Vatican City and San Marino.",
-    "source": "https://en.wikipedia.org/wiki/Italian_language",
-    "bankId": "language-italian"
+    "reject": [
+      "Ocean's 8",
+      "The Big Shot"
+    ],
+    "explanation": "26 answers, including The Wolf of Wall Street, Barbie, Once Upon a Time in Hollywood, Suicide Squad, The Suicide Squad, The Big Short.",
+    "source": "https://en.wikipedia.org/wiki/Margot_Robbie_filmography",
+    "bankId": "actor-margot-robbie"
   },
   {
     "id": "2027-01-05-r04",
@@ -322,78 +369,59 @@
     "round": 4,
     "difficulty": "easy",
     "category": "words",
-    "question": "A country where Serbian is an official language",
+    "question": "A country where Korean is an official language",
     "answers": [
       [
-        "Serbia",
-        "Republika Srbija",
-        "RS",
-        "Republic of Serbia"
+        "South Korea",
+        "Korea",
+        "Republic of Korea",
+        "Silla",
+        "SK",
+        "Choson",
+        "Hanguk",
+        "Daehan Minguk",
+        "Daehanminguk",
+        "Korea Republic",
+        "Rep. Korea",
+        "S. Korea",
+        "KOR",
+        "KR",
+        "ROK"
       ],
       [
-        "Bosnia and Herzegovina",
-        "Bosnia",
-        "B&H",
-        "Bosnia & Herzegovina",
-        "Bosnia and Hercegovina",
-        "Bosnia-Herzegovina",
-        "BiH"
-      ],
-      [
-        "Kosovo",
-        "Republic of Kosovo",
-        "RKS",
-        "Kosova",
-        "KOS",
-        "KV",
-        "XK",
-        "XKX"
+        "North Korea",
+        "Korea",
+        "DPR Korea",
+        "KP",
+        "NK",
+        "Democratic People's Republic of Korea",
+        "DPRK",
+        "N. Korea",
+        "PRK"
       ]
     ],
-    "explanation": "Serbia, Bosnia and Herzegovina and Kosovo.",
-    "source": "https://en.wikipedia.org/wiki/Serbian_language",
-    "bankId": "language-serbian"
+    "explanation": "South Korea and North Korea.",
+    "source": "https://en.wikipedia.org/wiki/Korean_language",
+    "bankId": "language-korean"
   },
   {
     "id": "2027-01-05-r05",
     "date": "2027-01-05",
     "round": 5,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "One of the six main characters in Friends",
+    "category": "ideas & mind",
+    "question": "A gift the Magi brought to Jesus",
     "answers": [
-      [
-        "Rachel",
-        "Rachel Green"
-      ],
-      [
-        "Monica",
-        "Monica Geller"
-      ],
-      [
-        "Phoebe",
-        "Phoebe Buffay"
-      ],
-      [
-        "Joey",
-        "Joey Tribbiani"
-      ],
-      [
-        "Chandler",
-        "Chandler Bing"
-      ],
-      [
-        "Ross",
-        "Ross Geller"
-      ]
+      "Gold",
+      "Frankincense",
+      "Myrrh"
     ],
     "reject": [
-      "Gunther",
-      "Janice"
+      "Silver"
     ],
-    "explanation": "Rachel, Monica, Phoebe, Joey, Chandler and Ross.",
-    "source": "https://en.wikipedia.org/wiki/Friends",
-    "bankId": "hand-one-of-the-six-main-characters-in-friends"
+    "explanation": "Gold, frankincense and myrrh.",
+    "source": "https://en.wikipedia.org/wiki/Biblical_Magi",
+    "bankId": "hand-gift-the-magi-brought-to-jesus"
   },
   {
     "id": "2027-01-05-r06",
@@ -572,92 +600,84 @@
     "date": "2027-01-05",
     "round": 7,
     "difficulty": "medium",
-    "category": "history",
-    "question": "One of the New Seven Wonders of the World",
+    "category": "geography",
+    "question": "One of the Great Lakes of North America",
     "answers": [
       [
-        "Great Wall of China",
-        "Great Wall"
+        "Michigan",
+        "Lake Michigan"
       ],
       [
-        "Taj Mahal",
-        "Taj"
-      ],
-      "Machu Picchu",
-      [
-        "Colosseum",
-        "Coliseum"
-      ],
-      "Petra",
-      [
-        "Chichen Itza",
-        "Chichén Itzá"
+        "Ontario",
+        "Lake Ontario"
       ],
       [
-        "Christ the Redeemer",
-        "Cristo Redentor"
+        "Superior",
+        "Lake Superior"
+      ],
+      [
+        "Huron",
+        "Lake Huron"
+      ],
+      [
+        "Erie",
+        "Lake Erie"
       ]
     ],
-    "reject": [
-      "Eiffel Tower",
-      "Stonehenge"
-    ],
-    "explanation": "Chosen by public vote in 2007.",
-    "source": "https://en.wikipedia.org/wiki/New_7_Wonders_of_the_World",
-    "bankId": "hand-one-of-the-new-seven-wonders-of-the-world"
+    "explanation": "HOMES: Huron, Ontario, Michigan, Erie and Superior.",
+    "source": "https://en.wikipedia.org/wiki/Great_Lakes",
+    "bankId": "hand-one-of-the-great-lakes-of-north-america"
   },
   {
     "id": "2027-01-05-r08",
     "date": "2027-01-05",
     "round": 8,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A hand in poker",
+    "category": "words",
+    "question": "A Shakespeare tragedy",
     "answers": [
-      "Straight flush",
-      "Two pair",
-      "High card",
-      "Royal flush",
+      "Julius Caesar",
+      "Hamlet",
+      "Romeo and Juliet",
+      "Macbeth",
+      "Othello",
       [
-        "Four of a kind",
-        "Quads"
+        "King Lear",
+        "Lear"
       ],
-      "Full house",
-      "Flush",
-      "Straight",
-      [
-        "Three of a kind",
-        "Trips",
-        "Set"
-      ],
-      [
-        "Pair",
-        "One pair"
-      ]
+      "Antony and Cleopatra",
+      "Coriolanus",
+      "Titus Andronicus",
+      "Timon of Athens",
+      "Troilus and Cressida"
     ],
-    "explanation": "From a royal flush down to high card.",
-    "source": "https://en.wikipedia.org/wiki/List_of_poker_hands",
-    "bankId": "hand-hand-in-poker"
+    "reject": [
+      "The Tempest"
+    ],
+    "explanation": "Hamlet, Macbeth, Othello, King Lear and Romeo and Juliet among them.",
+    "source": "https://en.wikipedia.org/wiki/Shakespearean_tragedy",
+    "bankId": "hand-shakespeare-tragedy"
   },
   {
     "id": "2027-01-05-r09",
     "date": "2027-01-05",
     "round": 9,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A jumping event in athletics",
+    "category": "science",
+    "question": "A planet you can see without a telescope",
     "answers": [
-      "High jump",
-      "Long jump",
-      "Pole vault",
-      "Triple jump"
+      "Mars",
+      "Venus",
+      "Jupiter",
+      "Saturn",
+      "Mercury"
     ],
     "reject": [
-      "Hurdles"
+      "Neptune"
     ],
-    "explanation": "High jump, long jump, triple jump and pole vault.",
-    "source": "https://en.wikipedia.org/wiki/Track_and_field",
-    "bankId": "hand-jumping-event-in-athletics"
+    "explanation": "Mercury, Venus, Mars, Jupiter and Saturn.",
+    "source": "https://en.wikipedia.org/wiki/Classical_planet",
+    "bankId": "hand-planet-you-can-see-without-a-telescope"
   },
   {
     "id": "2027-01-05-r10",
@@ -665,52 +685,24 @@
     "round": 10,
     "difficulty": "medium",
     "category": "ideas & mind",
-    "question": "One of Jesus's twelve apostles",
+    "question": "One of the Deathly Hallows in Harry Potter",
     "answers": [
+      "Elder Wand",
+      "Resurrection Stone",
       [
-        "Judas Iscariot",
-        "Judas"
-      ],
-      "Andrew",
-      "Philip",
-      "Matthias",
-      [
-        "Thaddeus",
-        "Jude",
-        "Judas Thaddaeus",
-        "Thaddaeus"
-      ],
-      [
-        "Peter",
-        "Simon Peter"
-      ],
-      "James",
-      "John",
-      [
-        "Bartholomew",
-        "Nathanael"
-      ],
-      [
-        "Thomas",
-        "Doubting Thomas"
-      ],
-      [
-        "Matthew",
-        "Levi"
-      ],
-      [
-        "Simon",
-        "Simon the Zealot"
+        "Invisibility Cloak",
+        "Cloak of Invisibility",
+        "Cloak"
       ]
     ],
     "reject": [
-      "Paul",
-      "Mark",
-      "Luke"
+      "Horcrux",
+      "Sorcerer's Stone",
+      "Philosopher's Stone"
     ],
-    "explanation": "Peter, Andrew, James, John, Philip, Bartholomew, Thomas, Matthew, James, Thaddeus, Simon and Judas, later replaced by Matthias.",
-    "source": "https://en.wikipedia.org/wiki/Apostles_in_the_New_Testament",
-    "bankId": "hand-one-of-jesuss-twelve-apostles"
+    "explanation": "The Elder Wand, the Resurrection Stone and the Invisibility Cloak.",
+    "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows",
+    "bankId": "hand-one-of-the-deathly-hallows-in-harry-potter"
   },
   {
     "id": "2027-01-05-r11",
@@ -718,51 +710,179 @@
     "round": 11,
     "difficulty": "hard",
     "category": "music & film",
-    "question": "A member of the Eagles",
+    "question": "A Studio Ghibli film",
     "answers": [
       [
-        "Glenn Frey",
-        "Glenn Lewis Frey",
-        "Frey"
+        "Spirited Away",
+        "Sen to Chihiro no Kamikakushi"
       ],
       [
-        "Don Henley",
-        "Donald Hugh Henley",
-        "Henley"
+        "Princess Mononoke",
+        "Mononoke-hime"
       ],
       [
-        "Joe Walsh",
-        "Joseph F. Walsh",
-        "Joseph Fidler \"Joe\" Walsh",
-        "Joseph Fidler Walsh",
-        "Walsh"
+        "My Neighbor Totoro",
+        "Tonari no Totoro"
       ],
       [
-        "Don Felder",
-        "Donald William Felder",
-        "Felder"
+        "Howl's Moving Castle",
+        "Howl no Ugoku Shiro"
       ],
       [
-        "Randy Meisner",
-        "Randall Herman Meisner",
-        "Randall Meisner",
-        "Randy Herman Meisner",
-        "Meisner"
+        "Castle in the Sky",
+        "Laputa",
+        "Laputa: Castle in the Sky",
+        "Tenkū no Shiro Laputa",
+        "Tenkuu no Shiro Laputa"
       ],
       [
-        "Timothy B. Schmit",
-        "Timothy Bruce Schmit",
-        "Schmit"
+        "Grave of the Fireflies",
+        "Hotaru no Haka"
       ],
       [
-        "Bernie Leadon",
-        "Bernard Mathew Leadon III",
-        "Leadon"
+        "Ponyo",
+        "Gake no ue no Ponyo",
+        "Ponyo on the Cliff by the Sea"
+      ],
+      [
+        "Porco Rosso",
+        "Kurenai no Buta"
+      ],
+      [
+        "Kiki's Delivery Service",
+        "Kiki the Little Witch",
+        "Majo no Takkyūbin",
+        "Majo no Takkyuubin",
+        "Witch Delivery Service"
+      ],
+      [
+        "The Wind Rises",
+        "Kaze Tachinu",
+        "Wind Rises"
+      ],
+      [
+        "The Cat Returns",
+        "Baron: The Cat Returns",
+        "Cat Returns",
+        "Neko no Ongaeshi"
+      ],
+      [
+        "Arrietty",
+        "The Secret World of Arrietty",
+        "Karigurashi no Arrietty",
+        "The Borrower Arrietty"
+      ],
+      [
+        "The Boy and the Heron",
+        "How Do You Live?",
+        "Kimitachi wa Do Ikiru ka"
+      ],
+      [
+        "Only Yesterday",
+        "Omohide Poro Poro",
+        "Omoide Poro Poro"
+      ],
+      [
+        "Whisper of the Heart",
+        "Mimi o Sumaseba",
+        "Mimi wo Sumaseba"
+      ],
+      [
+        "Tales from Earthsea",
+        "Gedo Senki"
+      ],
+      [
+        "The Tale of the Princess Kaguya",
+        "Kaguya-Hime no Monogatari",
+        "Tale of the Princess Kaguya"
+      ],
+      [
+        "When Marnie Was There",
+        "Marnie of [My] Memories",
+        "Omoide no Marnie"
+      ],
+      [
+        "Pom Poko",
+        "Heisei Tanuki Gassen Ponpoko",
+        "Pompoko"
+      ],
+      [
+        "From Up on Poppy Hill",
+        "Coquelicot-zaka kara",
+        "Kokuriko-zaka kara"
+      ],
+      [
+        "Ghost in the Shell 2: Innocence",
+        "Innocence",
+        "Ghost in the Shell 2"
+      ],
+      [
+        "My Neighbors the Yamadas",
+        "Hōhokekyo Tonari no Yamada-kun",
+        "My Neighbours the Yamadas"
+      ],
+      [
+        "The Red Turtle",
+        "Red Turtle"
+      ],
+      [
+        "Ocean Waves",
+        "I Can Hear the Sea",
+        "Umi ga Kikoeru"
+      ],
+      [
+        "Earwig and the Witch",
+        "Aya and the Witch",
+        "Aya to Majo",
+        "Āya to Majo"
+      ],
+      "On Your Mark",
+      [
+        "Boro the Caterpillar",
+        "Kemushi no Boro"
+      ],
+      "Mizugumo Monmon",
+      [
+        "Kūsō no Sora Tobu Kikaitachi",
+        "Kuusou no Sora Tobu Kikaitachi"
+      ],
+      [
+        "Looking for a Home",
+        "Yadosagashi"
+      ],
+      [
+        "The Whale Hunt",
+        "Kujiratori"
+      ],
+      [
+        "Koro's Big Day Out",
+        "Koro no Daisanpo"
+      ],
+      [
+        "The Night of Taneyamagahara",
+        "Night of Taneyamagahara",
+        "Taneyamagahara no Yoru"
+      ],
+      [
+        "The Story of Yanagawa's Canals",
+        "Yanagawa Horiwari Monogatari"
+      ],
+      "Iblard Jikan",
+      "Hoshi o Katta Hi",
+      [
+        "A Sumo Wrestler's Tail",
+        "Nezumi no Sumo",
+        "Nezumi no Sumō",
+        "Sumo Wrestler's Tail"
+      ],
+      [
+        "Nandarō",
+        "Nandarou"
       ]
     ],
-    "explanation": "Glenn Frey, Don Henley, Joe Walsh, Don Felder, Randy Meisner, Timothy B. Schmit and Bernie Leadon.",
-    "source": "https://en.wikipedia.org/wiki/Eagles_(band)",
-    "bankId": "band-eagles-band"
+    "explanation": "38 answers, including Spirited Away, Princess Mononoke, My Neighbor Totoro, Howl's Moving Castle, Castle in the Sky, Grave of the Fireflies.",
+    "source": "https://en.wikipedia.org/wiki/Studio_Ghibli",
+    "bankId": "studio-studio-ghibli"
   },
   {
     "id": "2027-01-05-r12",
@@ -770,101 +890,44 @@
     "round": 12,
     "difficulty": "hard",
     "category": "music & film",
-    "question": "A film starring Cameron Diaz",
+    "question": "A member of Radiohead",
     "answers": [
-      "Gangs of New York",
       [
-        "The Mask",
-        "Mask"
-      ],
-      "Vanilla Sky",
-      "Being John Malkovich",
-      "Fear and Loathing in Las Vegas",
-      [
-        "The Holiday",
-        "Holiday"
+        "Thom Yorke",
+        "Thomas Edward Yorke",
+        "Yorke",
+        "Thom"
       ],
       [
-        "Knight and Day",
-        "Knight & Day"
-      ],
-      "There's Something About Mary",
-      "Charlie's Angels",
-      "Bad Teacher",
-      "My Best Friend's Wedding",
-      [
-        "Charlie's Angels: Full Throttle",
-        "Charlie's Angels",
-        "Full Throttle"
-      ],
-      "Any Given Sunday",
-      "What to Expect When You're Expecting",
-      [
-        "The Other Woman",
-        "Other Woman"
+        "Jonny Greenwood",
+        "Jonathan Richard Guy Greenwood",
+        "Greenwood",
+        "Jonny"
       ],
       [
-        "The Counselor",
-        "Counselor"
+        "Ed O'Brien",
+        "EOB",
+        "Edward O'Brien",
+        "Edward John O'Brien",
+        "O'Brien"
       ],
       [
-        "The Green Hornet",
-        "Green Hornet"
-      ],
-      "What Happens in Vegas",
-      "Annie",
-      "My Sister's Keeper",
-      "Sex Tape",
-      [
-        "The Sweetest Thing",
-        "Sweetest Thing"
-      ],
-      "In Her Shoes",
-      "Very Bad Things",
-      "Back in Action",
-      [
-        "The Box",
-        "Box"
-      ],
-      "She's the One",
-      [
-        "A Life Less Ordinary",
-        "Life Less Ordinary"
-      ],
-      "Gambit",
-      "Things You Can Tell Just by Looking at Her",
-      "Head Above Water",
-      "Feeling Minnesota",
-      [
-        "The Last Supper",
-        "Last Supper"
-      ],
-      "Slackers",
-      [
-        "The Invisible Circus",
-        "Invisible Circus"
+        "Philip Selway",
+        "Phil Selway",
+        "Philip James Selway",
+        "Selway",
+        "Philip"
       ],
       [
-        "The Unbelievers",
-        "Unbelievers"
-      ],
-      "Keys to Tulsa",
-      "Outcome",
-      "My Date with Drew",
-      "Bad Day",
-      "Welcome to Hollywood",
-      "Far Far Away Idol",
-      [
-        "Untitled Stephen Merchant film",
-        "untitled Stephen Merchant film"
+        "Colin Greenwood",
+        "Colin Charles Greenwood",
+        "Greenwood",
+        "Colin"
       ]
     ],
-    "reject": [
-      "Mank"
-    ],
-    "explanation": "43 answers, including Gangs of New York, The Mask, Vanilla Sky, Being John Malkovich, Fear and Loathing in Las Vegas, The Holiday.",
-    "source": "https://en.wikipedia.org/wiki/Cameron_Diaz_filmography",
-    "bankId": "actor-cameron-diaz"
+    "explanation": "Thom Yorke, Jonny Greenwood, Ed O'Brien, Philip Selway and Colin Greenwood.",
+    "source": "https://en.wikipedia.org/wiki/Radiohead",
+    "bankId": "band-radiohead"
   },
   {
     "id": "2027-01-05-r13",
@@ -872,282 +935,779 @@
     "round": 13,
     "difficulty": "hard",
     "category": "geography",
-    "question": "A country that borders Albania",
+    "question": "A country that borders Egypt",
     "answers": [
       [
-        "Greece",
-        "GR",
-        "Hellas",
-        "Hellenic Republic",
-        "Greek Republic",
-        "GRC",
-        "GRE",
-        "Ellada"
+        "Israel",
+        "State of Israel",
+        "IL",
+        "Yisrael",
+        "ISR"
       ],
       [
-        "Serbia",
-        "Republika Srbija",
-        "RS",
-        "Republic of Serbia"
+        "Sudan",
+        "al-Sudan",
+        "as-Sudan",
+        "as-Sūdān",
+        "North Sudan",
+        "Republic of Sudan",
+        "Republic of the Sudan",
+        "Soudan",
+        "SUD",
+        "the Sudan"
       ],
       [
-        "North Macedonia",
-        "Macedonia",
-        "NM",
-        "MK",
-        "Makedonia",
-        "MKD",
-        "Former Yugoslav Republic of Macedonia",
-        "FYR Macedonia",
-        "Republic of Macedonia",
-        "Republic of North Macedonia"
+        "Libya",
+        "LBA",
+        "State of Libya",
+        "LBY",
+        "LY"
       ],
       [
-        "Montenegro",
-        "Republic of Montenegro",
-        "ME",
-        "MNE",
-        "Cernogoria"
-      ],
-      [
-        "Kosovo",
-        "Republic of Kosovo",
-        "RKS",
-        "Kosova",
-        "KOS",
-        "KV",
-        "XK",
-        "XKX"
+        "Palestine",
+        "State of Palestine",
+        "PSE"
       ]
     ],
-    "explanation": "5 neighbours: Greece, Serbia, North Macedonia, Montenegro and Kosovo.",
-    "source": "https://en.wikipedia.org/wiki/Albania",
-    "bankId": "borders-albania"
+    "explanation": "4 neighbours: Israel, Sudan, Libya and Palestine.",
+    "source": "https://en.wikipedia.org/wiki/Egypt",
+    "bankId": "borders-egypt"
   },
   {
     "id": "2027-01-05-r14",
     "date": "2027-01-05",
     "round": 14,
     "difficulty": "hard",
-    "category": "history",
-    "question": "A dynasty of imperial China",
+    "category": "geography",
+    "question": "A country that borders Paraguay",
     "answers": [
-      "Song",
-      "Qin",
-      "Han",
-      "Jin",
-      "Sui",
-      "Tang",
-      "Yuan",
-      "Ming",
-      "Qing",
-      "Xin"
+      [
+        "Brazil",
+        "BR",
+        "Federative Republic of Brazil",
+        "Brasil",
+        "BRA"
+      ],
+      [
+        "Argentina",
+        "ARG",
+        "Argentine Republic",
+        "AR",
+        "Republic of Argentina",
+        "Republica Argentina"
+      ],
+      [
+        "Bolivia",
+        "Plurinational State of Bolivia",
+        "Republic of Bolivia",
+        "BO",
+        "BOL"
+      ]
     ],
-    "reject": [
-      "Shogun",
-      "Mao"
-    ],
-    "explanation": "10 answers, including Song, Qin, Han, Jin, Sui, Tang.",
-    "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
-    "bankId": "hand-dynasty-of-imperial-china"
+    "explanation": "3 neighbours: Brazil, Argentina and Bolivia.",
+    "source": "https://en.wikipedia.org/wiki/Paraguay",
+    "bankId": "borders-paraguay"
   },
   {
     "id": "2027-01-05-r15",
     "date": "2027-01-05",
     "round": 15,
     "difficulty": "hard",
-    "category": "science",
-    "question": "One of the three tiny bones in the middle ear",
+    "category": "food & drink",
+    "question": "A red grape of Bordeaux wine",
     "answers": [
+      "Cabernet Sauvignon",
+      "Merlot",
+      "Cabernet Franc",
+      "Malbec",
+      "Petit Verdot",
       [
-        "Malleus",
-        "Hammer"
-      ],
-      [
-        "Incus",
-        "Anvil"
-      ],
-      [
-        "Stapes",
-        "Stirrup"
+        "Carmenère",
+        "Carmenere"
       ]
     ],
     "reject": [
-      "Cochlea"
+      "Pinot Noir",
+      "Syrah",
+      "Shiraz"
     ],
-    "explanation": "The hammer, anvil and stirrup: malleus, incus and stapes.",
-    "source": "https://en.wikipedia.org/wiki/Ossicles",
-    "bankId": "hand-one-of-the-three-tiny-bones-in-the-middle-ear"
+    "explanation": "Cabernet Sauvignon, Merlot, Cabernet Franc, Malbec, Petit Verdot and Carmenère.",
+    "source": "https://en.wikipedia.org/wiki/Bordeaux_wine",
+    "bankId": "hand-red-grape-of-bordeaux-wine"
   },
   {
     "id": "2027-01-05-r16",
     "date": "2027-01-05",
     "round": 16,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A President of Brazil since 1985",
+    "category": "geography",
+    "question": "A country in Africa",
     "answers": [
       [
-        "Luiz Inácio Lula da Silva",
-        "Luiz Inàcio",
-        "Luiz Inàcio \"Lula\" da Silva",
-        "Luiz Inàcio da Silva",
-        "Lula",
-        "Silva",
-        "da Silva"
+        "Egypt",
+        "Misr",
+        "Republic of Egypt",
+        "Arab Rep. Egypt",
+        "Arab Republic of Egypt",
+        "Rep. Egypt",
+        "EG",
+        "EGY"
       ],
       [
-        "Jair Bolsonaro",
-        "Bolsonaro",
-        "Jair Messias Bolsonaro",
-        "President Bolsonaro",
-        "President Jair Bolsonaro"
+        "Algeria",
+        "Djazaïr",
+        "Dzayer",
+        "People's Democratic Republic of Algeria",
+        "ALG",
+        "DZ",
+        "DZA"
       ],
       [
-        "Dilma Rousseff",
-        "Dilma Larpsseff",
-        "Dilma Vana Rousseff",
-        "Rousseff"
+        "South Africa",
+        "SA",
+        "RSA",
+        "R.S.A.",
+        "Republic of South Africa",
+        "ZA",
+        "ZAF"
       ],
       [
-        "Michel Temer",
-        "Michel Miguel Elias Temer Lulia",
-        "Temer"
+        "Nigeria",
+        "NGA",
+        "Federal Republic of Nigeria",
+        "Naija",
+        "FRN",
+        "NG",
+        "NGR",
+        "RFN"
       ],
       [
-        "Itamar Franco",
-        "Itamar Augusto Cautiero Franco",
-        "Franco"
+        "Ethiopia",
+        "ET",
+        "Federal Democratic Republic of Ethiopia",
+        "ETH"
       ],
       [
-        "Fernando Henrique Cardoso",
-        "Cardoso"
+        "Kenya",
+        "Republic of Kenya",
+        "KE",
+        "KEN"
       ],
       [
-        "Fernando Collor de Mello",
-        "Fernando Collor",
-        "Fernando Affonso Collor de Mello",
-        "Mello",
-        "de Mello"
+        "DR Congo",
+        "Democratic Republic of the Congo",
+        "Congo",
+        "Congo-Kinshasa",
+        "Zaire",
+        "DRC",
+        "D.R.C.",
+        "COD",
+        "CD",
+        "Dem. Rep. Congo",
+        "Dem. Republic of Congo",
+        "Dem. Republic of the Congo",
+        "Democratic Republic of Congo",
+        "DR Kongo",
+        "Kongo-Kinshasa"
       ],
       [
-        "José Sarney",
-        "Jose Sarney",
-        "Sarney"
+        "Morocco",
+        "al-Maġrib",
+        "Kingdom of Morocco",
+        "Lmaġrib",
+        "Maroc",
+        "Marocco",
+        "MA",
+        "MAR"
       ],
       [
-        "João Figueiredo",
-        "João Baptista Figueiredo",
-        "Figueiredo"
+        "Sudan",
+        "al-Sudan",
+        "as-Sudan",
+        "as-Sūdān",
+        "North Sudan",
+        "Republic of Sudan",
+        "Republic of the Sudan",
+        "Soudan",
+        "SUD",
+        "the Sudan"
+      ],
+      [
+        "Libya",
+        "LBA",
+        "State of Libya",
+        "LBY",
+        "LY"
+      ],
+      [
+        "Tunisia",
+        "TUN",
+        "TN",
+        "Republic of Tunisia",
+        "Tunisian Republic"
+      ],
+      [
+        "Ghana",
+        "GH",
+        "GHA",
+        "Republic of Ghana"
+      ],
+      [
+        "Somalia",
+        "Federal Republic of Somalia"
+      ],
+      [
+        "Angola",
+        "AO",
+        "Ngola",
+        "ANG",
+        "Republic of Angola",
+        "AGO"
+      ],
+      [
+        "Tanzania",
+        "United Republic of Tanzania",
+        "United Republic of Tanganyika and Zanzibar",
+        "TZ",
+        "TZA"
+      ],
+      [
+        "Madagascar",
+        "Malagascar",
+        "Malagaskar",
+        "Republic of Madagascar",
+        "MAD",
+        "MDG",
+        "MG"
+      ],
+      [
+        "Zimbabwe",
+        "Rhodesia",
+        "ZWE",
+        "ZIM",
+        "Southern Rhodesia",
+        "Zimbabwe Rhodesia",
+        "Republic of Zimbabwe",
+        "ZW"
+      ],
+      [
+        "Chad",
+        "GUM",
+        "CHA",
+        "TD",
+        "Republic of Chad",
+        "TCD"
+      ],
+      [
+        "Namibia",
+        "Republic of Namibia",
+        "NA",
+        "NAM"
+      ],
+      [
+        "Botswana",
+        "Lefatshe la Botswana",
+        "Republic of Botswana",
+        "BOT",
+        "BW",
+        "BWA"
+      ],
+      [
+        "Ivory Coast",
+        "Côte d'Ivoire",
+        "Cote d'Ivoire",
+        "Cote d'lvoire",
+        "Cote Ivoire",
+        "Cote-d'Ivoire",
+        "Côte-d'Ivoire",
+        "Republic of Cote d'Ivoire",
+        "Republic of Côte d'Ivoire",
+        "Republic of Ivory Coast",
+        "Republic of the Ivory Coast",
+        "The Ivory Coast",
+        "CI",
+        "CIV",
+        "Côte d’Ivoire"
+      ],
+      [
+        "Cameroon",
+        "Republic of Cameroon",
+        "CM",
+        "CAM",
+        "CMR"
+      ],
+      [
+        "Mali",
+        "ML",
+        "MLI",
+        "Republic of Mali"
+      ],
+      [
+        "Uganda",
+        "+256",
+        "Ouganda",
+        "Pearl of Africa",
+        "Republic of Uganda",
+        "The Republic of Uganda",
+        "Ugandah",
+        "UG",
+        "UGA"
+      ],
+      [
+        "Zambia",
+        "Zed",
+        "ZED",
+        "ZAM",
+        "Republic of Zambia",
+        "ZM",
+        "ZMB"
+      ],
+      [
+        "Burkina Faso",
+        "BF",
+        "Republic of Burkina Faso",
+        "BFA"
+      ],
+      [
+        "Eritrea",
+        "ERI",
+        "Ertrā",
+        "Iritriyā",
+        "State of Eritrea",
+        "ER",
+        "IRI"
+      ],
+      [
+        "Senegal",
+        "Republic of Senegal",
+        "SN",
+        "SEN"
+      ],
+      [
+        "Benin",
+        "Republic of Benin",
+        "BEN",
+        "Dahomey",
+        "BJ"
+      ],
+      [
+        "Mauritania",
+        "Agawej",
+        "Gannaar",
+        "Gànnaar",
+        "Islamic Republic of Mauritania",
+        "Mauretania",
+        "Moritani",
+        "Muritanya",
+        "Murutaane",
+        "MR",
+        "MRT",
+        "MTN"
+      ],
+      [
+        "Burundi",
+        "Gouvernement du Burundi",
+        "Republic of Burundi",
+        "Republika y'Uburundi",
+        "BDI",
+        "BI"
+      ],
+      [
+        "Mozambique",
+        "Moçambique",
+        "Republic of Mozambique",
+        "República de Moçambique",
+        "MOZ",
+        "MZ"
+      ],
+      [
+        "Rwanda",
+        "Republic of Rwanda",
+        "The Land of a Thousand Hills",
+        "RW",
+        "RWA"
+      ],
+      [
+        "Central African Republic",
+        "CAR",
+        "Central Africa",
+        "CF",
+        "CAF"
+      ],
+      [
+        "Togo",
+        "TOG",
+        "Togolese Republic",
+        "TG",
+        "TGO"
+      ],
+      [
+        "Niger",
+        "Republic Niger",
+        "Republic of Niger",
+        "Republic of the Niger",
+        "The Niger"
+      ],
+      [
+        "Gambia",
+        "The Gambia",
+        "Islamic Republic of the Gambia",
+        "Republic of the Gambia",
+        "GAM",
+        "GM",
+        "GMB"
+      ],
+      [
+        "Guinea",
+        "GUI",
+        "Guinea-Conakry",
+        "Republic of Guinea",
+        "GIN",
+        "GN"
+      ],
+      [
+        "Republic of the Congo",
+        "Congo",
+        "Congo-Brazzaville",
+        "CGO",
+        "CG",
+        "Congo Republic",
+        "Rep. Congo",
+        "Republic of Congo",
+        "Republique du Congo",
+        "République du Congo",
+        "COG"
+      ],
+      [
+        "Djibouti",
+        "DJ",
+        "DJI",
+        "Jabuuti",
+        "Gabuuti",
+        "Jībūtī",
+        "Republic of Djibouti"
+      ],
+      [
+        "Guinea-Bissau",
+        "GBS",
+        "Republic of Guinea-Bissau",
+        "GNB",
+        "GW"
+      ],
+      [
+        "Malawi",
+        "MAW",
+        "Republic of Malawi",
+        "MW",
+        "MWI"
+      ],
+      [
+        "Gabon",
+        "GAB",
+        "Gabonese Republic",
+        "Republique Gabonaise",
+        "République Gabonaise"
+      ],
+      [
+        "Sierra Leone",
+        "Republic of Sierra Leone",
+        "SLE"
+      ],
+      [
+        "Cape Verde",
+        "Cabo Verde",
+        "CPV",
+        "CV",
+        "Cape Verde Islands",
+        "Republic of Cabo Verde",
+        "Republic of Cape Verde"
+      ],
+      [
+        "Liberia",
+        "Liber",
+        "Republic of Liberia",
+        "LBR",
+        "LR"
+      ],
+      [
+        "Eswatini",
+        "Swaziland",
+        "eSwatini",
+        "Kingdom of Swaziland",
+        "Umbuso weSwatini",
+        "SWZ",
+        "SZ",
+        "Kingdom of Eswatini"
+      ],
+      [
+        "Equatorial Guinea",
+        "Eq. Guinea",
+        "GQ",
+        "GEQ",
+        "Republic of Equatorial Guinea",
+        "GNQ"
+      ],
+      [
+        "Mauritius",
+        "Maurice",
+        "MRI",
+        "MU",
+        "Moris",
+        "Republic of Mauritius"
+      ],
+      [
+        "Comoros",
+        "the Comoros",
+        "KM",
+        "al-Ittiḥād al-Qumurī",
+        "Juzur al-Qamar",
+        "Juzur al-Qumur",
+        "Massiwa ya komori",
+        "ouvoimoja wakomori",
+        "Udzima wa Komori",
+        "Union des Comores",
+        "Union of the Comoros",
+        "COM"
+      ],
+      [
+        "South Sudan",
+        "SS",
+        "Southern Sudan",
+        "SSD",
+        "Republic of South Sudan"
+      ],
+      [
+        "Lesotho",
+        "Kingdom of Lesotho",
+        "LES",
+        "The Mountain Kingdom"
+      ],
+      [
+        "Seychelles",
+        "Republic of Seychelles",
+        "SEY",
+        "SC",
+        "SYC"
+      ],
+      [
+        "São Tomé and Príncipe",
+        "Sao Tome and Principe",
+        "Sao Tome",
+        "São Tomé",
+        "Democratic Republic of São Tomé and Príncipe",
+        "Sao Tome & Principe",
+        "São Tomé og Príncipe",
+        "ST",
+        "STP"
       ]
     ],
-    "explanation": "9 answers, including Luiz Inácio Lula da Silva, Jair Bolsonaro, Dilma Rousseff, Michel Temer, Itamar Franco, Fernando Henrique Cardoso.",
-    "source": "https://en.wikipedia.org/wiki/President_of_Brazil",
-    "bankId": "office-a-president-of-brazil-since-1985"
+    "reject": [
+      "Brunei",
+      "Malé",
+      "South America",
+      "Tasmania",
+      "Alberta",
+      "Liguria"
+    ],
+    "explanation": "54 answers, including Egypt, Algeria, South Africa, Nigeria, Ethiopia, Kenya.",
+    "source": "https://en.wikipedia.org/wiki/Africa",
+    "bankId": "continent-africa"
   },
   {
     "id": "2027-01-05-r17",
     "date": "2027-01-05",
     "round": 17,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country that borders Bangladesh",
+    "category": "history",
+    "question": "A Plantagenet king of England",
     "answers": [
+      "Edward I",
+      "Edward III",
+      "Edward II",
+      "Edward IV",
+      "Edward V",
+      "Henry II",
+      "Henry III",
       [
-        "India",
-        "Hindustan",
-        "Bharat",
-        "Bharata",
-        "Tianzhu",
-        "Hindoostan",
-        "Al Hind",
-        "IN",
-        "IND",
-        "Bharatvarsh",
-        "Tenjiku",
-        "Bharat Ganarajya",
-        "Indostan",
-        "Republic of India"
+        "Richard I",
+        "Richard the Lionheart",
+        "Richard the Lionhearted"
       ],
       [
-        "Myanmar",
-        "Burma",
-        "MMR",
-        "MM",
-        "Union of Burma",
-        "Birma",
-        "Birmania",
-        "BUR",
-        "Republic of the Union of Myanmar",
-        "MYA"
-      ]
+        "John",
+        "King John"
+      ],
+      "Richard II",
+      "Henry IV",
+      "Henry V",
+      "Henry VI",
+      "Richard III"
     ],
     "reject": [
-      "Indian"
+      "Henry VII",
+      "Henry VIII",
+      "William I"
     ],
-    "explanation": "2 neighbours: India and Myanmar.",
-    "source": "https://en.wikipedia.org/wiki/Bangladesh",
-    "bankId": "borders-bangladesh"
+    "explanation": "14 answers, including Edward I, Edward III, Edward II, Edward IV, Edward V, Henry II.",
+    "source": "https://en.wikipedia.org/wiki/House_of_Plantagenet",
+    "bankId": "hand-plantagenet-king-of-england"
   },
   {
     "id": "2027-01-05-r18",
     "date": "2027-01-05",
     "round": 18,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A Best Supporting Actor Oscar winner in the 2020s",
+    "category": "books",
+    "question": "A book by Neil Gaiman",
     "answers": [
+      "Coraline",
       [
-        "Brad Pitt",
-        "Brad Jolie-Pitt",
-        "William Bradley Pitt",
-        "Pitt"
+        "Good Omens",
+        "GO"
+      ],
+      "American Gods",
+      [
+        "The Sandman",
+        "Sandman"
+      ],
+      "Stardust",
+      "The Graveyard Book",
+      "Neverwhere",
+      "Anansi Boys",
+      "The Ocean at the End of the Lane",
+      "Fragile Things",
+      "The Wolves in the Walls",
+      "Smoke and Mirrors",
+      [
+        "The Sandman: Preludes & Nocturnes",
+        "Preludes & Nocturnes",
+        "The Sandman"
       ],
       [
-        "Robert Downey Jr.",
-        "RDJ",
-        "Robert John Downey Jr.",
-        "RJD",
-        "RJDJ",
-        "Downey"
+        "Death: The High Cost of Living",
+        "The High Cost of Living"
+      ],
+      "Marvel 1602",
+      "InterWorld",
+      "A Study in Emerald",
+      [
+        "The Sandman: Endless Nights",
+        "Sandman: Endless Nights",
+        "The Sandman",
+        "Endless Nights"
       ],
       [
-        "Sean Penn",
-        "Sean Justin Penn",
-        "Penn"
+        "The Sandman: The Doll's House",
+        "The Doll's House",
+        "The Sandman"
       ],
       [
-        "Mahershala Ali",
-        "Mahershala Gilmore",
-        "Mahershalalhashbaz Ali",
-        "Mahershalalhashbaz Gilmore",
-        "Ali"
+        "The Sandman: Dream Country",
+        "Dream Country",
+        "The Sandman"
       ],
       [
-        "Daniel Kaluuya",
-        "Kaluuya"
+        "Batman: Whatever Happened to the Caped Crusader?",
+        "Whatever Happened to the Caped Crusader?"
+      ],
+      "Odd and the Frost Giants",
+      [
+        "The Sandman: Brief Lives",
+        "Brief Lives",
+        "The Sandman"
       ],
       [
-        "Kieran Culkin",
-        "Kieran K. Culkin",
-        "Kieran Kyle Culkin",
-        "Culkin"
+        "The Sandman: Worlds' End",
+        "Worlds' End",
+        "The Sandman"
       ],
       [
-        "Ke Huy Quan",
-        "Jonathan Ke Quan",
-        "Jonathan Luke Ke Huy Quan",
-        "Quan"
+        "The Sandman: The Wake",
+        "The Wake",
+        "The Sandman"
+      ],
+      "Trigger Warning",
+      [
+        "The Sandman: A Game of You",
+        "A Game of You",
+        "The Sandman"
       ],
       [
-        "Troy Kotsur",
-        "Troy Michael Kotsur",
-        "Kotsur"
-      ]
+        "The Sandman: Season of Mists",
+        "Season of Mists",
+        "The Sandman"
+      ],
+      [
+        "The Sandman: Fables & Reflections",
+        "Fables & Reflections",
+        "The Sandman"
+      ],
+      [
+        "The Sandman: The Kindly Ones",
+        "The Kindly Ones",
+        "The Sandman"
+      ],
+      [
+        "The Sandman: The Dream Hunters",
+        "The Sandman",
+        "The Dream Hunters"
+      ],
+      "Harlequin Valentine",
+      "The Day I Swapped My Dad for Two Goldfish",
+      "Signal to Noise",
+      "How to Talk to Girls at Parties",
+      [
+        "The Sandman: Overture",
+        "The Sandman"
+      ],
+      "I, Cthulhu",
+      "The Tragical Comedy or Comical Tragedy of Mr. Punch",
+      "Violent Cases",
+      "Legends II",
+      "M Is for Magic",
+      [
+        "Death: The Time of Your Life",
+        "The Time of Your Life"
+      ],
+      "Angels and Visitations",
+      "Crazy Hair",
+      "Black Orchid",
+      [
+        "The Last Temptation",
+        "Alice Cooper – The Last Temptation"
+      ],
+      "Neil Gaiman's Midnight Days",
+      [
+        "Green Lantern/Superman: Legend of the Green Flame",
+        "Green Lantern/Superman",
+        "Legend of the Green Flame"
+      ],
+      "Murder Mysteries",
+      "Snow, Glass, Apples",
+      "We Can Get Them for You Wholesale",
+      "Rogues",
+      "Information Doesn't Want to Be Free",
+      "The Matrix Comics",
+      "A Walking Tour of the Shambles",
+      [
+        "Books of Magick: Life During Wartime",
+        "Books of Magick",
+        "Life During Wartime"
+      ],
+      "Creatures of the Night",
+      "Neil Gaiman's Only the End of the World Again",
+      "Noisy Outlaws",
+      "Shadows Over Baker Street",
+      "Eternity's Wheel",
+      "Ghastly Beyond Belief"
     ],
-    "explanation": "Brad Pitt, Robert Downey Jr., Sean Penn, Mahershala Ali, Daniel Kaluuya, Kieran Culkin, Ke Huy Quan and Troy Kotsur.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Supporting_Actor",
-    "bankId": "oscar-academy-award-for-best-supporting-actor-2020"
+    "reject": [
+      "Legends",
+      "The Waves"
+    ],
+    "explanation": "62 answers, including Coraline, Good Omens, American Gods, The Sandman, Stardust, The Graveyard Book.",
+    "source": "https://en.wikipedia.org/wiki/Neil_Gaiman_bibliography",
+    "bankId": "author-neil-gaiman"
   },
   {
     "id": "2027-01-05-r19",
@@ -1155,68 +1715,47 @@
     "round": 19,
     "difficulty": "brutal",
     "category": "geography",
-    "question": "A US state that borders Nebraska",
+    "question": "A member of the European Free Trade Association (EFTA)",
     "answers": [
       [
-        "Colorado",
-        "CO",
-        "Centennial State",
-        "Colo.",
-        "State of Colorado",
-        "US-CO"
+        "Norway",
+        "NOR",
+        "NO",
+        "Kingdom of Norway"
       ],
       [
-        "Kansas",
-        "KS",
-        "Kan.",
-        "Kans.",
-        "State of Kansas",
-        "Sunflower State",
-        "US-KS"
+        "Switzerland",
+        "Swiss",
+        "CH",
+        "Confoederatio Helvetica",
+        "SUI",
+        "Swiss Confederation",
+        "CHE",
+        "Schweizerische Eidgenossenschaft"
       ],
       [
-        "Iowa",
-        "IA",
-        "Hawk-eye State",
-        "State of Iowa",
-        "The Land Between Two Rivers",
-        "US-IA"
+        "Iceland",
+        "Ysland",
+        "Icelandic republic",
+        "Isl.",
+        "Republic of Iceland",
+        "IS",
+        "ISL"
       ],
       [
-        "Missouri",
-        "MO",
-        "Mo.",
-        "State of Missouri",
-        "The Show Me State",
-        "US-MO"
-      ],
-      [
-        "Wyoming",
-        "Big Wyoming",
-        "State of Wyoming",
-        "The Cowboy State",
-        "The Equality State",
-        "US-WY",
-        "WY",
-        "Wyo",
-        "Wyo."
-      ],
-      [
-        "South Dakota",
-        "SD",
-        "S. Dak.",
-        "S. Dakota",
-        "S.D.",
-        "SoDak",
-        "State of South Dakota",
-        "The Coyote State",
-        "The Mount Rushmore State",
-        "US-SD"
+        "Liechtenstein",
+        "FL",
+        "Principality of Liechtenstein",
+        "LI",
+        "LIE"
       ]
     ],
-    "explanation": "Colorado, Kansas, Iowa, Missouri, Wyoming and South Dakota.",
-    "source": "https://en.wikipedia.org/wiki/Nebraska",
-    "bankId": "us-border-nebraska"
+    "reject": [
+      "Ireland"
+    ],
+    "explanation": "Norway, Switzerland, Iceland and Liechtenstein.",
+    "source": "https://en.wikipedia.org/wiki/European_Free_Trade_Association",
+    "bankId": "org-a-member-of-the-european-free-trade-association-efta"
   },
   {
     "id": "2027-01-05-r20",
@@ -1224,40 +1763,51 @@
     "round": 20,
     "difficulty": "brutal",
     "category": "geography",
-    "question": "A US state that borders Rhode Island",
+    "question": "A country the Jordan flows through",
     "answers": [
       [
-        "Massachusetts",
-        "MA",
-        "Mass.",
-        "Bay State",
-        "Commonwealth of Massachusetts",
-        "6th State",
-        "Commonwealth of MA",
-        "Massachusetts state",
-        "Masshole Commonwealth",
-        "State of Massachusetts",
-        "Taxachusetts",
-        "The Bay State",
-        "The Commonwealth of Massachusetts",
-        "US-MA"
+        "Israel",
+        "State of Israel",
+        "IL",
+        "Yisrael",
+        "ISR"
       ],
       [
-        "Connecticut",
-        "Constitution State",
-        "The Constitution State",
-        "CT",
-        "5th State",
-        "Conn.",
-        "Conneticut",
-        "State of Connecticut",
-        "The Nutmeg State",
-        "US-CT",
-        "Nutmeg State"
+        "Syria",
+        "SYR",
+        "Sūriyā",
+        "Syrian Arab Republic",
+        "SY"
+      ],
+      [
+        "Lebanon",
+        "Lebanese Republic",
+        "Lubnan",
+        "Republic of Lebanon",
+        "State of Lebanon",
+        "LB",
+        "LBN"
+      ],
+      [
+        "Jordan",
+        "HKJ",
+        "Yarden",
+        "Giordania",
+        "Hashemite Kingdom of Jordan",
+        "ISO 3166-1:JO",
+        "Kingdom of Jordan",
+        "State of Jordan",
+        "JO",
+        "JOR"
+      ],
+      [
+        "Palestine",
+        "State of Palestine",
+        "PSE"
       ]
     ],
-    "explanation": "Massachusetts and Connecticut.",
-    "source": "https://en.wikipedia.org/wiki/Rhode_Island",
-    "bankId": "us-border-rhode-island"
+    "explanation": "Israel, Syria, Lebanon, Jordan and Palestine.",
+    "source": "https://en.wikipedia.org/wiki/Jordan_River",
+    "bankId": "river-jordan-river"
   }
 ]

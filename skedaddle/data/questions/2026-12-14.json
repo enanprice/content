@@ -5,884 +5,57 @@
     "round": 1,
     "difficulty": "easy",
     "category": "geography",
-    "question": "A national capital city beginning with N",
+    "question": "A country whose name begins with C",
     "answers": [
       [
-        "Nairobi",
-        "Kenya capital",
-        "Kenya capital city",
-        "Kenya's capital",
-        "Kenyan capital"
+        "China",
+        "People's Republic of China",
+        "Red China",
+        "PRC",
+        "Communist China",
+        "China PR",
+        "P.R.C.",
+        "PR China",
+        "The PRC",
+        "the People's Republic of China",
+        "Zhongguo"
+      ],
+      [
+        "Canada",
+        "CA",
+        "CAN"
+      ],
+      [
+        "Chile",
+        "CHL",
+        "CHI",
+        "CL",
+        "Republic of Chile"
+      ],
+      [
+        "Colombia",
+        "Colombiá",
+        "Republic of Colombia",
+        "The Republic of Colombia",
+        "COL",
+        "CO"
+      ],
+      [
+        "Croatia",
+        "RH",
+        "HR",
+        "Republic of Croatia",
+        "CRO",
+        "HRV"
       ],
-      [
-        "New Delhi",
-        "Nai Dilli",
-        "Nayi Dilli",
-        "NDMC area",
-        "New Delhi Municipal Council Area"
-      ],
-      [
-        "Nicosia",
-        "Lefkosia",
-        "Leucosia",
-        "Ledra",
-        "Ledrae",
-        "Ledroi",
-        "Ledron",
-        "Lefkosa",
-        "Leucopolis",
-        "Leucotheon",
-        "Leukoi Theoi",
-        "Leuteon",
-        "Nicosie",
-        "Lefkoşa"
-      ],
-      [
-        "N'Djamena",
-        "N'Djaména",
-        "NDjamena"
-      ],
-      [
-        "Niamey",
-        "Niamey Urban Community"
-      ],
-      [
-        "Naypyidaw",
-        "Nay Pyi Taw",
-        "Naypyitaw"
-      ],
-      [
-        "Nouakchott",
-        "Capital of Mauritania",
-        "Nawakshut",
-        "Nawākshūṭ",
-        "Nouakchot",
-        "Noukchott",
-        "Nuwākshūṭ"
-      ],
-      [
-        "Nassau",
-        "Nassau, Bahamas",
-        "City of Nassau"
-      ],
-      [
-        "Nukuʻalofa",
-        "Nuku'alofa"
-      ],
-      "Ngerulmud"
-    ],
-    "reject": [
-      "Luton"
-    ],
-    "explanation": "10 answers, including Nairobi, New Delhi, Nicosia, N'Djamena, Niamey, Naypyidaw.",
-    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
-    "bankId": "capital-letter-n"
-  },
-  {
-    "id": "2026-12-14-r02",
-    "date": "2026-12-14",
-    "round": 2,
-    "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film directed by Christopher Nolan",
-    "answers": [
-      [
-        "The Dark Knight",
-        "Batman: The Dark Knight",
-        "Dark Knight"
-      ],
-      "Interstellar",
-      "Inception",
-      "Batman Begins",
-      "Oppenheimer",
-      [
-        "The Prestige",
-        "Prestige"
-      ],
-      "Memento",
-      [
-        "The Dark Knight Rises",
-        "Dark Knight Rises"
-      ],
-      [
-        "The Odyssey",
-        "Odyssey"
-      ],
-      "Dunkirk",
-      "Tenet",
-      "Insomnia",
-      "Following",
-      "Doodlebug",
-      "Quay",
-      "Larceny"
-    ],
-    "explanation": "16 answers, including The Dark Knight, Interstellar, Inception, Batman Begins, Oppenheimer, The Prestige.",
-    "source": "https://en.wikipedia.org/wiki/Christopher_Nolan_filmography",
-    "bankId": "director-christopher-nolan"
-  },
-  {
-    "id": "2026-12-14-r03",
-    "date": "2026-12-14",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "geography",
-    "question": "A country that borders France",
-    "answers": [
-      [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
-      ],
-      [
-        "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
-      ],
-      [
-        "Spain",
-        "ES",
-        "Kingdom of Spain",
-        "ESP"
-      ],
-      [
-        "Brazil",
-        "BR",
-        "Federative Republic of Brazil",
-        "Brasil",
-        "BRA"
-      ],
-      [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
-      ],
-      [
-        "Belgium",
-        "BEL",
-        "BE",
-        "Kingdom of Belgium"
-      ],
-      [
-        "Luxembourg",
-        "LU",
-        "LUX",
-        "Grand Duchy of Luxembourg",
-        "Luxemburg"
-      ],
-      [
-        "Andorra",
-        "AND",
-        "AD",
-        "Principality of Andorra",
-        "Principality of the Valleys of Andorra"
-      ],
-      [
-        "Monaco",
-        "MC",
-        "MCO",
-        "Fort-Hercule",
-        "Mùnegu",
-        "Principality and Diocese of Monaco",
-        "Principality of Monaco",
-        "Principato di Monaco",
-        "Principatu de Mu̍negu",
-        "Prinçipatu de Mùnegu",
-        "Principauté de Monaco",
-        "MON"
-      ],
-      [
-        "Suriname",
-        "Surinam",
-        "SR",
-        "Dutch Guiana",
-        "Republic of Surinam",
-        "Republic of Suriname",
-        "Surrinam",
-        "SUR"
-      ],
-      [
-        "Netherlands",
-        "Kingdom of the Netherlands",
-        "Holland",
-        "The Netherlands",
-        "Koninkrijk der Nederlanden",
-        "Reino Hulandes",
-        "the Netherlands",
-        "NL",
-        "Nederlanden",
-        "NED",
-        "Kingdom of Netherlands"
-      ]
-    ],
-    "explanation": "11 neighbours: Italy, Germany, Spain, Brazil, Switzerland, Belgium and 5 more.",
-    "source": "https://en.wikipedia.org/wiki/France",
-    "bankId": "borders-france"
-  },
-  {
-    "id": "2026-12-14-r04",
-    "date": "2026-12-14",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A sport in the triathlon",
-    "answers": [
-      [
-        "Swimming",
-        "Swim"
-      ],
-      [
-        "Cycling",
-        "Cycle",
-        "Bike",
-        "Biking"
-      ],
-      [
-        "Running",
-        "Run"
-      ]
-    ],
-    "reject": [
-      "Rowing",
-      "Shooting"
-    ],
-    "explanation": "Swimming, cycling and running.",
-    "source": "https://en.wikipedia.org/wiki/Triathlon",
-    "bankId": "hand-sport-in-the-triathlon"
-  },
-  {
-    "id": "2026-12-14-r05",
-    "date": "2026-12-14",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "food & drink",
-    "question": "A main ingredient of hummus",
-    "answers": [
-      "Garlic",
-      "Olive oil",
-      [
-        "Tahini",
-        "Sesame"
-      ],
-      [
-        "Chickpeas",
-        "Chickpea",
-        "Garbanzo beans"
-      ],
-      [
-        "Lemon juice",
-        "Lemon"
-      ]
-    ],
-    "explanation": "Chickpeas, tahini, lemon juice and garlic.",
-    "source": "https://en.wikipedia.org/wiki/Hummus",
-    "bankId": "hand-main-ingredient-of-hummus"
-  },
-  {
-    "id": "2026-12-14-r06",
-    "date": "2026-12-14",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "history",
-    "question": "One of the original Thirteen Colonies that became the US",
-    "answers": [
-      "Pennsylvania",
-      "Virginia",
-      "New Jersey",
-      "Massachusetts",
-      "Maryland",
-      "Connecticut",
-      "Delaware",
-      "South Carolina",
-      "North Carolina",
-      "New Hampshire",
-      "Rhode Island",
-      "Georgia",
-      "New York"
-    ],
-    "reject": [
-      "Florida",
-      "Maine",
-      "Vermont"
-    ],
-    "explanation": "From Delaware, the first state, to Rhode Island, the last of the thirteen.",
-    "source": "https://en.wikipedia.org/wiki/Thirteen_Colonies",
-    "bankId": "hand-one-of-the-original-thirteen-colonies-that-became-the-us"
-  },
-  {
-    "id": "2026-12-14-r07",
-    "date": "2026-12-14",
-    "round": 7,
-    "difficulty": "medium",
-    "category": "music & film",
-    "question": "A film directed by Ridley Scott",
-    "answers": [
-      "Gladiator",
-      "Blade Runner",
-      "Alien",
-      [
-        "The Martian",
-        "Martian"
-      ],
-      "Kingdom of Heaven",
-      "Prometheus",
-      "Robin Hood",
-      "American Gangster",
-      "Black Hawk Down",
-      [
-        "Gladiator II",
-        "Gladiator 2"
-      ],
-      [
-        "Thelma & Louise",
-        "Thelma and Louise"
-      ],
-      "Hannibal",
-      [
-        "Alien: Covenant",
-        "Prometheus 2",
-        "Alien Covenant"
-      ],
-      [
-        "Exodus: Gods and Kings",
-        "Gods and Kings"
-      ],
-      "Body of Lies",
-      [
-        "A Good Year",
-        "Good Year"
-      ],
-      [
-        "Napoleon",
-        "Napoléon"
-      ],
-      [
-        "1492: Conquest of Paradise",
-        "1492 – Conquest of Paradise",
-        "Conquest of Paradise"
-      ],
-      "House of Gucci",
-      [
-        "The Last Duel",
-        "Last Duel"
-      ],
-      [
-        "The Counselor",
-        "Counselor"
-      ],
-      "G.I. Jane",
-      "All the Money in the World",
-      "Legend",
-      [
-        "Matchstick Men",
-        "The Matchstick Men"
-      ],
-      [
-        "The Duellists",
-        "Duellists"
-      ],
-      [
-        "1984",
-        "Apple Mac: 1984"
-      ],
-      "Black Rain",
-      "The Dog Stars",
-      "Someone to Watch Over Me",
-      "White Squall",
-      "All the Invisible Children",
-      "Boy and Bicycle",
-      [
-        "The Bike Ride",
-        "Bike round",
-        "Boy on Bike",
-        "Boy on the Bike",
-        "Boy-on-the-bike",
-        "Hovis 'Bike' advert"
-      ]
-    ],
-    "reject": [
-      "Blackmail",
-      "Alien 3"
-    ],
-    "explanation": "34 answers, including Gladiator, Blade Runner, Alien, The Martian, Kingdom of Heaven, Prometheus.",
-    "source": "https://en.wikipedia.org/wiki/Ridley_Scott_filmography",
-    "bankId": "director-ridley-scott"
-  },
-  {
-    "id": "2026-12-14-r08",
-    "date": "2026-12-14",
-    "round": 8,
-    "difficulty": "medium",
-    "category": "words",
-    "question": "A part of speech",
-    "answers": [
-      "Verb",
-      "Noun",
-      "Adjective",
-      "Pronoun",
-      "Adverb",
-      "Interjection",
-      "Preposition",
-      "Determiner",
-      "Conjunction",
-      "Article"
-    ],
-    "explanation": "Nouns, verbs, adjectives, adverbs, pronouns, prepositions, conjunctions and interjections.",
-    "source": "https://en.wikipedia.org/wiki/Part_of_speech",
-    "bankId": "hand-part-of-speech"
-  },
-  {
-    "id": "2026-12-14-r09",
-    "date": "2026-12-14",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "science",
-    "question": "A period of the age of the dinosaurs",
-    "answers": [
-      "Cretaceous",
-      "Jurassic",
-      "Triassic"
-    ],
-    "reject": [
-      "Cambrian",
-      "Permian"
-    ],
-    "explanation": "Triassic, Jurassic and Cretaceous: together, the Mesozoic.",
-    "source": "https://en.wikipedia.org/wiki/Mesozoic",
-    "bankId": "hand-period-of-the-age-of-the-dinosaurs"
-  },
-  {
-    "id": "2026-12-14-r10",
-    "date": "2026-12-14",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "music & film",
-    "question": "An actor who has played Sherlock Holmes",
-    "answers": [
-      [
-        "Robert Downey Jr.",
-        "Robert Downey Jr",
-        "Downey"
-      ],
-      "Christopher Lee",
-      "Michael Caine",
-      "Christopher Plummer",
-      "Roger Moore",
-      "Charlton Heston",
-      [
-        "Ian McKellen",
-        "McKellen"
-      ],
-      [
-        "Benedict Cumberbatch",
-        "Cumberbatch"
-      ],
-      [
-        "Henry Cavill",
-        "Cavill"
-      ],
-      "Will Ferrell",
-      "Rupert Everett",
-      [
-        "Peter Cushing",
-        "Cushing"
-      ],
-      [
-        "Basil Rathbone",
-        "Rathbone"
-      ],
-      [
-        "Jeremy Brett",
-        "Brett"
-      ],
-      "Jonny Lee Miller",
-      "Tom Baker",
-      "Peter Cook",
-      "Nicol Williamson"
-    ],
-    "reject": [
-      "Martin Freeman",
-      "Jude Law"
-    ],
-    "explanation": "Rathbone, Brett, Cumberbatch and Downey Jr. among more than seventy.",
-    "source": "https://en.wikipedia.org/wiki/List_of_actors_who_have_played_Sherlock_Holmes",
-    "bankId": "hand-actor-who-has-played-sherlock-holmes"
-  },
-  {
-    "id": "2026-12-14-r11",
-    "date": "2026-12-14",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country on the island of Borneo",
-    "answers": [
-      "Indonesia",
-      "Malaysia",
-      "Brunei"
-    ],
-    "reject": [
-      "Philippines",
-      "Singapore"
-    ],
-    "explanation": "Indonesia, Malaysia and Brunei.",
-    "source": "https://en.wikipedia.org/wiki/Borneo",
-    "bankId": "hand-country-on-the-island-of-borneo"
-  },
-  {
-    "id": "2026-12-14-r12",
-    "date": "2026-12-14",
-    "round": 12,
-    "difficulty": "hard",
-    "category": "music & film",
-    "question": "A member of Oasis",
-    "answers": [
-      [
-        "Noel Gallagher",
-        "Noel Thomas Gallagher",
-        "Noel Thomas David Gallagher",
-        "Gallagher"
-      ],
-      [
-        "Liam Gallagher",
-        "William Gallagher",
-        "William John Gallagher",
-        "William John Paul Gallagher",
-        "Gallagher"
-      ],
-      [
-        "Gem Archer",
-        "Colin Murray Archer",
-        "Archer"
-      ],
-      [
-        "Andy Bell",
-        "Andrew Piran \"Andy\" Bell",
-        "Andrew Piran Bell",
-        "Bell"
-      ],
-      [
-        "Paul \"Bonehead\" Arthurs",
-        "Paul Arthurs",
-        "Bonehead",
-        "Paul Benjamin Arthurs",
-        "Arthurs"
-      ],
-      [
-        "Paul McGuigan",
-        "Guigsy",
-        "Paul Francis McGuigan",
-        "McGuigan"
-      ],
-      [
-        "Alan White",
-        "Whitey",
-        "Alan Victor White",
-        "White"
-      ],
-      [
-        "Tony McCarroll",
-        "Anthony McCarroll",
-        "McCarroll"
-      ],
-      [
-        "Chris Sharrock",
-        "Sharrock"
-      ],
-      [
-        "Mike Rowe",
-        "Michael Edward Rowe",
-        "Mikey Rowe",
-        "Rowe"
-      ]
-    ],
-    "reject": [
-      "Mike Grose",
-      "Rosé",
-      "Mike Love"
-    ],
-    "explanation": "10 answers, including Noel Gallagher, Liam Gallagher, Gem Archer, Andy Bell, Paul \"Bonehead\" Arthurs, Paul McGuigan.",
-    "source": "https://en.wikipedia.org/wiki/Oasis_(band)",
-    "bankId": "band-oasis-band"
-  },
-  {
-    "id": "2026-12-14-r13",
-    "date": "2026-12-14",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "history",
-    "question": "A UK prime minister of the 19th century",
-    "answers": [
-      [
-        "Benjamin Disraeli",
-        "Dizzy",
-        "Lord Beaconsfield",
-        "1st Earl of Beaconsfield Benjamin Disraeli",
-        "Disraeli"
-      ],
-      [
-        "Arthur Wellesley, 1st Duke of Wellington",
-        "Wellington",
-        "Iron Duke",
-        "The Duke of Wellington",
-        "Duke of Wellington",
-        "Great Duke",
-        "1st Duke of Wellington",
-        "1st Duke of Wellington Arthur Wellesley",
-        "Arthur Wellesley Wellington 1st Duke of",
-        "Duke of Wellington Arthur Wellesley",
-        "His Grace the Duker of Wellington",
-        "Nosey",
-        "Lord Wellington",
-        "Wellesley"
-      ],
-      [
-        "William Ewart Gladstone",
-        "Gladstone",
-        "The Rt Hon William Ewart Gladstone",
-        "W. E. Gladstone",
-        "William Gladstone"
-      ],
-      [
-        "William Pitt the Younger",
-        "William Pitt",
-        "Pitt the Younger",
-        "Younger"
-      ],
-      [
-        "Robert Peel",
-        "2nd Baronet Peel",
-        "Sir Robert Peel",
-        "2nd Bart. Sir Robert Peel",
-        "Peel Collection [2nd Bart.]",
-        "Peel"
-      ],
-      [
-        "Henry John Temple, 3rd Viscount Palmerston",
-        "Henry Temple, 3rd Viscount Palmerston",
-        "Henry John Temple",
-        "Lord Palmerston",
-        "Viscount Palmerston",
-        "Palmerston",
-        "Temple"
-      ],
-      [
-        "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
-        "Robert Arthur Talbot Gascoyne-Cecil",
-        "Robert Gascoyne-Cecil",
-        "Marquess of Salisbury",
-        "Lord Salisbury",
-        "Salisbury",
-        "Gascoyne-Cecil"
-      ],
-      [
-        "George Canning",
-        "Canning"
-      ],
-      [
-        "John Russell, 1st Earl Russell",
-        "Finality John",
-        "Lord John Russell",
-        "Earl of Russell",
-        "Lord Russell",
-        "Russell"
-      ],
-      [
-        "George Hamilton-Gordon, 4th Earl of Aberdeen",
-        "George Gordon",
-        "Earl of Aberdeen",
-        "4th Earl of Aberdeen",
-        "George Aberdeen",
-        "George Hamilton Gordon",
-        "George Hamilton Gordon Aberdeen",
-        "Lord Aberdeen",
-        "Aberdeen",
-        "Hamilton-Gordon"
-      ],
-      [
-        "Spencer Perceval",
-        "Perceval"
-      ],
-      [
-        "Edward Smith-Stanley, 14th Earl of Derby",
-        "Edward George Geoffrey Smith Stanley",
-        "Earl of Derby",
-        "Lord Derby",
-        "Derby",
-        "Smith-Stanley"
-      ],
-      [
-        "Robert Jenkinson, 2nd Earl of Liverpool",
-        "Lord Liverpool",
-        "Earl of Liverpool",
-        "Liverpool",
-        "Jenkinson"
-      ],
-      [
-        "Charles Grey, 2nd Earl Grey",
-        "Viscount Howick",
-        "The Earl Grey",
-        "Earl of Grey",
-        "Lord Grey",
-        "Grey"
-      ],
-      [
-        "Archibald Primrose, 5th Earl of Rosebery",
-        "Archibald",
-        "Lord Dalmeny",
-        "5th Earl of Rosebery",
-        "Archibald Philip Primrose",
-        "Earl Midlothian",
-        "fifth earl of Rosebery",
-        "first earl of Midlothian",
-        "Earl of Rosebery",
-        "Lord Rosebery",
-        "Rosebery",
-        "Primrose"
-      ],
-      [
-        "William Lamb, 2nd Viscount Melbourne",
-        "Lord Melbourne",
-        "Viscount Melbourne",
-        "Melbourne",
-        "Lamb"
-      ],
-      [
-        "Henry Addington",
-        "Henry Addington, 1st Viscount Sidmouth",
-        "Addington"
-      ],
-      [
-        "William Cavendish-Bentinck, 3rd Duke of Portland",
-        "William Portland",
-        "William Titchfield",
-        "Duke of Portland",
-        "Lord Portland",
-        "Portland",
-        "Cavendish-Bentinck"
-      ],
-      [
-        "William Grenville, 1st Baron Grenville",
-        "William Wyndham Grenville, 1st Baron Grenville",
-        "Lord Grenville",
-        "William Grenville",
-        "William Wyndham Grenville",
-        "Baron Grenville",
-        "Grenville"
-      ],
-      [
-        "F. J. Robinson, 1st Viscount Goderich",
-        "Lord Goderich",
-        "Viscount Goderich",
-        "Goderich",
-        "Robinson"
-      ]
-    ],
-    "explanation": "20 answers, including Benjamin Disraeli, Arthur Wellesley, 1st Duke of Wellington, William Ewart Gladstone, William Pitt the Younger, Robert Peel, Henry John Temple, 3rd Viscount Palmerston.",
-    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom",
-    "bankId": "office-a-uk-prime-minister-of-the-19th-century"
-  },
-  {
-    "id": "2026-12-14-r14",
-    "date": "2026-12-14",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country of the Visegrád Group",
-    "answers": [
-      "Poland",
-      "Hungary",
       [
         "Czech Republic",
-        "Czechia"
-      ],
-      "Slovakia"
-    ],
-    "reject": [
-      "Austria",
-      "Romania",
-      "Slovenia"
-    ],
-    "explanation": "Czechia, Hungary, Poland and Slovakia.",
-    "source": "https://en.wikipedia.org/wiki/Visegr%C3%A1d_Group",
-    "bankId": "hand-country-of-the-visegrad-group"
-  },
-  {
-    "id": "2026-12-14-r15",
-    "date": "2026-12-14",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "maths & logic",
-    "question": "A Platonic solid",
-    "answers": [
-      [
-        "Cube",
-        "Hexahedron"
-      ],
-      "Tetrahedron",
-      "Dodecahedron",
-      "Octahedron",
-      "Icosahedron"
-    ],
-    "reject": [
-      "Sphere",
-      "Pyramid"
-    ],
-    "explanation": "Tetrahedron, cube, octahedron, dodecahedron and icosahedron.",
-    "source": "https://en.wikipedia.org/wiki/Platonic_solid",
-    "bankId": "hand-platonic-solid"
-  },
-  {
-    "id": "2026-12-14-r16",
-    "date": "2026-12-14",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country the Nile flows through",
-    "answers": [
-      [
-        "Egypt",
-        "Misr",
-        "Republic of Egypt",
-        "Arab Rep. Egypt",
-        "Arab Republic of Egypt",
-        "Rep. Egypt",
-        "EG",
-        "EGY"
-      ],
-      [
-        "Ethiopia",
-        "ET",
-        "Federal Democratic Republic of Ethiopia",
-        "ETH"
-      ],
-      [
-        "Kenya",
-        "Republic of Kenya",
-        "KE",
-        "KEN"
-      ],
-      [
-        "Sudan",
-        "al-Sudan",
-        "as-Sudan",
-        "as-Sūdān",
-        "North Sudan",
-        "Republic of Sudan",
-        "Republic of the Sudan",
-        "Soudan",
-        "SUD",
-        "the Sudan"
+        "Czechia",
+        "Česká republika",
+        "CZ",
+        "CZE",
+        "CZR",
+        "the Czech Republic"
       ],
       [
         "DR Congo",
@@ -902,62 +75,909 @@
         "Kongo-Kinshasa"
       ],
       [
-        "Tanzania",
-        "United Republic of Tanzania",
-        "United Republic of Tanganyika and Zanzibar",
-        "TZ",
-        "TZA"
+        "Cambodia",
+        "Kamboja",
+        "Kingdom of Cambodia",
+        "Camboya",
+        "Campuchia",
+        "Kambodzha",
+        "Kampuchea",
+        "KH",
+        "KHM",
+        "KKH"
       ],
       [
-        "Uganda",
-        "+256",
-        "Ouganda",
-        "Pearl of Africa",
-        "Republic of Uganda",
-        "The Republic of Uganda",
-        "Ugandah",
-        "UG",
-        "UGA"
+        "Cyprus",
+        "Republic of Cyprus",
+        "Greek Administration of Southern Cyprus",
+        "Greek Cypriot State",
+        "CY",
+        "CYP"
       ],
       [
-        "Eritrea",
-        "ERI",
-        "Ertrā",
-        "Iritriyā",
-        "State of Eritrea",
-        "ER",
-        "IRI"
+        "Chad",
+        "GUM",
+        "CHA",
+        "TD",
+        "Republic of Chad",
+        "TCD"
       ],
       [
-        "Burundi",
-        "Gouvernement du Burundi",
-        "Republic of Burundi",
-        "Republika y'Uburundi",
-        "BDI",
-        "BI"
+        "Ivory Coast",
+        "Côte d'Ivoire",
+        "Cote d'Ivoire",
+        "Cote d'lvoire",
+        "Cote Ivoire",
+        "Cote-d'Ivoire",
+        "Côte-d'Ivoire",
+        "Republic of Cote d'Ivoire",
+        "Republic of Côte d'Ivoire",
+        "Republic of Ivory Coast",
+        "Republic of the Ivory Coast",
+        "The Ivory Coast",
+        "CI",
+        "CIV",
+        "Côte d’Ivoire"
       ],
       [
-        "Rwanda",
-        "Republic of Rwanda",
-        "The Land of a Thousand Hills",
-        "RW",
-        "RWA"
+        "Cameroon",
+        "Republic of Cameroon",
+        "CM",
+        "CAM",
+        "CMR"
       ],
       [
-        "South Sudan",
-        "SS",
-        "Southern Sudan",
-        "SSD",
-        "Republic of South Sudan"
+        "Cuba",
+        "Republic of Cuba",
+        "CU",
+        "CUB"
+      ],
+      [
+        "Costa Rica",
+        "CRI",
+        "Republic of Costa Rica",
+        "CR",
+        "CRC"
+      ],
+      [
+        "Central African Republic",
+        "CAR",
+        "Central Africa",
+        "CF",
+        "CAF"
+      ],
+      [
+        "Republic of the Congo",
+        "Congo",
+        "Congo-Brazzaville",
+        "CGO",
+        "CG",
+        "Congo Republic",
+        "Rep. Congo",
+        "Republic of Congo",
+        "Republique du Congo",
+        "République du Congo",
+        "COG"
+      ],
+      [
+        "Cape Verde",
+        "Cabo Verde",
+        "CPV",
+        "CV",
+        "Cape Verde Islands",
+        "Republic of Cabo Verde",
+        "Republic of Cape Verde"
+      ],
+      [
+        "Comoros",
+        "the Comoros",
+        "KM",
+        "al-Ittiḥād al-Qumurī",
+        "Juzur al-Qamar",
+        "Juzur al-Qumur",
+        "Massiwa ya komori",
+        "ouvoimoja wakomori",
+        "Udzima wa Komori",
+        "Union des Comores",
+        "Union of the Comoros",
+        "COM"
       ]
     ],
     "reject": [
-      "Brunei",
-      "Tasmania"
+      "Colombo",
+      "Columbia"
     ],
-    "explanation": "11 answers, including Egypt, Ethiopia, Kenya, Sudan, DR Congo, Tanzania.",
-    "source": "https://en.wikipedia.org/wiki/Nile",
-    "bankId": "river-nile"
+    "explanation": "18 answers, including China, Canada, Chile, Colombia, Croatia, Czech Republic.",
+    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
+    "bankId": "country-letter-c"
+  },
+  {
+    "id": "2026-12-14-r02",
+    "date": "2026-12-14",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "music & film",
+    "question": "A member of the Spice Girls",
+    "answers": [
+      [
+        "Victoria Beckham",
+        "Adams",
+        "Victoria Adams",
+        "Posh",
+        "Posh Spice",
+        "Victoria Caroline Adams",
+        "Victoria Caroline Beckham",
+        "Beckham",
+        "Victoria"
+      ],
+      [
+        "Geri Halliwell",
+        "Geri Spice",
+        "Geraldine Estelle Halliwell",
+        "Geri Halliwell Horner",
+        "Ginger Spice",
+        "Halliwell",
+        "Geri"
+      ],
+      [
+        "Emma Bunton",
+        "Baby Spice",
+        "Emma Lee Bunton",
+        "Bunton",
+        "Emma"
+      ],
+      [
+        "Melanie C",
+        "Melanie Jayne Chisholm",
+        "Mel C",
+        "Melanie Chisholm",
+        "Sporty Spice",
+        "Melanie"
+      ],
+      [
+        "Mel B",
+        "Melanie Brown",
+        "Mel Brown",
+        "Melanie Gulzar",
+        "Melanie Janine Brown",
+        "Melanie B",
+        "Scary Spice",
+        "Melanie McPhee",
+        "Mel"
+      ]
+    ],
+    "explanation": "Victoria Beckham, Geri Halliwell, Emma Bunton, Melanie C and Mel B.",
+    "source": "https://en.wikipedia.org/wiki/Spice_Girls",
+    "bankId": "band-spice-girls"
+  },
+  {
+    "id": "2026-12-14-r03",
+    "date": "2026-12-14",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "music & film",
+    "question": "A film starring Jodie Foster",
+    "answers": [
+      [
+        "The Silence of the Lambs",
+        "Silence of the Lambs"
+      ],
+      "Taxi Driver",
+      "Contact",
+      "Elysium",
+      "Anna and the King",
+      "Panic Room",
+      "Alice Doesn't Live Here Anymore",
+      "Inside Man",
+      [
+        "The Accused",
+        "Accused"
+      ],
+      "Maverick",
+      [
+        "Carnage",
+        "'' Carnage ''"
+      ],
+      "Flightplan",
+      [
+        "A Very Long Engagement",
+        "Un long dimanche de fiançailles",
+        "'' A Very Long Engagement ''",
+        "Very Long Engagement"
+      ],
+      [
+        "The Brave One",
+        "Brave One"
+      ],
+      "Nim's Island",
+      "Nell",
+      "Shadows and Fog",
+      [
+        "The Mauritanian",
+        "Prisoner 760"
+      ],
+      "Bugsy Malone",
+      [
+        "The Beaver",
+        "Beaver"
+      ],
+      "Nyad",
+      [
+        "The Little Girl Who Lives Down the Lane",
+        "Little Girl Who Lives Down the Lane"
+      ],
+      "Sommersby",
+      "Hotel Artemis",
+      "Freaky Friday",
+      [
+        "The Hotel New Hampshire",
+        "Hotel New Hampshire"
+      ],
+      "Foxes",
+      "Tom Sawyer",
+      "Little Man Tate",
+      "Five Corners",
+      "One Little Indian",
+      [
+        "Catchfire",
+        "Backtrack"
+      ],
+      [
+        "The Dangerous Lives of Altar Boys",
+        "Dangerous Lives of Altar Boys"
+      ],
+      [
+        "The Blood of Others",
+        "Blood of Others"
+      ],
+      "Candleshoe",
+      "Napoleon and Samantha",
+      "A Private Life",
+      "Motherhood",
+      [
+        "Beach House",
+        "Casotto",
+        "In the Beach House"
+      ],
+      "Fast Company",
+      "Siesta",
+      "Stealing Home",
+      "Kansas City Bomber",
+      [
+        "Mesmerized",
+        "My Letter to George",
+        "Shocked"
+      ],
+      "Carny",
+      "Echoes of a Summer",
+      "Abby Singer",
+      [
+        "Moi, fleur bleue",
+        "Stop Calling Me Baby!"
+      ],
+      "Svengali",
+      [
+        "The Cutting Edge: The Magic of Movie Editing",
+        "The Cutting Edge",
+        "The Magic of Movie Editing"
+      ],
+      "O'Hara's Wife"
+    ],
+    "reject": [
+      "The Contract",
+      "Backtrace"
+    ],
+    "explanation": "51 answers, including The Silence of the Lambs, Taxi Driver, Contact, Elysium, Anna and the King, Panic Room.",
+    "source": "https://en.wikipedia.org/wiki/Jodie_Foster_filmography",
+    "bankId": "actor-jodie-foster"
+  },
+  {
+    "id": "2026-12-14-r04",
+    "date": "2026-12-14",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A country that has won the Rugby World Cup",
+    "answers": [
+      [
+        "Australia",
+        "Wallabies"
+      ],
+      [
+        "South Africa",
+        "Springboks"
+      ],
+      [
+        "New Zealand",
+        "All Blacks"
+      ],
+      "England"
+    ],
+    "reject": [
+      "Wales",
+      "France",
+      "Ireland"
+    ],
+    "explanation": "Only four: New Zealand, South Africa, Australia and England (2003).",
+    "source": "https://en.wikipedia.org/wiki/Rugby_World_Cup",
+    "bankId": "hand-country-that-has-won-the-rugby-world-cup"
+  },
+  {
+    "id": "2026-12-14-r05",
+    "date": "2026-12-14",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "A blood group in the ABO system",
+    "answers": [
+      "A",
+      "B",
+      "O",
+      "AB"
+    ],
+    "explanation": "Four groups: A, B, AB and O.",
+    "source": "https://en.wikipedia.org/wiki/ABO_blood_group_system",
+    "bankId": "hand-blood-group-in-the-abo-system"
+  },
+  {
+    "id": "2026-12-14-r06",
+    "date": "2026-12-14",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A member of Foo Fighters",
+    "answers": [
+      [
+        "Dave Grohl",
+        "David Eric Grohl",
+        "David Grohl",
+        "Grohl"
+      ],
+      [
+        "Taylor Hawkins",
+        "Oliver Taylor Hawkins",
+        "Hawkins"
+      ],
+      [
+        "Pat Smear",
+        "Georg Ruthenberg",
+        "Smear"
+      ],
+      [
+        "Chris Shiflett",
+        "Christopher Aubrey Shiflett",
+        "Christopher Shiflett",
+        "Shiflett"
+      ],
+      [
+        "Nate Mendel",
+        "Nathan Gregor Mendel",
+        "Mendel"
+      ],
+      [
+        "Josh Freese",
+        "Freese"
+      ],
+      [
+        "William Goldsmith",
+        "Goldsmith"
+      ],
+      [
+        "Ilan Rubin",
+        "Rubin"
+      ],
+      [
+        "Rami Jaffee",
+        "Jaffee"
+      ],
+      [
+        "Franz Stahl",
+        "Franz Kenneth Stahl",
+        "Stahl"
+      ]
+    ],
+    "explanation": "10 answers, including Dave Grohl, Taylor Hawkins, Pat Smear, Chris Shiflett, Nate Mendel, Josh Freese.",
+    "source": "https://en.wikipedia.org/wiki/Foo_Fighters",
+    "bankId": "band-foo-fighters"
+  },
+  {
+    "id": "2026-12-14-r07",
+    "date": "2026-12-14",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "books",
+    "question": "A book by Jane Austen",
+    "answers": [
+      [
+        "Pride and Prejudice",
+        "Pride & Prejudice",
+        "First Impressions"
+      ],
+      "Sense and Sensibility",
+      "Emma",
+      "Persuasion",
+      "Mansfield Park",
+      "Northanger Abbey",
+      "Sanditon",
+      "The Watsons",
+      "Pride and Prejudice and Zombies",
+      "The History of England",
+      "The Beautifull Cassandra",
+      [
+        "Catharine, or The Bower",
+        "Catherine, or The Bower"
+      ]
+    ],
+    "explanation": "12 answers, including Pride and Prejudice, Sense and Sensibility, Emma, Persuasion, Mansfield Park, Northanger Abbey.",
+    "source": "https://en.wikipedia.org/wiki/Jane_Austen",
+    "bankId": "author-jane-austen"
+  },
+  {
+    "id": "2026-12-14-r08",
+    "date": "2026-12-14",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "words",
+    "question": "A Shakespeare comedy",
+    "answers": [
+      [
+        "A Midsummer Night's Dream",
+        "Midsummer Night's Dream"
+      ],
+      "The Tempest",
+      [
+        "The Merchant of Venice",
+        "Merchant of Venice"
+      ],
+      "Twelfth Night",
+      "As You Like It",
+      [
+        "The Two Gentlemen of Verona",
+        "Two Gentlemen of Verona"
+      ],
+      [
+        "The Taming of the Shrew",
+        "Taming of the Shrew"
+      ],
+      [
+        "The Comedy of Errors",
+        "Comedy of Errors"
+      ],
+      "Much Ado About Nothing",
+      "Measure for Measure",
+      [
+        "The Winter's Tale",
+        "Winter's Tale"
+      ],
+      [
+        "The Merry Wives of Windsor",
+        "Merry Wives of Windsor"
+      ],
+      "All's Well That Ends Well",
+      "Love's Labour's Lost",
+      "Cymbeline",
+      [
+        "Pericles, Prince of Tyre",
+        "Pericles"
+      ],
+      "The Two Noble Kinsmen"
+    ],
+    "reject": [
+      "Hamlet"
+    ],
+    "explanation": "A Midsummer Night's Dream, Twelfth Night, Much Ado About Nothing and a dozen more.",
+    "source": "https://en.wikipedia.org/wiki/Shakespearean_comedy",
+    "bankId": "hand-shakespeare-comedy"
+  },
+  {
+    "id": "2026-12-14-r09",
+    "date": "2026-12-14",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A film directed by Jon Favreau",
+    "answers": [
+      "Iron Man",
+      "Iron Man 2",
+      [
+        "The Jungle Book",
+        "Jungle Book"
+      ],
+      [
+        "The Lion King",
+        "Lion King"
+      ],
+      [
+        "Zathura: A Space Adventure",
+        "Zathura",
+        "A Space Adventure"
+      ],
+      "Elf",
+      "Cowboys & Aliens",
+      "Chef",
+      [
+        "The Mandalorian and Grogu",
+        "Mandalorian & Grogu",
+        "The Mandalorian & Grogu",
+        "Star Wars: The Mandalorian and Grogu"
+      ],
+      "Made",
+      "The Jungle Book 2"
+    ],
+    "explanation": "11 answers, including Iron Man, Iron Man 2, The Jungle Book, The Lion King, Zathura: A Space Adventure, Elf.",
+    "source": "https://en.wikipedia.org/wiki/Jon_Favreau_filmography",
+    "bankId": "director-jon-favreau"
+  },
+  {
+    "id": "2026-12-14-r10",
+    "date": "2026-12-14",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "food & drink",
+    "question": "An ingredient in a Long Island Iced Tea",
+    "answers": [
+      "Vodka",
+      [
+        "Rum",
+        "White rum"
+      ],
+      [
+        "Cola",
+        "Coca-Cola",
+        "Coke"
+      ],
+      "Tequila",
+      "Gin",
+      [
+        "Triple sec",
+        "Cointreau"
+      ],
+      [
+        "Lemon juice",
+        "Lemon",
+        "Sour mix"
+      ],
+      [
+        "Sugar syrup",
+        "Simple syrup",
+        "Syrup"
+      ]
+    ],
+    "reject": [
+      "Tea",
+      "Whisky",
+      "Whiskey"
+    ],
+    "explanation": "Vodka, tequila, rum, gin and triple sec, with lemon juice and cola. No tea.",
+    "source": "https://en.wikipedia.org/wiki/Long_Island_iced_tea",
+    "bankId": "hand-ingredient-in-a-long-island-iced-tea"
+  },
+  {
+    "id": "2026-12-14-r11",
+    "date": "2026-12-14",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "history",
+    "question": "One of the Central Powers in the First World War",
+    "answers": [
+      [
+        "Germany",
+        "German Empire"
+      ],
+      "Bulgaria",
+      [
+        "Ottoman Empire",
+        "Turkey",
+        "Ottomans"
+      ],
+      [
+        "Austria-Hungary",
+        "Austria",
+        "Hungary"
+      ]
+    ],
+    "reject": [
+      "Italy"
+    ],
+    "explanation": "Germany, Austria-Hungary, the Ottoman Empire and Bulgaria.",
+    "source": "https://en.wikipedia.org/wiki/Central_Powers",
+    "bankId": "hand-one-of-the-central-powers-in-the-first-world-war"
+  },
+  {
+    "id": "2026-12-14-r12",
+    "date": "2026-12-14",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "music & film",
+    "question": "A film starring Audrey Hepburn",
+    "answers": [
+      "Roman Holiday",
+      "Breakfast at Tiffany's",
+      "My Fair Lady",
+      "Sabrina",
+      "Charade",
+      [
+        "The Nun's Story",
+        "Nun's Story"
+      ],
+      "Funny Face",
+      "Wait Until Dark",
+      [
+        "War and Peace",
+        "Guerra e pace"
+      ],
+      [
+        "How to Steal a Million",
+        "Venus Rising"
+      ],
+      "Love in the Afternoon",
+      "Trumbo",
+      [
+        "The Children's Hour",
+        "Children's Hour"
+      ],
+      "Two for the Road",
+      "Always",
+      "Robin and Marian",
+      [
+        "The Unforgiven",
+        "Unforgiven"
+      ],
+      [
+        "The Lavender Hill Mob",
+        "Lavender Hill Mob"
+      ],
+      "Paris When It Sizzles",
+      [
+        "I Am Not Your Negro",
+        "I'm Not Your Negro"
+      ],
+      "Bloodline",
+      "They All Laughed",
+      "Green Mansions",
+      "Dutch in Seven Lessons",
+      "Monte Carlo Baby",
+      "Laughter in Paradise",
+      "One Wild Oat",
+      [
+        "Secret People",
+        "The Secret People"
+      ],
+      "Young Wives' Tale",
+      "Love Among Thieves",
+      "Mayerling"
+    ],
+    "explanation": "31 answers, including Roman Holiday, Breakfast at Tiffany's, My Fair Lady, Sabrina, Charade, The Nun's Story.",
+    "source": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
+    "bankId": "actor-audrey-hepburn"
+  },
+  {
+    "id": "2026-12-14-r13",
+    "date": "2026-12-14",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country that borders Albania",
+    "answers": [
+      [
+        "Greece",
+        "GR",
+        "Hellas",
+        "Hellenic Republic",
+        "Greek Republic",
+        "GRC",
+        "GRE",
+        "Ellada"
+      ],
+      [
+        "Serbia",
+        "Republika Srbija",
+        "RS",
+        "Republic of Serbia"
+      ],
+      [
+        "North Macedonia",
+        "Macedonia",
+        "NM",
+        "MK",
+        "Makedonia",
+        "MKD",
+        "Former Yugoslav Republic of Macedonia",
+        "FYR Macedonia",
+        "Republic of Macedonia",
+        "Republic of North Macedonia"
+      ],
+      [
+        "Montenegro",
+        "Republic of Montenegro",
+        "ME",
+        "MNE",
+        "Cernogoria"
+      ],
+      [
+        "Kosovo",
+        "Republic of Kosovo",
+        "RKS",
+        "Kosova",
+        "KOS",
+        "KV",
+        "XK",
+        "XKX"
+      ]
+    ],
+    "explanation": "5 neighbours: Greece, Serbia, North Macedonia, Montenegro and Kosovo.",
+    "source": "https://en.wikipedia.org/wiki/Albania",
+    "bankId": "borders-albania"
+  },
+  {
+    "id": "2026-12-14-r14",
+    "date": "2026-12-14",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country that borders Laos",
+    "answers": [
+      [
+        "China",
+        "People's Republic of China",
+        "Red China",
+        "PRC",
+        "Communist China",
+        "China PR",
+        "P.R.C.",
+        "PR China",
+        "The PRC",
+        "the People's Republic of China",
+        "Zhongguo"
+      ],
+      [
+        "Vietnam",
+        "Viet Nam",
+        "VNM",
+        "SRV",
+        "VN",
+        "VIE",
+        "Socialist Republic of Viet Nam",
+        "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+        "Socialist Republic of Vietnam",
+        "Việt Nam"
+      ],
+      [
+        "Thailand",
+        "Thai",
+        "Siam",
+        "TH",
+        "Kingdom of Siam",
+        "Kingdom of Thailand",
+        "THA",
+        "The Kingdom of Siam",
+        "The Kingdom of Thailand",
+        "Prathet Thai",
+        "Ratcha-anachak Thai"
+      ],
+      [
+        "Cambodia",
+        "Kamboja",
+        "Kingdom of Cambodia",
+        "Camboya",
+        "Campuchia",
+        "Kambodzha",
+        "Kampuchea",
+        "KH",
+        "KHM",
+        "KKH"
+      ],
+      [
+        "Myanmar",
+        "Burma",
+        "MMR",
+        "MM",
+        "Union of Burma",
+        "Birma",
+        "Birmania",
+        "BUR",
+        "Republic of the Union of Myanmar",
+        "MYA"
+      ]
+    ],
+    "reject": [
+      "Vienna"
+    ],
+    "explanation": "5 neighbours: China, Vietnam, Thailand, Cambodia and Myanmar.",
+    "source": "https://en.wikipedia.org/wiki/Laos",
+    "bankId": "borders-laos"
+  },
+  {
+    "id": "2026-12-14-r15",
+    "date": "2026-12-14",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "science",
+    "question": "An alkali metal",
+    "answers": [
+      "Lithium",
+      "Sodium",
+      "Potassium",
+      "Francium",
+      "Rubidium",
+      [
+        "Caesium",
+        "Cesium"
+      ]
+    ],
+    "reject": [
+      "Calcium",
+      "Magnesium"
+    ],
+    "explanation": "Lithium, sodium, potassium, rubidium, caesium and francium.",
+    "source": "https://en.wikipedia.org/wiki/Alkali_metal",
+    "bankId": "hand-alkali-metal"
+  },
+  {
+    "id": "2026-12-14-r16",
+    "date": "2026-12-14",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "history",
+    "question": "A President of Brazil since 1985",
+    "answers": [
+      [
+        "Luiz Inácio Lula da Silva",
+        "Luiz Inàcio",
+        "Luiz Inàcio \"Lula\" da Silva",
+        "Luiz Inàcio da Silva",
+        "Lula",
+        "Silva",
+        "da Silva"
+      ],
+      [
+        "Jair Bolsonaro",
+        "Bolsonaro",
+        "Jair Messias Bolsonaro",
+        "President Bolsonaro",
+        "President Jair Bolsonaro"
+      ],
+      [
+        "Dilma Rousseff",
+        "Dilma Larpsseff",
+        "Dilma Vana Rousseff",
+        "Rousseff"
+      ],
+      [
+        "Michel Temer",
+        "Michel Miguel Elias Temer Lulia",
+        "Temer"
+      ],
+      [
+        "Itamar Franco",
+        "Itamar Augusto Cautiero Franco",
+        "Franco"
+      ],
+      [
+        "Fernando Henrique Cardoso",
+        "Cardoso"
+      ],
+      [
+        "Fernando Collor de Mello",
+        "Fernando Collor",
+        "Fernando Affonso Collor de Mello",
+        "Mello",
+        "de Mello"
+      ],
+      [
+        "José Sarney",
+        "Jose Sarney",
+        "Sarney"
+      ],
+      [
+        "João Figueiredo",
+        "João Baptista Figueiredo",
+        "Figueiredo"
+      ]
+    ],
+    "explanation": "9 answers, including Luiz Inácio Lula da Silva, Jair Bolsonaro, Dilma Rousseff, Michel Temer, Itamar Franco, Fernando Henrique Cardoso.",
+    "source": "https://en.wikipedia.org/wiki/President_of_Brazil",
+    "bankId": "office-a-president-of-brazil-since-1985"
   },
   {
     "id": "2026-12-14-r17",
@@ -965,26 +985,115 @@
     "round": 17,
     "difficulty": "brutal",
     "category": "geography",
-    "question": "A US state that borders Utah",
+    "question": "One of the Seven Summits, the highest peak on each continent",
     "answers": [
       [
-        "Arizona",
-        "AZ",
-        "Ariz.",
-        "Grand Canyon State",
-        "State of Arizona",
-        "The Grand Canyon State",
-        "US-AZ"
+        "Mount Everest",
+        "Everest"
+      ],
+      "Mont Blanc",
+      "Aconcagua",
+      [
+        "Mount Elbrus",
+        "Elbrus"
       ],
       [
-        "Nevada",
-        "The Silver State",
-        "Silver State",
-        "State of Nevada",
-        "US-NV",
-        "NV",
-        "Nev."
+        "Denali",
+        "Mount McKinley",
+        "McKinley"
       ],
+      [
+        "Mount Kosciuszko",
+        "Kosciuszko",
+        "Kosciusko"
+      ],
+      [
+        "Puncak Jaya",
+        "Carstensz Pyramid"
+      ],
+      [
+        "Vinson Massif",
+        "Mount Vinson",
+        "Vinson"
+      ],
+      [
+        "Kilimanjaro",
+        "Mount Kilimanjaro"
+      ]
+    ],
+    "reject": [
+      "K2",
+      "Matterhorn"
+    ],
+    "explanation": "Everest, Aconcagua, Denali, Kilimanjaro, Elbrus, Vinson, and Puncak Jaya or Kosciuszko for Oceania.",
+    "source": "https://en.wikipedia.org/wiki/Seven_Summits",
+    "bankId": "hand-one-of-the-seven-summits-the-highest-peak-on-each-continent"
+  },
+  {
+    "id": "2026-12-14-r18",
+    "date": "2026-12-14",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A US state that borders Virginia",
+    "answers": [
+      [
+        "Maryland",
+        "US-MD",
+        "Md.",
+        "MD",
+        "Old Line State",
+        "State of Maryland"
+      ],
+      [
+        "Tennessee",
+        "TN",
+        "State of Tennessee",
+        "Tenn.",
+        "The Volunteer State",
+        "US-TN",
+        "Volunteer State"
+      ],
+      [
+        "Kentucky",
+        "KY",
+        "Bluegrass State",
+        "Commonwealth of Kentucky",
+        "Ky.",
+        "US-KY"
+      ],
+      [
+        "North Carolina",
+        "State of North Carolina",
+        "Tar Heel State",
+        "The Tar Heel State",
+        "NC",
+        "N.C.",
+        "US-NC"
+      ],
+      [
+        "West Virginia",
+        "WV",
+        "Almost Heaven",
+        "State of West Virginia",
+        "The Mountain State",
+        "US-WV",
+        "W. Va.",
+        "W.Va."
+      ]
+    ],
+    "explanation": "Maryland, Tennessee, Kentucky, North Carolina and West Virginia.",
+    "source": "https://en.wikipedia.org/wiki/Virginia",
+    "bankId": "us-border-virginia"
+  },
+  {
+    "id": "2026-12-14-r19",
+    "date": "2026-12-14",
+    "round": 19,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A US state that borders Nebraska",
+    "answers": [
       [
         "Colorado",
         "CO",
@@ -994,21 +1103,29 @@
         "US-CO"
       ],
       [
-        "Idaho",
-        "ID",
-        "Gem State",
-        "Potato State",
-        "State of Idaho",
-        "US-ID"
+        "Kansas",
+        "KS",
+        "Kan.",
+        "Kans.",
+        "State of Kansas",
+        "Sunflower State",
+        "US-KS"
       ],
       [
-        "New Mexico",
-        "Land of Enchantment",
-        "N.M.",
-        "N. Mex.",
-        "State of New Mexico",
-        "NM",
-        "US-NM"
+        "Iowa",
+        "IA",
+        "Hawk-eye State",
+        "State of Iowa",
+        "The Land Between Two Rivers",
+        "US-IA"
+      ],
+      [
+        "Missouri",
+        "MO",
+        "Mo.",
+        "State of Missouri",
+        "The Show Me State",
+        "US-MO"
       ],
       [
         "Wyoming",
@@ -1020,173 +1137,99 @@
         "WY",
         "Wyo",
         "Wyo."
+      ],
+      [
+        "South Dakota",
+        "SD",
+        "S. Dak.",
+        "S. Dakota",
+        "S.D.",
+        "SoDak",
+        "State of South Dakota",
+        "The Coyote State",
+        "The Mount Rushmore State",
+        "US-SD"
       ]
     ],
-    "explanation": "Arizona, Nevada, Colorado, Idaho, New Mexico and Wyoming.",
-    "source": "https://en.wikipedia.org/wiki/Utah",
-    "bankId": "us-border-utah"
-  },
-  {
-    "id": "2026-12-14-r18",
-    "date": "2026-12-14",
-    "round": 18,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A Best Actor Oscar winner in the 2010s",
-    "answers": [
-      [
-        "Leonardo DiCaprio",
-        "Di Caprio",
-        "DiCaprio",
-        "Leonardo Wilhelm DiCaprio",
-        "Leo DiCaprio",
-        "Leonardo di Caprio",
-        "Leo di Caprio",
-        "Leonardo Wilhelm di Caprio",
-        "Lenny Williams"
-      ],
-      [
-        "Daniel Day-Lewis",
-        "Daniel Michael Blake Day-Lewis",
-        "Sir Daniel Michael Blake Day-Lewis",
-        "Daniel Day Lewis",
-        "Day-Lewis"
-      ],
-      [
-        "Gary Oldman",
-        "Gary Leonard Oldman",
-        "Oldman"
-      ],
-      [
-        "Sean Penn",
-        "Sean Justin Penn",
-        "Penn"
-      ],
-      [
-        "Matthew McConaughey",
-        "Matthew David McConaughey",
-        "McConaughey"
-      ],
-      [
-        "Joaquin Phoenix",
-        "Leaf Rafael Phoenix",
-        "Joaquin Bottom",
-        "Joaquin Rafael Bottom",
-        "Joaquin Rafael Phoenix",
-        "Leaf Phoenix",
-        "Phoenix"
-      ],
-      [
-        "Colin Firth",
-        "Colin Andrew Firth",
-        "Firth"
-      ],
-      [
-        "Jeff Bridges",
-        "Jeffrey Leon \"Jeff\" Bridges",
-        "Jeffrey Leon Bridges",
-        "Bridges"
-      ],
-      [
-        "Rami Malek",
-        "Rami Said Malek",
-        "Malek"
-      ],
-      [
-        "Eddie Redmayne",
-        "Edward John David Redmayne",
-        "Redmayne"
-      ],
-      [
-        "Jean Dujardin",
-        "Jean Edmond Dujardin",
-        "Dujardin"
-      ],
-      [
-        "Casey Affleck",
-        "Caleb Casey Affleck",
-        "Caleb Casey McGuire Affleck-Boldt",
-        "Affleck"
-      ]
-    ],
-    "explanation": "12 answers, including Leonardo DiCaprio, Daniel Day-Lewis, Gary Oldman, Sean Penn, Matthew McConaughey, Joaquin Phoenix.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actor",
-    "bankId": "oscar-academy-award-for-best-actor-2010"
-  },
-  {
-    "id": "2026-12-14-r19",
-    "date": "2026-12-14",
-    "round": 19,
-    "difficulty": "brutal",
-    "category": "maths & logic",
-    "question": "A perfect number under 10,000",
-    "answers": [
-      "6",
-      "496",
-      "8128",
-      "28"
-    ],
-    "reject": [
-      "12",
-      "100"
-    ],
-    "explanation": "6, 28, 496 and 8128: each the sum of its own divisors.",
-    "source": "https://en.wikipedia.org/wiki/Perfect_number",
-    "bankId": "hand-perfect-number-under-10-000"
+    "explanation": "Colorado, Kansas, Iowa, Missouri, Wyoming and South Dakota.",
+    "source": "https://en.wikipedia.org/wiki/Nebraska",
+    "bankId": "us-border-nebraska"
   },
   {
     "id": "2026-12-14-r20",
     "date": "2026-12-14",
     "round": 20,
     "difficulty": "brutal",
-    "category": "art & design",
-    "question": "A painting by Andy Warhol",
+    "category": "music & film",
+    "question": "An album by Bee Gees",
     "answers": [
       [
-        "Campbell's Soup Cans",
-        "32 Campbell's Soup Cans",
-        "Campbell’s Soup Cans"
+        "Spicks and Specks",
+        "EL 32031"
+      ],
+      "Idea",
+      "Horizontal",
+      "Spirits Having Flown",
+      "E.S.P.",
+      "Trafalgar",
+      "2 Years On",
+      "Main Course",
+      "Odessa",
+      "Children of the World",
+      [
+        "Mr. Natural",
+        "Mr Natural"
+      ],
+      "Living Eyes",
+      "Cucumber Castle",
+      "This Is Where I Came In",
+      "To Whom It May Concern",
+      "Still Waters",
+      "One",
+      "Life in a Tin Can",
+      "High Civilization",
+      "Size Isn't Everything",
+      "Number Ones",
+      "Greatest",
+      "One Night Only",
+      [
+        "Their Greatest Hits: The Record",
+        "Their Greatest Hits",
+        "The Record"
+      ],
+      "Love Songs",
+      [
+        "Staying Alive",
+        "Staying Alive – The Original Motion Picture Soundtrack"
       ],
       [
-        "Marilyn Diptych",
-        "Marilyn Diptyque"
+        "Tales from the Brothers Gibb",
+        "Tales from The Brothers Gibb - A History In Song 1967-1990"
+      ],
+      "A Kick in the Head Is Worth Eight in the Pants",
+      "Mythology",
+      [
+        "Inception/Nostalgia",
+        "2674 002",
+        "Inception / Nostalgia"
       ],
       [
-        "Silver Car Crash",
-        "Silver Car Crash (Double Disaster)"
+        "Timeless: The All-Time Greatest Hits",
+        "The All-Time Greatest Hits"
       ],
-      "Triple Elvis",
-      "Eight Elvises",
-      "Green Coca-Cola Bottles",
-      "Ethel Scull 36 Times",
       [
-        "Suicide",
-        "Suicide (Purple jumping man)"
+        "Turn Around, Look at Us",
+        "FL-32731"
       ],
-      "Green Car Crash",
-      "Portrait of Seymour H. Knox",
-      "Men in Her Life",
-      "Gold Marilyn Monroe",
-      "129 Die in Jet!",
-      "Taxi, 45th/Broadway",
-      "Colored Mona Lisa",
-      "Race Riot",
-      "Double Elvis",
-      [
-        "Orange Prince",
-        "Prince"
-      ],
-      "Robert Mapplethorpe",
-      "Dolly Parton",
-      "3 Coke Bottles",
-      "Coca-Cola",
-      "Zenith",
-      "Jean-Michel Basquiat",
-      "Four Marlons",
-      "Front and Back Dollar Bills"
+      "Kitty Can",
+      "Rare, Precious and Beautiful",
+      "Rare, Precious and Beautiful, Volume 2"
     ],
-    "explanation": "27 answers, including Campbell's Soup Cans, Marilyn Diptych, Silver Car Crash, Triple Elvis, Eight Elvises, Green Coca-Cola Bottles.",
-    "source": "https://en.wikipedia.org/wiki/Andy_Warhol",
-    "bankId": "painter-andy-warhol"
+    "reject": [
+      "Live Songs"
+    ],
+    "explanation": "35 answers, including Spicks and Specks, Idea, Horizontal, Spirits Having Flown, E.S.P., Trafalgar.",
+    "source": "https://en.wikipedia.org/wiki/Bee_Gees_discography",
+    "bankId": "album-bee-gees"
   }
 ]

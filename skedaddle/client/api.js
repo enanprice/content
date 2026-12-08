@@ -57,18 +57,24 @@ function local(service, playerId, extra) {
 }
 
 function demo({ DAYS, PRACTICE }) {
-  // RESET wipes every saved run from RESET_FROM on, once per browser, whichever build saved it. Bump
-  // RESET (and set RESET_FROM) whenever days that may already have been played get new questions.
-  const KEY = "skedaddle-demo-runs", RESET = "2026-12-08 new bank", RESET_FROM = "2026-12-06";
+  // Each reset wipes every saved run from its date on, once per browser, whichever build saved it. Add
+  // one whenever a day that may already have been played gets new questions; never remove one.
+  const KEY = "skedaddle-demo-runs", RESETS = [
+    ["2026-12-08 new bank", "2026-12-06"],
+    ["2026-12-08 uk bands", "2026-12-08"]   // Metallica and Kiss swapped for Coldplay and Take That
+  ];
   let runs = {};
   try { runs = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch { runs = {}; }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(runs)); } catch { /* private mode */ } };
   try {
-    if (localStorage.getItem("skedaddle-demo-reset") !== RESET) {
-      for (const k of Object.keys(runs)) if (!runs[k] || !(runs[k].date < RESET_FROM)) delete runs[k];
+    const done = localStorage.getItem("skedaddle-demo-reset");
+    const pending = RESETS.slice(RESETS.findIndex(([name]) => name === done) + 1);
+    if (pending.length) {
+      const from = pending.map(([, date]) => date).sort()[0];
+      for (const k of Object.keys(runs)) if (!runs[k] || !(runs[k].date < from)) delete runs[k];
       save();
       localStorage.removeItem("skedaddle-demo-runs-2");
-      localStorage.setItem("skedaddle-demo-reset", RESET);
+      localStorage.setItem("skedaddle-demo-reset", RESETS[RESETS.length - 1][0]);
     }
   } catch { /* private mode */ }
   const store = {

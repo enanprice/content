@@ -45,7 +45,9 @@ export const RIVERS = {
 export const LANGUAGE_ADD = { "Russian": ["Kyrgyzstan"], "Spanish": ["Equatorial Guinea"] };
 
 // Generated questions to leave out, by id, with the reason.
-export const DROP = {};
+export const DROP = {
+  "album-ed-sheeran": "Wikidata misses ÷, = and − (Divide, Equals, Subtract), so the commonest answers would be marked wrong"
+};
 // Answers to remove from a generated question, by id.
 export const REMOVE = {};
 
@@ -63,15 +65,14 @@ export const PLACE = {
   "author-fyodor-dostoevsky": "medium",
   "director-david-fincher": "medium",
   "director-robert-zemeckis": "medium",
-  "band-n-w-a": "medium",
+  "band-n-w-a": "hard",
   "band-the-doors": "medium",
   "band-ac-dc": "medium",
-  "band-metallica": "medium",
-  "band-red-hot-chili-peppers": "medium",
-  "band-the-beach-boys": "medium",
+  "band-red-hot-chili-peppers": "hard",
+  "band-the-beach-boys": "hard",
   "band-sex-pistols": "medium",
-  "band-blackpink": "medium",
-  "band-bts": "medium",
+  "band-blackpink": "hard",
+  "band-bts": "hard",
   "office-a-vice-president-of-the-united-states": "medium",
   "office-a-prime-minister-of-india": "medium",
   "borders-iran": "medium",
@@ -82,9 +83,8 @@ export const PLACE = {
   "borders-kazakhstan": "medium",
   "borders-myanmar": "medium",
   "moon-jupiter": "medium",
-  "band-kiss-band": "medium",
-  "band-iron-maiden": "medium",
-  "band-aerosmith": "medium",
+  "band-iron-maiden": "hard",
+  "band-aerosmith": "hard",
   "band-the-who": "medium",
   "band-the-police": "medium",
   "office-a-pope-since-1900": "medium",
@@ -95,13 +95,16 @@ export const PLACE = {
   "borders-hungary": "medium",
   "borders-slovakia": "medium",
   "river-danube": "medium",
-  "band-wu-tang-clan": "medium",
-  "band-muse-band": "medium",
+  "band-wu-tang-clan": "hard",
+  "band-muse-band": "hard",
   "director-sam-raimi": "medium",
   "director-jon-favreau": "medium",
   "director-sam-mendes": "medium",
   "nobel-an-american-winner-of-the-nobel-peace-prize": "medium",
-  "language-dutch": "medium"                     // Netherlands is the obvious answer, if not a namesake
+  "language-dutch": "medium",                    // Netherlands is the obvious answer, if not a namesake
+  // Too hard mid-game for UK players (the owner, 8 December): few could name a member.
+  "band-metallica": "hard",
+  "band-kiss-band": "hard"
 };
 
 // Better wording for a generated prompt, by id.

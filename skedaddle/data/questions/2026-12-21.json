@@ -4,89 +4,76 @@
     "date": "2026-12-21",
     "round": 1,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A national capital city beginning with L",
+    "category": "music & film",
+    "question": "A member of the Beatles",
     "answers": [
       [
-        "London",
-        "Augusta",
-        "Lunden",
-        "LDN",
-        "Londinium",
-        "Trinovantum",
-        "Big Smoke",
-        "Lond.",
-        "Londinio",
-        "Kaerlud",
-        "Karelundein",
-        "Llan Dian",
-        "Llyn Dain",
-        "Loñ",
-        "Lon.",
-        "Loñ.",
-        "Londini",
-        "Londiniensium",
-        "Londinion",
-        "London U.K.",
-        "London UK",
-        "Loniniensi",
-        "Lundenburgh",
-        "Lundenburh",
-        "Lundenwic",
-        "the Big Smoke"
+        "John Lennon",
+        "John Winston Lennon",
+        "John Winston Ono Lennon",
+        "John Ono Lennon",
+        "Lennon"
       ],
       [
-        "Lisbon",
-        "Lisboa"
+        "Paul McCartney",
+        "James McCartney",
+        "Macca",
+        "James Paul McCartney",
+        "Paul Ramon",
+        "Sir James Paul McCartney",
+        "Ian Iachimoe",
+        "Sir Paul McCartney",
+        "Apollo C. Vermouth",
+        "McCartney"
       ],
       [
-        "Lima",
-        "City of the Kings"
+        "George Harrison",
+        "George O'Hara",
+        "Carl Harrison",
+        "Nelson Wilbury",
+        "Spike Wilbury",
+        "George O'Hara Smith",
+        "George O'Hara-Smith",
+        "George Harold Harrison",
+        "Harrison"
       ],
       [
-        "Ljubljana",
-        "Aemona",
-        "Labacum",
-        "Lublana",
-        "Laibach"
+        "Ringo Starr",
+        "Richard Starkey",
+        "Richard Henry Parkin Starkey",
+        "Starr"
       ],
       [
-        "Luanda",
-        "Loanda",
-        "Saint Paul of Loanda",
-        "Saint Paul of Luanda",
-        "São Paulo da Assunção de Loanda",
-        "Sao Paulo de Loanda",
-        "São Paulo de Loanda",
-        "St Paul of Loanda",
-        "St Paul of Luanda",
-        "St. Paul of Loanda",
-        "St. Paul of Luanda"
+        "Pete Best",
+        "Peter Best",
+        "Randolph Peter Best",
+        "Randolph Peter Scanland",
+        "Best"
       ],
       [
-        "Luxembourg City",
-        "Luxembourg",
-        "Luxemburg",
-        "City of Luxembourg"
+        "Stuart Sutcliffe",
+        "S. Sutcliffe",
+        "Stuart Fergusson Victor Sutcliffe",
+        "Sutcliffe"
       ],
-      "Lusaka",
       [
-        "Lomé",
-        "Lome"
+        "Chas Newby",
+        "Charles Newby",
+        "Newby"
       ],
-      "Libreville",
       [
-        "La Paz",
-        "Chuqi Yapu",
-        "Chuqiyapu",
-        "Nuestra Señora de La Paz"
-      ],
-      "Lilongwe",
-      "Lobamba"
+        "Tommy Moore",
+        "Thomas Henry Moore",
+        "Moore"
+      ]
     ],
-    "explanation": "12 answers, including London, Lisbon, Lima, Ljubljana, Luanda, Luxembourg City.",
-    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
-    "bankId": "capital-letter-l"
+    "reject": [
+      "Tony Moore",
+      "Paul Simon"
+    ],
+    "explanation": "John Lennon, Paul McCartney, George Harrison, Ringo Starr, Pete Best, Stuart Sutcliffe, Chas Newby and Tommy Moore.",
+    "source": "https://en.wikipedia.org/wiki/The_Beatles",
+    "bankId": "band-the-beatles"
   },
   {
     "id": "2026-12-21-r02",
@@ -94,330 +81,275 @@
     "round": 2,
     "difficulty": "easy",
     "category": "music & film",
-    "question": "A member of the Rolling Stones",
+    "question": "A film starring Brad Pitt",
     "answers": [
+      "Fight Club",
       [
-        "Mick Jagger",
-        "Michael Jagger",
-        "Sir Michael Philip Jagger",
-        "Sir Mick",
-        "Sir Mick Jagger",
-        "Michael Philip Jagger",
-        "Jagger"
+        "Inglourious Basterds",
+        "Inglorious Basterds"
       ],
       [
-        "Keith Richards",
-        "Keith Richard",
-        "Keef Richards",
-        "Richards"
+        "12 Years a Slave",
+        "Twelve Years a Slave"
+      ],
+      "Troy",
+      [
+        "Seven",
+        "Se7en"
       ],
       [
-        "Brian Jones",
-        "Brian Dawson Jones",
-        "Elmo Lewis",
-        "Lewis Brian Hopkin Jones",
-        "Jones"
+        "Once Upon a Time in Hollywood",
+        "Once In Hollywood",
+        "Once Upon a Time in ... Hollywood",
+        "Once Upon a Time... In Hollywood",
+        "OUATIH"
       ],
       [
-        "Charlie Watts",
-        "Charles Watts",
-        "Charles Robert Watts",
-        "Charlie Boy",
-        "Charles Robert \"Charlie\" Watts",
-        "The Wembley Whammer",
-        "Wembley Whammer",
-        "Watts"
+        "12 Monkeys",
+        "Twelve Monkeys"
       ],
       [
-        "Ronnie Wood",
-        "Ron Wood",
-        "Woody",
-        "Ronald \"Ron\" David Wood",
-        "Ronald David Wood",
-        "Ronald Wood",
-        "Wood"
+        "Mr. & Mrs. Smith",
+        "Mr. and Mrs. Smith"
       ],
       [
-        "Bill Wyman",
-        "William George Perks Jr.",
-        "William George Wyman",
-        "Wyman"
+        "The Curious Case of Benjamin Button",
+        "Curious Case of Benjamin Button"
+      ],
+      "Babel",
+      [
+        "Ocean's Eleven",
+        "Ocean's 11"
       ],
       [
-        "Mick Taylor",
-        "Michael Kevin \"Mick\" Taylor",
-        "Michael Kevin Taylor",
-        "Taylor"
+        "Snatch",
+        "Pigs and Diamonds",
+        "Snatch - Pigs and Diamonds"
+      ],
+      "World War Z",
+      [
+        "Deadpool 2",
+        "DP2",
+        "Deadpool II",
+        "Deadpool Two"
+      ],
+      "Interview with the Vampire",
+      "Fury",
+      "Moneyball",
+      [
+        "Thelma & Louise",
+        "Thelma and Louise"
+      ],
+      "Being John Malkovich",
+      [
+        "The Tree of Life",
+        "Tree of Life"
+      ],
+      "Meet Joe Black",
+      [
+        "The Big Short",
+        "Big Short"
+      ],
+      "Ocean's Twelve",
+      "Seven Years in Tibet",
+      "Ocean's Thirteen",
+      "Legends of the Fall",
+      "Burn After Reading",
+      "Bullet Train",
+      [
+        "F1",
+        "F1: The Movie",
+        "F1 the Movie",
+        "F1® The Movie"
+      ],
+      "True Romance",
+      "Ad Astra",
+      "Sleepers",
+      "The Assassination of Jesse James by the Coward Robert Ford",
+      "Babylon",
+      "Spy Game",
+      [
+        "The Devil's Own",
+        "Devil's Own"
       ],
       [
-        "Ian Stewart",
-        "Stu",
-        "Ian Andrew Robert Stewart",
-        "Stewart"
+        "The Counselor",
+        "Counselor"
       ],
       [
-        "Darryl Jones",
-        "The Munch",
-        "Jones"
+        "Allied",
+        "Five Seconds of Silence"
+      ],
+      "Confessions of a Dangerous Mind",
+      "Killing Them Softly",
+      [
+        "The Mexican",
+        "Mexican"
       ],
       [
-        "Dick Taylor",
-        "Ricardo Jolie Chose",
-        "Richard Clifford Taylor",
-        "Sir Dickie",
-        "Taylor"
+        "A River Runs Through It",
+        "River Runs Through It"
       ],
       [
-        "Tony Chapman",
-        "Anthony Chapman",
-        "Chapman"
+        "The Lost City",
+        "Lost City Of D"
+      ],
+      "Kalifornia",
+      "Heart of the Beast",
+      "By the Sea",
+      "Cool World",
+      "War Machine",
+      [
+        "Wolfs",
+        "Wolves"
       ],
       [
-        "Carlo Little",
-        "Carl O'Neil Little",
-        "Little"
+        "The Further Mis-Adventures of Cliff Booth",
+        "Further Mis-Adventures of Cliff Booth",
+        "The Further Misadventures of Cliff Booth"
       ],
       [
-        "Ricky Fenson",
-        "Richard Brown",
-        "Ricky Brown",
-        "Rick Brown",
-        "Fenson"
+        "The Dark Side of the Sun",
+        "Dark Side of the Sun"
       ],
       [
-        "Colin Golding",
-        "Golding"
+        "Less than Zero",
+        "Less Than Zero"
+      ],
+      [
+        "The Favor",
+        "Favor"
+      ],
+      "Exit Through the Gift Shop",
+      "Full Frontal",
+      "No Man's Land",
+      "Cutting Class",
+      "Across the Tracks",
+      [
+        "Voyage of Time",
+        "Voyage of Time: Life's Journey"
+      ],
+      "Johnny Suede",
+      "Too Young to Die?",
+      "Happy Together",
+      [
+        "The Audition",
+        "Audition"
+      ],
+      "The Riders",
+      "Two-Fisted Tales",
+      "Abby Singer",
+      "Contact",
+      "Hunk",
+      [
+        "A Stoning in Fulham County",
+        "Stoning in Fulham County"
+      ],
+      [
+        "If God Is Willing and da Creek Don't Rise",
+        "If God Is Willing and Da Creek Don't Rise"
       ]
     ],
     "reject": [
-      "Tom Chapman"
+      "The Contract",
+      "Fur",
+      "Ocean's 8",
+      "The Dead Pool",
+      "Toys",
+      "The Big Shot",
+      "Snitch"
     ],
-    "explanation": "14 answers, including Mick Jagger, Keith Richards, Brian Jones, Charlie Watts, Ronnie Wood, Bill Wyman.",
-    "source": "https://en.wikipedia.org/wiki/The_Rolling_Stones",
-    "bankId": "band-the-rolling-stones"
+    "explanation": "70 answers, including Fight Club, Inglourious Basterds, 12 Years a Slave, Troy, Seven, Once Upon a Time in Hollywood.",
+    "source": "https://en.wikipedia.org/wiki/Brad_Pitt_filmography",
+    "bankId": "actor-brad-pitt"
   },
   {
     "id": "2026-12-21-r03",
     "date": "2026-12-21",
     "round": 3,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film starring Emma Thompson",
+    "category": "words",
+    "question": "A country where Russian is an official language",
     "answers": [
-      "Harry Potter and the Prisoner of Azkaban",
-      "Harry Potter and the Order of the Phoenix",
       [
-        "Harry Potter and the Deathly Hallows – Part 2",
-        "Harry Potter and the Deathly Hallows: Part 2"
-      ],
-      "Love Actually",
-      "I Am Legend",
-      [
-        "Beauty and the Beast",
-        "Beauty & the Beast"
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
       ],
       [
-        "Men in Black 3",
-        "Men in Black III",
-        "MIB3",
-        "MIB³"
-      ],
-      "Cruella",
-      "Sense and Sensibility",
-      [
-        "The Remains of the Day",
-        "Remains of the Day"
-      ],
-      [
-        "Johnny English Strikes Again",
-        "Johnny English 3",
-        "Johnny English III",
-        "Johnny English Three"
+        "Belarus",
+        "White Russia",
+        "Belorussia",
+        "Bielaruś",
+        "Bielorussia",
+        "Byeloruss",
+        "Byelorussia",
+        "Republic of Belarus",
+        "Respublika Belarus'",
+        "Respublika Bielaruś",
+        "White Ruthenia",
+        "BLR",
+        "BY"
       ],
       [
-        "Men in Black: International",
-        "Men in Black International",
-        "MIB Int",
-        "MIB International",
-        "MIB: International",
-        "Men in Black"
+        "Kazakhstan",
+        "KZ",
+        "Republic of Kazakhstan",
+        "Republic of Qazaqstan",
+        "KAZ",
+        "Qazaqstan"
       ],
       [
-        "In the Name of the Father",
-        "'' In the Name of the Father ''"
-      ],
-      "Saving Mr. Banks",
-      "An Education",
-      [
-        "Dolittle",
-        "Doctor Dolittle",
-        "Dr. Dolittle",
-        "The Voyage of Doctor Dolittle",
-        "The Voyage of Dr. Dolittle",
-        "Voyage of Doctor Dolittle",
-        "Voyage of Dr. Dolittle"
-      ],
-      "Beautiful Creatures",
-      "Junior",
-      "Nanny McPhee",
-      "Bridget Jones's Baby",
-      "Missing Link",
-      "Last Christmas",
-      "Stranger than Fiction",
-      "Howards End",
-      "Burnt",
-      "Henry V",
-      [
-        "The Boat That Rocked",
-        "Pirate Radio",
-        "Boat That Rocked"
-      ],
-      [
-        "Nanny McPhee and the Big Bang",
-        "Nanny McPhee Returns",
-        "Nanny McPhee & The Big Bang",
-        "Nanny McPhee 2"
-      ],
-      "The Sheep Detectives",
-      [
-        "Bridget Jones: Mad About the Boy",
-        "Bridget Jones 4",
-        "Bridget Jones",
-        "Mad About the Boy"
-      ],
-      [
-        "Primary Colors",
-        "Primary Colours"
-      ],
-      "Much Ado About Nothing",
-      "Dead Again",
-      "Last Chance Harvey",
-      [
-        "A Walk in the Woods",
-        "Walk in the Woods"
-      ],
-      [
-        "Matilda the Musical",
-        "Matilda",
-        "Roald Dahl's Matilda The Musical"
-      ],
-      "Peter's Friends",
-      "Men, Women & Children",
-      [
-        "The Meyerowitz Stories",
-        "Meyerowitz Stories",
-        "The Meyerowitz Stories: New and Selected",
-        "Yeh Din Ka Kissa"
-      ],
-      "Brideshead Revisited",
-      "Good Luck to You, Leo Grande",
-      "My Father the Hero",
-      [
-        "The Love Punch",
-        "Love Punch"
-      ],
-      "Carrington",
-      "Imagining Argentina",
-      [
-        "The Children Act",
-        "Children Act"
-      ],
-      "Impromptu",
-      "Maybe Baby",
-      "King Lear",
-      "Late Night",
-      [
-        "Alone in Berlin",
-        "Jeder stirbt für sich allein"
-      ],
-      [
-        "What's Love Got to Do with It?",
-        "What's Love Got to Do With It?"
-      ],
-      [
-        "The Tall Guy",
-        "Tall Guy"
-      ],
-      [
-        "Dead of Winter",
-        "The Fisherwoman"
-      ],
-      "Judas Kiss",
-      "Wit",
-      "How to Build a Girl",
-      [
-        "The Winter Guest",
-        "Winter Guest"
-      ],
-      [
-        "Effie Gray",
-        "Effie"
-      ],
-      [
-        "The Legend of Barney Thomson",
-        "Barney Thomson",
-        "Legend of Barney Thompson",
-        "Legend of Barney Thomson"
-      ],
-      [
-        "The Song of Lunch",
-        "Song of Lunch"
-      ],
-      "Junket Whore",
-      "Lennon or McCartney",
-      [
-        "The Blue Boy",
-        "Blue Boy"
+        "Kyrgyzstan",
+        "KG",
+        "Kyrgyz Republic",
+        "KGZ"
       ]
     ],
-    "reject": [
-      "Men in Black II",
-      "Last Knights",
-      "A Walk in the Clouds",
-      "Bridget Jones's Diary",
-      "Dr. Dolittle 2",
-      "Harry Potter and the Deathly Hallows – Part 1"
-    ],
-    "explanation": "64 answers, including Harry Potter and the Prisoner of Azkaban, Harry Potter and the Order of the Phoenix, Harry Potter and the Deathly Hallows – Part 2, Love Actually, I Am Legend, Beauty and the Beast.",
-    "source": "https://en.wikipedia.org/wiki/Emma_Thompson",
-    "bankId": "actor-emma-thompson"
+    "explanation": "Russia, Belarus, Kazakhstan and Kyrgyzstan.",
+    "source": "https://en.wikipedia.org/wiki/Russian_language",
+    "bankId": "language-russian"
   },
   {
     "id": "2026-12-21-r04",
     "date": "2026-12-21",
     "round": 4,
     "difficulty": "easy",
-    "category": "science",
-    "question": "A vitamin, by its letter",
+    "category": "sport & games",
+    "question": "A club that won the Premier League before 2026",
     "answers": [
+      "Liverpool",
+      "Arsenal",
       [
-        "Vitamin C",
-        "C"
+        "Manchester United",
+        "Man United",
+        "Man Utd"
       ],
       [
-        "Vitamin A",
-        "A"
+        "Blackburn Rovers",
+        "Blackburn"
+      ],
+      "Chelsea",
+      [
+        "Manchester City",
+        "Man City"
       ],
       [
-        "Vitamin D",
-        "D"
-      ],
-      [
-        "Vitamin K",
-        "K"
-      ],
-      [
-        "Vitamin E",
-        "E"
-      ],
-      [
-        "Vitamin B",
-        "B"
+        "Leicester City",
+        "Leicester"
       ]
     ],
-    "explanation": "A, the B group, C, D, E and K.",
-    "source": "https://en.wikipedia.org/wiki/Vitamin",
-    "bankId": "hand-vitamin-by-its-letter"
+    "reject": [
+      "Tottenham Hotspur",
+      "Tottenham",
+      "Spurs",
+      "Newcastle United"
+    ],
+    "explanation": "Seven clubs since 1992-93, including Blackburn in 1995 and Leicester in 2016.",
+    "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+    "bankId": "hand-club-that-won-the-premier-league-before-2026"
   },
   {
     "id": "2026-12-21-r05",
@@ -425,101 +357,65 @@
     "round": 5,
     "difficulty": "easy",
     "category": "ideas & mind",
-    "question": "A sign of the zodiac",
+    "question": "An app owned by Meta",
     "answers": [
-      "Cancer",
-      "Aries",
-      "Taurus",
-      "Gemini",
-      "Leo",
-      "Virgo",
-      "Libra",
-      "Scorpio",
-      "Sagittarius",
-      "Capricorn",
-      "Aquarius",
-      "Pisces"
+      "Facebook",
+      "Instagram",
+      "WhatsApp",
+      [
+        "Messenger",
+        "Facebook Messenger"
+      ],
+      "Threads"
     ],
     "reject": [
-      "Ophiuchus"
+      "TikTok",
+      "Snapchat",
+      "Twitter",
+      "X"
     ],
-    "explanation": "Twelve signs, from Aries to Pisces.",
-    "source": "https://en.wikipedia.org/wiki/Astrological_sign",
-    "bankId": "hand-sign-of-the-zodiac"
+    "explanation": "Facebook, Instagram, WhatsApp, Messenger and Threads.",
+    "source": "https://en.wikipedia.org/wiki/Meta_Platforms",
+    "bankId": "hand-app-owned-by-meta"
   },
   {
     "id": "2026-12-21-r06",
     "date": "2026-12-21",
     "round": 6,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A country that borders Iran",
+    "category": "books",
+    "question": "A book by George Orwell",
     "answers": [
       [
-        "Turkey",
-        "Türkiye",
-        "Turkiye",
-        "TR",
-        "Republic of Turkey",
-        "Republic of Türkiye",
-        "TUR"
+        "Nineteen Eighty-Four",
+        "1984"
       ],
       [
-        "Afghanistan",
-        "Affghanistan",
-        "Affghanisthan",
-        "Affghaunistan",
-        "Afghania",
-        "Afghanisthan",
-        "Afghaunistan",
-        "Afghaunistaun",
-        "AF",
-        "AFG"
+        "Animal Farm",
+        "Animal Farm: A Fairy Story",
+        "The Animal Farm"
       ],
+      "Homage to Catalonia",
+      "Down and Out in Paris and London",
+      "Burmese Days",
+      "Coming Up for Air",
+      "Keep the Aspidistra Flying",
+      "A Clergyman's Daughter",
       [
-        "Azerbaijan",
-        "Azərbaycan",
-        "Azərbaycan Respublikası",
-        "Republic of Azerbaijan",
-        "AZ",
-        "AZE"
+        "Politics and the English Language",
+        "\"Politics and the English Language\""
       ],
-      [
-        "Armenia",
-        "AM",
-        "Hayastani Hanrapetut’yun",
-        "Republic of Armenia",
-        "ARM",
-        "Hayastan"
-      ],
-      [
-        "Pakistan",
-        "PK",
-        "Islamic Republic of Pakistan",
-        "Republic of Pakistan",
-        "PAK",
-        "Hồi Quốc",
-        "Tây Hồi"
-      ],
-      [
-        "Iraq",
-        "IQ",
-        "Republic of Iraq",
-        "IRQ"
-      ],
-      [
-        "Turkmenistan",
-        "TM",
-        "Turkmenia",
-        "TKM"
-      ]
+      "Shooting an Elephant",
+      "A Nice Cup of Tea",
+      "Why I Write",
+      "Notes on Nationalism",
+      "Critical Essays",
+      "Decline of the English Murder",
+      "Inside the Whale and Other Essays"
     ],
-    "reject": [
-      "Iran"
-    ],
-    "explanation": "7 neighbours: Turkey, Afghanistan, Azerbaijan, Armenia, Pakistan, Iraq and Turkmenistan.",
-    "source": "https://en.wikipedia.org/wiki/Iran",
-    "bankId": "borders-iran"
+    "explanation": "16 answers, including Nineteen Eighty-Four, Animal Farm, Homage to Catalonia, Down and Out in Paris and London, Burmese Days, Coming Up for Air.",
+    "source": "https://en.wikipedia.org/wiki/George_Orwell_bibliography",
+    "bankId": "author-george-orwell"
   },
   {
     "id": "2026-12-21-r07",
@@ -527,7 +423,601 @@
     "round": 7,
     "difficulty": "medium",
     "category": "geography",
-    "question": "A country that borders Kazakhstan",
+    "question": "A country on the Arabian Peninsula",
+    "answers": [
+      "Saudi Arabia",
+      [
+        "United Arab Emirates",
+        "UAE"
+      ],
+      "Yemen",
+      "Bahrain",
+      "Kuwait",
+      "Oman",
+      "Qatar"
+    ],
+    "reject": [
+      "Iran",
+      "Egypt"
+    ],
+    "explanation": "Saudi Arabia, United Arab Emirates, Yemen, Bahrain, Kuwait, Oman and Qatar.",
+    "source": "https://en.wikipedia.org/wiki/Arabian_Peninsula",
+    "bankId": "hand-country-on-the-arabian-peninsula"
+  },
+  {
+    "id": "2026-12-21-r08",
+    "date": "2026-12-21",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "sport & games",
+    "question": "A Wimbledon men's singles champion of the 1980s",
+    "answers": [
+      [
+        "Björn Borg",
+        "Borg",
+        "Bjorn Borg"
+      ],
+      [
+        "Boris Becker",
+        "Becker"
+      ],
+      [
+        "John McEnroe",
+        "McEnroe"
+      ],
+      [
+        "Jimmy Connors",
+        "Connors"
+      ],
+      [
+        "Stefan Edberg",
+        "Edberg"
+      ],
+      [
+        "Pat Cash",
+        "Cash"
+      ]
+    ],
+    "reject": [
+      "Ivan Lendl",
+      "Lendl"
+    ],
+    "explanation": "Borg, McEnroe, Connors, Becker, Cash and Edberg. Ivan Lendl never won it.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wimbledon_gentlemen's_singles_champions",
+    "bankId": "hand-wimbledon-mens-singles-champion-of-the-1980s"
+  },
+  {
+    "id": "2026-12-21-r09",
+    "date": "2026-12-21",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "A simple machine",
+    "answers": [
+      "Screw",
+      "Lever",
+      "Pulley",
+      "Wedge",
+      [
+        "Inclined plane",
+        "Ramp"
+      ],
+      "Wheel and axle"
+    ],
+    "reject": [
+      "Gear"
+    ],
+    "explanation": "Screw, Lever, Pulley, Wedge, Inclined plane and Wheel and axle.",
+    "source": "https://en.wikipedia.org/wiki/Simple_machine",
+    "bankId": "hand-simple-machine"
+  },
+  {
+    "id": "2026-12-21-r10",
+    "date": "2026-12-21",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "An actor who has played Sherlock Holmes",
+    "answers": [
+      [
+        "Robert Downey Jr.",
+        "Robert Downey Jr",
+        "Downey"
+      ],
+      "Christopher Lee",
+      "Michael Caine",
+      "Christopher Plummer",
+      "Roger Moore",
+      "Charlton Heston",
+      [
+        "Ian McKellen",
+        "McKellen"
+      ],
+      [
+        "Benedict Cumberbatch",
+        "Cumberbatch"
+      ],
+      [
+        "Henry Cavill",
+        "Cavill"
+      ],
+      "Will Ferrell",
+      "Rupert Everett",
+      [
+        "Peter Cushing",
+        "Cushing"
+      ],
+      [
+        "Basil Rathbone",
+        "Rathbone"
+      ],
+      [
+        "Jeremy Brett",
+        "Brett"
+      ],
+      "Jonny Lee Miller",
+      "Tom Baker",
+      "Peter Cook",
+      "Nicol Williamson"
+    ],
+    "reject": [
+      "Martin Freeman",
+      "Jude Law"
+    ],
+    "explanation": "Rathbone, Brett, Cumberbatch and Downey Jr. among more than seventy.",
+    "source": "https://en.wikipedia.org/wiki/List_of_actors_who_have_played_Sherlock_Holmes",
+    "bankId": "hand-actor-who-has-played-sherlock-holmes"
+  },
+  {
+    "id": "2026-12-21-r11",
+    "date": "2026-12-21",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "sport & games",
+    "question": "A club that won the European Cup or Champions League before 2026",
+    "answers": [
+      [
+        "Barcelona",
+        "Barca",
+        "FC Barcelona"
+      ],
+      [
+        "Marseille",
+        "Olympique de Marseille"
+      ],
+      "Liverpool",
+      [
+        "Porto",
+        "FC Porto"
+      ],
+      [
+        "AC Milan",
+        "Milan"
+      ],
+      [
+        "Inter Milan",
+        "Inter",
+        "Internazionale"
+      ],
+      [
+        "Borussia Dortmund",
+        "Dortmund"
+      ],
+      "Feyenoord",
+      [
+        "PSV Eindhoven",
+        "PSV"
+      ],
+      [
+        "Hamburger SV",
+        "Hamburg"
+      ],
+      [
+        "Red Star Belgrade",
+        "Red Star"
+      ],
+      "Real Madrid",
+      [
+        "Bayern Munich",
+        "Bayern"
+      ],
+      "Ajax",
+      [
+        "Manchester United",
+        "Man United",
+        "Man Utd"
+      ],
+      [
+        "Juventus",
+        "Juve"
+      ],
+      "Benfica",
+      "Chelsea",
+      [
+        "Nottingham Forest",
+        "Forest"
+      ],
+      "Celtic",
+      [
+        "Steaua București",
+        "Steaua Bucharest",
+        "Steaua"
+      ],
+      "Aston Villa",
+      [
+        "Manchester City",
+        "Man City"
+      ],
+      [
+        "Paris Saint-Germain",
+        "PSG"
+      ]
+    ],
+    "reject": [
+      "Tottenham",
+      "Atletico Madrid"
+    ],
+    "explanation": "Real Madrid have won it most often; Celtic, Aston Villa and Nottingham Forest are among the British winners.",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "bankId": "hand-club-that-won-the-european-cup-or-champions-league-before-20"
+  },
+  {
+    "id": "2026-12-21-r12",
+    "date": "2026-12-21",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A US state that borders Pennsylvania",
+    "answers": [
+      [
+        "New York",
+        "Empire State",
+        "The Empire State",
+        "New York state",
+        "NY",
+        "NY state",
+        "NYS",
+        "State of New York",
+        "US-NY"
+      ],
+      [
+        "Ohio",
+        "OH",
+        "Buckeye State",
+        "State of Ohio",
+        "US-OH"
+      ],
+      [
+        "New Jersey",
+        "Jersey",
+        "NJ",
+        "Garden State",
+        "Iersey",
+        "N.J.",
+        "New Iersey",
+        "State of New Jersey",
+        "the Garden State",
+        "the State of New Jersey",
+        "US-NJ"
+      ],
+      [
+        "Maryland",
+        "US-MD",
+        "Md.",
+        "MD",
+        "Old Line State",
+        "State of Maryland"
+      ],
+      [
+        "Delaware",
+        "The Diamond State",
+        "DE",
+        "Blue Hen State",
+        "State of Delaware",
+        "The First State",
+        "The Small Wonder",
+        "US-DE"
+      ],
+      [
+        "West Virginia",
+        "WV",
+        "Almost Heaven",
+        "State of West Virginia",
+        "The Mountain State",
+        "US-WV",
+        "W. Va.",
+        "W.Va."
+      ]
+    ],
+    "reject": [
+      "Newport"
+    ],
+    "explanation": "New York, Ohio, New Jersey, Maryland, Delaware and West Virginia.",
+    "source": "https://en.wikipedia.org/wiki/Pennsylvania",
+    "bankId": "us-border-pennsylvania"
+  },
+  {
+    "id": "2026-12-21-r13",
+    "date": "2026-12-21",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "music & film",
+    "question": "A film directed by Ron Howard",
+    "answers": [
+      [
+        "A Beautiful Mind",
+        "Beautiful Mind"
+      ],
+      [
+        "The Da Vinci Code",
+        "Da Vinci Code"
+      ],
+      "Apollo 13",
+      [
+        "Angels & Demons",
+        "Angels and Demons"
+      ],
+      [
+        "Solo: A Star Wars Story",
+        "Solo",
+        "Solo A Star Wars Story",
+        "A Star Wars Story"
+      ],
+      [
+        "How the Grinch Stole Christmas",
+        "Dr. Seuss' How the Grinch Stole Christmas"
+      ],
+      "Inferno",
+      "Rush",
+      "Frost/Nixon",
+      "Willow",
+      "Cinderella Man",
+      "Ransom",
+      "Far and Away",
+      "In the Heart of the Sea",
+      "Backdraft",
+      "Splash",
+      "Cocoon",
+      [
+        "The Missing",
+        "Missing"
+      ],
+      "Parenthood",
+      "EDtv",
+      "Hillbilly Elegy",
+      "Thirteen Lives",
+      [
+        "Eden",
+        "Origin of Species"
+      ],
+      [
+        "The Dilemma",
+        "Dilemma"
+      ],
+      [
+        "The Paper",
+        "Paper"
+      ],
+      "Night Shift",
+      "Gung Ho",
+      [
+        "The Beatles: Eight Days a Week",
+        "Beatles: Eight Days a Week",
+        "The Beatles",
+        "Eight Days a Week"
+      ],
+      "Grand Theft Auto",
+      [
+        "Pavarotti",
+        "Pavarotti documentary",
+        "Pavarotti film"
+      ],
+      "Alone at Dawn",
+      "Jim Henson Idea Man",
+      "Made in America",
+      "Presidential Reunion",
+      "Cotton Candy",
+      "Rebuilding Paradise",
+      "Skyward",
+      "We Feed People"
+    ],
+    "reject": [
+      "The Intern",
+      "Cinderella"
+    ],
+    "explanation": "38 answers, including A Beautiful Mind, The Da Vinci Code, Apollo 13, Angels & Demons, Solo: A Star Wars Story, How the Grinch Stole Christmas.",
+    "source": "https://en.wikipedia.org/wiki/Ron_Howard_filmography",
+    "bankId": "director-ron-howard"
+  },
+  {
+    "id": "2026-12-21-r14",
+    "date": "2026-12-21",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "words",
+    "question": "One of the Three Musketeers",
+    "answers": [
+      "Aramis",
+      "Porthos",
+      "Athos"
+    ],
+    "reject": [
+      "D'Artagnan",
+      "Dartagnan"
+    ],
+    "explanation": "Athos, Porthos and Aramis; d'Artagnan wants to join them.",
+    "source": "https://en.wikipedia.org/wiki/The_Three_Musketeers",
+    "bankId": "hand-one-of-the-three-musketeers"
+  },
+  {
+    "id": "2026-12-21-r15",
+    "date": "2026-12-21",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "science",
+    "question": "A chemical element whose symbol comes from its Latin name",
+    "answers": [
+      "Gold",
+      "Iron",
+      "Silver",
+      "Copper",
+      "Lead",
+      "Tin",
+      "Sodium",
+      "Potassium",
+      "Antimony",
+      "Mercury"
+    ],
+    "reject": [
+      "Oxygen",
+      "Carbon"
+    ],
+    "explanation": "10 answers, including Gold, Iron, Silver, Copper, Lead, Tin.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_symbol",
+    "bankId": "hand-chemical-element-whose-symbol-comes-from-its-latin-name"
+  },
+  {
+    "id": "2026-12-21-r16",
+    "date": "2026-12-21",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A US state that borders New Jersey",
+    "answers": [
+      [
+        "New York",
+        "Empire State",
+        "The Empire State",
+        "New York state",
+        "NY",
+        "NY state",
+        "NYS",
+        "State of New York",
+        "US-NY"
+      ],
+      [
+        "Pennsylvania",
+        "PA",
+        "Commonwealth of Pennsylvania",
+        "Keystone State",
+        "Pa.",
+        "Penna.",
+        "State of Pennsylvania",
+        "US-PA"
+      ],
+      [
+        "Delaware",
+        "The Diamond State",
+        "DE",
+        "Blue Hen State",
+        "State of Delaware",
+        "The First State",
+        "The Small Wonder",
+        "US-DE"
+      ]
+    ],
+    "reject": [
+      "Newport"
+    ],
+    "explanation": "New York, Pennsylvania and Delaware.",
+    "source": "https://en.wikipedia.org/wiki/New_Jersey",
+    "bankId": "us-border-new-jersey"
+  },
+  {
+    "id": "2026-12-21-r17",
+    "date": "2026-12-21",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "music & film",
+    "question": "A Best Supporting Actress Oscar winner in the 2000s",
+    "answers": [
+      [
+        "Angelina Jolie",
+        "Angelina Jolie Pitt",
+        "Angelina Jolie Voight",
+        "Jolie"
+      ],
+      [
+        "Cate Blanchett",
+        "Catherine Blanchett",
+        "Catherine Élise Blanchett",
+        "Blanchett"
+      ],
+      [
+        "Penélope Cruz",
+        "Penelope Cruz",
+        "Penelope Cruz Sanchez",
+        "Penélope Cruz Sánchez",
+        "Cruz"
+      ],
+      [
+        "Catherine Zeta-Jones",
+        "Catherine Jones",
+        "Catherine Douglas",
+        "Catherine Zeta Jones",
+        "Catherine Zeta-Jones Douglas",
+        "Katherine Zeta-Jones Douglas",
+        "Zeta-Jones"
+      ],
+      [
+        "Judi Dench",
+        "Dame Judi Dench",
+        "Dame Judith Olivia Dench",
+        "Judith Olivia Dench",
+        "Dench"
+      ],
+      [
+        "Renée Zellweger",
+        "Renee Kathleen Zellweger",
+        "Renée Kathleen Zellweiger",
+        "Renée Kathleen Zellweger",
+        "Renee Zellweger",
+        "Zellweger"
+      ],
+      [
+        "Rachel Weisz",
+        "Rachel Hannah Weisz",
+        "Weisz"
+      ],
+      [
+        "Jennifer Connelly",
+        "Jennifer Lynn Connelly",
+        "Connelly"
+      ],
+      [
+        "Tilda Swinton",
+        "Katherine Matilda \"Tilda\" Swinton",
+        "Katherine Matilda Swinton",
+        "Swinton"
+      ],
+      [
+        "Jennifer Hudson",
+        "J.Hud",
+        "Jennifer Kate Hudson",
+        "Hudson"
+      ],
+      [
+        "Marcia Gay Harden",
+        "Harden"
+      ],
+      [
+        "Mo'Nique",
+        "Imes",
+        "Mo'Nique Imes",
+        "Monique Imes"
+      ]
+    ],
+    "explanation": "12 answers, including Angelina Jolie, Cate Blanchett, Penélope Cruz, Catherine Zeta-Jones, Judi Dench, Renée Zellweger.",
+    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Supporting_Actress",
+    "bankId": "oscar-academy-award-for-best-supporting-actress-2000"
+  },
+  {
+    "id": "2026-12-21-r18",
+    "date": "2026-12-21",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A country that borders Mongolia",
     "answers": [
       [
         "Russia",
@@ -548,747 +1038,133 @@
         "The PRC",
         "the People's Republic of China",
         "Zhongguo"
-      ],
-      [
-        "Kyrgyzstan",
-        "KG",
-        "Kyrgyz Republic",
-        "KGZ"
-      ],
-      [
-        "Uzbekistan",
-        "Republic of Uzbekistan",
-        "UZ",
-        "UZB"
-      ],
-      [
-        "Turkmenistan",
-        "TM",
-        "Turkmenia",
-        "TKM"
       ]
     ],
-    "explanation": "5 neighbours: Russia, China, Kyrgyzstan, Uzbekistan and Turkmenistan.",
-    "source": "https://en.wikipedia.org/wiki/Kazakhstan",
-    "bankId": "borders-kazakhstan"
-  },
-  {
-    "id": "2026-12-21-r08",
-    "date": "2026-12-21",
-    "round": 8,
-    "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A club that won the Premier League in the 2010s",
-    "answers": [
-      "Chelsea",
-      [
-        "Manchester United",
-        "Man United",
-        "Man Utd"
-      ],
-      [
-        "Manchester City",
-        "Man City"
-      ],
-      [
-        "Leicester City",
-        "Leicester"
-      ]
-    ],
-    "reject": [
-      "Liverpool",
-      "Arsenal"
-    ],
-    "explanation": "Man City (four), Chelsea (three), Man United (two) and Leicester (2016).",
-    "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
-    "bankId": "hand-club-that-won-the-premier-league-in-the-2010s"
-  },
-  {
-    "id": "2026-12-21-r09",
-    "date": "2026-12-21",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A special card in Uno",
-    "answers": [
-      "Skip",
-      "Reverse",
-      [
-        "Draw Two",
-        "Draw 2",
-        "Plus two",
-        "+2"
-      ],
-      "Wild",
-      [
-        "Wild Draw Four",
-        "Draw Four",
-        "Draw 4",
-        "Plus four",
-        "+4"
-      ]
-    ],
-    "explanation": "Skip, Reverse, Draw Two, Wild and Wild Draw Four.",
-    "source": "https://en.wikipedia.org/wiki/Uno_(card_game)",
-    "bankId": "hand-special-card-in-uno"
-  },
-  {
-    "id": "2026-12-21-r10",
-    "date": "2026-12-21",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "music & film",
-    "question": "An Indiana Jones film",
-    "answers": [
-      "Raiders of the Lost Ark",
-      [
-        "Indiana Jones and the Temple of Doom",
-        "Temple of Doom"
-      ],
-      [
-        "Indiana Jones and the Last Crusade",
-        "Last Crusade"
-      ],
-      [
-        "Indiana Jones and the Kingdom of the Crystal Skull",
-        "Kingdom of the Crystal Skull",
-        "Crystal Skull"
-      ],
-      [
-        "Indiana Jones and the Dial of Destiny",
-        "Dial of Destiny"
-      ]
-    ],
-    "explanation": "Five, from Raiders of the Lost Ark (1981) to Dial of Destiny (2023).",
-    "source": "https://en.wikipedia.org/wiki/Indiana_Jones",
-    "bankId": "hand-indiana-jones-film"
-  },
-  {
-    "id": "2026-12-21-r11",
-    "date": "2026-12-21",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that uses the euro",
-    "answers": [
-      [
-        "France",
-        "FR",
-        "FRA",
-        "French Republic",
-        "Francia",
-        "République française"
-      ],
-      [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
-      ],
-      [
-        "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
-      ],
-      [
-        "Finland",
-        "Suomi",
-        "Finnia",
-        "Land of Thousand Lakes",
-        "Republic of Finland",
-        "Republiken Finland",
-        "Suomen tasavalta",
-        "FI",
-        "FIN"
-      ],
-      [
-        "Spain",
-        "ES",
-        "Kingdom of Spain",
-        "ESP"
-      ],
-      [
-        "Belgium",
-        "BEL",
-        "BE",
-        "Kingdom of Belgium"
-      ],
-      [
-        "Greece",
-        "GR",
-        "Hellas",
-        "Hellenic Republic",
-        "Greek Republic",
-        "GRC",
-        "GRE",
-        "Ellada"
-      ],
-      [
-        "Portugal",
-        "República Portuguesa",
-        "POR",
-        "Portuguese Republic",
-        "PT",
-        "PRT"
-      ],
-      [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
-      ],
-      [
-        "Bulgaria",
-        "Republic of Bulgaria",
-        "BG",
-        "BGR",
-        "BUL",
-        "Bulgarian Republic"
-      ],
-      [
-        "Croatia",
-        "RH",
-        "HR",
-        "Republic of Croatia",
-        "CRO",
-        "HRV"
-      ],
-      [
-        "Estonia",
-        "Estland",
-        "Eesti Vabariik",
-        "Republic of Estonia",
-        "EE",
-        "EST",
-        "Eesti"
-      ],
-      [
-        "Lithuania",
-        "LT",
-        "LTU",
-        "Lietuvos Respublika",
-        "LR",
-        "Republic of Lithuania"
-      ],
-      [
-        "Vatican City",
-        "Vatican",
-        "Holy See",
-        "VA",
-        "VAT",
-        "Civitas Vaticana",
-        "The Vatican",
-        "Papal State",
-        "Città del Vaticano",
-        "State of Vatican City",
-        "Stato della Città del Vaticano",
-        "Status Civitatis Vaticanae",
-        "Vatican City State"
-      ],
-      [
-        "Ireland",
-        "Republic of Ireland",
-        "IR",
-        "Southern Ireland",
-        "IRL",
-        "Irish Republic",
-        "IE",
-        "Hibernia",
-        "Irlandia",
-        "Irlanda",
-        "Éire"
-      ],
-      [
-        "Slovakia",
-        "SVK",
-        "SK",
-        "SR",
-        "Slovak Republic"
-      ],
-      [
-        "Latvia",
-        "LAT",
-        "LV",
-        "Latveja",
-        "Latvejas Republika",
-        "Latvian Republic",
-        "Latvija",
-        "Latvijas Republika",
-        "Leţmо̄",
-        "Leţmо̄ Vabāmо̄",
-        "Republic of Latvia",
-        "LVA"
-      ],
-      [
-        "Luxembourg",
-        "LU",
-        "LUX",
-        "Grand Duchy of Luxembourg",
-        "Luxemburg"
-      ],
-      [
-        "Andorra",
-        "AND",
-        "AD",
-        "Principality of Andorra",
-        "Principality of the Valleys of Andorra"
-      ],
-      [
-        "Slovenia",
-        "SI",
-        "Slovenija",
-        "Republika Slovenija",
-        "Republic of Slovenia",
-        "SLO",
-        "SVN"
-      ],
-      [
-        "Cyprus",
-        "Republic of Cyprus",
-        "Greek Administration of Southern Cyprus",
-        "Greek Cypriot State",
-        "CY",
-        "CYP"
-      ],
-      [
-        "Malta",
-        "Republic of Malta",
-        "MLT",
-        "MT"
-      ],
-      [
-        "Montenegro",
-        "Republic of Montenegro",
-        "ME",
-        "MNE",
-        "Cernogoria"
-      ],
-      [
-        "Monaco",
-        "MC",
-        "MCO",
-        "Fort-Hercule",
-        "Mùnegu",
-        "Principality and Diocese of Monaco",
-        "Principality of Monaco",
-        "Principato di Monaco",
-        "Principatu de Mu̍negu",
-        "Prinçipatu de Mùnegu",
-        "Principauté de Monaco",
-        "MON"
-      ],
-      [
-        "San Marino",
-        "SM",
-        "Most Serene Republic of San Marino",
-        "SMR"
-      ],
-      [
-        "Kosovo",
-        "Republic of Kosovo",
-        "RKS",
-        "Kosova",
-        "KOS",
-        "KV",
-        "XK",
-        "XKX"
-      ],
-      [
-        "Netherlands",
-        "Kingdom of the Netherlands",
-        "Holland",
-        "The Netherlands",
-        "Koninkrijk der Nederlanden",
-        "Reino Hulandes",
-        "the Netherlands",
-        "NL",
-        "Nederlanden",
-        "NED",
-        "Kingdom of Netherlands"
-      ]
-    ],
-    "reject": [
-      "Australia",
-      "Iceland",
-      "Erie",
-      "England",
-      "Austin",
-      "Asturias"
-    ],
-    "explanation": "27 answers, including France, Italy, Germany, Finland, Spain, Belgium.",
-    "source": "https://en.wikipedia.org/wiki/Euro",
-    "bankId": "org-a-country-that-uses-the-euro"
-  },
-  {
-    "id": "2026-12-21-r12",
-    "date": "2026-12-21",
-    "round": 12,
-    "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Daniel Day-Lewis",
-    "answers": [
-      "Gandhi",
-      "Gangs of New York",
-      "There Will Be Blood",
-      "Lincoln",
-      [
-        "The Last of the Mohicans",
-        "Last of the Mohicans",
-        "Le Dernier des Mohicans"
-      ],
-      [
-        "The Age of Innocence",
-        "Age of Innocence"
-      ],
-      "Phantom Thread",
-      [
-        "My Left Foot",
-        "My Left Foot: The Story of Christy Brown"
-      ],
-      [
-        "In the Name of the Father",
-        "'' In the Name of the Father ''"
-      ],
-      [
-        "A Room with a View",
-        "Room with a View"
-      ],
-      "Nine",
-      [
-        "The Unbearable Lightness of Being",
-        "Unbearable Lightness of Being"
-      ],
-      "My Beautiful Laundrette",
-      [
-        "The Bounty",
-        "Bounty"
-      ],
-      [
-        "The Crucible",
-        "Crucible"
-      ],
-      [
-        "Sunday Bloody Sunday",
-        "Sunday, Bloody Sunday"
-      ],
-      [
-        "The Boxer",
-        "Boxer"
-      ],
-      [
-        "The Ballad of Jack and Rose",
-        "Ballad of Jack and Rose"
-      ],
-      "Anemone",
-      "Stars and Bars",
-      [
-        "Eversmile, New Jersey",
-        "Eversmile New Jersey"
-      ],
-      "Abby Singer",
-      "Nanou"
-    ],
-    "explanation": "23 answers, including Gandhi, Gangs of New York, There Will Be Blood, Lincoln, The Last of the Mohicans, The Age of Innocence.",
-    "source": "https://en.wikipedia.org/wiki/Daniel_Day-Lewis",
-    "bankId": "actor-daniel-day-lewis"
-  },
-  {
-    "id": "2026-12-21-r13",
-    "date": "2026-12-21",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "music & film",
-    "question": "An album by Adele",
-    "answers": [
-      "21",
-      "25",
-      "19",
-      "30",
-      "Live at the Royal Albert Hall"
-    ],
-    "explanation": "21, 25, 19, 30 and Live at the Royal Albert Hall.",
-    "source": "https://en.wikipedia.org/wiki/Adele_discography",
-    "bankId": "album-adele"
-  },
-  {
-    "id": "2026-12-21-r14",
-    "date": "2026-12-21",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "history",
-    "question": "One of Rome's 'Five Good Emperors'",
-    "answers": [
-      "Marcus Aurelius",
-      "Trajan",
-      "Hadrian",
-      [
-        "Antoninus Pius",
-        "Antoninus"
-      ],
-      "Nerva"
-    ],
-    "reject": [
-      "Augustus",
-      "Nero",
-      "Caligula"
-    ],
-    "explanation": "Nerva, Trajan, Hadrian, Antoninus Pius and Marcus Aurelius.",
-    "source": "https://en.wikipedia.org/wiki/Five_Good_Emperors",
-    "bankId": "hand-one-of-romes-five-good-emperors"
-  },
-  {
-    "id": "2026-12-21-r15",
-    "date": "2026-12-21",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "science",
-    "question": "A planet that has no moons",
-    "answers": [
-      "Venus",
-      "Mercury"
-    ],
-    "reject": [
-      "Mars",
-      "Earth"
-    ],
-    "explanation": "Mercury and Venus are the only planets without one.",
-    "source": "https://en.wikipedia.org/wiki/Natural_satellite",
-    "bankId": "hand-planet-that-has-no-moons"
-  },
-  {
-    "id": "2026-12-21-r16",
-    "date": "2026-12-21",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "history",
-    "question": "A President of South Africa",
-    "answers": [
-      [
-        "Nelson Mandela",
-        "Father of the Nation",
-        "Mandela",
-        "Madiba",
-        "Nelson Rolihlahla Mandela",
-        "Rolihllahla",
-        "Rolihllahla Mandela",
-        "Prisoner 46664"
-      ],
-      [
-        "Thabo Mbeki",
-        "Thabo Mvuyelwa Mbeki",
-        "Mbeki"
-      ],
-      [
-        "Jacob Zuma",
-        "JZ",
-        "Jacob G. Zuma",
-        "Jacob Gedleyihlekisa Zuma",
-        "Msholozi",
-        "Zuma"
-      ],
-      [
-        "Cyril Ramaphosa",
-        "Ramaphosa",
-        "Cyril M. Ramaphosa",
-        "Matamela Cyril Ramaphosa"
-      ],
-      [
-        "Kgalema Motlanthe",
-        "Kgalema Petrus Motlanthe",
-        "Motlanthe"
-      ],
-      [
-        "Ivy Matsepe-Casaburri",
-        "Ivy Florence Matsepe-Casaburri",
-        "Ivy Matsepe Cassaburri",
-        "Matsepe-Casaburri"
-      ]
-    ],
-    "explanation": "Nelson Mandela, Thabo Mbeki, Jacob Zuma, Cyril Ramaphosa, Kgalema Motlanthe and Ivy Matsepe-Casaburri.",
-    "source": "https://en.wikipedia.org/wiki/President_of_South_Africa",
-    "bankId": "office-a-president-of-south-africa"
-  },
-  {
-    "id": "2026-12-21-r17",
-    "date": "2026-12-21",
-    "round": 17,
-    "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders Mississippi",
-    "answers": [
-      [
-        "Alabama",
-        "Ala",
-        "Bama",
-        "AL",
-        "Ala.",
-        "Heart of Dixie",
-        "State of Alabama",
-        "The Yellowhammer State",
-        "US-AL",
-        "Yellowhammer State"
-      ],
-      [
-        "Tennessee",
-        "TN",
-        "State of Tennessee",
-        "Tenn.",
-        "The Volunteer State",
-        "US-TN",
-        "Volunteer State"
-      ],
-      [
-        "Louisiana",
-        "18th State",
-        "State of Louisiana",
-        "LA",
-        "US-LA",
-        "Pelican State"
-      ],
-      [
-        "Arkansas",
-        "AR",
-        "AR-kən-saw",
-        "Ark.",
-        "Arkansaw",
-        "Arkensaw",
-        "ARkənsaw",
-        "State of Arkansas",
-        "The Natural State",
-        "US-AR"
-      ]
-    ],
-    "explanation": "Alabama, Tennessee, Louisiana and Arkansas.",
-    "source": "https://en.wikipedia.org/wiki/Mississippi",
-    "bankId": "us-border-mississippi"
-  },
-  {
-    "id": "2026-12-21-r18",
-    "date": "2026-12-21",
-    "round": 18,
-    "difficulty": "brutal",
-    "category": "geography",
-    "question": "A member state of the Gulf Cooperation Council",
-    "answers": [
-      [
-        "Saudi Arabia",
-        "Kingdom of Saudi Arabia",
-        "Saudi",
-        "SA",
-        "SAU",
-        "KSA"
-      ],
-      [
-        "United Arab Emirates",
-        "UAE",
-        "ARE",
-        "the Emirates",
-        "the U.A.E.",
-        "the UAE",
-        "U.A.E.",
-        "Emirates",
-        "the United Arab Emirates",
-        "AE"
-      ],
-      [
-        "Bahrain",
-        "BH",
-        "BAH",
-        "Bahrein Islands",
-        "Dawlat al-Bahrain",
-        "ISO 3166-1:BH",
-        "Kingdom of Bahrain",
-        "Mamlakat al-Baḥrayn",
-        "BHR",
-        "Bahrein"
-      ],
-      [
-        "Kuwait",
-        "State of Kuwait",
-        "KUW",
-        "KW",
-        "KWT"
-      ],
-      [
-        "Oman",
-        "Uman",
-        "Sultanate of Oman",
-        "OM",
-        "OMN"
-      ],
-      [
-        "Qatar",
-        "State of Qatar",
-        "QA",
-        "QAT"
-      ]
-    ],
-    "explanation": "Saudi Arabia, United Arab Emirates, Bahrain, Kuwait, Oman and Qatar.",
-    "source": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council",
-    "bankId": "org-a-member-state-of-the-gulf-cooperation-council"
+    "explanation": "2 neighbours: Russia and China.",
+    "source": "https://en.wikipedia.org/wiki/Mongolia",
+    "bankId": "borders-mongolia"
   },
   {
     "id": "2026-12-21-r19",
     "date": "2026-12-21",
     "round": 19,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "An SI base unit",
+    "category": "geography",
+    "question": "A country that borders Zambia",
     "answers": [
       [
-        "Metre",
-        "Meter"
+        "DR Congo",
+        "Democratic Republic of the Congo",
+        "Congo",
+        "Congo-Kinshasa",
+        "Zaire",
+        "DRC",
+        "D.R.C.",
+        "COD",
+        "CD",
+        "Dem. Rep. Congo",
+        "Dem. Republic of Congo",
+        "Dem. Republic of the Congo",
+        "Democratic Republic of Congo",
+        "DR Kongo",
+        "Kongo-Kinshasa"
       ],
-      "Second",
       [
-        "Kilogram",
-        "Kilogramme"
+        "Angola",
+        "AO",
+        "Ngola",
+        "ANG",
+        "Republic of Angola",
+        "AGO"
       ],
-      "Kelvin",
       [
-        "Ampere",
-        "Amp"
+        "Tanzania",
+        "United Republic of Tanzania",
+        "United Republic of Tanganyika and Zanzibar",
+        "TZ",
+        "TZA"
       ],
-      "Candela",
-      "Mole"
+      [
+        "Zimbabwe",
+        "Rhodesia",
+        "ZWE",
+        "ZIM",
+        "Southern Rhodesia",
+        "Zimbabwe Rhodesia",
+        "Republic of Zimbabwe",
+        "ZW"
+      ],
+      [
+        "Namibia",
+        "Republic of Namibia",
+        "NA",
+        "NAM"
+      ],
+      [
+        "Botswana",
+        "Lefatshe la Botswana",
+        "Republic of Botswana",
+        "BOT",
+        "BW",
+        "BWA"
+      ],
+      [
+        "Mozambique",
+        "Moçambique",
+        "Republic of Mozambique",
+        "República de Moçambique",
+        "MOZ",
+        "MZ"
+      ],
+      [
+        "Malawi",
+        "MAW",
+        "Republic of Malawi",
+        "MW",
+        "MWI"
+      ]
     ],
     "reject": [
-      "Newton",
-      "Joule",
-      "Watt",
-      "Volt"
+      "Tasmania"
     ],
-    "explanation": "Seven: metre, kilogram, second, ampere, kelvin, mole and candela.",
-    "source": "https://en.wikipedia.org/wiki/SI_base_unit",
-    "bankId": "hand-si-base-unit"
+    "explanation": "8 neighbours: DR Congo, Angola, Tanzania, Zimbabwe, Namibia, Botswana, Mozambique and Malawi.",
+    "source": "https://en.wikipedia.org/wiki/Zambia",
+    "bankId": "borders-zambia"
   },
   {
     "id": "2026-12-21-r20",
     "date": "2026-12-21",
     "round": 20,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A chemical element named after a country",
+    "category": "geography",
+    "question": "A country the Paraná flows through",
     "answers": [
-      "Gallium",
-      "Francium",
-      "Germanium",
-      "Polonium",
-      "Ruthenium",
-      "Americium",
-      "Nihonium"
+      [
+        "Brazil",
+        "BR",
+        "Federative Republic of Brazil",
+        "Brasil",
+        "BRA"
+      ],
+      [
+        "Argentina",
+        "ARG",
+        "Argentine Republic",
+        "AR",
+        "Republic of Argentina",
+        "Republica Argentina"
+      ],
+      [
+        "Paraguay",
+        "Heart of South America",
+        "Republic of Paraguay",
+        "PRY",
+        "PY",
+        "PAR"
+      ]
     ],
-    "reject": [
-      "Scandium"
-    ],
-    "explanation": "Germanium, francium, polonium, americium and nihonium (Japan), plus gallium (Gaul) and ruthenium (Russia).",
-    "source": "https://en.wikipedia.org/wiki/List_of_chemical_elements_named_after_places",
-    "bankId": "hand-chemical-element-named-after-a-country"
+    "explanation": "Brazil, Argentina and Paraguay.",
+    "source": "https://en.wikipedia.org/wiki/Paran%C3%A1_River",
+    "bankId": "river-parana-river"
   }
 ]
