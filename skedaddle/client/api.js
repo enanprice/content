@@ -57,9 +57,15 @@ function local(service, playerId, extra) {
 }
 
 function demo({ DAYS, PRACTICE }) {
-  const KEY = "skedaddle-demo-runs";
+  // The key changes when a day's questions are replaced, so a run saved against the old questions
+  // doesn't lock the player out of the new ones. Runs on days that didn't change are carried over.
+  const KEY = "skedaddle-demo-runs-2", OLD = "skedaddle-demo-runs", UNCHANGED_UNTIL = "2026-12-05";
   let runs = {};
-  try { runs = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch { runs = {}; }
+  try {
+    const saved = localStorage.getItem(KEY);
+    if (saved) runs = JSON.parse(saved);
+    else for (const [k, r] of Object.entries(JSON.parse(localStorage.getItem(OLD) || "{}"))) if (r && r.date <= UNCHANGED_UNTIL) runs[k] = r;
+  } catch { runs = {}; }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(runs)); } catch { /* private mode */ } };
   const store = {
     get: (d, p) => runs[`${d}|${p}`] || null,
