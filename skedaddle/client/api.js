@@ -67,6 +67,18 @@ function demo({ DAYS, PRACTICE }) {
     else for (const [k, r] of Object.entries(JSON.parse(localStorage.getItem(OLD) || "{}"))) if (r && r.date <= UNCHANGED_UNTIL) runs[k] = r;
   } catch { runs = {}; }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(runs)); } catch { /* private mode */ } };
+  // "?reset" forgets today's run in this browser, so the owner can replay the day. The demo isn't
+  // cheat-proof anyway (the answers ship with the page), so this gives nothing away.
+  try {
+    const url = new URL(location.href);
+    if (url.searchParams.has("reset")) {
+      const today = londonDate(Date.now());
+      for (const k of Object.keys(runs)) if (runs[k].date === today) delete runs[k];
+      save();
+      url.searchParams.delete("reset");
+      history.replaceState(null, "", url.pathname + url.search + url.hash);
+    }
+  } catch { /* no location (tests) */ }
   const store = {
     get: (d, p) => runs[`${d}|${p}`] || null,
     put: r => { runs[`${r.date}|${r.playerId}`] = r; save(); return r; },
