@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <title>%GAME_NAME% – Free Daily Trivia Game</title>
-<meta name="description" content="%GAME_NAME% is a free daily trivia game. 20 questions, one run a day: type any right answer before the spike walls close. A new set every day, from easy to niche.">
+<meta name="description" content="%GAME_NAME% is a free daily trivia game. 20 questions, one run a day: type any right answer before the boulder catches you. A new set every day, from easy to niche.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="%GAME_NAME%">
 <meta property="og:title" content="%GAME_NAME% – Free Daily Trivia Game">
-<meta property="og:description" content="20 questions, one run a day. Type any right answer before the walls close.">
+<meta property="og:description" content="20 questions, one run a day. Type any right answer before the boulder catches you.">
 <meta name="twitter:card" content="summary_large_image">
 <!--SITE-->
 <meta name="theme-color" content="#0b0908">
@@ -23,8 +23,8 @@
 
 <div class="app" id="app">
   <header class="hud">
-    <div class="map" id="map" aria-label="Chamber 1 of 20">
-      <span class="map-label">Chamber</span>
+    <div class="map" id="map" aria-label="Stage 1 of 20">
+      <span class="map-label" id="map-label">Temple</span>
       <span class="map-count"><b id="chamber">1</b><span class="map-of">/20</span></span>
       <svg class="trail" id="trail" viewBox="0 0 120 18" aria-hidden="true"></svg>
     </div>
@@ -64,7 +64,7 @@
       <div class="intro-top">
         <h1 class="logo" id="logo">%GAME_NAME%</h1>
         <p class="tagline">%GAME_TAGLINE%</p>
-        <p class="intro-sub" id="intro-sub">Answer to hold the walls back. Guess as often as you like. Wrong guesses are free; the clock isn't.</p>
+        <p class="intro-sub" id="intro-sub">Answer to stay ahead of the boulder. Guess as often as you like. Wrong guesses are free; the clock isn't.</p>
         <p class="rules" id="rules"></p>
       </div>
       <div class="intro-bottom">
@@ -80,7 +80,7 @@
         <p class="r-kicker" id="r-kicker"></p>
         <h2 class="r-title" id="r-title"></h2>
         <div class="r-score">
-          <div><strong id="r-score">0</strong><span>/20</span><small>chambers survived</small></div>
+          <div><strong id="r-score">0</strong><span>/20</span><small>stages survived</small></div>
           <div><strong id="r-avg">–</strong><small>average answer</small></div>
           <div><strong id="r-streak">0</strong><small>day streak</small></div>
         </div>
@@ -97,7 +97,7 @@
           <textarea class="sharebox" id="sharebox" rows="4" readonly hidden aria-label="Result text to copy"></textarea>
         </div>
         <p class="next" id="next" role="timer" aria-live="off"></p>
-        <button class="btn" id="new-day" type="button" hidden>Enter the new maze</button>
+        <button class="btn" id="new-day" type="button" hidden>Start the new run</button>
         <section class="stats" id="stats-block" aria-labelledby="stats-h">
           <h3 id="stats-h">Your record</h3>
           <dl class="stats-grid" id="stats"></dl>
@@ -109,7 +109,7 @@
         </section>
         <div class="r-actions">
           <button class="btn" id="practice" type="button">Practice run (doesn't count)</button>
-          <button class="btn" id="back-daily" type="button" hidden>Back to today's maze</button>
+          <button class="btn" id="back-daily" type="button" hidden>Back to today's run</button>
           <a class="linkish answers-link" href="answers.html" hidden>Today's answers (password)</a>
         </div>
       </div>
@@ -123,11 +123,11 @@
   </main>
 </div>
 
-<p class="demo-ribbon" id="demo-ribbon" hidden>Demo build: the maze runs in your browser, so this run is stored on this device and isn't cheat-proof. The real game keeps answers and the clock on the server.</p>
+<p class="demo-ribbon" id="demo-ribbon" hidden>Demo build: the game runs in your browser, so this run is stored on this device and isn't cheat-proof. The real game keeps answers and the clock on the server.</p>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="sr-only" id="live" aria-live="polite" aria-atomic="true"></div>
 <div class="sr-only" id="alert" aria-live="assertive" aria-atomic="true"></div>
-<section class="sr-only" aria-label="About %GAME_NAME%"><h2>%GAME_NAME%: a free daily trivia game</h2><p>%GAME_NAME% is a free daily trivia game you play in your browser. Every day there are 20 new questions and you get one run. Each prompt has many right answers, such as a country that borders Germany or a member of Coldplay, and you type any one of them before the spike walls close. Wrong guesses are free, but the clock is not. The questions get harder as you go, from things everyone knows to things only some people will get. A new set arrives every day and it is the same for everyone. No sign-up and no download.</p></section>
+<section class="sr-only" aria-label="About %GAME_NAME%"><h2>%GAME_NAME%: a free daily trivia game</h2><p>%GAME_NAME% is a free daily trivia game you play in your browser. Every day there are 20 new questions and you get one run. Each prompt has many right answers, such as a country that borders Germany or a member of Coldplay, and you type any one of them before the boulder catches you. You run from it through a temple, caves, jungle and river, then by jeep, rope bridge, mine cart and plane. Wrong guesses are free, but the clock is not. The questions get harder as you go, from things everyone knows to things only some people will get. A new set arrives every day and it is the same for everyone. No sign-up and no download.</p></section>
 <noscript><p class="noscript">%GAME_NAME% needs JavaScript to run.</p></noscript>
 <script type="module" src="client/main.js"></script>
 </body>

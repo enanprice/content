@@ -1,6 +1,6 @@
 // SKEDADDLE: every tunable value in one place. Shared by the server, the client and the tests.
 export const GAME_NAME = "SKEDADDLE";
-export const GAME_TAGLINE = "20 chambers. One run a day.";
+export const GAME_TAGLINE = "20 questions. One boulder. One run a day.";
 
 export const CONFIG = Object.freeze({
   ROUNDS: 20,
