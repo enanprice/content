@@ -36,6 +36,7 @@ class Shot:
     fps: float = 8.0                            # flipbook drawings per second
     flip: str = "loop"                          # "loop" or "once" (then holds the last)
     sfx: Path = None                            # sound played as the shot starts
+    text_size: float = 1.0                      # this card's size vs font_size
 
     def image_at(self, f):
         """Which image is on screen at frame f (flipbooks cycle through theirs)."""
@@ -148,7 +149,7 @@ def _load_settings(raw, report):
         report.errors.append("settings.side_margin must be between 0 and 0.4")
     if s.text_position not in ("top", "middle", "bottom"):
         report.errors.append('settings.text_position must be "top", "middle" or "bottom"')
-    for key in ("ink", "paper"):
+    for key in ("ink", "paper", "accent"):
         if not re.fullmatch(r"#[0-9A-Fa-f]{6}", getattr(s, key)):
             report.errors.append(f'settings.{key} must be a colour like "#1B1B1B"')
     if not Path(s.font).expanduser().is_file():
@@ -177,7 +178,7 @@ def _load_shot(i, raw, base_dir, report):
         report.errors.append(f'{label}: needs an "id" (text, like "S1")')
 
     known = {"id", "image", "start", "end", "camera", "text", "text_start", "text_end",
-             "fps", "flip", "sfx"}
+             "fps", "flip", "sfx", "text_size"}
     for key in raw:
         if key not in known:
             report.errors.append(f'{label}: unknown field "{key}" (typo?)')
@@ -238,6 +239,11 @@ def _load_shot(i, raw, base_dir, report):
             shot.flip = raw["flip"]
     if ("fps" in raw or "flip" in raw) and len(images) < 2:
         report.warnings.append(f'{label}: "fps"/"flip" only matter for a list of images')
+    if "text_size" in raw:
+        if not _is_number(raw["text_size"]) or not 0.5 <= raw["text_size"] <= 2.5:
+            report.errors.append(f'{label}: "text_size" must be a number from 0.5 to 2.5')
+        else:
+            shot.text_size = float(raw["text_size"])
     if "sfx" in raw:
         sfx = raw["sfx"]
         if not isinstance(sfx, str) or not sfx:
@@ -300,12 +306,11 @@ def _check_image(shot, settings, report):
 def _check_text(shot, settings, report):
     if shot.text is None:
         return
-    lay = layout(shot.text, settings)
+    lay = layout(shot.text, settings, shot.text_size)
     shot.lines = lay.lines
     if lay.too_wide:
         report.errors.append(
-            f'{shot.id}: the word "{lay.too_wide}" is too wide for the frame at font_size '
-            f"{settings.font_size}"
+            f'{shot.id}: the word "{lay.too_wide}" is too wide for the frame at this text size' 
         )
     if len(lay.lines) > 2:
         report.errors.append(

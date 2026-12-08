@@ -139,3 +139,31 @@ def test_flipbook_once_holds_last_drawing(project):
     sb, _ = load(project(shots))
     assert sb.shots[0].image_at(0).name == "s1.png"
     assert sb.shots[0].image_at(59).name == "s2.png"
+
+
+# ---- emphasis and text size ----
+
+from inkreel.text import render_card  # noqa: E402
+
+
+def test_emphasis_markers_do_not_take_space():
+    st = Settings()
+    assert layout("Why can't you *think*", st).box_w == layout("Why can't you think", st).box_w
+
+
+def test_emphasised_word_is_drawn_in_accent_colour():
+    st = Settings()
+    card, _, _ = render_card("*THINK*", st)
+    plain, _, _ = render_card("THINK", st)
+    accent = tuple(int(st.accent[i:i + 2], 16) for i in (1, 3, 5))
+    def reddish(img):
+        px = img.tobytes()  # RGBA, 4 bytes per pixel
+        return sum(1 for r, g, b, a in zip(px[0::4], px[1::4], px[2::4], px[3::4])
+                   if a == 255 and abs(r - accent[0]) < 20 and abs(g - accent[1]) < 20
+                   and abs(b - accent[2]) < 20)
+    assert reddish(card) > 200 and reddish(plain) == 0
+
+
+def test_text_size_makes_a_bigger_card():
+    st = Settings()
+    assert layout("Hook", st, 1.4).box_h > layout("Hook", st).box_h

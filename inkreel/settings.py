@@ -33,6 +33,7 @@ class Settings:
     font_size: int = 84
     ink: str = "#1B1B1B"
     paper: str = "#F4EFE6"
+    accent: str = "#B83A2E"  # colour for *emphasised* words
 
     # Camera: how far push_in/pull_out zoom (1.12 = 12% closer), how much a
     # pan is zoomed in so it has room to slide, and the longest a pan may

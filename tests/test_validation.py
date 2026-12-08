@@ -212,3 +212,15 @@ def test_captions_setting_skips_reading_speed_warning(project):
     assert not has(report.warnings, "to read")
     _, report = load(project(fast, settings={"captions": "yes"}))
     assert has(report.errors, "captions", "true or false")
+
+
+def test_text_size_range(project):
+    sb, report = load(project(shots(_0={"text_size": 1.3})))
+    assert report.errors == [] and sb.shots[0].text_size == 1.3
+    _, report = load(project(shots(_0={"text_size": 5})))
+    assert has(report.errors, "S1", "text_size")
+
+
+def test_huge_text_still_has_to_fit_two_lines(project):
+    _, report = load(project(shots(_2={"text_size": 2.0})))  # S3's two lines, doubled
+    assert has(report.errors, "S3", "maximum is 2")

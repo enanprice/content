@@ -2,7 +2,8 @@
 
 Text is wrapped to fit the safe area's width in the real font, so "max 2
 lines" means 2 lines as they will actually appear on screen. You can force a
-line break with a newline ("\\n" in JSON).
+line break with a newline ("\\n" in JSON). Words between *asterisks* are
+inked in the accent colour, for emphasis.
 """
 
 from dataclasses import dataclass
@@ -30,6 +31,11 @@ class Layout:
     line_h: int
 
 
+def plain(text):
+    """Text as it appears on screen (emphasis markers removed)."""
+    return text.replace("*", "")
+
+
 def wrap(text, font, max_width):
     """Split text into lines no wider than max_width (pixels).
 
@@ -45,7 +51,7 @@ def wrap(text, font, max_width):
         line = words[0]
         for word in words[1:]:
             candidate = f"{line} {word}"
-            if font.getlength(candidate) <= max_width:
+            if font.getlength(plain(candidate)) <= max_width:
                 line = candidate
             else:
                 greedy.append(line)
@@ -55,7 +61,8 @@ def wrap(text, font, max_width):
             greedy = _balance(words, font, max_width) or greedy
         lines.extend(greedy)
     too_wide = next(
-        (w for line in lines for w in line.split() if font.getlength(w) > max_width), None
+        (plain(w) for line in lines for w in line.split() if font.getlength(plain(w)) > max_width),
+        None
     )
     return lines, too_wide
 
@@ -69,7 +76,7 @@ def _balance(words, font, max_width):
     best = None
     for i in range(1, len(words)):
         a, b = " ".join(words[:i]), " ".join(words[i:])
-        wa, wb = font.getlength(a), font.getlength(b)
+        wa, wb = font.getlength(plain(a)), font.getlength(plain(b))
         if max(wa, wb) > max_width:
             continue
         if best is None or max(wa, wb) < best[0]:
@@ -77,9 +84,12 @@ def _balance(words, font, max_width):
     return best[1] if best else None
 
 
-def layout(text, settings):
-    """Work out the lines and where the paper box goes in the frame."""
-    size = settings.font_size
+def layout(text, settings, size_scale=1.0):
+    """Work out the lines and where the paper box goes in the frame.
+
+    size_scale enlarges one card (a shot's "text_size"), e.g. 1.3 for a hook.
+    """
+    size = round(settings.font_size * size_scale)
     font = load_font(settings.font, size)
     scale = size / 84
     pad_x, pad_y = round(44 * scale), round(26 * scale)
@@ -88,7 +98,7 @@ def layout(text, settings):
     max_box_w = WIDTH * (1 - 2 * settings.side_margin)
     lines, too_wide = wrap(text, font, max_box_w - 2 * pad_x)
 
-    text_w = max((font.getlength(line) for line in lines), default=0)
+    text_w = max((font.getlength(plain(line)) for line in lines), default=0)
     box_w = round(text_w + 2 * pad_x)
     box_h = len(lines) * line_h + 2 * pad_y
 
@@ -115,16 +125,17 @@ SHADOW_OFFSET = 8
 SHADOW_ALPHA = 80  # out of 255
 
 
-def render_card(text, settings):
+def render_card(text, settings, size_scale=1.0):
     """Draw the paper box with its text and a soft shadow, as a transparent image.
 
     Returns (image, left, top): where to paste it in the frame.
     """
-    lay = layout(text, settings)
-    font = load_font(settings.font, settings.font_size)
+    lay = layout(text, settings, size_scale)
+    size = round(settings.font_size * size_scale)
+    font = load_font(settings.font, size)
     margin = SHADOW_BLUR * 2 + SHADOW_OFFSET
     w, h = lay.box_w + 2 * margin, lay.box_h + 2 * margin
-    radius = round(22 * settings.font_size / 84)
+    radius = round(22 * size / 84)
 
     shadow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     ImageDraw.Draw(shadow).rounded_rectangle(
@@ -138,7 +149,16 @@ def render_card(text, settings):
         (margin, margin, margin + lay.box_w, margin + lay.box_h),
         radius=radius, fill=settings.paper,
     )
+    emphasis = False
     for i, line in enumerate(lay.lines):
         cy = margin + lay.pad_y + lay.line_h * (i + 0.5)
-        draw.text((w / 2, cy), line, font=font, fill=settings.ink, anchor="mm")
+        x = w / 2 - font.getlength(plain(line)) / 2
+        # Draw the line in runs, switching to the accent colour inside *...*
+        for k, run in enumerate(line.split("*")):
+            if k:
+                emphasis = not emphasis
+            if run:
+                color = settings.accent if emphasis else settings.ink
+                draw.text((x, cy), run, font=font, fill=color, anchor="lm")
+                x += font.getlength(run)
     return card, lay.x - margin, lay.y - margin

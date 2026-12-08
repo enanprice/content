@@ -110,7 +110,7 @@ def _shot_frames(sb):
     """Yield (picture without text, text card or None, text state or None) per frame."""
     for shot in sb.shots:
         stills = {}  # only this shot's images stay in memory
-        card = render_card(shot.text, sb.settings) if shot.text else None
+        card = render_card(shot.text, sb.settings, shot.text_size) if shot.text else None
         n = shot.end_frame - shot.first_frame
         static = {}  # camera "none": one rendered picture per image
         for i in range(n):
