@@ -618,6 +618,12 @@ async function boot() {
   measureStage();
   if (!api) return fatal("Can't reach the maze server. Check your connection and refresh.");
   game.daily = game.api = api;
+  if (api.mode === "demo") {
+    for (const a of document.querySelectorAll(".answers-link")) a.hidden = false;
+    // The demo ribbon is fixed to the bottom; keep the start and results screens clear of it.
+    const ribbon = $("demo-ribbon"), fit = () => document.body.style.setProperty("--ribbon-h", `${ribbon.offsetHeight}px`);
+    requestAnimationFrame(fit); addEventListener("resize", fit);
+  }
   if (api.mode === "demo") { $("demo-ribbon").hidden = false; $("mode-badge").hidden = false; $("mode-badge").textContent = "Demo"; }
   await loadSession();
 }

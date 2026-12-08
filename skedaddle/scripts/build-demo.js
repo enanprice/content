@@ -17,7 +17,7 @@ for (const dir of ["client", "shared"]) {
   for (const f of readdirSync(join(ROOT, dir))) if (/\.(js|css)$/.test(f)) copyFileSync(join(ROOT, dir, f), join(OUT, dir, f));
 }
 copyFileSync(join(ROOT, "favicon.svg"), join(OUT, "favicon.svg"));
-writeFileSync(join(OUT, "index.html"), brand(readFileSync(join(ROOT, "index.html"), "utf8")));
+for (const page of ["index.html", "answers.html"]) writeFileSync(join(OUT, page), brand(readFileSync(join(ROOT, page), "utf8")));
 const DAYS = loadAllDays(join(ROOT, "data", "questions"));
 const PRACTICE = loadPractice(join(ROOT, "data", "practice.json"));
 writeFileSync(join(OUT, "client", "demo-data.js"),
@@ -26,7 +26,7 @@ writeFileSync(join(OUT, "client", "demo-data.js"),
 // Static hosts let browsers keep files for a while (GitHub Pages: 10 minutes, phones often longer), so
 // a fresh build could run half old code. Every local file is loaded as name?v=<hash of this build>, which
 // browsers treat as a new file. Every import of a module gets the same URL, so each still loads once.
-const files = ["index.html", ...["client", "shared"].flatMap(d => readdirSync(join(OUT, d)).map(f => `${d}/${f}`))];
+const files = ["index.html", "answers.html", ...["client", "shared"].flatMap(d => readdirSync(join(OUT, d)).map(f => `${d}/${f}`))];
 const hash = createHash("sha256");
 for (const f of files) hash.update(f).update(readFileSync(join(OUT, f)));
 const v = hash.digest("hex").slice(0, 10);

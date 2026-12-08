@@ -189,6 +189,8 @@ body.late .q-meta { color: #f0b6a4; }
 .demo-ribbon { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9; margin: 0; padding: 6px 16px calc(6px + var(--safe-b)); font-size: 12.5px; line-height: 1.35;
   text-align: center; color: #ffe8d6; background: rgba(70,30,14,.92); border-top: 1px solid #a2552f; }
 body.playing .demo-ribbon { display: none; }
+body:not(.playing) .intro { padding-bottom: calc(16px + var(--safe-b) + var(--ribbon-h, 0px)); }
+body:not(.playing) .results { padding-bottom: calc(24px + var(--safe-b) + var(--ribbon-h, 0px)); }
 .toast { position: fixed; left: 50%; bottom: calc(18px + var(--safe-b)); z-index: 40; transform: translate(-50%, 140%); visibility: hidden; max-width: calc(100% - 32px);
   padding: 11px 16px; border-radius: 6px; background: var(--parchment); color: var(--ink); font: 700 15px var(--font-body); box-shadow: 0 8px 20px rgba(0,0,0,.6);
   transition: transform .35s cubic-bezier(.2,.8,.2,1), visibility 0s .35s; pointer-events: none; }

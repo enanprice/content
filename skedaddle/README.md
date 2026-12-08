@@ -59,6 +59,12 @@ Players are anonymous. A player is a random ID in a cookie, so one person on two
 
 `npm run build-demo` writes a static copy to `dist/demo/` for hosting with no server, such as a preview link. It bundles the questions and their answers and runs the same rules in the browser, so it says "Demo" on screen and is **not cheat-proof**. Never deploy `dist/` as the real game. The real server doesn't serve it.
 
+The demo also has `answers.html`, linked from the start and results screens: every question for any day with its answers, behind a password. Only a PBKDF2 hash of the password is in the code (`client/answers.js`), so the public repo doesn't give it away. It's a curtain, not a lock: the demo already sends every answer to the browser, so anyone who reads the page's code can find them. To change the password, run this and paste the output over `PASSWORD` in `client/answers.js`, then rebuild:
+
+```bash
+node -e 'const c=require("crypto"),s=c.randomBytes(16),i=310000;console.log({salt:s.toString("hex"),iterations:i,hash:c.pbkdf2Sync(process.argv[1],s,i,32,"sha256").toString("hex")})' 'NEW PASSWORD'
+```
+
 ## How it fits together
 
 ```

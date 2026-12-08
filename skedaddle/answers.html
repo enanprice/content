@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>%GAME_NAME% answers</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0908">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Alegreya+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="client/style.css">
+<style>
+  body.answers-page { overflow: auto; height: auto; min-height: 100%; }
+  .ans { max-width: 760px; margin: 0 auto; padding: calc(20px + env(safe-area-inset-top, 0px)) 16px calc(40px + env(safe-area-inset-bottom, 0px)); }
+  .ans h1 { font-family: var(--font-display); font-weight: 900; letter-spacing: .04em; font-size: clamp(26px, 6vw, 38px); margin: 0 0 4px; color: var(--ember); }
+  .ans .back { display: inline-block; margin-bottom: 14px; color: var(--muted); }
+  .lock { margin-top: 28px; display: grid; gap: 12px; max-width: 360px; }
+  .lock label { color: var(--muted); }
+  .lock input { font: inherit; font-size: 18px; padding: 12px 14px; border-radius: 8px; border: 2px solid var(--stone-hi); background: var(--stone-lo); color: var(--text); min-width: 0; }
+  .lock input:focus-visible, .daynav button:focus-visible, .ans a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .lock .err { color: var(--bad); min-height: 1.4em; margin: 0; }
+  .daynav { display: flex; align-items: center; gap: 8px; margin: 18px 0 6px; flex-wrap: wrap; }
+  .daynav h2 { font-family: var(--font-display); font-size: 18px; margin: 0 auto 0 0; flex-basis: 100%; }
+  .daynav button { font: inherit; padding: 8px 14px; min-height: 44px; border-radius: 8px; border: 2px solid var(--stone-hi); background: var(--stone); color: var(--text); cursor: pointer; }
+  .daynav button:disabled { opacity: .4; cursor: default; }
+  .qs { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .q { background: var(--stone-lo); border: 1px solid var(--stone); border-radius: 10px; padding: 12px 14px; }
+  .q .meta { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 2px; }
+  .q .prompt { font-weight: 800; font-size: 19px; margin: 0 0 8px; }
+  .q .list { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+  .q .list li { background: var(--stone); border-radius: 6px; padding: 3px 9px; font-size: 16px; }
+  .q .list small { color: var(--muted); display: none; }
+  .show-alt .q .list small { display: inline; }
+  .q .count { color: var(--muted); font-weight: 500; font-size: 15px; }
+  .alt-toggle { display: flex; align-items: center; gap: 8px; color: var(--muted); margin: 0 0 12px; min-height: 44px; cursor: pointer; }
+  .alt-toggle input { width: 20px; height: 20px; accent-color: var(--ember); }
+  .q .why { color: var(--muted); font-size: 15px; margin: 8px 0 0; }
+  .note { color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body class="answers-page">
+<main class="ans">
+  <a class="back" href="./">← Back to the maze</a>
+  <h1>Answers</h1>
+  <p class="note">Every question for the day and every right answer. Surnames, common spellings and small typos count too.</p>
+
+  <form class="lock" id="lock" autocomplete="off">
+    <label for="pw">Password</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <button class="btn" type="submit" id="unlock">Show answers</button>
+    <p class="err" id="err" role="alert"></p>
+  </form>
+
+  <section id="day" hidden>
+    <div class="daynav">
+      <h2 id="day-title"></h2>
+      <button type="button" id="prev" aria-label="Previous day">←</button>
+      <button type="button" id="today">Today</button>
+      <button type="button" id="next" aria-label="Next day">→</button>
+    </div>
+    <label class="alt-toggle"><input type="checkbox" id="alt"> Also show other accepted spellings</label>
+    <ol class="qs" id="qs"></ol>
+  </section>
+</main>
+<script type="module" src="client/answers.js"></script>
+</body>
+</html>
