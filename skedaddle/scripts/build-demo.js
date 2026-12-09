@@ -10,6 +10,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadAllDays, loadPractice } from "../server/questions-store.js";
 import { brand } from "../server/server.js";
+import { londonDate } from "../shared/date.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 // Where the demo is published, for search engines and share previews. Override with SITE_URL=...
@@ -31,7 +32,7 @@ copyFileSync(join(ROOT, "og.png"), join(OUT, "og.png"));
 // Search engines: a sitemap with the one page worth listing (answers.html is noindex).
 writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>${SITE}</loc><changefreq>daily</changefreq></url>
+  <url><loc>${SITE}</loc><lastmod>${londonDate(Date.now())}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
 </urlset>
 `);
 function siteTags() {

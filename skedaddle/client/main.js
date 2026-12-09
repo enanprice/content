@@ -446,7 +446,8 @@ async function showResults(run) {
   $("share-block").hidden = practice;
   $("sharebox").hidden = true;
   $("stats-block").hidden = practice;
-  $("board-block").hidden = practice;
+  // A leaderboard needs the game server: the demo only knows this device's runs, so it shows none.
+  $("board-block").hidden = practice || game.daily.mode === "demo";
   $("practice").hidden = practice;
   $("back-daily").hidden = !practice;
   $("next").hidden = practice;
@@ -459,7 +460,7 @@ async function showResults(run) {
   say(summary + (run.last ? ` ${answerLine(run.last)}.` : ""));
   if (practice) return;
 
-  const [stats] = await Promise.all([game.api.stats().catch(() => null), loadBoard("today")]);
+  const [stats] = await Promise.all([game.api.stats().catch(() => null), game.daily.mode === "demo" ? null : loadBoard("today")]);
   if (stats) {
     $("r-streak").textContent = stats.currentStreak;
     const rows = [
