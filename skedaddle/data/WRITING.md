@@ -51,17 +51,19 @@ This is the rule that matters most. A missing answer means a player types someth
 
 ## How difficulty is measured
 
-Before anyone has played, every question in the bank gets an **ease rating** in `data/bank/ease.json`: the percentage of players expected to type one right answer before the clock runs out. It is the average of three independent AI raters, each picturing a different typical player: a 22-year-old student in England, a 31-year-old office worker in Manchester, a 26-year-old electrician in Bristol. None of them is a quiz fan. Their raw scores are in `data/bank/ease-raters.json`. They agree closely (correlation 0.97).
+Before anyone has played, every question in the bank gets an **ease rating** in `data/bank/ease.json`: the percentage of players expected to type one right answer before the clock runs out. The game is played mostly by UK teenagers at school, so it is the average of three independent AI raters, each picturing a different typical pupil: a 14-year-old in Year 9 in Birmingham, a 16-year-old in Year 11 in Kent doing GCSEs, and a 17-year-old sixth-former in Cardiff. None of them is a quiz fan. Their raw scores are in `data/bank/ease-raters.json`, and they agree closely (correlations 0.94 to 0.98). An earlier set, rated for 18-to-35-year-olds, is kept in `ease-raters-adults.json`. The difference is big where you'd expect: Take That, U2 and Tarantino are far harder for teenagers, and school subjects (DNA bases, rock types, alkali metals) are easier.
 
 The raters share fixed anchors so their scales line up:
 
 - **99:** a colour of a traffic light.
-- **95:** a Premier League club this season.
-- **75:** a member of Oasis.
-- **45:** a country that borders Israel.
-- **40:** a book by Jane Austen. Players find this harder than it looks.
-- **12:** a member of Metallica.
-- **5:** a film by Yorgos Lanthimos.
+- **97:** a planet in our solar system.
+- **92:** a Premier League club this season.
+- **65:** a member of One Direction.
+- **30:** a country that borders Israel.
+- **25:** a member of Oasis.
+- **20:** a book by Jane Austen.
+- **4:** a member of Metallica.
+- **2:** a film by Yorgos Lanthimos.
 
 Questions under 8% are never scheduled. A new question needs all three ratings before `schedule-bank` will run.
 

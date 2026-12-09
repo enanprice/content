@@ -6,7 +6,8 @@
 // 1. Tiers. Every day needs five easy, five medium, five hard and five brutal questions. Every
 //    question is ranked by its ease rating (data/bank/ease.json: the percentage of players expected to
 //    type a right answer within the clock, the average of three independent AI raters each picturing
-//    a typical UK 18-35-year-old who isn't a quiz fan; the raw ratings are in ease-raters.json), with
+//    a UK teenager at school who isn't a quiz fan, aged 14, 16 and 17; the raw ratings are in
+//    ease-raters.json, and the earlier ratings for 18-35-year-olds in ease-raters-adults.json), with
 //    Wikipedia readership only breaking ties, and the tiers are filled in that order. Below
 //    MIN_EASE% almost nobody could: those are left out.
 // 2. Bands. Each tier is sorted by familiarity and cut into five bands; every day takes one question

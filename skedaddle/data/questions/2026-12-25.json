@@ -4,381 +4,38 @@
     "date": "2026-12-25",
     "round": 1,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "An app owned by Meta",
+    "category": "sport & games",
+    "question": "A member of Peppa Pig's family",
     "answers": [
-      "Facebook",
-      "Instagram",
-      "WhatsApp",
       [
-        "Messenger",
-        "Facebook Messenger"
+        "Daddy Pig",
+        "Daddy"
       ],
-      "Threads",
-      "Meta AI",
       [
-        "Horizon Worlds",
-        "Meta Horizon Worlds"
+        "Mummy Pig",
+        "Mummy"
       ],
-      "Messenger Kids"
+      "Peppa",
+      "George",
+      "Grandpa Pig",
+      "Granny Pig"
     ],
     "reject": [
-      "TikTok",
-      "Snapchat",
-      "Twitter",
-      "X"
+      "Suzy Sheep",
+      "Rebecca Rabbit"
     ],
-    "explanation": "Facebook, Instagram, WhatsApp, Messenger and Threads.",
-    "source": "https://en.wikipedia.org/wiki/Meta_Platforms",
-    "bankId": "hand-app-owned-by-meta",
-    "ease": 97.3
+    "explanation": "Daddy Pig, Mummy Pig, Peppa, George, Grandpa Pig and Granny Pig.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Peppa_Pig_characters",
+    "bankId": "hand-member-of-peppa-pigs-family",
+    "ease": 95
   },
   {
     "id": "2026-12-25-r02",
     "date": "2026-12-25",
     "round": 2,
     "difficulty": "easy",
-    "category": "maths & logic",
-    "question": "A square number under 50",
-    "answers": [
-      "1",
-      "4",
-      "9",
-      "16",
-      "25",
-      "36",
-      "49",
-      [
-        "0",
-        "Zero"
-      ]
-    ],
-    "reject": [
-      "2",
-      "8",
-      "50"
-    ],
-    "explanation": "1, 4, 9, 16, 25, 36 and 49.",
-    "source": "https://en.wikipedia.org/wiki/Square_number",
-    "bankId": "hand-square-number-under-50",
-    "ease": 97
-  },
-  {
-    "id": "2026-12-25-r03",
-    "date": "2026-12-25",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A Formula One world champion between 2005 and 2025",
-    "answers": [
-      [
-        "Fernando Alonso",
-        "Alonso"
-      ],
-      [
-        "Lewis Hamilton",
-        "Hamilton"
-      ],
-      [
-        "Max Verstappen",
-        "Verstappen"
-      ],
-      [
-        "Sebastian Vettel",
-        "Vettel"
-      ],
-      [
-        "Kimi Räikkönen",
-        "Raikkonen",
-        "Kimi Raikkonen"
-      ],
-      [
-        "Jenson Button",
-        "Button"
-      ],
-      "Nico Rosberg",
-      [
-        "Lando Norris",
-        "Norris"
-      ]
-    ],
-    "reject": [
-      "Michael Schumacher"
-    ],
-    "explanation": "Alonso, Räikkönen, Hamilton, Button, Vettel, Nico Rosberg, Verstappen and, in 2025, Lando Norris.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
-    "bankId": "hand-formula-one-world-champion-between-2005-and-2025",
-    "ease": 94
-  },
-  {
-    "id": "2026-12-25-r04",
-    "date": "2026-12-25",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "geography",
-    "question": "A city in Wales",
-    "answers": [
-      [
-        "Cardiff",
-        "Caerdydd"
-      ],
-      [
-        "Swansea",
-        "Abertawe"
-      ],
-      [
-        "St Davids",
-        "St David's",
-        "Tyddewi"
-      ],
-      "Wrexham",
-      "St Asaph",
-      [
-        "Newport",
-        "Casnewydd"
-      ],
-      "Bangor"
-    ],
-    "reject": [
-      "Chester",
-      "Bristol",
-      "New York"
-    ],
-    "explanation": "Seven: Cardiff, Swansea, Newport, Bangor, St Davids, St Asaph and Wrexham.",
-    "source": "https://en.wikipedia.org/wiki/List_of_cities_in_the_United_Kingdom",
-    "bankId": "hand-city-in-wales",
-    "ease": 93.3
-  },
-  {
-    "id": "2026-12-25-r05",
-    "date": "2026-12-25",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A throwing event in athletics",
-    "answers": [
-      [
-        "Hammer",
-        "Hammer throw"
-      ],
-      [
-        "Shot put",
-        "Shot"
-      ],
-      [
-        "Javelin",
-        "Javelin throw"
-      ],
-      [
-        "Discus",
-        "Discus throw"
-      ]
-    ],
-    "reject": [
-      "Caber"
-    ],
-    "explanation": "Shot put, discus, javelin and hammer.",
-    "source": "https://en.wikipedia.org/wiki/Track_and_field",
-    "bankId": "hand-throwing-event-in-athletics",
-    "ease": 91.3
-  },
-  {
-    "id": "2026-12-25-r06",
-    "date": "2026-12-25",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "science",
-    "question": "A country that has soft-landed a spacecraft on the Moon",
-    "answers": [
-      [
-        "United States",
-        "USA",
-        "US",
-        "America"
-      ],
-      "Japan",
-      "India",
-      "China",
-      [
-        "Soviet Union",
-        "USSR",
-        "Russia"
-      ]
-    ],
-    "reject": [
-      "Israel"
-    ],
-    "explanation": "The Soviet Union, the US, China, India (2023) and Japan (2024).",
-    "source": "https://en.wikipedia.org/wiki/Moon_landing",
-    "bankId": "hand-country-that-has-soft-landed-a-spacecraft-on-the-moon",
-    "ease": 90
-  },
-  {
-    "id": "2026-12-25-r07",
-    "date": "2026-12-25",
-    "round": 7,
-    "difficulty": "medium",
-    "category": "history",
-    "question": "A President of South Africa",
-    "answers": [
-      [
-        "Nelson Mandela",
-        "Father of the Nation",
-        "Mandela",
-        "Madiba",
-        "Nelson Rolihlahla Mandela",
-        "Rolihllahla",
-        "Rolihllahla Mandela",
-        "Prisoner 46664"
-      ],
-      [
-        "Thabo Mbeki",
-        "Thabo Mvuyelwa Mbeki",
-        "Mbeki"
-      ],
-      [
-        "Jacob Zuma",
-        "JZ",
-        "Jacob G. Zuma",
-        "Jacob Gedleyihlekisa Zuma",
-        "Msholozi",
-        "Zuma"
-      ],
-      [
-        "Cyril Ramaphosa",
-        "Ramaphosa",
-        "Cyril M. Ramaphosa",
-        "Matamela Cyril Ramaphosa"
-      ],
-      [
-        "Kgalema Motlanthe",
-        "Kgalema Petrus Motlanthe",
-        "Motlanthe"
-      ],
-      [
-        "Ivy Matsepe-Casaburri",
-        "Ivy Florence Matsepe-Casaburri",
-        "Ivy Matsepe Cassaburri",
-        "Matsepe-Casaburri"
-      ],
-      [
-        "F. W. de Klerk",
-        "FW de Klerk",
-        "Frederik Willem de Klerk",
-        "de Klerk"
-      ],
-      [
-        "P. W. Botha",
-        "PW Botha",
-        "Pieter Willem Botha"
-      ]
-    ],
-    "explanation": "Nelson Mandela, Thabo Mbeki, Jacob Zuma, Cyril Ramaphosa, Kgalema Motlanthe and Ivy Matsepe-Casaburri.",
-    "source": "https://en.wikipedia.org/wiki/President_of_South_Africa",
-    "bankId": "office-a-president-of-south-africa",
-    "ease": 88.3
-  },
-  {
-    "id": "2026-12-25-r08",
-    "date": "2026-12-25",
-    "round": 8,
-    "difficulty": "medium",
-    "category": "music & film",
-    "question": "A film starring Jennifer Lawrence",
-    "answers": [
-      [
-        "The Hunger Games",
-        "Hunger Games"
-      ],
-      [
-        "X-Men: Days of Future Past",
-        "Days of Future Past"
-      ],
-      "Silver Linings Playbook",
-      "American Hustle",
-      "X-Men: Apocalypse",
-      [
-        "X-Men: First Class",
-        "First Class"
-      ],
-      [
-        "The Hunger Games: Catching Fire",
-        "Hunger Games: Catching Fire",
-        "The Hunger Games",
-        "Catching Fire"
-      ],
-      "Passengers",
-      "Don't Look Up",
-      [
-        "Dark Phoenix",
-        "X-Men Dark Phoenix",
-        "X-Men: Dark Phoenix"
-      ],
-      [
-        "The Hunger Games: Mockingjay – Part 1",
-        "Hunger Games: Mockingjay – Part 1",
-        "Mockingjay Part 1",
-        "The Hunger Games",
-        "Mockingjay – Part 1"
-      ],
-      [
-        "The Hunger Games: Mockingjay – Part 2",
-        "Hunger Games: Mockingjay – Part 2",
-        "Mockingjay Part 2",
-        "The Hunger Games",
-        "Mockingjay – Part 2"
-      ],
-      "Joy",
-      [
-        "Mother!",
-        "Mother"
-      ],
-      "Winter's Bone",
-      "Red Sparrow",
-      "No Hard Feelings",
-      "Serena",
-      "Die My Love",
-      "House at the End of the Street",
-      "Like Crazy",
-      [
-        "The Beaver",
-        "Beaver"
-      ],
-      "Causeway",
-      [
-        "The Burning Plain",
-        "Burning Plain"
-      ],
-      [
-        "The Poker House",
-        "Poker House"
-      ],
-      "Garden Party",
-      "What Happens at Night",
-      [
-        "The Devil You Know",
-        "Devil You Know"
-      ],
-      [
-        "Dior and I",
-        "Dior et moi"
-      ]
-    ],
-    "reject": [
-      "Catchfire"
-    ],
-    "explanation": "29 answers, including The Hunger Games, X-Men: Days of Future Past, Silver Linings Playbook, American Hustle, X-Men: Apocalypse, X-Men: First Class.",
-    "source": "https://en.wikipedia.org/wiki/Jennifer_Lawrence",
-    "bankId": "actor-jennifer-lawrence",
-    "ease": 83.3
-  },
-  {
-    "id": "2026-12-25-r09",
-    "date": "2026-12-25",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "geography",
-    "question": "A country the Colorado flows through",
+    "category": "words",
+    "question": "A country where Spanish is an official language",
     "answers": [
       [
         "United States",
@@ -419,380 +76,1506 @@
         "Mexican United States",
         "US of M",
         "MEX"
+      ],
+      [
+        "Spain",
+        "ES",
+        "Kingdom of Spain",
+        "ESP"
+      ],
+      [
+        "Chile",
+        "CHL",
+        "CHI",
+        "CL",
+        "Republic of Chile"
+      ],
+      [
+        "Argentina",
+        "ARG",
+        "Argentine Republic",
+        "AR",
+        "Republic of Argentina",
+        "Republica Argentina"
+      ],
+      [
+        "Colombia",
+        "Colombiá",
+        "Republic of Colombia",
+        "The Republic of Colombia",
+        "COL",
+        "CO"
+      ],
+      [
+        "Venezuela",
+        "Republic of Venezuela",
+        "Bolivarian Republic of Venezuela",
+        "BR Venezuela",
+        "VE",
+        "VEN",
+        "Vzla"
+      ],
+      [
+        "Peru",
+        "PE",
+        "Republic of Peru",
+        "Republica del Peru",
+        "PER",
+        "República del Perú"
+      ],
+      [
+        "Ecuador",
+        "Republic of Ecuador",
+        "Republic of the Equator",
+        "The Ecuadorian State",
+        "EC",
+        "ECU",
+        "Republic of Equator",
+        "República del Ecuador"
+      ],
+      [
+        "Bolivia",
+        "Plurinational State of Bolivia",
+        "Republic of Bolivia",
+        "BO",
+        "BOL"
+      ],
+      [
+        "Paraguay",
+        "Heart of South America",
+        "Republic of Paraguay",
+        "PRY",
+        "PY",
+        "PAR"
+      ],
+      [
+        "Cuba",
+        "Republic of Cuba",
+        "CU",
+        "CUB"
+      ],
+      [
+        "Panama",
+        "PAN",
+        "PA",
+        "Republic of Panama"
+      ],
+      [
+        "Costa Rica",
+        "CRI",
+        "Republic of Costa Rica",
+        "CR",
+        "CRC"
+      ],
+      [
+        "Honduras",
+        "HN",
+        "HND",
+        "HON",
+        "Honduran Republic",
+        "Republic of Honduras"
+      ],
+      [
+        "El Salvador",
+        "Salvador",
+        "ESA",
+        "Republic of El Salvador",
+        "SLV",
+        "SV"
+      ],
+      [
+        "Equatorial Guinea",
+        "Eq. Guinea",
+        "GQ",
+        "GEQ",
+        "Republic of Equatorial Guinea",
+        "GNQ"
+      ],
+      [
+        "Nicaragua",
+        "NCA",
+        "NI",
+        "NIC",
+        "Republic of Nicaragua"
+      ],
+      [
+        "Guatemala",
+        "GT",
+        "GTM",
+        "Republic of Guatemala",
+        "República de Guatemala"
+      ],
+      [
+        "Dominican Republic",
+        "Dominican Rep.",
+        "RD",
+        "DR",
+        "DO",
+        "Dominicana",
+        "DOM",
+        "DomRep",
+        "Republica Dominicana",
+        "República Dominicana"
+      ],
+      [
+        "Antigua and Barbuda",
+        "AG",
+        "Antigua-Barbuda",
+        "ANT",
+        "ATG",
+        "A&B",
+        "Antigua & Barbuda",
+        "Antigua–Barbuda"
       ]
     ],
     "reject": [
-      "Africa"
+      "Dominica",
+      "Colombo",
+      "Honiara",
+      "Africa",
+      "Columbia"
     ],
-    "explanation": "United States and Mexico.",
-    "source": "https://en.wikipedia.org/wiki/Colorado_River",
-    "bankId": "river-colorado-river",
-    "ease": 81.7
+    "explanation": "21 answers, including United States, Mexico, Spain, Chile, Argentina, Colombia.",
+    "source": "https://en.wikipedia.org/wiki/Spanish_language",
+    "bankId": "language-spanish",
+    "ease": 92
+  },
+  {
+    "id": "2026-12-25-r03",
+    "date": "2026-12-25",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "art & design",
+    "question": "A painting by Leonardo da Vinci",
+    "answers": [
+      [
+        "Mona Lisa",
+        "The Mona Lisa",
+        "La Joconde",
+        "La Gioconda",
+        "Monna Lisa"
+      ],
+      [
+        "Lady with an Ermine",
+        "Portrait of Cecilia Gallerani",
+        "The Lady with an Ermine",
+        "La dama"
+      ],
+      [
+        "Salvator Mundi",
+        "Salvator Mundi Leonardo"
+      ],
+      [
+        "Ginevra de' Benci",
+        "'Ginevra de’ Benci' Portrait",
+        "Portrait of Ginevra de' Benci"
+      ],
+      [
+        "The Virgin and Child with Saint Anne",
+        "The Virgin and Child with St Anne",
+        "The Virgin and Child with St. Anne"
+      ],
+      [
+        "Benois Madonna",
+        "Madonna and Child with Flowers"
+      ],
+      [
+        "La Belle Ferronnière",
+        "Portrait of a Woman",
+        "La belle ferronnière",
+        "Portrait of a Lady from the Court of Milan"
+      ],
+      [
+        "Saint John the Baptist",
+        "John the Baptist",
+        "St John the Baptist",
+        "St. John the Baptist"
+      ],
+      "Adoration of the Magi",
+      [
+        "Annunciation",
+        "The Annunciation",
+        "Annunciation of San Martino"
+      ],
+      [
+        "Madonna of the Carnation",
+        "Madonna with Child",
+        "The Madonna of the Carnation",
+        "Madonna with Vase",
+        "Virgin with Flower"
+      ],
+      [
+        "The Baptism of Christ",
+        "Baptism of Christ"
+      ],
+      "Madonna Litta",
+      "Portrait of a Musician",
+      [
+        "The Battle of Anghiari",
+        "The Battle of Anghiari 1505",
+        "The Battle of Anghiari 1505.",
+        "The Battle of Anghiari Leonardo"
+      ],
+      [
+        "Saint Jerome in the Wilderness",
+        "St Jerome in the Wilderness",
+        "St. Jerome in the Wilderness",
+        "Saint Jerome in the Wilderness Leonardo"
+      ],
+      [
+        "La Bella Principessa",
+        "Portrait of a Young Fiancée",
+        "Portrait of a Young Fiancee"
+      ],
+      [
+        "Leda and the Swan",
+        "Leda and the Swan Leonardo",
+        "Spiridon Leda"
+      ],
+      [
+        "La Scapigliata",
+        "Head of a Woman"
+      ],
+      "Isleworth Mona Lisa",
+      "Sala delle Asse",
+      "Tavola Doria",
+      [
+        "The Holy Infants Embracing",
+        "The Infant Christ and Saint John Embracing",
+        "Holy Infants Embracing"
+      ],
+      "Head of Christ"
+    ],
+    "reject": [
+      "Bardi Madonna",
+      "Portrait of a Man"
+    ],
+    "explanation": "25 answers, including Mona Lisa, Lady with an Ermine, Salvator Mundi, Ginevra de' Benci, The Virgin and Child with Saint Anne, Benois Madonna.",
+    "source": "https://en.wikipedia.org/wiki/List_of_works_by_Leonardo_da_Vinci",
+    "bankId": "painter-leonardo-da-vinci",
+    "ease": 91.7
+  },
+  {
+    "id": "2026-12-25-r04",
+    "date": "2026-12-25",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "history",
+    "question": "A Tudor monarch",
+    "answers": [
+      "Elizabeth I",
+      "Henry VIII",
+      [
+        "Mary I",
+        "Bloody Mary",
+        "Mary Tudor"
+      ],
+      "Edward VI",
+      [
+        "Lady Jane Grey",
+        "Jane Grey"
+      ],
+      "Henry VII"
+    ],
+    "reject": [
+      "Henry VI",
+      "James I"
+    ],
+    "explanation": "Henry VII, Henry VIII, Edward VI, Mary I and Elizabeth I, and for nine days Lady Jane Grey.",
+    "source": "https://en.wikipedia.org/wiki/House_of_Tudor",
+    "bankId": "hand-tudor-monarch",
+    "ease": 87.3
+  },
+  {
+    "id": "2026-12-25-r05",
+    "date": "2026-12-25",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "A part of a plant cell that animal cells lack",
+    "answers": [
+      [
+        "Chloroplast",
+        "Chloroplasts"
+      ],
+      [
+        "Vacuole",
+        "Large vacuole",
+        "Central vacuole"
+      ],
+      "Cell wall"
+    ],
+    "reject": [
+      "Nucleus",
+      "Mitochondria"
+    ],
+    "explanation": "The cell wall, chloroplasts and a large central vacuole.",
+    "source": "https://en.wikipedia.org/wiki/Plant_cell",
+    "bankId": "hand-part-of-a-plant-cell-that-animal-cells-lack",
+    "ease": 86.7
+  },
+  {
+    "id": "2026-12-25-r06",
+    "date": "2026-12-25",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "sport & games",
+    "question": "A surface Grand Slam tennis is played on",
+    "answers": [
+      "Clay",
+      "Grass",
+      [
+        "Hard court",
+        "Hard",
+        "Acrylic"
+      ]
+    ],
+    "reject": [
+      "Carpet"
+    ],
+    "explanation": "Grass (Wimbledon), clay (French Open) and hard courts (US and Australian Opens).",
+    "source": "https://en.wikipedia.org/wiki/Tennis_court",
+    "bankId": "hand-surface-grand-slam-tennis-is-played-on",
+    "ease": 80
+  },
+  {
+    "id": "2026-12-25-r07",
+    "date": "2026-12-25",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A film starring Leonardo DiCaprio",
+    "answers": [
+      "Titanic",
+      "Inception",
+      [
+        "The Departed",
+        "Departed"
+      ],
+      "Catch Me If You Can",
+      [
+        "The Wolf of Wall Street",
+        "Wolf of Wall Street"
+      ],
+      "Django Unchained",
+      [
+        "The Revenant",
+        "Revenant"
+      ],
+      "Shutter Island",
+      [
+        "Once Upon a Time in Hollywood",
+        "Once In Hollywood",
+        "Once Upon a Time in ... Hollywood",
+        "Once Upon a Time... In Hollywood",
+        "OUATIH"
+      ],
+      "Gangs of New York",
+      [
+        "The Aviator",
+        "Aviator"
+      ],
+      "Blood Diamond",
+      [
+        "The Great Gatsby",
+        "Great Gatsby"
+      ],
+      [
+        "One Battle After Another",
+        "BC Project",
+        "The Battle of Baktan Cross",
+        "Desert Highway",
+        "Baktan Cross"
+      ],
+      [
+        "The Beach",
+        "Beach"
+      ],
+      "Don't Look Up",
+      "What's Eating Gilbert Grape",
+      "Killers of the Flower Moon",
+      "Body of Lies",
+      [
+        "The Quick and the Dead",
+        "Quick and the Dead"
+      ],
+      [
+        "J. Edgar",
+        "'' J. Edgar ''"
+      ],
+      [
+        "The Man in the Iron Mask",
+        "Man in the Iron Mask"
+      ],
+      [
+        "Romeo + Juliet",
+        "Romeo and Juliet",
+        "William Shakespeare's Romeo + Juliet",
+        "Romeo & Juliet",
+        "William Shakespeare's Romeo & Juliet"
+      ],
+      "Revolutionary Road",
+      "This Boy's Life",
+      [
+        "Marvin's Room",
+        "Marvins Room"
+      ],
+      [
+        "The Basketball Diaries",
+        "Basketball Diaries"
+      ],
+      [
+        "Total Eclipse",
+        "El cochinote"
+      ],
+      "Celebrity",
+      "Critters 3",
+      "Poison Ivy",
+      [
+        "The 11th Hour",
+        "11th Hour"
+      ],
+      "Before the Flood",
+      "Don's Plum",
+      [
+        "One Hundred and One Nights",
+        "A Hundred and One Nights",
+        "Les Cent et Une Nuits de Simon Cinema",
+        "Les Cent et Une Nuits de Simon Cinéma"
+      ],
+      [
+        "Hubble",
+        "Hubble 3D"
+      ],
+      "What Happens at Night",
+      [
+        "The Audition",
+        "Audition"
+      ]
+    ],
+    "reject": [
+      "Breach",
+      "Avatar"
+    ],
+    "explanation": "38 answers, including Titanic, Inception, The Departed, Catch Me If You Can, The Wolf of Wall Street, Django Unchained.",
+    "source": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio_filmography",
+    "bankId": "actor-leonardo-dicaprio",
+    "ease": 77.3
+  },
+  {
+    "id": "2026-12-25-r08",
+    "date": "2026-12-25",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "geography",
+    "question": "A country that borders Italy",
+    "answers": [
+      [
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
+      ],
+      [
+        "Switzerland",
+        "Swiss",
+        "CH",
+        "Confoederatio Helvetica",
+        "SUI",
+        "Swiss Confederation",
+        "CHE",
+        "Schweizerische Eidgenossenschaft"
+      ],
+      [
+        "Austria",
+        "Republic of Austria",
+        "AT",
+        "AUT"
+      ],
+      [
+        "Vatican City",
+        "Vatican",
+        "Holy See",
+        "VA",
+        "VAT",
+        "Civitas Vaticana",
+        "The Vatican",
+        "Papal State",
+        "Città del Vaticano",
+        "State of Vatican City",
+        "Stato della Città del Vaticano",
+        "Status Civitatis Vaticanae",
+        "Vatican City State"
+      ],
+      [
+        "Slovenia",
+        "SI",
+        "Slovenija",
+        "Republika Slovenija",
+        "Republic of Slovenia",
+        "SLO",
+        "SVN"
+      ],
+      [
+        "San Marino",
+        "SM",
+        "Most Serene Republic of San Marino",
+        "SMR"
+      ]
+    ],
+    "reject": [
+      "Slovakia",
+      "Australia",
+      "Austin",
+      "Asturias"
+    ],
+    "explanation": "6 neighbours: France, Switzerland, Austria, Vatican City, Slovenia and San Marino.",
+    "source": "https://en.wikipedia.org/wiki/Italy",
+    "bankId": "borders-italy",
+    "ease": 71.7
+  },
+  {
+    "id": "2026-12-25-r09",
+    "date": "2026-12-25",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "geography",
+    "question": "A country with a Black Sea coastline",
+    "answers": [
+      "Turkey",
+      "Russia",
+      "Ukraine",
+      "Bulgaria",
+      "Romania",
+      "Georgia"
+    ],
+    "reject": [
+      "Greece",
+      "Moldova",
+      "Armenia"
+    ],
+    "explanation": "Turkey, Bulgaria, Romania, Ukraine, Russia and Georgia.",
+    "source": "https://en.wikipedia.org/wiki/Black_Sea",
+    "bankId": "hand-country-with-a-black-sea-coastline",
+    "ease": 63.3
   },
   {
     "id": "2026-12-25-r10",
     "date": "2026-12-25",
     "round": 10,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A Grand Tour in cycling",
+    "category": "geography",
+    "question": "A county of Ireland",
     "answers": [
+      "Dublin",
+      "Limerick",
+      "Galway",
       [
-        "Tour de France",
-        "Le Tour"
+        "Derry",
+        "Londonderry"
       ],
-      [
-        "Giro d'Italia",
-        "Giro"
-      ],
-      [
-        "Vuelta a España",
-        "Vuelta",
-        "Tour of Spain",
-        "La Vuelta"
-      ]
+      "Waterford",
+      "Armagh",
+      "Sligo",
+      "Kilkenny",
+      "Wexford",
+      "Wicklow",
+      "Carlow",
+      "Cavan",
+      "Monaghan",
+      "Longford",
+      "Roscommon",
+      "Kildare",
+      "Fermanagh",
+      "Antrim",
+      "Clare",
+      "Cork",
+      "Donegal",
+      "Down",
+      "Kerry",
+      "Laois",
+      "Leitrim",
+      "Louth",
+      "Mayo",
+      "Meath",
+      "Offaly",
+      "Tipperary",
+      "Tyrone",
+      "Westmeath"
     ],
-    "explanation": "The Tour de France, the Giro d'Italia and the Vuelta a España.",
-    "source": "https://en.wikipedia.org/wiki/Grand_Tour_(cycling)",
-    "bankId": "hand-grand-tour-in-cycling",
-    "ease": 76.7
+    "reject": [
+      "Belfast",
+      "Laos"
+    ],
+    "explanation": "32 answers, including Dublin, Limerick, Galway, Derry, Waterford, Armagh.",
+    "source": "https://en.wikipedia.org/wiki/Counties_of_Ireland",
+    "bankId": "hand-county-of-ireland",
+    "ease": 61.7
   },
   {
     "id": "2026-12-25-r11",
     "date": "2026-12-25",
     "round": 11,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country the Andes run through",
+    "category": "sport & games",
+    "question": "A golf score named after a bird",
     "answers": [
-      "Chile",
-      "Argentina",
-      "Colombia",
-      "Venezuela",
-      "Peru",
-      "Ecuador",
-      "Bolivia"
+      "Eagle",
+      [
+        "Albatross",
+        "Double eagle"
+      ],
+      "Condor",
+      "Birdie"
     ],
     "reject": [
-      "Brazil",
-      "Uruguay",
-      "Paraguay",
-      "Colombo",
-      "Columbia"
+      "Bogey",
+      "Par"
     ],
-    "explanation": "Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina.",
-    "source": "https://en.wikipedia.org/wiki/Andes",
-    "bankId": "hand-country-the-andes-run-through",
-    "ease": 70.7
+    "explanation": "Birdie, eagle, albatross and condor.",
+    "source": "https://en.wikipedia.org/wiki/Par_(score)",
+    "bankId": "hand-golf-score-named-after-a-bird",
+    "ease": 58.3
   },
   {
     "id": "2026-12-25-r12",
     "date": "2026-12-25",
     "round": 12,
     "difficulty": "hard",
-    "category": "history",
-    "question": "A state of the Confederacy in the American Civil War",
+    "category": "music & film",
+    "question": "An album by Olivia Rodrigo",
     "answers": [
-      "Florida",
-      "Texas",
-      "Alabama",
-      "Virginia",
-      "Tennessee",
-      "Louisiana",
-      "Arkansas",
-      "Mississippi",
-      "South Carolina",
-      "North Carolina",
-      "Georgia"
+      "Sour",
+      "Guts",
+      "You Seem Pretty Sad for a Girl So in Love",
+      [
+        "Live from Glastonbury",
+        "Live from Glastonbury (A BBC Recording)"
+      ]
     ],
-    "reject": [
-      "Maryland",
-      "West Virginia"
-    ],
-    "explanation": "11 answers, including Florida, Texas, Alabama, Virginia, Tennessee, Louisiana.",
-    "source": "https://en.wikipedia.org/wiki/Confederate_States_of_America",
-    "bankId": "hand-state-of-the-confederacy-in-the-american-civil-war",
-    "ease": 63.3
+    "explanation": "Sour, Guts, You Seem Pretty Sad for a Girl So in Love and Live from Glastonbury.",
+    "source": "https://en.wikipedia.org/wiki/Olivia_Rodrigo_discography",
+    "bankId": "album-olivia-rodrigo",
+    "ease": 51.7
   },
   {
     "id": "2026-12-25-r13",
     "date": "2026-12-25",
     "round": 13,
     "difficulty": "hard",
-    "category": "sport & games",
-    "question": "A Formula One world champion of the 1990s",
+    "category": "geography",
+    "question": "A country that borders Sudan",
     "answers": [
       [
-        "Michael Schumacher",
-        "Schumacher"
+        "Egypt",
+        "Misr",
+        "Republic of Egypt",
+        "Arab Rep. Egypt",
+        "Arab Republic of Egypt",
+        "Rep. Egypt",
+        "EG",
+        "EGY"
       ],
       [
-        "Ayrton Senna",
-        "Senna"
+        "Ethiopia",
+        "ET",
+        "Federal Democratic Republic of Ethiopia",
+        "ETH"
       ],
       [
-        "Alain Prost",
-        "Prost"
+        "Libya",
+        "LBA",
+        "State of Libya",
+        "LBY",
+        "LY"
       ],
       [
-        "Mika Häkkinen",
-        "Hakkinen",
-        "Mika Hakkinen"
+        "Chad",
+        "GUM",
+        "CHA",
+        "TD",
+        "Republic of Chad",
+        "TCD"
       ],
       [
-        "Jacques Villeneuve",
-        "Villeneuve"
+        "Eritrea",
+        "ERI",
+        "Ertrā",
+        "Iritriyā",
+        "State of Eritrea",
+        "ER",
+        "IRI"
       ],
-      "Damon Hill",
       [
-        "Nigel Mansell",
-        "Mansell"
+        "Central African Republic",
+        "CAR",
+        "Central Africa",
+        "CF",
+        "CAF"
+      ],
+      [
+        "South Sudan",
+        "SS",
+        "Southern Sudan",
+        "SSD",
+        "Republic of South Sudan"
       ]
     ],
-    "reject": [
-      "Graham Hill"
-    ],
-    "explanation": "Senna, Mansell, Prost, Schumacher, Damon Hill, Villeneuve and Häkkinen.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
-    "bankId": "hand-formula-one-world-champion-of-the-1990s",
-    "ease": 60
+    "explanation": "7 neighbours: Egypt, Ethiopia, Libya, Chad, Eritrea, Central African Republic and South Sudan.",
+    "source": "https://en.wikipedia.org/wiki/Sudan",
+    "bankId": "borders-sudan",
+    "ease": 43.3
   },
   {
     "id": "2026-12-25-r14",
     "date": "2026-12-25",
     "round": 14,
     "difficulty": "hard",
-    "category": "history",
-    "question": "A leader at the Yalta Conference",
+    "category": "music & film",
+    "question": "An album by Adele",
     "answers": [
-      [
-        "Joseph Stalin",
-        "Stalin"
-      ],
-      [
-        "Winston Churchill",
-        "Churchill"
-      ],
-      [
-        "Franklin D. Roosevelt",
-        "Roosevelt",
-        "FDR",
-        "Franklin Roosevelt"
-      ]
+      "21",
+      "25",
+      "19",
+      "30",
+      "Live at the Royal Albert Hall"
     ],
-    "reject": [
-      "Truman",
-      "Hitler",
-      "Attlee"
-    ],
-    "explanation": "Churchill, Roosevelt and Stalin, in February 1945.",
-    "source": "https://en.wikipedia.org/wiki/Yalta_Conference",
-    "bankId": "hand-leader-at-the-yalta-conference",
-    "ease": 56.7
+    "explanation": "21, 25, 19, 30 and Live at the Royal Albert Hall.",
+    "source": "https://en.wikipedia.org/wiki/Adele_discography",
+    "bankId": "album-adele",
+    "ease": 40
   },
   {
     "id": "2026-12-25-r15",
     "date": "2026-12-25",
     "round": 15,
     "difficulty": "hard",
-    "category": "ideas & mind",
-    "question": "A virtue among the seven heavenly virtues",
+    "category": "music & film",
+    "question": "A film starring Florence Pugh",
     "answers": [
-      "Justice",
-      "Hope",
-      "Faith",
-      "Prudence",
+      "Oppenheimer",
+      "Black Widow",
       [
-        "Charity",
-        "Love"
+        "Dune: Part Two",
+        "Dune II",
+        "Dune 2",
+        "Dune Part 2",
+        "Dune Part Two",
+        "Part Two"
       ],
-      "Temperance",
       [
-        "Fortitude",
-        "Courage"
-      ]
+        "Spider-Man: Brand New Day",
+        "Spider-Man 4",
+        "Brand New Day"
+      ],
+      [
+        "Avengers: Doomsday",
+        "Avengers Doomsday",
+        "Marvel's Avengers 5",
+        "Marvel's Avengers: Doomsday"
+      ],
+      "Little Women",
+      [
+        "Thunderbolts*",
+        "*The New Avengers",
+        "The New Avengers",
+        "Thunderbolts",
+        "Thunderbolts*The New Avengers"
+      ],
+      "Midsommar",
+      [
+        "Dune: Part Three",
+        "Dune 3",
+        "Dune: Part 3",
+        "Part Three"
+      ],
+      "Don't Worry Darling",
+      [
+        "The Commuter",
+        "Commuter"
+      ],
+      "Outlaw King",
+      [
+        "Lady Macbeth",
+        "Lady M"
+      ],
+      "The Wonder",
+      "We Live in Time",
+      "Fighting with My Family",
+      "King Lear",
+      "A Good Person",
+      [
+        "The Falling",
+        "Falling"
+      ],
+      "Father of the Bride Part 3"
     ],
     "reject": [
-      "Patience",
-      "Kindness",
-      "Humility"
+      "Fallen",
+      "Flying",
+      "Dune"
     ],
-    "explanation": "Justice, Hope, Faith, Prudence, Charity, Temperance and Fortitude.",
-    "source": "https://en.wikipedia.org/wiki/Seven_virtues",
-    "bankId": "hand-virtue-among-the-seven-heavenly-virtues",
-    "ease": 45
+    "explanation": "20 answers, including Oppenheimer, Black Widow, Dune: Part Two, Spider-Man: Brand New Day, Avengers: Doomsday, Little Women.",
+    "source": "https://en.wikipedia.org/wiki/Florence_Pugh",
+    "bankId": "actor-florence-pugh",
+    "ease": 31.7
   },
   {
     "id": "2026-12-25-r16",
     "date": "2026-12-25",
     "round": 16,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A type of synovial joint",
+    "category": "books",
+    "question": "A book by Ian Fleming",
     "answers": [
-      "Saddle",
-      "Hinge",
-      "Ball and socket",
-      "Pivot",
       [
-        "Plane",
-        "Gliding"
+        "James Bond",
+        "007",
+        "007 series"
       ],
+      "Casino Royale",
       [
-        "Condyloid",
-        "Ellipsoid"
-      ]
+        "Dr. No",
+        "Doctor No",
+        "Dr No"
+      ],
+      "From Russia, with Love",
+      "Live and Let Die",
+      "Diamonds Are Forever",
+      "Goldfinger",
+      [
+        "Thunderball",
+        "007"
+      ],
+      "For Your Eyes Only",
+      "Octopussy and The Living Daylights",
+      [
+        "Chitty-Chitty-Bang-Bang",
+        "Chitty Chitty Bang Bang",
+        "Chitty-Chitty-Bang-Bang: The Magical Car"
+      ],
+      "The Diamond Smugglers",
+      [
+        "James Bond comic strips",
+        "James Bond"
+      ],
+      "Quantum of Solace"
     ],
-    "explanation": "Saddle, Hinge, Ball and socket, Pivot, Plane and Condyloid.",
-    "source": "https://en.wikipedia.org/wiki/Synovial_joint",
-    "bankId": "hand-type-of-synovial-joint",
-    "ease": 43.3
+    "reject": [
+      "Doctor Ox"
+    ],
+    "explanation": "14 answers, including James Bond, Casino Royale, Dr. No, From Russia, with Love, Live and Let Die, Diamonds Are Forever.",
+    "source": "https://en.wikipedia.org/wiki/Ian_Fleming",
+    "bankId": "author-ian-fleming",
+    "ease": 31.7
   },
   {
     "id": "2026-12-25-r17",
     "date": "2026-12-25",
     "round": 17,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country that borders Zambia",
+    "category": "science",
+    "question": "A moon of Jupiter",
     "answers": [
       [
-        "DR Congo",
-        "Democratic Republic of the Congo",
-        "Congo",
-        "Congo-Kinshasa",
-        "Zaire",
-        "DRC",
-        "D.R.C.",
-        "COD",
-        "CD",
-        "Dem. Rep. Congo",
-        "Dem. Republic of Congo",
-        "Dem. Republic of the Congo",
-        "Democratic Republic of Congo",
-        "DR Kongo",
-        "Kongo-Kinshasa"
+        "Europa",
+        "Jupiter II"
       ],
       [
-        "Angola",
-        "AO",
-        "Ngola",
-        "ANG",
-        "Republic of Angola",
-        "AGO"
+        "Io",
+        "Jupiter I"
       ],
       [
-        "Tanzania",
-        "United Republic of Tanzania",
-        "United Republic of Tanganyika and Zanzibar",
-        "TZ",
-        "TZA"
+        "Ganymede",
+        "Jupiter III"
       ],
       [
-        "Zimbabwe",
-        "Rhodesia",
-        "ZWE",
-        "ZIM",
-        "Southern Rhodesia",
-        "Zimbabwe Rhodesia",
-        "Republic of Zimbabwe",
-        "ZW"
+        "Callisto",
+        "Jupiter IV"
       ],
       [
-        "Namibia",
-        "Republic of Namibia",
-        "NA",
-        "NAM"
+        "Metis",
+        "Jupiter XVI",
+        "S / 1979 J3"
       ],
       [
-        "Botswana",
-        "Lefatshe la Botswana",
-        "Republic of Botswana",
-        "BOT",
-        "BW",
-        "BWA"
+        "Amalthea",
+        "Jupiter V"
       ],
       [
-        "Mozambique",
-        "Moçambique",
-        "Republic of Mozambique",
-        "República de Moçambique",
-        "MOZ",
-        "MZ"
+        "Adrastea",
+        "Jupiter XV",
+        "S/1979 J 1"
       ],
       [
-        "Malawi",
-        "MAW",
-        "Republic of Malawi",
-        "MW",
-        "MWI"
-      ]
+        "Thebe",
+        "Jupiter XIV",
+        "S/1979 J2"
+      ],
+      [
+        "Himalia",
+        "Hestia",
+        "Jupiter VI"
+      ],
+      [
+        "Leda",
+        "Jupiter XIII"
+      ],
+      [
+        "Themisto",
+        "Jupiter XVIII",
+        "S/1975 J1",
+        "S/2000 J1"
+      ],
+      [
+        "Elara",
+        "Jupiter VII"
+      ],
+      [
+        "Pasiphae",
+        "1908 CJ",
+        "Jupiter VIII",
+        "Pasiphaë"
+      ],
+      [
+        "Sinope",
+        "Jupiter IX"
+      ],
+      [
+        "Lysithea",
+        "Jupiter X"
+      ],
+      [
+        "Ananke",
+        "Jupiter XII"
+      ],
+      [
+        "Carme",
+        "Jupiter XI"
+      ],
+      [
+        "Carpo",
+        "Jupiter XLVI",
+        "S/2003 J 20"
+      ],
+      [
+        "Euporie",
+        "Jupiter XXXIV",
+        "S/2001 J 10"
+      ],
+      [
+        "Megaclite",
+        "Jupiter XIX",
+        "S/2000 J 8"
+      ],
+      [
+        "Dia",
+        "Jupiter LIII",
+        "S/2000 J 11"
+      ],
+      [
+        "Praxidike",
+        "Jupiter XXVII",
+        "S/2000 J 7"
+      ],
+      [
+        "Harpalyke",
+        "Jupiter XXII",
+        "S/2000 J 5"
+      ],
+      [
+        "Euanthe",
+        "Jupiter XXXIII",
+        "S/2001 J 7"
+      ],
+      [
+        "Thelxinoe",
+        "Jupiter XLII",
+        "S/2003 J 22"
+      ],
+      [
+        "Helike",
+        "Jupiter XLV",
+        "S/2003 J 6"
+      ],
+      [
+        "Thyone",
+        "Jupiter XXIX",
+        "S/2001 J 2"
+      ],
+      [
+        "Eupheme",
+        "Jupiter LX",
+        "S/2003 J 3"
+      ],
+      [
+        "Chaldene",
+        "Jupiter XXI",
+        "S/2000 J 10"
+      ],
+      [
+        "Kale",
+        "Jupiter XXXVII",
+        "S/2001 J 8"
+      ],
+      [
+        "Kallichore",
+        "Jupiter XLIV",
+        "S/2003 J 11"
+      ],
+      [
+        "Eurydome",
+        "Jupiter XXXII"
+      ],
+      [
+        "Pasithee",
+        "Jupiter XXXVIII",
+        "S/2001 J 6"
+      ],
+      [
+        "Eukelade",
+        "Jupiter XLVII",
+        "S/2003 J 1"
+      ],
+      [
+        "Isonoe",
+        "Jupiter XXVI",
+        "S/2000 J 6"
+      ],
+      [
+        "Autonoe",
+        "Jupiter XXVIII",
+        "S/2001 J 1"
+      ],
+      [
+        "Sponde",
+        "Jupiter XXXVI",
+        "S/2001 J 5"
+      ],
+      [
+        "Kore",
+        "Jupiter XLIX",
+        "S/2003 J 14"
+      ],
+      [
+        "Orthosie",
+        "Jupiter XXXV",
+        "S/2001 J 9"
+      ],
+      [
+        "Iocaste",
+        "Jupiter XXIV",
+        "S/2000 J 3"
+      ],
+      [
+        "Mneme",
+        "Jupiter XL",
+        "S/2003 J 21"
+      ],
+      [
+        "Hermippe",
+        "Jupiter XXX",
+        "S/2001 J 3"
+      ],
+      [
+        "Aitne",
+        "Jupiter XXXI",
+        "S/2001 J 11"
+      ],
+      [
+        "Erinome",
+        "Jupiter XXV",
+        "S/2000 J 4"
+      ],
+      [
+        "Callirrhoe",
+        "1999 UX18",
+        "Jupiter XVII",
+        "S/1999 J1"
+      ],
+      [
+        "Cyllene",
+        "Jupiter XLVIII",
+        "S/2003 J 13"
+      ],
+      [
+        "Taygete",
+        "Jupiter XX",
+        "S/2000 J 9"
+      ],
+      [
+        "Aoede",
+        "Jupiter XLI",
+        "S/2003 J 7"
+      ],
+      [
+        "Kalyke",
+        "Jupiter XXIII",
+        "S/2000 J 2"
+      ],
+      [
+        "Arche",
+        "Jupiter XLIII",
+        "S/2002 J 1"
+      ],
+      "S/2003 J 12",
+      "Jupiter LXXIII",
+      [
+        "Hegemone",
+        "Jupiter XXXIX",
+        "S/2003 J 8"
+      ],
+      "S/2003 J 16",
+      [
+        "Jupiter LV",
+        "S/2003 J 18"
+      ],
+      [
+        "Herse",
+        "Jupiter L",
+        "S/2003 J 17"
+      ],
+      "S/2003 J 10",
+      "S/2003 J 9",
+      [
+        "Eirene",
+        "Jupiter LVII",
+        "S/2003 J5"
+      ],
+      "S/2003 J 23",
+      [
+        "Philophrosyne",
+        "Jupiter LVIII",
+        "S/2003 J15"
+      ],
+      "S/2003 J 4",
+      [
+        "Jupiter LXI",
+        "S/2003 J 19"
+      ],
+      [
+        "Jupiter LII",
+        "S/2010 J 2"
+      ],
+      [
+        "Jupiter LI",
+        "S/2010 J 1"
+      ],
+      [
+        "Jupiter LXXII",
+        "S/2011 J 1"
+      ],
+      [
+        "Ersa",
+        "Jupiter LXXI",
+        "S/2018 J 1"
+      ],
+      [
+        "Jupiter LVI",
+        "S/2011 J 2"
+      ],
+      [
+        "Pandia",
+        "Jupiter LXV",
+        "S/2017 J 4"
+      ],
+      [
+        "Valetudo",
+        "Jupiter LXII",
+        "S/2016 J 2"
+      ],
+      [
+        "Jupiter LIV",
+        "S/2016 J 1"
+      ],
+      [
+        "Jupiter LIX",
+        "S/2017 J 1"
+      ],
+      [
+        "Jupiter LXVI",
+        "S/2017 J 5"
+      ],
+      [
+        "Jupiter LXIV",
+        "S/2017 J 3"
+      ],
+      [
+        "Jupiter LXX",
+        "S/2017 J 9"
+      ],
+      [
+        "Jupiter LXVIII",
+        "S/2017 J 7"
+      ],
+      [
+        "Jupiter LXIII",
+        "S/2017 J 2"
+      ],
+      [
+        "Jupiter LXIX",
+        "S/2017 J 8"
+      ],
+      [
+        "Jupiter LXVII",
+        "S/2017 J 6"
+      ],
+      [
+        "S/2003 J 24",
+        "EJc0061"
+      ],
+      "S/2011 J 3",
+      "S/2018 J 4",
+      "S/2018 J 2",
+      "S/2016 J 3",
+      "S/2016 J 4",
+      "S/2022 J 3",
+      "S/2022 J 2",
+      "S/2021 J 1",
+      "S/2021 J 4",
+      "S/2021 J 3",
+      "S/2021 J 2",
+      "S/2022 J 1",
+      "S/2018 J 3",
+      "S/2021 J 5",
+      "S/2021 J 6",
+      "S/2017 J 10",
+      "S/2017 J 11"
     ],
     "reject": [
-      "Tasmania"
+      "S/2007 S 2",
+      "S/2004 S 13",
+      "S/2004 S 17",
+      "S/2004 S 12",
+      "S/2006 S 1",
+      "S/2006 S 3",
+      "S/2009 S 1",
+      "S/2007 S 3",
+      "S/2004 S 3",
+      "S/2004 S 6",
+      "S/2004 S 4",
+      "S/2019 S 1",
+      "S/2004 S 24",
+      "S/2004 S 21",
+      "S/2020 S 1",
+      "S/2006 S 20",
+      "S/2020 S 3",
+      "S/2020 S 5",
+      "S/2006 S 12",
+      "S/2006 S 9",
+      "S/2006 S 19",
+      "S/2007 S 5",
+      "S/2007 S 8",
+      "S/2019 S 2",
+      "S/2019 S 6",
+      "S/2020 S 7",
+      "S/2020 S 9",
+      "S/2005 S 4",
+      "S/2005 S 5",
+      "S/2006 S 14",
+      "S/2006 S 18",
+      "S/2007 S 7",
+      "S/2019 S 11",
+      "S/2020 S 4",
+      "S/2006 S 11",
+      "S/2006 S 10",
+      "S/2006 S 13",
+      "S/2006 S 15",
+      "S/2006 S 16",
+      "S/2006 S 17",
+      "S/2007 S 6",
+      "S/2007 S 9",
+      "S/2019 S 3",
+      "S/2019 S 4",
+      "S/2019 S 5",
+      "S/2019 S 7",
+      "S/2019 S 8",
+      "S/2019 S 9",
+      "S/2019 S 10",
+      "S/2020 S 2",
+      "S/2020 S 6",
+      "S/2020 S 8",
+      "S/2020 S 10",
+      "S/2023 U 1",
+      "S/2002 N 5",
+      "S/2021 N 1"
     ],
-    "explanation": "8 neighbours: DR Congo, Angola, Tanzania, Zimbabwe, Namibia, Botswana, Mozambique and Malawi.",
-    "source": "https://en.wikipedia.org/wiki/Zambia",
-    "bankId": "borders-zambia",
-    "ease": 36.7
+    "explanation": "97 answers, including Europa, Io, Ganymede, Callisto, Metis, Amalthea.",
+    "source": "https://en.wikipedia.org/wiki/Moons_of_Jupiter",
+    "bankId": "moon-jupiter",
+    "ease": 25
   },
   {
     "id": "2026-12-25-r18",
     "date": "2026-12-25",
     "round": 18,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "One of the four main characters in Seinfeld",
+    "category": "history",
+    "question": "A Prime Minister of New Zealand since 1945",
     "answers": [
       [
-        "Jerry",
-        "Jerry Seinfeld"
+        "Jacinda Ardern",
+        "Jacinda Kate Laurell Ardern",
+        "Ardern"
       ],
       [
-        "George",
-        "George Costanza"
+        "Helen Clark",
+        "Helen E. Clark",
+        "Helen Elizabeth Clark",
+        "The Right Honourable Helen Elizabeth Clark",
+        "Clark"
       ],
       [
-        "Elaine",
-        "Elaine Benes"
+        "John Key",
+        "John P. Key",
+        "John Philip Key",
+        "John Phillip Key",
+        "Sir John Key",
+        "Sir John Philip Key",
+        "Sir John Phillip Key",
+        "Key"
       ],
       [
-        "Kramer",
-        "Cosmo Kramer"
+        "Chris Hipkins",
+        "Christopher John Hipkins",
+        "Hipkins"
+      ],
+      [
+        "Bill English",
+        "William English",
+        "Simon William \"Bill\" English",
+        "Simon William English",
+        "Sir Bill English",
+        "Sir Simon William English",
+        "Sir William English",
+        "English"
+      ],
+      [
+        "Jenny Shipley",
+        "Jennifer Robson",
+        "Jenny Robson",
+        "Dame Jennifer Mary Shipley",
+        "Dame Jennifer Shipley",
+        "Dame Jenny Shipley",
+        "Jennifer Mary Robson",
+        "Jennifer Mary Shipley",
+        "Jennifer Shipley",
+        "The Honourable Jennifer Mary Shipley",
+        "Shipley"
+      ],
+      [
+        "David Lange",
+        "David Russell Lange",
+        "Lange"
+      ],
+      [
+        "Jim Bolger",
+        "James Bolger",
+        "James Brendan Bolger",
+        "The Right Honourable James Brendan Bolger",
+        "Bolger"
+      ],
+      [
+        "Mike Moore",
+        "Michael Moore",
+        "Michael Kenneth Moore",
+        "Michael K. Moore",
+        "Moore"
+      ],
+      [
+        "Keith Holyoake",
+        "K. J. Holyoake",
+        "Keith Jacka Holyoake",
+        "Sir Keith Holyoake",
+        "Sir Keith Jacka Holyoake",
+        "Holyoake"
+      ],
+      [
+        "Robert Muldoon",
+        "Rob Muldoon",
+        "Robert David Muldoon",
+        "Sir Rob Muldoon",
+        "Sir Robert David Muldoon",
+        "Sir Robert Muldoon",
+        "Muldoon"
+      ],
+      [
+        "Peter Fraser",
+        "Fraser"
+      ],
+      [
+        "Norman Kirk",
+        "Norm Kirk",
+        "Norman E. Kirk",
+        "Norman Eric Eirk",
+        "Norman Eric Kirk",
+        "Kirk"
+      ],
+      [
+        "Geoffrey Palmer",
+        "Geoffrey Winston Russell Palmer",
+        "Sir Geoffrey Palmer",
+        "Sir Geoffrey Winston Russell Palmer",
+        "Palmer"
+      ],
+      [
+        "Bill Rowling",
+        "Sir Wallace Edward Rowling",
+        "Sir Wallace Rowling",
+        "Sir Wallance Edward Rowling",
+        "Wallace Edward Rowling",
+        "Rowling"
+      ],
+      [
+        "Walter Nash",
+        "Sir Walter Nash",
+        "Nash"
+      ],
+      [
+        "Sidney Holland",
+        "Sidney George Holland",
+        "Sir Sidney George Holland",
+        "Sir Sidney Holland",
+        "Holland"
+      ],
+      [
+        "Jack Marshall",
+        "John Ross Marshall",
+        "Sir John Ross Marshall",
+        "Marshall"
+      ],
+      [
+        "Hugh Watt",
+        "Watt"
       ]
     ],
     "reject": [
-      "Newman"
+      "Michael Foot"
     ],
-    "explanation": "Jerry, George, Elaine and Kramer.",
-    "source": "https://en.wikipedia.org/wiki/Seinfeld",
-    "bankId": "hand-one-of-the-four-main-characters-in-seinfeld",
-    "ease": 30
+    "explanation": "19 answers, including Jacinda Ardern, Helen Clark, John Key, Chris Hipkins, Bill English, Jenny Shipley.",
+    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_New_Zealand",
+    "bankId": "office-a-prime-minister-of-new-zealand-since-1945",
+    "ease": 21
   },
   {
     "id": "2026-12-25-r19",
     "date": "2026-12-25",
     "round": 19,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "One of Christopher Columbus's three ships in 1492",
+    "category": "words",
+    "question": "One of the March sisters in Little Women",
     "answers": [
-      [
-        "Santa María",
-        "Santa Maria"
-      ],
-      [
-        "Niña",
-        "Nina",
-        "La Niña",
-        "Santa Clara"
-      ],
-      "Pinta"
+      "Amy",
+      "Meg",
+      "Jo",
+      "Beth"
     ],
-    "explanation": "The Santa María, the Niña and the Pinta.",
-    "source": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus",
-    "bankId": "hand-one-of-christopher-columbuss-three-ships-in-1492",
-    "ease": 21.7
+    "explanation": "Meg, Jo, Beth and Amy.",
+    "source": "https://en.wikipedia.org/wiki/Little_Women",
+    "bankId": "hand-one-of-the-march-sisters-in-little-women",
+    "ease": 16.7
   },
   {
     "id": "2026-12-25-r20",
@@ -800,61 +1583,37 @@
     "round": 20,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "An album by Metallica",
+    "question": "A member of the Bee Gees",
     "answers": [
-      "Kill 'Em All",
-      "Master of Puppets",
-      "Ride the Lightning",
       [
-        "Metallica",
-        "Black Album",
-        "The Black Album"
+        "Robin Gibb",
+        "Robin Hugh Gibb",
+        "Gibb",
+        "Robin"
       ],
       [
-        "...And Justice for All",
-        "And Justice for All"
+        "Barry Gibb",
+        "Sir Barry Alan Crompton Gibb",
+        "Sir Barry Gibb",
+        "Gibb",
+        "Barry"
       ],
-      "Death Magnetic",
-      "Reload",
-      "Load",
-      "St. Anger",
       [
-        "Hardwired... to Self-Destruct",
-        "Hardwired… to Self-Destruct",
-        "Hardwired…to Self-Destruct"
+        "Maurice Gibb",
+        "Maurice Ernest Gibb",
+        "Gibb",
+        "Maurice"
       ],
-      "Garage Inc.",
-      "72 Seasons",
-      "S&M",
       [
-        "Live Shit: Binge & Purge",
-        "Live Shit",
-        "Binge & Purge"
-      ],
-      "Lulu",
-      "Cunning Stunts",
-      [
-        "S&M2",
-        "S&M²"
-      ],
-      "Live at Grimey's",
-      "The Metallica Collection",
-      "Limited-Edition Vinyl Box Set",
-      "The Good, the Bad & the Live",
-      [
-        "Metallica: Through the Never",
-        "Through the Never (Music from the Motion Picture)",
-        "Through the Never"
-      ],
-      "The 30th Anniversary Celebration"
+        "Vince Melouney",
+        "Vincent Kevin Melouney",
+        "Melouney",
+        "Vince"
+      ]
     ],
-    "reject": [
-      "Stage",
-      "Loud"
-    ],
-    "explanation": "23 answers, including Kill 'Em All, Master of Puppets, Ride the Lightning, Metallica, ...And Justice for All, Death Magnetic.",
-    "source": "https://en.wikipedia.org/wiki/Metallica_discography",
-    "bankId": "album-metallica",
-    "ease": 12.7
+    "explanation": "Robin Gibb, Barry Gibb, Maurice Gibb and Vince Melouney.",
+    "source": "https://en.wikipedia.org/wiki/Bee_Gees",
+    "bankId": "band-bee-gees",
+    "ease": 9.3
   }
 ]

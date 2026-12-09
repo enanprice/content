@@ -1,1800 +1,1800 @@
 {
-"how": "Each question rated by three independent AI raters: the % of players expected to type a right answer within 15 seconds. A pictures a 22-year-old student in England, B a 31-year-old office worker in Manchester, C a 26-year-old electrician in Bristol; none a quiz fan. Anchors: traffic-light colour 99, Premier League club 95, Oasis member 75, Jane Austen book 40, Metallica member 12. ease.json is their mean.",
+"how": "Each question rated by three independent AI raters for the players the game is for: UK teenagers at school. Each gave the % expected to type a right answer within 15 seconds. A pictures a 14-year-old Year 9 pupil in Birmingham, B a 16-year-old Year 11 pupil in Kent doing GCSEs, C a 17-year-old Year 12 sixth-former in Cardiff; none a quiz fan. Anchors: traffic-light colour 99, planet 97, Premier League club 92, One Direction member 65, Oasis member 25, Jane Austen book 20, Metallica member 4. ease.json is their mean. The earlier ratings for 18-35-year-olds are kept in ease-raters-adults.json.",
 "ratings": {
 "actor-adam-sandler": [
-70,
-80,
-85
+30,
+45,
+50
 ],
 "actor-al-pacino": [
-50,
-75,
-60
-],
-"actor-anne-hathaway": [
-75,
-65,
-70
-],
-"actor-anthony-hopkins": [
-55,
-80,
-75
-],
-"actor-arnold-schwarzenegger": [
-92,
-97,
-97
-],
-"actor-audrey-hepburn": [
-45,
-60,
-45
-],
-"actor-ben-stiller": [
-80,
-85,
-85
-],
-"actor-brad-pitt": [
-90,
-93,
-92
-],
-"actor-bruce-willis": [
-85,
-92,
-93
-],
-"actor-cameron-diaz": [
-45,
-65,
-45
-],
-"actor-cary-grant": [
-8,
-15,
-10
-],
-"actor-cate-blanchett": [
-40,
-45,
-35
-],
-"actor-christian-bale": [
-75,
-60,
-75
-],
-"actor-colin-firth": [
-50,
-75,
-65
-],
-"actor-daniel-day-lewis": [
-25,
-40,
+10,
+20,
 30
 ],
-"actor-denzel-washington": [
-50,
-70,
-65
+"actor-anne-hathaway": [
+20,
+35,
+55
 ],
-"actor-dwayne-johnson": [
-90,
-90,
-95
+"actor-anthony-hopkins": [
+15,
+15,
+35
 ],
-"actor-eddie-murphy": [
-70,
-80,
-85
-],
-"actor-emma-stone": [
-75,
-65,
-70
-],
-"actor-emma-thompson": [
-65,
-65,
-60
-],
-"actor-florence-pugh": [
+"actor-arnold-schwarzenegger": [
+35,
 45,
-40,
-45
-],
-"actor-gary-oldman": [
-30,
-50,
-45
-],
-"actor-harrison-ford": [
-88,
-95,
-92
-],
-"actor-helena-bonham-carter": [
-75,
-75,
 75
 ],
-"actor-hugh-grant": [
-85,
-90,
-85
+"actor-audrey-hepburn": [
+5,
+8,
+20
 ],
-"actor-humphrey-bogart": [
+"actor-ben-stiller": [
+30,
+45,
+40
+],
+"actor-brad-pitt": [
+50,
+55,
+70
+],
+"actor-bruce-willis": [
+15,
+20,
+45
+],
+"actor-cameron-diaz": [
+10,
+12,
+15
+],
+"actor-cary-grant": [
+2,
+1,
+2
+],
+"actor-cate-blanchett": [
+15,
+12,
+15
+],
+"actor-christian-bale": [
+25,
+30,
+60
+],
+"actor-colin-firth": [
+8,
+12,
+25
+],
+"actor-daniel-day-lewis": [
+3,
+3,
+6
+],
+"actor-denzel-washington": [
+15,
+15,
+25
+],
+"actor-dwayne-johnson": [
+85,
+85,
+88
+],
+"actor-eddie-murphy": [
+15,
+25,
+25
+],
+"actor-emma-stone": [
+20,
+40,
+55
+],
+"actor-emma-thompson": [
 25,
 50,
 25
 ],
-"actor-ian-mckellen": [
-75,
-70,
-85
-],
-"actor-jack-nicholson": [
-55,
-85,
-80
-],
-"actor-james-stewart": [
-8,
+"actor-florence-pugh": [
 30,
+35,
+30
+],
+"actor-gary-oldman": [
+15,
+25,
 25
 ],
-"actor-jennifer-lawrence": [
-85,
-80,
-85
-],
-"actor-jim-carrey": [
-75,
-88,
-85
-],
-"actor-jodie-foster": [
-35,
-50,
-35
-],
-"actor-johnny-depp": [
-92,
-92,
-95
-],
-"actor-judi-dench": [
+"actor-harrison-ford": [
 30,
-55,
+40,
 55
 ],
-"actor-julia-roberts": [
+"actor-helena-bonham-carter": [
+40,
 70,
+60
+],
+"actor-hugh-grant": [
+25,
+30,
+30
+],
+"actor-humphrey-bogart": [
+3,
+5,
+6
+],
+"actor-ian-mckellen": [
+30,
+40,
+55
+],
+"actor-jack-nicholson": [
+5,
+15,
+25
+],
+"actor-james-stewart": [
+2,
+2,
+2
+],
+"actor-jennifer-lawrence": [
+35,
+65,
+75
+],
+"actor-jim-carrey": [
+45,
+45,
+55
+],
+"actor-jodie-foster": [
+3,
+6,
+6
+],
+"actor-johnny-depp": [
+65,
 85,
-80
+85
+],
+"actor-judi-dench": [
+10,
+12,
+20
+],
+"actor-julia-roberts": [
+15,
+12,
+30
 ],
 "actor-kate-winslet": [
-92,
-92,
-93
+55,
+55,
+70
 ],
 "actor-keanu-reeves": [
-90,
-93,
-92
+45,
+70,
+75
 ],
 "actor-leonardo-dicaprio": [
-97,
-98,
-97
+55,
+85,
+92
 ],
 "actor-margot-robbie": [
-88,
-85,
+70,
+70,
 85
 ],
 "actor-marilyn-monroe": [
+3,
+5,
+5
+],
+"actor-matt-damon": [
+30,
+35,
+40
+],
+"actor-meg-ryan": [
+3,
+3,
+5
+],
+"actor-meryl-streep": [
+25,
+30,
+25
+],
+"actor-michael-caine": [
+15,
+12,
+20
+],
+"actor-morgan-freeman": [
+20,
+25,
+40
+],
+"actor-natalie-portman": [
+20,
+35,
+35
+],
+"actor-nicole-kidman": [
+8,
+8,
+20
+],
+"actor-robert-de-niro": [
+15,
+20,
+25
+],
+"actor-robin-williams": [
+30,
+35,
+30
+],
+"actor-ryan-gosling": [
+60,
+82,
+80
+],
+"actor-samuel-l-jackson": [
+40,
+45,
+60
+],
+"actor-sandra-bullock": [
+10,
+6,
+25
+],
+"actor-scarlett-johansson": [
+60,
+75,
+80
+],
+"actor-sigourney-weaver": [
+15,
+18,
+12
+],
+"actor-sylvester-stallone": [
+45,
+40,
+60
+],
+"actor-timothee-chalamet": [
+60,
+75,
+75
+],
+"actor-tom-cruise": [
+50,
+70,
+75
+],
+"actor-tom-hanks": [
+50,
+70,
+75
+],
+"actor-whoopi-goldberg": [
+8,
+15,
+15
+],
+"actor-will-smith": [
+65,
+75,
+75
+],
+"album-abba": [
+5,
+8,
+10
+],
+"album-ac-dc": [
+6,
+5,
+25
+],
+"album-adele": [
+30,
+45,
+45
+],
+"album-amy-winehouse": [
+15,
+30,
+35
+],
+"album-arctic-monkeys": [
+15,
+20,
+35
+],
+"album-bee-gees": [
+1,
+1,
+2
+],
+"album-beyonce": [
+20,
+20,
+35
+],
+"album-billie-eilish": [
+30,
+40,
+50
+],
+"album-bjork": [
+0,
+1,
+1
+],
+"album-blur-band": [
+2,
+4,
+5
+],
+"album-bob-dylan": [
+2,
+1,
+2
+],
+"album-bob-marley-and-the-wailers": [
+4,
+3,
+6
+],
+"album-bruce-springsteen": [
+4,
+5,
+7
+],
+"album-coldplay": [
+20,
+15,
+35
+],
+"album-daft-punk": [
+4,
+8,
+10
+],
+"album-david-bowie": [
+2,
+2,
+2
+],
+"album-depeche-mode": [
+1,
+1,
+1
+],
+"album-dolly-parton": [
+4,
+5,
+10
+],
+"album-drake-musician": [
+30,
+35,
+45
+],
+"album-dua-lipa": [
+20,
+25,
+40
+],
+"album-elton-john": [
+3,
+3,
+4
+],
+"album-eminem": [
+15,
+20,
+40
+],
+"album-fleetwood-mac": [
+2,
+5,
+4
+],
+"album-florence-and-the-machine": [
+2,
+4,
+5
+],
+"album-foo-fighters": [
+2,
+3,
+3
+],
+"album-green-day": [
+6,
+15,
+18
+],
+"album-guns-n-roses": [
+3,
+4,
+3
+],
+"album-harry-styles": [
+25,
+40,
+40
+],
+"album-joni-mitchell": [
+1,
+1,
+1
+],
+"album-joy-division": [
+1,
+1,
+3
+],
+"album-kanye-west": [
+30,
+35,
+45
+],
+"album-kate-bush": [
+4,
+4,
+7
+],
+"album-kendrick-lamar": [
+18,
+45,
+30
+],
+"album-kylie-minogue": [
+2,
+2,
+4
+],
+"album-lady-gaga": [
+8,
+15,
+22
+],
+"album-lana-del-rey": [
+10,
+15,
+15
+],
+"album-led-zeppelin": [
+5,
+5,
+5
+],
+"album-leonard-cohen": [
+1,
+1,
+1
+],
+"album-little-mix": [
+12,
+12,
+25
+],
+"album-madonna": [
+4,
+4,
+12
+],
+"album-mariah-carey": [
+3,
+3,
+6
+],
+"album-massive-attack": [
+1,
+1,
+2
+],
+"album-metallica": [
+2,
+2,
+3
+],
+"album-michael-jackson": [
+40,
+40,
+65
+],
+"album-muse-band": [
+2,
+3,
+3
+],
+"album-nick-drake": [
+1,
+1,
+1
+],
+"album-nirvana-band": [
+6,
+6,
+12
+],
+"album-oasis-band": [
+5,
+6,
+20
+],
+"album-olivia-rodrigo": [
+30,
+55,
+70
+],
+"album-one-direction": [
+15,
+18,
+35
+],
+"album-pink-floyd": [
+5,
+7,
+7
+],
+"album-portishead-band": [
+1,
+1,
+1
+],
+"album-prince-musician": [
+3,
+6,
+6
+],
+"album-pulp-band": [
+2,
+2,
+2
+],
+"album-queen-band": [
+3,
+5,
+6
+],
+"album-radiohead": [
+2,
+5,
+6
+],
+"album-red-hot-chili-peppers": [
+3,
+3,
+4
+],
+"album-rihanna": [
+12,
+15,
+25
+],
+"album-sabrina-carpenter": [
+25,
+45,
+55
+],
+"album-sade-band": [
+1,
+1,
+1
+],
+"album-sam-smith": [
+4,
+5,
+4
+],
+"album-spice-girls": [
+6,
+10,
+5
+],
+"album-stevie-wonder": [
+1,
+1,
+1
+],
+"album-stormzy": [
+12,
+10,
+18
+],
+"album-take-that": [
+2,
+3,
+4
+],
+"album-taylor-swift": [
+60,
+75,
+80
+],
+"album-the-beach-boys": [
+1,
+1,
+2
+],
+"album-the-beatles": [
+10,
+12,
+25
+],
+"album-the-clash": [
+2,
+3,
+3
+],
+"album-the-cure": [
+1,
+1,
+1
+],
+"album-the-killers": [
+2,
+2,
+3
+],
+"album-the-rolling-stones": [
+2,
+2,
+2
+],
+"album-the-smiths": [
+1,
+1,
+2
+],
+"album-the-stone-roses": [
+3,
+2,
+4
+],
+"album-the-who": [
+1,
+2,
+3
+],
+"album-u2": [
+2,
+3,
+5
+],
+"album-whitney-houston": [
+3,
+2,
+4
+],
+"architect-antoni-gaudi": [
+6,
+6,
+12
+],
+"architect-charles-rennie-mackintosh": [
+1,
+1,
+2
+],
+"architect-christopher-wren": [
+25,
+25,
+30
+],
+"architect-frank-gehry": [
+1,
+2,
+2
+],
+"architect-frank-lloyd-wright": [
+1,
+1,
+2
+],
+"architect-i-m-pei": [
+4,
+5,
+5
+],
+"architect-le-corbusier": [
+0,
+1,
+2
+],
+"architect-ludwig-mies-van-der-rohe": [
+1,
+1,
+1
+],
+"architect-norman-foster": [
+3,
+7,
+6
+],
+"architect-oscar-niemeyer": [
+0,
+0,
+1
+],
+"architect-renzo-piano": [
+6,
+8,
+6
+],
+"architect-richard-rogers": [
+3,
+5,
+4
+],
+"architect-zaha-hadid": [
+2,
+3,
+3
+],
+"author-agatha-christie": [
+20,
+50,
+45
+],
+"author-aldous-huxley": [
+4,
+12,
+15
+],
+"author-anthony-horowitz": [
+20,
+30,
+30
+],
+"author-arthur-conan-doyle": [
+25,
+20,
+30
+],
+"author-beatrix-potter": [
+60,
+75,
+70
+],
+"author-bernard-cornwell": [
+1,
+4,
+3
+],
+"author-bram-stoker": [
+45,
+50,
+50
+],
+"author-c-s-lewis": [
+40,
+45,
+60
+],
+"author-charles-dickens": [
+70,
+93,
+90
+],
+"author-charlotte-bronte": [
 18,
 30,
 22
 ],
-"actor-matt-damon": [
-65,
-85,
-82
-],
-"actor-meg-ryan": [
-15,
-45,
-35
-],
-"actor-meryl-streep": [
-50,
-70,
-60
-],
-"actor-michael-caine": [
-50,
-75,
-75
-],
-"actor-morgan-freeman": [
-70,
-85,
-85
-],
-"actor-natalie-portman": [
-65,
-70,
-75
-],
-"actor-nicole-kidman": [
-35,
-55,
-40
-],
-"actor-robert-de-niro": [
-65,
-75,
-75
-],
-"actor-robin-williams": [
-82,
-90,
-90
-],
-"actor-ryan-gosling": [
-88,
-82,
-75
-],
-"actor-samuel-l-jackson": [
-75,
-85,
-90
-],
-"actor-sandra-bullock": [
-60,
-75,
-75
-],
-"actor-scarlett-johansson": [
-85,
-85,
-90
-],
-"actor-sigourney-weaver": [
-40,
-60,
-50
-],
-"actor-sylvester-stallone": [
-85,
-92,
-92
-],
-"actor-timothee-chalamet": [
-75,
-60,
-55
-],
-"actor-tom-cruise": [
-92,
-95,
-95
-],
-"actor-tom-hanks": [
-92,
-97,
-97
-],
-"actor-whoopi-goldberg": [
-55,
-60,
-65
-],
-"actor-will-smith": [
-88,
-92,
-92
-],
-"album-abba": [
-25,
-40,
-35
-],
-"album-ac-dc": [
-40,
-50,
-55
-],
-"album-adele": [
-80,
-65,
-70
-],
-"album-amy-winehouse": [
-65,
-75,
-80
-],
-"album-arctic-monkeys": [
-50,
-30,
-55
-],
-"album-bee-gees": [
-5,
-8,
-5
-],
-"album-beyonce": [
-55,
-40,
-35
-],
-"album-billie-eilish": [
-45,
-20,
-35
-],
-"album-bjork": [
-2,
-4,
-3
-],
-"album-blur-band": [
-25,
-50,
-50
-],
-"album-bob-dylan": [
-5,
-12,
-12
-],
-"album-bob-marley-and-the-wailers": [
-15,
-25,
-20
-],
-"album-bruce-springsteen": [
-25,
-60,
-50
-],
-"album-coldplay": [
-50,
-45,
-55
-],
-"album-daft-punk": [
-20,
-20,
-25
-],
-"album-david-bowie": [
-12,
-25,
-15
-],
-"album-depeche-mode": [
-2,
-5,
-5
-],
-"album-dolly-parton": [
-30,
-40,
-25
-],
-"album-drake-musician": [
-50,
-30,
-45
-],
-"album-dua-lipa": [
-45,
-35,
-45
-],
-"album-elton-john": [
-12,
-20,
-15
-],
-"album-eminem": [
-50,
-40,
-55
-],
-"album-fleetwood-mac": [
-12,
-40,
-25
-],
-"album-florence-and-the-machine": [
-12,
-12,
-15
-],
-"album-foo-fighters": [
-12,
-18,
-10
-],
-"album-green-day": [
-45,
-45,
-70
-],
-"album-guns-n-roses": [
-10,
-15,
-18
-],
-"album-harry-styles": [
-50,
-40,
-50
-],
-"album-joni-mitchell": [
-4,
-4,
-3
-],
-"album-joy-division": [
-6,
-20,
-20
-],
-"album-kanye-west": [
-45,
-30,
-45
-],
-"album-kate-bush": [
-10,
-12,
-15
-],
-"album-kendrick-lamar": [
-40,
-15,
-35
-],
-"album-kylie-minogue": [
-12,
-20,
-15
-],
-"album-lady-gaga": [
-45,
-35,
-40
-],
-"album-lana-del-rey": [
-30,
-25,
-30
-],
-"album-led-zeppelin": [
-20,
-30,
-25
-],
-"album-leonard-cohen": [
-3,
-3,
-4
-],
-"album-little-mix": [
-25,
-15,
-25
-],
-"album-madonna": [
-40,
-45,
-40
-],
-"album-mariah-carey": [
-8,
-12,
-10
-],
-"album-massive-attack": [
-4,
-10,
-15
-],
-"album-metallica": [
-8,
-15,
-15
-],
-"album-michael-jackson": [
-85,
-92,
-88
-],
-"album-muse-band": [
-15,
-10,
-15
-],
-"album-nick-drake": [
-2,
-4,
-5
-],
-"album-nirvana-band": [
-25,
-40,
-45
-],
-"album-oasis-band": [
-45,
-70,
-65
-],
-"album-olivia-rodrigo": [
-65,
-25,
-50
-],
-"album-one-direction": [
-45,
-35,
-45
-],
-"album-pink-floyd": [
-30,
-50,
-50
-],
-"album-portishead-band": [
-4,
-4,
-5
-],
-"album-prince-musician": [
-30,
-50,
-40
-],
-"album-pulp-band": [
-6,
-15,
-15
-],
-"album-queen-band": [
-10,
-25,
-25
-],
-"album-radiohead": [
-25,
-30,
-30
-],
-"album-red-hot-chili-peppers": [
-20,
-22,
-25
-],
-"album-rihanna": [
-40,
-35,
-30
-],
-"album-sabrina-carpenter": [
-45,
-20,
-40
-],
-"album-sade-band": [
-4,
-5,
-3
-],
-"album-sam-smith": [
-8,
-10,
-6
-],
-"album-spice-girls": [
-25,
-40,
-25
-],
-"album-stevie-wonder": [
-3,
-8,
-4
-],
-"album-stormzy": [
-20,
-12,
-40
-],
-"album-take-that": [
-15,
-20,
-15
-],
-"album-taylor-swift": [
-90,
-65,
-65
-],
-"album-the-beach-boys": [
-4,
-15,
-10
-],
-"album-the-beatles": [
-60,
-75,
-55
-],
-"album-the-clash": [
-15,
-30,
-35
-],
-"album-the-cure": [
-4,
-6,
-5
-],
-"album-the-killers": [
-12,
-12,
-25
-],
-"album-the-rolling-stones": [
-8,
-15,
-15
-],
-"album-the-smiths": [
-5,
-20,
-12
-],
-"album-the-stone-roses": [
-10,
-35,
-45
-],
-"album-the-who": [
-7,
-12,
-15
-],
-"album-u2": [
-20,
-35,
-30
-],
-"album-whitney-houston": [
-6,
-12,
-15
-],
-"architect-antoni-gaudi": [
-25,
-25,
-30
-],
-"architect-charles-rennie-mackintosh": [
-4,
-7,
-8
-],
-"architect-christopher-wren": [
-50,
-55,
-50
-],
-"architect-frank-gehry": [
-4,
-5,
-3
-],
-"architect-frank-lloyd-wright": [
-5,
-6,
-3
-],
-"architect-i-m-pei": [
-10,
-12,
-10
-],
-"architect-le-corbusier": [
-2,
-3,
-2
-],
-"architect-ludwig-mies-van-der-rohe": [
-2,
-2,
-2
-],
-"architect-norman-foster": [
-15,
-25,
-15
-],
-"architect-oscar-niemeyer": [
-2,
-3,
-2
-],
-"architect-renzo-piano": [
-10,
-20,
-10
-],
-"architect-richard-rogers": [
-8,
-12,
-8
-],
-"architect-zaha-hadid": [
-6,
-8,
-6
-],
-"author-agatha-christie": [
-60,
-82,
-65
-],
-"author-aldous-huxley": [
-35,
-22,
-25
-],
-"author-anthony-horowitz": [
-35,
-30,
-35
-],
-"author-arthur-conan-doyle": [
-40,
-55,
-50
-],
-"author-beatrix-potter": [
-80,
-85,
-85
-],
-"author-bernard-cornwell": [
-12,
-12,
-18
-],
-"author-bram-stoker": [
-80,
-75,
-85
-],
-"author-c-s-lewis": [
-65,
-60,
-75
-],
-"author-charles-dickens": [
-85,
-92,
-85
-],
-"author-charlotte-bronte": [
-40,
-40,
-30
-],
 "author-cormac-mccarthy": [
-10,
-15,
-20
+2,
+2,
+5
 ],
 "author-dan-brown": [
-60,
-80,
-75
-],
-"author-daphne-du-maurier": [
-15,
-25,
-12
-],
-"author-david-walliams": [
-75,
-50,
-55
-],
-"author-douglas-adams": [
-45,
-50,
-35
-],
-"author-dr-seuss": [
-90,
-85,
-90
-],
-"author-e-m-forster": [
-8,
 12,
-8
-],
-"author-edith-wharton": [
-2,
-3,
-2
-],
-"author-enid-blyton": [
-75,
-80,
-70
-],
-"author-ernest-hemingway": [
-30,
-35,
+25,
 30
 ],
+"author-daphne-du-maurier": [
+4,
+8,
+4
+],
+"author-david-walliams": [
+70,
+75,
+75
+],
+"author-douglas-adams": [
+5,
+15,
+12
+],
+"author-dr-seuss": [
+80,
+80,
+85
+],
+"author-e-m-forster": [
+1,
+2,
+3
+],
+"author-edith-wharton": [
+0,
+1,
+1
+],
+"author-enid-blyton": [
+35,
+40,
+60
+],
+"author-ernest-hemingway": [
+4,
+3,
+8
+],
 "author-evelyn-waugh": [
-6,
-10,
-5
+1,
+2,
+2
 ],
 "author-f-scott-fitzgerald": [
-60,
-55,
-55
+12,
+40,
+50
 ],
 "author-fyodor-dostoevsky": [
-20,
-25,
-15
+4,
+3,
+8
 ],
 "author-gabriel-garcia-marquez": [
-10,
-8,
-6
+1,
+1,
+3
 ],
 "author-george-orwell": [
-90,
-85,
+30,
+65,
 85
 ],
 "author-graham-greene": [
-10,
-15,
-8
-],
-"author-h-g-wells": [
-45,
-55,
-50
-],
-"author-haruki-murakami": [
-15,
-6,
-5
-],
-"author-henry-james": [
-6,
-5,
+3,
+3,
 3
 ],
+"author-h-g-wells": [
+12,
+20,
+30
+],
+"author-haruki-murakami": [
+2,
+3,
+3
+],
+"author-henry-james": [
+2,
+3,
+2
+],
 "author-hilary-mantel": [
-15,
+2,
+3,
+4
+],
+"author-ian-fleming": [
+25,
+30,
+40
+],
+"author-ian-mcewan": [
+3,
+5,
+5
+],
+"author-j-k-rowling": [
+92,
+95,
+96
+],
+"author-j-r-r-tolkien": [
+65,
+70,
+85
+],
+"author-jacqueline-wilson": [
+40,
+45,
+50
+],
+"author-jane-austen": [
+20,
 20,
 20
 ],
-"author-ian-fleming": [
-65,
-70,
-70
-],
-"author-ian-mcewan": [
-18,
-20,
-12
-],
-"author-j-k-rowling": [
-98,
-97,
-98
-],
-"author-j-r-r-tolkien": [
-92,
-90,
-92
-],
-"author-jacqueline-wilson": [
-65,
-55,
-55
-],
-"author-jane-austen": [
-40,
-40,
-40
-],
 "author-john-grisham": [
-8,
-25,
-15
+2,
+3,
+3
 ],
 "author-john-le-carre": [
-18,
-20,
-12
+2,
+2,
+3
 ],
 "author-john-steinbeck": [
-55,
-40,
-50
+20,
+35,
+65
 ],
 "author-joseph-conrad": [
-12,
-15,
-10
+1,
+2,
+4
 ],
 "author-jules-verne": [
-35,
-55,
-50
+10,
+15,
+20
 ],
 "author-julia-donaldson": [
-90,
 75,
-75
+85,
+90
 ],
 "author-kazuo-ishiguro": [
-8,
-10,
+2,
+4,
 5
 ],
 "author-ken-follett": [
-4,
-10,
-7
+1,
+1,
+2
 ],
 "author-kurt-vonnegut": [
-8,
-6,
-7
+1,
+2,
+3
 ],
 "author-leo-tolstoy": [
-65,
-60,
-60
+10,
+10,
+25
 ],
 "author-lewis-carroll": [
-85,
-80,
-75
+50,
+60,
+80
 ],
 "author-margaret-atwood": [
-50,
-35,
-35
-],
-"author-mark-twain": [
-45,
-50,
-55
-],
-"author-mary-shelley": [
-70,
-70,
-85
-],
-"author-michael-morpurgo": [
-70,
-50,
-50
-],
-"author-neil-gaiman": [
-35,
-20,
-20
-],
-"author-oscar-wilde": [
-60,
-55,
-55
-],
-"author-p-g-wodehouse": [
-8,
-12,
-8
-],
-"author-philip-pullman": [
-25,
+4,
 15,
 15
 ],
-"author-rick-riordan": [
+"author-mark-twain": [
+10,
+15,
+25
+],
+"author-mary-shelley": [
+35,
+55,
+75
+],
+"author-michael-morpurgo": [
+50,
+75,
+65
+],
+"author-neil-gaiman": [
+15,
+25,
+30
+],
+"author-oscar-wilde": [
+15,
 30,
+35
+],
+"author-p-g-wodehouse": [
+1,
+1,
+2
+],
+"author-philip-pullman": [
+10,
 12,
+12
+],
+"author-rick-riordan": [
+20,
+25,
 25
 ],
 "author-roald-dahl": [
-92,
-92,
-92
-],
-"author-sally-rooney": [
-50,
-35,
-35
-],
-"author-salman-rushdie": [
-10,
-18,
-12
-],
-"author-stephen-king": [
-75,
-75,
-85
-],
-"author-suzanne-collins": [
-70,
-60,
-70
-],
-"author-terry-pratchett": [
-15,
-15,
-25
-],
-"author-thomas-hardy": [
-12,
-15,
-15
-],
-"author-toni-morrison": [
-12,
-8,
-7
-],
-"author-virginia-woolf": [
-25,
-25,
-12
-],
-"author-william-golding": [
-60,
-50,
-50
-],
-"author-zadie-smith": [
-10,
-10,
-6
-],
-"band-abba": [
-30,
-60,
-50
-],
-"band-ac-dc": [
-12,
-30,
-30
-],
-"band-aerosmith": [
-25,
-45,
-35
-],
-"band-arctic-monkeys": [
-55,
-50,
-80
-],
-"band-atomic-kitten": [
-12,
-20,
-15
-],
-"band-bananarama": [
-2,
-5,
-5
-],
-"band-beastie-boys": [
-8,
-12,
-8
-],
-"band-bee-gees": [
-45,
-75,
-60
-],
-"band-black-sabbath": [
-45,
-75,
-70
-],
-"band-blackpink": [
-50,
-15,
-35
-],
-"band-blur-band": [
-35,
-65,
-65
-],
-"band-bon-jovi": [
-45,
-55,
-55
-],
-"band-boyzone": [
-30,
-70,
-55
-],
-"band-bts": [
-45,
-15,
-20
-],
-"band-busted-band": [
-35,
-55,
-30
-],
-"band-coldplay": [
-85,
-80,
-85
-],
-"band-daft-punk": [
-3,
-3,
-3
-],
-"band-depeche-mode": [
-2,
-8,
-5
-],
-"band-destiny-s-child": [
-92,
-92,
-92
-],
-"band-dire-straits": [
-15,
-40,
-35
-],
-"band-duran-duran": [
-10,
-30,
-20
-],
-"band-eagles-band": [
-10,
-15,
-10
-],
-"band-eurythmics": [
-25,
-55,
-60
-],
-"band-fleetwood-mac": [
-30,
-50,
-40
-],
-"band-foo-fighters": [
-40,
-70,
-75
-],
-"band-genesis-band": [
-30,
-50,
-45
-],
-"band-girls-aloud": [
-70,
 90,
-80
-],
-"band-guns-n-roses": [
-40,
-70,
-60
-],
-"band-iron-maiden": [
-8,
-20,
-18
-],
-"band-joy-division": [
-8,
-30,
-25
-],
-"band-kiss-band": [
-12,
-30,
-25
-],
-"band-led-zeppelin": [
-20,
-45,
-30
-],
-"band-little-mix": [
-75,
-70,
-55
-],
-"band-madness-band": [
-15,
-35,
-40
-],
-"band-mcfly": [
-35,
-45,
-40
-],
-"band-metallica": [
-12,
-12,
-12
-],
-"band-monty-python": [
-35,
-75,
-60
-],
-"band-mumford-sons": [
-35,
-25,
-40
-],
-"band-muse-band": [
-20,
-30,
-35
-],
-"band-n-w-a": [
-50,
-50,
-65
-],
-"band-new-order-band": [
-6,
-20,
-15
-],
-"band-nirvana-band": [
-55,
-80,
-85
-],
-"band-oasis-band": [
-75,
-75,
-75
-],
-"band-one-direction": [
-90,
-90,
-97
-],
-"band-pet-shop-boys": [
-4,
-18,
-12
-],
-"band-pink-floyd": [
-30,
-50,
-40
-],
-"band-pulp-band": [
-25,
-45,
-50
-],
-"band-queen-band": [
-88,
-95,
-90
-],
-"band-radiohead": [
-30,
-35,
-40
-],
-"band-red-hot-chili-peppers": [
-18,
-25,
-30
-],
-"band-sex-pistols": [
-40,
-60,
-55
-],
-"band-simon-garfunkel": [
-80,
-90,
-88
-],
-"band-spice-girls": [
-90,
-95,
-92
-],
-"band-status-quo-band": [
-3,
-18,
-8
-],
-"band-sugababes": [
-8,
-35,
-15
-],
-"band-take-that": [
-80,
 95,
 95
 ],
-"band-the-beach-boys": [
-15,
-35,
-25
-],
-"band-the-beatles": [
-92,
-98,
-97
-],
-"band-the-clash": [
-12,
-25,
-25
-],
-"band-the-doors": [
-15,
-40,
-35
-],
-"band-the-jackson-5": [
-88,
-90,
-88
-],
-"band-the-killers": [
-12,
-25,
-30
-],
-"band-the-monkees": [
+"author-sally-rooney": [
 6,
-25,
-12
-],
-"band-the-police": [
-55,
-85,
-75
-],
-"band-the-rolling-stones": [
-80,
-92,
-88
-],
-"band-the-smiths": [
 30,
-60,
-50
+15
 ],
-"band-the-specials": [
-5,
-20,
-20
+"author-salman-rushdie": [
+2,
+2,
+3
 ],
-"band-the-stone-roses": [
-10,
-45,
-45
-],
-"band-the-supremes": [
-35,
-50,
-50
-],
-"band-the-velvet-underground": [
-15,
-35,
-25
-],
-"band-the-white-stripes": [
-25,
+"author-stephen-king": [
+40,
 45,
 70
 ],
-"band-the-who": [
-15,
-25,
-25
+"author-suzanne-collins": [
+45,
+70,
+70
 ],
-"band-toto-band": [
+"author-terry-pratchett": [
+6,
+5,
+8
+],
+"author-thomas-hardy": [
 3,
 4,
 3
 ],
-"band-u2": [
-70,
-92,
-90
+"author-toni-morrison": [
+2,
+4,
+5
 ],
-"band-westlife": [
+"author-virginia-woolf": [
+4,
+6,
+4
+],
+"author-william-golding": [
+20,
+40,
+55
+],
+"author-zadie-smith": [
+2,
+4,
+2
+],
+"band-abba": [
+8,
+6,
+8
+],
+"band-ac-dc": [
+4,
+3,
+6
+],
+"band-aerosmith": [
+4,
+4,
+6
+],
+"band-arctic-monkeys": [
+12,
 25,
-55,
-45
+25
 ],
-"band-wham": [
+"band-atomic-kitten": [
+2,
+3,
+3
+],
+"band-bananarama": [
+0,
+1,
+1
+],
+"band-beastie-boys": [
+1,
+3,
+3
+],
+"band-bee-gees": [
+8,
+8,
+12
+],
+"band-black-sabbath": [
+30,
+25,
+35
+],
+"band-blackpink": [
+40,
+60,
+55
+],
+"band-blur-band": [
+6,
+8,
+12
+],
+"band-bon-jovi": [
+2,
+5,
+8
+],
+"band-boyzone": [
+3,
+3,
+5
+],
+"band-bts": [
+40,
+25,
+25
+],
+"band-busted-band": [
+4,
+4,
+6
+],
+"band-coldplay": [
+35,
+40,
+55
+],
+"band-daft-punk": [
+1,
+1,
+2
+],
+"band-depeche-mode": [
+1,
+1,
+1
+],
+"band-destiny-s-child": [
+50,
+50,
+75
+],
+"band-dire-straits": [
+2,
+2,
+3
+],
+"band-duran-duran": [
+1,
+2,
+2
+],
+"band-eagles-band": [
+2,
+2,
+2
+],
+"band-eurythmics": [
+2,
+4,
+5
+],
+"band-fleetwood-mac": [
+3,
+12,
+8
+],
+"band-foo-fighters": [
+6,
+12,
+12
+],
+"band-genesis-band": [
+3,
+5,
+10
+],
+"band-girls-aloud": [
+15,
+25,
+35
+],
+"band-guns-n-roses": [
+10,
+8,
+12
+],
+"band-iron-maiden": [
+2,
+3,
+3
+],
+"band-joy-division": [
+1,
+2,
+3
+],
+"band-kiss-band": [
+2,
+4,
+5
+],
+"band-led-zeppelin": [
+3,
+4,
+5
+],
+"band-little-mix": [
+50,
+75,
+55
+],
+"band-madness-band": [
+1,
+3,
+3
+],
+"band-mcfly": [
+5,
+6,
+12
+],
+"band-metallica": [
+4,
+4,
+4
+],
+"band-monty-python": [
+5,
+5,
+10
+],
+"band-mumford-sons": [
+4,
+3,
+8
+],
+"band-muse-band": [
+4,
+6,
+10
+],
+"band-n-w-a": [
+20,
+15,
+30
+],
+"band-new-order-band": [
+1,
+1,
+1
+],
+"band-nirvana-band": [
+18,
+20,
+35
+],
+"band-oasis-band": [
+25,
+25,
+25
+],
+"band-one-direction": [
+65,
+65,
+65
+],
+"band-pet-shop-boys": [
+1,
+1,
+1
+],
+"band-pink-floyd": [
+6,
+6,
+6
+],
+"band-pulp-band": [
+1,
+4,
+5
+],
+"band-queen-band": [
+40,
 55,
-85,
+60
+],
+"band-radiohead": [
+2,
+5,
+12
+],
+"band-red-hot-chili-peppers": [
+5,
+5,
+5
+],
+"band-sex-pistols": [
+3,
+6,
+12
+],
+"band-simon-garfunkel": [
+15,
+40,
+15
+],
+"band-spice-girls": [
+50,
+60,
+75
+],
+"band-status-quo-band": [
+1,
+1,
+1
+],
+"band-sugababes": [
+1,
+1,
+2
+],
+"band-take-that": [
+25,
+25,
+30
+],
+"band-the-beach-boys": [
+3,
+5,
+8
+],
+"band-the-beatles": [
+40,
+75,
+75
+],
+"band-the-clash": [
+1,
+2,
+4
+],
+"band-the-doors": [
+2,
+3,
+5
+],
+"band-the-jackson-5": [
+75,
+50,
 85
 ],
-"band-wu-tang-clan": [
+"band-the-killers": [
+4,
+5,
+5
+],
+"band-the-monkees": [
+1,
+1,
+1
+],
+"band-the-police": [
+12,
+15,
+15
+],
+"band-the-rolling-stones": [
+35,
+40,
+50
+],
+"band-the-smiths": [
+2,
+6,
+8
+],
+"band-the-specials": [
+2,
+2,
+3
+],
+"band-the-stone-roses": [
+1,
+1,
+3
+],
+"band-the-supremes": [
+4,
+8,
+12
+],
+"band-the-velvet-underground": [
+2,
+2,
+2
+],
+"band-the-white-stripes": [
+5,
+8,
+12
+],
+"band-the-who": [
+2,
+4,
+4
+],
+"band-toto-band": [
+0,
+1,
+2
+],
+"band-u2": [
+10,
+30,
+35
+],
+"band-westlife": [
+4,
+3,
+4
+],
+"band-wham": [
 15,
 15,
 25
 ],
+"band-wu-tang-clan": [
+3,
+2,
+6
+],
 "borders-afghanistan": [
-65,
-70,
-75
+50,
+50,
+65
 ],
 "borders-albania": [
-45,
+25,
 40,
-60
+40
 ],
 "borders-algeria": [
-45,
-50,
-45
+30,
+35,
+40
 ],
 "borders-angola": [
-25,
-25,
+15,
+15,
 25
 ],
 "borders-argentina": [
-75,
-80,
+50,
+60,
 80
 ],
 "borders-armenia": [
-30,
+15,
 35,
 40
 ],
 "borders-austria": [
-80,
-80,
+65,
+70,
 80
 ],
 "borders-azerbaijan": [
-40,
-35,
-40
+25,
+25,
+45
 ],
 "borders-bangladesh": [
 70,
-70,
-80
+60,
+65
 ],
 "borders-belarus": [
-65,
-80,
-80
+50,
+55,
+75
 ],
 "borders-belgium": [
-90,
-90,
-95
+60,
+85,
+92
 ],
 "borders-belize": [
-35,
-35,
-45
+12,
+25,
+25
 ],
 "borders-benin": [
-25,
-25,
-35
+15,
+20,
+30
 ],
 "borders-bhutan": [
-55,
+35,
 50,
-60
+55
 ],
 "borders-bolivia": [
-60,
-55,
-55
+30,
+50,
+60
 ],
 "borders-bosnia-and-herzegovina": [
-45,
-55,
-55
-],
-"borders-botswana": [
-45,
-60,
-50
-],
-"borders-brazil": [
-88,
-88,
-85
-],
-"borders-bulgaria": [
-50,
-50,
-60
-],
-"borders-burkina-faso": [
-18,
-15,
-15
-],
-"borders-burundi": [
-20,
 25,
-25
-],
-"borders-cambodia": [
-50,
-55,
-55
-],
-"borders-cameroon": [
-35,
-35,
+20,
 40
 ],
-"borders-central-african-republic": [
-25,
-20,
-25
-],
-"borders-chad": [
+"borders-botswana": [
 35,
-25,
-30
+35,
+55
 ],
-"borders-chile": [
+"borders-brazil": [
 60,
-85,
-80
-],
-"borders-china": [
-85,
-85,
-85
-],
-"borders-colombia": [
-70,
-65,
-70
-],
-"borders-costa-rica": [
-25,
-35,
-35
-],
-"borders-croatia": [
-45,
-50,
-55
-],
-"borders-czech-republic": [
 75,
-80,
-80
+92
 ],
-"borders-djibouti": [
-20,
-20,
-15
-],
-"borders-dr-congo": [
-25,
+"borders-bulgaria": [
 30,
-30
-],
-"borders-ecuador": [
-50,
 40,
-55
+45
 ],
-"borders-egypt": [
-70,
-70,
-60
-],
-"borders-el-salvador": [
-25,
-30,
-25
-],
-"borders-equatorial-guinea": [
-12,
+"borders-burkina-faso": [
+10,
 12,
 12
 ],
-"borders-eritrea": [
-25,
-30,
-22
-],
-"borders-estonia": [
-55,
-50,
-65
-],
-"borders-eswatini": [
-35,
-35,
-30
-],
-"borders-ethiopia": [
-30,
-40,
-40
-],
-"borders-finland": [
-70,
-75,
-75
-],
-"borders-france": [
-97,
-95,
-97
-],
-"borders-gabon": [
-12,
+"borders-burundi": [
 15,
-10
-],
-"borders-georgia": [
-40,
-40,
-45
-],
-"borders-germany": [
-92,
-90,
-95
-],
-"borders-ghana": [
-20,
-20,
-30
-],
-"borders-greece": [
-55,
-55,
-65
-],
-"borders-guatemala": [
-40,
-35,
-40
-],
-"borders-guinea": [
-20,
-25,
+12,
 15
 ],
-"borders-guinea-bissau": [
+"borders-cambodia": [
 30,
-25,
-30
-],
-"borders-guyana": [
-25,
 30,
 40
 ],
-"borders-honduras": [
-18,
-15,
-20
-],
-"borders-hungary": [
-55,
-50,
-55
-],
-"borders-india": [
-90,
-88,
-90
-],
-"borders-indonesia": [
+"borders-cameroon": [
 25,
+20,
+40
+],
+"borders-central-african-republic": [
+10,
 25,
 35
 ],
-"borders-iran": [
-70,
+"borders-chad": [
+15,
+15,
+30
+],
+"borders-chile": [
+45,
+55,
+70
+],
+"borders-china": [
 75,
+90,
+92
+],
+"borders-colombia": [
+30,
+55,
+55
+],
+"borders-costa-rica": [
+12,
+8,
+30
+],
+"borders-croatia": [
+25,
+30,
+30
+],
+"borders-czech-republic": [
+45,
+50,
 80
 ],
-"borders-iraq": [
+"borders-djibouti": [
+8,
+12,
+15
+],
+"borders-dr-congo": [
+20,
+25,
+35
+],
+"borders-ecuador": [
+15,
+40,
+40
+],
+"borders-egypt": [
+40,
+50,
+60
+],
+"borders-el-salvador": [
+10,
+12,
+15
+],
+"borders-equatorial-guinea": [
+4,
+10,
+12
+],
+"borders-eritrea": [
+12,
+12,
+15
+],
+"borders-estonia": [
+30,
+45,
+55
+],
+"borders-eswatini": [
+15,
+25,
+30
+],
+"borders-ethiopia": [
+20,
+25,
+30
+],
+"borders-finland": [
+45,
 65,
-80,
-75
+70
 ],
-"borders-israel": [
-45,
-45,
-45
+"borders-france": [
+85,
+92,
+95
 ],
-"borders-italy": [
+"borders-gabon": [
+6,
+8,
+8
+],
+"borders-georgia": [
+30,
+35,
+50
+],
+"borders-germany": [
+75,
+90,
+90
+],
+"borders-ghana": [
+15,
+12,
+30
+],
+"borders-greece": [
+30,
+45,
+60
+],
+"borders-guatemala": [
+20,
+20,
+40
+],
+"borders-guinea": [
+10,
+10,
+12
+],
+"borders-guinea-bissau": [
+15,
+10,
+15
+],
+"borders-guyana": [
+20,
+35,
+40
+],
+"borders-honduras": [
+8,
+5,
+12
+],
+"borders-hungary": [
+30,
+40,
+40
+],
+"borders-india": [
 85,
 85,
 85
 ],
-"borders-ivory-coast": [
-15,
-22,
-15
+"borders-indonesia": [
+12,
+12,
+20
 ],
-"borders-jordan": [
+"borders-iran": [
+40,
+65,
+75
+],
+"borders-iraq": [
 45,
-50,
-55
-],
-"borders-kazakhstan": [
-55,
-55,
+45,
 70
 ],
+"borders-israel": [
+30,
+30,
+30
+],
+"borders-italy": [
+70,
+70,
+75
+],
+"borders-ivory-coast": [
+10,
+10,
+10
+],
+"borders-jordan": [
+30,
+25,
+40
+],
+"borders-kazakhstan": [
+40,
+55,
+55
+],
 "borders-kenya": [
-55,
-55,
+30,
+50,
 60
 ],
 "borders-kuwait": [
-45,
-55,
-55
+18,
+30,
+35
 ],
 "borders-kyrgyzstan": [
 30,
@@ -1802,1364 +1802,1364 @@
 25
 ],
 "borders-laos": [
-45,
-50,
-50
-],
-"borders-latvia": [
-50,
-45,
+35,
+40,
 45
 ],
+"borders-latvia": [
+25,
+25,
+35
+],
 "borders-lebanon": [
-45,
-50,
+18,
+25,
 40
 ],
 "borders-liberia": [
-25,
-35,
-20
+12,
+12,
+15
 ],
 "borders-libya": [
-60,
-60,
-70
+40,
+45,
+60
 ],
 "borders-lithuania": [
-55,
-50,
-65
+30,
+60,
+55
 ],
 "borders-luxembourg": [
+55,
 75,
-75,
-75
+80
 ],
 "borders-malawi": [
-15,
-15,
-20
+4,
+10,
+10
 ],
 "borders-malaysia": [
-50,
-50,
-45
+40,
+40,
+40
 ],
 "borders-mali": [
-14,
-14,
-14
+7,
+7,
+7
 ],
 "borders-mauritania": [
-15,
-12,
-12
+8,
+7,
+8
 ],
 "borders-mexico": [
-95,
-95,
+85,
+90,
 95
 ],
 "borders-moldova": [
-50,
-45,
-50
+20,
+30,
+35
 ],
 "borders-mongolia": [
-85,
-80,
+50,
+75,
 85
 ],
 "borders-montenegro": [
-40,
-50,
-55
-],
-"borders-morocco": [
-35,
-55,
+20,
+30,
 45
 ],
+"borders-morocco": [
+25,
+35,
+30
+],
 "borders-mozambique": [
-35,
-35,
-40
+30,
+25,
+35
 ],
 "borders-myanmar": [
-50,
 45,
-40
+35,
+45
 ],
 "borders-namibia": [
-50,
-45,
+35,
+40,
 45
 ],
 "borders-nepal": [
-70,
-70,
-75
+55,
+75,
+70
 ],
 "borders-netherlands": [
-92,
-85,
-92
+75,
+75,
+85
 ],
 "borders-nicaragua": [
-15,
-20,
-15
+8,
+4,
+12
 ],
 "borders-niger": [
-40,
-40,
-50
+25,
+30,
+45
 ],
 "borders-nigeria": [
-30,
-35,
-35
+15,
+25,
+25
 ],
 "borders-north-korea": [
-90,
-90,
+80,
+85,
 90
 ],
 "borders-north-macedonia": [
-35,
-35,
-35
+18,
+18,
+30
 ],
 "borders-norway": [
-85,
-80,
+55,
+70,
 85
 ],
 "borders-oman": [
+25,
 45,
-35,
-55
+40
 ],
 "borders-pakistan": [
-85,
-90,
-90
-],
-"borders-panama": [
-35,
-35,
-35
-],
-"borders-paraguay": [
-65,
-55,
-70
-],
-"borders-peru": [
-70,
-70,
-75
-],
-"borders-poland": [
-85,
-90,
-92
-],
-"borders-republic-of-the-congo": [
-35,
-30,
-35
-],
-"borders-romania": [
-55,
-60,
-60
-],
-"borders-russia": [
-85,
-85,
-92
-],
-"borders-rwanda": [
-25,
-25,
-30
-],
-"borders-saudi-arabia": [
-55,
-55,
-55
-],
-"borders-senegal": [
-20,
-15,
-22
-],
-"borders-serbia": [
-45,
-55,
-60
-],
-"borders-sierra-leone": [
-20,
-25,
-25
-],
-"borders-slovakia": [
-75,
-75,
-70
-],
-"borders-slovenia": [
-55,
-55,
-60
-],
-"borders-somalia": [
-45,
-45,
-55
-],
-"borders-south-africa": [
-50,
-55,
-50
-],
-"borders-south-sudan": [
-70,
-70,
-75
-],
-"borders-spain": [
-90,
-95,
-95
-],
-"borders-sudan": [
-55,
-65,
-60
-],
-"borders-suriname": [
-12,
-15,
-25
-],
-"borders-sweden": [
-88,
+80,
 85,
 85
 ],
-"borders-switzerland": [
-92,
-92,
-95
+"borders-panama": [
+12,
+10,
+35
 ],
-"borders-syria": [
-60,
-65,
-75
-],
-"borders-tajikistan": [
-25,
-25,
-20
-],
-"borders-tanzania": [
-50,
+"borders-paraguay": [
 45,
+40,
 65
 ],
-"borders-thailand": [
+"borders-peru": [
+40,
 55,
-55,
-50
+75
 ],
-"borders-togo": [
+"borders-poland": [
+65,
+75,
+92
+],
+"borders-republic-of-the-congo": [
 15,
+30,
+40
+],
+"borders-romania": [
+25,
+40,
+45
+],
+"borders-russia": [
+65,
+88,
+88
+],
+"borders-rwanda": [
+12,
+25,
+25
+],
+"borders-saudi-arabia": [
+40,
+40,
+45
+],
+"borders-senegal": [
+8,
+8,
+12
+],
+"borders-serbia": [
+25,
+35,
+40
+],
+"borders-sierra-leone": [
+8,
+15,
+20
+],
+"borders-slovakia": [
+55,
+40,
+55
+],
+"borders-slovenia": [
+25,
+40,
+40
+],
+"borders-somalia": [
+20,
+35,
+45
+],
+"borders-south-africa": [
+15,
+30,
+35
+],
+"borders-south-sudan": [
+50,
+50,
+60
+],
+"borders-spain": [
+75,
+92,
+90
+],
+"borders-sudan": [
+35,
+40,
+55
+],
+"borders-suriname": [
+12,
+12,
+15
+],
+"borders-sweden": [
+55,
+75,
+80
+],
+"borders-switzerland": [
+80,
+85,
+90
+],
+"borders-syria": [
+40,
+55,
+65
+],
+"borders-tajikistan": [
+30,
 20,
 20
 ],
-"borders-tunisia": [
+"borders-tanzania": [
 30,
-40,
-35
+50,
+55
 ],
-"borders-turkey": [
-60,
-70,
-70
-],
-"borders-turkmenistan": [
-40,
-40,
+"borders-thailand": [
+25,
+45,
 40
 ],
-"borders-uganda": [
-50,
+"borders-togo": [
+6,
+12,
+12
+],
+"borders-tunisia": [
+20,
+30,
+25
+],
+"borders-turkey": [
 45,
-60
+55,
+75
 ],
-"borders-ukraine": [
-88,
-85,
-92
-],
-"borders-united-arab-emirates": [
-50,
-40,
+"borders-turkmenistan": [
+25,
+35,
 45
 ],
+"borders-uganda": [
+20,
+45,
+45
+],
+"borders-ukraine": [
+80,
+85,
+95
+],
+"borders-united-arab-emirates": [
+25,
+25,
+35
+],
 "borders-united-states": [
+92,
 97,
-98,
 97
 ],
 "borders-uruguay": [
-55,
-70,
-65
+35,
+40,
+60
 ],
 "borders-uzbekistan": [
-50,
-45,
-50
-],
-"borders-venezuela": [
-70,
-60,
-75
-],
-"borders-vietnam": [
-70,
-65,
-65
-],
-"borders-yemen": [
+25,
 40,
-50,
-45
-],
-"borders-zambia": [
-40,
-30,
-40
-],
-"borders-zimbabwe": [
-45,
-55,
 55
 ],
+"borders-venezuela": [
+35,
+50,
+60
+],
+"borders-vietnam": [
+50,
+60,
+55
+],
+"borders-yemen": [
+35,
+40,
+40
+],
+"borders-zambia": [
+20,
+25,
+30
+],
+"borders-zimbabwe": [
+30,
+35,
+45
+],
 "capital-letter-a": [
-85,
-85,
-90
+50,
+75,
+85
 ],
 "capital-letter-b": [
-92,
-92,
-88
+75,
+88,
+93
 ],
 "capital-letter-c": [
-85,
-85,
-90
+40,
+65,
+80
 ],
 "capital-letter-d": [
-85,
-92,
-92
+35,
+65,
+80
 ],
 "capital-letter-g": [
-10,
-12,
-3
+2,
+3,
+8
 ],
 "capital-letter-h": [
-65,
-70,
-70
+30,
+45,
+45
 ],
 "capital-letter-k": [
-75,
+50,
 60,
-70
+55
 ],
 "capital-letter-l": [
+75,
 95,
-97,
-95
+98
 ],
 "capital-letter-m": [
-90,
-93,
+70,
+75,
 93
 ],
 "capital-letter-n": [
-50,
-40,
-45
+25,
+30,
+35
 ],
 "capital-letter-p": [
-98,
+75,
 97,
-99
+98
 ],
 "capital-letter-r": [
-92,
-95,
+75,
+90,
 92
 ],
 "capital-letter-s": [
-92,
-92,
-90
+55,
+85,
+85
 ],
 "capital-letter-t": [
+70,
 92,
-92,
-92
+93
 ],
 "capital-letter-v": [
-55,
-65,
-70
+15,
+50,
+50
 ],
 "capital-letter-w": [
-70,
-75,
-75
+55,
+50,
+80
 ],
 "continent-africa": [
+95,
 98,
-99,
 99
 ],
 "continent-asia": [
-98,
+95,
 97,
 98
 ],
 "continent-capital-africa": [
-65,
-75,
+35,
+55,
 80
 ],
 "continent-capital-asia": [
-92,
-92,
-95
+80,
+85,
+92
 ],
 "continent-capital-europe": [
+95,
 98,
-99,
 98
 ],
 "continent-capital-south-america": [
-75,
-80,
-70
+30,
+45,
+60
 ],
 "continent-europe": [
+97,
 99,
-99,
-99
+98
 ],
 "continent-north-america": [
-97,
+95,
 97,
 97
 ],
 "continent-oceania": [
-97,
-95,
-95
-],
-"continent-south-america": [
-97,
+85,
 95,
 97
 ],
+"continent-south-america": [
+88,
+92,
+92
+],
 "country-letter-a": [
-96,
+97,
 97,
 98
 ],
 "country-letter-b": [
-97,
-95,
+80,
+96,
 97
 ],
 "country-letter-c": [
-98,
-98,
-98
+96,
+97,
+97
 ],
 "country-letter-d": [
-92,
-95,
+50,
+85,
 95
 ],
 "country-letter-e": [
-93,
+88,
+85,
+96
+],
+"country-letter-f": [
+97,
 92,
 97
 ],
-"country-letter-f": [
-98,
-97,
-98
-],
 "country-letter-g": [
-95,
-97,
+90,
+92,
 95
 ],
 "country-letter-h": [
-75,
-75,
-75
+50,
+55,
+60
 ],
 "country-letter-i": [
-97,
-97,
-97
+93,
+95,
+95
 ],
 "country-letter-j": [
-95,
+90,
 97,
 97
 ],
 "country-letter-k": [
-85,
+75,
 85,
 85
 ],
 "country-letter-l": [
-85,
-85,
-85
+75,
+80,
+80
 ],
 "country-letter-m": [
-97,
-97,
-96
+92,
+95,
+95
 ],
 "country-letter-n": [
+80,
 95,
-90,
-95
+93
 ],
 "country-letter-p": [
-97,
-97,
-96
+92,
+90,
+93
 ],
 "country-letter-r": [
-97,
-97,
-95
+85,
+92,
+90
 ],
 "country-letter-s": [
-98,
-98,
-98
-],
-"country-letter-t": [
-97,
-97,
+95,
+95,
 97
 ],
+"country-letter-t": [
+90,
+92,
+93
+],
 "country-letter-u": [
-98,
+97,
 98,
 98
 ],
 "country-letter-v": [
-90,
-85,
-85
+75,
+70,
+90
 ],
 "country-letter-z": [
 75,
-93,
-85
+75,
+75
 ],
 "director-akira-kurosawa": [
-6,
-8,
-10
-],
-"director-alejandro-gonzalez-inarritu": [
-15,
-15,
-30
-],
-"director-alfonso-cuaron": [
-10,
-15,
-15
-],
-"director-alfred-hitchcock": [
-50,
-65,
-70
-],
-"director-andrea-arnold": [
-4,
-3,
+1,
+1,
 3
 ],
+"director-alejandro-gonzalez-inarritu": [
+2,
+8,
+4
+],
+"director-alfonso-cuaron": [
+5,
+5,
+8
+],
+"director-alfred-hitchcock": [
+15,
+35,
+35
+],
+"director-andrea-arnold": [
+1,
+3,
+1
+],
 "director-ang-lee": [
-12,
-20,
-10
+3,
+3,
+6
 ],
 "director-barry-jenkins": [
+3,
+4,
+5
+],
+"director-baz-luhrmann": [
 8,
+6,
+15
+],
+"director-ben-affleck": [
+2,
+3,
+5
+],
+"director-billy-wilder": [
+1,
+1,
+3
+],
+"director-brian-de-palma": [
+1,
+6,
+4
+],
+"director-chloe-zhao": [
+5,
+4,
+4
+],
+"director-chris-columbus-filmmaker": [
+20,
+12,
+25
+],
+"director-christopher-nolan": [
+50,
+80,
+82
+],
+"director-clint-eastwood": [
+3,
+6,
+8
+],
+"director-damien-chazelle": [
+5,
 8,
 10
 ],
-"director-baz-luhrmann": [
-25,
+"director-danny-boyle": [
+6,
+3,
+10
+],
+"director-danny-devito": [
+5,
+5,
+8
+],
+"director-darren-aronofsky": [
+3,
+2,
+5
+],
+"director-david-fincher": [
+8,
+15,
+12
+],
+"director-david-lean": [
+1,
+2,
+2
+],
+"director-david-lynch": [
+3,
+3,
+4
+],
+"director-denis-villeneuve": [
+12,
 30,
+25
+],
+"director-edgar-wright": [
+4,
+5,
+18
+],
+"director-federico-fellini": [
+0,
+1,
+2
+],
+"director-francis-ford-coppola": [
+8,
+25,
 30
 ],
-"director-ben-affleck": [
-15,
-30,
-22
+"director-francois-truffaut": [
+1,
+1,
+1
 ],
-"director-billy-wilder": [
+"director-frank-capra": [
+2,
+4,
+4
+],
+"director-george-lucas": [
+45,
+55,
+60
+],
+"director-gore-verbinski": [
 8,
 8,
 6
 ],
-"director-brian-de-palma": [
-8,
-15,
-25
-],
-"director-chloe-zhao": [
-6,
-8,
-5
-],
-"director-chris-columbus-filmmaker": [
-15,
-15,
-25
-],
-"director-christopher-nolan": [
-85,
-70,
-70
-],
-"director-clint-eastwood": [
-20,
-30,
-40
-],
-"director-damien-chazelle": [
-30,
-20,
-35
-],
-"director-danny-boyle": [
-30,
-30,
-30
-],
-"director-danny-devito": [
-15,
-15,
-15
-],
-"director-darren-aronofsky": [
-12,
-10,
-10
-],
-"director-david-fincher": [
-40,
-30,
-35
-],
-"director-david-lean": [
-4,
-12,
-8
-],
-"director-david-lynch": [
-12,
-12,
-25
-],
-"director-denis-villeneuve": [
-30,
-25,
-20
-],
-"director-edgar-wright": [
-30,
-25,
-40
-],
-"director-federico-fellini": [
-4,
-8,
-4
-],
-"director-francis-ford-coppola": [
-60,
-55,
-75
-],
-"director-francois-truffaut": [
-2,
-3,
-3
-],
-"director-frank-capra": [
-15,
-15,
-10
-],
-"director-george-lucas": [
-75,
-75,
-85
-],
-"director-gore-verbinski": [
-10,
-8,
-25
-],
 "director-greta-gerwig": [
-85,
-45,
-60
+40,
+50,
+70
 ],
 "director-guillermo-del-toro": [
-15,
-18,
-25
-],
-"director-guy-ritchie": [
-35,
-40,
-70
-],
-"director-hayao-miyazaki": [
-55,
-30,
-45
-],
-"director-ingmar-bergman": [
-3,
-3,
-3
-],
-"director-j-j-abrams": [
-25,
-25,
-25
-],
-"director-james-cameron": [
-75,
-75,
-70
-],
-"director-james-wan": [
-20,
-15,
-35
-],
-"director-jane-campion": [
 8,
 6,
-4
-],
-"director-joe-wright": [
-12,
-8,
 8
 ],
-"director-joel-coen": [
-12,
-15,
-18
+"director-guy-ritchie": [
+10,
+10,
+15
 ],
-"director-john-carpenter": [
-12,
-20,
-18
+"director-hayao-miyazaki": [
+30,
+30,
+35
 ],
-"director-john-ford": [
-3,
-5,
-3
+"director-ingmar-bergman": [
+0,
+0,
+1
 ],
-"director-john-hughes": [
+"director-j-j-abrams": [
 15,
 15,
 15
 ],
+"director-james-cameron": [
+40,
+60,
+75
+],
+"director-james-wan": [
+8,
+15,
+12
+],
+"director-jane-campion": [
+1,
+1,
+1
+],
+"director-joe-wright": [
+3,
+3,
+6
+],
+"director-joel-coen": [
+1,
+3,
+3
+],
+"director-john-carpenter": [
+3,
+6,
+5
+],
+"director-john-ford": [
+1,
+1,
+1
+],
+"director-john-hughes": [
+2,
+3,
+6
+],
 "director-jon-favreau": [
-15,
-15,
-35
+10,
+12,
+15
 ],
 "director-jordan-peele": [
-55,
-45,
+20,
+30,
 40
 ],
 "director-kathryn-bigelow": [
-10,
-10,
-18
-],
-"director-ken-loach": [
-10,
-20,
-15
-],
-"director-kenneth-branagh": [
-20,
-12,
-22
-],
-"director-lynne-ramsay": [
-3,
+1,
 4,
-2
-],
-"director-martin-mcdonagh": [
-15,
-15,
-25
-],
-"director-martin-scorsese": [
-60,
-75,
-70
-],
-"director-matthew-vaughn": [
-15,
-15,
-18
-],
-"director-mel-brooks": [
-12,
-20,
-18
-],
-"director-michael-bay": [
-60,
-40,
-55
-],
-"director-mike-leigh": [
-2,
-3,
 3
 ],
-"director-nancy-meyers": [
-10,
-12,
-15
+"director-ken-loach": [
+1,
+4,
+3
 ],
-"director-nora-ephron": [
+"director-kenneth-branagh": [
 8,
-15,
-12
-],
-"director-oliver-stone": [
-6,
-20,
-15
-],
-"director-orson-welles": [
-15,
-25,
-30
-],
-"director-patty-jenkins": [
-15,
 10,
-30
-],
-"director-paul-greengrass": [
-15,
-12,
-25
-],
-"director-paul-thomas-anderson": [
-12,
-12,
-7
-],
-"director-pedro-almodovar": [
-5,
-6,
-5
-],
-"director-peter-jackson": [
-65,
-70,
-75
-],
-"director-quentin-tarantino": [
-80,
-85,
-95
-],
-"director-richard-curtis": [
-35,
-40,
-40
-],
-"director-richard-linklater": [
-15,
-12,
-12
-],
-"director-ridley-scott": [
-55,
-50,
-55
-],
-"director-rob-reiner": [
-12,
-15,
-20
-],
-"director-robert-zemeckis": [
-45,
-35,
-45
-],
-"director-ron-howard": [
-12,
-25,
-12
-],
-"director-ryan-coogler": [
-25,
-20,
-40
-],
-"director-sam-mendes": [
-20,
-35,
-35
-],
-"director-sam-raimi": [
-15,
-15,
-15
-],
-"director-sergio-leone": [
-15,
-25,
-40
-],
-"director-shane-meadows": [
-12,
-25,
-30
-],
-"director-sofia-coppola": [
-12,
-12,
 8
 ],
-"director-spike-lee": [
-10,
-20,
-12
+"director-lynne-ramsay": [
+1,
+1,
+1
 ],
-"director-stanley-kubrick": [
-40,
-50,
-50
-],
-"director-stephen-frears": [
-5,
+"director-martin-mcdonagh": [
+2,
 4,
 4
 ],
-"director-steve-mcqueen-director": [
+"director-martin-scorsese": [
 12,
 20,
+35
+],
+"director-matthew-vaughn": [
+6,
+12,
 12
 ],
-"director-steven-soderbergh": [
-15,
-15,
+"director-mel-brooks": [
+2,
+3,
+4
+],
+"director-michael-bay": [
+30,
+25,
+30
+],
+"director-mike-leigh": [
+1,
+1,
+1
+],
+"director-nancy-meyers": [
+2,
+5,
+5
+],
+"director-nora-ephron": [
+1,
+3,
+4
+],
+"director-oliver-stone": [
+2,
+2,
+3
+],
+"director-orson-welles": [
+3,
+3,
+5
+],
+"director-patty-jenkins": [
+12,
+12,
+10
+],
+"director-paul-greengrass": [
+2,
+3,
+5
+],
+"director-paul-thomas-anderson": [
+2,
+3,
+5
+],
+"director-pedro-almodovar": [
+0,
+1,
+2
+],
+"director-peter-jackson": [
+25,
+30,
+45
+],
+"director-quentin-tarantino": [
+12,
+25,
+45
+],
+"director-richard-curtis": [
+12,
+12,
 25
 ],
-"director-steven-spielberg": [
-85,
-85,
-85
+"director-richard-linklater": [
+4,
+4,
+4
 ],
-"director-taika-waititi": [
-25,
+"director-ridley-scott": [
+15,
 20,
-40
+30
 ],
-"director-terry-gilliam": [
+"director-rob-reiner": [
+2,
+3,
+6
+],
+"director-robert-zemeckis": [
+15,
+25,
+15
+],
+"director-ron-howard": [
+5,
+3,
+8
+],
+"director-ryan-coogler": [
+10,
+25,
+15
+],
+"director-sam-mendes": [
+8,
+7,
+12
+],
+"director-sam-raimi": [
+8,
+5,
+20
+],
+"director-sergio-leone": [
+3,
+2,
+10
+],
+"director-shane-meadows": [
+2,
+5,
+5
+],
+"director-sofia-coppola": [
+2,
+2,
+3
+],
+"director-spike-lee": [
+3,
+2,
+4
+],
+"director-stanley-kubrick": [
 8,
 10,
 15
 ],
-"director-tim-burton": [
-75,
-70,
-60
+"director-stephen-frears": [
+1,
+1,
+2
 ],
-"director-wes-anderson": [
-30,
-30,
-25
+"director-steve-mcqueen-director": [
+3,
+3,
+6
 ],
-"director-wes-craven": [
-30,
-30,
-35
-],
-"director-woody-allen": [
-20,
-25,
-15
-],
-"director-yorgos-lanthimos": [
-5,
+"director-steven-soderbergh": [
+3,
 5,
 5
 ],
-"director-zack-snyder": [
+"director-steven-spielberg": [
+35,
+40,
+70
+],
+"director-taika-waititi": [
+6,
+25,
+12
+],
+"director-terry-gilliam": [
+1,
+2,
+4
+],
+"director-tim-burton": [
+40,
 30,
-15,
-25
+35
+],
+"director-wes-anderson": [
+4,
+10,
+10
+],
+"director-wes-craven": [
+12,
+25,
+18
+],
+"director-woody-allen": [
+2,
+4,
+4
+],
+"director-yorgos-lanthimos": [
+2,
+2,
+2
+],
+"director-zack-snyder": [
+12,
+20,
+20
 ],
 "hand-actor-who-has-played-albus-dumbledore": [
-50,
-60,
-65
-],
-"hand-actor-who-has-played-batman-in-a-live-action-film": [
-95,
-95,
-95
-],
-"hand-actor-who-has-played-sherlock-holmes": [
-80,
-80,
-80
-],
-"hand-actor-who-has-played-spider-man-in-a-live-action-film": [
-95,
-92,
-92
-],
-"hand-actor-who-has-played-superman": [
-75,
-75,
-85
-],
-"hand-actor-who-has-played-the-doctor-in-doctor-who": [
-75,
-85,
-85
-],
-"hand-actor-who-has-played-the-joker-on-screen": [
-90,
-85,
-93
-],
-"hand-actor-who-has-played-willy-wonka": [
-92,
-85,
-92
-],
-"hand-alkali-metal": [
-70,
+25,
 45,
 50
 ],
+"hand-actor-who-has-played-batman-in-a-live-action-film": [
+80,
+85,
+92
+],
+"hand-actor-who-has-played-sherlock-holmes": [
+35,
+50,
+45
+],
+"hand-actor-who-has-played-spider-man-in-a-live-action-film": [
+92,
+92,
+97
+],
+"hand-actor-who-has-played-superman": [
+45,
+40,
+60
+],
+"hand-actor-who-has-played-the-doctor-in-doctor-who": [
+30,
+45,
+55
+],
+"hand-actor-who-has-played-the-joker-on-screen": [
+55,
+65,
+75
+],
+"hand-actor-who-has-played-willy-wonka": [
+55,
+70,
+75
+],
+"hand-alkali-metal": [
+60,
+85,
+92
+],
 "hand-animal-of-the-chinese-zodiac": [
-92,
-92,
+75,
+85,
 92
 ],
 "hand-apollo-mission-that-landed-on-the-moon": [
-85,
-70,
-92
-],
-"hand-app-owned-by-meta": [
-98,
-97,
-97
-],
-"hand-apparatus-in-mens-artistic-gymnastics": [
-60,
-70,
-70
-],
-"hand-astronaut-on-apollo-11": [
-92,
-92,
-90
-],
-"hand-australian-state-or-territory-capital": [
-90,
-92,
-95
-],
-"hand-autonomous-community-of-spain": [
-50,
-50,
-40
-],
-"hand-average-in-statistics": [
-95,
-85,
-90
-],
-"hand-ballon-dor-winner-between-2008-and-2025": [
-92,
-95,
-96
-],
-"hand-base-in-dna": [
 45,
-30,
-25
-],
-"hand-battle-in-england-in-1066": [
 75,
-85,
-85
-],
-"hand-beach-in-the-d-day-landings": [
-35,
-60,
-50
-],
-"hand-benelux-country": [
-75,
-85,
-85
-],
-"hand-big-cat-in-the-genus-panthera": [
-92,
-85,
-92
-],
-"hand-blood-group-in-the-abo-system": [
-90,
-92,
-85
-],
-"hand-bone-in-the-human-arm": [
-65,
-60,
 60
 ],
-"hand-bone-in-the-human-leg": [
-75,
-70,
-80
-],
-"hand-book-in-the-chronicles-of-narnia": [
-88,
-85,
-93
-],
-"hand-british-formula-one-world-champion-before-2026": [
-92,
+"hand-app-owned-by-meta": [
+90,
 95,
+98
+],
+"hand-apparatus-in-mens-artistic-gymnastics": [
+50,
+55,
+55
+],
+"hand-astronaut-on-apollo-11": [
+80,
+92,
+92
+],
+"hand-australian-state-or-territory-capital": [
+70,
+75,
+85
+],
+"hand-autonomous-community-of-spain": [
+15,
+12,
+35
+],
+"hand-average-in-statistics": [
+85,
+90,
+95
+],
+"hand-ballon-dor-winner-between-2008-and-2025": [
+90,
+85,
 97
 ],
+"hand-base-in-dna": [
+20,
+55,
+70
+],
+"hand-battle-in-england-in-1066": [
+55,
+75,
+75
+],
+"hand-beach-in-the-d-day-landings": [
+12,
+12,
+30
+],
+"hand-benelux-country": [
+40,
+65,
+75
+],
+"hand-big-cat-in-the-genus-panthera": [
+90,
+92,
+96
+],
+"hand-blood-group-in-the-abo-system": [
+65,
+85,
+95
+],
+"hand-bone-in-the-human-arm": [
+50,
+60,
+75
+],
+"hand-bone-in-the-human-leg": [
+65,
+80,
+88
+],
+"hand-book-in-the-chronicles-of-narnia": [
+70,
+75,
+85
+],
+"hand-british-formula-one-world-champion-before-2026": [
+85,
+88,
+92
+],
 "hand-british-monarch-since-1900": [
-96,
+92,
 95,
 97
 ],
 "hand-british-winner-of-the-tour-de-france": [
-30,
-55,
-45
+8,
+12,
+35
 ],
 "hand-canadian-province": [
-65,
-70,
-75
+30,
+40,
+70
 ],
 "hand-capital-city-of-one-of-the-uks-four-nations": [
-97,
-98,
-98
+95,
+96,
+99
 ],
 "hand-card-colour-in-uno": [
 97,
-98,
-98
+97,
+97
 ],
 "hand-category-of-nobel-prize": [
-80,
-85,
-80
-],
-"hand-celtic-language": [
-70,
-85,
-85
-],
-"hand-chamber-of-the-human-heart": [
-70,
-50,
-55
-],
-"hand-chancellor-of-germany-since-1949": [
-80,
-85,
-85
-],
-"hand-character-in-fawlty-towers": [
 55,
-85,
-85
-],
-"hand-character-in-winnie-the-pooh": [
-95,
-96,
-95
-],
-"hand-chemical-element-in-table-salt": [
-88,
-80,
+60,
 75
 ],
+"hand-celtic-language": [
+35,
+55,
+92
+],
+"hand-chamber-of-the-human-heart": [
+35,
+80,
+85
+],
+"hand-chancellor-of-germany-since-1949": [
+25,
+40,
+70
+],
+"hand-character-in-fawlty-towers": [
+8,
+12,
+15
+],
+"hand-character-in-winnie-the-pooh": [
+85,
+90,
+93
+],
+"hand-chemical-element-in-table-salt": [
+75,
+85,
+93
+],
 "hand-chemical-element-in-water": [
-98,
+95,
 97,
-95
+98
 ],
 "hand-chemical-element-named-after-a-country": [
+20,
+25,
+45
+],
+"hand-chemical-element-named-after-a-planet-or-dwarf-planet": [
 25,
 35,
 30
 ],
-"hand-chemical-element-named-after-a-planet-or-dwarf-planet": [
-25,
-50,
-45
-],
 "hand-chemical-element-named-after-a-scientist": [
-30,
-30,
-35
+15,
+15,
+40
 ],
 "hand-chemical-element-whose-symbol-comes-from-its-latin-name": [
-40,
-45,
-35
+30,
+35,
+50
 ],
 "hand-chemical-element-with-a-one-letter-symbol": [
-85,
-70,
-80
+80,
+80,
+90
 ],
 "hand-chess-piece": [
-97,
-97,
-98
+90,
+90,
+95
 ],
 "hand-child-of-king-charles-iii": [
-97,
-98,
-98
+85,
+95,
+95
 ],
 "hand-child-of-queen-elizabeth-ii": [
-92,
-95,
-95
+80,
+75,
+85
 ],
 "hand-city-in-scotland": [
-95,
-96,
-97
+92,
+92,
+92
 ],
 "hand-city-in-wales": [
-90,
-95,
-95
-],
-"hand-city-that-has-hosted-the-summer-olympics": [
-96,
-96,
+65,
+80,
 97
 ],
-"hand-classical-element": [
+"hand-city-that-has-hosted-the-summer-olympics": [
+95,
 92,
+96
+],
+"hand-classical-element": [
+80,
 85,
 85
 ],
 "hand-club-in-english-footballs-big-six": [
-97,
-99,
-99
+92,
+95,
+97
 ],
 "hand-club-in-the-north-london-derby": [
 85,
-97,
-97
+85,
+95
 ],
 "hand-club-in-the-old-firm-derby": [
-85,
-85,
-95
+35,
+50,
+85
 ],
 "hand-club-that-won-the-european-cup-or-champions-league-before-20": [
-92,
-95,
-95
+70,
+88,
+92
 ],
 "hand-club-that-won-the-premier-league-before-2026": [
-97,
-99,
+95,
+95,
 98
 ],
 "hand-club-that-won-the-premier-league-in-the-2010s": [
-96,
-95,
-97
+85,
+85,
+95
 ],
 "hand-co-founder-of-apple": [
-95,
-92,
-95
+70,
+75,
+90
 ],
 "hand-co-founder-of-microsoft": [
-90,
-93,
-95
+80,
+85,
+92
 ],
 "hand-colour-in-the-german-flag": [
-92,
-97,
-96
+85,
+85,
+95
 ],
 "hand-colour-in-the-jamaican-flag": [
 80,
-90,
-95
+70,
+90
 ],
 "hand-colour-of-a-traffic-light": [
 99,
@@ -3167,299 +3167,299 @@
 99
 ],
 "hand-colour-of-ball-in-snooker": [
-92,
-97,
-97
+85,
+90,
+92
 ],
 "hand-colour-of-one-of-the-five-olympic-rings": [
-96,
 90,
-96
+95,
+97
 ],
 "hand-colour-of-the-rainbow": [
-99,
+98,
 99,
 99
 ],
 "hand-colour-on-a-classic-rubiks-cube": [
-98,
 97,
-99
+98,
+97
 ],
 "hand-colour-on-a-twister-mat": [
-95,
-92,
-92
+85,
+90,
+85
 ],
 "hand-conic-section": [
-30,
-20,
-25
+10,
+45,
+45
 ],
 "hand-conservative-prime-minister-since-1979": [
-95,
-98,
-95
+85,
+90,
+97
 ],
 "hand-continent": [
-98,
-98,
-98
+97,
+97,
+97
 ],
 "hand-country-completely-surrounded-by-just-one-other-country": [
-35,
-35,
-50
+25,
+40,
+35
 ],
 "hand-country-in-central-america": [
-75,
-70,
+40,
+45,
 65
 ],
 "hand-country-in-mainland-south-america-where-neither-spanish-nor-": [
-12,
-15,
+4,
+6,
 15
 ],
 "hand-country-in-scandinavia": [
-95,
-95,
+65,
+85,
 92
 ],
 "hand-country-in-the-horn-of-africa": [
-45,
-50,
-60
+25,
+30,
+50
 ],
 "hand-country-of-the-united-kingdom": [
-99,
+92,
 99,
 99
 ],
 "hand-country-of-the-visegrad-group": [
-10,
-30,
-40
+5,
+25,
+12
 ],
 "hand-country-on-the-arabian-peninsula": [
-90,
-85,
-90
+70,
+70,
+88
 ],
 "hand-country-on-the-iberian-peninsula": [
-90,
-92,
-85
+55,
+80,
+95
 ],
 "hand-country-on-the-island-of-borneo": [
-30,
-25,
-15
+10,
+12,
+25
 ],
 "hand-country-on-the-island-of-hispaniola": [
-45,
-35,
-45
+15,
+15,
+25
 ],
 "hand-country-on-the-korean-peninsula": [
 95,
-95,
+93,
 97
 ],
 "hand-country-on-the-scandinavian-peninsula": [
-92,
-92,
-90
+55,
+85,
+88
 ],
 "hand-country-other-than-the-us-that-uses-the-us-dollar-as-its-cur": [
-20,
+8,
 15,
 15
 ],
 "hand-country-partly-covered-by-the-sahara": [
-85,
-80,
-82
+75,
+75,
+85
 ],
 "hand-country-that-borders-both-france-and-germany-in-mainland-eur": [
+40,
+40,
+55
+],
+"hand-country-that-borders-the-caspian-sea": [
+25,
+25,
+30
+],
+"hand-country-that-borders-the-dead-sea": [
 60,
+55,
+60
+],
+"hand-country-that-has-hosted-the-commonwealth-games": [
+55,
 65,
 70
 ],
-"hand-country-that-borders-the-caspian-sea": [
-35,
-45,
-40
+"hand-country-that-has-hosted-the-mens-fifa-world-cup": [
+85,
+90,
+92
 ],
-"hand-country-that-borders-the-dead-sea": [
-65,
-60,
-65
-],
-"hand-country-that-has-hosted-the-commonwealth-games": [
-80,
-80,
+"hand-country-that-has-soft-landed-a-spacecraft-on-the-moon": [
+90,
+85,
 85
 ],
-"hand-country-that-has-hosted-the-mens-fifa-world-cup": [
+"hand-country-that-has-won-the-mens-european-championship-in-footb": [
+60,
+70,
+75
+],
+"hand-country-that-has-won-the-mens-fifa-world-cup": [
+85,
+95,
+97
+],
+"hand-country-that-has-won-the-rugby-world-cup": [
+50,
+70,
+92
+],
+"hand-country-that-plays-test-cricket": [
+92,
+92,
+95
+],
+"hand-country-that-shares-a-land-border-with-the-united-states": [
+95,
+96,
+97
+],
+"hand-country-that-was-part-of-the-soviet-union": [
+70,
+75,
+85
+],
+"hand-country-that-was-part-of-yugoslavia": [
+25,
+45,
+45
+],
+"hand-country-the-alps-run-through": [
+70,
+85,
+85
+],
+"hand-country-the-andes-run-through": [
+50,
+50,
+70
+],
+"hand-country-the-equator-passes-through": [
+50,
+70,
+80
+],
+"hand-country-the-himalayas-run-through": [
+70,
+85,
+85
+],
+"hand-country-whose-name-ends-in-stan": [
 92,
 90,
 95
 ],
-"hand-country-that-has-soft-landed-a-spacecraft-on-the-moon": [
-92,
-85,
-93
-],
-"hand-country-that-has-won-the-mens-european-championship-in-footb": [
-85,
-75,
-85
-],
-"hand-country-that-has-won-the-mens-fifa-world-cup": [
-98,
-99,
-98
-],
-"hand-country-that-has-won-the-rugby-world-cup": [
-88,
-85,
-93
-],
-"hand-country-that-plays-test-cricket": [
-95,
-97,
-95
-],
-"hand-country-that-shares-a-land-border-with-the-united-states": [
-92,
-97,
-98
-],
-"hand-country-that-was-part-of-the-soviet-union": [
-85,
-85,
-90
-],
-"hand-country-that-was-part-of-yugoslavia": [
-60,
-70,
-70
-],
-"hand-country-the-alps-run-through": [
-92,
-85,
-92
-],
-"hand-country-the-andes-run-through": [
-72,
-65,
-75
-],
-"hand-country-the-equator-passes-through": [
-75,
-75,
-65
-],
-"hand-country-the-himalayas-run-through": [
-85,
-85,
-90
-],
-"hand-country-whose-name-ends-in-stan": [
-92,
-92,
-92
-],
 "hand-country-with-a-baltic-sea-coastline": [
-70,
-75,
-70
+45,
+60,
+60
 ],
 "hand-country-with-a-black-sea-coastline": [
+55,
 70,
-75,
-75
+65
 ],
 "hand-country-with-a-coastline-on-the-persian-gulf": [
-75,
-75,
-70
+40,
+40,
+60
 ],
 "hand-country-with-a-mediterranean-coastline": [
-92,
-95,
-92
-],
-"hand-country-with-a-north-sea-coastline": [
-85,
+75,
 85,
 85
 ],
-"hand-country-with-a-red-sea-coastline": [
+"hand-country-with-a-north-sea-coastline": [
 60,
-70,
-75
-],
-"hand-country-with-an-adriatic-coastline": [
 65,
-75,
-75
-],
-"hand-country-with-guinea-in-its-name": [
-70,
-70,
 80
 ],
+"hand-country-with-a-red-sea-coastline": [
+40,
+55,
+65
+],
+"hand-country-with-an-adriatic-coastline": [
+55,
+45,
+60
+],
+"hand-country-with-guinea-in-its-name": [
+40,
+50,
+70
+],
 "hand-country-with-part-of-the-amazon-rainforest": [
-95,
-95,
+85,
+90,
 95
 ],
 "hand-country-with-saint-in-its-name": [
-35,
-40,
-45
+15,
+20,
+30
 ],
 "hand-country-with-the-union-jack-in-its-national-flag": [
-88,
-85,
-90
-],
-"hand-county-of-england": [
-95,
-98,
-97
-],
-"hand-county-of-ireland": [
+70,
 75,
-85,
 85
 ],
-"hand-court-card-in-a-standard-pack": [
-95,
-95,
+"hand-county-of-england": [
+55,
+97,
 92
+],
+"hand-county-of-ireland": [
+55,
+50,
+80
+],
+"hand-court-card-in-a-standard-pack": [
+75,
+80,
+90
 ],
 "hand-cube-number-under-100": [
 85,
 85,
-85
+88
 ],
 "hand-day-of-the-week-named-after-a-celestial-body": [
-75,
-75,
+55,
+70,
 80
 ],
 "hand-day-of-the-week-named-after-a-norse-god": [
-60,
-55,
-90
+70,
+45,
+45
 ],
 "hand-doubly-landlocked-country-one-surrounded-only-by-other-landl": [
 2,
-5,
-3
+2,
+2
 ],
 "hand-dwarf-planet": [
 65,
@@ -3467,574 +3467,574 @@
 80
 ],
 "hand-dynasty-of-imperial-china": [
-50,
-45,
-55
-],
-"hand-element-that-is-liquid-at-room-temperature": [
-70,
-55,
-70
-],
-"hand-european-country-that-borders-only-one-other-country": [
-35,
-40,
+25,
+30,
 35
 ],
+"hand-element-that-is-liquid-at-room-temperature": [
+45,
+60,
+80
+],
+"hand-european-country-that-borders-only-one-other-country": [
+20,
+15,
+45
+],
 "hand-european-country-that-drives-on-the-left": [
+70,
+70,
+90
+],
+"hand-event-in-the-decathlon": [
+60,
+70,
+85
+],
+"hand-event-in-the-heptathlon": [
+40,
+70,
+70
+],
+"hand-fibonacci-number-under-100": [
+55,
 75,
+75
+],
+"hand-form-of-pure-carbon": [
+55,
+75,
+75
+],
+"hand-formula-one-team-in-the-2025-season": [
+45,
+70,
+85
+],
+"hand-formula-one-world-champion-between-2005-and-2025": [
+65,
 75,
 85
 ],
-"hand-event-in-the-decathlon": [
-75,
-85,
-80
-],
-"hand-event-in-the-heptathlon": [
-70,
-70,
-80
-],
-"hand-fibonacci-number-under-100": [
-75,
-50,
-80
-],
-"hand-form-of-pure-carbon": [
-70,
-55,
-70
-],
-"hand-formula-one-team-in-the-2025-season": [
-85,
-85,
-93
-],
-"hand-formula-one-world-champion-between-2005-and-2025": [
-90,
-95,
-97
-],
 "hand-formula-one-world-champion-of-the-1980s": [
-18,
-40,
-50
+6,
+5,
+15
 ],
 "hand-formula-one-world-champion-of-the-1990s": [
-45,
-60,
-75
+12,
+25,
+30
 ],
 "hand-founding-member-of-the-european-economic-community": [
-70,
-70,
-75
+35,
+60,
+50
 ],
 "hand-gas-that-makes-up-more-than-0-5-of-dry-air": [
+85,
 90,
-75,
 92
 ],
 "hand-german-car-maker": [
-97,
-98,
-98
+92,
+95,
+97
 ],
 "hand-german-state": [
-40,
-55,
-50
-],
-"hand-ghost-in-pac-man": [
-20,
-20,
-25
-],
-"hand-giant-planet": [
-92,
-90,
-90
-],
-"hand-gift-in-the-twelve-days-of-christmas": [
-85,
-88,
-90
-],
-"hand-gift-the-magi-brought-to-jesus": [
-85,
-90,
-90
-],
-"hand-golf-score-named-after-a-bird": [
-75,
-85,
-92
-],
-"hand-golfer-who-has-won-the-career-grand-slam": [
-55,
-70,
-70
-],
-"hand-grand-tour-in-cycling": [
-65,
-80,
-85
-],
-"hand-grandchild-of-queen-elizabeth-ii": [
-95,
-90,
-92
-],
-"hand-grape-variety-used-in-champagne": [
-30,
-40,
+15,
+25,
 40
 ],
-"hand-great-ape": [
-88,
-88,
-88
+"hand-ghost-in-pac-man": [
+6,
+8,
+8
 ],
-"hand-gunpowder-plot-conspirator": [
-92,
-92,
-92
+"hand-giant-planet": [
+90,
+90,
+93
 ],
-"hand-halogen": [
+"hand-gift-in-the-twelve-days-of-christmas": [
+55,
+70,
+80
+],
+"hand-gift-the-magi-brought-to-jesus": [
+60,
+75,
+85
+],
+"hand-golf-score-named-after-a-bird": [
 50,
-35,
+50,
+75
+],
+"hand-golfer-who-has-won-the-career-grand-slam": [
+25,
+50,
 45
 ],
+"hand-grand-tour-in-cycling": [
+40,
+45,
+55
+],
+"hand-grandchild-of-queen-elizabeth-ii": [
+70,
+85,
+85
+],
+"hand-grape-variety-used-in-champagne": [
+3,
+3,
+10
+],
+"hand-great-ape": [
+85,
+85,
+85
+],
+"hand-gunpowder-plot-conspirator": [
+85,
+70,
+85
+],
+"hand-halogen": [
+40,
+75,
+70
+],
 "hand-hand-in-poker": [
-80,
-88,
-88
+45,
+55,
+75
 ],
 "hand-harry-potter-book": [
-92,
-92,
-88
+80,
+90,
+85
 ],
 "hand-herb-in-scarborough-fair": [
-25,
 45,
+10,
 35
 ],
 "hand-house-at-hogwarts": [
-97,
-92,
-90
+85,
+93,
+92
 ],
 "hand-imperial-unit-of-weight": [
-92,
-95,
-95
-],
-"hand-indiana-jones-film": [
-60,
-80,
-80
-],
-"hand-ingredient-in-a-bellini": [
-35,
-40,
-35
-],
-"hand-ingredient-in-a-blt": [
-99,
-99,
-99
-],
-"hand-ingredient-in-a-classic-margarita": [
-85,
-80,
-92
-],
-"hand-ingredient-in-a-classic-martini": [
-60,
-65,
-70
-],
-"hand-ingredient-in-a-classic-mojito": [
-85,
-90,
+75,
+88,
 85
 ],
-"hand-ingredient-in-a-cosmopolitan-cocktail": [
-60,
-70,
-70
+"hand-indiana-jones-film": [
+35,
+20,
+35
 ],
-"hand-ingredient-in-a-long-island-iced-tea": [
-75,
-75,
-88
+"hand-ingredient-in-a-bellini": [
+4,
+6,
+12
 ],
-"hand-ingredient-in-a-negroni": [
-40,
-50,
-50
-],
-"hand-ingredient-in-a-pina-colada": [
-85,
-90,
-92
-],
-"hand-ingredient-in-a-white-russian": [
-50,
-70,
-60
-],
-"hand-ingredient-in-classic-pesto": [
-85,
-92,
-95
-],
-"hand-ingredient-of-basic-pancake-batter": [
-98,
+"hand-ingredient-in-a-blt": [
+97,
 97,
 98
 ],
-"hand-ingredient-of-mayonnaise": [
-85,
+"hand-ingredient-in-a-classic-margarita": [
+35,
+55,
+45
+],
+"hand-ingredient-in-a-classic-martini": [
+25,
+30,
+50
+],
+"hand-ingredient-in-a-classic-mojito": [
+55,
+65,
+70
+],
+"hand-ingredient-in-a-cosmopolitan-cocktail": [
+15,
+20,
+30
+],
+"hand-ingredient-in-a-long-island-iced-tea": [
+35,
+65,
+55
+],
+"hand-ingredient-in-a-negroni": [
+10,
+10,
+40
+],
+"hand-ingredient-in-a-pina-colada": [
+60,
+75,
+85
+],
+"hand-ingredient-in-a-white-russian": [
+30,
+45,
+30
+],
+"hand-ingredient-in-classic-pesto": [
+50,
+45,
+70
+],
+"hand-ingredient-of-basic-pancake-batter": [
 92,
-90
+97,
+97
+],
+"hand-ingredient-of-mayonnaise": [
+55,
+55,
+85
 ],
 "hand-italian-car-maker": [
-95,
-95,
-97
-],
-"hand-japanese-car-maker": [
-97,
-98,
-97
-],
-"hand-japanese-city-hit-by-an-atomic-bomb": [
-95,
-92,
-95
-],
-"hand-judge-on-the-great-british-bake-off": [
-90,
-92,
-90
-],
-"hand-jumping-event-in-athletics": [
-95,
-97,
-97
-],
-"hand-labour-prime-minister": [
-95,
-97,
+80,
+88,
 92
 ],
+"hand-japanese-car-maker": [
+85,
+90,
+96
+],
+"hand-japanese-city-hit-by-an-atomic-bomb": [
+85,
+82,
+92
+],
+"hand-judge-on-the-great-british-bake-off": [
+55,
+65,
+75
+],
+"hand-jumping-event-in-athletics": [
+90,
+90,
+92
+],
+"hand-labour-prime-minister": [
+75,
+90,
+96
+],
 "hand-language-with-official-status-in-indias-constitution": [
+70,
 80,
-80,
-80
+75
 ],
 "hand-layer-of-earths-atmosphere": [
-65,
-60,
-65
+40,
+55,
+75
 ],
 "hand-layer-of-the-earth": [
 85,
-75,
-85
-],
-"hand-leader-at-the-yalta-conference": [
-60,
-55,
-55
-],
-"hand-leader-of-the-soviet-union": [
-90,
-85,
-92
-],
-"hand-letter-in-the-nato-phonetic-alphabet": [
-90,
-85,
-92
-],
-"hand-letter-of-the-greek-alphabet": [
-92,
 90,
 95
 ],
+"hand-leader-at-the-yalta-conference": [
+35,
+45,
+45
+],
+"hand-leader-of-the-soviet-union": [
+70,
+55,
+85
+],
+"hand-letter-in-the-nato-phonetic-alphabet": [
+55,
+65,
+85
+],
+"hand-letter-of-the-greek-alphabet": [
+75,
+85,
+92
+],
 "hand-letter-used-in-roman-numerals": [
+85,
 95,
-90,
 95
 ],
 "hand-letter-worth-10-points-in-english-scrabble": [
-35,
 45,
-50
+45,
+45
 ],
 "hand-lobe-of-the-brain": [
-60,
-55,
+25,
+35,
 60
 ],
 "hand-london-airport": [
-95,
-98,
-98
+85,
+92,
+97
 ],
 "hand-london-borough": [
-85,
+45,
 80,
-93
+65
 ],
 "hand-london-underground-line": [
-92,
-88,
-90
+45,
+75,
+55
 ],
 "hand-magnetic-element": [
-80,
-80,
+65,
+75,
 85
 ],
 "hand-main-ingredient-of-hummus": [
-85,
-85,
-88
-],
-"hand-major-tectonic-plate": [
-50,
-45,
-50
-],
-"hand-mammal-that-lays-eggs": [
-75,
+70,
 75,
 75
 ],
+"hand-major-tectonic-plate": [
+35,
+70,
+45
+],
+"hand-mammal-that-lays-eggs": [
+50,
+50,
+65
+],
 "hand-mars-rover": [
-40,
-40,
-40
+30,
+30,
+45
 ],
 "hand-member-of-peppa-pigs-family": [
-95,
 92,
-95
+96,
+97
 ],
 "hand-member-of-the-addams-family": [
-90,
-88,
-92
+80,
+85,
+88
 ],
 "hand-member-of-the-camel-family": [
-55,
+30,
 50,
-70
+50
 ],
 "hand-member-of-the-fantastic-four": [
-50,
 55,
-55
+50,
+45
 ],
 "hand-member-of-the-scooby-doo-gang": [
-95,
-95,
-95
+75,
+75,
+85
 ],
 "hand-member-of-the-trotter-family-in-only-fools-and-horses": [
-70,
-85,
-85
+20,
+25,
+30
 ],
 "hand-mens-golf-major": [
-55,
-75,
-80
+25,
+30,
+40
 ],
 "hand-month-named-after-a-number": [
-60,
-55,
-85
+50,
+40,
+55
 ],
 "hand-month-named-after-a-roman-god-or-ruler": [
-85,
 55,
-80
+60,
+55
 ],
 "hand-month-with-30-days": [
-95,
-95,
-95
+92,
+92,
+96
 ],
 "hand-month-with-31-days": [
+95,
 97,
-98,
 97
 ],
 "hand-moon-of-mars": [
-10,
-12,
-20
+5,
+15,
+12
 ],
 "hand-mountain-over-8-000-metres": [
-92,
+80,
 85,
-90
+85
 ],
 "hand-national-language-of-switzerland": [
-85,
-85,
-85
-],
-"hand-national-park-in-england": [
-85,
-85,
-85
-],
-"hand-noble-gas": [
-80,
+50,
 75,
-75
-],
-"hand-noble-gas-heavier-than-argon": [
-35,
-30,
-30
-],
-"hand-ocean": [
-98,
-98,
-97
-],
-"hand-official-disney-princess": [
-96,
-93,
-93
-],
-"hand-official-language-of-the-united-nations": [
-85,
-88,
-92
-],
-"hand-one-of-africas-big-five-game-animals": [
-85,
-90,
-85
-],
-"hand-one-of-christopher-columbuss-three-ships-in-1492": [
-20,
-25,
-20
-],
-"hand-one-of-dorothys-companions-in-the-wizard-of-oz": [
-85,
-92,
-92
-],
-"hand-one-of-enid-blytons-famous-five": [
-25,
-30,
-35
-],
-"hand-one-of-henry-viiis-six-wives": [
-80,
-85,
-80
-],
-"hand-one-of-japans-four-main-islands": [
-20,
-18,
-25
-],
-"hand-one-of-jesuss-twelve-apostles": [
-70,
-85,
-75
-],
-"hand-one-of-manchester-uniteds-class-of-92": [
-75,
-92,
-85
-],
-"hand-one-of-new-york-citys-five-boroughs": [
-85,
-85,
-85
-],
-"hand-one-of-romes-five-good-emperors": [
-15,
-30,
-20
-],
-"hand-one-of-santas-reindeer": [
-90,
-95,
-92
-],
-"hand-one-of-snow-whites-seven-dwarfs-in-the-disney-film": [
-92,
-95,
-93
-],
-"hand-one-of-tenniss-big-three": [
-88,
-90,
-92
-],
-"hand-one-of-the-axis-powers-in-the-second-world-war": [
-90,
-95,
-95
-],
-"hand-one-of-the-balearic-islands": [
-80,
-90,
-95
-],
-"hand-one-of-the-canary-islands": [
-85,
-88,
 88
 ],
-"hand-one-of-the-central-powers-in-the-first-world-war": [
-70,
-75,
-80
-],
-"hand-one-of-the-channel-islands": [
-75,
-85,
-85
-],
-"hand-one-of-the-deathly-hallows-in-harry-potter": [
-65,
-50,
+"hand-national-park-in-england": [
+55,
+60,
 75
 ],
-"hand-one-of-the-five-basic-tastes": [
-95,
-90,
-92
+"hand-noble-gas": [
+60,
+85,
+95
 ],
-"hand-one-of-the-five-bennet-sisters-in-pride-and-prejudice": [
-35,
-45,
-25
-],
-"hand-one-of-the-five-books-of-the-torah": [
-65,
+"hand-noble-gas-heavier-than-argon": [
+20,
 50,
 60
 ],
+"hand-ocean": [
+97,
+97,
+98
+],
+"hand-official-disney-princess": [
+95,
+95,
+96
+],
+"hand-official-language-of-the-united-nations": [
+80,
+85,
+93
+],
+"hand-one-of-africas-big-five-game-animals": [
+75,
+85,
+85
+],
+"hand-one-of-christopher-columbuss-three-ships-in-1492": [
+8,
+10,
+10
+],
+"hand-one-of-dorothys-companions-in-the-wizard-of-oz": [
+60,
+60,
+75
+],
+"hand-one-of-enid-blytons-famous-five": [
+8,
+12,
+15
+],
+"hand-one-of-henry-viiis-six-wives": [
+80,
+75,
+85
+],
+"hand-one-of-japans-four-main-islands": [
+8,
+8,
+10
+],
+"hand-one-of-jesuss-twelve-apostles": [
+40,
+30,
+50
+],
+"hand-one-of-manchester-uniteds-class-of-92": [
+55,
+55,
+55
+],
+"hand-one-of-new-york-citys-five-boroughs": [
+70,
+65,
+88
+],
+"hand-one-of-romes-five-good-emperors": [
+4,
+6,
+7
+],
+"hand-one-of-santas-reindeer": [
+85,
+88,
+85
+],
+"hand-one-of-snow-whites-seven-dwarfs-in-the-disney-film": [
+65,
+80,
+85
+],
+"hand-one-of-tenniss-big-three": [
+55,
+55,
+85
+],
+"hand-one-of-the-axis-powers-in-the-second-world-war": [
+75,
+85,
+90
+],
+"hand-one-of-the-balearic-islands": [
+25,
+70,
+80
+],
+"hand-one-of-the-canary-islands": [
+50,
+60,
+75
+],
+"hand-one-of-the-central-powers-in-the-first-world-war": [
+55,
+55,
+70
+],
+"hand-one-of-the-channel-islands": [
+35,
+55,
+60
+],
+"hand-one-of-the-deathly-hallows-in-harry-potter": [
+40,
+45,
+75
+],
+"hand-one-of-the-five-basic-tastes": [
+85,
+92,
+92
+],
+"hand-one-of-the-five-bennet-sisters-in-pride-and-prejudice": [
+12,
+15,
+18
+],
+"hand-one-of-the-five-books-of-the-torah": [
+40,
+55,
+55
+],
 "hand-one-of-the-five-french-mother-sauces": [
-35,
-35,
-20
+15,
+30,
+8
 ],
 "hand-one-of-the-five-senses": [
 99,
@@ -4042,609 +4042,609 @@
 99
 ],
 "hand-one-of-the-five-simpsons-who-live-at-742-evergreen-terrace": [
-97,
-97,
-98
+85,
+92,
+95
 ],
 "hand-one-of-the-four-gospels": [
-60,
-75,
+45,
+45,
 70
 ],
 "hand-one-of-the-four-hobbits-in-the-fellowship-of-the-ring": [
-90,
-88,
-92
+70,
+60,
+82
 ],
 "hand-one-of-the-four-horsemen-of-the-apocalypse": [
-40,
-50,
-40
+15,
+25,
+25
 ],
 "hand-one-of-the-four-humours-of-ancient-medicine": [
 20,
-15,
-25
+40,
+35
 ],
 "hand-one-of-the-four-large-moons-of-jupiter-that-galileo-discover": [
-25,
-25,
+7,
+15,
 20
 ],
 "hand-one-of-the-four-main-characters-in-seinfeld": [
-30,
-35,
-25
+4,
+5,
+8
 ],
 "hand-one-of-the-four-original-ghostbusters": [
-10,
-25,
-25
+8,
+4,
+3
 ],
 "hand-one-of-the-great-lakes-of-north-america": [
-40,
-45,
-55
-],
-"hand-one-of-the-march-sisters-in-little-women": [
-40,
+20,
 30,
-20
-],
-"hand-one-of-the-mercury-seven-astronauts": [
-5,
-5,
-5
-],
-"hand-one-of-the-new-seven-wonders-of-the-world": [
-80,
-70,
-85
-],
-"hand-one-of-the-nine-muses-of-greek-myth": [
-6,
-3,
-6
-],
-"hand-one-of-the-original-thirteen-colonies-that-became-the-us": [
-45,
-50,
 50
 ],
+"hand-one-of-the-march-sisters-in-little-women": [
+10,
+25,
+15
+],
+"hand-one-of-the-mercury-seven-astronauts": [
+3,
+3,
+3
+],
+"hand-one-of-the-new-seven-wonders-of-the-world": [
+60,
+60,
+55
+],
+"hand-one-of-the-nine-muses-of-greek-myth": [
+2,
+3,
+5
+],
+"hand-one-of-the-original-thirteen-colonies-that-became-the-us": [
+35,
+30,
+45
+],
 "hand-one-of-the-seven-anglo-saxon-kingdoms-of-the-heptarchy": [
+10,
 20,
-22,
-30
+25
 ],
 "hand-one-of-the-seven-deadly-sins": [
-85,
-80,
+40,
+65,
 80
 ],
 "hand-one-of-the-seven-emirates-of-the-uae": [
 85,
+70,
+90
+],
+"hand-one-of-the-seven-summits-the-highest-peak-on-each-continent": [
+60,
+70,
+85
+],
+"hand-one-of-the-seven-wonders-of-the-ancient-world": [
+30,
+40,
+55
+],
+"hand-one-of-the-six-avengers-in-the-2012-film-the-avengers": [
+90,
 90,
 92
 ],
-"hand-one-of-the-seven-summits-the-highest-peak-on-each-continent": [
-70,
-85,
-88
-],
-"hand-one-of-the-seven-wonders-of-the-ancient-world": [
-55,
-70,
-60
-],
-"hand-one-of-the-six-avengers-in-the-2012-film-the-avengers": [
-93,
-92,
-93
-],
 "hand-one-of-the-six-main-characters-in-friends": [
-95,
-95,
-95
+45,
+70,
+75
 ],
 "hand-one-of-the-sports-in-the-modern-pentathlon": [
-65,
-70,
+40,
+60,
 70
 ],
 "hand-one-of-the-three-baltic-states": [
-50,
-55,
-60
+22,
+35,
+35
 ],
 "hand-one-of-the-three-graces-of-greek-myth": [
-3,
-2,
+0,
+1,
 1
 ],
 "hand-one-of-the-three-main-types-of-rock": [
-65,
 55,
-50
+70,
+85
 ],
 "hand-one-of-the-three-musketeers": [
-45,
-45,
-60
+8,
+18,
+10
 ],
 "hand-one-of-the-three-starter-pokemon-in-pokemon-red-and-blue": [
-85,
-70,
-88
+60,
+75,
+75
 ],
 "hand-one-of-the-three-tiny-bones-in-the-middle-ear": [
-30,
-35,
-20
+10,
+20,
+30
 ],
 "hand-one-of-the-three-wise-men-as-western-tradition-names-them": [
 15,
 15,
-25
+12
 ],
 "hand-one-of-the-tracy-brothers-in-thunderbirds": [
-5,
-25,
-10
+3,
+1,
+2
 ],
 "hand-one-of-the-twelve-olympian-gods-of-greek-myth": [
-85,
-85,
-88
+75,
+80,
+75
 ],
 "hand-one-of-the-two-landlocked-countries-in-south-america": [
-30,
-25,
+12,
+8,
 30
 ],
 "hand-part-of-a-plant-cell-that-animal-cells-lack": [
-75,
-60,
-65
+85,
+85,
+90
 ],
 "hand-part-of-speech": [
 85,
-85,
-80
-],
-"hand-part-of-the-blood": [
-70,
-80,
-75
-],
-"hand-particle-found-in-an-atom": [
-85,
-80,
+92,
 88
 ],
-"hand-perfect-number-under-10-000": [
-12,
-10,
-15
-],
-"hand-period-of-the-age-of-the-dinosaurs": [
+"hand-part-of-the-blood": [
+75,
 85,
+88
+],
+"hand-particle-found-in-an-atom": [
 80,
+93,
 90
 ],
-"hand-permanent-member-of-the-un-security-council": [
-80,
+"hand-perfect-number-under-10-000": [
+15,
+20,
+25
+],
+"hand-period-of-the-age-of-the-dinosaurs": [
+60,
 75,
 85
 ],
+"hand-permanent-member-of-the-un-security-council": [
+75,
+75,
+70
+],
 "hand-phase-of-the-moon": [
-92,
-92,
-95
+90,
+90,
+92
 ],
 "hand-piece-of-equipment-in-womens-artistic-gymnastics": [
-75,
-82,
+60,
+70,
 75
 ],
 "hand-place-that-has-hosted-the-winter-olympics": [
-50,
-70,
-55
+35,
+45,
+45
 ],
 "hand-planet-bigger-than-earth": [
-95,
-95,
-95
+90,
+92,
+96
 ],
 "hand-planet-in-our-solar-system": [
-99,
-99,
-99
+97,
+97,
+97
 ],
 "hand-planet-made-mostly-of-rock": [
-90,
 85,
-85
+85,
+95
 ],
 "hand-planet-that-has-no-moons": [
-40,
-35,
-45
+25,
+30,
+40
 ],
 "hand-planet-that-spins-the-opposite-way-to-most-of-the-others": [
 15,
-10,
-35
+12,
+30
 ],
 "hand-planet-with-rings": [
-92,
-92,
-88
+75,
+88,
+95
 ],
 "hand-planet-you-can-see-without-a-telescope": [
 85,
-85,
-85
+80,
+75
 ],
 "hand-plantagenet-king-of-england": [
-35,
+30,
 25,
-40
+25
 ],
 "hand-platonic-solid": [
 30,
-25,
-30
+20,
+25
 ],
 "hand-polygon-named-for-its-number-of-sides-3-to-10": [
-95,
-95,
-96
-],
-"hand-position-in-a-football-team": [
-98,
-98,
-98
-],
-"hand-precious-gemstone": [
-95,
-95,
-95
-],
-"hand-premier-league-club-in-the-2024-25-season": [
-95,
-95,
-95
-],
-"hand-president-carved-into-mount-rushmore": [
-70,
-85,
-80
-],
-"hand-primary-colour-of-light-as-in-rgb": [
-97,
-97,
+90,
+96,
 97
 ],
-"hand-prime-number-under-20": [
-97,
+"hand-position-in-a-football-team": [
 95,
-95
+98,
+97
 ],
-"hand-province-of-ireland": [
-25,
-45,
-45
-],
-"hand-queen-regnant-of-england-or-britain": [
+"hand-precious-gemstone": [
+85,
 92,
-90,
 90
 ],
-"hand-race-in-the-us-triple-crown-of-horse-racing": [
-30,
+"hand-premier-league-club-in-the-2024-25-season": [
+92,
+92,
+92
+],
+"hand-president-carved-into-mount-rushmore": [
 40,
-35
+55,
+70
+],
+"hand-primary-colour-of-light-as-in-rgb": [
+92,
+97,
+99
+],
+"hand-prime-number-under-20": [
+93,
+96,
+98
+],
+"hand-province-of-ireland": [
+8,
+15,
+40
+],
+"hand-queen-regnant-of-england-or-britain": [
+85,
+90,
+95
+],
+"hand-race-in-the-us-triple-crown-of-horse-racing": [
+10,
+20,
+15
 ],
 "hand-red-grape-of-bordeaux-wine": [
-45,
-50,
-45
+3,
+5,
+20
 ],
 "hand-region-of-italy": [
-65,
-65,
-60
+30,
+30,
+40
 ],
 "hand-roman-emperor-of-the-julio-claudian-dynasty": [
-30,
-40,
-55
+10,
+20,
+25
 ],
 "hand-romance-language": [
-65,
-60,
+35,
+45,
 60
 ],
 "hand-room-in-the-board-game-cluedo": [
-75,
-85,
-85
+60,
+65,
+55
 ],
 "hand-score-in-a-game-of-tennis": [
-85,
-92,
-97
+75,
+80,
+85
 ],
 "hand-sea-around-italy": [
-80,
-80,
-80
+50,
+55,
+70
 ],
 "hand-sea-that-borders-greece": [
-65,
-65,
-75
+50,
+50,
+60
 ],
 "hand-shakespeare-comedy": [
-65,
-70,
+40,
+50,
 55
 ],
 "hand-shakespeare-tragedy": [
+80,
 92,
-92,
-90
+92
 ],
 "hand-si-base-unit": [
+40,
 60,
-55,
-45
+70
 ],
 "hand-sign-of-the-zodiac": [
-98,
-97,
-98
+85,
+95,
+97
 ],
 "hand-simple-machine": [
-55,
-50,
-60
-],
-"hand-six-nations-winner-between-2000-and-2025": [
-85,
-85,
-88
-],
-"hand-space-shuttle-orbiter-that-flew-in-space": [
-40,
-50,
-30
-],
-"hand-special-card-in-uno": [
-90,
-88,
-90
-],
-"hand-species-of-bear": [
-95,
-95,
-92
-],
-"hand-species-of-penguin": [
-75,
-85,
-80
-],
-"hand-spice-girls-nickname-as-in-spice": [
-92,
-95,
-97
-],
-"hand-spice-in-chinese-five-spice-powder": [
-30,
-40,
-40
-],
-"hand-sport-in-the-triathlon": [
-95,
-95,
-97
-],
-"hand-square-number-under-50": [
-97,
-97,
-97
-],
-"hand-state-of-matter": [
-98,
-92,
-97
-],
-"hand-state-of-the-confederacy-in-the-american-civil-war": [
-60,
-55,
-75
-],
-"hand-state-or-territory-of-australia": [
-80,
-80,
-80
-],
-"hand-stroke-in-competitive-swimming": [
-96,
-97,
-97
-],
-"hand-stuart-monarch-of-england": [
-30,
-30,
-45
-],
-"hand-suit-in-a-standard-pack-of-playing-cards": [
-98,
-99,
-99
-],
-"hand-suit-of-the-tarots-minor-arcana": [
-12,
-12,
-8
-],
-"hand-surface-grand-slam-tennis-is-played-on": [
-92,
-92,
-93
-],
-"hand-suspect-in-the-board-game-cluedo": [
-75,
-88,
-88
-],
-"hand-symbol-on-a-playstation-controller-button": [
-97,
-97,
-98
-],
-"hand-team-in-the-nfl": [
-60,
-55,
-75
-],
-"hand-team-in-the-six-nations-rugby-championship": [
-92,
-97,
-92
-],
-"hand-team-that-has-won-the-mens-cricket-world-cup": [
-85,
-92,
-85
-],
-"hand-teenage-mutant-ninja-turtle": [
-88,
-93,
-93
-],
-"hand-teletubby": [
-88,
-80,
-92
-],
-"hand-tennis-grand-slam-tournament": [
-92,
-92,
-92
-],
-"hand-throwing-event-in-athletics": [
-92,
-90,
-92
-],
-"hand-topping-on-a-pizza-margherita": [
-95,
-95,
-92
-],
-"hand-tudor-monarch": [
-92,
-92,
-92
-],
-"hand-type-of-blood-vessel": [
-92,
-85,
-92
-],
-"hand-type-of-cloud": [
-65,
+45,
 55,
 65
 ],
-"hand-type-of-electromagnetic-radiation": [
+"hand-six-nations-winner-between-2000-and-2025": [
+50,
+60,
+92
+],
+"hand-space-shuttle-orbiter-that-flew-in-space": [
+10,
+15,
+15
+],
+"hand-special-card-in-uno": [
+88,
+90,
+92
+],
+"hand-species-of-bear": [
+92,
+93,
+95
+],
+"hand-species-of-penguin": [
+55,
+70,
+80
+],
+"hand-spice-girls-nickname-as-in-spice": [
+25,
+40,
+50
+],
+"hand-spice-in-chinese-five-spice-powder": [
+10,
+20,
+30
+],
+"hand-sport-in-the-triathlon": [
+85,
+85,
+92
+],
+"hand-square-number-under-50": [
+95,
+95,
+97
+],
+"hand-state-of-matter": [
+97,
+97,
+98
+],
+"hand-state-of-the-confederacy-in-the-american-civil-war": [
+40,
+45,
+50
+],
+"hand-state-or-territory-of-australia": [
+35,
+45,
+65
+],
+"hand-stroke-in-competitive-swimming": [
+90,
+92,
+95
+],
+"hand-stuart-monarch-of-england": [
+25,
+25,
+30
+],
+"hand-suit-in-a-standard-pack-of-playing-cards": [
+95,
+97,
+98
+],
+"hand-suit-of-the-tarots-minor-arcana": [
+8,
+15,
+15
+],
+"hand-surface-grand-slam-tennis-is-played-on": [
 75,
 75,
+90
+],
+"hand-suspect-in-the-board-game-cluedo": [
+45,
+50,
+50
+],
+"hand-symbol-on-a-playstation-controller-button": [
+96,
+95,
+98
+],
+"hand-team-in-the-nfl": [
+40,
+45,
+70
+],
+"hand-team-in-the-six-nations-rugby-championship": [
+85,
+88,
+97
+],
+"hand-team-that-has-won-the-mens-cricket-world-cup": [
+60,
+70,
 75
 ],
-"hand-type-of-human-tooth": [
-90,
+"hand-teenage-mutant-ninja-turtle": [
+75,
+75,
+85
+],
+"hand-teletubby": [
+60,
+75,
+80
+],
+"hand-tennis-grand-slam-tournament": [
+80,
+85,
+95
+],
+"hand-throwing-event-in-athletics": [
+85,
+85,
+92
+],
+"hand-topping-on-a-pizza-margherita": [
+85,
+93,
+85
+],
+"hand-tudor-monarch": [
+85,
+85,
+92
+],
+"hand-type-of-blood-vessel": [
+75,
+92,
+85
+],
+"hand-type-of-cloud": [
+40,
+80,
+75
+],
+"hand-type-of-electromagnetic-radiation": [
+70,
 80,
 85
 ],
-"hand-type-of-quadrilateral": [
-95,
+"hand-type-of-human-tooth": [
+75,
 92,
 92
 ],
+"hand-type-of-quadrilateral": [
+92,
+95,
+96
+],
 "hand-type-of-quark": [
-15,
-10,
-15
+5,
+8,
+35
 ],
 "hand-type-of-synovial-joint": [
-50,
-35,
-45
+30,
+55,
+65
 ],
 "hand-type-of-tea-from-the-tea-plant": [
+60,
 85,
-80,
-90
+75
 ],
 "hand-type-of-triangle": [
-95,
 85,
-90
+95,
+96
 ],
 "hand-us-president-before-abraham-lincoln": [
-90,
-88,
-85
+50,
+65,
+80
 ],
 "hand-us-president-who-was-assassinated": [
-85,
-92,
-90
+70,
+75,
+85
 ],
 "hand-us-state-capital": [
-60,
-60,
-60
+25,
+45,
+50
 ],
 "hand-us-state-in-new-england": [
-45,
-40,
-40
+10,
+30,
+30
 ],
 "hand-us-state-on-the-pacific-coast": [
-92,
-95,
+70,
+75,
 92
 ],
 "hand-us-state-that-borders-canada": [
-55,
-65,
-70
+40,
+45,
+50
 ],
 "hand-us-state-that-borders-mexico": [
-90,
+75,
 85,
 85
 ],
 "hand-us-state-whose-name-begins-with-new": [
-97,
+85,
 95,
 97
 ],
 "hand-virtue-among-the-seven-heavenly-virtues": [
-40,
-40,
-55
+20,
+35,
+25
 ],
 "hand-vitamin-by-its-letter": [
-98,
-97,
-96
+85,
+95,
+97
 ],
 "hand-vowel-in-the-english-alphabet": [
 99,
@@ -4652,1054 +4652,1054 @@
 99
 ],
 "hand-weapon-in-the-board-game-cluedo": [
+50,
+55,
+55
+],
+"hand-whisky-region-of-scotland": [
+5,
+6,
+4
+],
+"hand-wimbledon-mens-singles-champion-of-the-1980s": [
+3,
+4,
+3
+],
+"hand-wimbledon-mens-singles-champion-of-the-1990s": [
+5,
+7,
+7
+],
+"hand-wimbledon-mens-singles-champion-of-the-2000s": [
+45,
+50,
+80
+],
+"hand-wimbledon-mens-singles-champion-of-the-2010s": [
+60,
+75,
+85
+],
+"hand-wimbledon-womens-singles-champion-of-the-1990s": [
+4,
+3,
+4
+],
+"hand-wimbledon-womens-singles-champion-of-the-2000s": [
+45,
+35,
+50
+],
+"language-albanian": [
 70,
+92,
+88
+],
+"language-arabic": [
+75,
+75,
+90
+],
+"language-dutch": [
+60,
+75,
+70
+],
+"language-english": [
+90,
+85,
+96
+],
+"language-french": [
+90,
+95,
+98
+],
+"language-german": [
+95,
+85,
+96
+],
+"language-guarani": [
+3,
+8,
+7
+],
+"language-italian": [
+75,
+95,
+97
+],
+"language-korean": [
+90,
+95,
+96
+],
+"language-malay": [
+55,
 88,
 85
 ],
-"hand-whisky-region-of-scotland": [
-25,
-40,
-50
+"language-portuguese": [
+80,
+95,
+96
 ],
-"hand-wimbledon-mens-singles-champion-of-the-1980s": [
-25,
-45,
-40
+"language-romanian": [
+80,
+75,
+85
 ],
-"hand-wimbledon-mens-singles-champion-of-the-1990s": [
-25,
-50,
-45
-],
-"hand-wimbledon-mens-singles-champion-of-the-2000s": [
+"language-russian": [
 85,
-85,
-88
+95,
+95
 ],
-"hand-wimbledon-mens-singles-champion-of-the-2010s": [
-92,
-92,
-92
-],
-"hand-wimbledon-womens-singles-champion-of-the-1990s": [
-15,
-40,
-25
-],
-"hand-wimbledon-womens-singles-champion-of-the-2000s": [
+"language-serbian": [
 70,
 70,
 75
 ],
-"language-albanian": [
-92,
-92,
-92
-],
-"language-arabic": [
-92,
-90,
-92
-],
-"language-dutch": [
-80,
-85,
-90
-],
-"language-english": [
-95,
-95,
-95
-],
-"language-french": [
-97,
-98,
-95
-],
-"language-german": [
-92,
-95,
-92
-],
-"language-guarani": [
-12,
-15,
-15
-],
-"language-italian": [
-98,
-97,
-97
-],
-"language-korean": [
-95,
-95,
-92
-],
-"language-malay": [
-90,
-90,
-90
-],
-"language-portuguese": [
-97,
-95,
-97
-],
-"language-romanian": [
-92,
-90,
-92
-],
-"language-russian": [
-95,
-97,
-95
-],
-"language-serbian": [
-75,
-85,
-85
-],
 "language-spanish": [
-95,
-95,
-95
+88,
+92,
+96
 ],
 "language-swedish": [
-97,
+75,
 95,
-97
+98
 ],
 "language-tamil": [
-25,
-25,
-35
+12,
+12,
+12
 ],
 "language-turkish": [
+75,
 90,
-92,
 90
 ],
 "moon-jupiter": [
-40,
-30,
-45
+15,
+20,
+40
 ],
 "moon-neptune": [
-5,
-8,
-6
+2,
+4,
+5
 ],
 "moon-saturn": [
-30,
+15,
 25,
-30
+15
 ],
 "moon-uranus": [
 2,
 2,
-3
+2
 ],
 "nobel-a-british-winner-of-the-nobel-peace-prize": [
-5,
-6,
-6
+3,
+1,
+3
 ],
 "nobel-a-british-winner-of-the-nobel-prize-in-chemistry": [
 1,
-2,
-2
+1,
+1
 ],
 "nobel-a-british-winner-of-the-nobel-prize-in-literature": [
-10,
-12,
-12
+6,
+6,
+6
 ],
 "nobel-a-british-winner-of-the-nobel-prize-in-physics": [
-5,
-8,
-8
+3,
+6,
+5
 ],
 "nobel-a-french-winner-of-the-nobel-prize-in-literature": [
-10,
-12,
-10
+1,
+3,
+4
 ],
 "nobel-a-german-winner-of-the-nobel-prize-in-literature": [
-3,
-3,
-3
+1,
+1,
+2
 ],
 "nobel-a-german-winner-of-the-nobel-prize-in-physics": [
-55,
-45,
-40
-],
-"nobel-an-american-winner-of-the-nobel-peace-prize": [
-60,
-55,
+25,
+35,
 55
 ],
+"nobel-an-american-winner-of-the-nobel-peace-prize": [
+40,
+35,
+40
+],
 "nobel-an-american-winner-of-the-nobel-prize-in-literature": [
-20,
-20,
-25
+4,
+10,
+12
 ],
 "nobel-an-irish-winner-of-the-nobel-prize-in-literature": [
-15,
-12,
-8
+2,
+5,
+10
 ],
 "office-a-chancellor-of-the-exchequer-since-1945": [
-60,
-70,
-70
+30,
+30,
+40
 ],
 "office-a-first-minister-of-scotland": [
-65,
-75,
-80
+15,
+30,
+40
 ],
 "office-a-leader-of-the-labour-party-uk": [
-95,
-95,
-97
+50,
+75,
+85
 ],
 "office-a-mayor-of-london": [
-92,
-95,
-92
+80,
+80,
+80
 ],
 "office-a-pope-since-1900": [
-85,
-85,
+45,
+60,
 75
 ],
 "office-a-president-of-brazil-since-1985": [
-30,
-25,
-35
+3,
+6,
+20
 ],
 "office-a-president-of-france": [
-88,
-85,
-82
+50,
+70,
+88
 ],
 "office-a-president-of-ireland": [
-15,
-20,
-15
+2,
+3,
+7
 ],
 "office-a-president-of-russia": [
-97,
-97,
-97
+90,
+85,
+95
 ],
 "office-a-president-of-south-africa": [
-85,
-90,
-90
+65,
+80,
+80
 ],
 "office-a-president-of-the-european-commission": [
-25,
-25,
-30
+6,
+6,
+8
 ],
 "office-a-president-of-the-united-states": [
-99,
+97,
 97,
 98
 ],
 "office-a-prime-minister-of-australia": [
-25,
-40,
-40
+3,
+6,
+12
 ],
 "office-a-prime-minister-of-canada": [
-65,
-55,
-55
+25,
+35,
+50
 ],
 "office-a-prime-minister-of-india": [
-55,
-55,
+30,
+30,
 45
 ],
 "office-a-prime-minister-of-italy-since-1990": [
-35,
-45,
-40
+5,
+20,
+20
 ],
 "office-a-prime-minister-of-japan-since-2000": [
-15,
-8,
-12
+3,
+4,
+6
 ],
 "office-a-prime-minister-of-new-zealand-since-1945": [
-45,
-55,
-45
+8,
+20,
+35
 ],
 "office-a-secretary-general-of-the-united-nations": [
-30,
-45,
-30
+8,
+7,
+10
 ],
 "office-a-taoiseach-of-ireland": [
-15,
-25,
-25
+2,
+3,
+6
 ],
 "office-a-uk-prime-minister": [
-98,
-97,
-98
+95,
+95,
+96
 ],
 "office-a-uk-prime-minister-of-the-19th-century": [
-30,
-30,
-30
+12,
+10,
+15
 ],
 "office-a-uk-prime-minister-since-1945": [
-96,
-98,
+92,
+95,
 97
 ],
 "office-a-us-president-of-the-19th-century": [
-85,
-85,
-80
+40,
+55,
+70
 ],
 "office-a-us-president-of-the-20th-century": [
-85,
-85,
-85
+30,
+60,
+65
 ],
 "office-a-vice-president-of-the-united-states": [
+45,
 60,
-70,
-80
+65
 ],
 "office-an-archbishop-of-canterbury-since-1900": [
-15,
-15,
-15
+2,
+5,
+6
 ],
 "opera-arthur-sullivan": [
-12,
-15,
-12
+3,
+4,
+3
 ],
 "opera-benjamin-britten": [
-4,
-3,
-4
+1,
+1,
+1
 ],
 "opera-gaetano-donizetti": [
 0,
-2,
-1
+0,
+0
 ],
 "opera-george-frideric-handel": [
-2,
-3,
-3
+0,
+0,
+1
 ],
 "opera-georges-bizet": [
-22,
-35,
-20
+8,
+8,
+10
 ],
 "opera-giacomo-puccini": [
-15,
-20,
-12
+4,
+6,
+4
 ],
 "opera-gioachino-rossini": [
-12,
-15,
-12
+2,
+6,
+4
 ],
 "opera-giuseppe-verdi": [
-15,
-12,
-15
+3,
+3,
+4
 ],
 "opera-pyotr-ilyich-tchaikovsky": [
-40,
-50,
-30
+8,
+15,
+25
 ],
 "opera-richard-strauss": [
-3,
-3,
-3
+1,
+1,
+1
 ],
 "opera-richard-wagner": [
-8,
-10,
-8
+2,
+3,
+2
 ],
 "opera-wolfgang-amadeus-mozart": [
-25,
-25,
-15
+6,
+5,
+10
 ],
 "org-a-country-in-the-g20": [
-92,
-92,
-95
+75,
+85,
+92
 ],
 "org-a-country-in-the-g7": [
-85,
-85,
-85
-],
-"org-a-country-that-uses-the-euro": [
-95,
-97,
-96
-],
-"org-a-full-member-of-mercosur": [
-30,
-45,
-55
-],
-"org-a-member-country-of-brics": [
 70,
-65,
-70
-],
-"org-a-member-country-of-nato": [
-95,
-95,
-92
-],
-"org-a-member-country-of-opec": [
-65,
-70,
-85
-],
-"org-a-member-country-of-the-commonwealth-of-nations": [
-85,
-90,
-92
-],
-"org-a-member-of-the-european-free-trade-association-efta": [
-35,
-40,
-40
-],
-"org-a-member-state-of-asean": [
-40,
-40,
-55
-],
-"org-a-member-state-of-the-arab-league": [
-75,
-75,
-85
-],
-"org-a-member-state-of-the-european-union": [
-97,
-97,
-98
-],
-"org-a-member-state-of-the-gulf-cooperation-council": [
-55,
 70,
 80
 ],
-"org-a-nordic-country": [
-95,
+"org-a-country-that-uses-the-euro": [
+85,
 92,
+95
+],
+"org-a-full-member-of-mercosur": [
+12,
+25,
+50
+],
+"org-a-member-country-of-brics": [
+25,
+50,
+35
+],
+"org-a-member-country-of-nato": [
+75,
+85,
 92
 ],
+"org-a-member-country-of-opec": [
+30,
+45,
+50
+],
+"org-a-member-country-of-the-commonwealth-of-nations": [
+70,
+80,
+90
+],
+"org-a-member-of-the-european-free-trade-association-efta": [
+8,
+20,
+25
+],
+"org-a-member-state-of-asean": [
+15,
+30,
+40
+],
+"org-a-member-state-of-the-arab-league": [
+70,
+70,
+85
+],
+"org-a-member-state-of-the-european-union": [
+92,
+96,
+98
+],
+"org-a-member-state-of-the-gulf-cooperation-council": [
+30,
+45,
+60
+],
+"org-a-nordic-country": [
+80,
+80,
+85
+],
 "oscar-academy-award-for-best-actor-1930": [
+1,
+0,
+1
+],
+"oscar-academy-award-for-best-actor-1940": [
+0,
+1,
+1
+],
+"oscar-academy-award-for-best-actor-1950": [
+2,
+2,
+2
+],
+"oscar-academy-award-for-best-actor-1960": [
+1,
+1,
+1
+],
+"oscar-academy-award-for-best-actor-1970": [
+1,
+2,
+3
+],
+"oscar-academy-award-for-best-actor-1980": [
+1,
+2,
+2
+],
+"oscar-academy-award-for-best-actor-1990": [
+5,
+10,
+8
+],
+"oscar-academy-award-for-best-actor-2000": [
+4,
+4,
+5
+],
+"oscar-academy-award-for-best-actor-2010": [
+25,
+40,
+40
+],
+"oscar-academy-award-for-best-actor-2020": [
+15,
+25,
+40
+],
+"oscar-academy-award-for-best-actress-1930": [
+2,
+2,
+2
+],
+"oscar-academy-award-for-best-actress-1940": [
+1,
+1,
+1
+],
+"oscar-academy-award-for-best-actress-1950": [
+2,
+1,
+3
+],
+"oscar-academy-award-for-best-actress-1960": [
+2,
+2,
+2
+],
+"oscar-academy-award-for-best-actress-1970": [
+0,
+1,
+2
+],
+"oscar-academy-award-for-best-actress-1980": [
+3,
+4,
+4
+],
+"oscar-academy-award-for-best-actress-1990": [
+2,
+2,
+3
+],
+"oscar-academy-award-for-best-actress-2000": [
 3,
 5,
 4
 ],
-"oscar-academy-award-for-best-actor-1940": [
-4,
-4,
-4
-],
-"oscar-academy-award-for-best-actor-1950": [
-8,
-5,
-15
-],
-"oscar-academy-award-for-best-actor-1960": [
-4,
-5,
-5
-],
-"oscar-academy-award-for-best-actor-1970": [
-10,
-10,
-10
-],
-"oscar-academy-award-for-best-actor-1980": [
-8,
-12,
-8
-],
-"oscar-academy-award-for-best-actor-1990": [
-25,
-40,
-40
-],
-"oscar-academy-award-for-best-actor-2000": [
-20,
-20,
-25
-],
-"oscar-academy-award-for-best-actor-2010": [
-50,
-40,
-45
-],
-"oscar-academy-award-for-best-actor-2020": [
-40,
-50,
-45
-],
-"oscar-academy-award-for-best-actress-1930": [
-4,
-10,
-5
-],
-"oscar-academy-award-for-best-actress-1940": [
-4,
-7,
-5
-],
-"oscar-academy-award-for-best-actress-1950": [
-8,
-8,
-8
-],
-"oscar-academy-award-for-best-actress-1960": [
-4,
-6,
-4
-],
-"oscar-academy-award-for-best-actress-1970": [
-5,
-6,
-5
-],
-"oscar-academy-award-for-best-actress-1980": [
-15,
-15,
-8
-],
-"oscar-academy-award-for-best-actress-1990": [
-8,
-12,
-15
-],
-"oscar-academy-award-for-best-actress-2000": [
-18,
-35,
-20
-],
 "oscar-academy-award-for-best-actress-2010": [
-30,
-45,
-40
+15,
+15,
+30
 ],
 "oscar-academy-award-for-best-actress-2020": [
-25,
-35,
+6,
+12,
 20
 ],
 "oscar-academy-award-for-best-director-1930": [
-2,
-3,
-3
+1,
+1,
+1
 ],
 "oscar-academy-award-for-best-director-1940": [
-3,
-4,
-4
+1,
+1,
+1
 ],
 "oscar-academy-award-for-best-director-1950": [
+1,
+0,
+1
+],
+"oscar-academy-award-for-best-director-1960": [
+1,
+1,
+1
+],
+"oscar-academy-award-for-best-director-1970": [
 2,
+4,
+3
+],
+"oscar-academy-award-for-best-director-1980": [
+1,
+0,
+1
+],
+"oscar-academy-award-for-best-director-1990": [
+4,
+15,
+8
+],
+"oscar-academy-award-for-best-director-2000": [
+5,
+8,
+8
+],
+"oscar-academy-award-for-best-director-2010": [
+4,
+6,
+6
+],
+"oscar-academy-award-for-best-director-2020": [
+8,
+15,
+35
+],
+"oscar-academy-award-for-best-picture-1930": [
+3,
+4,
+5
+],
+"oscar-academy-award-for-best-picture-1940": [
+3,
 4,
 4
 ],
-"oscar-academy-award-for-best-director-1960": [
+"oscar-academy-award-for-best-picture-1950": [
+1,
 2,
-3,
-2
-],
-"oscar-academy-award-for-best-director-1970": [
-8,
-18,
-8
-],
-"oscar-academy-award-for-best-director-1980": [
-2,
-3,
 4
 ],
-"oscar-academy-award-for-best-director-1990": [
-25,
-40,
-45
-],
-"oscar-academy-award-for-best-director-2000": [
-18,
-30,
-12
-],
-"oscar-academy-award-for-best-director-2010": [
-12,
-20,
-12
-],
-"oscar-academy-award-for-best-director-2020": [
-40,
-25,
-45
-],
-"oscar-academy-award-for-best-picture-1930": [
-12,
-15,
-8
-],
-"oscar-academy-award-for-best-picture-1940": [
-12,
-15,
-25
-],
-"oscar-academy-award-for-best-picture-1950": [
-7,
-8,
-8
-],
 "oscar-academy-award-for-best-picture-1960": [
-15,
-25,
-10
+3,
+4,
+4
 ],
 "oscar-academy-award-for-best-picture-1970": [
-30,
-35,
-40
+6,
+6,
+12
 ],
 "oscar-academy-award-for-best-picture-1980": [
-15,
+3,
+3,
+5
+],
+"oscar-academy-award-for-best-picture-1990": [
+25,
+30,
+40
+],
+"oscar-academy-award-for-best-picture-2000": [
+8,
 15,
 25
 ],
-"oscar-academy-award-for-best-picture-1990": [
-55,
-65,
-55
-],
-"oscar-academy-award-for-best-picture-2000": [
-40,
-45,
-55
-],
 "oscar-academy-award-for-best-picture-2010": [
-25,
-45,
-30
+8,
+10,
+20
 ],
 "oscar-academy-award-for-best-picture-2020": [
-60,
-45,
+25,
+35,
 55
 ],
 "oscar-academy-award-for-best-supporting-actor-1940": [
+0,
+0,
+0
+],
+"oscar-academy-award-for-best-supporting-actor-1950": [
 1,
 1,
 1
-],
-"oscar-academy-award-for-best-supporting-actor-1950": [
-3,
-3,
-2
 ],
 "oscar-academy-award-for-best-supporting-actor-1960": [
 1,
-2,
-2
+0,
+1
 ],
 "oscar-academy-award-for-best-supporting-actor-1970": [
-8,
-8,
-5
-],
-"oscar-academy-award-for-best-supporting-actor-1980": [
-4,
-5,
-3
-],
-"oscar-academy-award-for-best-supporting-actor-1990": [
-8,
-10,
-10
-],
-"oscar-academy-award-for-best-supporting-actor-2000": [
-20,
-15,
-15
-],
-"oscar-academy-award-for-best-supporting-actor-2010": [
-20,
-15,
-25
-],
-"oscar-academy-award-for-best-supporting-actor-2020": [
-18,
-20,
-15
-],
-"oscar-academy-award-for-best-supporting-actress-1940": [
-1,
-1,
-1
-],
-"oscar-academy-award-for-best-supporting-actress-1950": [
-1,
-2,
-1
-],
-"oscar-academy-award-for-best-supporting-actress-1960": [
 2,
 3,
-2
-],
-"oscar-academy-award-for-best-supporting-actress-1970": [
-2,
-3,
-3
-],
-"oscar-academy-award-for-best-supporting-actress-1980": [
-3,
-5,
 4
 ],
-"oscar-academy-award-for-best-supporting-actress-1990": [
-8,
-8,
-10
+"oscar-academy-award-for-best-supporting-actor-1980": [
+1,
+1,
+2
 ],
-"oscar-academy-award-for-best-supporting-actress-2000": [
-4,
-8,
-10
+"oscar-academy-award-for-best-supporting-actor-1990": [
+2,
+3,
+3
 ],
-"oscar-academy-award-for-best-supporting-actress-2010": [
-15,
-15,
-10
-],
-"oscar-academy-award-for-best-supporting-actress-2020": [
-10,
+"oscar-academy-award-for-best-supporting-actor-2000": [
+6,
 12,
 8
 ],
-"painter-andy-warhol": [
-45,
-50,
-50
-],
-"painter-caravaggio": [
-2,
+"oscar-academy-award-for-best-supporting-actor-2010": [
 3,
-3
-],
-"painter-claude-monet": [
-30,
-35,
-50
-],
-"painter-david-hockney": [
 5,
-8,
+6
+],
+"oscar-academy-award-for-best-supporting-actor-2020": [
+12,
+12,
 10
 ],
-"painter-diego-velazquez": [
-2,
-4,
-3
+"oscar-academy-award-for-best-supporting-actress-1940": [
+0,
+0,
+0
 ],
-"painter-edgar-degas": [
-4,
-5,
-3
+"oscar-academy-award-for-best-supporting-actress-1950": [
+0,
+0,
+1
 ],
-"painter-edvard-munch": [
-45,
-40,
-40
+"oscar-academy-award-for-best-supporting-actress-1960": [
+1,
+1,
+1
 ],
-"painter-edward-hopper": [
-8,
-10,
-10
-],
-"painter-francisco-goya": [
-2,
-3,
-3
-],
-"painter-frida-kahlo": [
-7,
-4,
-3
-],
-"painter-georges-seurat": [
-3,
-5,
+"oscar-academy-award-for-best-supporting-actress-1970": [
+1,
+1,
 2
 ],
-"painter-grant-wood": [
-8,
-12,
-5
+"oscar-academy-award-for-best-supporting-actress-1980": [
+2,
+1,
+2
 ],
-"painter-gustav-klimt": [
-30,
-25,
-30
-],
-"painter-henri-matisse": [
-4,
-5,
+"oscar-academy-award-for-best-supporting-actress-1990": [
+2,
+2,
 3
 ],
-"painter-hieronymus-bosch": [
+"oscar-academy-award-for-best-supporting-actress-2000": [
+2,
 3,
-5,
+3
+],
+"oscar-academy-award-for-best-supporting-actress-2010": [
+3,
+6,
+5
+],
+"oscar-academy-award-for-best-supporting-actress-2020": [
+4,
+6,
 4
 ],
-"painter-j-m-w-turner": [
-5,
+"painter-andy-warhol": [
+15,
+30,
+30
+],
+"painter-caravaggio": [
+1,
+1,
+1
+],
+"painter-claude-monet": [
+10,
+25,
+25
+],
+"painter-david-hockney": [
+3,
+2,
+3
+],
+"painter-diego-velazquez": [
+1,
+1,
+1
+],
+"painter-edgar-degas": [
+0,
+2,
+2
+],
+"painter-edvard-munch": [
+25,
+10,
+15
+],
+"painter-edward-hopper": [
+2,
+3,
+4
+],
+"painter-francisco-goya": [
+1,
+1,
+1
+],
+"painter-frida-kahlo": [
+2,
+2,
+2
+],
+"painter-georges-seurat": [
+1,
+2,
+3
+],
+"painter-grant-wood": [
+1,
+1,
+2
+],
+"painter-gustav-klimt": [
+4,
 6,
+10
+],
+"painter-henri-matisse": [
+2,
+2,
+2
+],
+"painter-hieronymus-bosch": [
+1,
+1,
+2
+],
+"painter-j-m-w-turner": [
+2,
+3,
 3
 ],
 "painter-jackson-pollock": [
-3,
-3,
-3
+1,
+1,
+1
 ],
 "painter-jan-van-eyck": [
-4,
+1,
+1,
+2
+],
+"painter-johannes-vermeer": [
+15,
+15,
+20
+],
+"painter-john-constable": [
+3,
+6,
+10
+],
+"painter-l-s-lowry": [
+2,
 5,
 3
 ],
-"painter-johannes-vermeer": [
-30,
-35,
-35
-],
-"painter-john-constable": [
-18,
-30,
-30
-],
-"painter-l-s-lowry": [
-5,
-12,
-7
-],
 "painter-leonardo-da-vinci": [
-97,
-95,
+90,
+90,
 95
 ],
 "painter-pablo-picasso": [
-30,
-35,
-35
+12,
+12,
+25
 ],
 "painter-paul-cezanne": [
-4,
-4,
+1,
+1,
 3
 ],
 "painter-pierre-auguste-renoir": [
-3,
-3,
-3
+1,
+1,
+1
 ],
 "painter-pieter-bruegel-the-elder": [
 1,
-3,
-2
+1,
+1
 ],
 "painter-raphael": [
-6,
-4,
-3
+2,
+2,
+2
 ],
 "painter-rembrandt": [
-6,
-15,
-12
+2,
+3,
+4
 ],
 "painter-rene-magritte": [
-4,
-4,
-3
+1,
+1,
+2
 ],
 "painter-salvador-dali": [
-12,
-15,
-12
+5,
+6,
+6
 ],
 "painter-sandro-botticelli": [
-30,
-30,
-35
+6,
+15,
+20
 ],
 "painter-thomas-gainsborough": [
-6,
-8,
-12
+2,
+2,
+4
 ],
 "painter-titian": [
 1,
-3,
-2
+1,
+1
 ],
 "painter-vincent-van-gogh": [
-85,
-75,
-75
+45,
+60,
+65
 ],
 "painter-william-hogarth": [
-3,
-5,
-4
+0,
+1,
+2
 ],
 "river-amazon-river": [
-88,
-92,
-88
+75,
+75,
+92
 ],
 "river-brahmaputra-river": [
-50,
+40,
 45,
-40
+45
 ],
 "river-colorado-river": [
+70,
 75,
-85,
 85
 ],
 "river-congo-river": [
-75,
-60,
+50,
+55,
 75
 ],
 "river-danube": [
+30,
 55,
-60,
-70
+55
 ],
 "river-dnieper": [
 45,
-30,
-50
+40,
+40
 ],
 "river-douro": [
-45,
-40,
-55
+25,
+30,
+45
 ],
 "river-drava": [
 8,
-12,
+5,
 15
 ],
 "river-elbe": [
-40,
-55,
-55
+25,
+45,
+50
 ],
 "river-euphrates": [
-45,
-55,
-50
+20,
+20,
+45
 ],
 "river-indus-river": [
-55,
-70,
-60
+50,
+45,
+65
 ],
 "river-jordan-river": [
-70,
-65,
-70
+60,
+60,
+60
 ],
 "river-limpopo-river": [
-20,
-35,
-35
+25,
+15,
+40
 ],
 "river-mekong": [
-50,
-50,
-50
+35,
+40,
+35
 ],
 "river-meuse": [
+10,
 40,
-35,
-55
+35
 ],
 "river-moselle": [
-45,
+25,
 35,
 50
 ],
 "river-niger-river": [
-60,
-60,
+45,
+65,
 70
 ],
 "river-nile": [
-90,
-90,
+85,
+85,
 92
 ],
 "river-oder": [
-40,
+20,
 30,
-40
+25
 ],
 "river-orange-river": [
-25,
-35,
+20,
+20,
 30
 ],
 "river-parana-river": [
+15,
 40,
-40,
-50
+40
 ],
 "river-rhine": [
-70,
-85,
-85
+50,
+55,
+70
 ],
 "river-rhone": [
+40,
 75,
-85,
-85
+75
 ],
 "river-rio-grande": [
-75,
-80,
-80
+40,
+55,
+70
 ],
 "river-salween-river": [
 15,
@@ -5707,364 +5707,364 @@
 25
 ],
 "river-sava": [
-15,
-15,
-20
+5,
+8,
+12
 ],
 "river-senegal-river": [
+35,
 45,
-55,
 60
 ],
 "river-tagus": [
 50,
-60,
-45
+50,
+60
 ],
 "river-tigris": [
+25,
 45,
-45,
-50
+45
 ],
 "river-zambezi": [
-30,
-35,
+18,
+25,
 30
 ],
 "studio-aardman-animations": [
-70,
-70,
-75
+45,
+50,
+50
 ],
 "studio-dreamworks-animation": [
-92,
-85,
+75,
+80,
 85
 ],
 "studio-ealing-studios": [
-5,
-8,
-8
+1,
+2,
+2
 ],
 "studio-hammer-film-productions": [
-10,
-20,
-15
+2,
+4,
+2
 ],
 "studio-illumination-company": [
-85,
 75,
-90
+88,
+85
 ],
 "studio-pixar": [
-95,
-93,
+90,
+88,
 93
 ],
 "studio-studio-ghibli": [
-50,
-30,
-60
-],
-"studio-walt-disney-animation-studios": [
-92,
-95,
-93
-],
-"studio-working-title-films": [
-15,
-20,
-20
-],
-"us-border-alabama": [
-45,
+35,
 45,
 50
 ],
-"us-border-arizona": [
-65,
-65,
-70
+"studio-walt-disney-animation-studios": [
+93,
+92,
+92
 ],
-"us-border-arkansas": [
+"studio-working-title-films": [
+3,
+3,
+8
+],
+"us-border-alabama": [
+25,
 30,
-45,
-40
+45
 ],
-"us-border-california": [
-60,
-65,
+"us-border-arizona": [
+40,
+45,
 65
 ],
-"us-border-colorado": [
-35,
-40,
+"us-border-arkansas": [
+25,
+25,
 35
 ],
-"us-border-connecticut": [
-30,
+"us-border-california": [
+25,
 45,
 45
 ],
-"us-border-delaware": [
+"us-border-colorado": [
 15,
 25,
-20
+40
+],
+"us-border-connecticut": [
+20,
+15,
+35
+],
+"us-border-delaware": [
+5,
+4,
+15
 ],
 "us-border-florida": [
-45,
-50,
-45
+12,
+22,
+30
 ],
 "us-border-georgia": [
-40,
-40,
+25,
+30,
 45
 ],
 "us-border-idaho": [
+10,
 20,
-25,
-30
-],
-"us-border-illinois": [
-25,
-40,
-30
-],
-"us-border-indiana": [
-25,
-40,
-55
-],
-"us-border-iowa": [
-25,
-25,
 25
 ],
+"us-border-illinois": [
+8,
+8,
+15
+],
+"us-border-indiana": [
+15,
+30,
+20
+],
+"us-border-iowa": [
+12,
+12,
+12
+],
 "us-border-kansas": [
+10,
 30,
-30,
-40
+15
 ],
 "us-border-kentucky": [
-35,
-35,
-35
+15,
+20,
+25
 ],
 "us-border-louisiana": [
-40,
-60,
-60
-],
-"us-border-maryland": [
-35,
-35,
-30
-],
-"us-border-massachusetts": [
-40,
-35,
-45
-],
-"us-border-michigan": [
-30,
-30,
-35
-],
-"us-border-minnesota": [
 20,
-25,
-20
-],
-"us-border-mississippi": [
-35,
-40,
+30,
 40
 ],
-"us-border-missouri": [
-30,
-40,
-50
+"us-border-maryland": [
+8,
+6,
+15
 ],
-"us-border-montana": [
+"us-border-massachusetts": [
+20,
 25,
-30,
-20
+35
 ],
-"us-border-nebraska": [
-25,
-30,
+"us-border-michigan": [
+18,
+20,
 30
 ],
+"us-border-minnesota": [
+10,
+12,
+12
+],
+"us-border-mississippi": [
+18,
+15,
+30
+],
+"us-border-missouri": [
+12,
+35,
+25
+],
+"us-border-montana": [
+10,
+10,
+15
+],
+"us-border-nebraska": [
+12,
+15,
+25
+],
 "us-border-nevada": [
-60,
-60,
+30,
+40,
 55
 ],
 "us-border-new-hampshire": [
-25,
-30,
-25
+12,
+15,
+15
 ],
 "us-border-new-jersey": [
-55,
-55,
+35,
+50,
 55
 ],
 "us-border-new-mexico": [
-55,
-65,
-70
+25,
+30,
+55
 ],
 "us-border-new-york": [
-55,
-60,
+25,
+45,
 55
 ],
 "us-border-north-carolina": [
-55,
-50,
-45
+25,
+35,
+55
 ],
 "us-border-north-dakota": [
+40,
 65,
-60,
-70
+40
 ],
 "us-border-ohio": [
-40,
-40,
-35
+12,
+25,
+25
 ],
 "us-border-oklahoma": [
-55,
-55,
-60
+20,
+35,
+50
 ],
 "us-border-oregon": [
-55,
-55,
-65
+30,
+45,
+40
 ],
 "us-border-pennsylvania": [
-50,
-45,
+25,
+35,
 45
 ],
 "us-border-rhode-island": [
-15,
-20,
-18
+5,
+8,
+10
 ],
 "us-border-south-carolina": [
-70,
-70,
-75
+30,
+55,
+50
 ],
 "us-border-south-dakota": [
-45,
-45,
-55
+25,
+50,
+45
 ],
 "us-border-tennessee": [
-35,
-45,
-50
+15,
+30,
+35
 ],
 "us-border-texas": [
-45,
-50,
-55
+30,
+35,
+45
 ],
 "us-border-utah": [
+15,
 30,
-45,
-50
+25
 ],
 "us-border-vermont": [
-25,
-25,
+10,
+12,
 20
 ],
 "us-border-virginia": [
+30,
 40,
-45,
-65
+40
 ],
 "us-border-washington": [
-40,
-40,
-40
-],
-"us-border-west-virginia": [
-55,
-55,
-50
-],
-"us-border-wisconsin": [
-20,
-35,
+15,
+30,
 20
 ],
-"us-border-wyoming": [
+"us-border-west-virginia": [
+30,
 25,
-35,
 40
 ],
+"us-border-wisconsin": [
+5,
+4,
+12
+],
+"us-border-wyoming": [
+10,
+25,
+12
+],
 "us-letter-a": [
-92,
-92,
-93
+75,
+80,
+88
 ],
 "us-letter-c": [
-97,
-97,
+85,
+96,
 97
 ],
 "us-letter-i": [
-70,
-75,
-80
-],
-"us-letter-k": [
-85,
-75,
-85
-],
-"us-letter-m": [
-92,
-90,
-92
-],
-"us-letter-n": [
-92,
-95,
-92
-],
-"us-letter-o": [
-85,
-85,
-88
-],
-"us-letter-s": [
-65,
-85,
-45
-],
-"us-letter-t": [
-95,
-97,
-97
-],
-"us-letter-v": [
-85,
-80,
+35,
+55,
 75
 ],
-"us-letter-w": [
+"us-letter-k": [
+40,
+75,
+75
+],
+"us-letter-m": [
+55,
+70,
+75
+],
+"us-letter-n": [
+75,
 92,
-85,
+95
+],
+"us-letter-o": [
+60,
+55,
 90
+],
+"us-letter-s": [
+35,
+30,
+40
+],
+"us-letter-t": [
+85,
+95,
+95
+],
+"us-letter-v": [
+65,
+45,
+80
+],
+"us-letter-w": [
+50,
+88,
+85
 ]
 }
 }

@@ -206,11 +206,19 @@ Players found the order wrong: "A book by Jane Austen" came second on 9 December
 - **Surnames count.** For questions about people, a surname on its own is accepted when no other answer shares it ("Gilmour", but not "Gallagher").
 - **Answer lists checked by AI.** Every question from 9 December, and the practice pool, was audited by AI for missing right answers and common alternative names. A second, independent AI pass verified each proposal, and only additions both passes agreed on were added.
 
-## 14. Removed
+## 14. Rated for teenagers, and no giveaways (from 10 December)
+
+The 18-to-35 ratings still put questions in the wrong order for the people actually playing, who are at school. The Bennet sisters came 17th, but they were harder than the middle-ear bones in 19th, which every GCSE pupil has learned.
+
+- **Re-rated.** All 1,213 questions were rated again by three independent AI raters, each picturing a UK pupil aged 14, 16 or 17. Every day from 10 December was re-dealt on the new ratings. 9 December was left alone because people are playing it. The bank now runs to 31 December.
+- **No giveaways.** Two questions on the same day can no longer share an answer when either has twelve answers or fewer. On 9 December "A book in The Chronicles of Narnia" (round 7) hands you "A book by C. S. Lewis" (round 12). That can't happen on later days.
+- **Leaderboard ready.** The game, a Cloudflare server and a site build for a daily top 10 with a percentile chart are written and tested. They are not live yet: they're waiting on a Cloudflare account.
+
+## 15. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 15. Known limits
+## 16. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.
@@ -219,7 +227,7 @@ Players found the order wrong: "A book by Jane Austen" came second on 9 December
 - Typed answers are harder than multiple choice. Expect fewer escapes and more "I knew that!" moments. If players feel cheated, the first things to tune are the `accept` lists and the brutal-tier questions, not the matcher's tolerance.
 - Generated lists are as complete as Wikidata plus the fixes. A missing film or album means a right answer marked wrong; a wrong one Wikidata includes (Planes as a Pixar film) is accepted. Both are fixed in `scripts/bank/fixes.js`, and `/admin` is where reports would show up.
 - Lists that can change (filmographies, band line-ups, office holders) are correct as of December 2026; rebuild the bank occasionally.
-- The bank covers the days to 2 January 2027. The limit is no longer the size of the bank but the supply of non-film, non-geography questions: the category caps stop a day filling up with directors. Every 20 hand-written lists outside film and music add roughly 4 days. Add them and run the two bank scripts before it runs out; if it does run out, the game falls back to reusing finished days rather than breaking.
+- The bank covers the days to 31 December 2026. The limit is no longer the size of the bank but the supply of non-film, non-geography questions: the category caps stop a day filling up with directors. Every 20 hand-written lists outside film and music add roughly 4 days. Add them and run the two bank scripts before it runs out; if it does run out, the game falls back to reusing finished days rather than breaking.
 - The matcher is English-only: number words, plurals and articles are English rules.
 - Question difficulty before launch rests on two loose proxies (answer word frequency and topic pageviews) plus my judgement, and the freshness check only catches clichés that reuse the same answer and some of the same words. Until a few hundred people have played, the order of chambers 6–15 especially is an educated guess.
 

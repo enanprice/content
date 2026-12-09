@@ -4,669 +4,35 @@
     "date": "2026-12-19",
     "round": 1,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A country in Asia",
+    "category": "words",
+    "question": "A vowel in the English alphabet",
     "answers": [
-      [
-        "Turkey",
-        "Türkiye",
-        "Turkiye",
-        "TR",
-        "Republic of Turkey",
-        "Republic of Türkiye",
-        "TUR"
-      ],
-      [
-        "Russia",
-        "Russian Federation",
-        "RU",
-        "RF",
-        "RUS"
-      ],
-      [
-        "Japan",
-        "Land of the Rising Sun",
-        "JP",
-        "Nippon",
-        "Jap",
-        "JA",
-        "Iapan",
-        "Iapon",
-        "Land of Rising Sun",
-        "Nihon-koku",
-        "Nippon-koku",
-        "State of Japan",
-        "Ja",
-        "JAP",
-        "JPN",
-        "Nihon"
-      ],
-      [
-        "India",
-        "Hindustan",
-        "Bharat",
-        "Bharata",
-        "Tianzhu",
-        "Hindoostan",
-        "Al Hind",
-        "IN",
-        "IND",
-        "Bharatvarsh",
-        "Tenjiku",
-        "Bharat Ganarajya",
-        "Indostan",
-        "Republic of India"
-      ],
-      [
-        "China",
-        "People's Republic of China",
-        "Red China",
-        "PRC",
-        "Communist China",
-        "China PR",
-        "P.R.C.",
-        "PR China",
-        "The PRC",
-        "the People's Republic of China",
-        "Zhongguo"
-      ],
-      [
-        "Israel",
-        "State of Israel",
-        "IL",
-        "Yisrael",
-        "ISR"
-      ],
-      [
-        "Iran",
-        "IRI",
-        "IR",
-        "IRN",
-        "Islamic Rep. Iran",
-        "Islamic Republic of Iran"
-      ],
-      [
-        "Vietnam",
-        "Viet Nam",
-        "VNM",
-        "SRV",
-        "VN",
-        "VIE",
-        "Socialist Republic of Viet Nam",
-        "Cộng hòa Xã hội chủ nghĩa Việt Nam",
-        "Socialist Republic of Vietnam",
-        "Việt Nam"
-      ],
-      [
-        "Indonesia",
-        "IDN",
-        "Republik Indonesia",
-        "ID",
-        "INA",
-        "Republic of Indonesia"
-      ],
-      [
-        "Afghanistan",
-        "Affghanistan",
-        "Affghanisthan",
-        "Affghaunistan",
-        "Afghania",
-        "Afghanisthan",
-        "Afghaunistan",
-        "Afghaunistaun",
-        "AF",
-        "AFG"
-      ],
-      [
-        "Azerbaijan",
-        "Azərbaycan",
-        "Azərbaycan Respublikası",
-        "Republic of Azerbaijan",
-        "AZ",
-        "AZE"
-      ],
-      [
-        "Armenia",
-        "AM",
-        "Hayastani Hanrapetut’yun",
-        "Republic of Armenia",
-        "ARM",
-        "Hayastan"
-      ],
-      [
-        "Pakistan",
-        "PK",
-        "Islamic Republic of Pakistan",
-        "Republic of Pakistan",
-        "PAK",
-        "Hồi Quốc",
-        "Tây Hồi"
-      ],
-      [
-        "Thailand",
-        "Thai",
-        "Siam",
-        "TH",
-        "Kingdom of Siam",
-        "Kingdom of Thailand",
-        "THA",
-        "The Kingdom of Siam",
-        "The Kingdom of Thailand",
-        "Prathet Thai",
-        "Ratcha-anachak Thai"
-      ],
-      [
-        "South Korea",
-        "Korea",
-        "Republic of Korea",
-        "Silla",
-        "SK",
-        "Choson",
-        "Hanguk",
-        "Daehan Minguk",
-        "Daehanminguk",
-        "Korea Republic",
-        "Rep. Korea",
-        "S. Korea",
-        "KOR",
-        "KR",
-        "ROK"
-      ],
-      [
-        "Saudi Arabia",
-        "Kingdom of Saudi Arabia",
-        "Saudi",
-        "SA",
-        "SAU",
-        "KSA"
-      ],
-      [
-        "Iraq",
-        "IQ",
-        "Republic of Iraq",
-        "IRQ"
-      ],
-      [
-        "Kazakhstan",
-        "KZ",
-        "Republic of Kazakhstan",
-        "Republic of Qazaqstan",
-        "KAZ",
-        "Qazaqstan"
-      ],
-      [
-        "Bangladesh",
-        "Country of Bengal",
-        "Land of Bengal",
-        "People's Republic of Bangladesh",
-        "BAN",
-        "BGD",
-        "BD",
-        "Bangla Desh"
-      ],
-      [
-        "Malaysia",
-        "MY",
-        "Federation of Malaysia",
-        "Malaysia Federation",
-        "MAS",
-        "MYS"
-      ],
-      [
-        "Syria",
-        "SYR",
-        "Sūriyā",
-        "Syrian Arab Republic",
-        "SY"
-      ],
-      [
-        "Philippines",
-        "RP",
-        "Republic of the Philippines",
-        "Philippine Islands",
-        "The Philippines",
-        "PH",
-        "PHI",
-        "PHL"
-      ],
-      [
-        "Singapore",
-        "Garden City",
-        "SG",
-        "Lion City",
-        "Singapore City",
-        "Republic of Singapore",
-        "S'pore",
-        "SGP",
-        "SIN"
-      ],
-      [
-        "Cambodia",
-        "Kamboja",
-        "Kingdom of Cambodia",
-        "Camboya",
-        "Campuchia",
-        "Kambodzha",
-        "Kampuchea",
-        "KH",
-        "KHM",
-        "KKH"
-      ],
-      [
-        "Lebanon",
-        "Lebanese Republic",
-        "Lubnan",
-        "Republic of Lebanon",
-        "State of Lebanon",
-        "LB",
-        "LBN"
-      ],
-      [
-        "Nepal",
-        "Palpa",
-        "Balbo",
-        "NP",
-        "Nekbal",
-        "Bal-bo",
-        "Bal-po'i yul",
-        "Bal-yul",
-        "Balpo",
-        "Balpo-yul",
-        "Federal Democratic Republic of Nepal",
-        "Naipál",
-        "Naipala",
-        "Naipála",
-        "Ne-pel",
-        "Necbal",
-        "Nehpal",
-        "Nei-pal",
-        "Nekpal",
-        "Népaal",
-        "Nepál",
-        "Népál",
-        "Nepall",
-        "Nepaul",
-        "Nercerri",
-        "Ni-po-lo",
-        "Ni-po-louo",
-        "Niepal",
-        "Nipal",
-        "Pa-eul-pou",
-        "Pa-le-pou",
-        "Pa-lo-pou",
-        "Pai-pou",
-        "Paï-pou",
-        "Palpou",
-        "NEP",
-        "NPL"
-      ],
-      [
-        "Mongolia",
-        "Mongol State",
-        "State of Mongolia",
-        "MN",
-        "MNG"
-      ],
-      [
-        "Kyrgyzstan",
-        "KG",
-        "Kyrgyz Republic",
-        "KGZ"
-      ],
-      [
-        "United Arab Emirates",
-        "UAE",
-        "ARE",
-        "the Emirates",
-        "the U.A.E.",
-        "the UAE",
-        "U.A.E.",
-        "Emirates",
-        "the United Arab Emirates",
-        "AE"
-      ],
-      [
-        "Yemen",
-        "Rep. Yemen",
-        "Republic of Yemen",
-        "YE",
-        "YEM"
-      ],
-      [
-        "Laos",
-        "Lao",
-        "LA",
-        "Lao PDR",
-        "Lao People's Democratic Republic",
-        "LAO"
-      ],
-      [
-        "Myanmar",
-        "Burma",
-        "MMR",
-        "MM",
-        "Union of Burma",
-        "Birma",
-        "Birmania",
-        "BUR",
-        "Republic of the Union of Myanmar",
-        "MYA"
-      ],
-      [
-        "Taiwan",
-        "ROC",
-        "Chinese Taipei",
-        "TWN",
-        "TW",
-        "Republic of China",
-        "Nationalist China",
-        "Free China",
-        "Taiwan ROC",
-        "Chunghwa Minkuo",
-        "Chunghwa Minkwo",
-        "The ROC",
-        "Chinese Republic"
-      ],
-      [
-        "North Korea",
-        "Korea",
-        "DPR Korea",
-        "KP",
-        "NK",
-        "Democratic People's Republic of Korea",
-        "DPRK",
-        "N. Korea",
-        "PRK"
-      ],
-      [
-        "Jordan",
-        "HKJ",
-        "Yarden",
-        "Giordania",
-        "Hashemite Kingdom of Jordan",
-        "ISO 3166-1:JO",
-        "Kingdom of Jordan",
-        "State of Jordan",
-        "JO",
-        "JOR"
-      ],
-      [
-        "Sri Lanka",
-        "LK",
-        "LKA",
-        "Ceylon",
-        "SRI",
-        "Ceylan",
-        "Serendib",
-        "Taprobane",
-        "Srilanka",
-        "Democratic Socialist Republic of Sri Lanka"
-      ],
-      [
-        "Uzbekistan",
-        "Republic of Uzbekistan",
-        "UZ",
-        "UZB"
-      ],
-      [
-        "Tajikistan",
-        "Republic of Tajikistan",
-        "TJ",
-        "TJK"
-      ],
-      [
-        "Bahrain",
-        "BH",
-        "BAH",
-        "Bahrein Islands",
-        "Dawlat al-Bahrain",
-        "ISO 3166-1:BH",
-        "Kingdom of Bahrain",
-        "Mamlakat al-Baḥrayn",
-        "BHR",
-        "Bahrein"
-      ],
-      [
-        "Kuwait",
-        "State of Kuwait",
-        "KUW",
-        "KW",
-        "KWT"
-      ],
-      [
-        "Bhutan",
-        "BHU",
-        "Kingdom of Bhutan"
-      ],
-      [
-        "Turkmenistan",
-        "TM",
-        "Turkmenia",
-        "TKM"
-      ],
-      [
-        "Oman",
-        "Uman",
-        "Sultanate of Oman",
-        "OM",
-        "OMN"
-      ],
-      [
-        "Brunei",
-        "BN",
-        "Negara Brunei Darussalam",
-        "BRN",
-        "BRU",
-        "Brunei Darussalam"
-      ],
-      [
-        "Timor-Leste",
-        "East Timor",
-        "TL",
-        "Democratic Republic of Timor-Leste",
-        "Timor Leste"
-      ],
-      [
-        "Maldives",
-        "MDV",
-        "Republic of Maldives"
-      ],
-      [
-        "Qatar",
-        "State of Qatar",
-        "QA",
-        "QAT"
-      ],
-      [
-        "Palestine",
-        "State of Palestine",
-        "PSE"
-      ],
-      [
-        "Georgia",
-        "Sakartvelo"
-      ],
-      [
-        "Cyprus",
-        "Republic of Cyprus"
-      ]
+      "A",
+      "E",
+      "I",
+      "O",
+      "U"
     ],
-    "reject": [
-      "Monrovia",
-      "Vienna",
-      "Indian"
-    ],
-    "explanation": "48 answers, including Turkey, Russia, Japan, India, China, Israel.",
-    "source": "https://en.wikipedia.org/wiki/Asia",
-    "bankId": "continent-asia",
-    "ease": 97.7
+    "explanation": "A, E, I, O and U (and sometimes Y).",
+    "source": "https://en.wikipedia.org/wiki/Vowel",
+    "bankId": "hand-vowel-in-the-english-alphabet",
+    "ease": 99
   },
   {
     "id": "2026-12-19-r02",
     "date": "2026-12-19",
     "round": 2,
     "difficulty": "easy",
-    "category": "art & design",
-    "question": "A painting by Leonardo da Vinci",
-    "answers": [
-      [
-        "Mona Lisa",
-        "The Mona Lisa",
-        "La Joconde",
-        "La Gioconda",
-        "Monna Lisa"
-      ],
-      [
-        "Lady with an Ermine",
-        "Portrait of Cecilia Gallerani",
-        "The Lady with an Ermine",
-        "La dama"
-      ],
-      [
-        "Salvator Mundi",
-        "Salvator Mundi Leonardo"
-      ],
-      [
-        "Ginevra de' Benci",
-        "'Ginevra de’ Benci' Portrait",
-        "Portrait of Ginevra de' Benci"
-      ],
-      [
-        "The Virgin and Child with Saint Anne",
-        "The Virgin and Child with St Anne",
-        "The Virgin and Child with St. Anne"
-      ],
-      [
-        "Benois Madonna",
-        "Madonna and Child with Flowers"
-      ],
-      [
-        "La Belle Ferronnière",
-        "Portrait of a Woman",
-        "La belle ferronnière",
-        "Portrait of a Lady from the Court of Milan"
-      ],
-      [
-        "Saint John the Baptist",
-        "John the Baptist",
-        "St John the Baptist",
-        "St. John the Baptist"
-      ],
-      "Adoration of the Magi",
-      [
-        "Annunciation",
-        "The Annunciation",
-        "Annunciation of San Martino"
-      ],
-      [
-        "Madonna of the Carnation",
-        "Madonna with Child",
-        "The Madonna of the Carnation",
-        "Madonna with Vase",
-        "Virgin with Flower"
-      ],
-      [
-        "The Baptism of Christ",
-        "Baptism of Christ"
-      ],
-      "Madonna Litta",
-      "Portrait of a Musician",
-      [
-        "The Battle of Anghiari",
-        "The Battle of Anghiari 1505",
-        "The Battle of Anghiari 1505.",
-        "The Battle of Anghiari Leonardo"
-      ],
-      [
-        "Saint Jerome in the Wilderness",
-        "St Jerome in the Wilderness",
-        "St. Jerome in the Wilderness",
-        "Saint Jerome in the Wilderness Leonardo"
-      ],
-      [
-        "La Bella Principessa",
-        "Portrait of a Young Fiancée",
-        "Portrait of a Young Fiancee"
-      ],
-      [
-        "Leda and the Swan",
-        "Leda and the Swan Leonardo",
-        "Spiridon Leda"
-      ],
-      [
-        "La Scapigliata",
-        "Head of a Woman"
-      ],
-      "Isleworth Mona Lisa",
-      "Sala delle Asse",
-      "Tavola Doria",
-      [
-        "The Holy Infants Embracing",
-        "The Infant Christ and Saint John Embracing",
-        "Holy Infants Embracing"
-      ],
-      "Head of Christ",
-      [
-        "The Last Supper",
-        "Last Supper",
-        "Il Cenacolo",
-        "L'Ultima Cena"
-      ],
-      [
-        "Virgin of the Rocks",
-        "Madonna of the Rocks",
-        "The Virgin of the Rocks"
-      ]
-    ],
-    "reject": [
-      "Bardi Madonna",
-      "Portrait of a Man"
-    ],
-    "explanation": "25 answers, including Mona Lisa, Lady with an Ermine, Salvator Mundi, Ginevra de' Benci, The Virgin and Child with Saint Anne, Benois Madonna.",
-    "source": "https://en.wikipedia.org/wiki/List_of_works_by_Leonardo_da_Vinci",
-    "bankId": "painter-leonardo-da-vinci",
-    "ease": 95.7
-  },
-  {
-    "id": "2026-12-19-r03",
-    "date": "2026-12-19",
-    "round": 3,
-    "difficulty": "easy",
     "category": "words",
-    "question": "A country where English is an official language",
+    "question": "A country where French is an official language",
     "answers": [
       [
-        "India",
-        "Hindustan",
-        "Bharat",
-        "Bharata",
-        "Tianzhu",
-        "Hindoostan",
-        "Al Hind",
-        "IN",
-        "IND",
-        "Bharatvarsh",
-        "Tenjiku",
-        "Bharat Ganarajya",
-        "Indostan",
-        "Republic of India"
-      ],
-      [
-        "Australia",
-        "Aussieland",
-        "New Hollandia",
-        "Stralia",
-        "The Commonwealth of Australia",
-        "Down Under",
-        "Oz",
-        "Stria",
-        "Commonwealth of Australia",
-        "New Holland",
-        "Straya",
-        "Nova Hollandia",
-        "AU",
-        "AUS",
-        "'Straya"
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
       ],
       [
         "Canada",
@@ -674,156 +40,92 @@
         "CAN"
       ],
       [
-        "United Kingdom",
-        "UK",
-        "Britain",
-        "Great Britain",
-        "Northern Ireland",
-        "GB",
-        "GBR",
-        "G. B.",
-        "G. B. R.",
-        "G.B.",
-        "G.B.R.",
-        "U. K.",
-        "U.K.",
-        "the UK",
-        "the United Kingdom",
-        "G B",
-        "Great Britain and Northern Ireland",
-        "U K"
+        "Switzerland",
+        "Swiss",
+        "CH",
+        "Confoederatio Helvetica",
+        "SUI",
+        "Swiss Confederation",
+        "CHE",
+        "Schweizerische Eidgenossenschaft"
       ],
       [
-        "South Africa",
-        "SA",
-        "RSA",
-        "R.S.A.",
-        "Republic of South Africa",
-        "ZA",
-        "ZAF"
+        "Belgium",
+        "BEL",
+        "BE",
+        "Kingdom of Belgium"
       ],
       [
-        "Pakistan",
-        "PK",
-        "Islamic Republic of Pakistan",
-        "Republic of Pakistan",
-        "PAK",
-        "Hồi Quốc",
-        "Tây Hồi"
+        "Luxembourg",
+        "LU",
+        "LUX",
+        "Grand Duchy of Luxembourg",
+        "Luxemburg"
       ],
       [
-        "New Zealand",
-        "NZL",
-        "Aotearoa",
-        "NZ",
-        "Dominion of New Zealand",
-        "Aotearoa New Zealand",
-        "Niu Tīreni"
+        "DR Congo",
+        "Democratic Republic of the Congo",
+        "Congo",
+        "Congo-Kinshasa",
+        "Zaire",
+        "DRC",
+        "D.R.C.",
+        "COD",
+        "CD",
+        "Dem. Rep. Congo",
+        "Dem. Republic of Congo",
+        "Dem. Republic of the Congo",
+        "Democratic Republic of Congo",
+        "DR Kongo",
+        "Kongo-Kinshasa"
       ],
       [
-        "Nigeria",
-        "NGA",
-        "Federal Republic of Nigeria",
-        "Naija",
-        "FRN",
-        "NG",
-        "NGR",
-        "RFN"
+        "Monaco",
+        "MC",
+        "MCO",
+        "Fort-Hercule",
+        "Mùnegu",
+        "Principality and Diocese of Monaco",
+        "Principality of Monaco",
+        "Principato di Monaco",
+        "Principatu de Mu̍negu",
+        "Prinçipatu de Mùnegu",
+        "Principauté de Monaco",
+        "MON"
       ],
       [
-        "Ireland",
-        "Republic of Ireland",
-        "IR",
-        "Southern Ireland",
-        "IRL",
-        "Irish Republic",
-        "IE",
-        "Hibernia",
-        "Irlandia",
-        "Irlanda",
-        "Éire"
+        "Madagascar",
+        "Malagascar",
+        "Malagaskar",
+        "Republic of Madagascar",
+        "MAD",
+        "MDG",
+        "MG"
       ],
       [
-        "Kenya",
-        "Republic of Kenya",
-        "KE",
-        "KEN"
+        "Chad",
+        "GUM",
+        "CHA",
+        "TD",
+        "Republic of Chad",
+        "TCD"
       ],
       [
-        "Philippines",
-        "RP",
-        "Republic of the Philippines",
-        "Philippine Islands",
-        "The Philippines",
-        "PH",
-        "PHI",
-        "PHL"
-      ],
-      [
-        "Sudan",
-        "al-Sudan",
-        "as-Sudan",
-        "as-Sūdān",
-        "North Sudan",
-        "Republic of Sudan",
-        "Republic of the Sudan",
-        "Soudan",
-        "SUD",
-        "the Sudan"
-      ],
-      [
-        "Singapore",
-        "Garden City",
-        "SG",
-        "Lion City",
-        "Singapore City",
-        "Republic of Singapore",
-        "S'pore",
-        "SGP",
-        "SIN"
-      ],
-      [
-        "Malta",
-        "Republic of Malta",
-        "MLT",
-        "MT"
-      ],
-      [
-        "Ghana",
-        "GH",
-        "GHA",
-        "Republic of Ghana"
-      ],
-      [
-        "Tanzania",
-        "United Republic of Tanzania",
-        "United Republic of Tanganyika and Zanzibar",
-        "TZ",
-        "TZA"
-      ],
-      [
-        "Zimbabwe",
-        "Rhodesia",
-        "ZWE",
-        "ZIM",
-        "Southern Rhodesia",
-        "Zimbabwe Rhodesia",
-        "Republic of Zimbabwe",
-        "ZW"
-      ],
-      [
-        "Namibia",
-        "Republic of Namibia",
-        "NA",
-        "NAM"
-      ],
-      [
-        "Botswana",
-        "Lefatshe la Botswana",
-        "Republic of Botswana",
-        "BOT",
-        "BW",
-        "BWA"
+        "Ivory Coast",
+        "Côte d'Ivoire",
+        "Cote d'Ivoire",
+        "Cote d'lvoire",
+        "Cote Ivoire",
+        "Cote-d'Ivoire",
+        "Côte-d'Ivoire",
+        "Republic of Cote d'Ivoire",
+        "Republic of Côte d'Ivoire",
+        "Republic of Ivory Coast",
+        "Republic of the Ivory Coast",
+        "The Ivory Coast",
+        "CI",
+        "CIV",
+        "Côte d’Ivoire"
       ],
       [
         "Cameroon",
@@ -833,33 +135,31 @@
         "CMR"
       ],
       [
-        "Uganda",
-        "+256",
-        "Ouganda",
-        "Pearl of Africa",
-        "Republic of Uganda",
-        "The Republic of Uganda",
-        "Ugandah",
-        "UG",
-        "UGA"
+        "Senegal",
+        "Republic of Senegal",
+        "SN",
+        "SEN"
       ],
       [
-        "Zambia",
-        "Zed",
-        "ZED",
-        "ZAM",
-        "Republic of Zambia",
-        "ZM",
-        "ZMB"
+        "Benin",
+        "Republic of Benin",
+        "BEN",
+        "Dahomey",
+        "BJ"
       ],
       [
-        "Eritrea",
-        "ERI",
-        "Ertrā",
-        "Iritriyā",
-        "State of Eritrea",
-        "ER",
-        "IRI"
+        "Mauritania",
+        "Agawej",
+        "Gannaar",
+        "Gànnaar",
+        "Islamic Republic of Mauritania",
+        "Mauretania",
+        "Moritani",
+        "Muritanya",
+        "Murutaane",
+        "MR",
+        "MRT",
+        "MTN"
       ],
       [
         "Burundi",
@@ -877,54 +177,73 @@
         "RWA"
       ],
       [
-        "Gambia",
-        "The Gambia",
-        "Islamic Republic of the Gambia",
-        "Republic of the Gambia",
-        "GAM",
-        "GM",
-        "GMB"
+        "Central African Republic",
+        "CAR",
+        "Central Africa",
+        "CF",
+        "CAF"
       ],
       [
-        "Malawi",
-        "MAW",
-        "Republic of Malawi",
-        "MW",
-        "MWI"
+        "Togo",
+        "TOG",
+        "Togolese Republic",
+        "TG",
+        "TGO"
       ],
       [
-        "Sierra Leone",
-        "Republic of Sierra Leone",
-        "SLE"
+        "Guinea",
+        "GUI",
+        "Guinea-Conakry",
+        "Republic of Guinea",
+        "GIN",
+        "GN"
       ],
       [
-        "Liberia",
-        "Liber",
-        "Republic of Liberia",
-        "LBR",
-        "LR"
+        "Republic of the Congo",
+        "Congo",
+        "Congo-Brazzaville",
+        "CGO",
+        "CG",
+        "Congo Republic",
+        "Rep. Congo",
+        "Republic of Congo",
+        "Republique du Congo",
+        "République du Congo",
+        "COG"
       ],
       [
-        "Papua New Guinea",
-        "PNG",
-        "Independent State of Papua New Guinea"
+        "Djibouti",
+        "DJ",
+        "DJI",
+        "Jabuuti",
+        "Gabuuti",
+        "Jībūtī",
+        "Republic of Djibouti"
       ],
       [
-        "Guyana",
-        "Co-operative Republic of Guyana",
-        "Republic of Guyana",
-        "GUY",
-        "GY"
+        "Gabon",
+        "GAB",
+        "Gabonese Republic",
+        "Republique Gabonaise",
+        "République Gabonaise"
       ],
       [
-        "Eswatini",
-        "Swaziland",
-        "eSwatini",
-        "Kingdom of Swaziland",
-        "Umbuso weSwatini",
-        "SWZ",
-        "SZ",
-        "Kingdom of Eswatini"
+        "Haiti",
+        "Hayti",
+        "HAI",
+        "Ayiti",
+        "Haitian Republic",
+        "Republic of Haiti",
+        "HT",
+        "HTI"
+      ],
+      [
+        "Equatorial Guinea",
+        "Eq. Guinea",
+        "GQ",
+        "GEQ",
+        "Republic of Equatorial Guinea",
+        "GNQ"
       ],
       [
         "Mauritius",
@@ -935,57 +254,18 @@
         "Republic of Mauritius"
       ],
       [
-        "Jamaica",
-        "JA",
-        "Commonwealth of Jamaica",
-        "JAM",
-        "JM"
-      ],
-      [
-        "South Sudan",
-        "SS",
-        "Southern Sudan",
-        "SSD",
-        "Republic of South Sudan"
-      ],
-      [
-        "Lesotho",
-        "Kingdom of Lesotho",
-        "LES",
-        "The Mountain Kingdom"
-      ],
-      [
-        "Fiji",
-        "FIJ",
-        "Viti",
-        "FJ",
-        "Fijī",
-        "Fijī Gaṇarājya",
-        "Matanitu Tugalala o Viti",
-        "Republic of Fiji",
-        "Republic of the Fiji Islands"
-      ],
-      [
-        "Belize",
-        "BLZ",
-        "BZ"
-      ],
-      [
-        "Bahamas",
-        "The Bahamas",
-        "BAH",
-        "BS",
-        "Bahama Islands",
-        "Commonwealth of the Bahamas",
-        "Commonwealth of The Bahamas",
-        "BHS"
-      ],
-      [
-        "Barbados",
-        "BB",
-        "BAR",
-        "Barbadoes",
-        "BRB"
+        "Comoros",
+        "the Comoros",
+        "KM",
+        "al-Ittiḥād al-Qumurī",
+        "Juzur al-Qamar",
+        "Juzur al-Qumur",
+        "Massiwa ya komori",
+        "ouvoimoja wakomori",
+        "Udzima wa Komori",
+        "Union des Comores",
+        "Union of the Comoros",
+        "COM"
       ],
       [
         "Seychelles",
@@ -995,494 +275,187 @@
         "SYC"
       ],
       [
-        "Dominica",
-        "DOM",
-        "Commonwealth of Dominica",
-        "Island of Dominica",
-        "The Commonwealth of Dominica",
-        "Wai'tu kubuli",
-        "Wai‘tu kubuli",
-        "DM",
-        "DMA"
-      ],
-      [
         "Vanuatu",
         "VAN",
         "Republic of Vanuatu",
         "VU"
-      ],
-      [
-        "Nauru",
-        "Pleasant Island",
-        "Naoero",
-        "Republic of Nauru",
-        "Republic of Naoero"
-      ],
-      [
-        "Antigua and Barbuda",
-        "AG",
-        "Antigua-Barbuda",
-        "ANT",
-        "ATG",
-        "A&B",
-        "Antigua & Barbuda",
-        "Antigua–Barbuda"
-      ],
-      [
-        "Samoa",
-        "Independent State of Samoa",
-        "SAM",
-        "Western Samoa"
-      ],
-      [
-        "Tonga",
-        "TO",
-        "Kingdom of Tonga",
-        "Tonga Islands",
-        "TON",
-        "Friendly Islands",
-        "TGA"
-      ],
-      [
-        "Palau",
-        "Belau",
-        "Pellew",
-        "Peeloo",
-        "Pelew",
-        "Pelew islands",
-        "Republic of Belau",
-        "Republic of Palau"
-      ],
-      [
-        "Tuvalu",
-        "TUV",
-        "Ellice Islands"
-      ],
-      [
-        "Grenada",
-        "GRN",
-        "GD",
-        "GRD"
-      ],
-      [
-        "Kiribati",
-        "KI",
-        "Republic of Kiribati",
-        "KIR"
-      ],
-      [
-        "Trinidad and Tobago",
-        "TT",
-        "Republic of Trinidad and Tobago",
-        "Trinidad & Tobago",
-        "TRI",
-        "TTO"
-      ],
-      [
-        "Solomon Islands",
-        "the Solomon Islands",
-        "SOL"
-      ],
-      [
-        "Saint Kitts and Nevis",
-        "St Kitts and Nevis",
-        "Saint Kitts",
-        "Federation of Saint Christopher and Nevis",
-        "Federation of Saint Kitts and Nevis",
-        "Kitts & Nevis",
-        "Kitts and Nevis",
-        "Saint Christopher and Nevis",
-        "St Kitts & Nevis",
-        "St. Kitts & Nevis",
-        "St. Kitts and Nevis",
-        "KN",
-        "KNA",
-        "SKN"
-      ],
-      [
-        "Marshall Islands",
-        "Republic of the Marshall Islands",
-        "MH",
-        "MHL"
-      ],
-      [
-        "Saint Vincent and the Grenadines",
-        "St Vincent and the Grenadines",
-        "Saint Vincent",
-        "St. Vincent and the Grenadines",
-        "VC",
-        "VCT",
-        "St. Vincent",
-        "St Vincent"
-      ],
-      [
-        "Saint Lucia",
-        "St Lucia",
-        "St. Lucia",
-        "Hewanorra",
-        "Iyonola",
-        "LC",
-        "LCA"
-      ],
-      [
-        "Micronesia",
-        "Federated States of Micronesia",
-        "FSM",
-        "Fed. Sts. Micronesia",
-        "Fed. Sts. of Micronesia"
-      ],
-      [
-        "United States",
-        "USA",
-        "US",
-        "America",
-        "United States of America"
       ]
     ],
     "reject": [
-      "Syria",
-      "Austria",
-      "Belarus",
-      "Niger",
-      "Brunei",
-      "Somalia",
-      "Western Sahara",
-      "Iceland",
-      "South America",
-      "Indian",
-      "Erie",
-      "Tasmania",
-      "Liguria"
+      "Brunei"
     ],
-    "explanation": "58 answers, including India, Australia, Canada, United Kingdom, South Africa, Pakistan.",
-    "source": "https://en.wikipedia.org/wiki/English_language",
-    "bankId": "language-english",
-    "ease": 95
+    "explanation": "28 answers, including France, Canada, Switzerland, Belgium, Luxembourg, DR Congo.",
+    "source": "https://en.wikipedia.org/wiki/French_language",
+    "bankId": "language-french",
+    "ease": 94.3
+  },
+  {
+    "id": "2026-12-19-r03",
+    "date": "2026-12-19",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "words",
+    "question": "A country where Russian is an official language",
+    "answers": [
+      [
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
+      ],
+      [
+        "Belarus",
+        "White Russia",
+        "Belorussia",
+        "Bielaruś",
+        "Bielorussia",
+        "Byeloruss",
+        "Byelorussia",
+        "Republic of Belarus",
+        "Respublika Belarus'",
+        "Respublika Bielaruś",
+        "White Ruthenia",
+        "BLR",
+        "BY"
+      ],
+      [
+        "Kazakhstan",
+        "KZ",
+        "Republic of Kazakhstan",
+        "Republic of Qazaqstan",
+        "KAZ",
+        "Qazaqstan"
+      ],
+      [
+        "Kyrgyzstan",
+        "KG",
+        "Kyrgyz Republic",
+        "KGZ"
+      ]
+    ],
+    "explanation": "Russia, Belarus, Kazakhstan and Kyrgyzstan.",
+    "source": "https://en.wikipedia.org/wiki/Russian_language",
+    "bankId": "language-russian",
+    "ease": 91.7
   },
   {
     "id": "2026-12-19-r04",
     "date": "2026-12-19",
     "round": 4,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A US state beginning with A",
+    "category": "food & drink",
+    "question": "A topping on a pizza Margherita",
     "answers": [
       [
-        "Alaska",
-        "The Last Frontier",
-        "AK",
-        "Russian America",
-        "State of Alaska",
-        "US-AK"
+        "Tomato",
+        "Tomatoes",
+        "Tomato sauce"
       ],
+      "Basil",
+      "Olive oil",
       [
-        "Arizona",
-        "AZ",
-        "Ariz.",
-        "Grand Canyon State",
-        "State of Arizona",
-        "The Grand Canyon State",
-        "US-AZ"
-      ],
-      [
-        "Alabama",
-        "Ala",
-        "Bama",
-        "AL",
-        "Ala.",
-        "Heart of Dixie",
-        "State of Alabama",
-        "The Yellowhammer State",
-        "US-AL",
-        "Yellowhammer State"
-      ],
-      [
-        "Arkansas",
-        "AR",
-        "AR-kən-saw",
-        "Ark.",
-        "Arkansaw",
-        "Arkensaw",
-        "ARkənsaw",
-        "State of Arkansas",
-        "The Natural State",
-        "US-AR"
+        "Mozzarella",
+        "Cheese"
       ]
     ],
-    "explanation": "Alaska, Arizona, Alabama and Arkansas.",
-    "source": "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States",
-    "bankId": "us-letter-a",
-    "ease": 92.3
+    "reject": [
+      "Pepperoni",
+      "Ham"
+    ],
+    "explanation": "Tomato, mozzarella and basil: the colours of the Italian flag.",
+    "source": "https://en.wikipedia.org/wiki/Pizza_Margherita",
+    "bankId": "hand-topping-on-a-pizza-margherita",
+    "ease": 87.7
   },
   {
     "id": "2026-12-19-r05",
     "date": "2026-12-19",
     "round": 5,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film starring Harrison Ford",
+    "category": "ideas & mind",
+    "question": "A co-founder of Microsoft",
     "answers": [
       [
-        "Star Wars",
-        "Star Wars: Episode IV – A New Hope",
-        "Star Wars: A New Hope",
-        "A New Hope",
-        "Star Wars IV",
-        "Star Wars: Episode IV",
-        "Star Wars: Episode IV A New Hope",
-        "Star Wars: Episode IV: A New Hope"
-      ],
-      "Apocalypse Now",
-      "Blade Runner",
-      [
-        "The Empire Strikes Back",
-        "Star Wars: Episode V – The Empire Strikes Back",
-        "Star Wars 5",
-        "Star Wars Episode V: The Empire Strikes Back",
-        "Star Wars V",
-        "Star Wars: Episode V The Empire Strikes Back"
+        "Bill Gates",
+        "Gates"
       ],
       [
-        "Return of the Jedi",
-        "Star Wars: Episode VI – Return of the Jedi",
-        "Star Wars: Episode VI Return of the Jedi",
-        "Star Wars Episode VI: Return of the Jedi",
-        "Star Wars: Episode VI - Return of the Jedi"
-      ],
-      [
-        "Raiders of the Lost Ark",
-        "Indiana Jones and the Raiders of the Lost Ark"
-      ],
-      [
-        "Star Wars: The Force Awakens",
-        "Star Wars: Episode VII – The Force Awakens",
-        "TFA",
-        "Force Awakens",
-        "Star Wars 7",
-        "Star Wars VII",
-        "Star Wars: Episode 7",
-        "Star Wars: Episode VII",
-        "Star Wars: TFA",
-        "The Force Awakens",
-        "Star Wars Episode VII: The Force Awakens",
-        "Star Wars"
-      ],
-      [
-        "Indiana Jones and the Temple of Doom",
-        "Temple of Doom"
-      ],
-      [
-        "Indiana Jones and the Last Crusade",
-        "The Last Crusade",
-        "Last Crusade"
-      ],
-      [
-        "Indiana Jones and the Kingdom of the Crystal Skull",
-        "Indiana Jones IV",
-        "Kingdom of the Crystal Skull"
-      ],
-      [
-        "Blade Runner 2049",
-        "Blade Runner 2"
-      ],
-      [
-        "Indiana Jones and the Dial of Destiny",
-        "Dial of Destiny",
-        "Indiana Jones 5",
-        "Indiana Jones V"
-      ],
-      [
-        "The Secret Life of Pets 2",
-        "The Secret Life of Pets II",
-        "The Secret Life of Pets Part 2",
-        "The Secret Life of Pets Part II"
-      ],
-      [
-        "Captain America: Brave New World",
-        "Captain America 4",
-        "Captain America: New World Order",
-        "Captain America",
-        "Brave New World"
-      ],
-      [
-        "The Fugitive",
-        "Fugitive"
-      ],
-      [
-        "The Conversation",
-        "Conversation"
-      ],
-      "American Graffiti",
-      "Witness",
-      "Air Force One",
-      [
-        "The Age of Adaline",
-        "Age of Adaline"
-      ],
-      [
-        "The Expendables 3",
-        "Expendables 3"
-      ],
-      "Working Girl",
-      [
-        "K-19: The Widowmaker",
-        "The Widowmaker"
-      ],
-      "Cowboys & Aliens",
-      "Ender's Game",
-      "Brüno",
-      [
-        "The Devil's Own",
-        "Devil's Own"
-      ],
-      "Frantic",
-      "The Call of the Wild",
-      "Zabriskie Point",
-      "Patriot Games",
-      "Clear and Present Danger",
-      [
-        "Six Days, Seven Nights",
-        "Six Days Seven Nights"
-      ],
-      "What Lies Beneath",
-      [
-        "42",
-        "42: The True Story of an American Legend"
-      ],
-      [
-        "Anchorman 2: The Legend Continues",
-        "Anchorman 2",
-        "Anchorman 2: The Legend of Continues",
-        "The Legend Continues"
-      ],
-      [
-        "The Mosquito Coast",
-        "Mosquito Coast"
-      ],
-      "Firewall",
-      "Presumed Innocent",
-      "Random Hearts",
-      "Sabrina",
-      "Regarding Henry",
-      "Morning Glory",
-      "Paranoia",
-      [
-        "Star Wars Holiday Special",
-        "The Star Wars Holiday Special",
-        "Star Wars: Holiday Special"
-      ],
-      "Hollywood Homicide",
-      "Force 10 from Navarone",
-      [
-        "One Hundred and One Nights",
-        "A Hundred and One Nights",
-        "Les Cent et Une Nuits de Simon Cinema",
-        "Les Cent et Une Nuits de Simon Cinéma"
-      ],
-      [
-        "The Frisco Kid",
-        "Frisco Kid"
-      ],
-      "Crossing Over",
-      "Hanover Street",
-      "Extraordinary Measures",
-      "Jimmy Hollywood",
-      [
-        "A Time for Killing",
-        "Long Ride Home",
-        "The Long Ride Home",
-        "Time for Killing"
-      ],
-      [
-        "More American Graffiti",
-        "American Graffiti 2"
-      ],
-      "Luv",
-      "Getting Straight",
-      [
-        "Roman Polanski: Wanted and Desired",
-        "Roman Polanski",
-        "Wanted and Desired"
-      ],
-      "Heroes",
-      "Journey to Shiloh",
-      [
-        "Hearts of Darkness: A Filmmaker's Apocalypse",
-        "Hearts of Darkness",
-        "A Filmmaker's Apocalypse"
-      ],
-      "Dead Heat on a Merry-Go-Round",
-      "Dalai Lama Renaissance",
-      [
-        "Roman Polanski: A Film Memoir",
-        "Roman Polanski",
-        "A Film Memoir"
-      ],
-      "Dynasty",
-      "Apocalypse Now Redux",
-      "Milius",
-      [
-        "Drew: The Man Behind the Poster",
-        "The Man Behind the Poster"
-      ],
-      [
-        "Star Wars: The Rise of Skywalker",
-        "The Rise of Skywalker",
-        "Star Wars: Episode IX – The Rise of Skywalker"
+        "Paul Allen",
+        "Allen"
       ]
     ],
     "reject": [
-      "Here",
-      "The Expendables",
-      "The Expendables 2",
-      "Expend4bles",
-      "Hero",
-      "The Fireball",
-      "Getting It Right"
+      "Steve Jobs",
+      "Steve Ballmer"
     ],
-    "explanation": "68 answers, including Star Wars, Apocalypse Now, Blade Runner, The Empire Strikes Back, Return of the Jedi, Raiders of the Lost Ark.",
-    "source": "https://en.wikipedia.org/wiki/Harrison_Ford_filmography",
-    "bankId": "actor-harrison-ford",
-    "ease": 91.7
+    "explanation": "Bill Gates and Paul Allen, in 1975.",
+    "source": "https://en.wikipedia.org/wiki/Microsoft",
+    "bankId": "hand-co-founder-of-microsoft",
+    "ease": 85.7
   },
   {
     "id": "2026-12-19-r06",
     "date": "2026-12-19",
     "round": 6,
     "difficulty": "medium",
-    "category": "maths & logic",
-    "question": "A type of triangle",
+    "category": "geography",
+    "question": "A Nordic country",
     "answers": [
       [
-        "Equilateral",
-        "Equiangular"
-      ],
-      "Isosceles",
-      "Scalene",
-      [
-        "Right-angled",
-        "Right",
-        "Right angle",
-        "Right-angle"
-      ],
-      [
-        "Acute",
-        "Acute-angled"
+        "Finland",
+        "Suomi",
+        "Finnia",
+        "Land of Thousand Lakes",
+        "Republic of Finland",
+        "Republiken Finland",
+        "Suomen tasavalta",
+        "FI",
+        "FIN"
       ],
       [
-        "Obtuse",
-        "Obtuse-angled"
+        "Norway",
+        "NOR",
+        "NO",
+        "Kingdom of Norway"
       ],
-      "Oblique"
+      [
+        "Sweden",
+        "Kingdom of Sweden",
+        "SE",
+        "Swedish Kingdom",
+        "SWE"
+      ],
+      [
+        "Denmark",
+        "DEK",
+        "DK",
+        "DNK",
+        "Danmark",
+        "Dania",
+        "TAN",
+        "DEN",
+        "Danemark",
+        "Denmark proper",
+        "metropolitan Denmark"
+      ],
+      [
+        "Iceland",
+        "Ysland",
+        "Icelandic republic",
+        "Isl.",
+        "Republic of Iceland",
+        "IS",
+        "ISL"
+      ]
     ],
     "reject": [
-      "Square",
-      "Isometric"
+      "Ireland"
     ],
-    "explanation": "Equilateral, Isosceles, Scalene, Right-angled, Acute and Obtuse.",
-    "source": "https://en.wikipedia.org/wiki/Triangle",
-    "bankId": "hand-type-of-triangle",
-    "ease": 90
+    "explanation": "Finland, Norway, Sweden, Denmark and Iceland.",
+    "source": "https://en.wikipedia.org/wiki/Nordic_countries",
+    "bankId": "org-a-nordic-country",
+    "ease": 81.7
   },
   {
     "id": "2026-12-19-r07",
@@ -1490,78 +463,244 @@
     "round": 7,
     "difficulty": "medium",
     "category": "geography",
-    "question": "One of the Balearic Islands",
+    "question": "A country whose name begins with Z",
     "answers": [
       [
-        "Ibiza",
-        "Eivissa"
+        "Zimbabwe",
+        "Rhodesia",
+        "ZWE",
+        "ZIM",
+        "Southern Rhodesia",
+        "Zimbabwe Rhodesia",
+        "Republic of Zimbabwe",
+        "ZW"
       ],
       [
-        "Menorca",
-        "Minorca"
-      ],
-      "Formentera",
-      [
-        "Majorca",
-        "Mallorca"
-      ],
-      "Cabrera",
-      [
-        "Dragonera",
-        "Sa Dragonera"
+        "Zambia",
+        "Zed",
+        "ZED",
+        "ZAM",
+        "Republic of Zambia",
+        "ZM",
+        "ZMB"
       ]
     ],
-    "reject": [
-      "Tenerife",
-      "Sardinia",
-      "Corsica",
-      "Canberra"
-    ],
-    "explanation": "Majorca, Menorca, Ibiza and Formentera.",
-    "source": "https://en.wikipedia.org/wiki/Balearic_Islands",
-    "bankId": "hand-one-of-the-balearic-islands",
-    "ease": 88.3
+    "explanation": "Zimbabwe and Zambia.",
+    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
+    "bankId": "country-letter-z",
+    "ease": 75
   },
   {
     "id": "2026-12-19-r08",
     "date": "2026-12-19",
     "round": 8,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A particle found in an atom",
+    "category": "history",
+    "question": "A leader of the Soviet Union",
     "answers": [
-      "Electron",
-      "Proton",
-      "Neutron",
       [
-        "Quark",
-        "Up quark",
-        "Down quark"
+        "Vladimir Lenin",
+        "Lenin"
       ],
-      "Nucleon"
+      [
+        "Joseph Stalin",
+        "Stalin"
+      ],
+      [
+        "Mikhail Gorbachev",
+        "Gorbachev"
+      ],
+      [
+        "Nikita Khrushchev",
+        "Khrushchev"
+      ],
+      [
+        "Leonid Brezhnev",
+        "Brezhnev"
+      ],
+      [
+        "Yuri Andropov",
+        "Andropov"
+      ],
+      [
+        "Konstantin Chernenko",
+        "Chernenko"
+      ],
+      [
+        "Georgy Malenkov",
+        "Malenkov"
+      ]
     ],
     "reject": [
-      "Photon",
-      "Positron"
+      "Putin",
+      "Yeltsin",
+      "Trotsky"
     ],
-    "explanation": "Protons and neutrons in the nucleus, electrons around it.",
-    "source": "https://en.wikipedia.org/wiki/Atom",
-    "bankId": "hand-particle-found-in-an-atom",
-    "ease": 84.3
+    "explanation": "Vladimir Lenin, Joseph Stalin, Mikhail Gorbachev, Nikita Khrushchev, Leonid Brezhnev, Yuri Andropov, Konstantin Chernenko and Georgy Malenkov.",
+    "source": "https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union",
+    "bankId": "hand-leader-of-the-soviet-union",
+    "ease": 70
   },
   {
     "id": "2026-12-19-r09",
     "date": "2026-12-19",
     "round": 9,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A film starring Morgan Freeman",
+    "category": "ideas & mind",
+    "question": "A day of the week named after a celestial body",
+    "answers": [
+      "Sunday",
+      "Monday",
+      "Saturday"
+    ],
+    "reject": [
+      "Tuesday",
+      "Friday"
+    ],
+    "explanation": "Sunday, Monday and Saturday (Saturn).",
+    "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+    "bankId": "hand-day-of-the-week-named-after-a-celestial-body",
+    "ease": 68.3
+  },
+  {
+    "id": "2026-12-19-r10",
+    "date": "2026-12-19",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "history",
+    "question": "One of the Central Powers in the First World War",
     "answers": [
       [
-        "The Shawshank Redemption",
-        "Shawshank",
-        "Shawshank Redemption"
+        "Germany",
+        "German Empire"
       ],
+      "Bulgaria",
+      [
+        "Ottoman Empire",
+        "Turkey",
+        "Ottomans"
+      ],
+      [
+        "Austria-Hungary",
+        "Austria",
+        "Hungary"
+      ]
+    ],
+    "reject": [
+      "Italy"
+    ],
+    "explanation": "Germany, Austria-Hungary, the Ottoman Empire and Bulgaria.",
+    "source": "https://en.wikipedia.org/wiki/Central_Powers",
+    "bankId": "hand-one-of-the-central-powers-in-the-first-world-war",
+    "ease": 60
+  },
+  {
+    "id": "2026-12-19-r11",
+    "date": "2026-12-19",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "sport & games",
+    "question": "A weapon in the board game Cluedo",
+    "answers": [
+      "Rope",
+      [
+        "Dagger",
+        "Knife"
+      ],
+      [
+        "Revolver",
+        "Gun",
+        "Pistol"
+      ],
+      "Candlestick",
+      [
+        "Lead pipe",
+        "Lead piping",
+        "Pipe"
+      ],
+      [
+        "Spanner",
+        "Wrench"
+      ]
+    ],
+    "reject": [
+      "Poison"
+    ],
+    "explanation": "Candlestick, dagger, lead pipe, revolver, rope and spanner.",
+    "source": "https://en.wikipedia.org/wiki/Cluedo",
+    "bankId": "hand-weapon-in-the-board-game-cluedo",
+    "ease": 53.3
+  },
+  {
+    "id": "2026-12-19-r12",
+    "date": "2026-12-19",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country with a coastline on the Persian Gulf",
+    "answers": [
+      "Iran",
+      "Saudi Arabia",
+      "Iraq",
+      [
+        "United Arab Emirates",
+        "UAE"
+      ],
+      "Bahrain",
+      "Kuwait",
+      "Oman",
+      "Qatar"
+    ],
+    "reject": [
+      "Yemen",
+      "Jordan"
+    ],
+    "explanation": "Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, the UAE and Oman.",
+    "source": "https://en.wikipedia.org/wiki/Persian_Gulf",
+    "bankId": "hand-country-with-a-coastline-on-the-persian-gulf",
+    "ease": 46.7
+  },
+  {
+    "id": "2026-12-19-r13",
+    "date": "2026-12-19",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "words",
+    "question": "A Romance language",
+    "answers": [
+      "Spanish",
+      "Portuguese",
+      "French",
+      "Italian",
+      "Romanian",
+      "Catalan",
+      "Galician",
+      "Occitan",
+      "Romansh",
+      "Sardinian",
+      "Corsican",
+      "Walloon",
+      "Friulian",
+      "Aromanian"
+    ],
+    "reject": [
+      "Latin",
+      "English",
+      "Greek"
+    ],
+    "explanation": "14 answers, including Spanish, Portuguese, French, Italian, Romanian, Catalan.",
+    "source": "https://en.wikipedia.org/wiki/Romance_languages",
+    "bankId": "hand-romance-language",
+    "ease": 46.7
+  },
+  {
+    "id": "2026-12-19-r14",
+    "date": "2026-12-19",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "music & film",
+    "question": "A film starring Christian Bale",
+    "answers": [
       [
         "The Dark Knight",
         "Batman: The Dark Knight",
@@ -1569,592 +708,384 @@
       ],
       "Batman Begins",
       [
-        "Seven",
-        "Se7en"
+        "The Prestige",
+        "Prestige"
       ],
-      "Million Dollar Baby",
       [
         "The Dark Knight Rises",
         "Dark Knight Rises"
       ],
-      "Unforgiven",
       [
-        "Lucy",
-        "LUCY"
+        "Terminator Salvation",
+        "T4",
+        "Terminator: Salvation",
+        "Terminator 4"
+      ],
+      "American Psycho",
+      "American Hustle",
+      [
+        "Thor: Love and Thunder",
+        "Thor 4",
+        "Love and Thunder"
+      ],
+      "Public Enemies",
+      "3:10 to Yuma",
+      "Empire of the Sun",
+      [
+        "The Big Short",
+        "Big Short"
       ],
       [
-        "War of the Worlds",
-        "The War of the Worlds",
-        "Planetary War",
-        "Planetary War 3D",
-        "War of the Worlds 3D"
-      ],
-      "Bruce Almighty",
-      "Driving Miss Daisy",
-      "Now You See Me",
-      [
-        "Red",
-        "RED"
-      ],
-      "Oblivion",
-      [
-        "The Bucket List",
-        "Bucket List"
-      ],
-      "Amistad",
-      [
-        "Robin Hood: Prince of Thieves",
-        "Robin Hood",
-        "Prince of Thieves"
-      ],
-      "Evan Almighty",
-      "Ted 2",
-      "Invictus",
-      "Wanted",
-      "Deep Impact",
-      [
-        "Now You See Me 2",
-        "Now You See Me: The Second Act"
-      ],
-      "Olympus Has Fallen",
-      "Transcendence",
-      "Outbreak",
-      "Lucky Number Slevin",
-      "London Has Fallen",
-      [
-        "The Nutcracker and the Four Realms",
-        "The Nutcracker",
-        "Disney's The Nutcracker and the 4 Realms",
-        "Disney's The Nutcracker and the Four Realms",
-        "Disneys The Nutcracker and the 4 Realms",
-        "Disneys The Nutcracker and the Four Realms",
-        "Nutcracker and the 4 Realms",
-        "Nutcracker and the Four Realms",
-        "The Nutcracker and the 4 Realms"
-      ],
-      "Gone Baby Gone",
-      "Glory",
-      [
-        "The Sum of All Fears",
-        "Sum of All Fears"
+        "The Fighter",
+        "Fighter"
       ],
       [
-        "Ben-Hur",
-        "Ben Hur"
-      ],
-      "Dolphin Tale",
-      "Conan the Barbarian",
-      [
-        "Alpha",
-        "The Solutrean",
-        "The Solutrean to Alpha"
-      ],
-      "Going in Style",
-      [
-        "The Bonfire of the Vanities",
-        "Bonfire of the Vanities"
+        "Exodus: Gods and Kings",
+        "Gods and Kings"
       ],
       [
-        "Now You See Me: Now You Don't",
-        "Now You See Me 3",
-        "Now You See Me",
-        "Now You Don't"
-      ],
-      "Kiss the Girls",
-      "Along Came a Spider",
-      "High Crimes",
-      "Angel Has Fallen",
-      [
-        "The Pawnbroker",
-        "Pawnbroker"
-      ],
-      "Chain Reaction",
-      "Brubaker",
-      [
-        "Hitman's Wife's Bodyguard",
-        "The Hitman's Wife's Bodyguard"
-      ],
-      "Last Vegas",
-      "Dreamcatcher",
-      "Under Suspicion",
-      [
-        "Unleashed",
-        "Danny the Dog"
-      ],
-      "Nurse Betty",
-      [
-        "Edison",
-        "Edison Force"
+        "Ford v Ferrari",
+        "Ford versus Ferrari",
+        "Ford vs Ferrari",
+        "Le Mans '66",
+        "Le Mans 1966",
+        "Le Mans 66"
       ],
       [
-        "The Big Bounce",
-        "Big Bounce"
+        "Equilibrium",
+        "Rebellion",
+        "Cubic"
       ],
       [
-        "The Power of One",
-        "Power of One"
+        "The Machinist",
+        "Machinist"
       ],
-      "Dolphin Tale 2",
+      "Little Women",
+      "Vice",
       [
-        "An Unfinished Life",
-        "Unfinished Life"
-      ],
-      "10 Items or Less",
-      [
-        "The Contract",
-        "Contract"
+        "The New World",
+        "New World"
       ],
       [
-        "Hard Rain",
-        "Flood"
+        "Mowgli: Legend of the Jungle",
+        "Mowgli",
+        "Jungle Book: Origins",
+        "Legend of the Jungle"
       ],
-      "Johnny Handsome",
+      "I'm Not There",
+      "Amsterdam",
+      "Captain Corelli's Mandolin",
       [
-        "The Magic of Belle Isle",
-        "Magic of Belle Isle",
-        "Summer at Dog Dave's"
+        "The Flowers of War",
+        "Flowers of War"
       ],
+      "Henry V",
+      "Reign of Fire",
+      "Shaft",
       [
-        "The Maiden Heist",
-        "Maiden Heist"
+        "The Bride!",
+        "The Bride"
       ],
-      "Lean on Me",
+      "Knight of Cups",
+      "Rescue Dawn",
+      "The Pale Blue Eye",
       [
-        "Last Knights",
-        "The Last Knights"
+        "The Promise",
+        "Promise"
       ],
-      "Momentum",
-      "The Comeback Trail",
+      "Velvet Goldmine",
       [
-        "The Poison Rose",
-        "Poison Rose"
+        "Song to Song",
+        "Weightless"
       ],
-      "Clean and Sober",
-      "Eyewitness",
-      "Moll Flanders",
+      "Mio in the Land of Faraway",
+      "Out of the Furnace",
       [
-        "Thick as Thieves",
-        "The Code"
-      ],
-      "Feast of Love",
-      [
-        "Just Getting Started",
-        "Villa Capri"
-      ],
-      "Levity",
-      "Street Smart",
-      "Where Were You When the Lights Went Out?",
-      "Paradise Highway",
-      [
-        "Harry & Son",
-        "Harry and Son"
+        "The Portrait of a Lady",
+        "Portrait of a Lady"
       ],
       [
-        "5 Flights Up",
-        "Life Itself",
-        "Ruth & Alex"
+        "A Midsummer Night's Dream",
+        "Midsummer Night's Dream"
       ],
+      "Harsh Times",
+      "Swing Kids",
+      "Hostiles",
+      "Newsies",
+      "Prince of Jutland",
       [
-        "The Long Way Home",
-        "Long Way Home"
+        "The Secret Agent",
+        "Secret Agent",
+        "Joseph Conrad's The Secret Agent"
       ],
+      "All the Little Animals",
+      "Laurel Canyon",
       [
-        "Vanquish",
-        "The Longest Night"
+        "Madden",
+        "‘Madden’: The Dish"
       ],
-      "Teachers",
+      "Treasure Island",
+      "Mary, Mother of Jesus",
       [
-        "Marie",
-        "Marie: A True Story"
+        "Anastasia: The Mystery of Anna",
+        "The Mystery of Anna"
       ],
-      "A Good Person",
-      [
-        "A Man Called Adam",
-        "Man Called Adam"
-      ],
-      "Born to Be Wild",
-      "That Was Then... This Is Now",
-      "Gunner",
-      "Clinton and Nadine",
-      "Blade",
-      "The Ritual Killer",
-      "My Dead Friend Zoe",
-      "Guilty by Association",
-      "Attica",
-      [
-        "Who Says I Can't Ride a Rainbow!",
-        "Who Says I Can't Ride a Rainbow?"
-      ],
-      "Death of a Prophet",
-      "Fight for Life",
-      [
-        "The People Speak",
-        "People Speak"
-      ],
-      [
-        "Island of Lemurs: Madagascar",
-        "Island of Lemurs"
-      ],
-      "Lennon or McCartney",
-      "Casting By",
-      [
-        "The Atlanta Child Murders",
-        "Atlanta Child Murders"
-      ],
-      "Rode to Ruin",
-      [
-        "Betty White: A Celebration",
-        "Betty White",
-        "A Celebration"
-      ],
-      [
-        "The Lego Movie",
-        "Lego Movie"
-      ],
-      "March of the Penguins",
-      "57 Seconds"
+      "Metroland"
     ],
     "reject": [
-      "Contact",
-      "Late Night",
-      "Aloha",
-      "Born to Be Bad",
-      "The Long Walk Home"
+      "The Terminator",
+      "Hostage",
+      "Thor",
+      "Rebel Moon",
+      "The Big Shot",
+      "Hustle",
+      "The Hustle"
     ],
-    "explanation": "105 answers, including The Shawshank Redemption, The Dark Knight, Batman Begins, Seven, Million Dollar Baby, The Dark Knight Rises.",
-    "source": "https://en.wikipedia.org/wiki/Morgan_Freeman",
-    "bankId": "actor-morgan-freeman",
-    "ease": 80
-  },
-  {
-    "id": "2026-12-19-r10",
-    "date": "2026-12-19",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "books",
-    "question": "A book by Mary Shelley",
-    "answers": [
-      [
-        "Frankenstein",
-        "Frankenstein; or, The Modern Prometheus",
-        "The Modern Prometheus",
-        "1818 Frankenstein"
-      ],
-      [
-        "The Last Man",
-        "Last Man"
-      ],
-      "Valperga",
-      "Proserpine",
-      "The Fortunes of Perkin Warbeck",
-      "Lodore",
-      "Mathilda",
-      "Falkner",
-      "Midas",
-      "The Invisible Girl",
-      "The Mortal Immortal",
-      "The Evil Eye",
-      "Transformation",
-      "Ferdinando Eboli",
-      "History of a Six Weeks' Tour",
-      "Rambles in Germany and Italy",
-      [
-        "Maurice",
-        "Maurice, or the Fisher's Cot"
-      ]
-    ],
-    "reject": [
-      "Matilda"
-    ],
-    "explanation": "14 answers, including Frankenstein, The Last Man, Valperga, Proserpine, The Fortunes of Perkin Warbeck, Lodore.",
-    "source": "https://en.wikipedia.org/wiki/Mary_Shelley_bibliography",
-    "bankId": "author-mary-shelley",
-    "ease": 75
-  },
-  {
-    "id": "2026-12-19-r11",
-    "date": "2026-12-19",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Colombia",
-    "answers": [
-      [
-        "Brazil",
-        "BR",
-        "Federative Republic of Brazil",
-        "Brasil",
-        "BRA"
-      ],
-      [
-        "Venezuela",
-        "Republic of Venezuela",
-        "Bolivarian Republic of Venezuela",
-        "BR Venezuela",
-        "VE",
-        "VEN",
-        "Vzla"
-      ],
-      [
-        "Peru",
-        "PE",
-        "Republic of Peru",
-        "Republica del Peru",
-        "PER",
-        "República del Perú"
-      ],
-      [
-        "Ecuador",
-        "Republic of Ecuador",
-        "Republic of the Equator",
-        "The Ecuadorian State",
-        "EC",
-        "ECU",
-        "Republic of Equator",
-        "República del Ecuador"
-      ],
-      [
-        "Panama",
-        "PAN",
-        "PA",
-        "Republic of Panama"
-      ]
-    ],
-    "explanation": "5 neighbours: Brazil, Venezuela, Peru, Ecuador and Panama.",
-    "source": "https://en.wikipedia.org/wiki/Colombia",
-    "bankId": "borders-colombia",
-    "ease": 68.3
-  },
-  {
-    "id": "2026-12-19-r12",
-    "date": "2026-12-19",
-    "round": 12,
-    "difficulty": "hard",
-    "category": "science",
-    "question": "A form of pure carbon",
-    "answers": [
-      "Diamond",
-      "Graphite",
-      "Graphene",
-      [
-        "Fullerene",
-        "Buckminsterfullerene",
-        "Buckyball",
-        "Buckyballs"
-      ],
-      [
-        "Carbon nanotube",
-        "Nanotube",
-        "Nanotubes"
-      ],
-      "Lonsdaleite",
-      "Amorphous carbon"
-    ],
-    "reject": [
-      "Coal",
-      "Steel"
-    ],
-    "explanation": "Diamond, Graphite, Graphene, Fullerene, Carbon nanotube, Lonsdaleite and Amorphous carbon.",
-    "source": "https://en.wikipedia.org/wiki/Allotropes_of_carbon",
-    "bankId": "hand-form-of-pure-carbon",
-    "ease": 65
-  },
-  {
-    "id": "2026-12-19-r13",
-    "date": "2026-12-19",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "sport & games",
-    "question": "A place that has hosted the Winter Olympics",
-    "answers": [
-      "Beijing",
-      "Oslo",
-      [
-        "Milan",
-        "Milano",
-        "Milan Cortina",
-        "Milano Cortina",
-        "Milan-Cortina"
-      ],
-      "Sarajevo",
-      "Vancouver",
-      "Sochi",
-      [
-        "Turin",
-        "Torino"
-      ],
-      "Sapporo",
-      "Salt Lake City",
-      "Innsbruck",
-      "Calgary",
-      "Grenoble",
-      "Chamonix",
-      [
-        "Cortina d'Ampezzo",
-        "Cortina"
-      ],
-      "Albertville",
-      "Lillehammer",
-      [
-        "St. Moritz",
-        "St Moritz",
-        "Saint Moritz"
-      ],
-      [
-        "Garmisch-Partenkirchen",
-        "Garmisch"
-      ],
-      "Lake Placid",
-      [
-        "Squaw Valley",
-        "Palisades Tahoe"
-      ],
-      "Nagano",
-      "Pyeongchang"
-    ],
-    "reject": [
-      "Davos",
-      "Zermatt"
-    ],
-    "explanation": "From Chamonix in 1924 to Milan and Cortina in 2026.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities",
-    "bankId": "hand-place-that-has-hosted-the-winter-olympics",
-    "ease": 58.3
-  },
-  {
-    "id": "2026-12-19-r14",
-    "date": "2026-12-19",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "science",
-    "question": "A simple machine",
-    "answers": [
-      "Screw",
-      "Lever",
-      "Pulley",
-      "Wedge",
-      [
-        "Inclined plane",
-        "Ramp"
-      ],
-      [
-        "Wheel and axle",
-        "Wheel"
-      ]
-    ],
-    "reject": [
-      "Gear"
-    ],
-    "explanation": "Screw, Lever, Pulley, Wedge, Inclined plane and Wheel and axle.",
-    "source": "https://en.wikipedia.org/wiki/Simple_machine",
-    "bankId": "hand-simple-machine",
-    "ease": 55
+    "explanation": "52 answers, including The Dark Knight, Batman Begins, The Prestige, The Dark Knight Rises, Terminator Salvation, American Psycho.",
+    "source": "https://en.wikipedia.org/wiki/Christian_Bale_filmography",
+    "bankId": "actor-christian-bale",
+    "ease": 38.3
   },
   {
     "id": "2026-12-19-r15",
     "date": "2026-12-19",
     "round": 15,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "An album by Eminem",
+    "category": "geography",
+    "question": "A country that borders Montenegro",
     "answers": [
-      "The Eminem Show",
       [
-        "The Slim Shady LP",
-        "Sinister",
-        "Rockstar",
-        "Tony Moreno",
-        "Kountry Boi Charm"
-      ],
-      "Relapse",
-      [
-        "The Marshall Mathers LP",
-        "Marshall Mathers LP"
-      ],
-      "Encore",
-      "Recovery",
-      "Infinite",
-      "The Marshall Mathers LP 2",
-      "Music to Be Murdered By",
-      "Revival",
-      "Kamikaze",
-      [
-        "Curtain Call: The Hits",
-        "Curtain Call",
-        "The Hits"
+        "Albania",
+        "AL",
+        "Republic of Albania",
+        "People's Republic of Albania",
+        "People's Socialist Republic of Albania",
+        "Republika Popullore e Shqiperise",
+        "Republika Popullore Socialiste e Shqiperise",
+        "Shqipërisë",
+        "ALB",
+        "Republika e Shqipërisë"
       ],
       [
-        "The Death of Slim Shady",
-        "The Death of Slim Shady (Coup de Grâce)"
+        "Croatia",
+        "RH",
+        "HR",
+        "Republic of Croatia",
+        "CRO",
+        "HRV"
       ],
-      "Straight from the Lab",
-      "The Singles",
-      "Curtain Call 2",
-      "Anger Management Tour",
-      "All Access Europe",
-      "Fucking Yzarc",
       [
-        "Eminem Presents: The Anger Management Tour",
-        "Eminem Presents the Anger Management Tour",
-        "Eminem Presents",
-        "The Anger Management Tour"
+        "Serbia",
+        "Republika Srbija",
+        "RS",
+        "Republic of Serbia"
+      ],
+      [
+        "Bosnia and Herzegovina",
+        "Bosnia",
+        "B&H",
+        "Bosnia & Herzegovina",
+        "Bosnia and Hercegovina",
+        "Bosnia-Herzegovina",
+        "BiH"
+      ],
+      [
+        "Kosovo",
+        "Republic of Kosovo",
+        "RKS",
+        "Kosova",
+        "KOS",
+        "KV",
+        "XK",
+        "XKX"
       ]
     ],
-    "explanation": "20 answers, including The Eminem Show, The Slim Shady LP, Relapse, The Marshall Mathers LP, Encore, Recovery.",
-    "source": "https://en.wikipedia.org/wiki/Eminem_discography",
-    "bankId": "album-eminem",
-    "ease": 48.3
+    "reject": [
+      "Albany"
+    ],
+    "explanation": "5 neighbours: Albania, Croatia, Serbia, Bosnia and Herzegovina and Kosovo.",
+    "source": "https://en.wikipedia.org/wiki/Montenegro",
+    "bankId": "borders-montenegro",
+    "ease": 31.7
   },
   {
     "id": "2026-12-19-r16",
     "date": "2026-12-19",
     "round": 16,
     "difficulty": "brutal",
-    "category": "sport & games",
-    "question": "A British winner of the Tour de France",
+    "category": "music & film",
+    "question": "A film starring Natalie Portman",
     "answers": [
+      "V for Vendetta",
       [
-        "Chris Froome",
-        "Froome"
+        "Star Wars: Episode I – The Phantom Menace",
+        "Star Wars Episode I - The Phantom Menace",
+        "Star Wars: Episode I -- The Phantom Menace",
+        "Star Wars Episode I",
+        "Star Wars Episode I: The Phantom Menace",
+        "Star Wars: Episode I - The Phantom Menace",
+        "The Phantom Menace",
+        "Star Wars",
+        "Episode I – The Phantom Menace"
       ],
       [
-        "Bradley Wiggins",
-        "Wiggins"
+        "Avengers: Endgame",
+        "Endgame",
+        "Avengers 4"
       ],
       [
-        "Geraint Thomas",
-        "Thomas"
+        "Star Wars: Episode III – Revenge of the Sith",
+        "Star Wars: Episode III -- Revenge of the Sith",
+        "Star Wars Episode III",
+        "Star Wars: Revenge of the Sith",
+        "Star Wars Episode III: Revenge of the Sith",
+        "Revenge of the Sith",
+        "Star Wars: Episode III - Revenge of the Sith",
+        "Star Wars",
+        "Episode III – Revenge of the Sith"
+      ],
+      [
+        "Star Wars: Episode II – Attack of the Clones",
+        "Star Wars: Episode II -- Attack of the Clones",
+        "Attack of the Clones",
+        "Star Wars Episode II: Attack of the Clones",
+        "Star Wars: Episode II - Attack of the Clones",
+        "Star Wars",
+        "Episode II – Attack of the Clones"
+      ],
+      "Thor",
+      "Black Swan",
+      [
+        "Léon: The Professional",
+        "The Professional",
+        "Léon"
+      ],
+      [
+        "Thor: The Dark World",
+        "The Dark World",
+        "Thor 2"
+      ],
+      "Heat",
+      [
+        "Thor: Love and Thunder",
+        "Thor 4",
+        "Love and Thunder"
+      ],
+      "Closer",
+      "Cold Mountain",
+      "Mars Attacks!",
+      "No Strings Attached",
+      "Annihilation",
+      "Zoolander",
+      [
+        "The Other Boleyn Girl",
+        "Other Boleyn Girl"
+      ],
+      [
+        "The Darjeeling Limited",
+        "Darjeeling Limited"
+      ],
+      "Everyone Says I Love You",
+      "Jackie",
+      "My Blueberry Nights",
+      "Paris, je t'aime",
+      "Brothers",
+      "Mr. Magorium's Wonder Emporium",
+      "May December",
+      [
+        "Goya's Ghosts",
+        "Los fantasmas de Goya"
+      ],
+      "New York, I Love You",
+      "Garden State",
+      "Your Highness",
+      "Knight of Cups",
+      "Where the Heart Is",
+      "Beautiful Girls",
+      [
+        "Song to Song",
+        "Weightless"
+      ],
+      "Anywhere but Here",
+      "Jane Got a Gun",
+      "Hotel Chevalier",
+      [
+        "Lucy in the Sky",
+        "Pale Blue Dot"
+      ],
+      [
+        "A Tale of Love and Darkness",
+        "Tale of Love and Darkness"
+      ],
+      [
+        "The Death & Life of John F. Donovan",
+        "The Death and Life of John F. Donovan",
+        "Death and Life of John F. Donovan"
+      ],
+      "Free Zone",
+      [
+        "Hesher",
+        "Rebel"
+      ],
+      "Planetarium",
+      "Vox Lux",
+      "Fountain of Youth",
+      [
+        "The Other Woman",
+        "Love and Other Impossible Pursuits",
+        "Other Woman"
+      ],
+      "The Gallerist",
+      "I'm Still Here",
+      "Developing",
+      "Good Sex",
+      [
+        "The Pulitzer at 100",
+        "Pulitzer at 100"
+      ],
+      "Pumping Black",
+      [
+        "The Weathered Underground",
+        "Weathered Underground"
       ]
     ],
     "reject": [
-      "Mark Cavendish"
+      "Ender's Game",
+      "The Avengers",
+      "Lion",
+      "Blackway",
+      "Zoolander 2"
     ],
-    "explanation": "Wiggins (2012), Froome (four times) and Geraint Thomas (2018).",
-    "source": "https://en.wikipedia.org/wiki/List_of_Tour_de_France_general_classification_winners",
-    "bankId": "hand-british-winner-of-the-tour-de-france",
-    "ease": 43.3
+    "explanation": "53 answers, including V for Vendetta, Star Wars: Episode I – The Phantom Menace, Avengers: Endgame, Star Wars: Episode III – Revenge of the Sith, Star Wars: Episode II – Attack of the Clones, Thor.",
+    "source": "https://en.wikipedia.org/wiki/Natalie_Portman_filmography",
+    "bankId": "actor-natalie-portman",
+    "ease": 30
   },
   {
     "id": "2026-12-19-r17",
     "date": "2026-12-19",
     "round": 17,
     "difficulty": "brutal",
-    "category": "ideas & mind",
-    "question": "A herb in 'Scarborough Fair'",
+    "category": "maths & logic",
+    "question": "A Platonic solid",
     "answers": [
-      "Parsley",
-      "Rosemary",
-      "Thyme",
-      "Sage"
+      [
+        "Cube",
+        "Hexahedron"
+      ],
+      "Tetrahedron",
+      "Dodecahedron",
+      "Octahedron",
+      "Icosahedron"
     ],
     "reject": [
-      "Basil",
-      "Mint"
+      "Sphere",
+      "Pyramid"
     ],
-    "explanation": "Parsley, sage, rosemary and thyme.",
-    "source": "https://en.wikipedia.org/wiki/Scarborough_Fair_(ballad)",
-    "bankId": "hand-herb-in-scarborough-fair",
-    "ease": 35
+    "explanation": "Tetrahedron, cube, octahedron, dodecahedron and icosahedron.",
+    "source": "https://en.wikipedia.org/wiki/Platonic_solid",
+    "bankId": "hand-platonic-solid",
+    "ease": 25
   },
   {
     "id": "2026-12-19-r18",
@@ -2162,69 +1093,142 @@
     "round": 18,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A film directed by Ryan Coogler",
+    "question": "A Best Director Oscar winner in the 2020s",
     "answers": [
-      "Black Panther",
       [
-        "Black Panther: Wakanda Forever",
-        "Black Panther 2",
-        "Black Panther II",
-        "Black Panther",
-        "Wakanda Forever"
+        "Christopher Nolan",
+        "Chris Nolan",
+        "Christopher Edward Nolan",
+        "Sir Christopher Edward Nolan",
+        "Sir Chris Nolan",
+        "Sir Christopher Nolan",
+        "Nolan"
       ],
-      "Sinners",
-      "Creed",
-      "Fruitvale Station"
+      [
+        "Alfonso Cuarón",
+        "Alfonso Cuaron Orozco",
+        "Alfonso Cuaron",
+        "Alfonso Cuarón Orozco",
+        "Cuarón"
+      ],
+      [
+        "Bong Joon Ho",
+        "Bong Joon-ho",
+        "Bong Jun-ho"
+      ],
+      [
+        "Chloé Zhao",
+        "Zhao Ting",
+        "Zhào Tíng",
+        "Zhao"
+      ],
+      [
+        "Paul Thomas Anderson",
+        "Paul Anderson",
+        "PTA",
+        "P. T. Anderson",
+        "Anderson"
+      ],
+      [
+        "Jane Campion",
+        "Dame Elizabeth Jane Campion",
+        "Dame Jane Campion",
+        "Elizabeth Jane Campion",
+        "Campion"
+      ],
+      [
+        "Sean Baker",
+        "Sean S. Baker",
+        "Baker"
+      ],
+      [
+        "Daniel Kwan",
+        "Dan Kwan",
+        "Kwan"
+      ],
+      [
+        "Daniel Scheinert",
+        "Scheinert"
+      ]
     ],
-    "explanation": "Black Panther, Black Panther: Wakanda Forever, Sinners, Creed and Fruitvale Station.",
-    "source": "https://en.wikipedia.org/wiki/Ryan_Coogler",
-    "bankId": "director-ryan-coogler",
-    "ease": 28.3
+    "explanation": "9 answers, including Christopher Nolan, Alfonso Cuarón, Bong Joon Ho, Chloé Zhao, Paul Thomas Anderson, Jane Campion.",
+    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Director",
+    "bankId": "oscar-academy-award-for-best-director-2020",
+    "ease": 19.3
   },
   {
     "id": "2026-12-19-r19",
     "date": "2026-12-19",
     "round": 19,
     "difficulty": "brutal",
-    "category": "maths & logic",
-    "question": "A conic section",
+    "category": "music & film",
+    "question": "An album by Rihanna",
     "answers": [
-      "Circle",
-      "Ellipse",
-      "Parabola",
-      "Hyperbola"
+      "Loud",
+      "Music of the Sun",
+      "Good Girl Gone Bad",
+      "Talk That Talk",
+      "Unapologetic",
+      "Rated R",
+      "A Girl Like Me",
+      "Anti",
+      [
+        "Good Girl Gone Bad: The Remixes",
+        "Good Girl Gone Bad",
+        "The Remixes"
+      ],
+      [
+        "Rated R: Remixed",
+        "Rated R"
+      ],
+      [
+        "Good Girl Gone Bad: Reloaded",
+        "Good Girl Gone Bad"
+      ]
     ],
     "reject": [
-      "Cone",
-      "Triangle"
+      "The Remix",
+      "Load"
     ],
-    "explanation": "Circle, ellipse, parabola and hyperbola.",
-    "source": "https://en.wikipedia.org/wiki/Conic_section",
-    "bankId": "hand-conic-section",
-    "ease": 25
+    "explanation": "11 answers, including Loud, Music of the Sun, Good Girl Gone Bad, Talk That Talk, Unapologetic, Rated R.",
+    "source": "https://en.wikipedia.org/wiki/Rihanna",
+    "bankId": "album-rihanna",
+    "ease": 17.3
   },
   {
     "id": "2026-12-19-r20",
     "date": "2026-12-19",
     "round": 20,
     "difficulty": "brutal",
-    "category": "ideas & mind",
-    "question": "One of the four humours of ancient medicine",
+    "category": "sport & games",
+    "question": "A Formula One world champion of the 1980s",
     "answers": [
-      "Blood",
-      "Phlegm",
       [
-        "Yellow bile",
-        "Choler"
+        "Ayrton Senna",
+        "Senna"
       ],
       [
-        "Black bile",
-        "Melancholy"
-      ]
+        "Niki Lauda",
+        "Lauda"
+      ],
+      [
+        "Alain Prost",
+        "Prost"
+      ],
+      [
+        "Nelson Piquet",
+        "Piquet"
+      ],
+      "Keke Rosberg",
+      "Alan Jones"
     ],
-    "explanation": "Blood, yellow bile, black bile and phlegm.",
-    "source": "https://en.wikipedia.org/wiki/Humorism",
-    "bankId": "hand-one-of-the-four-humours-of-ancient-medicine",
-    "ease": 20
+    "reject": [
+      "Nigel Mansell",
+      "Mansell"
+    ],
+    "explanation": "Jones, Piquet, Rosberg, Lauda, Prost and Senna. Mansell had to wait until 1992.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
+    "bankId": "hand-formula-one-world-champion-of-the-1980s",
+    "ease": 8.7
   }
 ]

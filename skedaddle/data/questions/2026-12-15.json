@@ -4,53 +4,428 @@
     "date": "2026-12-15",
     "round": 1,
     "difficulty": "easy",
-    "category": "words",
-    "question": "A country where Italian is an official language",
+    "category": "geography",
+    "question": "A capital city in Europe",
     "answers": [
       [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
+        "Paris",
+        "Lutetia",
+        "City of Light",
+        "City of Love"
       ],
       [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
+        "London",
+        "Augusta",
+        "Lunden",
+        "LDN",
+        "Londinium",
+        "Trinovantum",
+        "Big Smoke",
+        "Lond.",
+        "Londinio",
+        "Kaerlud",
+        "Karelundein",
+        "Llan Dian",
+        "Llyn Dain",
+        "Loñ",
+        "Lon.",
+        "Loñ.",
+        "Londini",
+        "Londiniensium",
+        "Londinion",
+        "London U.K.",
+        "London UK",
+        "Loniniensi",
+        "Lundenburgh",
+        "Lundenburh",
+        "Lundenwic",
+        "the Big Smoke"
       ],
       [
         "Vatican City",
         "Vatican",
-        "Holy See",
-        "VA",
-        "VAT",
-        "Civitas Vaticana",
         "The Vatican",
+        "Holy See",
         "Papal State",
         "Città del Vaticano",
         "State of Vatican City",
         "Stato della Città del Vaticano",
         "Status Civitatis Vaticanae",
-        "Vatican City State"
+        "Vatican City State",
+        "VA",
+        "VAT",
+        "Civitas Vaticana"
       ],
       [
-        "San Marino",
-        "SM",
-        "Most Serene Republic of San Marino",
-        "SMR"
+        "Rome",
+        "Roma",
+        "Eternal City",
+        "The Eternal City",
+        "City of Seven Hills",
+        "Capital of the World",
+        "The Capital of the World",
+        "The City of Marble",
+        "City of Marble"
+      ],
+      [
+        "Moscow",
+        "Moskva",
+        "City of Moscow",
+        "Moskovĭ",
+        "Moskve",
+        "Moskvë",
+        "Moskvi",
+        "Mosky"
+      ],
+      [
+        "Berlin",
+        "DE-BE"
+      ],
+      [
+        "Monaco",
+        "MON",
+        "MC",
+        "MCO",
+        "Fort-Hercule",
+        "Mùnegu",
+        "Principality and Diocese of Monaco",
+        "Principality of Monaco",
+        "Principato di Monaco",
+        "Principatu de Mu̍negu",
+        "Prinçipatu de Mùnegu",
+        "Principauté de Monaco"
+      ],
+      [
+        "Madrid",
+        "Villa de Madrid"
+      ],
+      [
+        "Vienna",
+        "Wien"
+      ],
+      [
+        "Helsinki",
+        "Hesa",
+        "Helsingia",
+        "Helsingin kaupunki",
+        "Stadi",
+        "Helsingfors"
+      ],
+      [
+        "Warsaw",
+        "Warszawa"
+      ],
+      [
+        "Athens",
+        "Athenae",
+        "Athens city"
+      ],
+      [
+        "Amsterdam",
+        "Mokum",
+        "A'dam"
+      ],
+      [
+        "Tirana",
+        "Tiranë",
+        "Tirane"
+      ],
+      [
+        "Stockholm",
+        "Sthlm",
+        "STHLM"
+      ],
+      [
+        "Kyiv",
+        "Kiou",
+        "Kief",
+        "Kiew",
+        "Kieff",
+        "Kiof",
+        "Kioff",
+        "Kiovia",
+        "Kiow",
+        "Kiowia",
+        "Kiyev",
+        "Kyïv",
+        "Kyiw",
+        "Kyjiw",
+        "Kyїv",
+        "Kiev",
+        "Kyjiv",
+        "Kyyiv"
+      ],
+      [
+        "Prague",
+        "City of Prague",
+        "Hlavní město Praha",
+        "Praha",
+        "Prag",
+        "Praga"
+      ],
+      [
+        "Lisbon",
+        "Lisboa"
+      ],
+      [
+        "Budapest",
+        "Budín",
+        "Pest",
+        "Buda",
+        "Budim",
+        "Ofen",
+        "Alt-Ofen",
+        "Buda Pest",
+        "Buda-Pest",
+        "Buda-Pesth",
+        "Budapešť",
+        "Budapesta",
+        "Budapeszt",
+        "Budon",
+        "Pešť",
+        "Pešta"
+      ],
+      [
+        "Copenhagen",
+        "Hafn",
+        "Kobenhavn",
+        "Köbenhavn",
+        "Kbh.",
+        "Kopenhagen",
+        "CPH",
+        "København",
+        "KBH"
+      ],
+      [
+        "Oslo",
+        "Christiania",
+        "NOOSL",
+        "Kristiania"
+      ],
+      [
+        "Ankara",
+        "Angora",
+        "Ancyra"
+      ],
+      [
+        "City of Brussels",
+        "Brussels",
+        "Brussels City",
+        "Brussel",
+        "Bruxelles"
+      ],
+      [
+        "Dublin",
+        "City of Dublin",
+        "Dublin city",
+        "Baile Átha Cliath"
+      ],
+      [
+        "Bucharest",
+        "București",
+        "Little Paris",
+        "Bucuresti",
+        "Bucureşti",
+        "Paris of the East"
+      ],
+      [
+        "Minsk",
+        "Mińsk",
+        "Mensk",
+        "Miensk",
+        "Minskas"
+      ],
+      [
+        "Vilnius",
+        "Vilnyus",
+        "Vilnia",
+        "Viļņa",
+        "Vilnė",
+        "Viĺnia",
+        "Vilno",
+        "Wilna",
+        "Wilno",
+        "Vilna"
+      ],
+      [
+        "Belgrade",
+        "Beograd",
+        "City of Belgrade"
+      ],
+      [
+        "Tallinn",
+        "Revel",
+        "Kolywan",
+        "Lindanäs",
+        "Lyndanisse",
+        "Reuel",
+        "Rewel",
+        "Reval"
+      ],
+      [
+        "Tbilisi",
+        "Tblisi",
+        "Tiflis",
+        "Tbilissi",
+        "Tpilisi",
+        "Tpilissi"
+      ],
+      [
+        "Sofia",
+        "Sofija",
+        "Serdica",
+        "Sredets",
+        "Sredez"
+      ],
+      [
+        "Riga",
+        "Rige",
+        "Rija",
+        "Riia",
+        "Rīgõ",
+        "Ryga"
+      ],
+      [
+        "Bratislava",
+        "Pressburg",
+        "Pozsony",
+        "Prešpurk"
+      ],
+      [
+        "Astana",
+        "Nur-Sultan",
+        "Akmolinsk",
+        "Aqmola",
+        "Akmola",
+        "Tselinograd"
+      ],
+      [
+        "Zagreb",
+        "Agram",
+        "Agranum",
+        "Zagabria",
+        "Zágráb"
+      ],
+      [
+        "Sarajevo",
+        "Bosna-Serai",
+        "City of Sarajevo"
+      ],
+      [
+        "Reykjavík",
+        "Reykjavik",
+        "Reykjavikurborg",
+        "Reykjavíkurborg"
+      ],
+      [
+        "Bern",
+        "Berne",
+        "Berna",
+        "city of Bern"
+      ],
+      [
+        "Ljubljana",
+        "Aemona",
+        "Labacum",
+        "Lublana",
+        "Laibach"
+      ],
+      [
+        "Nicosia",
+        "Lefkosia",
+        "Leucosia",
+        "Ledra",
+        "Ledrae",
+        "Ledroi",
+        "Ledron",
+        "Lefkosa",
+        "Leucopolis",
+        "Leucotheon",
+        "Leukoi Theoi",
+        "Leuteon",
+        "Nicosie",
+        "Lefkoşa"
+      ],
+      [
+        "Skopje",
+        "Shkup",
+        "Shkupi",
+        "Skoplje",
+        "Üsküb",
+        "Escópia"
+      ],
+      [
+        "Chișinău",
+        "Kišinìv",
+        "Kiszyniów",
+        "Kyshyniv",
+        "Chişinău",
+        "Kischinew",
+        "Kishinev",
+        "Chisinau",
+        "Chisnau",
+        "Keshenev",
+        "Keshinov",
+        "Khisinau",
+        "Kischiniov",
+        "Kiscinev",
+        "Kishinef",
+        "Kishinëv",
+        "Kişinev"
+      ],
+      "Andorra la Vella",
+      [
+        "Podgorica",
+        "Burguriçe",
+        "Capital of Montenegro",
+        "Titograd",
+        "Podgoritsa",
+        "Podgoritza",
+        "Podgorizza",
+        "Titogrado"
+      ],
+      "Vaduz",
+      [
+        "Valletta",
+        "La Valleta",
+        "Capital of Malta",
+        "Citta Umilissima",
+        "Città Umilissima",
+        "Il-Belt Valletta",
+        "Valleta",
+        "La Valletta",
+        "Valetta"
+      ],
+      [
+        "Luxembourg City",
+        "Luxembourg",
+        "Luxemburg",
+        "City of Luxembourg"
+      ],
+      [
+        "Pristina",
+        "Prishtina",
+        "Priština",
+        "Prishtinë",
+        "Priştina"
+      ],
+      [
+        "City of San Marino",
+        "San Marino"
       ]
     ],
-    "explanation": "Italy, Switzerland, Vatican City and San Marino.",
-    "source": "https://en.wikipedia.org/wiki/Italian_language",
-    "bankId": "language-italian",
-    "ease": 97.3
+    "reject": [
+      "China",
+      "Serbia",
+      "Angola",
+      "Estonia",
+      "Praia",
+      "Luton"
+    ],
+    "explanation": "49 answers, including Paris, London, Vatican City, Rome, Moscow, Berlin.",
+    "source": "https://en.wikipedia.org/wiki/Europe",
+    "bankId": "continent-capital-europe",
+    "ease": 97
   },
   {
     "id": "2026-12-15-r02",
@@ -58,24 +433,30 @@
     "round": 2,
     "difficulty": "easy",
     "category": "sport & games",
-    "question": "A stroke in competitive swimming",
+    "question": "A country that plays Test cricket",
     "answers": [
-      "Butterfly",
-      "Breaststroke",
-      "Backstroke",
-      [
-        "Freestyle",
-        "Front crawl",
-        "Crawl"
-      ]
+      "India",
+      "Australia",
+      "South Africa",
+      "Afghanistan",
+      "Pakistan",
+      "New Zealand",
+      "Bangladesh",
+      "England",
+      "Zimbabwe",
+      "Sri Lanka",
+      "Ireland",
+      "West Indies"
     ],
     "reject": [
-      "Doggy paddle"
+      "Scotland",
+      "Netherlands",
+      "Kenya"
     ],
-    "explanation": "Freestyle, backstroke, breaststroke and butterfly.",
-    "source": "https://en.wikipedia.org/wiki/Swimming_(sport)",
-    "bankId": "hand-stroke-in-competitive-swimming",
-    "ease": 96.7
+    "explanation": "12 answers, including India, Australia, South Africa, Afghanistan, Pakistan, New Zealand.",
+    "source": "https://en.wikipedia.org/wiki/Test_cricket",
+    "bankId": "hand-country-that-plays-test-cricket",
+    "ease": 93
   },
   {
     "id": "2026-12-15-r03",
@@ -83,511 +464,316 @@
     "round": 3,
     "difficulty": "easy",
     "category": "sport & games",
-    "question": "A club that won the European Cup or Champions League before 2026",
+    "question": "A special card in Uno",
     "answers": [
+      "Skip",
+      "Reverse",
       [
-        "Barcelona",
-        "Barca",
-        "FC Barcelona"
+        "Draw Two",
+        "Draw 2",
+        "Plus two",
+        "+2"
       ],
+      "Wild",
       [
-        "Marseille",
-        "Olympique de Marseille"
-      ],
-      "Liverpool",
-      [
-        "Porto",
-        "FC Porto"
-      ],
-      [
-        "AC Milan",
-        "Milan"
-      ],
-      [
-        "Inter Milan",
-        "Inter",
-        "Internazionale"
-      ],
-      [
-        "Borussia Dortmund",
-        "Dortmund"
-      ],
-      "Feyenoord",
-      [
-        "PSV Eindhoven",
-        "PSV"
-      ],
-      [
-        "Hamburger SV",
-        "Hamburg",
-        "HSV"
-      ],
-      [
-        "Red Star Belgrade",
-        "Red Star",
-        "Crvena Zvezda"
-      ],
-      "Real Madrid",
-      [
-        "Bayern Munich",
-        "Bayern"
-      ],
-      "Ajax",
-      [
-        "Manchester United",
-        "Man United",
-        "Man Utd"
-      ],
-      [
-        "Juventus",
-        "Juve"
-      ],
-      "Benfica",
-      "Chelsea",
-      [
-        "Nottingham Forest",
-        "Forest"
-      ],
-      "Celtic",
-      [
-        "Steaua București",
-        "Steaua Bucharest",
-        "Steaua"
-      ],
-      "Aston Villa",
-      [
-        "Manchester City",
-        "Man City"
-      ],
-      [
-        "Paris Saint-Germain",
-        "PSG"
+        "Wild Draw Four",
+        "Draw Four",
+        "Draw 4",
+        "Plus four",
+        "+4"
       ]
     ],
-    "reject": [
-      "Tottenham",
-      "Atletico Madrid"
-    ],
-    "explanation": "Real Madrid have won it most often; Celtic, Aston Villa and Nottingham Forest are among the British winners.",
-    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
-    "bankId": "hand-club-that-won-the-european-cup-or-champions-league-before-20",
-    "ease": 94
+    "explanation": "Skip, Reverse, Draw Two, Wild and Wild Draw Four.",
+    "source": "https://en.wikipedia.org/wiki/Uno_(card_game)",
+    "bankId": "hand-special-card-in-uno",
+    "ease": 90
   },
   {
     "id": "2026-12-15-r04",
     "date": "2026-12-15",
     "round": 4,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film starring Johnny Depp",
+    "category": "geography",
+    "question": "A US state beginning with N",
     "answers": [
       [
-        "Pirates of the Caribbean: The Curse of the Black Pearl",
-        "Curse of the Black Pearl",
-        "PotC 1",
-        "POTC1",
-        "The Curse of the Black Pearl",
-        "Pirates of the Caribbean"
+        "New York",
+        "Empire State",
+        "The Empire State",
+        "New York state",
+        "NY",
+        "NY state",
+        "NYS",
+        "State of New York",
+        "US-NY"
       ],
       [
-        "Pirates of the Caribbean: At World's End",
-        "At World's End",
-        "Pirates of the Caribbean 3: At World's End",
-        "PotC 3",
-        "POTC3",
-        "Pirates of the Caribbean"
+        "Nevada",
+        "The Silver State",
+        "Silver State",
+        "State of Nevada",
+        "US-NV",
+        "NV",
+        "Nev."
       ],
       [
-        "Pirates of the Caribbean: Dead Man's Chest",
-        "Dead Man's Chest",
-        "PotC 2",
-        "POTC2",
-        "Pirates of the Caribbean"
+        "New Jersey",
+        "Jersey",
+        "NJ",
+        "Garden State",
+        "Iersey",
+        "N.J.",
+        "New Iersey",
+        "State of New Jersey",
+        "the Garden State",
+        "the State of New Jersey",
+        "US-NJ"
       ],
       [
-        "Pirates of the Caribbean: On Stranger Tides",
-        "On Stranger Tides",
-        "PotC 4",
-        "POTC4",
-        "Pirates of the Caribbean"
-      ],
-      "Alice in Wonderland",
-      "Platoon",
-      [
-        "Fantastic Beasts and Where to Find Them",
-        "Fantastic Beasts and Where to Find Them I"
-      ],
-      "Charlie and the Chocolate Factory",
-      [
-        "Pirates of the Caribbean: Dead Men Tell No Tales",
-        "Pirates of the Caribbean: Dead Men Tell no Tales",
-        "Dead Men Tell no Tales",
-        "Pirates of the Caribbean: Salazar's Revenge",
-        "PotC 5",
-        "POTC5",
-        "Salazar's Revenge",
-        "Pirates of the Caribbean",
-        "Dead Men Tell No Tales"
-      ],
-      "Edward Scissorhands",
-      [
-        "Sweeney Todd: The Demon Barber of Fleet Street",
-        "Sweeney Todd",
-        "The Demon Barber of Fleet Street"
+        "New Mexico",
+        "Land of Enchantment",
+        "N.M.",
+        "N. Mex.",
+        "State of New Mexico",
+        "NM",
+        "US-NM"
       ],
       [
-        "Fantastic Beasts: The Crimes of Grindelwald",
-        "Fantastic Beasts II",
-        "Fantastic Beasts Two",
-        "Fantastic Beasts",
-        "The Crimes of Grindelwald"
-      ],
-      "Public Enemies",
-      "Sleepy Hollow",
-      [
-        "Alice Through the Looking Glass",
-        "Through the Looking Glass",
-        "Alice in Wonderland 2"
-      ],
-      "Finding Neverland",
-      [
-        "Chocolat",
-        "Le Chocolat"
+        "Nebraska",
+        "Cornhusker State",
+        "Neb.",
+        "Nebr.",
+        "State of Nebraska",
+        "US-NE",
+        "NE"
       ],
       [
-        "A Nightmare on Elm Street",
-        "Nightmare on Elm Street"
-      ],
-      "What's Eating Gilbert Grape",
-      [
-        "Once Upon a Time in Mexico",
-        "Desperado 2"
-      ],
-      "Fear and Loathing in Las Vegas",
-      [
-        "The Lone Ranger",
-        "Lone Ranger"
+        "North Carolina",
+        "State of North Carolina",
+        "Tar Heel State",
+        "The Tar Heel State",
+        "NC",
+        "N.C.",
+        "US-NC"
       ],
       [
-        "The Tourist",
-        "Tourist"
-      ],
-      "Ed Wood",
-      "21 Jump Street",
-      "Into the Woods",
-      [
-        "The Ninth Gate",
-        "Ninth Gate"
-      ],
-      "Murder on the Orient Express",
-      "Dark Shadows",
-      "Dead Man",
-      "Donnie Brasco",
-      "Transcendence",
-      "Arizona Dream",
-      "From Hell",
-      "Secret Window",
-      "Don Juan DeMarco",
-      "Black Mass",
-      [
-        "Before Night Falls",
-        "Avant la nuit"
+        "New Hampshire",
+        "Granite State",
+        "The Granite State",
+        "State of New Hampshire",
+        "US-NH",
+        "NH",
+        "N.H."
       ],
       [
-        "Freddy's Dead: The Final Nightmare",
-        "A Nightmare on Elm Street 6",
-        "Freddy's Dead",
-        "The Final Nightmare"
-      ],
-      [
-        "The Rum Diary",
-        "Rum Diary"
-      ],
-      [
-        "The Imaginarium of Doctor Parnassus",
-        "Imaginarium of Doctor Parnassus"
-      ],
-      "Blow",
-      "Mortdecai",
-      "Benny & Joon",
-      "Jack and Jill",
-      [
-        "Cry-Baby",
-        "Cry Baby"
-      ],
-      [
-        "The Man Who Cried",
-        "Les Larmes d'un homme",
-        "Man Who Cried"
-      ],
-      [
-        "The Astronaut's Wife",
-        "Astronaut's Wife"
-      ],
-      "Nick of Time",
-      [
-        "The Libertine",
-        "Libertine"
-      ],
-      "Minamata",
-      "Tusk",
-      [
-        "Ebenezer",
-        "Ebenezer: A Christmas Carol"
-      ],
-      [
-        "Jeanne du Barry",
-        "La Favorite"
-      ],
-      "Waiting for the Barbarians",
-      "Yoga Hosers",
-      "The Professor",
-      [
-        "The Brave",
-        "Brave"
-      ],
-      "City of Lies",
-      "Private Resort",
-      "London Fields",
-      [
-        "Happily Ever After",
-        "... And They Lived Happily Ever After"
-      ],
-      [
-        "When You're Strange",
-        "The Doors: When You're Strange"
-      ],
-      "L.A. Without a Map",
-      "Day Drinker",
-      [
-        "Deep Sea 3D",
-        "Deep Sea"
-      ],
-      "Cannes Man",
-      "Lost in La Mancha",
-      [
-        "Joe Strummer: The Future Is Unwritten",
-        "Joe Strummer",
-        "The Future Is Unwritten"
-      ],
-      "Lucky Them",
-      [
-        "The Source",
-        "Source"
-      ],
-      [
-        "Charlie: The Life and Art of Charles Chaplin",
-        "The Life and Art of Charles Chaplin"
-      ],
-      [
-        "Donald Trump's The Art of the Deal: The Movie",
-        "Donald Trump's The Art of the Deal",
-        "The Movie"
-      ],
-      [
-        "Never Sleep Again: The Elm Street Legacy",
-        "Never Sleep Again",
-        "The Elm Street Legacy"
-      ],
-      [
-        "Gonzo: The Life and Work of Dr. Hunter S. Thompson",
-        "The Life and Work of Dr. Hunter S. Thompson"
-      ],
-      "The Black Ghiandola",
-      "Dad Made Dirty Movies",
-      "All the Love You Cannes!",
-      "For No Good Reason",
-      "Rango",
-      [
-        "Corpse Bride",
-        "Tim Burton's Corpse Bride"
-      ],
-      "Sherlock Gnomes"
+        "North Dakota",
+        "N.D.",
+        "Flickertail State",
+        "N. Dak.",
+        "N. Dakota",
+        "NoDak",
+        "Peace Garden State",
+        "Roughrider State",
+        "State of North Dakota",
+        "US-ND",
+        "ND"
+      ]
     ],
     "reject": [
-      "Once Upon a Time in America",
-      "Once Upon a Time in Venice"
+      "Newport"
     ],
-    "explanation": "79 answers, including Pirates of the Caribbean: The Curse of the Black Pearl, Pirates of the Caribbean: At World's End, Pirates of the Caribbean: Dead Man's Chest, Pirates of the Caribbean: On Stranger Tides, Alice in Wonderland, Platoon.",
-    "source": "https://en.wikipedia.org/wiki/Johnny_Depp_filmography",
-    "bankId": "actor-johnny-depp",
-    "ease": 93
+    "explanation": "New York, Nevada, New Jersey, New Mexico, Nebraska, North Carolina, New Hampshire and North Dakota.",
+    "source": "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States",
+    "bankId": "us-letter-n",
+    "ease": 87.3
   },
   {
     "id": "2026-12-15-r05",
     "date": "2026-12-15",
     "round": 5,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A country that has hosted the men's FIFA World Cup",
+    "category": "science",
+    "question": "A chemical element in table salt",
     "answers": [
-      "France",
-      [
-        "United States",
-        "USA",
-        "US",
-        "America"
-      ],
-      "Russia",
-      "Japan",
-      "Italy",
-      [
-        "Germany",
-        "West Germany"
-      ],
-      "Mexico",
-      "Canada",
-      "Spain",
-      "Brazil",
-      "Switzerland",
-      "Chile",
-      "Argentina",
-      "Sweden",
-      "South Africa",
-      [
-        "South Korea",
-        "Korea"
-      ],
-      [
-        "England",
-        "United Kingdom",
-        "UK"
-      ],
-      "Uruguay",
-      "Qatar"
+      "Sodium",
+      "Chlorine"
     ],
     "reject": [
-      "Australia"
+      "Potassium",
+      "Calcium"
     ],
-    "explanation": "From Uruguay in 1930 to Canada, Mexico and the US in 2026.",
-    "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts",
-    "bankId": "hand-country-that-has-hosted-the-mens-fifa-world-cup",
-    "ease": 92.3
+    "explanation": "Sodium and chlorine.",
+    "source": "https://en.wikipedia.org/wiki/Sodium_chloride",
+    "bankId": "hand-chemical-element-in-table-salt",
+    "ease": 84.3
   },
   {
     "id": "2026-12-15-r06",
     "date": "2026-12-15",
     "round": 6,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "One of the seven emirates of the UAE",
+    "category": "science",
+    "question": "A blood group in the ABO system",
     "answers": [
-      "Dubai",
-      "Abu Dhabi",
-      "Sharjah",
-      "Ajman",
-      "Fujairah",
-      [
-        "Umm al-Quwain",
-        "Umm Al Quwain"
-      ],
-      [
-        "Ras al-Khaimah",
-        "Ras Al Khaimah"
-      ]
+      "A",
+      "B",
+      "O",
+      "AB"
     ],
-    "reject": [
-      "Doha",
-      "Qatar",
-      "Amman"
-    ],
-    "explanation": "Abu Dhabi, Dubai, Sharjah, Ajman, Umm al-Quwain, Ras al-Khaimah and Fujairah.",
-    "source": "https://en.wikipedia.org/wiki/Emirates_of_the_United_Arab_Emirates",
-    "bankId": "hand-one-of-the-seven-emirates-of-the-uae",
-    "ease": 89
+    "explanation": "Four groups: A, B, AB and O.",
+    "source": "https://en.wikipedia.org/wiki/ABO_blood_group_system",
+    "bankId": "hand-blood-group-in-the-abo-system",
+    "ease": 81.7
   },
   {
     "id": "2026-12-15-r07",
     "date": "2026-12-15",
     "round": 7,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A country that has won the Rugby World Cup",
+    "category": "music & film",
+    "question": "A member of the Scooby-Doo gang",
     "answers": [
       [
-        "Australia",
-        "Wallabies"
+        "Scooby-Doo",
+        "Scooby",
+        "Scooby Doo"
       ],
+      "Daphne",
+      "Fred",
       [
-        "South Africa",
-        "Springboks"
+        "Scrappy-Doo",
+        "Scrappy"
       ],
-      [
-        "New Zealand",
-        "All Blacks"
-      ],
-      "England"
+      "Shaggy",
+      "Velma"
     ],
-    "reject": [
-      "Wales",
-      "France",
-      "Ireland"
-    ],
-    "explanation": "Only four: New Zealand, South Africa, Australia and England (2003).",
-    "source": "https://en.wikipedia.org/wiki/Rugby_World_Cup",
-    "bankId": "hand-country-that-has-won-the-rugby-world-cup",
-    "ease": 88.7
+    "explanation": "Scooby, Shaggy, Fred, Daphne and Velma.",
+    "source": "https://en.wikipedia.org/wiki/Scooby-Doo",
+    "bankId": "hand-member-of-the-scooby-doo-gang",
+    "ease": 78.3
   },
   {
     "id": "2026-12-15-r08",
     "date": "2026-12-15",
     "round": 8,
     "difficulty": "medium",
-    "category": "history",
-    "question": "A US president of the 20th century",
+    "category": "geography",
+    "question": "A country that borders Norway",
     "answers": [
       [
-        "Ronald Reagan",
-        "R. W. Reagan",
-        "Ronald W Reagan",
-        "Ronald W. Reagan",
-        "Ronald Wilson Reagan",
-        "Reagan"
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
       ],
       [
-        "John F. Kennedy",
-        "Kennedy",
-        "John Kennedy",
-        "J. F. Kennedy",
-        "JFK",
-        "John F Kennedy",
-        "President Kennedy",
-        "JF Kennedy",
-        "John Fitzgerald \"Jack\" Kennedy",
-        "John Fitzgerald Kennedy",
-        "Jack Kennedy"
+        "Finland",
+        "Suomi",
+        "Finnia",
+        "Land of Thousand Lakes",
+        "Republic of Finland",
+        "Republiken Finland",
+        "Suomen tasavalta",
+        "FI",
+        "FIN"
       ],
       [
-        "Franklin D. Roosevelt",
-        "Franklin Delano Roosevelt",
-        "President Roosevelt",
-        "Roosevelt",
-        "F. D. R.",
-        "F.D.R.",
-        "FDR",
-        "F. D. Roosevelt",
-        "Franklin Roosevelt"
+        "Sweden",
+        "Kingdom of Sweden",
+        "SE",
+        "Swedish Kingdom",
+        "SWE"
+      ]
+    ],
+    "explanation": "3 neighbours: Russia, Finland and Sweden.",
+    "source": "https://en.wikipedia.org/wiki/Norway",
+    "bankId": "borders-norway",
+    "ease": 70
+  },
+  {
+    "id": "2026-12-15-r09",
+    "date": "2026-12-15",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "A type of cloud",
+    "answers": [
+      "Cirrus",
+      "Cirrocumulus",
+      "Cirrostratus",
+      "Altocumulus",
+      "Altostratus",
+      "Nimbostratus",
+      "Stratocumulus",
+      "Stratus",
+      "Cumulus",
+      "Cumulonimbus"
+    ],
+    "reject": [
+      "Nimbus"
+    ],
+    "explanation": "10 answers, including Cirrus, Cirrocumulus, Cirrostratus, Altocumulus, Altostratus, Nimbostratus.",
+    "source": "https://en.wikipedia.org/wiki/List_of_cloud_types",
+    "bankId": "hand-type-of-cloud",
+    "ease": 65
+  },
+  {
+    "id": "2026-12-15-r10",
+    "date": "2026-12-15",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "words",
+    "question": "A Celtic language",
+    "answers": [
+      "Scottish Gaelic",
+      [
+        "Irish",
+        "Irish Gaelic",
+        "Gaelic"
+      ],
+      "Welsh",
+      "Breton",
+      "Cornish",
+      "Manx"
+    ],
+    "reject": [
+      "Basque",
+      "Scots"
+    ],
+    "explanation": "Scottish Gaelic, Irish, Welsh, Breton, Cornish and Manx.",
+    "source": "https://en.wikipedia.org/wiki/Celtic_languages",
+    "bankId": "hand-celtic-language",
+    "ease": 60.7
+  },
+  {
+    "id": "2026-12-15-r11",
+    "date": "2026-12-15",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "history",
+    "question": "A Vice President of the United States",
+    "answers": [
+      [
+        "Joe Biden",
+        "Biden",
+        "Joseph Robinette Biden Jr.",
+        "Joseph Biden",
+        "Joseph R. Biden",
+        "Joe R. Biden Jr.",
+        "Joseph R. Biden Jr.",
+        "Joseph Robinette Biden",
+        "JRB",
+        "President Biden",
+        "Uncle Joe",
+        "Diamond Joe",
+        "The Onion's Joe Biden"
       ],
       [
-        "Bill Clinton",
-        "William Clinton",
-        "William J. Clinton",
-        "William Jefferson \"Bill\" Clinton",
-        "William Jefferson Blythe",
-        "WJC",
-        "William Jefferson Blythe III",
-        "William Jefferson Clinton",
-        "Clinton"
-      ],
-      [
-        "Jimmy Carter",
-        "James Carter",
-        "39th President of the United States",
-        "James E. Carter",
-        "James E. Carter Jr.",
-        "James Earl Carter",
-        "James Earl Carter Jr.",
-        "Carter"
+        "Thomas Jefferson",
+        "President Jefferson",
+        "T. Jefferson",
+        "Jefferson"
       ],
       [
         "Harry S. Truman",
@@ -600,7 +786,6 @@
       ],
       [
         "George H. W. Bush",
-        "George Herbert Walker Bush",
         "George H. Bush",
         "George H.W. Bush",
         "George Bush",
@@ -633,6 +818,7 @@
         "President George H. W. Bush",
         "President George H.W. Bush",
         "Vice President Bush",
+        "George Herbert Walker Bush",
         "Bush"
       ],
       [
@@ -644,37 +830,38 @@
       ],
       [
         "Richard Nixon",
-        "Nixon",
-        "Dick Nixon",
-        "Richard M. Nixon",
-        "Tricky Dick",
-        "President Nixon",
         "President Richard Nixon",
         "R. M. Nixon",
         "R. Nixon",
-        "Richard Milhous Nixon"
+        "Richard Milhous Nixon",
+        "Richard M. Nixon",
+        "Nixon",
+        "Dick Nixon",
+        "Tricky Dick",
+        "President Nixon"
       ],
       [
-        "Dwight D. Eisenhower",
-        "Eisenhower",
-        "President Eisenhower",
-        "D. Eisenhower",
-        "Dwight David \"Ike\" Eisenhower",
-        "Ike Eisenhower",
-        "David Dwight Eisenhower",
-        "Dwight Eisenhower",
-        "Dwight David Eisenhower",
-        "Ike"
+        "Kamala Harris",
+        "Kamala Devi Harris",
+        "Kamala",
+        "Kamala Devi",
+        "Momala",
+        "Kamala Iyer Harris",
+        "Mrs Emhoff",
+        "Mrs. Emhoff",
+        "Sen. Harris",
+        "Senator Harris",
+        "Vice President Harris",
+        "VP 46",
+        "VP Harris",
+        "VPOTUS46",
+        "Kamala Iyer",
+        "Harris"
       ],
       [
-        "Woodrow Wilson",
-        "T. W. Wilson",
-        "T. Woodrow Wilson",
-        "Thomas W. Wilson",
-        "Thomas Woodrow Wilson",
-        "T. Wilson",
-        "President Wilson",
-        "Wilson"
+        "John Adams",
+        "J. Adams",
+        "Adams"
       ],
       [
         "Lyndon B. Johnson",
@@ -703,15 +890,6 @@
         "Gerald Rudolph Ford"
       ],
       [
-        "Herbert Hoover",
-        "Herbert Clark Hoover",
-        "H. C. Hoover",
-        "H. Hoover",
-        "Herbert C. Hoover",
-        "President Hoover",
-        "Hoover"
-      ],
-      [
         "Calvin Coolidge",
         "John Calvin Coolidge",
         "C. Coolidge",
@@ -723,1180 +901,694 @@
         "Coolidge"
       ],
       [
-        "William Howard Taft",
-        "William H. Taft",
-        "William Taft",
-        "President Taft",
-        "W. H. Taft",
-        "W. Taft",
-        "Taft"
+        "Martin Van Buren",
+        "Buren",
+        "President Van Buren",
+        "Van Buren",
+        "M. van Buren",
+        "Old Kinderhook",
+        "President Martin Van Buren",
+        "President van Buren",
+        "Martin van Ruin",
+        "The Mistletoe Politician",
+        "The Red Fox of Kinderhook",
+        "Maarten van Buren"
       ],
       [
-        "William McKinley",
-        "President McKinley",
-        "President William McKinley",
-        "W. McKinley",
-        "William M'Kinley",
-        "McKinley"
+        "Andrew Johnson",
+        "A. Johnson",
+        "President Johnson",
+        "President Andrew Johnson",
+        "Johnson"
       ],
       [
-        "Warren G. Harding",
-        "President Warren Harding",
-        "W. G. Harding",
-        "Warren Gamaliel Harding",
-        "W. Harding",
-        "Warren Harding",
-        "President Harding",
-        "Harding"
+        "John Tyler",
+        "J. Tyler",
+        "John Tyler Jr",
+        "John Tyler Jr.",
+        "President Tyler",
+        "Tyler"
+      ],
+      [
+        "Millard Fillmore",
+        "M. Fillmore",
+        "President Fillmore",
+        "Fillmore"
+      ],
+      [
+        "Al Gore",
+        "Gore",
+        "Albert Gore",
+        "Al Gore Jr.",
+        "Albert Arnold \"Al\" Gore Jr.",
+        "Albert Arnold Gore",
+        "Albert Arnold Gore Jr.",
+        "Albert Gore Jr."
+      ],
+      [
+        "Chester A. Arthur",
+        "Chester Arthur",
+        "C. A. Arthur",
+        "C. Arthur",
+        "President Arthur",
+        "Chester Alan Arthur",
+        "Arthur"
+      ],
+      [
+        "Mike Pence",
+        "VPOTUS",
+        "Congressman Mike Pence",
+        "Governor Mike Pence",
+        "Michael Pence",
+        "Michael Richard \"Mike\" Pence",
+        "Rep. Mike Pence",
+        "Michael Richard Pence",
+        "Governor Pence",
+        "Michael R. Pence",
+        "Pence"
+      ],
+      [
+        "Dick Cheney",
+        "Cheney",
+        "Richard Bruce Chemey"
+      ],
+      [
+        "JD Vance",
+        "J. D. Vance",
+        "J.D. Vance",
+        "James David Vance",
+        "James David Aikins",
+        "J. D. Hamel",
+        "James David Hamel",
+        "James Donald Bowman",
+        "Vance"
+      ],
+      [
+        "Dan Quayle",
+        "J. Danforth Quayle",
+        "James Danforth \"Dan\" Quayle",
+        "James Danforth Quayle",
+        "Quayle"
+      ],
+      [
+        "Walter Mondale",
+        "Fritz Mondale",
+        "Walter Frederick Mondale",
+        "Mondale"
+      ],
+      [
+        "Aaron Burr",
+        "Vice-President Aaron Burr",
+        "Burr"
+      ],
+      [
+        "Charles G. Dawes",
+        "C. G. Dawes",
+        "Charles Dawes",
+        "Charles Gates Dawes",
+        "Chas. G. Dawes",
+        "Dawes"
+      ],
+      [
+        "Hubert Humphrey",
+        "HHH",
+        "Hubert Horatio Humphrey",
+        "Hubert Humphrey Jr.",
+        "Hubert Horatio Humphrey Jr.",
+        "Hubert H. Humphrey",
+        "Humphrey"
+      ],
+      [
+        "Nelson Rockefeller",
+        "Nelson A. Rockefeller",
+        "Nelson Aldrich Rockefeller",
+        "Rockefeller"
+      ],
+      [
+        "John C. Calhoun",
+        "John Calhoun",
+        "John Caldwell Calhoun",
+        "Calhoun"
+      ],
+      [
+        "Spiro Agnew",
+        "Spiro T. Agnew",
+        "Spiro Theodore Agnew",
+        "Agnew"
+      ],
+      [
+        "Henry A. Wallace",
+        "Henry Wallace",
+        "Henry Agard Wallace",
+        "Vice President Henry Wallace",
+        "Vice President Wallace",
+        "Wallace"
+      ],
+      [
+        "Alben W. Barkley",
+        "Alben Barkley",
+        "Alben William Barkley",
+        "Barkley"
+      ],
+      [
+        "John Nance Garner",
+        "John Garner",
+        "John Nance Garner III",
+        "John N. Garner",
+        "John Nance \"Cactus Jack\" Garner",
+        "John Nance Garner IV",
+        "Garner"
+      ],
+      [
+        "Elbridge Gerry",
+        "Elbridge Thomas Gerry",
+        "Gerry"
+      ],
+      [
+        "Daniel D. Tompkins",
+        "Daniel Tompkins",
+        "Vice President Tompkins",
+        "Tompkins"
+      ],
+      [
+        "Thomas R. Marshall",
+        "Thomas Marshall",
+        "Thomas Riley Marshall",
+        "Marshall"
+      ],
+      [
+        "George Clinton",
+        "Clinton"
+      ],
+      [
+        "Charles Curtis",
+        "Curtis"
+      ],
+      [
+        "Hannibal Hamlin",
+        "Hamlin"
+      ],
+      [
+        "William R. King",
+        "William Rufus de Vane King",
+        "William Rufus DeVane King",
+        "King"
+      ],
+      [
+        "Richard Mentor Johnson",
+        "Richard Johnson",
+        "Richard M. Johnson",
+        "Johnson"
+      ],
+      [
+        "John C. Breckinridge",
+        "John Cabell Breckinridge",
+        "J. C. Breckinridge",
+        "John Breckinridge",
+        "Breckinridge"
+      ],
+      [
+        "Henry Wilson",
+        "Jeremiah Jones Colbath",
+        "Wilson"
+      ],
+      [
+        "Charles W. Fairbanks",
+        "Charles Fairbanks",
+        "Charles Warren Fairbanks",
+        "Fairbanks"
+      ],
+      [
+        "George M. Dallas",
+        "George Dallas",
+        "George Mifflin Dallas",
+        "George Miffin Dallas",
+        "Dallas"
+      ],
+      [
+        "Levi P. Morton",
+        "Levi Morton",
+        "Levi Parsons Morton",
+        "Morton"
+      ],
+      [
+        "William A. Wheeler",
+        "William Wheeler",
+        "William Almon Wheeler",
+        "Wheeler"
+      ],
+      [
+        "Garret Hobart",
+        "Garret A. Hobart",
+        "Garret Augustus Hobart",
+        "Hobart"
+      ],
+      [
+        "Thomas A. Hendricks",
+        "Thomas Andrews Hendricks",
+        "Thomas Hendricks",
+        "Hendricks"
+      ],
+      [
+        "Schuyler Colfax",
+        "Schuyler Colfax Jr.",
+        "Colfax"
+      ],
+      [
+        "Adlai Stevenson I",
+        "Adlai E. Stevenson",
+        "Adlai E. Stevenson I",
+        "Adlai Ewing Stevenson",
+        "Adlai Ewing Stevenson I",
+        "Adlai Stevenson"
+      ],
+      [
+        "James S. Sherman",
+        "James Sherman",
+        "James Schoolcraft Sherman",
+        "Sherman"
+      ],
+      [
+        "Jack Ryan",
+        "Ryan"
+      ],
+      [
+        "Frank Underwood",
+        "Francis J. Underwood",
+        "Underwood"
+      ],
+      [
+        "Claire Underwood",
+        "Underwood"
+      ],
+      [
+        "Charles Logan",
+        "Logan"
+      ],
+      [
+        "John Hoynes",
+        "Senator John Hoynes",
+        "Vice President John Hoynes",
+        "Hoynes"
+      ],
+      [
+        "Selina Meyer",
+        "Meyer"
+      ],
+      [
+        "Hal Gardner",
+        "Gardner"
+      ],
+      [
+        "Bob Russell",
+        "Vice President Bob Russell",
+        "Russell"
       ]
     ],
     "reject": [
-      "George W. Bush"
+      "George W. Bush",
+      "Andrew Jackson",
+      "John Turner"
     ],
-    "explanation": "18 answers, including Ronald Reagan, John F. Kennedy, Franklin D. Roosevelt, Bill Clinton, Jimmy Carter, Harry S. Truman.",
-    "source": "https://en.wikipedia.org/wiki/President_of_the_United_States",
-    "bankId": "office-a-us-president-of-the-20th-century",
-    "ease": 85
-  },
-  {
-    "id": "2026-12-15-r09",
-    "date": "2026-12-15",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "history",
-    "question": "An Apollo mission that landed on the Moon",
-    "answers": [
-      [
-        "Apollo 11",
-        "11"
-      ],
-      [
-        "Apollo 17",
-        "17"
-      ],
-      [
-        "Apollo 12",
-        "12"
-      ],
-      [
-        "Apollo 14",
-        "14"
-      ],
-      [
-        "Apollo 15",
-        "15"
-      ],
-      [
-        "Apollo 16",
-        "16"
-      ]
-    ],
-    "reject": [
-      "Apollo 13",
-      "13",
-      "Apollo 10"
-    ],
-    "explanation": "Six: 11, 12, 14, 15, 16 and 17. Apollo 13 never landed.",
-    "source": "https://en.wikipedia.org/wiki/Apollo_program",
-    "bankId": "hand-apollo-mission-that-landed-on-the-moon",
-    "ease": 82.3
-  },
-  {
-    "id": "2026-12-15-r10",
-    "date": "2026-12-15",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "ideas & mind",
-    "question": "A day of the week named after a celestial body",
-    "answers": [
-      "Sunday",
-      "Monday",
-      "Saturday"
-    ],
-    "reject": [
-      "Tuesday",
-      "Friday"
-    ],
-    "explanation": "Sunday, Monday and Saturday (Saturn).",
-    "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
-    "bankId": "hand-day-of-the-week-named-after-a-celestial-body",
-    "ease": 76.7
-  },
-  {
-    "id": "2026-12-15-r11",
-    "date": "2026-12-15",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Bangladesh",
-    "answers": [
-      [
-        "India",
-        "Hindustan",
-        "Bharat",
-        "Bharata",
-        "Tianzhu",
-        "Hindoostan",
-        "Al Hind",
-        "IN",
-        "IND",
-        "Bharatvarsh",
-        "Tenjiku",
-        "Bharat Ganarajya",
-        "Indostan",
-        "Republic of India"
-      ],
-      [
-        "Myanmar",
-        "Burma",
-        "MMR",
-        "MM",
-        "Union of Burma",
-        "Birma",
-        "Birmania",
-        "BUR",
-        "Republic of the Union of Myanmar",
-        "MYA"
-      ]
-    ],
-    "reject": [
-      "Indian"
-    ],
-    "explanation": "2 neighbours: India and Myanmar.",
-    "source": "https://en.wikipedia.org/wiki/Bangladesh",
-    "bankId": "borders-bangladesh",
-    "ease": 73.3
+    "explanation": "59 answers, including Joe Biden, Thomas Jefferson, Harry S. Truman, George H. W. Bush, Theodore Roosevelt, Richard Nixon.",
+    "source": "https://en.wikipedia.org/wiki/Vice_President_of_the_United_States",
+    "bankId": "office-a-vice-president-of-the-united-states",
+    "ease": 56.7
   },
   {
     "id": "2026-12-15-r12",
     "date": "2026-12-15",
     "round": 12,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Michael Caine",
+    "category": "geography",
+    "question": "A country that borders Egypt",
     "answers": [
       [
-        "The Dark Knight",
-        "Batman: The Dark Knight",
-        "Dark Knight"
-      ],
-      "Interstellar",
-      "Inception",
-      "Batman Begins",
-      [
-        "The Prestige",
-        "Prestige"
+        "Israel",
+        "State of Israel",
+        "IL",
+        "Yisrael",
+        "ISR"
       ],
       [
-        "The Dark Knight Rises",
-        "Dark Knight Rises"
-      ],
-      "Dunkirk",
-      "Tenet",
-      [
-        "Kingsman: The Secret Service",
-        "Kingsman 1",
-        "Kingsman 1: The Secret Service",
-        "Kingsman I",
-        "Kingsman I: The Secret Service",
-        "Kingsman the secret service",
-        "Kingsmen: The Secret Service",
-        "The Secret Service"
-      ],
-      "Children of Men",
-      "Hannah and Her Sisters",
-      "Now You See Me",
-      [
-        "The Cider House Rules",
-        "Cider House Rules"
+        "Sudan",
+        "al-Sudan",
+        "as-Sudan",
+        "as-Sūdān",
+        "North Sudan",
+        "Republic of Sudan",
+        "Republic of the Sudan",
+        "Soudan",
+        "SUD",
+        "the Sudan"
       ],
       [
-        "Now You See Me 2",
-        "Now You See Me: The Second Act"
-      ],
-      "Miss Congeniality",
-      [
-        "A Bridge Too Far",
-        "Bridge Too Far"
+        "Libya",
+        "LBA",
+        "State of Libya",
+        "LBY",
+        "LY"
       ],
       [
-        "Escape to Victory",
-        "Victory"
-      ],
-      [
-        "Journey 2: The Mysterious Island",
-        "Journey 2",
-        "The Mysterious Island"
-      ],
-      [
-        "The Man Who Would Be King",
-        "Man Who Would Be King"
-      ],
-      [
-        "Youth",
-        "The Early Years"
-      ],
-      [
-        "The Italian Job",
-        "Italian Job"
-      ],
-      [
-        "Jaws: The Revenge",
-        "Jaws the Revenge",
-        "Jaws 4: The Revenge",
-        "Jaws IV",
-        "The Revenge"
-      ],
-      [
-        "Austin Powers in Goldmember",
-        "Goldmember"
-      ],
-      "Going in Style",
-      "Dirty Rotten Scoundrels",
-      "Dressed to Kill",
-      [
-        "The Eagle Has Landed",
-        "Eagle Has Landed"
-      ],
-      [
-        "The Last Witch Hunter",
-        "Last Witch Hunter"
-      ],
-      [
-        "Battle of Britain",
-        "The Battle of Britain"
-      ],
-      "Sleuth",
-      "Quills",
-      "Bewitched",
-      "Zulu",
-      "Alfie",
-      "On Deadly Ground",
-      [
-        "The Weather Man",
-        "Weather Man"
-      ],
-      [
-        "The Quiet American",
-        "Quiet American"
-      ],
-      "Get Carter",
-      [
-        "The Ipcress File",
-        "Ipcress File"
-      ],
-      "Mona Lisa",
-      "Educating Rita",
-      [
-        "The Muppet Christmas Carol",
-        "Muppet Christmas Carol"
-      ],
-      "Secondhand Lions",
-      "California Suite",
-      "Blame It on Rio",
-      [
-        "The Black Windmill",
-        "Black Windmill"
-      ],
-      [
-        "Stonehearst Asylum",
-        "Eliza Graves"
-      ],
-      "Blood and Wine",
-      "Without a Clue",
-      [
-        "The Last Valley",
-        "Last Valley"
-      ],
-      [
-        "The Fourth Protocol",
-        "Fourth Protocol"
-      ],
-      "Beyond the Poseidon Adventure",
-      "Billion Dollar Brain",
-      "Too Late the Hero",
-      "Flawless",
-      [
-        "The Swarm",
-        "Swarm"
-      ],
-      "Harry Brown",
-      "Deathtrap",
-      [
-        "The Island",
-        "Island"
-      ],
-      "Little Voice",
-      "Mr. Destiny",
-      [
-        "Medieval",
-        "Jan Žižka",
-        "Jan Zizka"
-      ],
-      "Funeral in Berlin",
-      "Gambit",
-      "Ashanti",
-      "Woman Times Seven",
-      [
-        "X Y & Zee",
-        "Zee and Co."
-      ],
-      [
-        "The Holcroft Covenant",
-        "Holcroft Covenant"
-      ],
-      "Noises Off",
-      "Play Dirty",
-      [
-        "The Romantic Englishwoman",
-        "Romantic Englishwoman"
-      ],
-      [
-        "The Wilby Conspiracy",
-        "Wilby Conspiracy"
-      ],
-      [
-        "The Key",
-        "Key"
-      ],
-      [
-        "Mr. Morgan's Last Love",
-        "Last Love"
-      ],
-      [
-        "The Marseille Contract",
-        "The Destructors",
-        "Marseille Contract"
-      ],
-      "Half Moon Street",
-      "Hurry Sundown",
-      [
-        "A Shock to the System",
-        "Shock to the System"
-      ],
-      "Harry and Walter Go to New York",
-      [
-        "King of Thieves",
-        "The King of Thieves"
-      ],
-      "Carve Her Name with Pride",
-      [
-        "The Magus",
-        "Magus"
-      ],
-      [
-        "The Great Escaper",
-        "Great Escaper"
-      ],
-      [
-        "Water",
-        "Water (1985 film)"
-      ],
-      [
-        "The Statement",
-        "Statement"
-      ],
-      "Sweet Liberty",
-      "The Hand",
-      "Around the Bend",
-      "Pulp",
-      "Blue Ice",
-      [
-        "The Honorary Consul",
-        "Beyond the Limit",
-        "Honorary Consul"
-      ],
-      [
-        "Roman Polanski: Wanted and Desired",
-        "Roman Polanski",
-        "Wanted and Desired"
-      ],
-      "Surrender",
-      "Last Orders",
-      "Dear Dictator",
-      [
-        "The Day the Earth Caught Fire",
-        "Day the Earth Caught Fire"
-      ],
-      [
-        "The Jigsaw Man",
-        "Jigsaw Man"
-      ],
-      [
-        "The Actors",
-        "Actors"
-      ],
-      "Jack the Ripper",
-      "Kidnapped",
-      "Bullseye!",
-      "Peeper",
-      "Twist",
-      [
-        "The Wrong Arm of the Law",
-        "Wrong Arm of the Law"
-      ],
-      [
-        "A Hill in Korea",
-        "Hell in Korea",
-        "Hill in Korea"
-      ],
-      [
-        "The Wrong Box",
-        "Wrong Box"
-      ],
-      "Deadfall",
-      "Curtain Call",
-      "Is Anybody There?",
-      "Best Sellers",
-      [
-        "The Two-Headed Spy",
-        "Two-Headed Spy"
-      ],
-      [
-        "The Whistle Blower",
-        "Whistle Blower"
-      ],
-      [
-        "Midnight in Saint Petersburg",
-        "Len Deighton's Midnight in Saint Petersburg",
-        "Len Deighton's Midnight in St. Petersburg",
-        "Midnight in St. Petersburg"
-      ],
-      "Quicksand",
-      "Silver Bears",
-      "Hero",
-      "Terror in the Aisles",
-      [
-        "Valentino: The Last Emperor",
-        "The Last Emperor"
-      ],
-      "Shiner",
-      [
-        "Bullet to Beijing",
-        "Len Deighton's Bullet to Beijing"
-      ],
-      [
-        "Tonite Let's All Make Love in London",
-        "Tonite Let’s All Make Love in London"
-      ],
-      "How to Murder a Rich Uncle",
-      "My Generation",
-      [
-        "World War II: When Lions Roared",
-        "Then There Were Giants",
-        "World War II",
-        "When Lions Roared"
-      ],
-      [
-        "The Debtors",
-        "Debtors"
-      ],
-      "Hamlet at Elsinore",
-      "Shadow Run",
-      "Cars 2",
-      [
-        "Gnomeo & Juliet",
-        "Gnomeo and Juliet"
-      ],
-      "Sherlock Gnomes"
+        "Palestine",
+        "State of Palestine",
+        "PSE"
+      ]
     ],
-    "reject": [
-      "Here",
-      "World War Z",
-      "Heroes",
-      "Shiver",
-      "Her",
-      "Dead Calm",
-      "Beyond the Mat",
-      "Walter"
-    ],
-    "explanation": "129 answers, including The Dark Knight, Interstellar, Inception, Batman Begins, The Prestige, The Dark Knight Rises.",
-    "source": "https://en.wikipedia.org/wiki/Michael_Caine_filmography",
-    "bankId": "actor-michael-caine",
-    "ease": 66.7
+    "explanation": "4 neighbours: Israel, Sudan, Libya and Palestine.",
+    "source": "https://en.wikipedia.org/wiki/Egypt",
+    "bankId": "borders-egypt",
+    "ease": 50
   },
   {
     "id": "2026-12-15-r13",
     "date": "2026-12-15",
     "round": 13,
     "difficulty": "hard",
-    "category": "ideas & mind",
-    "question": "One of the five books of the Torah",
+    "category": "music & film",
+    "question": "A film starring Adam Sandler",
     "answers": [
-      "Genesis",
-      "Exodus",
-      "Leviticus",
-      "Numbers",
-      "Deuteronomy"
+      "50 First Dates",
+      "Click",
+      "Pixels",
+      "Just Go with It",
+      "Grown Ups",
+      "You Don't Mess with the Zohan",
+      "Anger Management",
+      [
+        "The Hot Chick",
+        "Hot Chick"
+      ],
+      "Big Daddy",
+      "Happy Gilmore",
+      "Grown Ups 2",
+      "Blended",
+      [
+        "I Now Pronounce You Chuck & Larry",
+        "I Now Pronounce You Chuck and Larry"
+      ],
+      "Uncut Gems",
+      "Jack and Jill",
+      [
+        "The Longest Yard",
+        "Longest Yard"
+      ],
+      "Bedtime Stories",
+      "Funny People",
+      "Murder Mystery",
+      "That's My Boy",
+      "Mr. Deeds",
+      "Spanglish",
+      [
+        "The Wedding Singer",
+        "'' The Wedding Singer ''",
+        "Wedding Singer"
+      ],
+      "Little Nicky",
+      "Punch-Drunk Love",
+      "Reign Over Me",
+      "Jay Kelly",
+      "Airheads",
+      "Coneheads",
+      [
+        "The Animal",
+        "Animal"
+      ],
+      [
+        "The Waterboy",
+        "Waterboy"
+      ],
+      "Billy Madison",
+      "Spaceman",
+      [
+        "Deuce Bigalow: Male Gigolo",
+        "Deuce Bigalow",
+        "Male Gigolo"
+      ],
+      [
+        "The Cobbler",
+        "Cobbler"
+      ],
+      [
+        "Deuce Bigalow: European Gigolo",
+        "Deuce Bigalow",
+        "European Gigolo"
+      ],
+      "Men, Women & Children",
+      "Hubie Halloween",
+      "Hustle",
+      "Happy Gilmore 2",
+      [
+        "The Ridiculous 6",
+        "Ridiculous 6",
+        "Ridiculous Six",
+        "The Ridiculous Six"
+      ],
+      [
+        "The Meyerowitz Stories",
+        "Meyerowitz Stories",
+        "The Meyerowitz Stories: New and Selected",
+        "Yeh Din Ka Kissa"
+      ],
+      "Bulletproof",
+      [
+        "The Do-Over",
+        "The Do Over",
+        "Do-Over"
+      ],
+      [
+        "Bucky Larson: Born to Be a Star",
+        "Bucky Larson",
+        "Born to Be a Star"
+      ],
+      "Mixed Nuts",
+      "Murder Mystery 2",
+      "Sandy Wexler",
+      "Top Five",
+      [
+        "The Week Of",
+        "Week Of"
+      ],
+      "You Are So Not Invited to My Bat Mitzvah",
+      "Dirty Work",
+      [
+        "Going Overboard",
+        "Babes Ahoy"
+      ],
+      "Shakes the Clown",
+      "Grown Ups 3",
+      "Time Out",
+      [
+        "Skavabölen pojat",
+        "Last Cowboy Standing"
+      ],
+      "I Am Chris Farley"
     ],
-    "reject": [
-      "Joshua",
-      "Psalms"
-    ],
-    "explanation": "Genesis, Exodus, Leviticus, Numbers and Deuteronomy.",
-    "source": "https://en.wikipedia.org/wiki/Torah",
-    "bankId": "hand-one-of-the-five-books-of-the-torah",
-    "ease": 58.3
+    "explanation": "58 answers, including 50 First Dates, Click, Pixels, Just Go with It, Grown Ups, You Don't Mess with the Zohan.",
+    "source": "https://en.wikipedia.org/wiki/Adam_Sandler_filmography",
+    "bankId": "actor-adam-sandler",
+    "ease": 41.7
   },
   {
     "id": "2026-12-15-r14",
     "date": "2026-12-15",
     "round": 14,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "An album by Green Day",
+    "category": "history",
+    "question": "A country that was part of Yugoslavia",
     "answers": [
-      "American Idiot",
-      "21st Century Breakdown",
-      "Dookie",
+      "Croatia",
+      "Serbia",
       [
-        "Warning",
-        "Warning:"
+        "Bosnia and Herzegovina",
+        "Bosnia"
       ],
+      "Slovenia",
       [
-        "Nimrod",
-        "nimrod.",
-        "Nimrod."
+        "North Macedonia",
+        "Macedonia"
       ],
-      "Insomniac",
-      "Kerplunk",
-      "39/Smooth",
-      "¡Uno!",
-      "¡Dos!",
-      "1,039/Smoothed Out Slappy Hours",
-      "Revolution Radio",
-      [
-        "¡Tré!",
-        "Tré"
-      ],
-      "Awesome as Fuck",
-      [
-        "Father of All Motherfuckers",
-        "Father of All..."
-      ],
-      "International Superhits!",
-      [
-        "Slappy",
-        "Slappy E.P.",
-        "Slappy EP"
-      ],
-      "Shenanigans",
-      "Saviors",
-      "Cigarettes and Valentines",
-      [
-        "Last Night on Earth: Live in Tokyo",
-        "Last Night on Earth",
-        "Live in Tokyo"
-      ],
-      "Tune In, Tokyo...",
-      "Demolicious",
-      [
-        "Greatest Hits: God's Favorite Band",
-        "God's Favorite Band",
-        "God's Favourite Band",
-        "Greatest Hits: God's Favourite Band",
-        "Greatest Hits"
-      ],
-      "BBC Sessions",
-      [
-        "American Idiot: The Original Broadway Cast Recording",
-        "American Idiot",
-        "The Original Broadway Cast Recording"
-      ],
-      [
-        "Woodstock 1994",
-        "Live! Woodstock '94"
-      ],
-      "Green Day",
-      "Bullet in a Bible"
+      "Montenegro",
+      "Kosovo"
     ],
     "reject": [
-      "Greatest Hits II"
+      "Albania",
+      "Bulgaria"
     ],
-    "explanation": "28 answers, including American Idiot, 21st Century Breakdown, Dookie, Warning, Nimrod, Insomniac.",
-    "source": "https://en.wikipedia.org/wiki/Green_Day_discography",
-    "bankId": "album-green-day",
-    "ease": 53.3
+    "explanation": "Croatia, Serbia, Bosnia and Herzegovina, Slovenia, North Macedonia, Montenegro and Kosovo.",
+    "source": "https://en.wikipedia.org/wiki/Breakup_of_Yugoslavia",
+    "bankId": "hand-country-that-was-part-of-yugoslavia",
+    "ease": 38.3
   },
   {
     "id": "2026-12-15-r15",
     "date": "2026-12-15",
     "round": 15,
     "difficulty": "hard",
-    "category": "books",
-    "question": "A book by John Steinbeck",
+    "category": "music & film",
+    "question": "An album by Drake",
     "answers": [
-      "The Grapes of Wrath",
-      "Of Mice and Men",
-      "East of Eden",
-      "The Pearl",
-      "Tortilla Flat",
-      "Cannery Row",
-      "The Moon Is Down",
-      "To a God Unknown",
-      "Sweet Thursday",
-      "The Winter of Our Discontent",
-      "The Red Pony",
-      "Cup of Gold",
-      "The Pastures of Heaven",
-      "In Dubious Battle",
-      "The Wayward Bus",
+      "Scorpion",
+      "Take Care",
+      "Views",
+      "Thank Me Later",
+      "Certified Lover Boy",
+      "Nothing Was the Same",
+      "If You're Reading This It's Too Late",
+      "For All the Dogs",
+      "Honestly, Nevermind",
+      "Her Loss",
       [
-        "The Acts of King Arthur and His Noble Knights",
-        "The Acts of King Arthur and his Noble Knights"
+        "More Life",
+        "More Life: A Playlist by October Firm"
       ],
-      "The Long Valley",
-      "The Short Reign of Pippin IV",
-      "A Russian Journal",
-      "Burning Bright",
+      "What a Time to Be Alive",
+      "Dark Lane Demo Tapes",
       [
-        "Journal of a Novel",
-        "Journal of a Novel: The East of Eden Letters",
-        "The East of Eden Letters",
-        "East of Eden Letters"
+        "Some Sexy Songs 4 U",
+        "$ome $exy $ongs 4 U"
       ],
+      "So Far Gone",
+      "Iceman",
+      "Comeback Season",
+      "Room for Improvement",
+      "Care Package",
+      "Habibti",
+      "Maid of Honour",
       [
-        "The Chrysanthemums",
-        "Chrysanthemums"
+        "For All the Dogs Scary Hours Edition",
+        "Scary Hours 3"
       ],
-      "Steinbeck in Vietnam",
-      "The Murder",
-      "Saint Katy the Virgin",
-      "Flight",
-      [
-        "Travels with Charley",
-        "Travels with Charley: In Search of America"
-      ],
-      [
-        "The Log from the Sea of Cortez",
-        "Sea of Cortez"
-      ],
-      "Once There Was a War",
-      "America and Americans",
-      "Bombs Away",
-      "The Harvest Gypsies",
-      "The Forgotten Village"
+      "100 Gigs"
     ],
-    "explanation": "27 answers, including The Grapes of Wrath, Of Mice and Men, East of Eden, The Pearl, Tortilla Flat, Cannery Row.",
-    "source": "https://en.wikipedia.org/wiki/John_Steinbeck_bibliography",
-    "bankId": "author-john-steinbeck",
-    "ease": 48.3
+    "explanation": "23 answers, including Scorpion, Take Care, Views, Thank Me Later, Certified Lover Boy, Nothing Was the Same.",
+    "source": "https://en.wikipedia.org/wiki/Drake_(musician)",
+    "bankId": "album-drake-musician",
+    "ease": 36.7
   },
   {
     "id": "2026-12-15-r16",
     "date": "2026-12-15",
     "round": 16,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country that borders Georgia",
+    "category": "science",
+    "question": "A planet that has no moons",
     "answers": [
-      [
-        "Turkey",
-        "Türkiye",
-        "Turkiye",
-        "TR",
-        "Republic of Turkey",
-        "Republic of Türkiye",
-        "TUR"
-      ],
-      [
-        "Russia",
-        "Russian Federation",
-        "RU",
-        "RF",
-        "RUS"
-      ],
-      [
-        "Azerbaijan",
-        "Azərbaycan",
-        "Azərbaycan Respublikası",
-        "Republic of Azerbaijan",
-        "AZ",
-        "AZE"
-      ],
-      [
-        "Armenia",
-        "AM",
-        "Hayastani Hanrapetut’yun",
-        "Republic of Armenia",
-        "ARM",
-        "Hayastan"
-      ]
+      "Venus",
+      "Mercury"
     ],
-    "explanation": "4 neighbours: Turkey, Russia, Azerbaijan and Armenia.",
-    "source": "https://en.wikipedia.org/wiki/Georgia_(country)",
-    "bankId": "borders-georgia",
-    "ease": 41.7
+    "reject": [
+      "Mars",
+      "Earth"
+    ],
+    "explanation": "Mercury and Venus are the only planets without one.",
+    "source": "https://en.wikipedia.org/wiki/Natural_satellite",
+    "bankId": "hand-planet-that-has-no-moons",
+    "ease": 31.7
   },
   {
     "id": "2026-12-15-r17",
     "date": "2026-12-15",
     "round": 17,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A moon of Jupiter",
+    "category": "books",
+    "question": "A book by Oscar Wilde",
     "answers": [
       [
-        "Europa",
-        "Jupiter II"
-      ],
-      [
-        "Io",
-        "Jupiter I"
-      ],
-      [
-        "Ganymede",
-        "Jupiter III"
-      ],
-      [
-        "Callisto",
-        "Jupiter IV"
-      ],
-      [
-        "Metis",
-        "Jupiter XVI",
-        "S / 1979 J3"
-      ],
-      [
-        "Amalthea",
-        "Jupiter V"
-      ],
-      [
-        "Adrastea",
-        "Jupiter XV",
-        "S/1979 J 1"
-      ],
-      [
-        "Thebe",
-        "Jupiter XIV",
-        "S/1979 J2"
-      ],
-      [
-        "Himalia",
-        "Hestia",
-        "Jupiter VI"
-      ],
-      [
-        "Leda",
-        "Jupiter XIII"
-      ],
-      [
-        "Themisto",
-        "Jupiter XVIII",
-        "S/1975 J1",
-        "S/2000 J1"
-      ],
-      [
-        "Elara",
-        "Jupiter VII"
-      ],
-      [
-        "Pasiphae",
-        "1908 CJ",
-        "Jupiter VIII",
-        "Pasiphaë"
-      ],
-      [
-        "Sinope",
-        "Jupiter IX"
-      ],
-      [
-        "Lysithea",
-        "Jupiter X"
-      ],
-      [
-        "Ananke",
-        "Jupiter XII"
-      ],
-      [
-        "Carme",
-        "Jupiter XI"
-      ],
-      [
-        "Carpo",
-        "Jupiter XLVI",
-        "S/2003 J 20"
-      ],
-      [
-        "Euporie",
-        "Jupiter XXXIV",
-        "S/2001 J 10"
-      ],
-      [
-        "Megaclite",
-        "Jupiter XIX",
-        "S/2000 J 8"
-      ],
-      [
-        "Dia",
-        "Jupiter LIII",
-        "S/2000 J 11"
-      ],
-      [
-        "Praxidike",
-        "Jupiter XXVII",
-        "S/2000 J 7"
-      ],
-      [
-        "Harpalyke",
-        "Jupiter XXII",
-        "S/2000 J 5"
-      ],
-      [
-        "Euanthe",
-        "Jupiter XXXIII",
-        "S/2001 J 7"
-      ],
-      [
-        "Thelxinoe",
-        "Jupiter XLII",
-        "S/2003 J 22"
-      ],
-      [
-        "Helike",
-        "Jupiter XLV",
-        "S/2003 J 6"
-      ],
-      [
-        "Thyone",
-        "Jupiter XXIX",
-        "S/2001 J 2"
-      ],
-      [
-        "Eupheme",
-        "Jupiter LX",
-        "S/2003 J 3"
-      ],
-      [
-        "Chaldene",
-        "Jupiter XXI",
-        "S/2000 J 10"
-      ],
-      [
-        "Kale",
-        "Jupiter XXXVII",
-        "S/2001 J 8"
-      ],
-      [
-        "Kallichore",
-        "Jupiter XLIV",
-        "S/2003 J 11"
-      ],
-      [
-        "Eurydome",
-        "Jupiter XXXII"
-      ],
-      [
-        "Pasithee",
-        "Jupiter XXXVIII",
-        "S/2001 J 6"
-      ],
-      [
-        "Eukelade",
-        "Jupiter XLVII",
-        "S/2003 J 1"
-      ],
-      [
-        "Isonoe",
-        "Jupiter XXVI",
-        "S/2000 J 6"
-      ],
-      [
-        "Autonoe",
-        "Jupiter XXVIII",
-        "S/2001 J 1"
-      ],
-      [
-        "Sponde",
-        "Jupiter XXXVI",
-        "S/2001 J 5"
-      ],
-      [
-        "Kore",
-        "Jupiter XLIX",
-        "S/2003 J 14"
-      ],
-      [
-        "Orthosie",
-        "Jupiter XXXV",
-        "S/2001 J 9"
-      ],
-      [
-        "Iocaste",
-        "Jupiter XXIV",
-        "S/2000 J 3"
-      ],
-      [
-        "Mneme",
-        "Jupiter XL",
-        "S/2003 J 21"
-      ],
-      [
-        "Hermippe",
-        "Jupiter XXX",
-        "S/2001 J 3"
-      ],
-      [
-        "Aitne",
-        "Jupiter XXXI",
-        "S/2001 J 11"
-      ],
-      [
-        "Erinome",
-        "Jupiter XXV",
-        "S/2000 J 4"
-      ],
-      [
-        "Callirrhoe",
-        "1999 UX18",
-        "Jupiter XVII",
-        "S/1999 J1"
-      ],
-      [
-        "Cyllene",
-        "Jupiter XLVIII",
-        "S/2003 J 13"
-      ],
-      [
-        "Taygete",
-        "Jupiter XX",
-        "S/2000 J 9"
-      ],
-      [
-        "Aoede",
-        "Jupiter XLI",
-        "S/2003 J 7"
-      ],
-      [
-        "Kalyke",
-        "Jupiter XXIII",
-        "S/2000 J 2"
-      ],
-      [
-        "Arche",
-        "Jupiter XLIII",
-        "S/2002 J 1"
-      ],
-      "S/2003 J 12",
-      "Jupiter LXXIII",
-      [
-        "Hegemone",
-        "Jupiter XXXIX",
-        "S/2003 J 8"
-      ],
-      "S/2003 J 16",
-      [
-        "Jupiter LV",
-        "S/2003 J 18"
-      ],
-      [
-        "Herse",
-        "Jupiter L",
-        "S/2003 J 17"
-      ],
-      "S/2003 J 10",
-      "S/2003 J 9",
-      [
-        "Eirene",
-        "Jupiter LVII",
-        "S/2003 J5"
-      ],
-      "S/2003 J 23",
-      [
-        "Philophrosyne",
-        "Jupiter LVIII",
-        "S/2003 J15"
-      ],
-      "S/2003 J 4",
-      [
-        "Jupiter LXI",
-        "S/2003 J 19"
-      ],
-      [
-        "Jupiter LII",
-        "S/2010 J 2"
-      ],
-      [
-        "Jupiter LI",
-        "S/2010 J 1"
-      ],
-      [
-        "Jupiter LXXII",
-        "S/2011 J 1"
-      ],
-      [
-        "Ersa",
-        "Jupiter LXXI",
-        "S/2018 J 1"
-      ],
-      [
-        "Jupiter LVI",
-        "S/2011 J 2"
-      ],
-      [
-        "Pandia",
-        "Jupiter LXV",
-        "S/2017 J 4"
-      ],
-      [
-        "Valetudo",
-        "Jupiter LXII",
-        "S/2016 J 2"
-      ],
-      [
-        "Jupiter LIV",
-        "S/2016 J 1"
-      ],
-      [
-        "Jupiter LIX",
-        "S/2017 J 1"
-      ],
-      [
-        "Jupiter LXVI",
-        "S/2017 J 5"
-      ],
-      [
-        "Jupiter LXIV",
-        "S/2017 J 3"
-      ],
-      [
-        "Jupiter LXX",
-        "S/2017 J 9"
-      ],
-      [
-        "Jupiter LXVIII",
-        "S/2017 J 7"
-      ],
-      [
-        "Jupiter LXIII",
-        "S/2017 J 2"
-      ],
-      [
-        "Jupiter LXIX",
-        "S/2017 J 8"
-      ],
-      [
-        "Jupiter LXVII",
-        "S/2017 J 6"
-      ],
-      [
-        "S/2003 J 24",
-        "EJc0061"
-      ],
-      "S/2011 J 3",
-      "S/2018 J 4",
-      "S/2018 J 2",
-      "S/2016 J 3",
-      "S/2016 J 4",
-      "S/2022 J 3",
-      "S/2022 J 2",
-      "S/2021 J 1",
-      "S/2021 J 4",
-      "S/2021 J 3",
-      "S/2021 J 2",
-      "S/2022 J 1",
-      "S/2018 J 3",
-      "S/2021 J 5",
-      "S/2021 J 6",
-      "S/2017 J 10",
-      "S/2017 J 11"
+        "The Picture of Dorian Gray",
+        "Picture of Dorian Gray",
+        "El retrato de Dorian Gray"
+      ],
+      "The Importance of Being Earnest",
+      [
+        "The Happy Prince and Other Tales",
+        "《The Happy Prince and Other Tales》",
+        "The Happy Prince and Other Stories"
+      ],
+      "The Canterville Ghost",
+      "An Ideal Husband",
+      "Lady Windermere's Fan",
+      [
+        "Salome",
+        "Salomé"
+      ],
+      "De Profundis",
+      [
+        "A House of Pomegranates",
+        "House of Pomegranates"
+      ],
+      [
+        "The Soul of Man Under Socialism",
+        "The Soul of Man under Socialism",
+        "Soul of Man under Socialism"
+      ],
+      "The Ballad of Reading Gaol",
+      "A Woman of No Importance",
+      "Teleny, or The Reverse of the Medal",
+      "Lord Arthur Savile's Crime",
+      "Lord Arthur Savile's Crime and Other Stories",
+      "The Portrait of Mr. W. H.",
+      "The Devoted Friend",
+      "The Duchess of Padua",
+      "The Model Millionaire",
+      "Vera; or, The Nihilists",
+      [
+        "The Sphinx Without a Secret",
+        "A Sphinx Without a Secret"
+      ],
+      "The Star-Child",
+      "The Birthday of the Infanta",
+      "Poems in Prose",
+      "The Remarkable Rocket",
+      "The Sphinx",
+      "A Florentine Tragedy",
+      "La Sainte Courtisane",
+      "The Fisherman and His Soul",
+      [
+        "The Harlot's House",
+        "The Harlot’s House"
+      ],
+      "The Decay of Lying",
+      "Charmides"
     ],
-    "reject": [
-      "S/2007 S 2",
-      "S/2004 S 13",
-      "S/2004 S 17",
-      "S/2004 S 12",
-      "S/2006 S 1",
-      "S/2006 S 3",
-      "S/2009 S 1",
-      "S/2007 S 3",
-      "S/2004 S 3",
-      "S/2004 S 6",
-      "S/2004 S 4",
-      "S/2019 S 1",
-      "S/2004 S 24",
-      "S/2004 S 21",
-      "S/2020 S 1",
-      "S/2006 S 20",
-      "S/2020 S 3",
-      "S/2020 S 5",
-      "S/2006 S 12",
-      "S/2006 S 9",
-      "S/2006 S 19",
-      "S/2007 S 5",
-      "S/2007 S 8",
-      "S/2019 S 2",
-      "S/2019 S 6",
-      "S/2020 S 7",
-      "S/2020 S 9",
-      "S/2005 S 4",
-      "S/2005 S 5",
-      "S/2006 S 14",
-      "S/2006 S 18",
-      "S/2007 S 7",
-      "S/2019 S 11",
-      "S/2020 S 4",
-      "S/2006 S 11",
-      "S/2006 S 10",
-      "S/2006 S 13",
-      "S/2006 S 15",
-      "S/2006 S 16",
-      "S/2006 S 17",
-      "S/2007 S 6",
-      "S/2007 S 9",
-      "S/2019 S 3",
-      "S/2019 S 4",
-      "S/2019 S 5",
-      "S/2019 S 7",
-      "S/2019 S 8",
-      "S/2019 S 9",
-      "S/2019 S 10",
-      "S/2020 S 2",
-      "S/2020 S 6",
-      "S/2020 S 8",
-      "S/2020 S 10",
-      "S/2023 U 1",
-      "S/2002 N 5",
-      "S/2021 N 1"
-    ],
-    "explanation": "97 answers, including Europa, Io, Ganymede, Callisto, Metis, Amalthea.",
-    "source": "https://en.wikipedia.org/wiki/Moons_of_Jupiter",
-    "bankId": "moon-jupiter",
-    "ease": 38.3
+    "explanation": "32 answers, including The Picture of Dorian Gray, The Importance of Being Earnest, The Happy Prince and Other Tales, The Canterville Ghost, An Ideal Husband, Lady Windermere's Fan.",
+    "source": "https://en.wikipedia.org/wiki/Oscar_Wilde_bibliography",
+    "bankId": "author-oscar-wilde",
+    "ease": 26.7
   },
   {
     "id": "2026-12-15-r18",
     "date": "2026-12-15",
     "round": 18,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A chemical element named after a scientist",
+    "category": "food & drink",
+    "question": "One of the five French mother sauces",
     "answers": [
-      "Rutherfordium",
-      "Seaborgium",
-      "Samarium",
-      "Einsteinium",
-      "Bohrium",
-      "Meitnerium",
-      "Gadolinium",
-      "Fermium",
-      "Curium",
-      "Nobelium",
-      "Oganesson",
-      "Mendelevium",
-      "Lawrencium",
-      "Roentgenium",
-      "Copernicium",
-      "Flerovium"
+      [
+        "Tomato",
+        "Sauce tomate",
+        "Tomato sauce"
+      ],
+      [
+        "Béchamel",
+        "Bechamel"
+      ],
+      [
+        "Velouté",
+        "Veloute"
+      ],
+      "Espagnole",
+      "Hollandaise"
     ],
     "reject": [
-      "Newtonium",
-      "Darwinium"
+      "Mornay",
+      "Béarnaise",
+      "Bearnaise"
     ],
-    "explanation": "Einsteinium, curium, nobelium, mendelevium and a dozen more.",
-    "source": "https://en.wikipedia.org/wiki/List_of_chemical_elements_named_after_people",
-    "bankId": "hand-chemical-element-named-after-a-scientist",
-    "ease": 31.7
+    "explanation": "Béchamel, velouté, espagnole, hollandaise and tomato, as Escoffier set them out.",
+    "source": "https://en.wikipedia.org/wiki/French_mother_sauces",
+    "bankId": "hand-one-of-the-five-french-mother-sauces",
+    "ease": 17.7
   },
   {
     "id": "2026-12-15-r19",
@@ -1904,145 +1596,270 @@
     "round": 19,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A member of AC/DC",
+    "question": "A film starring Sandra Bullock",
     "answers": [
+      "Gravity",
+      "Speed",
       [
-        "Angus Young",
-        "Angus McKinnon Young",
-        "Young"
+        "The Proposal",
+        "Proposal",
+        "The proposal"
       ],
       [
-        "Bon Scott",
-        "Ronald Belford \"Bon\" Scott",
-        "Ronald Belford Scott",
-        "Scott"
+        "The Blind Side",
+        "Blind Side"
+      ],
+      "Demolition Man",
+      [
+        "The Lake House",
+        "Lake House"
+      ],
+      "Bullet Train",
+      [
+        "Ocean's 8",
+        "Ocean's Eight",
+        "Oceans 8",
+        "Oceans Eight"
       ],
       [
-        "Malcolm Young",
-        "Malcolm Mitchell Young",
-        "Young"
+        "Extremely Loud & Incredibly Close",
+        "Extremely Loud and Incredibly Close"
+      ],
+      "Miss Congeniality",
+      [
+        "Bird Box",
+        "Birdbox"
       ],
       [
-        "Brian Johnson",
-        "Brian Francis Johnson",
-        "Johnson"
+        "The Net",
+        "Net"
       ],
       [
-        "Cliff Williams",
-        "Clifford Williams",
-        "Williams"
+        "A Time to Kill",
+        "Time to Kill"
+      ],
+      "Practical Magic",
+      "28 Days",
+      "While You Were Sleeping",
+      [
+        "Miss Congeniality 2: Armed and Fabulous",
+        "Miss Congeniality 2",
+        "Armed and Fabulous"
       ],
       [
-        "Phil Rudd",
-        "Phillip Hugh Norman Rudd",
-        "Phillip Hugh Norman Witschke Rudzevecuis",
-        "Rudd"
+        "The Heat",
+        "Heat"
+      ],
+      "Two Weeks Notice",
+      "Murder by Numbers",
+      "All About Steve",
+      [
+        "Speed 2: Cruise Control",
+        "Speed 2",
+        "Cruise Control"
       ],
       [
-        "Stevie Young",
-        "Stephen Crawford Young Jr.",
-        "Young"
+        "The Lost City",
+        "Lost City Of D"
       ],
+      "Premonition",
+      "Infamous",
       [
-        "Mark Evans",
-        "Mark Whitmore Evans",
-        "Evans"
+        "The Vanishing",
+        "Vanishing"
       ],
+      "Our Brand Is Crisis",
+      "Forces of Nature",
       [
-        "Dave Evans",
-        "David Evans",
-        "Evans"
+        "In Love and War",
+        "In Love & War"
       ],
+      "Divine Secrets of the Ya-Ya Sisterhood",
+      "Practical Magic 2",
+      "The Unforgivable",
       [
-        "Chris Slade",
-        "Christopher Rees",
-        "Christopher Slade Rees",
-        "Christopher Wayne Slade Rees",
-        "Slade"
+        "The Thing Called Love",
+        "Thing Called Love"
       ],
+      "Hope Floats",
       [
-        "Colin Burgess",
-        "Colin John Burgess",
-        "Burgess"
+        "Two If by Sea",
+        "Stolen Hearts"
       ],
+      "Love Potion No. 9",
+      "Wrestling Ernest Hemingway",
+      "Gun Shy",
+      "Fire on the Amazon",
+      "Loverboy",
+      "Who Do I Gotta Kill?",
       [
-        "Chris Chaney",
-        "Chaney"
+        "A Fool and His Money",
+        "Religion, Inc"
       ],
+      "Hangmen",
+      "When the Party's Over",
       [
-        "Matt Laug",
-        "Laug"
+        "Who Shot Pat?",
+        "Who Shot Patakango?"
       ],
+      "Making Sandwiches",
       [
-        "Russell Coleman",
-        "Coleman"
+        "Lisa Picard Is Famous",
+        "Lisa Picard is Famous",
+        "Famous"
       ],
+      "Welcome to Hollywood",
       [
-        "Ron Carpenter",
-        "Carpenter"
-      ],
-      "Simon Wright",
-      "Axl Rose",
-      "Larry Van Kriedt",
-      "Rob Bailey",
-      "Peter Clack",
-      "Paul Matters"
+        "No Subtitles Necessary: Laszlo & Vilmos",
+        "No Subtitles Necessary",
+        "Laszlo & Vilmos"
+      ]
     ],
-    "explanation": "15 answers, including Angus Young, Bon Scott, Malcolm Young, Brian Johnson, Cliff Williams, Phil Rudd.",
-    "source": "https://en.wikipedia.org/wiki/AC/DC",
-    "bankId": "band-ac-dc",
-    "ease": 24
+    "reject": [
+      "Hangman",
+      "All About Eve"
+    ],
+    "explanation": "49 answers, including Gravity, Speed, The Proposal, The Blind Side, Demolition Man, The Lake House.",
+    "source": "https://en.wikipedia.org/wiki/Sandra_Bullock_filmography",
+    "bankId": "actor-sandra-bullock",
+    "ease": 13.7
   },
   {
     "id": "2026-12-15-r20",
     "date": "2026-12-15",
     "round": 20,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country the Salween flows through",
+    "category": "music & film",
+    "question": "A member of Guns N' Roses",
     "answers": [
       [
-        "China",
-        "People's Republic of China",
-        "Red China",
-        "PRC",
-        "Communist China",
-        "China PR",
-        "P.R.C.",
-        "PR China",
-        "The PRC",
-        "the People's Republic of China",
-        "Zhongguo"
+        "Axl Rose",
+        "Bill Bailey",
+        "Billy Bailey",
+        "Bill Rose",
+        "William Rose",
+        "WAR",
+        "Billy Rose",
+        "W. Axl Rose",
+        "W. Rose",
+        "William \"Bill\" Bailey",
+        "William Axl Rose",
+        "William Bruce Bailey",
+        "William Bruce Rose",
+        "Rose"
       ],
       [
-        "Thailand",
-        "Thai",
-        "Siam",
-        "TH",
-        "Kingdom of Siam",
-        "Kingdom of Thailand",
-        "THA",
-        "The Kingdom of Siam",
-        "The Kingdom of Thailand",
-        "Prathet Thai",
-        "Ratcha-anachak Thai"
+        "Slash",
+        "Saul 'Slash' Hudson",
+        "Saul Hudson"
       ],
       [
-        "Myanmar",
-        "Burma",
-        "MMR",
-        "MM",
-        "Union of Burma",
-        "Birma",
-        "Birmania",
-        "BUR",
-        "Republic of the Union of Myanmar",
-        "MYA"
+        "Duff McKagan",
+        "Duff \"Rose\" McKagan",
+        "Michael Andrew McKagan",
+        "McKagan"
+      ],
+      [
+        "Steven Adler",
+        "Michael Coletti",
+        "Adler"
+      ],
+      [
+        "Buckethead",
+        "Brian Carroll",
+        "Bucketheadland",
+        "Brian Patrick Carroll",
+        "Bucket head",
+        "Death Cube K"
+      ],
+      [
+        "Izzy Stradlin",
+        "Jeffrey Dean Isbell",
+        "Stradlin"
+      ],
+      [
+        "Dave Navarro",
+        "David Michael Navarro",
+        "Navarro"
+      ],
+      [
+        "Dizzy Reed",
+        "Darren Arthur Reed",
+        "Reed"
+      ],
+      [
+        "Matt Sorum",
+        "Matthew William Sorum",
+        "Sorum"
+      ],
+      [
+        "DJ Ashba",
+        "Ashba",
+        "Daren Jay Ashba",
+        "Darren Jay Ashba"
+      ],
+      [
+        "Tracii Guns",
+        "Tracy Richard Irving Ulrich",
+        "Guns"
+      ],
+      [
+        "Gilby Clarke",
+        "Clarke"
+      ],
+      [
+        "Richard Fortus",
+        "Fortus"
+      ],
+      [
+        "Josh Freese",
+        "Freese"
+      ],
+      [
+        "Ron \"Bumblefoot\" Thal",
+        "Bumblefoot",
+        "Ron Thal",
+        "Ronald Jay Blumenthal",
+        "Thal"
+      ],
+      [
+        "Frank Ferrer",
+        "Ferrer"
+      ],
+      [
+        "Tommy Stinson",
+        "Thomas Eugene Stinson",
+        "Stinson"
+      ],
+      [
+        "Chris Pitman",
+        "Pitman"
+      ],
+      [
+        "Brain",
+        "Bryan Mantia",
+        "Bryan Kei Mantia"
+      ],
+      [
+        "Rob Gardner",
+        "Robert Gardner",
+        "Gardner"
+      ],
+      [
+        "Melissa Reese",
+        "Reese"
+      ],
+      [
+        "Paul Tobias",
+        "Tobias"
       ]
     ],
-    "explanation": "China, Thailand and Myanmar.",
-    "source": "https://en.wikipedia.org/wiki/Salween_River",
-    "bankId": "river-salween-river",
-    "ease": 16.7
+    "reject": [
+      "Steven Tyler"
+    ],
+    "explanation": "22 answers, including Axl Rose, Slash, Duff McKagan, Steven Adler, Buckethead, Izzy Stradlin.",
+    "source": "https://en.wikipedia.org/wiki/Guns_N'_Roses",
+    "bankId": "band-guns-n-roses",
+    "ease": 10
   }
 ]

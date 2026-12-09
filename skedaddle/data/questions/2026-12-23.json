@@ -4,414 +4,188 @@
     "date": "2026-12-23",
     "round": 1,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film starring Leonardo DiCaprio",
+    "category": "sport & games",
+    "question": "A position in a football team",
     "answers": [
-      "Titanic",
-      "Inception",
       [
-        "The Departed",
-        "Departed"
-      ],
-      "Catch Me If You Can",
-      [
-        "The Wolf of Wall Street",
-        "Wolf of Wall Street"
-      ],
-      "Django Unchained",
-      [
-        "The Revenant",
-        "Revenant"
-      ],
-      "Shutter Island",
-      [
-        "Once Upon a Time in Hollywood",
-        "Once In Hollywood",
-        "Once Upon a Time in ... Hollywood",
-        "Once Upon a Time... In Hollywood",
-        "OUATIH"
-      ],
-      "Gangs of New York",
-      [
-        "The Aviator",
-        "Aviator"
-      ],
-      "Blood Diamond",
-      [
-        "The Great Gatsby",
-        "Great Gatsby"
+        "Midfielder",
+        "Midfield"
       ],
       [
-        "One Battle After Another",
-        "BC Project",
-        "The Battle of Baktan Cross",
-        "Desert Highway",
-        "Baktan Cross"
+        "Goalkeeper",
+        "Keeper",
+        "Goalie"
       ],
       [
-        "The Beach",
-        "Beach"
-      ],
-      "Don't Look Up",
-      "What's Eating Gilbert Grape",
-      "Killers of the Flower Moon",
-      "Body of Lies",
-      [
-        "The Quick and the Dead",
-        "Quick and the Dead"
+        "Defender",
+        "Full-back",
+        "Centre-back",
+        "Centre back"
       ],
       [
-        "J. Edgar",
-        "'' J. Edgar ''"
-      ],
-      [
-        "The Man in the Iron Mask",
-        "Man in the Iron Mask"
-      ],
-      [
-        "Romeo + Juliet",
-        "Romeo and Juliet",
-        "William Shakespeare's Romeo + Juliet",
-        "Romeo & Juliet",
-        "William Shakespeare's Romeo & Juliet"
-      ],
-      "Revolutionary Road",
-      "This Boy's Life",
-      [
-        "Marvin's Room",
-        "Marvins Room"
-      ],
-      [
-        "The Basketball Diaries",
-        "Basketball Diaries"
-      ],
-      [
-        "Total Eclipse",
-        "El cochinote"
-      ],
-      "Celebrity",
-      "Critters 3",
-      "Poison Ivy",
-      [
-        "The 11th Hour",
-        "11th Hour"
-      ],
-      "Before the Flood",
-      "Don's Plum",
-      [
-        "One Hundred and One Nights",
-        "A Hundred and One Nights",
-        "Les Cent et Une Nuits de Simon Cinema",
-        "Les Cent et Une Nuits de Simon Cinéma"
-      ],
-      [
-        "Hubble",
-        "Hubble 3D"
-      ],
-      "What Happens at Night",
-      [
-        "The Audition",
-        "Audition"
+        "Forward",
+        "Striker",
+        "Winger",
+        "Attacker"
       ]
     ],
-    "reject": [
-      "Breach",
-      "Avatar"
-    ],
-    "explanation": "38 answers, including Titanic, Inception, The Departed, Catch Me If You Can, The Wolf of Wall Street, Django Unchained.",
-    "source": "https://en.wikipedia.org/wiki/Leonardo_DiCaprio_filmography",
-    "bankId": "actor-leonardo-dicaprio",
-    "ease": 97.3
+    "explanation": "Midfielder, Goalkeeper, Defender and Forward.",
+    "source": "https://en.wikipedia.org/wiki/Association_football_positions",
+    "bankId": "hand-position-in-a-football-team",
+    "ease": 96.7
   },
   {
     "id": "2026-12-23-r02",
     "date": "2026-12-23",
     "round": 2,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "A member of the Beatles",
+    "category": "sport & games",
+    "question": "A club in English football's 'Big Six'",
     "answers": [
+      "Liverpool",
+      "Arsenal",
+      "Chelsea",
       [
-        "John Lennon",
-        "John Winston Lennon",
-        "John Winston Ono Lennon",
-        "John Ono Lennon",
-        "Lennon"
+        "Manchester City",
+        "Man City",
+        "City"
       ],
       [
-        "Paul McCartney",
-        "James McCartney",
-        "Macca",
-        "James Paul McCartney",
-        "Paul Ramon",
-        "Sir James Paul McCartney",
-        "Ian Iachimoe",
-        "Sir Paul McCartney",
-        "Apollo C. Vermouth",
-        "McCartney"
+        "Manchester United",
+        "Man United",
+        "Man Utd",
+        "United"
       ],
       [
-        "George Harrison",
-        "George O'Hara",
-        "Carl Harrison",
-        "Nelson Wilbury",
-        "Spike Wilbury",
-        "George O'Hara Smith",
-        "George O'Hara-Smith",
-        "George Harold Harrison",
-        "Harrison"
-      ],
-      [
-        "Ringo Starr",
-        "Richard Starkey",
-        "Richard Henry Parkin Starkey",
-        "Starr",
-        "Ringo"
-      ],
-      [
-        "Pete Best",
-        "Peter Best",
-        "Randolph Peter Best",
-        "Randolph Peter Scanland",
-        "Best"
-      ],
-      [
-        "Stuart Sutcliffe",
-        "S. Sutcliffe",
-        "Stuart Fergusson Victor Sutcliffe",
-        "Sutcliffe"
-      ],
-      [
-        "Chas Newby",
-        "Charles Newby",
-        "Newby"
-      ],
-      [
-        "Tommy Moore",
-        "Thomas Henry Moore",
-        "Moore"
+        "Tottenham Hotspur",
+        "Tottenham",
+        "Spurs"
       ]
     ],
     "reject": [
-      "Tony Moore",
-      "Paul Simon"
+      "Everton",
+      "Newcastle United",
+      "Aston Villa"
     ],
-    "explanation": "John Lennon, Paul McCartney, George Harrison, Ringo Starr, Pete Best, Stuart Sutcliffe, Chas Newby and Tommy Moore.",
-    "source": "https://en.wikipedia.org/wiki/The_Beatles",
-    "bankId": "band-the-beatles",
-    "ease": 95.7
+    "explanation": "Liverpool, Arsenal, Chelsea, Manchester City, Manchester United and Tottenham Hotspur.",
+    "source": "https://en.wikipedia.org/wiki/Big_Six_(English_football)",
+    "bankId": "hand-club-in-english-footballs-big-six",
+    "ease": 94.7
   },
   {
     "id": "2026-12-23-r03",
     "date": "2026-12-23",
     "round": 3,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "One of the six main characters in Friends",
+    "category": "ideas & mind",
+    "question": "A child of King Charles III",
     "answers": [
       [
-        "Rachel",
-        "Rachel Green"
+        "Prince William",
+        "William"
       ],
       [
-        "Monica",
-        "Monica Geller"
-      ],
-      [
-        "Phoebe",
-        "Phoebe Buffay"
-      ],
-      [
-        "Joey",
-        "Joey Tribbiani"
-      ],
-      [
-        "Chandler",
-        "Chandler Bing"
-      ],
-      [
-        "Ross",
-        "Ross Geller"
+        "Prince Harry",
+        "Harry"
       ]
     ],
     "reject": [
-      "Gunther",
-      "Janice"
+      "George",
+      "Andrew"
     ],
-    "explanation": "Rachel, Monica, Phoebe, Joey, Chandler and Ross.",
-    "source": "https://en.wikipedia.org/wiki/Friends",
-    "bankId": "hand-one-of-the-six-main-characters-in-friends",
-    "ease": 95
+    "explanation": "William and Harry.",
+    "source": "https://en.wikipedia.org/wiki/Charles_III",
+    "bankId": "hand-child-of-king-charles-iii",
+    "ease": 91.7
   },
   {
     "id": "2026-12-23-r04",
     "date": "2026-12-23",
     "round": 4,
     "difficulty": "easy",
-    "category": "maths & logic",
-    "question": "An imperial unit of weight",
+    "category": "sport & games",
+    "question": "A British Formula One world champion before 2026",
     "answers": [
-      "Stone",
       [
-        "Ounce",
-        "Oz"
-      ],
-      "Grain",
-      [
-        "Hundredweight",
-        "cwt"
+        "Lewis Hamilton",
+        "Hamilton"
       ],
       [
-        "Ton",
-        "Long ton",
-        "Imperial ton"
+        "Jenson Button",
+        "Button"
       ],
       [
-        "Pound",
-        "Lb"
+        "Jackie Stewart",
+        "Stewart"
       ],
       [
-        "Dram",
-        "Drachm"
+        "Lando Norris",
+        "Norris"
       ],
-      "Quarter"
+      "Damon Hill",
+      [
+        "James Hunt",
+        "Hunt"
+      ],
+      [
+        "Nigel Mansell",
+        "Mansell"
+      ],
+      [
+        "Mike Hawthorn",
+        "Hawthorn"
+      ],
+      [
+        "Jim Clark",
+        "Clark"
+      ],
+      "Graham Hill",
+      [
+        "John Surtees",
+        "Surtees"
+      ]
     ],
     "reject": [
-      "Gram",
-      "Kilogram",
-      "Gallon"
+      "Stirling Moss",
+      "David Coulthard"
     ],
-    "explanation": "Stone, Ounce, Grain, Hundredweight, Ton, Pound and Dram.",
-    "source": "https://en.wikipedia.org/wiki/Imperial_units",
-    "bankId": "hand-imperial-unit-of-weight",
-    "ease": 94
+    "explanation": "Eleven, from Mike Hawthorn in 1958 to Lando Norris in 2025. Stirling Moss never won it.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
+    "bankId": "hand-british-formula-one-world-champion-before-2026",
+    "ease": 88.3
   },
   {
     "id": "2026-12-23-r05",
     "date": "2026-12-23",
     "round": 5,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A national capital city beginning with S",
+    "category": "sport & games",
+    "question": "A member of the Addams Family",
     "answers": [
+      "Wednesday",
       [
-        "Singapore",
-        "Republic of Singapore",
-        "S'pore",
-        "SGP",
-        "SIN",
-        "Garden City",
-        "SG",
-        "Lion City",
-        "Singapore City"
+        "Uncle Fester",
+        "Fester"
       ],
       [
-        "Stockholm",
-        "Sthlm",
-        "STHLM"
+        "Cousin Itt",
+        "Itt"
       ],
+      "Pugsley",
+      "Gomez",
+      "Morticia",
       [
-        "Santiago",
-        "Greater Santiago",
-        "Santiago de Chile"
+        "Grandmama",
+        "Granny",
+        "Grandma"
       ],
-      [
-        "Seoul",
-        "Hanyang",
-        "Gyeongseong",
-        "Keijō",
-        "Wiryeseong",
-        "Hanseong",
-        "Keijou",
-        "Namgyeong",
-        "Seoul Special City",
-        "Sŏul T'ŭkpyŏlsi"
-      ],
-      [
-        "Sofia",
-        "Sofija",
-        "Serdica",
-        "Sredets",
-        "Sredez"
-      ],
-      [
-        "Sarajevo",
-        "Bosna-Serai",
-        "City of Sarajevo"
-      ],
-      [
-        "Skopje",
-        "Shkup",
-        "Shkupi",
-        "Skoplje",
-        "Üsküb",
-        "Escópia"
-      ],
-      [
-        "Sanaa",
-        "Sana",
-        "Ṣanʿāʾ",
-        "Sana'a",
-        "San'a'",
-        "Ṣanʻāʼ"
-      ],
-      [
-        "Santo Domingo",
-        "San Domingo",
-        "Santo Domingo de Guzman",
-        "Santo Domingo de Guzmán",
-        "Ciudad Trujillo"
-      ],
-      [
-        "Sucre",
-        "La Plata",
-        "Chuquisaca",
-        "Charcas",
-        "The Illustrious and Heroic Sucre"
-      ],
-      [
-        "San José",
-        "San José, Costa Rica",
-        "San Jose"
-      ],
-      "San Salvador",
-      [
-        "San Marino",
-        "City of San Marino"
-      ],
-      "Suva",
-      "São Tomé",
-      [
-        "St. John's",
-        "St. John's, Antigua and Barbuda",
-        "St John's",
-        "St. John's City",
-        "Saint John's",
-        "Sen Jaan"
-      ],
-      [
-        "St. George's",
-        "St. George's, Grenada",
-        "Saint George's",
-        "Saint Georges"
-      ],
-      [
-        "Sri Jayawardenepura Kotte",
-        "Sri Jayawardenapura Kotte",
-        "Sri Jayawardenapura-Kotte",
-        "Kotte"
-      ],
-      "South Tarawa"
+      "Lurch",
+      "Thing"
     ],
-    "reject": [
-      "Serbia",
-      "Estonia",
-      "La Palma"
-    ],
-    "explanation": "19 answers, including Singapore, Stockholm, Santiago, Seoul, Sofia, Sarajevo.",
-    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
-    "bankId": "capital-letter-s",
-    "ease": 91.3
+    "explanation": "9 answers, including Wednesday, Uncle Fester, Cousin Itt, Pugsley, Gomez, Morticia.",
+    "source": "https://en.wikipedia.org/wiki/The_Addams_Family",
+    "bankId": "hand-member-of-the-addams-family",
+    "ease": 84.3
   },
   {
     "id": "2026-12-23-r06",
@@ -419,29 +193,30 @@
     "round": 6,
     "difficulty": "medium",
     "category": "science",
-    "question": "A type of blood vessel",
+    "question": "A part of the blood",
     "answers": [
       [
-        "Vein",
-        "Veins"
+        "Red blood cells",
+        "Red blood cell",
+        "Red cells",
+        "Erythrocytes"
       ],
       [
-        "Artery",
-        "Arteries"
+        "White blood cells",
+        "White blood cell",
+        "White cells",
+        "Leukocytes"
       ],
       [
-        "Capillary",
-        "Capillaries"
+        "Platelets",
+        "Platelet"
       ],
-      "Venule"
+      "Plasma"
     ],
-    "reject": [
-      "Nerve"
-    ],
-    "explanation": "Arteries, veins and capillaries.",
-    "source": "https://en.wikipedia.org/wiki/Blood_vessel",
-    "bankId": "hand-type-of-blood-vessel",
-    "ease": 89.7
+    "explanation": "Red cells, white cells, platelets and plasma.",
+    "source": "https://en.wikipedia.org/wiki/Blood",
+    "bankId": "hand-part-of-the-blood",
+    "ease": 82.7
   },
   {
     "id": "2026-12-23-r07",
@@ -449,722 +224,397 @@
     "round": 7,
     "difficulty": "medium",
     "category": "geography",
-    "question": "A US state that borders Mexico",
+    "question": "A country on the Iberian Peninsula",
     "answers": [
-      "California",
-      "Texas",
-      "Arizona",
-      "New Mexico"
+      "Spain",
+      "Portugal",
+      "Andorra"
     ],
     "reject": [
-      "Nevada",
-      "Florida"
+      "France",
+      "Italy"
     ],
-    "explanation": "California, Arizona, New Mexico and Texas.",
-    "source": "https://en.wikipedia.org/wiki/Mexico%E2%80%93United_States_border",
-    "bankId": "hand-us-state-that-borders-mexico",
-    "ease": 86.7
+    "explanation": "Spain, Portugal and Andorra (plus Gibraltar, a British territory).",
+    "source": "https://en.wikipedia.org/wiki/Iberian_Peninsula",
+    "bankId": "hand-country-on-the-iberian-peninsula",
+    "ease": 76.7
   },
   {
     "id": "2026-12-23-r08",
     "date": "2026-12-23",
     "round": 8,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A type of human tooth",
+    "category": "food & drink",
+    "question": "An ingredient in a piña colada",
     "answers": [
-      "Incisor",
+      "Rum",
       [
-        "Premolar",
-        "Bicuspid"
+        "Pineapple juice",
+        "Pineapple"
       ],
       [
-        "Canine",
-        "Eye tooth",
-        "Cuspid"
-      ],
-      [
-        "Molar",
-        "Wisdom tooth"
+        "Coconut cream",
+        "Coconut",
+        "Coconut milk",
+        "Cream of coconut"
       ]
     ],
-    "explanation": "Incisors, canines, premolars and molars.",
-    "source": "https://en.wikipedia.org/wiki/Human_tooth",
-    "bankId": "hand-type-of-human-tooth",
-    "ease": 85
+    "explanation": "Rum, coconut cream and pineapple juice.",
+    "source": "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada",
+    "bankId": "hand-ingredient-in-a-pina-colada",
+    "ease": 73.3
   },
   {
     "id": "2026-12-23-r09",
     "date": "2026-12-23",
     "round": 9,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A weapon in the board game Cluedo",
+    "category": "music & film",
+    "question": "One of Dorothy's companions in The Wizard of Oz",
     "answers": [
-      "Rope",
+      "Scarecrow",
       [
-        "Dagger",
-        "Knife"
+        "Cowardly Lion",
+        "Lion"
       ],
       [
-        "Revolver",
-        "Gun",
-        "Pistol"
+        "Tin Man",
+        "Tin Woodman"
       ],
-      "Candlestick",
-      [
-        "Lead pipe",
-        "Lead piping",
-        "Pipe"
-      ],
-      [
-        "Spanner",
-        "Wrench"
-      ]
+      "Toto"
     ],
-    "reject": [
-      "Poison"
-    ],
-    "explanation": "Candlestick, dagger, lead pipe, revolver, rope and spanner.",
-    "source": "https://en.wikipedia.org/wiki/Cluedo",
-    "bankId": "hand-weapon-in-the-board-game-cluedo",
-    "ease": 81
+    "explanation": "The Scarecrow, the Tin Man, the Cowardly Lion and her dog Toto.",
+    "source": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)",
+    "bankId": "hand-one-of-dorothys-companions-in-the-wizard-of-oz",
+    "ease": 65
   },
   {
     "id": "2026-12-23-r10",
     "date": "2026-12-23",
     "round": 10,
     "difficulty": "medium",
-    "category": "art & design",
-    "question": "A painting by Vincent van Gogh",
+    "category": "science",
+    "question": "An element that is liquid at room temperature",
     "answers": [
-      [
-        "The Starry Night",
-        "De sterrennacht",
-        "Starry Night"
-      ],
-      [
-        "The Potato Eaters",
-        "Potato Eaters"
-      ],
-      "Wheatfield with Crows",
-      "Irises",
-      [
-        "Café Terrace at Night",
-        "The Cafe Terrace on the Place du Forum"
-      ],
-      [
-        "The Night Café",
-        "Le café de nuit"
-      ],
-      [
-        "Starry Night Over the Rhône",
-        "Starry Night on the Rhône"
-      ],
-      [
-        "The Church at Auvers",
-        "De kerk in Auvers"
-      ],
-      "The Red Vineyard",
-      [
-        "The Yellow House",
-        "Vincent's House"
-      ],
-      "Sunset at Montmajour",
-      [
-        "At Eternity's Gate",
-        "Sorrowing Old Man"
-      ],
-      [
-        "The Parsonage Garden at Nuenen",
-        "Spring Garden",
-        "Parsonage Garden at Nuenen",
-        "Parsonage Garden at Nuenen in Spring",
-        "The Parsonage Garden at Nuenen in Spring"
-      ],
-      "Road with Cypress and Star",
-      "Skull of a Skeleton with Burning Cigarette",
-      "Portrait of Père Tanguy",
-      "White House at Night",
-      "Agostina Segatori Sitting in the Café du Tambourin",
-      [
-        "Self-portrait",
-        "Van Gogh self-portrait",
-        "Van Gogh self-portrait 1889",
-        "Van Gogh self-portrait 1889.",
-        "Self portrait"
-      ],
-      [
-        "Almond Blossoms",
-        "Almond Blossom"
-      ],
-      [
-        "Van Gogh's Chair",
-        "Van Gogh’s Chair",
-        "Vincent's Chair with His Pipe"
-      ],
-      [
-        "Prisoners' Round",
-        "Prisoners Exercising",
-        "The Prison Courtyard"
-      ],
-      "Self-portrait without beard",
-      [
-        "Poppy Flowers",
-        "Vase And Flowers"
-      ],
-      [
-        "La Mousmé",
-        "La Mousme"
-      ],
-      [
-        "Memory of the Garden at Etten",
-        "Ladies of Arles"
-      ],
-      "Tree Roots",
-      "Portrait of the Artist's Mother",
-      [
-        "Bulb Fields",
-        "Champs de fleurs en Hollande",
-        "Flower Beds in Holland",
-        "Tulip fields",
-        "Tulpenland"
-      ],
-      [
-        "Landscape with Snow",
-        "Landscape in the snow"
-      ],
-      [
-        "Green Wheat Field with Cypress",
-        "Green Wheat"
-      ],
-      [
-        "Lilac Bush",
-        "Lilacs"
-      ],
-      [
-        "Crab on its Back",
-        "A Crab on its Back"
-      ],
-      [
-        "Beach at Scheveningen in Stormy Weather",
-        "View of the Sea at Scheveningen"
-      ],
-      "View of Arles, Flowering Orchards",
-      "Les Alyscamps",
-      "Self-Portrait with Bandaged Ear",
-      [
-        "Les Arènes",
-        "Arena in Arles",
-        "Arena at Arles",
-        "The Arena at Arles"
-      ],
-      [
-        "Thatched Cottages and Houses",
-        "Cottages",
-        "Thatched Cottages"
-      ],
-      [
-        "A Lane near Arles",
-        "Allee near Arles"
-      ],
-      [
-        "Cypresses",
-        "Cypressen"
-      ],
-      [
-        "Portrait of Doctor Rey",
-        "Portrait of Doctor Felix Rey"
-      ],
-      [
-        "View of Paris from Vincent's Room in the Rue Lepic",
-        "View from Theo’s apartment"
-      ],
-      "Pink Roses",
-      "Farmhouse in Provence",
-      "Girl in White",
-      "Two Crabs",
-      [
-        "The Siesta",
-        "The siesta (after Millet)"
-      ],
-      [
-        "Girl in White in the Woods",
-        "Girl in a Wood"
-      ],
-      [
-        "Landscape with a Carriage and a Train",
-        "Landscape at Auvers after Rain",
-        "Landscape with Carriage and Train"
-      ],
-      "Wheat Field with a Lark",
-      "Peasant Woman Against a Background of Wheat",
-      "Farms near Auvers",
-      "Cart with Black Ox",
-      "Still Life with Straw Hat",
-      [
-        "The Kingfisher",
-        "Kingfisher by the Waterside"
-      ],
-      "Congregation Leaving the Reformed Church in Nuenen",
-      [
-        "The Gardener",
-        "Young Peasant"
-      ],
-      [
-        "Shoes",
-        "A Pair of Shoes"
-      ],
-      [
-        "A Meadow in the Mountains: Le Mas de Saint-Paul",
-        "A Meadow in the Mountains",
-        "Le Mas de Saint-Paul"
-      ],
-      "Blossoming Chestnut Branches",
-      [
-        "Still Life: Vase with Pink Roses",
-        "Roses",
-        "Vase with Pink Roses",
-        "Still Life"
-      ],
-      [
-        "Valley with Ploughman Seen from Above",
-        "Landscape with House and Ploughman"
-      ],
-      [
-        "Rain",
-        "Wheat Field in the Rain"
-      ],
-      [
-        "Wheatfield Under Thunderclouds",
-        "Wheatfield under Thunderclouds",
-        "Wheat field under a stormy sky"
-      ],
-      [
-        "The Large Plane Trees",
-        "The Large Plane Trees (Road Menders at Saint-Rémy)",
-        "Road Menders at Saint-Rémy"
-      ],
-      [
-        "The Blue Room",
-        "La Chambre bleue"
-      ],
-      "A Road at Saint-Remy with Female Figure",
-      [
-        "Arles: View from the Wheat Fields",
-        "View from the Wheat Fields"
-      ],
-      "Cart with Red and White Ox",
-      "Cows in the Meadow",
-      "Houses at Auvers",
-      "A Wind-Beaten Tree",
-      [
-        "Enclosed Field with Peasant",
-        "Enclosed Wheat Field with Peasant"
-      ],
-      [
-        "Plain near Auvers",
-        "Plain at Auvers with rain clouds"
-      ],
-      [
-        "The Painter on the Road to Tarascon",
-        "The Painter on His Way to Work",
-        "Painter on His Way to Work",
-        "Vincent on the way to work"
-      ],
-      [
-        "View of the Asylum and Chapel of Saint-Rémy",
-        "View of the Church of Saint-Paul-de-Mausole"
-      ],
-      [
-        "Vase with Irises Against a Yellow Background",
-        "Vase with Irises",
-        "Vase with Iris against a Yellow Background"
-      ],
-      "The Town Hall at Auvers",
-      [
-        "Pietà",
-        "Pietà (after Delacroix), The"
-      ],
-      "A Woman Walking in a Garden",
-      "Avenue of Poplars in Autumn",
-      "Two Rats",
-      [
-        "The Cows",
-        "Cows"
-      ],
-      [
-        "Landscape at Auvers in the Rain",
-        "Rain, Auvers"
-      ],
-      [
-        "Vase with Poppies",
-        "Vase with Red Poppies"
-      ],
-      [
-        "Imperial Fritillaries in a Copper Vase",
-        "Fritillaries in a Copper Vase"
-      ],
-      "Doctor Gachet's Garden in Auvers",
-      [
-        "Farmhouses Among Trees",
-        "Farmhouse Among Trees"
-      ],
-      [
-        "Portrait of Adeline Ravoux",
-        "Adeline Ravoux"
-      ],
-      [
-        "A Lane in the Public Garden at Arles",
-        "Lane in the Public Garden at Arles"
-      ],
-      "Still Life with Beer Mug and Fruit",
-      "Lane in Autumn",
-      "Vase with White and Red Carnations",
-      [
-        "Madame Roulin and Her Baby",
-        "Madame Augustine Roulin with Baby"
-      ],
-      [
-        "Blossoming Chestnut Trees",
-        "Chestnut Trees in Blossom"
-      ],
-      [
-        "A Girl in the Street, Two Coaches in the Background",
-        "Girl at a stop"
-      ],
-      [
-        "Avenue of Poplars at Sunset",
-        "Lane of Poplars at Sunset"
-      ],
-      [
-        "Landscape with Dunes",
-        "In the Dunes",
-        "Dunes-landscape at The Hague"
-      ],
-      [
-        "Village at Sunset",
-        "Farming Village at Twilight",
-        "Peasant Village at Dusk"
-      ],
-      "Peasant Woman Digging Up Potatoes",
-      [
-        "Poppy Field",
-        "Poppy field",
-        "Field with Poppies"
-      ],
-      [
-        "Head of an Old Farmer's Wife in a White Hat",
-        "Head of an Old Peasant Woman with White Cap"
-      ],
-      "Landscape with a Church at Twilight",
-      "Marshy Landscape",
-      "Outskirts of Paris",
-      [
-        "Still Life: Vase with Oleanders",
-        "Still Life",
-        "Vase with Oleanders"
-      ],
-      [
-        "Water Mill at Kollen Near Nuenen",
-        "Water Mill at Kollen near Nuenen"
-      ],
-      "Interior of a Restaurant in Arles",
-      "The Mulberry Tree",
-      "Farmhouses in Loosduinen near The Hague at Twilight",
-      [
-        "Orchard with Cypresses",
-        "Orchard with Peach Trees in Blossom",
-        "Flowering orchard with peach-trees"
-      ],
-      [
-        "The Diggers",
-        "Two Diggers among Trees"
-      ],
-      [
-        "Footbridge across a Ditch",
-        "Footbridge Across a Ditch"
-      ],
-      "Landscape with Pollard Willows",
-      [
-        "Three Figures near a Canal with Windmill",
-        "Three Figures Near a Canal with Windmill"
-      ],
-      "Water Mill at Opwetten",
-      "Peach Trees in Blossom",
-      "View of Auvers with Church",
-      [
-        "The Ravine of the Peyroulets",
-        "Ravine"
-      ],
-      [
-        "Red Cabbages and Garlic",
-        "Red Cabbages and Onions"
-      ],
-      "Farm with Stacks of Peat",
-      [
-        "Sunflowers",
-        "Vase with Fifteen Sunflowers",
-        "Vase with Twelve Sunflowers"
-      ],
-      [
-        "Bedroom in Arles",
-        "The Bedroom",
-        "Vincent's Bedroom in Arles"
-      ],
-      [
-        "Portrait of Dr. Gachet",
-        "Dr Gachet",
-        "Portrait of Doctor Gachet"
-      ],
-      [
-        "The Sower",
-        "Sower with Setting Sun"
-      ],
-      [
-        "A Wheatfield, with Cypresses",
-        "Wheat Field with Cypresses"
-      ],
-      "Olive Trees",
-      "The Zouave",
-      [
-        "L'Arlésienne",
-        "L'Arlesienne"
-      ],
-      [
-        "Langlois Bridge at Arles",
-        "The Langlois Bridge"
-      ],
-      [
-        "Portrait of the Postman Joseph Roulin",
-        "Joseph Roulin",
-        "The Postman"
-      ]
+      "Bromine",
+      "Mercury"
     ],
-    "explanation": "123 answers, including The Starry Night, The Potato Eaters, Wheatfield with Crows, Irises, Café Terrace at Night, The Night Café.",
-    "source": "https://en.wikipedia.org/wiki/List_of_works_by_Vincent_van_Gogh",
-    "bankId": "painter-vincent-van-gogh",
-    "ease": 78.3
+    "reject": [
+      "Water",
+      "Gallium"
+    ],
+    "explanation": "Only two: mercury and bromine.",
+    "source": "https://en.wikipedia.org/wiki/Bromine",
+    "bankId": "hand-element-that-is-liquid-at-room-temperature",
+    "ease": 61.7
   },
   {
     "id": "2026-12-23-r11",
     "date": "2026-12-23",
     "round": 11,
     "difficulty": "hard",
-    "category": "maths & logic",
-    "question": "A Fibonacci number under 100",
+    "category": "geography",
+    "question": "A country with an Adriatic coastline",
     "answers": [
-      "1",
-      "2",
-      "3",
-      "5",
-      "0",
-      "8",
-      "13",
-      "21",
-      "34",
-      "55",
-      "89"
+      "Italy",
+      "Albania",
+      "Croatia",
+      [
+        "Bosnia and Herzegovina",
+        "Bosnia"
+      ],
+      "Slovenia",
+      "Montenegro"
     ],
     "reject": [
-      "4",
-      "6",
-      "7",
-      "50",
-      "100"
+      "Greece",
+      "Serbia",
+      "Slovakia",
+      "Albany"
     ],
-    "explanation": "0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55 and 89.",
-    "source": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
-    "bankId": "hand-fibonacci-number-under-100",
-    "ease": 68.3
+    "explanation": "Italy, Slovenia, Croatia, Bosnia and Herzegovina, Montenegro and Albania.",
+    "source": "https://en.wikipedia.org/wiki/Adriatic_Sea",
+    "bankId": "hand-country-with-an-adriatic-coastline",
+    "ease": 53.3
   },
   {
     "id": "2026-12-23-r12",
     "date": "2026-12-23",
     "round": 12,
     "difficulty": "hard",
-    "category": "food & drink",
-    "question": "An ingredient in a Cosmopolitan cocktail",
+    "category": "music & film",
+    "question": "A film starring Sylvester Stallone",
     "answers": [
-      "Vodka",
+      "Rocky",
       [
-        "Triple sec",
-        "Cointreau"
+        "Guardians of the Galaxy Vol. 2",
+        "GotG 2",
+        "Guardians of the Galaxy 2"
       ],
       [
-        "Cranberry juice",
-        "Cranberry"
+        "Men in Black",
+        "MIB"
       ],
       [
-        "Lime juice",
-        "Lime"
+        "First Blood",
+        "Rambo",
+        "Rambo 1",
+        "Rambo I"
+      ],
+      [
+        "The Expendables",
+        "Expendables"
+      ],
+      [
+        "Guardians of the Galaxy Vol. 3",
+        "GotG 3",
+        "Guardians of the Galaxy 3",
+        "Guardians of the Galaxy Volume 3"
+      ],
+      [
+        "Rambo: First Blood Part II",
+        "First Blood Part II"
+      ],
+      "Rambo III",
+      [
+        "The Expendables 2",
+        "Expendables 2"
+      ],
+      [
+        "Rambo",
+        "John Rambo",
+        "Rambo 4",
+        "Rambo IV"
+      ],
+      [
+        "Rocky IV",
+        "Rocky 4"
+      ],
+      [
+        "Rocky II",
+        "Rocky 2"
+      ],
+      [
+        "Rocky III",
+        "Rocky 3"
+      ],
+      "Demolition Man",
+      [
+        "Rocky V",
+        "Rocky 5"
+      ],
+      "Rocky Balboa",
+      [
+        "The Expendables 3",
+        "Expendables 3"
+      ],
+      [
+        "Last Action Hero",
+        "Jack Slater"
+      ],
+      [
+        "Escape Plan",
+        "The Tomb",
+        "Exit Plan"
+      ],
+      "Cliffhanger",
+      "Creed",
+      "Assassins",
+      "Daylight",
+      "Judge Dredd",
+      [
+        "Tango & Cash",
+        "Tango and Cash"
+      ],
+      [
+        "Escape to Victory",
+        "Victory"
+      ],
+      [
+        "Rambo: Last Blood",
+        "Rambo 5",
+        "Rambo 5: Last Blood",
+        "Rambo V",
+        "Rambo V: Last Blood",
+        "Last Blood"
+      ],
+      [
+        "The Specialist",
+        "Specialist"
+      ],
+      "Taxi 3",
+      "Cobra",
+      [
+        "Creed II",
+        "Creed 2",
+        "Creed Two"
+      ],
+      [
+        "Gremlins 2: The New Batch",
+        "Gremlins 2",
+        "The New Batch"
+      ],
+      [
+        "Spy Kids 3-D: Game Over",
+        "Spy Kids 3: Game Over",
+        "Spy Kids 3",
+        "Spy Kids 3-D",
+        "Game Over"
+      ],
+      "Klute",
+      "Cop Land",
+      "Bullet to the Head",
+      "Lock Up",
+      "Grudge Match",
+      [
+        "Expend4bles",
+        "The Expendables 4"
+      ],
+      "Stop! Or My Mom Will Shoot",
+      "Over the Top",
+      "Death Race 2000",
+      "Driven",
+      "Get Carter",
+      "Staying Alive",
+      "Oscar",
+      "Farewell, My Lovely",
+      [
+        "D-Tox",
+        "Eye See You"
+      ],
+      "Rhinestone",
+      [
+        "Escape Plan 2: Hades",
+        "Escape Plan 2"
+      ],
+      "Mandingo",
+      "Nighthawks",
+      "F.I.S.T.",
+      "Samaritan",
+      "Son of Rambow",
+      "Avenging Angelo",
+      "Capone",
+      "Lovers and Other Strangers",
+      "Paradise Alley",
+      [
+        "Escape Plan: The Extractors",
+        "Escape Plan 3",
+        "Escape Plan 3: Devil's Station",
+        "Escape Plan",
+        "The Extractors"
+      ],
+      [
+        "An Alan Smithee Film: Burn Hollywood Burn",
+        "Alan Smithee Film: Burn Hollywood Burn",
+        "An Alan Smithee Film",
+        "Burn Hollywood Burn"
+      ],
+      [
+        "The Party at Kitty and Stud's",
+        "Italian Stallion",
+        "Party at Kitty and Stud's",
+        "The Italian Stallion"
+      ],
+      [
+        "The Lords of Flatbush",
+        "Lords of Flatbush"
+      ],
+      "Shade",
+      "Kambakkht Ishq",
+      "Cannonball",
+      [
+        "The Prisoner of Second Avenue",
+        "Prisoner of Second Avenue"
+      ],
+      "Downhill Racer",
+      "Backtrace",
+      [
+        "Armor",
+        "Armored"
+      ],
+      "No Place to Hide",
+      "Reach Me",
+      "Alarum",
+      [
+        "Pele Eterno",
+        "Pelé Forever"
+      ],
+      "Bigger, Stronger, Faster*",
+      "Terror in the Aisles",
+      "Junket Whore",
+      "Lennon or McCartney",
+      [
+        "The Good Life",
+        "Good Life"
+      ],
+      "Make Your Own Damn Movie!",
+      "Your Studio and You",
+      "Milius",
+      [
+        "Corman's World: Exploits of a Hollywood Rebel",
+        "Corman's World",
+        "Exploits of a Hollywood Rebel"
       ]
     ],
     "reject": [
-      "Gin",
-      "Rum"
+      "Men in Black II",
+      "Men in Black 3",
+      "Extraction",
+      "Drive",
+      "The Good Liar"
     ],
-    "explanation": "Vodka, triple sec, cranberry juice and lime juice.",
-    "source": "https://en.wikipedia.org/wiki/Cosmopolitan_(cocktail)",
-    "bankId": "hand-ingredient-in-a-cosmopolitan-cocktail",
-    "ease": 66.7
+    "explanation": "83 answers, including Rocky, Guardians of the Galaxy Vol. 2, Men in Black, First Blood, The Expendables, Guardians of the Galaxy Vol. 3.",
+    "source": "https://en.wikipedia.org/wiki/Sylvester_Stallone_filmography",
+    "bankId": "actor-sylvester-stallone",
+    "ease": 48.3
   },
   {
     "id": "2026-12-23-r13",
     "date": "2026-12-23",
     "round": 13,
     "difficulty": "hard",
-    "category": "history",
-    "question": "A Prime Minister of Canada",
+    "category": "geography",
+    "question": "A US state that borders New Jersey",
     "answers": [
       [
-        "Justin Trudeau",
-        "Justin Pierre James Trudeau",
-        "Trudeau"
+        "New York",
+        "Empire State",
+        "The Empire State",
+        "New York state",
+        "NY",
+        "NY state",
+        "NYS",
+        "State of New York",
+        "US-NY"
       ],
       [
-        "Stephen Harper",
-        "H.E. Stephen Harper",
-        "HE Stephen Harper",
-        "The Right Hon. Stephen Harper",
-        "Stephen Joseph Harper",
-        "Harper"
+        "Pennsylvania",
+        "PA",
+        "Commonwealth of Pennsylvania",
+        "Keystone State",
+        "Pa.",
+        "Penna.",
+        "State of Pennsylvania",
+        "US-PA"
       ],
       [
-        "Mark Carney",
-        "Mark Joseph Carney",
-        "Carney"
-      ],
-      [
-        "Pierre Trudeau",
-        "Pierre Elliott Trudeau",
-        "Joseph Philippe Pierre Yves Elliott Trudeau",
-        "Trudeau"
-      ],
-      [
-        "Lester B. Pearson",
-        "Lester Pearson",
-        "Mike Pearson",
-        "Lester Bowles Pearson",
-        "Pearson"
-      ],
-      [
-        "Kim Campbell",
-        "Avril Phædra Douglas Campbell",
-        "Campbell"
-      ],
-      [
-        "Paul Martin",
-        "Paul Edgar Philippe Martin",
-        "Martin"
-      ],
-      [
-        "Jean Chrétien",
-        "Jean Chretien",
-        "Joseph Jacques Jean Chretien",
-        "Joseph Jacques Jean Chrétien",
-        "Chrétien"
-      ],
-      [
-        "John A. Macdonald",
-        "John A Macdonald",
-        "Rt. Hon. Sir John Alexander Macdonald",
-        "Sir John Alexander Macdonald",
-        "John Alexander Macdonald",
-        "Macdonald"
-      ],
-      [
-        "Brian Mulroney",
-        "Martin Brian Mulroney",
-        "Mulroney"
-      ],
-      [
-        "John Diefenbaker",
-        "John G. Diefenbaker",
-        "John George Diefenbaker",
-        "Diefenbaker"
-      ],
-      [
-        "William Lyon Mackenzie King",
-        "Mackenzie King",
-        "King"
-      ],
-      [
-        "John Turner",
-        "John Napier Turner",
-        "John Napier Wyndham Turner",
-        "Turner"
-      ],
-      [
-        "Wilfrid Laurier",
-        "Hon. Sir Wilfrid Laurier",
-        "Sir Henri Charles Wilfrid Laurier",
-        "Sir Wilfred Laurier",
-        "Sir Wilfrid Laurier",
-        "Henri Charles Wilfrid Laurier",
-        "Laurier"
-      ],
-      [
-        "Arthur Meighen",
-        "Meighen"
-      ],
-      [
-        "Alexander Mackenzie",
-        "Mackenzie"
-      ],
-      [
-        "Louis St. Laurent",
-        "Louis Stephen St. Laurent",
-        "Louis-Etienne St-Laurent",
-        "Louis-Étienne St-Laurent",
-        "Laurent"
-      ],
-      [
-        "John Abbott",
-        "John Joseph Caldwell Abbott",
-        "Sir John Abbott",
-        "Sir John Joseph Caldwell Abbott",
-        "Abbott"
-      ],
-      [
-        "Joe Clark",
-        "Charles Joseph Clark",
-        "Clark"
-      ],
-      [
-        "R. B. Bennett",
-        "Richard Bedford Bennett",
-        "Richard Bennett",
-        "Bennett"
-      ],
-      [
-        "Robert Borden",
-        "Robert L. Borden",
-        "Sir Robert Laird Borden",
-        "Robert Laird Borden",
-        "Borden"
-      ],
-      [
-        "John Sparrow David Thompson",
-        "John Thompson",
-        "Sir John Sparrow David Thompson",
-        "Thompson"
-      ],
-      [
-        "Charles Tupper",
-        "Sir Charles Tupper",
-        "Tupper"
-      ],
-      [
-        "Mackenzie Bowell",
-        "Sir Mackenzie Bowell",
-        "Bowell"
+        "Delaware",
+        "The Diamond State",
+        "DE",
+        "Blue Hen State",
+        "State of Delaware",
+        "The First State",
+        "The Small Wonder",
+        "US-DE"
       ]
     ],
-    "explanation": "24 answers, including Justin Trudeau, Stephen Harper, Mark Carney, Pierre Trudeau, Lester B. Pearson, Kim Campbell.",
-    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
-    "bankId": "office-a-prime-minister-of-canada",
-    "ease": 58.3
+    "reject": [
+      "Newport"
+    ],
+    "explanation": "New York, Pennsylvania and Delaware.",
+    "source": "https://en.wikipedia.org/wiki/New_Jersey",
+    "bankId": "us-border-new-jersey",
+    "ease": 46.7
   },
   {
     "id": "2026-12-23-r14",
@@ -1172,127 +622,249 @@
     "round": 14,
     "difficulty": "hard",
     "category": "geography",
-    "question": "A country that borders Bolivia",
+    "question": "A country that borders Laos",
     "answers": [
       [
-        "Brazil",
-        "BR",
-        "Federative Republic of Brazil",
-        "Brasil",
-        "BRA"
+        "China",
+        "People's Republic of China",
+        "Red China",
+        "PRC",
+        "Communist China",
+        "China PR",
+        "P.R.C.",
+        "PR China",
+        "The PRC",
+        "the People's Republic of China",
+        "Zhongguo"
       ],
       [
-        "Chile",
-        "CHL",
-        "CHI",
-        "CL",
-        "Republic of Chile"
+        "Vietnam",
+        "Viet Nam",
+        "VNM",
+        "SRV",
+        "VN",
+        "VIE",
+        "Socialist Republic of Viet Nam",
+        "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+        "Socialist Republic of Vietnam",
+        "Việt Nam"
       ],
       [
-        "Argentina",
-        "ARG",
-        "Argentine Republic",
-        "AR",
-        "Republic of Argentina",
-        "Republica Argentina"
+        "Thailand",
+        "Thai",
+        "Siam",
+        "TH",
+        "Kingdom of Siam",
+        "Kingdom of Thailand",
+        "THA",
+        "The Kingdom of Siam",
+        "The Kingdom of Thailand",
+        "Prathet Thai",
+        "Ratcha-anachak Thai"
       ],
       [
-        "Peru",
-        "PE",
-        "Republic of Peru",
-        "Republica del Peru",
-        "PER",
-        "República del Perú"
+        "Cambodia",
+        "Kamboja",
+        "Kingdom of Cambodia",
+        "Camboya",
+        "Campuchia",
+        "Kambodzha",
+        "Kampuchea",
+        "KH",
+        "KHM",
+        "KKH"
       ],
       [
-        "Paraguay",
-        "Heart of South America",
-        "Republic of Paraguay",
-        "PRY",
-        "PY",
-        "PAR"
+        "Myanmar",
+        "Burma",
+        "MMR",
+        "MM",
+        "Union of Burma",
+        "Birma",
+        "Birmania",
+        "BUR",
+        "Republic of the Union of Myanmar",
+        "MYA"
       ]
     ],
-    "explanation": "5 neighbours: Brazil, Chile, Argentina, Peru and Paraguay.",
-    "source": "https://en.wikipedia.org/wiki/Bolivia",
-    "bankId": "borders-bolivia",
-    "ease": 56.7
+    "reject": [
+      "Vienna"
+    ],
+    "explanation": "5 neighbours: China, Vietnam, Thailand, Cambodia and Myanmar.",
+    "source": "https://en.wikipedia.org/wiki/Laos",
+    "bankId": "borders-laos",
+    "ease": 40
   },
   {
     "id": "2026-12-23-r15",
     "date": "2026-12-23",
     "round": 15,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Algeria",
+    "category": "music & film",
+    "question": "A film starring Robin Williams",
     "answers": [
+      "Dead Poets Society",
+      "Good Will Hunting",
+      "Jumanji",
       [
-        "Morocco",
-        "al-Maġrib",
-        "Kingdom of Morocco",
-        "Lmaġrib",
-        "Maroc",
-        "Marocco",
-        "MA",
-        "MAR"
+        "A.I. Artificial Intelligence",
+        "A.I.",
+        "AI",
+        "Artificial Intelligence",
+        "A.I.: Artificial Intelligence",
+        "Artificial Intelligence: A.I."
+      ],
+      "Night at the Museum",
+      "Mrs. Doubtfire",
+      "Good Morning, Vietnam",
+      [
+        "Night at the Museum: Battle of the Smithsonian",
+        "Night at the Museum 2",
+        "Night at the Museum",
+        "Battle of the Smithsonian"
+      ],
+      "Insomnia",
+      "Hook",
+      [
+        "Night at the Museum: Secret of the Tomb",
+        "Night at the Museum",
+        "Secret of the Tomb"
+      ],
+      "What Dreams May Come",
+      "Awakenings",
+      [
+        "The Fisher King",
+        "Fisher King"
+      ],
+      "August Rush",
+      "One Hour Photo",
+      "Bicentennial Man",
+      [
+        "The Birdcage",
+        "Birdcage"
       ],
       [
-        "Libya",
-        "LBA",
-        "State of Libya",
-        "LBY",
-        "LY"
+        "The Adventures of Baron Munchausen",
+        "Adventures of Baron Munchausen"
       ],
       [
-        "Tunisia",
-        "TUN",
-        "TN",
-        "Republic of Tunisia",
-        "Tunisian Republic"
+        "The Butler",
+        "Butler",
+        "Lee Daniels' The Butler"
+      ],
+      "Deconstructing Harry",
+      [
+        "The Big Wedding",
+        "The Wedding",
+        "Big Wedding",
+        "Gently Down the Stream"
+      ],
+      "Popeye",
+      "Patch Adams",
+      "RV",
+      "Flubber",
+      "Jack",
+      "To Wong Foo, Thanks for Everything! Julie Newmar",
+      "World's Greatest Dad",
+      "Nine Months",
+      [
+        "The World According to Garp",
+        "World According to Garp"
+      ],
+      "License to Wed",
+      "Dead Again",
+      "Moscow on the Hudson",
+      "Hamlet",
+      "Cadillac Man",
+      "Old Dogs",
+      "Noel",
+      "Man of the Year",
+      [
+        "The Final Cut",
+        "Final Cut"
       ],
       [
-        "Mali",
-        "ML",
-        "MLI",
-        "Republic of Mali"
+        "The Angriest Man in Brooklyn",
+        "92 Minutes",
+        "Angriest Man in Brooklyn"
+      ],
+      "Jakob the Liar",
+      "Fathers' Day",
+      "Toys",
+      "Death to Smoochy",
+      [
+        "The Big White",
+        "Big White"
       ],
       [
-        "Mauritania",
-        "Agawej",
-        "Gannaar",
-        "Gànnaar",
-        "Islamic Republic of Mauritania",
-        "Mauretania",
-        "Moritani",
-        "Muritanya",
-        "Murutaane",
-        "MR",
-        "MRT",
-        "MTN"
+        "The Secret Agent",
+        "Secret Agent",
+        "Joseph Conrad's The Secret Agent"
+      ],
+      "Club Paradise",
+      [
+        "A Merry Friggin' Christmas",
+        "A Merry Christmas Miracle",
+        "Merry Friggin' Christmas"
       ],
       [
-        "Niger",
-        "Republic Niger",
-        "Republic of Niger",
-        "Republic of the Niger",
-        "The Niger"
+        "The Aristocrats",
+        "Aristocrats"
+      ],
+      "House of D",
+      "Being Human",
+      "Boulevard",
+      [
+        "The Night Listener",
+        "Night Listener"
       ],
       [
-        "Western Sahara",
-        "Southern Provinces",
-        "West Sahara",
-        "Spanish Sahara",
-        "EH",
-        "ESH"
-      ]
+        "The Prince and the Pauper",
+        "Crossed Swords",
+        "Prince and the Pauper"
+      ],
+      "Shrink",
+      [
+        "The Face of Love",
+        "Face of Love"
+      ],
+      [
+        "The Best of Times",
+        "Best of Times"
+      ],
+      [
+        "The Survivors",
+        "Survivors"
+      ],
+      "Shakes the Clown",
+      [
+        "Dear America: Letters Home from Vietnam",
+        "Dear America",
+        "Letters Home from Vietnam"
+      ],
+      "Waking Sleeping Beauty",
+      "Seize the Day",
+      "Junket Whore",
+      [
+        "Can I Do It... 'Til I Need Glasses?",
+        "Can I Do It 'Till I Need Glasses?"
+      ],
+      "Certifiably Jonathan",
+      "Dreams with Sharp Teeth",
+      "Stage Left",
+      "Who Is Harry Nilsson (And Why Is Everybody Talkin' About Him)?",
+      "I'm from Hollywood",
+      [
+        "Richard Pryor: Omit the Logic",
+        "Richard Pryor",
+        "Omit the Logic"
+      ],
+      "Altman"
     ],
-    "reject": [
-      "Malé"
-    ],
-    "explanation": "7 neighbours: Morocco, Libya, Tunisia, Mali, Mauritania, Niger and Western Sahara.",
-    "source": "https://en.wikipedia.org/wiki/Algeria",
-    "bankId": "borders-algeria",
-    "ease": 46.7
+    "explanation": "72 answers, including Dead Poets Society, Good Will Hunting, Jumanji, A.I. Artificial Intelligence, Night at the Museum, Mrs. Doubtfire.",
+    "source": "https://en.wikipedia.org/wiki/Robin_Williams",
+    "bankId": "actor-robin-williams",
+    "ease": 31.7
   },
   {
     "id": "2026-12-23-r16",
@@ -1300,108 +872,282 @@
     "round": 16,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "An album by One Direction",
+    "question": "An Indiana Jones film",
     "answers": [
-      "Up All Night",
+      "Raiders of the Lost Ark",
       [
-        "Four",
-        "FOUR"
+        "Indiana Jones and the Temple of Doom",
+        "Temple of Doom"
       ],
-      "Take Me Home",
       [
-        "Made in the A.M.",
-        "Made in The A.M.",
-        "Made in the AM"
+        "Indiana Jones and the Last Crusade",
+        "Last Crusade"
       ],
-      "Midnight Memories",
       [
-        "Up All Night: The Live Tour",
-        "Up All Night",
-        "The Live Tour"
+        "Indiana Jones and the Kingdom of the Crystal Skull",
+        "Kingdom of the Crystal Skull",
+        "Crystal Skull"
+      ],
+      [
+        "Indiana Jones and the Dial of Destiny",
+        "Dial of Destiny"
       ]
     ],
-    "explanation": "Up All Night, Four, Take Me Home, Made in the A.M., Midnight Memories and Up All Night: The Live Tour.",
-    "source": "https://en.wikipedia.org/wiki/One_Direction_discography",
-    "bankId": "album-one-direction",
-    "ease": 41.7
+    "explanation": "Five, from Raiders of the Lost Ark (1981) to Dial of Destiny (2023).",
+    "source": "https://en.wikipedia.org/wiki/Indiana_Jones",
+    "bankId": "hand-indiana-jones-film",
+    "ease": 30
   },
   {
     "id": "2026-12-23-r17",
     "date": "2026-12-23",
     "round": 17,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A chemical element whose symbol comes from its Latin name",
+    "category": "books",
+    "question": "A book by Neil Gaiman",
     "answers": [
-      "Gold",
-      "Iron",
-      "Silver",
-      "Copper",
-      "Lead",
-      "Tin",
-      "Sodium",
-      "Potassium",
-      "Antimony",
-      "Mercury"
+      "Coraline",
+      [
+        "Good Omens",
+        "GO"
+      ],
+      "American Gods",
+      [
+        "The Sandman",
+        "Sandman"
+      ],
+      "Stardust",
+      "The Graveyard Book",
+      "Neverwhere",
+      "Anansi Boys",
+      "The Ocean at the End of the Lane",
+      "Fragile Things",
+      "The Wolves in the Walls",
+      "Smoke and Mirrors",
+      [
+        "The Sandman: Preludes & Nocturnes",
+        "Preludes & Nocturnes",
+        "The Sandman"
+      ],
+      [
+        "Death: The High Cost of Living",
+        "The High Cost of Living"
+      ],
+      "Marvel 1602",
+      "InterWorld",
+      "A Study in Emerald",
+      [
+        "The Sandman: Endless Nights",
+        "Sandman: Endless Nights",
+        "The Sandman",
+        "Endless Nights"
+      ],
+      [
+        "The Sandman: The Doll's House",
+        "The Doll's House",
+        "The Sandman"
+      ],
+      [
+        "The Sandman: Dream Country",
+        "Dream Country",
+        "The Sandman"
+      ],
+      [
+        "Batman: Whatever Happened to the Caped Crusader?",
+        "Whatever Happened to the Caped Crusader?"
+      ],
+      "Odd and the Frost Giants",
+      [
+        "The Sandman: Brief Lives",
+        "Brief Lives",
+        "The Sandman"
+      ],
+      [
+        "The Sandman: Worlds' End",
+        "Worlds' End",
+        "The Sandman"
+      ],
+      [
+        "The Sandman: The Wake",
+        "The Wake",
+        "The Sandman"
+      ],
+      "Trigger Warning",
+      [
+        "The Sandman: A Game of You",
+        "A Game of You",
+        "The Sandman"
+      ],
+      [
+        "The Sandman: Season of Mists",
+        "Season of Mists",
+        "The Sandman"
+      ],
+      [
+        "The Sandman: Fables & Reflections",
+        "Fables & Reflections",
+        "The Sandman"
+      ],
+      [
+        "The Sandman: The Kindly Ones",
+        "The Kindly Ones",
+        "The Sandman"
+      ],
+      [
+        "The Sandman: The Dream Hunters",
+        "The Sandman",
+        "The Dream Hunters"
+      ],
+      "Harlequin Valentine",
+      "The Day I Swapped My Dad for Two Goldfish",
+      "Signal to Noise",
+      "How to Talk to Girls at Parties",
+      [
+        "The Sandman: Overture",
+        "The Sandman"
+      ],
+      "I, Cthulhu",
+      "The Tragical Comedy or Comical Tragedy of Mr. Punch",
+      "Violent Cases",
+      "Legends II",
+      "M Is for Magic",
+      [
+        "Death: The Time of Your Life",
+        "The Time of Your Life"
+      ],
+      "Angels and Visitations",
+      "Crazy Hair",
+      "Black Orchid",
+      [
+        "The Last Temptation",
+        "Alice Cooper – The Last Temptation"
+      ],
+      "Neil Gaiman's Midnight Days",
+      [
+        "Green Lantern/Superman: Legend of the Green Flame",
+        "Green Lantern/Superman",
+        "Legend of the Green Flame"
+      ],
+      "Murder Mysteries",
+      "Snow, Glass, Apples",
+      "We Can Get Them for You Wholesale",
+      "Rogues",
+      "Information Doesn't Want to Be Free",
+      "The Matrix Comics",
+      "A Walking Tour of the Shambles",
+      [
+        "Books of Magick: Life During Wartime",
+        "Books of Magick",
+        "Life During Wartime"
+      ],
+      "Creatures of the Night",
+      "Neil Gaiman's Only the End of the World Again",
+      "Noisy Outlaws",
+      "Shadows Over Baker Street",
+      "Eternity's Wheel",
+      "Ghastly Beyond Belief"
     ],
     "reject": [
-      "Oxygen",
-      "Carbon"
+      "Legends",
+      "The Waves"
     ],
-    "explanation": "10 answers, including Gold, Iron, Silver, Copper, Lead, Tin.",
-    "source": "https://en.wikipedia.org/wiki/Chemical_symbol",
-    "bankId": "hand-chemical-element-whose-symbol-comes-from-its-latin-name",
-    "ease": 40
+    "explanation": "62 answers, including Coraline, Good Omens, American Gods, The Sandman, Stardust, The Graveyard Book.",
+    "source": "https://en.wikipedia.org/wiki/Neil_Gaiman_bibliography",
+    "bankId": "author-neil-gaiman",
+    "ease": 23.3
   },
   {
     "id": "2026-12-23-r18",
     "date": "2026-12-23",
     "round": 18,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A chemical element named after a country",
+    "category": "history",
+    "question": "One of the Four Horsemen of the Apocalypse",
     "answers": [
-      "Gallium",
-      "Francium",
-      "Germanium",
-      "Polonium",
-      "Ruthenium",
-      "Americium",
-      "Nihonium"
+      "War",
+      "Death",
+      "Famine",
+      [
+        "Conquest",
+        "Pestilence",
+        "Plague"
+      ]
     ],
-    "reject": [
-      "Scandium"
-    ],
-    "explanation": "Germanium, francium, polonium, americium and nihonium (Japan), plus gallium (Gaul) and ruthenium (Russia).",
-    "source": "https://en.wikipedia.org/wiki/List_of_chemical_elements_named_after_places",
-    "bankId": "hand-chemical-element-named-after-a-country",
-    "ease": 30
+    "explanation": "Conquest (or pestilence), war, famine and death.",
+    "source": "https://en.wikipedia.org/wiki/Four_Horsemen_of_the_Apocalypse",
+    "bankId": "hand-one-of-the-four-horsemen-of-the-apocalypse",
+    "ease": 21.7
   },
   {
     "id": "2026-12-23-r19",
     "date": "2026-12-23",
     "round": 19,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country of the Visegrád Group",
+    "category": "history",
+    "question": "A Prime Minister of Italy since 1990",
     "answers": [
-      "Poland",
-      "Hungary",
       [
-        "Czech Republic",
-        "Czechia"
+        "Silvio Berlusconi",
+        "Berlusconi"
       ],
-      "Slovakia"
+      [
+        "Matteo Renzi",
+        "HE Matteo Renzi",
+        "Sen. Matteo Renzi",
+        "Senator Matteo Renzi",
+        "Renzi"
+      ],
+      [
+        "Romano Prodi",
+        "Romano Antonio Prodi",
+        "Prodi"
+      ],
+      [
+        "Giuseppe Conte",
+        "Conte"
+      ],
+      [
+        "Mario Draghi",
+        "Draghi"
+      ],
+      [
+        "Giulio Andreotti",
+        "Andreotti"
+      ],
+      [
+        "Paolo Gentiloni",
+        "Paolo Gentiloni Silveri",
+        "Gentiloni"
+      ],
+      [
+        "Mario Monti",
+        "Monti"
+      ],
+      [
+        "Enrico Letta",
+        "Letta"
+      ],
+      [
+        "Carlo Azeglio Ciampi",
+        "Ciampi"
+      ],
+      [
+        "Giuliano Amato",
+        "Amato"
+      ],
+      [
+        "Massimo D'Alema",
+        "D'Alema"
+      ],
+      [
+        "Lamberto Dini",
+        "Dini"
+      ]
     ],
-    "reject": [
-      "Austria",
-      "Romania",
-      "Slovenia"
-    ],
-    "explanation": "Czechia, Hungary, Poland and Slovakia.",
-    "source": "https://en.wikipedia.org/wiki/Visegr%C3%A1d_Group",
-    "bankId": "hand-country-of-the-visegrad-group",
-    "ease": 26.7
+    "explanation": "13 answers, including Silvio Berlusconi, Matteo Renzi, Romano Prodi, Giuseppe Conte, Mario Draghi, Giulio Andreotti.",
+    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Italy",
+    "bankId": "office-a-prime-minister-of-italy-since-1990",
+    "ease": 15
   },
   {
     "id": "2026-12-23-r20",
@@ -1409,86 +1155,21 @@
     "round": 20,
     "difficulty": "brutal",
     "category": "history",
-    "question": "A President of Ireland",
+    "question": "One of Christopher Columbus's three ships in 1492",
     "answers": [
       [
-        "Michael D. Higgins",
-        "Michael Higgins",
-        "Michael Daniel Higgins",
-        "Mícheál Dónal Ó hUigínn",
-        "Mícheál Ó hUigínn",
-        "President Higgins",
-        "President Michael D. Higgins",
-        "President Michael Daniel Higgins",
-        "President Michael Higgins",
-        "Higgins"
+        "Santa María",
+        "Santa Maria"
       ],
       [
-        "Mary Robinson",
-        "Mary Bourke",
-        "Her Excellency Mary Robinson",
-        "Maire Bean Mhic Roibin",
-        "Máire Bean Mhic Róibín",
-        "Máire Mhic Róibín",
-        "Máire Treasa Úna Mhic Róibín",
-        "Mary Therese Winifred Bourke",
-        "Mary Therese Winifred Robinson",
-        "Robinson"
+        "Niña",
+        "Nina"
       ],
-      [
-        "Éamon de Valera",
-        "Eamon de Valera",
-        "Valera",
-        "de Valera"
-      ],
-      [
-        "Mary McAleese",
-        "Mary Patricia McAleese",
-        "McAleese"
-      ],
-      [
-        "Douglas Hyde",
-        "An Craoibhin Aoibhinn",
-        "An Craoibhín Aoibhinn",
-        "Douglas Ross Hyde",
-        "Dubhghlas de hÍde",
-        "Hyde"
-      ],
-      [
-        "Catherine Connolly",
-        "Caitríona Máirtíona Áine Ní Chonghaile",
-        "Caitríona Ní Chonghaile",
-        "Catherine Martina Ann Connolly",
-        "Connolly"
-      ],
-      [
-        "Erskine Hamilton Childers",
-        "Childers",
-        "Erskine Childers"
-      ],
-      [
-        "Patrick Hillery",
-        "Patrick John \"Paddy\" Hillery",
-        "Patrick John Hillery",
-        "Hillery",
-        "Paddy Hillery"
-      ],
-      [
-        "Cearbhall Ó Dálaigh",
-        "Cearbhall O Dalaigh",
-        "Dálaigh",
-        "Carroll O'Daly"
-      ],
-      [
-        "Seán T. O'Kelly",
-        "Sean T. O'Ceallaigh",
-        "Séan T. O'Kelly",
-        "O'Kelly"
-      ]
+      "Pinta"
     ],
-    "explanation": "10 answers, including Michael D. Higgins, Mary Robinson, Éamon de Valera, Mary McAleese, Douglas Hyde, Catherine Connolly.",
-    "source": "https://en.wikipedia.org/wiki/President_of_Ireland",
-    "bankId": "office-a-president-of-ireland",
-    "ease": 16.7
+    "explanation": "The Santa María, the Niña and the Pinta.",
+    "source": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus",
+    "bankId": "hand-one-of-christopher-columbuss-three-ships-in-1492",
+    "ease": 9.3
   }
 ]

@@ -4,121 +4,128 @@
     "date": "2026-12-12",
     "round": 1,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A German car maker",
+    "category": "food & drink",
+    "question": "An ingredient in a BLT",
     "answers": [
-      [
-        "Volkswagen",
-        "VW"
-      ],
-      [
-        "Mercedes-Benz",
-        "Mercedes",
-        "Daimler-Benz"
-      ],
-      "BMW",
-      "Audi",
-      "Porsche",
-      "Opel",
-      "Wartburg",
-      "Trabant",
-      "Maybach",
-      "Borgward",
-      "Smart",
-      "DKW",
-      "NSU",
-      "Horch",
-      "Auto Union",
-      "Alpina",
-      "Messerschmitt",
-      "Wiesmann",
-      "Ruf",
-      "Glas"
+      "Tomato",
+      "Lettuce",
+      "Bacon"
     ],
     "reject": [
-      "Volvo",
-      "Vauxhall"
+      "Ham",
+      "Cheese"
     ],
-    "explanation": "11 answers, including Volkswagen, Mercedes-Benz, BMW, Audi, Porsche, Opel.",
-    "source": "https://en.wikipedia.org/wiki/Automotive_industry_in_Germany",
-    "bankId": "hand-german-car-maker",
-    "ease": 97.7
+    "explanation": "Bacon, lettuce and tomato.",
+    "source": "https://en.wikipedia.org/wiki/BLT",
+    "bankId": "hand-ingredient-in-a-blt",
+    "ease": 97.3
   },
   {
     "id": "2026-12-12-r02",
     "date": "2026-12-12",
     "round": 2,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A city in Scotland",
+    "category": "nature",
+    "question": "A big cat in the genus Panthera",
     "answers": [
-      "Edinburgh",
-      "Perth",
-      "Glasgow",
-      "Aberdeen",
-      "Dundee",
-      "Inverness",
-      "Stirling",
-      "Dunfermline"
+      "Lion",
+      "Tiger",
+      "Leopard",
+      "Snow leopard",
+      "Jaguar"
     ],
     "reject": [
-      "Newcastle",
-      "Carlisle"
+      "Cheetah",
+      "Puma",
+      "Cougar",
+      "Lynx"
     ],
-    "explanation": "Eight: Edinburgh, Glasgow, Aberdeen, Dundee, Inverness, Perth, Stirling and Dunfermline.",
-    "source": "https://en.wikipedia.org/wiki/List_of_cities_in_the_United_Kingdom",
-    "bankId": "hand-city-in-scotland",
-    "ease": 96
+    "explanation": "Lion, tiger, leopard, jaguar and snow leopard. Cheetahs and pumas aren't in it.",
+    "source": "https://en.wikipedia.org/wiki/Panthera",
+    "bankId": "hand-big-cat-in-the-genus-panthera",
+    "ease": 92.7
   },
   {
     "id": "2026-12-12-r03",
     "date": "2026-12-12",
     "round": 3,
     "difficulty": "easy",
-    "category": "words",
-    "question": "A country where Russian is an official language",
+    "category": "sport & games",
+    "question": "A Premier League club in the 2024–25 season",
     "answers": [
+      "Liverpool",
+      "Southampton",
       [
-        "Russia",
-        "Russian Federation",
-        "RU",
-        "RF",
-        "RUS"
+        "Bournemouth",
+        "AFC Bournemouth"
+      ],
+      "Arsenal",
+      "Fulham",
+      "Brentford",
+      [
+        "Aston Villa",
+        "Villa"
       ],
       [
-        "Belarus",
-        "White Russia",
-        "Belorussia",
-        "Bielaruś",
-        "Bielorussia",
-        "Byeloruss",
-        "Byelorussia",
-        "Republic of Belarus",
-        "Respublika Belarus'",
-        "Respublika Bielaruś",
-        "White Ruthenia",
-        "BLR",
-        "BY"
+        "Brighton & Hove Albion",
+        "Brighton"
+      ],
+      "Chelsea",
+      [
+        "Crystal Palace",
+        "Palace"
+      ],
+      "Everton",
+      [
+        "Ipswich Town",
+        "Ipswich"
       ],
       [
-        "Kazakhstan",
-        "KZ",
-        "Republic of Kazakhstan",
-        "Republic of Qazaqstan",
-        "KAZ",
-        "Qazaqstan"
+        "Leicester City",
+        "Leicester"
       ],
       [
-        "Kyrgyzstan",
-        "KG",
-        "Kyrgyz Republic",
-        "KGZ"
+        "Manchester City",
+        "Man City"
+      ],
+      [
+        "Manchester United",
+        "Man United",
+        "Man Utd"
+      ],
+      [
+        "Newcastle United",
+        "Newcastle"
+      ],
+      [
+        "Nottingham Forest",
+        "Forest"
+      ],
+      [
+        "Tottenham Hotspur",
+        "Tottenham",
+        "Spurs"
+      ],
+      [
+        "West Ham United",
+        "West Ham"
+      ],
+      [
+        "Wolverhampton Wanderers",
+        "Wolves"
       ]
     ],
-    "explanation": "Russia, Belarus, Kazakhstan and Kyrgyzstan.",
-    "source": "https://en.wikipedia.org/wiki/Russian_language",
-    "bankId": "language-russian",
-    "ease": 95.7
+    "reject": [
+      "Leeds United",
+      "Burnley",
+      "Sunderland",
+      "Sheffield United",
+      "Luton Town"
+    ],
+    "explanation": "20 answers, including Liverpool, Southampton, Bournemouth, Arsenal, Fulham, Brentford.",
+    "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Premier_League",
+    "bankId": "hand-premier-league-club-in-the-2024-25-season",
+    "ease": 92
   },
   {
     "id": "2026-12-12-r04",
@@ -126,184 +133,404 @@
     "round": 4,
     "difficulty": "easy",
     "category": "sport & games",
-    "question": "A club in the North London derby",
+    "question": "A sport in the triathlon",
     "answers": [
-      "Arsenal",
       [
-        "Tottenham Hotspur",
-        "Tottenham",
-        "Spurs"
+        "Swimming",
+        "Swim"
+      ],
+      [
+        "Cycling",
+        "Cycle",
+        "Bike",
+        "Biking"
+      ],
+      [
+        "Running",
+        "Run"
       ]
     ],
     "reject": [
-      "Chelsea",
-      "West Ham"
+      "Rowing",
+      "Shooting"
     ],
-    "explanation": "Arsenal and Tottenham.",
-    "source": "https://en.wikipedia.org/wiki/North_London_derby",
-    "bankId": "hand-club-in-the-north-london-derby",
-    "ease": 93
+    "explanation": "Swimming, cycling and running.",
+    "source": "https://en.wikipedia.org/wiki/Triathlon",
+    "bankId": "hand-sport-in-the-triathlon",
+    "ease": 87.3
   },
   {
     "id": "2026-12-12-r05",
     "date": "2026-12-12",
     "round": 5,
     "difficulty": "easy",
-    "category": "words",
-    "question": "A letter of the Greek alphabet",
+    "category": "geography",
+    "question": "A country that borders Switzerland",
     "answers": [
-      "Pi",
-      "Alpha",
-      "Beta",
-      "Gamma",
-      "Theta",
-      "Phi",
-      "Omega",
-      "Omicron",
-      "Tau",
-      "Epsilon",
-      "Zeta",
-      "Kappa",
-      "Lambda",
-      "Eta",
-      "Iota",
-      "Rho",
-      "Sigma",
-      "Upsilon",
-      "Delta",
-      "Mu",
-      "Nu",
-      "Xi",
-      "Chi",
-      "Psi"
+      [
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
+      ],
+      [
+        "Italy",
+        "Italia",
+        "ITA",
+        "Italian Republic",
+        "Republic of Italy",
+        "IT"
+      ],
+      [
+        "Germany",
+        "Federal Republic of Germany",
+        "FRG",
+        "BRD",
+        "DE",
+        "DEU",
+        "GER"
+      ],
+      [
+        "Austria",
+        "Republic of Austria",
+        "AT",
+        "AUT"
+      ],
+      [
+        "Liechtenstein",
+        "FL",
+        "Principality of Liechtenstein",
+        "LI",
+        "LIE"
+      ]
     ],
     "reject": [
-      "Digamma"
+      "Australia",
+      "Austin",
+      "Asturias"
     ],
-    "explanation": "24 answers, including Pi, Alpha, Beta, Gamma, Theta, Phi.",
-    "source": "https://en.wikipedia.org/wiki/Greek_alphabet",
-    "bankId": "hand-letter-of-the-greek-alphabet",
-    "ease": 92.3
+    "explanation": "5 neighbours: France, Italy, Germany, Austria and Liechtenstein.",
+    "source": "https://en.wikipedia.org/wiki/Switzerland",
+    "bankId": "borders-switzerland",
+    "ease": 85
   },
   {
     "id": "2026-12-12-r06",
     "date": "2026-12-12",
     "round": 6,
     "difficulty": "medium",
-    "category": "history",
-    "question": "A leader of the Soviet Union",
+    "category": "music & film",
+    "question": "A DreamWorks Animation film",
     "answers": [
+      "Madagascar",
+      "Shrek",
+      "Kung Fu Panda",
       [
-        "Vladimir Lenin",
-        "Lenin"
+        "Madagascar: Escape 2 Africa",
+        "Madagascar 2",
+        "Madagascar 2: Escape to Africa",
+        "Madagascar: Escape to Africa",
+        "Escape 2 Africa"
+      ],
+      "Shrek 2",
+      [
+        "The Croods",
+        "Croods"
       ],
       [
-        "Joseph Stalin",
-        "Stalin"
+        "The Prince of Egypt",
+        "Prince of Egypt"
       ],
       [
-        "Mikhail Gorbachev",
-        "Gorbachev"
+        "How to Train Your Dragon",
+        "HTTYD"
+      ],
+      "Antz",
+      [
+        "Shrek Forever After",
+        "Shrek 4",
+        "Shrek 4ever After",
+        "Shrek Forever After the Final Chapter",
+        "Shrek: The Final Chapter"
       ],
       [
-        "Nikita Khrushchev",
-        "Khrushchev"
+        "Shrek the Third",
+        "Shrek 3"
       ],
       [
-        "Leonid Brezhnev",
-        "Brezhnev"
+        "Madagascar 3: Europe's Most Wanted",
+        "Madagascar 3",
+        "Madagascar: Europe's Most Wanted",
+        "Europe's Most Wanted"
+      ],
+      "Over the Hedge",
+      [
+        "The Boss Baby",
+        "Boss Baby"
+      ],
+      "Puss in Boots",
+      "Kung Fu Panda 2",
+      [
+        "Bee Movie",
+        "The Bee Movie"
       ],
       [
-        "Yuri Andropov",
-        "Andropov"
+        "Wallace & Gromit: The Curse of the Were-Rabbit",
+        "The Curse of the Were-Rabbit",
+        "Wallace & Gromit"
       ],
       [
-        "Konstantin Chernenko",
-        "Chernenko"
+        "The Bad Guys",
+        "Bad Guys"
       ],
       [
-        "Georgy Malenkov",
-        "Malenkov"
-      ]
+        "How to Train Your Dragon 2",
+        "HTTYD 2"
+      ],
+      [
+        "How to Train Your Dragon: The Hidden World",
+        "How to Train Your Dragon 3",
+        "HTTYD 3",
+        "HTTYD THW",
+        "How to Train Your Dragon",
+        "The Hidden World"
+      ],
+      "Kung Fu Panda 3",
+      "Penguins of Madagascar",
+      [
+        "Puss in Boots: The Last Wish",
+        "Puss in Boots 2: The Last Wish",
+        "Puss in Boots II: The Last Wish",
+        "Puss in Boots",
+        "The Last Wish"
+      ],
+      "Megamind",
+      "Monsters vs. Aliens",
+      "Flushed Away",
+      [
+        "Captain Underpants: The First Epic Movie",
+        "Captain Underpants",
+        "The First Epic Movie"
+      ],
+      [
+        "Home",
+        "Happy Smekday!"
+      ],
+      [
+        "Spirit: Stallion of the Cimarron",
+        "Spirit",
+        "Spirit：Stallion of the Cimarron",
+        "Stallion of the Cimarron"
+      ],
+      [
+        "Sinbad: Legend of the Seven Seas",
+        "Legend of the Seven Seas"
+      ],
+      "Mr. Peabody & Sherman",
+      [
+        "The Road to El Dorado",
+        "Road to El Dorado"
+      ],
+      "Shark Tale",
+      [
+        "Abominable",
+        "Everest"
+      ],
+      [
+        "The Croods: A New Age",
+        "The Croods 2",
+        "The Croods 2: A New Age",
+        "The Croods",
+        "A New Age"
+      ],
+      "Turbo",
+      "Rise of the Guardians",
+      [
+        "The Boss Baby: Family Business",
+        "The Boss Baby 2",
+        "The Boss Baby",
+        "Family Business"
+      ],
+      "Trolls",
+      "Kung Fu Panda 4",
+      [
+        "Joseph: King of Dreams",
+        "Joseph King of Dreams",
+        "King of Dreams"
+      ],
+      [
+        "Trolls World Tour",
+        "Trolls 2"
+      ],
+      "The Wild Robot",
+      "Dog Man",
+      "Shrek 5",
+      [
+        "Spirit Untamed",
+        "Spirit 2"
+      ],
+      [
+        "Ruby Gillman, Teenage Kraken",
+        "Ruby Gillman",
+        "Teenage Kraken"
+      ],
+      "Trolls Band Together",
+      "The Bad Guys 2",
+      "Orion and the Dark",
+      "Shrek the Halls",
+      "Forgotten Island",
+      [
+        "Gabby's Dollhouse: The Movie",
+        "Gabby's Dollhouse",
+        "The Movie"
+      ],
+      [
+        "Kung Fu Panda Holiday",
+        "Kung Fu Panda Holiday Special",
+        "Kung Fu Panda: Po's Winter Wonderland"
+      ],
+      [
+        "Secrets of the Furious Five",
+        "Kung Fu Panda: Secrets of the Furious Five"
+      ],
+      "Merry Madagascar",
+      "Shrek 4-D",
+      [
+        "The Madagascar Penguins in a Christmas Caper",
+        "Madagascar Penguins in a Christmas Caper"
+      ],
+      [
+        "Puss in Boots: The Three Diablos",
+        "Puss in Boots",
+        "The Three Diablos"
+      ],
+      "Scared Shrekless",
+      [
+        "Dragons: Gift of the Night Fury",
+        "Gift of the Night Fury"
+      ],
+      [
+        "Kung Fu Panda: Secrets of the Masters",
+        "Kung Fu Panda",
+        "Secrets of the Masters"
+      ],
+      "Legend of the Boneknapper Dragon",
+      [
+        "Dawn of the Dragon Racers",
+        "Dragons: Dawn of the Dragon Racers"
+      ],
+      [
+        "CoComelon: The Movie",
+        "The Movie"
+      ],
+      "Night of the Living Carrots",
+      "Madly Madagascar",
+      [
+        "Monsters vs. Aliens: Mutant Pumpkins from Outer Space",
+        "Monsters vs. Aliens",
+        "Mutant Pumpkins from Outer Space"
+      ],
+      "Book of Dragons",
+      [
+        "Megamind: The Button of Doom",
+        "The Button of Doom",
+        "The Button Of Doom"
+      ],
+      [
+        "Kung Fu Panda: Secrets of the Scroll",
+        "Kung Fu Panda",
+        "Secrets of the Scroll"
+      ],
+      "Hammy's Boomerang Adventure",
+      [
+        "How to Train Your Dragon: Homecoming",
+        "How to Train Your Dragon"
+      ],
+      [
+        "Rocky & Bullwinkle",
+        "Rocky and Bullwinkle"
+      ],
+      "B.O.B.'s Big Break",
+      "Donkey"
     ],
-    "reject": [
-      "Putin",
-      "Yeltsin",
-      "Trotsky"
-    ],
-    "explanation": "Vladimir Lenin, Joseph Stalin, Mikhail Gorbachev, Nikita Khrushchev, Leonid Brezhnev, Yuri Andropov, Konstantin Chernenko and Georgy Malenkov.",
-    "source": "https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union",
-    "bankId": "hand-leader-of-the-soviet-union",
-    "ease": 89
+    "explanation": "79 answers, including Madagascar, Shrek, Kung Fu Panda, Madagascar: Escape 2 Africa, Shrek 2, The Croods.",
+    "source": "https://en.wikipedia.org/wiki/DreamWorks_Animation",
+    "bankId": "studio-dreamworks-animation",
+    "ease": 80
   },
   {
     "id": "2026-12-12-r07",
     "date": "2026-12-12",
     "round": 7,
     "difficulty": "medium",
-    "category": "nature",
-    "question": "A great ape",
+    "category": "science",
+    "question": "A bone in the human leg",
     "answers": [
       [
-        "Human",
-        "Humans",
-        "Homo sapiens"
-      ],
-      "Gorilla",
-      [
-        "Orangutan",
-        "Orang-utan"
+        "Femur",
+        "Thigh bone"
       ],
       [
-        "Chimpanzee",
-        "Chimp"
+        "Tibia",
+        "Shin bone",
+        "Shinbone"
       ],
-      "Bonobo"
+      [
+        "Patella",
+        "Kneecap",
+        "Knee cap"
+      ],
+      "Fibula"
     ],
     "reject": [
-      "Gibbon",
-      "Baboon"
+      "Humerus",
+      "Ulna"
     ],
-    "explanation": "Chimpanzees, bonobos, gorillas, orangutans and humans.",
-    "source": "https://en.wikipedia.org/wiki/Hominidae",
-    "bankId": "hand-great-ape",
-    "ease": 88
+    "explanation": "The femur, the patella, and the tibia and fibula below the knee.",
+    "source": "https://en.wikipedia.org/wiki/Human_leg",
+    "bankId": "hand-bone-in-the-human-leg",
+    "ease": 77.7
   },
   {
     "id": "2026-12-12-r08",
     "date": "2026-12-12",
     "round": 8,
     "difficulty": "medium",
-    "category": "maths & logic",
-    "question": "A cube number under 100",
+    "category": "words",
+    "question": "A country where Serbian is an official language",
     "answers": [
       [
-        "1",
-        "One"
+        "Serbia",
+        "Republika Srbija",
+        "RS",
+        "Republic of Serbia"
       ],
       [
-        "8",
-        "Eight"
+        "Bosnia and Herzegovina",
+        "Bosnia",
+        "B&H",
+        "Bosnia & Herzegovina",
+        "Bosnia and Hercegovina",
+        "Bosnia-Herzegovina",
+        "BiH"
       ],
       [
-        "27",
-        "Twenty-seven"
-      ],
-      [
-        "64",
-        "Sixty-four"
+        "Kosovo",
+        "Republic of Kosovo",
+        "RKS",
+        "Kosova",
+        "KOS",
+        "KV",
+        "XK",
+        "XKX"
       ]
     ],
-    "reject": [
-      "9",
-      "16",
-      "81",
-      "100"
-    ],
-    "explanation": "1, 8, 27 and 64.",
-    "source": "https://en.wikipedia.org/wiki/Cube_(algebra)",
-    "bankId": "hand-cube-number-under-100",
-    "ease": 85
+    "explanation": "Serbia, Bosnia and Herzegovina and Kosovo.",
+    "source": "https://en.wikipedia.org/wiki/Serbian_language",
+    "bankId": "language-serbian",
+    "ease": 71.7
   },
   {
     "id": "2026-12-12-r09",
@@ -311,311 +538,339 @@
     "round": 9,
     "difficulty": "medium",
     "category": "geography",
-    "question": "A country that borders Argentina",
+    "question": "A US state beginning with K",
     "answers": [
       [
-        "Brazil",
-        "BR",
-        "Federative Republic of Brazil",
-        "Brasil",
-        "BRA"
+        "Kansas",
+        "KS",
+        "Kan.",
+        "Kans.",
+        "State of Kansas",
+        "Sunflower State",
+        "US-KS"
       ],
       [
-        "Chile",
-        "CHL",
-        "CHI",
-        "CL",
-        "Republic of Chile"
-      ],
-      [
-        "Uruguay",
-        "URU",
-        "Eastern Republic of Uruguay",
-        "Oriental Republic of Uruguay",
-        "URY",
-        "UY"
-      ],
-      [
-        "Bolivia",
-        "Plurinational State of Bolivia",
-        "Republic of Bolivia",
-        "BO",
-        "BOL"
-      ],
-      [
-        "Paraguay",
-        "Heart of South America",
-        "Republic of Paraguay",
-        "PRY",
-        "PY",
-        "PAR"
+        "Kentucky",
+        "KY",
+        "Bluegrass State",
+        "Commonwealth of Kentucky",
+        "Ky.",
+        "US-KY"
       ]
     ],
-    "explanation": "5 neighbours: Brazil, Chile, Uruguay, Bolivia and Paraguay.",
-    "source": "https://en.wikipedia.org/wiki/Argentina",
-    "bankId": "borders-argentina",
-    "ease": 78.3
+    "explanation": "Kansas and Kentucky.",
+    "source": "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States",
+    "bankId": "us-letter-k",
+    "ease": 63.3
   },
   {
     "id": "2026-12-12-r10",
     "date": "2026-12-12",
     "round": 10,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A chemical element with a one-letter symbol",
+    "category": "music & film",
+    "question": "A film starring Brad Pitt",
     "answers": [
-      "Hydrogen",
-      "Oxygen",
-      "Carbon",
-      "Nitrogen",
+      "Fight Club",
       [
-        "Sulfur",
-        "Sulphur"
+        "Inglourious Basterds",
+        "Inglorious Basterds"
       ],
-      "Potassium",
-      "Fluorine",
-      "Phosphorus",
-      "Uranium",
-      "Boron",
-      "Iodine",
-      "Vanadium",
-      "Tungsten",
-      "Yttrium"
+      [
+        "12 Years a Slave",
+        "Twelve Years a Slave"
+      ],
+      "Troy",
+      [
+        "Seven",
+        "Se7en"
+      ],
+      [
+        "Once Upon a Time in Hollywood",
+        "Once In Hollywood",
+        "Once Upon a Time in ... Hollywood",
+        "Once Upon a Time... In Hollywood",
+        "OUATIH"
+      ],
+      [
+        "12 Monkeys",
+        "Twelve Monkeys"
+      ],
+      [
+        "Mr. & Mrs. Smith",
+        "Mr. and Mrs. Smith"
+      ],
+      [
+        "The Curious Case of Benjamin Button",
+        "Curious Case of Benjamin Button"
+      ],
+      "Babel",
+      [
+        "Ocean's Eleven",
+        "Ocean's 11"
+      ],
+      [
+        "Snatch",
+        "Pigs and Diamonds",
+        "Snatch - Pigs and Diamonds"
+      ],
+      "World War Z",
+      [
+        "Deadpool 2",
+        "DP2",
+        "Deadpool II",
+        "Deadpool Two"
+      ],
+      "Interview with the Vampire",
+      "Fury",
+      "Moneyball",
+      [
+        "Thelma & Louise",
+        "Thelma and Louise"
+      ],
+      "Being John Malkovich",
+      [
+        "The Tree of Life",
+        "Tree of Life"
+      ],
+      "Meet Joe Black",
+      [
+        "The Big Short",
+        "Big Short"
+      ],
+      "Ocean's Twelve",
+      "Seven Years in Tibet",
+      "Ocean's Thirteen",
+      "Legends of the Fall",
+      "Burn After Reading",
+      "Bullet Train",
+      [
+        "F1",
+        "F1: The Movie",
+        "F1 the Movie",
+        "F1® The Movie"
+      ],
+      "True Romance",
+      "Ad Astra",
+      "Sleepers",
+      "The Assassination of Jesse James by the Coward Robert Ford",
+      "Babylon",
+      "Spy Game",
+      [
+        "The Devil's Own",
+        "Devil's Own"
+      ],
+      [
+        "The Counselor",
+        "Counselor"
+      ],
+      [
+        "Allied",
+        "Five Seconds of Silence"
+      ],
+      "Confessions of a Dangerous Mind",
+      "Killing Them Softly",
+      [
+        "The Mexican",
+        "Mexican"
+      ],
+      [
+        "A River Runs Through It",
+        "River Runs Through It"
+      ],
+      [
+        "The Lost City",
+        "Lost City Of D"
+      ],
+      "Kalifornia",
+      "Heart of the Beast",
+      "By the Sea",
+      "Cool World",
+      "War Machine",
+      [
+        "Wolfs",
+        "Wolves"
+      ],
+      [
+        "The Further Mis-Adventures of Cliff Booth",
+        "Further Mis-Adventures of Cliff Booth",
+        "The Further Misadventures of Cliff Booth"
+      ],
+      [
+        "The Dark Side of the Sun",
+        "Dark Side of the Sun"
+      ],
+      [
+        "Less than Zero",
+        "Less Than Zero"
+      ],
+      [
+        "The Favor",
+        "Favor"
+      ],
+      "Exit Through the Gift Shop",
+      "Full Frontal",
+      "No Man's Land",
+      "Cutting Class",
+      "Across the Tracks",
+      [
+        "Voyage of Time",
+        "Voyage of Time: Life's Journey"
+      ],
+      "Johnny Suede",
+      "Too Young to Die?",
+      "Happy Together",
+      [
+        "The Audition",
+        "Audition"
+      ],
+      "The Riders",
+      "Two-Fisted Tales",
+      "Abby Singer",
+      "Contact",
+      "Hunk",
+      [
+        "A Stoning in Fulham County",
+        "Stoning in Fulham County"
+      ],
+      [
+        "If God Is Willing and da Creek Don't Rise",
+        "If God Is Willing and Da Creek Don't Rise"
+      ]
     ],
     "reject": [
-      "Helium",
-      "Iron",
-      "Sodium"
+      "The Contract",
+      "Fur",
+      "Ocean's 8",
+      "The Dead Pool",
+      "Toys",
+      "The Big Shot",
+      "Snitch"
     ],
-    "explanation": "14 answers, including Hydrogen, Oxygen, Carbon, Nitrogen, Sulfur, Potassium.",
-    "source": "https://en.wikipedia.org/wiki/Chemical_symbol",
-    "bankId": "hand-chemical-element-with-a-one-letter-symbol",
-    "ease": 78.3
+    "explanation": "70 answers, including Fight Club, Inglourious Basterds, 12 Years a Slave, Troy, Seven, Once Upon a Time in Hollywood.",
+    "source": "https://en.wikipedia.org/wiki/Brad_Pitt_filmography",
+    "bankId": "actor-brad-pitt",
+    "ease": 58.3
   },
   {
     "id": "2026-12-12-r11",
     "date": "2026-12-12",
     "round": 11,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "An Indiana Jones film",
+    "category": "sport & games",
+    "question": "One of Manchester United's 'Class of '92'",
     "answers": [
       [
-        "Raiders of the Lost Ark",
-        "Indiana Jones and the Raiders of the Lost Ark",
-        "Raiders"
+        "David Beckham",
+        "Beckham"
       ],
       [
-        "Indiana Jones and the Temple of Doom",
-        "Temple of Doom"
+        "Ryan Giggs",
+        "Giggs"
       ],
       [
-        "Indiana Jones and the Last Crusade",
-        "Last Crusade"
+        "Paul Scholes",
+        "Scholes"
       ],
+      "Gary Neville",
+      "Phil Neville",
       [
-        "Indiana Jones and the Kingdom of the Crystal Skull",
-        "Kingdom of the Crystal Skull",
-        "Crystal Skull"
-      ],
-      [
-        "Indiana Jones and the Dial of Destiny",
-        "Dial of Destiny"
+        "Nicky Butt",
+        "Butt"
       ]
     ],
-    "explanation": "Five, from Raiders of the Lost Ark (1981) to Dial of Destiny (2023).",
-    "source": "https://en.wikipedia.org/wiki/Indiana_Jones",
-    "bankId": "hand-indiana-jones-film",
-    "ease": 73.3
+    "reject": [
+      "Roy Keane",
+      "Eric Cantona"
+    ],
+    "explanation": "Beckham, Giggs, Scholes, Butt and the Neville brothers.",
+    "source": "https://en.wikipedia.org/wiki/Fergie's_Fledglings",
+    "bankId": "hand-one-of-manchester-uniteds-class-of-92",
+    "ease": 55
   },
   {
     "id": "2026-12-12-r12",
     "date": "2026-12-12",
     "round": 12,
     "difficulty": "hard",
-    "category": "sport & games",
-    "question": "A team in the NFL",
+    "category": "geography",
+    "question": "One of the Channel Islands",
     "answers": [
-      [
-        "New England Patriots",
-        "Patriots"
-      ],
-      [
-        "Green Bay Packers",
-        "Packers"
-      ],
-      [
-        "Kansas City Chiefs",
-        "Chiefs"
-      ],
-      [
-        "Chicago Bears",
-        "Bears"
-      ],
-      [
-        "New York Giants",
-        "Giants"
-      ],
-      [
-        "Washington Commanders",
-        "Commanders",
-        "Washington Redskins",
-        "Redskins"
-      ],
-      [
-        "Atlanta Falcons",
-        "Falcons"
-      ],
-      [
-        "Philadelphia Eagles",
-        "Eagles"
-      ],
-      [
-        "Pittsburgh Steelers",
-        "Steelers"
-      ],
-      [
-        "Seattle Seahawks",
-        "Seahawks"
-      ],
-      [
-        "Cincinnati Bengals",
-        "Bengals"
-      ],
-      [
-        "Dallas Cowboys",
-        "Cowboys"
-      ],
-      [
-        "Las Vegas Raiders",
-        "Raiders",
-        "Oakland Raiders"
-      ],
-      [
-        "Los Angeles Rams",
-        "Rams"
-      ],
-      [
-        "San Francisco 49ers",
-        "49ers",
-        "Niners"
-      ],
-      [
-        "Denver Broncos",
-        "Broncos"
-      ],
-      [
-        "Detroit Lions",
-        "Lions"
-      ],
-      [
-        "Indianapolis Colts",
-        "Colts"
-      ],
-      [
-        "Los Angeles Chargers",
-        "Chargers"
-      ],
-      [
-        "Minnesota Vikings",
-        "Vikings"
-      ],
-      [
-        "New Orleans Saints",
-        "Saints"
-      ],
-      [
-        "Tennessee Titans",
-        "Titans"
-      ],
-      [
-        "Arizona Cardinals",
-        "Cardinals"
-      ],
-      [
-        "Baltimore Ravens",
-        "Ravens"
-      ],
-      [
-        "Buffalo Bills",
-        "Bills"
-      ],
-      [
-        "Cleveland Browns",
-        "Browns"
-      ],
-      [
-        "Houston Texans",
-        "Texans"
-      ],
-      [
-        "Jacksonville Jaguars",
-        "Jaguars"
-      ],
-      [
-        "Tampa Bay Buccaneers",
-        "Buccaneers",
-        "Bucs"
-      ],
-      [
-        "Carolina Panthers",
-        "Panthers"
-      ],
-      [
-        "Miami Dolphins",
-        "Dolphins"
-      ],
-      [
-        "New York Jets",
-        "Jets"
-      ]
+      "Jersey",
+      "Sark",
+      "Alderney",
+      "Herm",
+      "Guernsey",
+      "Jethou",
+      "Brecqhou",
+      "Lihou"
     ],
-    "explanation": "32 teams, from the Arizona Cardinals to the Washington Commanders.",
-    "source": "https://en.wikipedia.org/wiki/National_Football_League",
-    "bankId": "hand-team-in-the-nfl",
-    "ease": 63.3
+    "reject": [
+      "Isle of Man",
+      "Isle of Wight"
+    ],
+    "explanation": "Jersey, Guernsey, Alderney, Sark and Herm, and a few smaller ones.",
+    "source": "https://en.wikipedia.org/wiki/Channel_Islands",
+    "bankId": "hand-one-of-the-channel-islands",
+    "ease": 50
   },
   {
     "id": "2026-12-12-r13",
     "date": "2026-12-12",
     "round": 13,
     "difficulty": "hard",
-    "category": "science",
-    "question": "A lobe of the brain",
+    "category": "music & film",
+    "question": "An actor who has played Sherlock Holmes",
     "answers": [
       [
-        "Occipital lobe",
-        "Occipital"
+        "Robert Downey Jr.",
+        "Robert Downey Jr",
+        "Downey"
+      ],
+      "Christopher Lee",
+      "Michael Caine",
+      "Christopher Plummer",
+      "Roger Moore",
+      "Charlton Heston",
+      [
+        "Ian McKellen",
+        "McKellen"
       ],
       [
-        "Frontal lobe",
-        "Frontal"
+        "Benedict Cumberbatch",
+        "Cumberbatch"
       ],
       [
-        "Parietal lobe",
-        "Parietal"
+        "Henry Cavill",
+        "Cavill"
+      ],
+      "Will Ferrell",
+      "Rupert Everett",
+      [
+        "Peter Cushing",
+        "Cushing"
       ],
       [
-        "Temporal lobe",
-        "Temporal"
+        "Basil Rathbone",
+        "Rathbone"
       ],
       [
-        "Insular cortex",
-        "Insula",
-        "Insular lobe"
+        "Jeremy Brett",
+        "Brett"
       ],
-      [
-        "Limbic lobe",
-        "Limbic"
-      ]
+      "Jonny Lee Miller",
+      "Tom Baker",
+      "Peter Cook",
+      "Nicol Williamson"
     ],
     "reject": [
-      "Cerebellum"
+      "Martin Freeman",
+      "Jude Law"
     ],
-    "explanation": "Frontal, parietal, temporal and occipital, plus the insula and limbic lobe in some schemes.",
-    "source": "https://en.wikipedia.org/wiki/Lobes_of_the_brain",
-    "bankId": "hand-lobe-of-the-brain",
-    "ease": 58.3
+    "explanation": "Rathbone, Brett, Cumberbatch and Downey Jr. among more than seventy.",
+    "source": "https://en.wikipedia.org/wiki/List_of_actors_who_have_played_Sherlock_Holmes",
+    "bankId": "hand-actor-who-has-played-sherlock-holmes",
+    "ease": 43.3
   },
   {
     "id": "2026-12-12-r14",
@@ -623,337 +878,326 @@
     "round": 14,
     "difficulty": "hard",
     "category": "geography",
-    "question": "A country that borders Thailand",
+    "question": "A US state that borders Texas",
     "answers": [
       [
-        "Malaysia",
-        "MY",
-        "Federation of Malaysia",
-        "Malaysia Federation",
-        "MAS",
-        "MYS"
-      ],
-      [
-        "Cambodia",
-        "Kamboja",
-        "Kingdom of Cambodia",
-        "Camboya",
-        "Campuchia",
-        "Kambodzha",
-        "Kampuchea",
-        "KH",
-        "KHM",
-        "KKH"
-      ],
-      [
-        "Laos",
-        "Lao",
+        "Louisiana",
+        "18th State",
+        "State of Louisiana",
         "LA",
-        "Lao PDR",
-        "Lao People's Democratic Republic",
-        "LAO"
+        "US-LA",
+        "Pelican State"
       ],
       [
-        "Myanmar",
-        "Burma",
-        "MMR",
-        "MM",
-        "Union of Burma",
-        "Birma",
-        "Birmania",
-        "BUR",
-        "Republic of the Union of Myanmar",
-        "MYA"
+        "Arkansas",
+        "AR",
+        "AR-kən-saw",
+        "Ark.",
+        "Arkansaw",
+        "Arkensaw",
+        "ARkənsaw",
+        "State of Arkansas",
+        "The Natural State",
+        "US-AR"
+      ],
+      [
+        "Oklahoma",
+        "Oklahoma Territory",
+        "OK",
+        "Okla.",
+        "Sooner State",
+        "State of Oklahoma",
+        "The Sooner State",
+        "Territory of Oklahoma",
+        "Ekelahema",
+        "Ogalahoma",
+        "Oklahumma",
+        "Uukaalaasuumaa",
+        "US-OK"
+      ],
+      [
+        "New Mexico",
+        "Land of Enchantment",
+        "N.M.",
+        "N. Mex.",
+        "State of New Mexico",
+        "NM",
+        "US-NM"
       ]
     ],
-    "explanation": "4 neighbours: Malaysia, Cambodia, Laos and Myanmar.",
-    "source": "https://en.wikipedia.org/wiki/Thailand",
-    "bankId": "borders-thailand",
-    "ease": 53.3
+    "explanation": "Louisiana, Arkansas, Oklahoma and New Mexico.",
+    "source": "https://en.wikipedia.org/wiki/Texas",
+    "bankId": "us-border-texas",
+    "ease": 36.7
   },
   {
     "id": "2026-12-12-r15",
     "date": "2026-12-12",
     "round": 15,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film that won the Best Picture Oscar in the 2000s",
+    "category": "food & drink",
+    "question": "An ingredient in a classic martini",
     "answers": [
-      "Gladiator",
+      "Gin",
       [
-        "The Lord of the Rings: The Return of the King",
-        "Return of the King",
-        "Lord of the Rings: The Return of the King",
-        "The Lord of the Rings",
-        "The Return of the King"
-      ],
-      "Slumdog Millionaire",
-      [
-        "A Beautiful Mind",
-        "Beautiful Mind"
-      ],
-      [
-        "The Departed",
-        "Departed"
-      ],
-      "American Beauty",
-      "No Country for Old Men",
-      "Million Dollar Baby",
-      [
-        "The Hurt Locker",
-        "Hurt Locker"
-      ],
-      "Chicago",
-      "Crash"
+        "Vermouth",
+        "Dry vermouth"
+      ]
     ],
-    "explanation": "11 answers, including Gladiator, The Lord of the Rings: The Return of the King, Slumdog Millionaire, A Beautiful Mind, The Departed, American Beauty.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture",
-    "bankId": "oscar-academy-award-for-best-picture-2000",
-    "ease": 46.7
+    "reject": [
+      "Vodka"
+    ],
+    "explanation": "Gin and vermouth (vodka makes it a vodka martini).",
+    "source": "https://en.wikipedia.org/wiki/Martini_(cocktail)",
+    "bankId": "hand-ingredient-in-a-classic-martini",
+    "ease": 35
   },
   {
     "id": "2026-12-12-r16",
     "date": "2026-12-12",
     "round": 16,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A Prime Minister of Italy since 1990",
+    "category": "music & film",
+    "question": "An album by Dua Lipa",
     "answers": [
+      "Future Nostalgia",
+      "Dua Lipa",
+      "Radical Optimism",
+      "Club Future Nostalgia",
       [
-        "Silvio Berlusconi",
-        "Berlusconi"
+        "Live from the Royal Albert Hall",
+        "Live at the Royal Albert Hall",
+        "Dua Lipa Live from the Royal Albert Hall"
       ],
       [
-        "Matteo Renzi",
-        "HE Matteo Renzi",
-        "Sen. Matteo Renzi",
-        "Senator Matteo Renzi",
-        "Renzi"
+        "Dua Lipa – Live from Mexico",
+        "Live from Mexico"
       ],
+      "Deezer Sessions",
       [
-        "Romano Prodi",
-        "Romano Antonio Prodi",
-        "Prodi"
-      ],
-      [
-        "Giuseppe Conte",
-        "Conte"
-      ],
-      [
-        "Mario Draghi",
-        "Draghi"
-      ],
-      [
-        "Giulio Andreotti",
-        "Andreotti"
-      ],
-      [
-        "Paolo Gentiloni",
-        "Paolo Gentiloni Silveri",
-        "Gentiloni"
-      ],
-      [
-        "Mario Monti",
-        "Monti"
-      ],
-      [
-        "Enrico Letta",
-        "Letta"
-      ],
-      [
-        "Carlo Azeglio Ciampi",
-        "Ciampi"
-      ],
-      [
-        "Giuliano Amato",
-        "Amato"
-      ],
-      [
-        "Massimo D'Alema",
-        "D'Alema"
-      ],
-      [
-        "Lamberto Dini",
-        "Dini"
-      ],
-      "Giorgia Meloni"
+        "Dua Lipa: Complete Edition",
+        "Dua Lipa",
+        "Complete Edition"
+      ]
     ],
-    "explanation": "13 answers, including Silvio Berlusconi, Matteo Renzi, Romano Prodi, Giuseppe Conte, Mario Draghi, Giulio Andreotti.",
-    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Italy",
-    "bankId": "office-a-prime-minister-of-italy-since-1990",
-    "ease": 40
+    "explanation": "Future Nostalgia, Dua Lipa, Radical Optimism, Club Future Nostalgia, Live from the Royal Albert Hall, Dua Lipa – Live from Mexico, Deezer Sessions and Dua Lipa: Complete Edition.",
+    "source": "https://en.wikipedia.org/wiki/Dua_Lipa_discography",
+    "bankId": "album-dua-lipa",
+    "ease": 28.3
   },
   {
     "id": "2026-12-12-r17",
     "date": "2026-12-12",
     "round": 17,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A member of Radiohead",
+    "category": "history",
+    "question": "A Plantagenet king of England",
     "answers": [
+      "Edward I",
+      "Edward III",
+      "Edward II",
+      "Edward IV",
+      "Edward V",
+      "Henry II",
+      "Henry III",
       [
-        "Thom Yorke",
-        "Thomas Edward Yorke",
-        "Yorke",
-        "Thom"
+        "Richard I",
+        "Richard the Lionheart",
+        "Richard the Lionhearted"
       ],
       [
-        "Jonny Greenwood",
-        "Jonathan Richard Guy Greenwood",
-        "Greenwood",
-        "Jonny"
+        "John",
+        "King John"
       ],
-      [
-        "Ed O'Brien",
-        "EOB",
-        "Edward O'Brien",
-        "Edward John O'Brien",
-        "O'Brien"
-      ],
-      [
-        "Philip Selway",
-        "Phil Selway",
-        "Philip James Selway",
-        "Selway",
-        "Philip"
-      ],
-      [
-        "Colin Greenwood",
-        "Colin Charles Greenwood",
-        "Greenwood",
-        "Colin"
-      ]
+      "Richard II",
+      "Henry IV",
+      "Henry V",
+      "Henry VI",
+      "Richard III"
     ],
-    "explanation": "Thom Yorke, Jonny Greenwood, Ed O'Brien, Philip Selway and Colin Greenwood.",
-    "source": "https://en.wikipedia.org/wiki/Radiohead",
-    "bankId": "band-radiohead",
-    "ease": 35
+    "reject": [
+      "Henry VII",
+      "Henry VIII",
+      "William I"
+    ],
+    "explanation": "14 answers, including Edward I, Edward III, Edward II, Edward IV, Edward V, Henry II.",
+    "source": "https://en.wikipedia.org/wiki/House_of_Plantagenet",
+    "bankId": "hand-plantagenet-king-of-england",
+    "ease": 26.7
   },
   {
     "id": "2026-12-12-r18",
     "date": "2026-12-12",
     "round": 18,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country the Orange flows through",
+    "category": "history",
+    "question": "A Roman emperor of the Julio-Claudian dynasty",
     "answers": [
       [
-        "South Africa",
-        "SA",
-        "RSA",
-        "R.S.A.",
-        "Republic of South Africa",
-        "ZA",
-        "ZAF"
+        "Augustus",
+        "Octavian"
       ],
-      [
-        "Namibia",
-        "Republic of Namibia",
-        "NA",
-        "NAM"
-      ],
-      [
-        "Lesotho",
-        "Kingdom of Lesotho",
-        "LES",
-        "The Mountain Kingdom"
-      ]
+      "Nero",
+      "Caligula",
+      "Tiberius",
+      "Claudius"
     ],
     "reject": [
-      "South America"
+      "Julius Caesar",
+      "Caesar",
+      "Vespasian"
     ],
-    "explanation": "South Africa, Namibia and Lesotho.",
-    "source": "https://en.wikipedia.org/wiki/Orange_River",
-    "bankId": "river-orange-river",
-    "ease": 30
+    "explanation": "Augustus, Tiberius, Caligula, Claudius and Nero. Julius Caesar was never emperor.",
+    "source": "https://en.wikipedia.org/wiki/Julio-Claudian_dynasty",
+    "bankId": "hand-roman-emperor-of-the-julio-claudian-dynasty",
+    "ease": 18.3
   },
   {
     "id": "2026-12-12-r19",
     "date": "2026-12-12",
     "round": 19,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film directed by Denis Villeneuve",
+    "category": "books",
+    "question": "A book by Mark Twain",
     "answers": [
       [
-        "Dune",
-        "Dune: Part One"
-      ],
-      "Arrival",
-      [
-        "Blade Runner 2049",
-        "Blade Runner 2"
+        "The Adventures of Tom Sawyer",
+        "Tom Sawyer"
       ],
       [
-        "Dune: Part Two",
-        "Dune II",
-        "Dune 2",
-        "Dune Part 2",
-        "Dune Part Two",
-        "Part Two"
+        "Adventures of Huckleberry Finn",
+        "Huckleberry Finn",
+        "The Adventures of Huckleberry Finn"
       ],
-      "Sicario",
-      "Prisoners",
+      "The Prince and the Pauper",
+      "A Connecticut Yankee in King Arthur's Court",
+      "The Mysterious Stranger",
+      "Tom Sawyer, Detective",
       [
-        "Dune: Part Three",
-        "Dune 3",
-        "Dune: Part 3",
-        "Part Three"
+        "Pudd'nhead Wilson",
+        "The Tragedy of Pudd'nhead Wilson",
+        "Puddinhead Wilson"
       ],
-      "Incendies",
-      "Enemy",
-      "Polytechnique",
+      "Letters from the Earth",
+      "The Celebrated Jumping Frog of Calaveras County",
+      "Roughing It",
+      "The War Prayer",
       [
-        "August 32nd on Earth",
-        "Un 32 août sur terre"
+        "The Gilded Age: A Tale of Today",
+        "The Gilded Age",
+        "A Tale of Today"
       ],
       [
-        "Maelström",
-        "Maelstrom"
+        "Extracts from Adam's Diary",
+        "Extracts from Adam’s Diary"
       ],
-      "Cosmos",
-      "Next Floor",
+      "Eve's Diary",
+      "A Tramp Abroad",
+      "A Murder, a Mystery, and a Marriage",
+      "Following the Equator",
+      "The Stolen White Elephant",
+      "The American Claimant",
+      "A Literary Nightmare",
+      "Is He Dead?",
+      "A Dog's Tale",
+      "The Man That Corrupted Hadleyburg",
+      "Concerning the Jews",
+      "1601",
+      "Sketches New and Old",
+      "Cannibalism in the Cars",
+      "Christian Science",
+      "What Is Man?",
+      "Mark Twain's (Burlesque) Autobiography and First Romance",
+      "Letters from Hawaii",
       [
-        "Bond 26",
-        "Bullets for Winter"
-      ]
+        "Advice for Good Little Girls",
+        "Advice to Little Girls"
+      ],
+      "Luck",
+      "Merry Tales",
+      "My Platonic Sweetheart",
+      "The $30,000 Bequest and Other Stories",
+      "The Private History of a Campaign That Failed",
+      [
+        "A Double Barrelled Detective Story",
+        "A Double-Barrelled Detective Story"
+      ],
+      "Jap Herron",
+      "The Curious Republic of Gondour",
+      "Hellfire Hotchkiss",
+      "Mark Twain's Library of Humor",
+      "Old Times on the Mississippi"
     ],
-    "reject": [
-      "Blade Runner",
-      "Prison"
-    ],
-    "explanation": "15 answers, including Dune, Arrival, Blade Runner 2049, Dune: Part Two, Sicario, Prisoners.",
-    "source": "https://en.wikipedia.org/wiki/Denis_Villeneuve",
-    "bankId": "director-denis-villeneuve",
-    "ease": 25
+    "explanation": "43 answers, including The Adventures of Tom Sawyer, Adventures of Huckleberry Finn, The Prince and the Pauper, A Connecticut Yankee in King Arthur's Court, The Mysterious Stranger, Tom Sawyer, Detective.",
+    "source": "https://en.wikipedia.org/wiki/Mark_Twain_bibliography",
+    "bankId": "author-mark-twain",
+    "ease": 16.7
   },
   {
     "id": "2026-12-12-r20",
     "date": "2026-12-12",
     "round": 20,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "A country where Guarani is an official language",
+    "category": "history",
+    "question": "A President of Brazil since 1985",
     "answers": [
       [
-        "Bolivia",
-        "Plurinational State of Bolivia",
-        "Republic of Bolivia",
-        "BO",
-        "BOL"
+        "Luiz Inácio Lula da Silva",
+        "Luiz Inàcio",
+        "Luiz Inàcio \"Lula\" da Silva",
+        "Luiz Inàcio da Silva",
+        "Lula",
+        "Silva",
+        "da Silva"
       ],
       [
-        "Paraguay",
-        "Heart of South America",
-        "Republic of Paraguay",
-        "PRY",
-        "PY",
-        "PAR"
+        "Jair Bolsonaro",
+        "Bolsonaro",
+        "Jair Messias Bolsonaro",
+        "President Bolsonaro",
+        "President Jair Bolsonaro"
+      ],
+      [
+        "Dilma Rousseff",
+        "Dilma Larpsseff",
+        "Dilma Vana Rousseff",
+        "Rousseff"
+      ],
+      [
+        "Michel Temer",
+        "Michel Miguel Elias Temer Lulia",
+        "Temer"
+      ],
+      [
+        "Itamar Franco",
+        "Itamar Augusto Cautiero Franco",
+        "Franco"
+      ],
+      [
+        "Fernando Henrique Cardoso",
+        "Cardoso"
+      ],
+      [
+        "Fernando Collor de Mello",
+        "Fernando Collor",
+        "Fernando Affonso Collor de Mello",
+        "Mello",
+        "de Mello"
+      ],
+      [
+        "José Sarney",
+        "Jose Sarney",
+        "Sarney"
+      ],
+      [
+        "João Figueiredo",
+        "João Baptista Figueiredo",
+        "Figueiredo"
       ]
     ],
-    "explanation": "Bolivia and Paraguay.",
-    "source": "https://en.wikipedia.org/wiki/Guarani_language",
-    "bankId": "language-guarani",
-    "ease": 14
+    "explanation": "9 answers, including Luiz Inácio Lula da Silva, Jair Bolsonaro, Dilma Rousseff, Michel Temer, Itamar Franco, Fernando Henrique Cardoso.",
+    "source": "https://en.wikipedia.org/wiki/President_of_Brazil",
+    "bankId": "office-a-president-of-brazil-since-1985",
+    "ease": 9.7
   }
 ]

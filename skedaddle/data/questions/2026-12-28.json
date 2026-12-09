@@ -4,483 +4,41 @@
     "date": "2026-12-28",
     "round": 1,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "A colour of a traffic light",
-    "answers": [
-      "Red",
-      "Green",
-      [
-        "Amber",
-        "Yellow",
-        "Orange"
-      ]
-    ],
-    "explanation": "Red, amber and green.",
-    "source": "https://en.wikipedia.org/wiki/Traffic_light",
-    "bankId": "hand-colour-of-a-traffic-light",
-    "ease": 99
-  },
-  {
-    "id": "2026-12-28-r02",
-    "date": "2026-12-28",
-    "round": 2,
-    "difficulty": "easy",
-    "category": "science",
-    "question": "A primary colour of light, as in RGB",
-    "answers": [
-      "Red",
-      "Green",
-      "Blue"
-    ],
-    "reject": [
-      "Yellow"
-    ],
-    "explanation": "Red, green and blue: mixed, they make white.",
-    "source": "https://en.wikipedia.org/wiki/RGB_color_model",
-    "bankId": "hand-primary-colour-of-light-as-in-rgb",
-    "ease": 97
-  },
-  {
-    "id": "2026-12-28-r03",
-    "date": "2026-12-28",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "history",
-    "question": "A child of Queen Elizabeth II",
-    "answers": [
-      [
-        "Edward",
-        "Prince Edward"
-      ],
-      [
-        "Charles",
-        "King Charles",
-        "Charles III",
-        "Prince Charles"
-      ],
-      [
-        "Andrew",
-        "Prince Andrew",
-        "Andrew Mountbatten-Windsor",
-        "Duke of York"
-      ],
-      [
-        "Anne",
-        "Princess Anne",
-        "Princess Royal"
-      ]
-    ],
-    "explanation": "Charles, Anne, Andrew and Edward.",
-    "source": "https://en.wikipedia.org/wiki/Elizabeth_II",
-    "bankId": "hand-child-of-queen-elizabeth-ii",
-    "ease": 94
-  },
-  {
-    "id": "2026-12-28-r04",
-    "date": "2026-12-28",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A colour of one of the five Olympic rings",
-    "answers": [
-      "Red",
-      "Black",
-      "Green",
-      "Yellow",
-      "Blue"
-    ],
-    "reject": [
-      "White",
-      "Orange",
-      "Purple"
-    ],
-    "explanation": "Blue, yellow, black, green and red, on a white background.",
-    "source": "https://en.wikipedia.org/wiki/Olympic_symbols",
-    "bankId": "hand-colour-of-one-of-the-five-olympic-rings",
-    "ease": 94
-  },
-  {
-    "id": "2026-12-28-r05",
-    "date": "2026-12-28",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A Wimbledon men's singles champion of the 2010s",
-    "answers": [
-      [
-        "Roger Federer",
-        "Federer"
-      ],
-      [
-        "Rafael Nadal",
-        "Nadal",
-        "Rafa Nadal"
-      ],
-      [
-        "Novak Djokovic",
-        "Djokovic"
-      ],
-      [
-        "Andy Murray",
-        "Murray"
-      ]
-    ],
-    "explanation": "Djokovic (five), Federer and Murray (two each) and Nadal (one).",
-    "source": "https://en.wikipedia.org/wiki/List_of_Wimbledon_gentlemen's_singles_champions",
-    "bankId": "hand-wimbledon-mens-singles-champion-of-the-2010s",
-    "ease": 92
-  },
-  {
-    "id": "2026-12-28-r06",
-    "date": "2026-12-28",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "history",
-    "question": "A US president who was assassinated",
-    "answers": [
-      [
-        "Abraham Lincoln",
-        "Lincoln"
-      ],
-      [
-        "John F. Kennedy",
-        "Kennedy",
-        "JFK",
-        "John Kennedy"
-      ],
-      [
-        "William McKinley",
-        "McKinley"
-      ],
-      [
-        "James Garfield",
-        "Garfield",
-        "James A. Garfield"
-      ]
-    ],
-    "reject": [
-      "Ronald Reagan",
-      "Donald Trump"
-    ],
-    "explanation": "Lincoln, Garfield, McKinley and Kennedy.",
-    "source": "https://en.wikipedia.org/wiki/List_of_United_States_presidential_assassination_attempts_and_plots",
-    "bankId": "hand-us-president-who-was-assassinated",
-    "ease": 89
-  },
-  {
-    "id": "2026-12-28-r07",
-    "date": "2026-12-28",
-    "round": 7,
-    "difficulty": "medium",
-    "category": "history",
-    "question": "A US president before Abraham Lincoln",
-    "answers": [
-      [
-        "George Washington",
-        "Washington"
-      ],
-      [
-        "Thomas Jefferson",
-        "Jefferson"
-      ],
-      [
-        "John Adams",
-        "Adams"
-      ],
-      [
-        "James Madison",
-        "Madison"
-      ],
-      "John Quincy Adams",
-      [
-        "Andrew Jackson",
-        "Jackson"
-      ],
-      [
-        "James Monroe",
-        "Monroe"
-      ],
-      [
-        "Martin Van Buren",
-        "Van Buren"
-      ],
-      [
-        "James K. Polk",
-        "Polk"
-      ],
-      [
-        "John Tyler",
-        "Tyler"
-      ],
-      [
-        "Zachary Taylor",
-        "Taylor"
-      ],
-      [
-        "James Buchanan",
-        "Buchanan"
-      ],
-      [
-        "William Henry Harrison",
-        "Harrison"
-      ],
-      [
-        "Millard Fillmore",
-        "Fillmore"
-      ],
-      [
-        "Franklin Pierce",
-        "Pierce"
-      ]
-    ],
-    "reject": [
-      "Lincoln",
-      "Benjamin Franklin",
-      "Alexander Hamilton"
-    ],
-    "explanation": "15 answers, including George Washington, Thomas Jefferson, John Adams, James Madison, John Quincy Adams, Andrew Jackson.",
-    "source": "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States",
-    "bankId": "hand-us-president-before-abraham-lincoln",
-    "ease": 87.7
-  },
-  {
-    "id": "2026-12-28-r08",
-    "date": "2026-12-28",
-    "round": 8,
-    "difficulty": "medium",
-    "category": "science",
-    "question": "A period of the age of the dinosaurs",
-    "answers": [
-      "Cretaceous",
-      "Jurassic",
-      "Triassic"
-    ],
-    "reject": [
-      "Cambrian",
-      "Permian"
-    ],
-    "explanation": "Triassic, Jurassic and Cretaceous: together, the Mesozoic.",
-    "source": "https://en.wikipedia.org/wiki/Mesozoic",
-    "bankId": "hand-period-of-the-age-of-the-dinosaurs",
-    "ease": 85
-  },
-  {
-    "id": "2026-12-28-r09",
-    "date": "2026-12-28",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "history",
-    "question": "One of the New Seven Wonders of the World",
-    "answers": [
-      [
-        "Great Wall of China",
-        "Great Wall"
-      ],
-      [
-        "Taj Mahal",
-        "Taj"
-      ],
-      "Machu Picchu",
-      [
-        "Colosseum",
-        "Coliseum"
-      ],
-      "Petra",
-      [
-        "Chichen Itza",
-        "Chichén Itzá"
-      ],
-      [
-        "Christ the Redeemer",
-        "Cristo Redentor"
-      ]
-    ],
-    "reject": [
-      "Eiffel Tower",
-      "Stonehenge"
-    ],
-    "explanation": "Chosen by public vote in 2007.",
-    "source": "https://en.wikipedia.org/wiki/New_7_Wonders_of_the_World",
-    "bankId": "hand-one-of-the-new-seven-wonders-of-the-world",
-    "ease": 78.3
-  },
-  {
-    "id": "2026-12-28-r10",
-    "date": "2026-12-28",
-    "round": 10,
-    "difficulty": "medium",
     "category": "geography",
-    "question": "A country with a Black Sea coastline",
-    "answers": [
-      "Turkey",
-      "Russia",
-      "Ukraine",
-      "Bulgaria",
-      "Romania",
-      "Georgia"
-    ],
-    "reject": [
-      "Greece",
-      "Moldova",
-      "Armenia"
-    ],
-    "explanation": "Turkey, Bulgaria, Romania, Ukraine, Russia and Georgia.",
-    "source": "https://en.wikipedia.org/wiki/Black_Sea",
-    "bankId": "hand-country-with-a-black-sea-coastline",
-    "ease": 73.3
-  },
-  {
-    "id": "2026-12-28-r11",
-    "date": "2026-12-28",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "sport & games",
-    "question": "An event in the heptathlon",
-    "answers": [
-      "High jump",
-      "Long jump",
-      [
-        "Shot put",
-        "Shot"
-      ],
-      [
-        "Javelin throw",
-        "Javelin"
-      ],
-      [
-        "200 metres",
-        "200m"
-      ],
-      [
-        "800 metres",
-        "800m"
-      ],
-      [
-        "100 metres hurdles",
-        "100m hurdles",
-        "Hurdles"
-      ]
-    ],
-    "reject": [
-      "Pole vault",
-      "Discus",
-      "Triple jump"
-    ],
-    "explanation": "High jump, Long jump, Shot put, Javelin throw, 200 metres, 800 metres and 100 metres hurdles.",
-    "source": "https://en.wikipedia.org/wiki/Heptathlon",
-    "bankId": "hand-event-in-the-heptathlon",
-    "ease": 73.3
-  },
-  {
-    "id": "2026-12-28-r12",
-    "date": "2026-12-28",
-    "round": 12,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Egypt",
+    "question": "A country in Europe",
     "answers": [
       [
-        "Israel",
-        "State of Israel",
-        "IL",
-        "Yisrael",
-        "ISR"
+        "Turkey",
+        "Türkiye",
+        "Turkiye",
+        "TR",
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "TUR"
       ],
       [
-        "Sudan",
-        "al-Sudan",
-        "as-Sudan",
-        "as-Sūdān",
-        "North Sudan",
-        "Republic of Sudan",
-        "Republic of the Sudan",
-        "Soudan",
-        "SUD",
-        "the Sudan"
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
       ],
       [
-        "Libya",
-        "LBA",
-        "State of Libya",
-        "LBY",
-        "LY"
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
       ],
       [
-        "Palestine",
-        "State of Palestine",
-        "PSE"
-      ]
-    ],
-    "explanation": "4 neighbours: Israel, Sudan, Libya and Palestine.",
-    "source": "https://en.wikipedia.org/wiki/Egypt",
-    "bankId": "borders-egypt",
-    "ease": 66.7
-  },
-  {
-    "id": "2026-12-28-r13",
-    "date": "2026-12-28",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "words",
-    "question": "A Romance language",
-    "answers": [
-      [
-        "Spanish",
-        "Castilian"
+        "Italy",
+        "Italia",
+        "ITA",
+        "Italian Republic",
+        "Republic of Italy",
+        "IT"
       ],
-      "Portuguese",
-      "French",
-      "Italian",
-      [
-        "Romanian",
-        "Moldovan"
-      ],
-      [
-        "Catalan",
-        "Valencian"
-      ],
-      "Galician",
-      [
-        "Occitan",
-        "Provençal"
-      ],
-      "Romansh",
-      "Sardinian",
-      "Corsican",
-      "Walloon",
-      "Friulian",
-      "Aromanian",
-      "Ladin",
-      "Aragonese",
-      "Asturian",
-      "Neapolitan",
-      "Sicilian",
-      "Venetian",
-      [
-        "Franco-Provençal",
-        "Arpitan"
-      ],
-      "Dalmatian",
-      "Mirandese"
-    ],
-    "reject": [
-      "Latin",
-      "English",
-      "Greek"
-    ],
-    "explanation": "14 answers, including Spanish, Portuguese, French, Italian, Romanian, Catalan.",
-    "source": "https://en.wikipedia.org/wiki/Romance_languages",
-    "bankId": "hand-romance-language",
-    "ease": 61.7
-  },
-  {
-    "id": "2026-12-28-r14",
-    "date": "2026-12-28",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country the Elbe flows through",
-    "answers": [
       [
         "Germany",
         "Federal Republic of Germany",
@@ -491,6 +49,169 @@
         "GER"
       ],
       [
+        "Finland",
+        "Suomi",
+        "Finnia",
+        "Land of Thousand Lakes",
+        "Republic of Finland",
+        "Republiken Finland",
+        "Suomen tasavalta",
+        "FI",
+        "FIN"
+      ],
+      [
+        "Spain",
+        "ES",
+        "Kingdom of Spain",
+        "ESP"
+      ],
+      [
+        "United Kingdom",
+        "UK",
+        "Britain",
+        "Great Britain",
+        "Northern Ireland",
+        "GB",
+        "GBR",
+        "G. B.",
+        "G. B. R.",
+        "G.B.",
+        "G.B.R.",
+        "U. K.",
+        "U.K.",
+        "the UK",
+        "the United Kingdom",
+        "G B",
+        "Great Britain and Northern Ireland",
+        "U K"
+      ],
+      [
+        "Norway",
+        "NOR",
+        "NO",
+        "Kingdom of Norway"
+      ],
+      [
+        "Poland",
+        "POL",
+        "Polonia",
+        "Republic of Poland",
+        "PL"
+      ],
+      [
+        "Ukraine",
+        "Ukrainia",
+        "Ukraina",
+        "Ukr.",
+        "Ukraïna",
+        "UA",
+        "UKR"
+      ],
+      [
+        "Switzerland",
+        "Swiss",
+        "CH",
+        "Confoederatio Helvetica",
+        "SUI",
+        "Swiss Confederation",
+        "CHE",
+        "Schweizerische Eidgenossenschaft"
+      ],
+      [
+        "Albania",
+        "AL",
+        "Republic of Albania",
+        "People's Republic of Albania",
+        "People's Socialist Republic of Albania",
+        "Republika Popullore e Shqiperise",
+        "Republika Popullore Socialiste e Shqiperise",
+        "Shqipërisë",
+        "ALB",
+        "Republika e Shqipërisë"
+      ],
+      [
+        "Belgium",
+        "BEL",
+        "BE",
+        "Kingdom of Belgium"
+      ],
+      [
+        "Greece",
+        "GR",
+        "Hellas",
+        "Hellenic Republic",
+        "Greek Republic",
+        "GRC",
+        "GRE",
+        "Ellada"
+      ],
+      [
+        "Portugal",
+        "República Portuguesa",
+        "POR",
+        "Portuguese Republic",
+        "PT",
+        "PRT"
+      ],
+      [
+        "Austria",
+        "Republic of Austria",
+        "AT",
+        "AUT"
+      ],
+      [
+        "Sweden",
+        "Kingdom of Sweden",
+        "SE",
+        "Swedish Kingdom",
+        "SWE"
+      ],
+      [
+        "Bulgaria",
+        "Republic of Bulgaria",
+        "BG",
+        "BGR",
+        "BUL",
+        "Bulgarian Republic"
+      ],
+      [
+        "Belarus",
+        "White Russia",
+        "Belorussia",
+        "Bielaruś",
+        "Bielorussia",
+        "Byeloruss",
+        "Byelorussia",
+        "Republic of Belarus",
+        "Respublika Belarus'",
+        "Respublika Bielaruś",
+        "White Ruthenia",
+        "BLR",
+        "BY"
+      ],
+      [
+        "Hungary",
+        "HU",
+        "HUN"
+      ],
+      [
+        "Croatia",
+        "RH",
+        "HR",
+        "Republic of Croatia",
+        "CRO",
+        "HRV"
+      ],
+      [
+        "Iceland",
+        "Ysland",
+        "Icelandic republic",
+        "Isl.",
+        "Republic of Iceland",
+        "IS",
+        "ISL"
+      ],
+      [
         "Czech Republic",
         "Czechia",
         "Česká republika",
@@ -498,186 +219,1070 @@
         "CZE",
         "CZR",
         "the Czech Republic"
+      ],
+      [
+        "Estonia",
+        "Estland",
+        "Eesti Vabariik",
+        "Republic of Estonia",
+        "EE",
+        "EST",
+        "Eesti"
+      ],
+      [
+        "Serbia",
+        "Republika Srbija",
+        "RS",
+        "Republic of Serbia"
+      ],
+      [
+        "Lithuania",
+        "LT",
+        "LTU",
+        "Lietuvos Respublika",
+        "LR",
+        "Republic of Lithuania"
+      ],
+      [
+        "Georgia",
+        "Sakartvelo",
+        "Republic of Georgia",
+        "GE",
+        "GEO"
+      ],
+      [
+        "Kazakhstan",
+        "KZ",
+        "Republic of Kazakhstan",
+        "Republic of Qazaqstan",
+        "KAZ",
+        "Qazaqstan"
+      ],
+      [
+        "Romania",
+        "Roumania",
+        "Rumania",
+        "RO",
+        "ROU",
+        "Ro",
+        "România"
+      ],
+      [
+        "Vatican City",
+        "Vatican",
+        "Holy See",
+        "VA",
+        "VAT",
+        "Civitas Vaticana",
+        "The Vatican",
+        "Papal State",
+        "Città del Vaticano",
+        "State of Vatican City",
+        "Stato della Città del Vaticano",
+        "Status Civitatis Vaticanae",
+        "Vatican City State"
+      ],
+      [
+        "Ireland",
+        "Republic of Ireland",
+        "IR",
+        "Southern Ireland",
+        "IRL",
+        "Irish Republic",
+        "IE",
+        "Hibernia",
+        "Irlandia",
+        "Irlanda",
+        "Éire"
+      ],
+      [
+        "Bosnia and Herzegovina",
+        "Bosnia",
+        "B&H",
+        "Bosnia & Herzegovina",
+        "Bosnia and Hercegovina",
+        "Bosnia-Herzegovina",
+        "BiH"
+      ],
+      [
+        "Slovakia",
+        "SVK",
+        "SK",
+        "SR",
+        "Slovak Republic"
+      ],
+      [
+        "Latvia",
+        "LAT",
+        "LV",
+        "Latveja",
+        "Latvejas Republika",
+        "Latvian Republic",
+        "Latvija",
+        "Latvijas Republika",
+        "Leţmо̄",
+        "Leţmо̄ Vabāmо̄",
+        "Republic of Latvia",
+        "LVA"
+      ],
+      [
+        "Luxembourg",
+        "LU",
+        "LUX",
+        "Grand Duchy of Luxembourg",
+        "Luxemburg"
+      ],
+      [
+        "Andorra",
+        "AND",
+        "AD",
+        "Principality of Andorra",
+        "Principality of the Valleys of Andorra"
+      ],
+      [
+        "Slovenia",
+        "SI",
+        "Slovenija",
+        "Republika Slovenija",
+        "Republic of Slovenia",
+        "SLO",
+        "SVN"
+      ],
+      [
+        "Moldova",
+        "MD",
+        "Republic of Moldova",
+        "MDA"
+      ],
+      [
+        "North Macedonia",
+        "Macedonia",
+        "NM",
+        "MK",
+        "Makedonia",
+        "MKD",
+        "Former Yugoslav Republic of Macedonia",
+        "FYR Macedonia",
+        "Republic of Macedonia",
+        "Republic of North Macedonia"
+      ],
+      [
+        "Cyprus",
+        "Republic of Cyprus",
+        "Greek Administration of Southern Cyprus",
+        "Greek Cypriot State",
+        "CY",
+        "CYP"
+      ],
+      [
+        "Malta",
+        "Republic of Malta",
+        "MLT",
+        "MT"
+      ],
+      [
+        "Montenegro",
+        "Republic of Montenegro",
+        "ME",
+        "MNE",
+        "Cernogoria"
+      ],
+      [
+        "Monaco",
+        "MC",
+        "MCO",
+        "Fort-Hercule",
+        "Mùnegu",
+        "Principality and Diocese of Monaco",
+        "Principality of Monaco",
+        "Principato di Monaco",
+        "Principatu de Mu̍negu",
+        "Prinçipatu de Mùnegu",
+        "Principauté de Monaco",
+        "MON"
+      ],
+      [
+        "Liechtenstein",
+        "FL",
+        "Principality of Liechtenstein",
+        "LI",
+        "LIE"
+      ],
+      [
+        "San Marino",
+        "SM",
+        "Most Serene Republic of San Marino",
+        "SMR"
+      ],
+      [
+        "Kosovo",
+        "Republic of Kosovo",
+        "RKS",
+        "Kosova",
+        "KOS",
+        "KV",
+        "XK",
+        "XKX"
+      ],
+      [
+        "Netherlands",
+        "Kingdom of the Netherlands",
+        "Holland",
+        "The Netherlands",
+        "Koninkrijk der Nederlanden",
+        "Reino Hulandes",
+        "the Netherlands",
+        "NL",
+        "Nederlanden",
+        "NED",
+        "Kingdom of Netherlands"
+      ],
+      [
+        "Danish Realm",
+        "Kingdom of Denmark",
+        "Denmark",
+        "Danmarkar Ríki",
+        "Danmarkip Naalagaaffik",
+        "Danmarks Rige",
+        "Kongeriget Danmark",
+        "Kongsríki Danmarkar",
+        "Kunngeqarfik Danmarki",
+        "Realm of Denmark",
+        "Danish Commonwealth"
       ]
     ],
-    "explanation": "Germany and Czech Republic.",
-    "source": "https://en.wikipedia.org/wiki/Elbe",
-    "bankId": "river-elbe",
-    "ease": 50
+    "reject": [
+      "Australia",
+      "Erie",
+      "England",
+      "Albany",
+      "Austin",
+      "Asturias"
+    ],
+    "explanation": "49 answers, including Turkey, France, Russia, Italy, Germany, Finland.",
+    "source": "https://en.wikipedia.org/wiki/Europe",
+    "bankId": "continent-europe",
+    "ease": 98
+  },
+  {
+    "id": "2026-12-28-r02",
+    "date": "2026-12-28",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "A planet bigger than Earth",
+    "answers": [
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "reject": [
+      "Mars",
+      "Venus",
+      "Sun"
+    ],
+    "explanation": "The four giant planets.",
+    "source": "https://en.wikipedia.org/wiki/Solar_System",
+    "bankId": "hand-planet-bigger-than-earth",
+    "ease": 92.7
+  },
+  {
+    "id": "2026-12-28-r03",
+    "date": "2026-12-28",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "geography",
+    "question": "A city in Scotland",
+    "answers": [
+      "Edinburgh",
+      "Perth",
+      "Glasgow",
+      "Aberdeen",
+      "Dundee",
+      "Inverness",
+      "Stirling",
+      "Dunfermline"
+    ],
+    "reject": [
+      "Newcastle",
+      "Carlisle"
+    ],
+    "explanation": "Eight: Edinburgh, Glasgow, Aberdeen, Dundee, Inverness, Perth, Stirling and Dunfermline.",
+    "source": "https://en.wikipedia.org/wiki/List_of_cities_in_the_United_Kingdom",
+    "bankId": "hand-city-in-scotland",
+    "ease": 92
+  },
+  {
+    "id": "2026-12-28-r04",
+    "date": "2026-12-28",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "words",
+    "question": "A Shakespeare tragedy",
+    "answers": [
+      "Julius Caesar",
+      "Hamlet",
+      "Romeo and Juliet",
+      "Macbeth",
+      "Othello",
+      [
+        "King Lear",
+        "Lear"
+      ],
+      "Antony and Cleopatra",
+      "Coriolanus",
+      "Titus Andronicus",
+      "Timon of Athens",
+      "Troilus and Cressida"
+    ],
+    "reject": [
+      "The Tempest"
+    ],
+    "explanation": "Hamlet, Macbeth, Othello, King Lear and Romeo and Juliet among them.",
+    "source": "https://en.wikipedia.org/wiki/Shakespearean_tragedy",
+    "bankId": "hand-shakespeare-tragedy",
+    "ease": 88
+  },
+  {
+    "id": "2026-12-28-r05",
+    "date": "2026-12-28",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "music & film",
+    "question": "A film starring Dwayne Johnson",
+    "answers": [
+      [
+        "Furious 7",
+        "Fast & Furious 7",
+        "Fast & the Furious 7",
+        "Fast and Furious 7",
+        "Fast and the Furious 7",
+        "Furious Seven"
+      ],
+      [
+        "Fast Five",
+        "Fast & Furious 5",
+        "Fast & Furious 5: Rio Heist"
+      ],
+      [
+        "The Fate of the Furious",
+        "F8",
+        "F8 of the Furious",
+        "Fast & Furious 8",
+        "Fast 8",
+        "Fast and Furious 8",
+        "Fate of the Furious",
+        "Furious 8"
+      ],
+      [
+        "The Mummy Returns",
+        "Mummy Returns"
+      ],
+      [
+        "Fast & Furious 6",
+        "F&F 6",
+        "Fast Six",
+        "FF6"
+      ],
+      [
+        "Jumanji: Welcome to the Jungle",
+        "Jumanji",
+        "Welcome to the Jungle",
+        "Jumanji - Welcome to the Jungle",
+        "Jumanji 2",
+        "Jumanji Welcome to the Jungle"
+      ],
+      [
+        "Hobbs & Shaw",
+        "Fast & Furious Presents: Hobbs & Shaw",
+        "Fast & Furious Presents: Hobbs and Shaw",
+        "Fast and Furious Presents: Hobbs & Shaw",
+        "Fast and Furious Presents: Hobbs and Shaw",
+        "Hobbs and Shaw"
+      ],
+      [
+        "Jumanji: The Next Level",
+        "Jumanji 3",
+        "The Next Level"
+      ],
+      "San Andreas",
+      "Baywatch",
+      "Black Adam",
+      [
+        "The Scorpion King",
+        "Scorpion King"
+      ],
+      "Get Smart",
+      [
+        "G.I. Joe: Retaliation",
+        "G.I. Joe 2",
+        "G.I. Joe"
+      ],
+      "Hercules",
+      "Doom",
+      "Central Intelligence",
+      [
+        "The Rundown",
+        "Rundown"
+      ],
+      "Rampage",
+      [
+        "The Other Guys",
+        "Other Guys"
+      ],
+      [
+        "Journey 2: The Mysterious Island",
+        "Journey 2",
+        "The Mysterious Island"
+      ],
+      "Pain & Gain",
+      "Jungle Cruise",
+      [
+        "Skyscraper",
+        "Sky Scraper"
+      ],
+      "Red One",
+      "Red Notice",
+      [
+        "Moana",
+        "Oceania",
+        "Vaiana"
+      ],
+      [
+        "Race to Witch Mountain",
+        "Witch Mountain"
+      ],
+      "Snitch",
+      "Faster",
+      [
+        "The Game Plan",
+        "Game Plan"
+      ],
+      "Be Cool",
+      "Walking Tall",
+      "Tooth Fairy",
+      "Southland Tales",
+      "You Again",
+      "The Smashing Machine",
+      "Empire State",
+      "Jem and the Holograms",
+      [
+        "Jumanji: Open World",
+        "Open World"
+      ],
+      "Gridiron Gang",
+      "Fighting with My Family",
+      [
+        "Reno 911!: Miami",
+        "Reno 911!"
+      ],
+      [
+        "Fast Forever",
+        "Fast and Furious XI",
+        "Fast X: Part 2",
+        "Fast 11",
+        "Fast XI"
+      ],
+      [
+        "Why Did I Get Married Too?",
+        "Tyler Perry's Why Did I Get Married Too?"
+      ],
+      "Beyond the Mat",
+      "Longshot",
+      "Lennon or McCartney",
+      [
+        "A Trip to Unicorn Island",
+        "Trip to Unicorn Island"
+      ]
+    ],
+    "reject": [
+      "Snatch",
+      "The Bad Batch",
+      "Ocean's 8",
+      "The Doors",
+      "Rampart"
+    ],
+    "explanation": "49 answers, including Furious 7, Fast Five, The Fate of the Furious, The Mummy Returns, Fast & Furious 6, Jumanji: Welcome to the Jungle.",
+    "source": "https://en.wikipedia.org/wiki/Dwayne_Johnson_filmography",
+    "bankId": "actor-dwayne-johnson",
+    "ease": 86
+  },
+  {
+    "id": "2026-12-28-r06",
+    "date": "2026-12-28",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "sport & games",
+    "question": "A score in a game of tennis",
+    "answers": [
+      "Love",
+      [
+        "Fifteen",
+        "15"
+      ],
+      [
+        "Thirty",
+        "30"
+      ],
+      [
+        "Forty",
+        "40"
+      ],
+      "Deuce",
+      "Advantage"
+    ],
+    "reject": [
+      "Ten",
+      "Twenty"
+    ],
+    "explanation": "Love, fifteen, thirty, forty, deuce and advantage.",
+    "source": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+    "bankId": "hand-score-in-a-game-of-tennis",
+    "ease": 80
+  },
+  {
+    "id": "2026-12-28-r07",
+    "date": "2026-12-28",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A film starring Johnny Depp",
+    "answers": [
+      [
+        "Pirates of the Caribbean: The Curse of the Black Pearl",
+        "Curse of the Black Pearl",
+        "PotC 1",
+        "POTC1",
+        "The Curse of the Black Pearl",
+        "Pirates of the Caribbean"
+      ],
+      [
+        "Pirates of the Caribbean: At World's End",
+        "At World's End",
+        "Pirates of the Caribbean 3: At World's End",
+        "PotC 3",
+        "POTC3",
+        "Pirates of the Caribbean"
+      ],
+      [
+        "Pirates of the Caribbean: Dead Man's Chest",
+        "Dead Man's Chest",
+        "PotC 2",
+        "POTC2",
+        "Pirates of the Caribbean"
+      ],
+      [
+        "Pirates of the Caribbean: On Stranger Tides",
+        "On Stranger Tides",
+        "PotC 4",
+        "POTC4",
+        "Pirates of the Caribbean"
+      ],
+      "Alice in Wonderland",
+      "Platoon",
+      [
+        "Fantastic Beasts and Where to Find Them",
+        "Fantastic Beasts and Where to Find Them I"
+      ],
+      "Charlie and the Chocolate Factory",
+      [
+        "Pirates of the Caribbean: Dead Men Tell No Tales",
+        "Pirates of the Caribbean: Dead Men Tell no Tales",
+        "Dead Men Tell no Tales",
+        "Pirates of the Caribbean: Salazar's Revenge",
+        "PotC 5",
+        "POTC5",
+        "Salazar's Revenge",
+        "Pirates of the Caribbean",
+        "Dead Men Tell No Tales"
+      ],
+      "Edward Scissorhands",
+      [
+        "Sweeney Todd: The Demon Barber of Fleet Street",
+        "Sweeney Todd",
+        "The Demon Barber of Fleet Street"
+      ],
+      [
+        "Fantastic Beasts: The Crimes of Grindelwald",
+        "Fantastic Beasts II",
+        "Fantastic Beasts Two",
+        "Fantastic Beasts",
+        "The Crimes of Grindelwald"
+      ],
+      "Public Enemies",
+      "Sleepy Hollow",
+      [
+        "Alice Through the Looking Glass",
+        "Through the Looking Glass",
+        "Alice in Wonderland 2"
+      ],
+      "Finding Neverland",
+      [
+        "Chocolat",
+        "Le Chocolat"
+      ],
+      [
+        "A Nightmare on Elm Street",
+        "Nightmare on Elm Street"
+      ],
+      "What's Eating Gilbert Grape",
+      [
+        "Once Upon a Time in Mexico",
+        "Desperado 2"
+      ],
+      "Fear and Loathing in Las Vegas",
+      [
+        "The Lone Ranger",
+        "Lone Ranger"
+      ],
+      [
+        "The Tourist",
+        "Tourist"
+      ],
+      "Ed Wood",
+      "21 Jump Street",
+      "Into the Woods",
+      [
+        "The Ninth Gate",
+        "Ninth Gate"
+      ],
+      "Murder on the Orient Express",
+      "Dark Shadows",
+      "Dead Man",
+      "Donnie Brasco",
+      "Transcendence",
+      "Arizona Dream",
+      "From Hell",
+      "Secret Window",
+      "Don Juan DeMarco",
+      "Black Mass",
+      [
+        "Before Night Falls",
+        "Avant la nuit"
+      ],
+      [
+        "Freddy's Dead: The Final Nightmare",
+        "A Nightmare on Elm Street 6",
+        "Freddy's Dead",
+        "The Final Nightmare"
+      ],
+      [
+        "The Rum Diary",
+        "Rum Diary"
+      ],
+      [
+        "The Imaginarium of Doctor Parnassus",
+        "Imaginarium of Doctor Parnassus"
+      ],
+      "Blow",
+      "Mortdecai",
+      "Benny & Joon",
+      "Jack and Jill",
+      [
+        "Cry-Baby",
+        "Cry Baby"
+      ],
+      [
+        "The Man Who Cried",
+        "Les Larmes d'un homme",
+        "Man Who Cried"
+      ],
+      [
+        "The Astronaut's Wife",
+        "Astronaut's Wife"
+      ],
+      "Nick of Time",
+      [
+        "The Libertine",
+        "Libertine"
+      ],
+      "Minamata",
+      "Tusk",
+      [
+        "Ebenezer",
+        "Ebenezer: A Christmas Carol"
+      ],
+      [
+        "Jeanne du Barry",
+        "La Favorite"
+      ],
+      "Waiting for the Barbarians",
+      "Yoga Hosers",
+      "The Professor",
+      [
+        "The Brave",
+        "Brave"
+      ],
+      "City of Lies",
+      "Private Resort",
+      "London Fields",
+      [
+        "Happily Ever After",
+        "... And They Lived Happily Ever After"
+      ],
+      [
+        "When You're Strange",
+        "The Doors: When You're Strange"
+      ],
+      "L.A. Without a Map",
+      "Day Drinker",
+      [
+        "Deep Sea 3D",
+        "Deep Sea"
+      ],
+      "Cannes Man",
+      "Lost in La Mancha",
+      [
+        "Joe Strummer: The Future Is Unwritten",
+        "Joe Strummer",
+        "The Future Is Unwritten"
+      ],
+      "Lucky Them",
+      [
+        "The Source",
+        "Source"
+      ],
+      [
+        "Charlie: The Life and Art of Charles Chaplin",
+        "The Life and Art of Charles Chaplin"
+      ],
+      [
+        "Donald Trump's The Art of the Deal: The Movie",
+        "Donald Trump's The Art of the Deal",
+        "The Movie"
+      ],
+      [
+        "Never Sleep Again: The Elm Street Legacy",
+        "Never Sleep Again",
+        "The Elm Street Legacy"
+      ],
+      [
+        "Gonzo: The Life and Work of Dr. Hunter S. Thompson",
+        "The Life and Work of Dr. Hunter S. Thompson"
+      ],
+      "The Black Ghiandola",
+      "Dad Made Dirty Movies",
+      "All the Love You Cannes!",
+      "For No Good Reason"
+    ],
+    "reject": [
+      "Once Upon a Time in America",
+      "Once Upon a Time in Venice"
+    ],
+    "explanation": "79 answers, including Pirates of the Caribbean: The Curse of the Black Pearl, Pirates of the Caribbean: At World's End, Pirates of the Caribbean: Dead Man's Chest, Pirates of the Caribbean: On Stranger Tides, Alice in Wonderland, Platoon.",
+    "source": "https://en.wikipedia.org/wiki/Johnny_Depp_filmography",
+    "bankId": "actor-johnny-depp",
+    "ease": 78.3
+  },
+  {
+    "id": "2026-12-28-r08",
+    "date": "2026-12-28",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A film directed by Christopher Nolan",
+    "answers": [
+      [
+        "The Dark Knight",
+        "Batman: The Dark Knight",
+        "Dark Knight"
+      ],
+      "Interstellar",
+      "Inception",
+      "Batman Begins",
+      "Oppenheimer",
+      [
+        "The Prestige",
+        "Prestige"
+      ],
+      "Memento",
+      [
+        "The Dark Knight Rises",
+        "Dark Knight Rises"
+      ],
+      [
+        "The Odyssey",
+        "Odyssey"
+      ],
+      "Dunkirk",
+      "Tenet",
+      "Insomnia",
+      "Following",
+      "Doodlebug",
+      "Quay",
+      "Larceny"
+    ],
+    "explanation": "16 answers, including The Dark Knight, Interstellar, Inception, Batman Begins, Oppenheimer, The Prestige.",
+    "source": "https://en.wikipedia.org/wiki/Christopher_Nolan_filmography",
+    "bankId": "director-christopher-nolan",
+    "ease": 70.7
+  },
+  {
+    "id": "2026-12-28-r09",
+    "date": "2026-12-28",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "words",
+    "question": "A letter in the NATO phonetic alphabet",
+    "answers": [
+      "India",
+      "November",
+      "Lima",
+      "Quebec",
+      "Golf",
+      "Hotel",
+      "X-ray",
+      "Tango",
+      "Echo",
+      "Uniform",
+      "Foxtrot",
+      "Yankee",
+      "Romeo",
+      "Alfa",
+      "Bravo",
+      "Charlie",
+      "Delta",
+      "Juliett",
+      "Kilo",
+      "Mike",
+      "Oscar",
+      "Papa",
+      "Sierra",
+      "Victor",
+      "Whiskey",
+      "Zulu"
+    ],
+    "explanation": "Alfa, Bravo, Charlie… through to Zulu.",
+    "source": "https://en.wikipedia.org/wiki/NATO_phonetic_alphabet",
+    "bankId": "hand-letter-in-the-nato-phonetic-alphabet",
+    "ease": 68.3
+  },
+  {
+    "id": "2026-12-28-r10",
+    "date": "2026-12-28",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "A bone in the human arm",
+    "answers": [
+      "Radius",
+      "Humerus",
+      "Ulna"
+    ],
+    "reject": [
+      "Femur",
+      "Tibia"
+    ],
+    "explanation": "The humerus in the upper arm; the radius and ulna in the forearm.",
+    "source": "https://en.wikipedia.org/wiki/Arm",
+    "bankId": "hand-bone-in-the-human-arm",
+    "ease": 61.7
+  },
+  {
+    "id": "2026-12-28-r11",
+    "date": "2026-12-28",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "words",
+    "question": "A month named after a Roman god or ruler",
+    "answers": [
+      "January",
+      "June",
+      "March",
+      "May",
+      "August",
+      "July"
+    ],
+    "reject": [
+      "April",
+      "September"
+    ],
+    "explanation": "January (Janus), March (Mars), May (Maia), June (Juno), July (Julius Caesar) and August (Augustus).",
+    "source": "https://en.wikipedia.org/wiki/Month",
+    "bankId": "hand-month-named-after-a-roman-god-or-ruler",
+    "ease": 56.7
+  },
+  {
+    "id": "2026-12-28-r12",
+    "date": "2026-12-28",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "food & drink",
+    "question": "An ingredient in a Long Island Iced Tea",
+    "answers": [
+      "Vodka",
+      [
+        "Rum",
+        "White rum"
+      ],
+      [
+        "Cola",
+        "Coca-Cola",
+        "Coke"
+      ],
+      "Tequila",
+      "Gin",
+      [
+        "Triple sec",
+        "Cointreau"
+      ],
+      [
+        "Lemon juice",
+        "Lemon",
+        "Sour mix"
+      ],
+      [
+        "Sugar syrup",
+        "Simple syrup",
+        "Syrup"
+      ]
+    ],
+    "reject": [
+      "Tea",
+      "Whisky",
+      "Whiskey"
+    ],
+    "explanation": "Vodka, tequila, rum, gin and triple sec, with lemon juice and cola. No tea.",
+    "source": "https://en.wikipedia.org/wiki/Long_Island_iced_tea",
+    "bankId": "hand-ingredient-in-a-long-island-iced-tea",
+    "ease": 51.7
+  },
+  {
+    "id": "2026-12-28-r13",
+    "date": "2026-12-28",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A member state of the Gulf Cooperation Council",
+    "answers": [
+      [
+        "Saudi Arabia",
+        "Kingdom of Saudi Arabia",
+        "Saudi",
+        "SA",
+        "SAU",
+        "KSA"
+      ],
+      [
+        "United Arab Emirates",
+        "UAE",
+        "ARE",
+        "the Emirates",
+        "the U.A.E.",
+        "the UAE",
+        "U.A.E.",
+        "Emirates",
+        "the United Arab Emirates",
+        "AE"
+      ],
+      [
+        "Bahrain",
+        "BH",
+        "BAH",
+        "Bahrein Islands",
+        "Dawlat al-Bahrain",
+        "ISO 3166-1:BH",
+        "Kingdom of Bahrain",
+        "Mamlakat al-Baḥrayn",
+        "BHR",
+        "Bahrein"
+      ],
+      [
+        "Kuwait",
+        "State of Kuwait",
+        "KUW",
+        "KW",
+        "KWT"
+      ],
+      [
+        "Oman",
+        "Uman",
+        "Sultanate of Oman",
+        "OM",
+        "OMN"
+      ],
+      [
+        "Qatar",
+        "State of Qatar",
+        "QA",
+        "QAT"
+      ]
+    ],
+    "explanation": "Saudi Arabia, United Arab Emirates, Bahrain, Kuwait, Oman and Qatar.",
+    "source": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council",
+    "bankId": "org-a-member-state-of-the-gulf-cooperation-council",
+    "ease": 45
+  },
+  {
+    "id": "2026-12-28-r14",
+    "date": "2026-12-28",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "books",
+    "question": "A book by John Steinbeck",
+    "answers": [
+      "The Grapes of Wrath",
+      "Of Mice and Men",
+      "East of Eden",
+      "The Pearl",
+      "Tortilla Flat",
+      "Cannery Row",
+      "The Moon Is Down",
+      "To a God Unknown",
+      "Sweet Thursday",
+      "The Winter of Our Discontent",
+      "The Red Pony",
+      "Cup of Gold",
+      "The Pastures of Heaven",
+      "In Dubious Battle",
+      "The Wayward Bus",
+      [
+        "The Acts of King Arthur and His Noble Knights",
+        "The Acts of King Arthur and his Noble Knights"
+      ],
+      "The Long Valley",
+      "The Short Reign of Pippin IV",
+      "A Russian Journal",
+      "Burning Bright",
+      [
+        "Journal of a Novel",
+        "Journal of a Novel: The East of Eden Letters",
+        "The East of Eden Letters",
+        "East of Eden Letters"
+      ],
+      [
+        "The Chrysanthemums",
+        "Chrysanthemums"
+      ],
+      "Steinbeck in Vietnam",
+      "The Murder",
+      "Saint Katy the Virgin",
+      "Flight"
+    ],
+    "explanation": "27 answers, including The Grapes of Wrath, Of Mice and Men, East of Eden, The Pearl, Tortilla Flat, Cannery Row.",
+    "source": "https://en.wikipedia.org/wiki/John_Steinbeck_bibliography",
+    "bankId": "author-john-steinbeck",
+    "ease": 40
   },
   {
     "id": "2026-12-28-r15",
     "date": "2026-12-28",
     "round": 15,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Somalia",
-    "answers": [
-      [
-        "Ethiopia",
-        "ET",
-        "Federal Democratic Republic of Ethiopia",
-        "ETH"
-      ],
-      [
-        "Kenya",
-        "Republic of Kenya",
-        "KE",
-        "KEN"
-      ],
-      [
-        "Djibouti",
-        "DJ",
-        "DJI",
-        "Jabuuti",
-        "Gabuuti",
-        "Jībūtī",
-        "Republic of Djibouti"
-      ]
-    ],
-    "explanation": "3 neighbours: Ethiopia, Kenya and Djibouti.",
-    "source": "https://en.wikipedia.org/wiki/Somalia",
-    "bankId": "borders-somalia",
-    "ease": 48.3
-  },
-  {
-    "id": "2026-12-28-r16",
-    "date": "2026-12-28",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "books",
-    "question": "A book by Jane Austen",
-    "answers": [
-      [
-        "Pride and Prejudice",
-        "Pride & Prejudice",
-        "First Impressions"
-      ],
-      "Sense and Sensibility",
-      "Emma",
-      "Persuasion",
-      "Mansfield Park",
-      "Northanger Abbey",
-      "Sanditon",
-      "The Watsons",
-      "The History of England",
-      "The Beautifull Cassandra",
-      [
-        "Catharine, or The Bower",
-        "Catherine, or The Bower"
-      ],
-      "Lady Susan",
-      [
-        "Love and Freindship",
-        "Love and Friendship"
-      ]
-    ],
-    "explanation": "12 answers, including Pride and Prejudice, Sense and Sensibility, Emma, Persuasion, Mansfield Park, Northanger Abbey.",
-    "source": "https://en.wikipedia.org/wiki/Jane_Austen",
-    "bankId": "author-jane-austen",
-    "ease": 40
-  },
-  {
-    "id": "2026-12-28-r17",
-    "date": "2026-12-28",
-    "round": 17,
-    "difficulty": "brutal",
     "category": "music & film",
-    "question": "A member of Blackpink",
+    "question": "A Best Actor Oscar winner in the 2010s",
     "answers": [
       [
-        "Rosé",
-        "Park Chae-young",
-        "Roseanne Park",
-        "ROSÉ"
-      ],
-      [
-        "Lisa",
-        "Lalisa Manobal",
-        "Lalisa Manoban",
-        "Lisa Manobal",
-        "Pranpriya Manobal"
-      ],
-      [
-        "Jennie",
-        "Jennie Kim",
-        "Jennie Ruby Jane",
-        "Kim Jennie"
-      ],
-      [
-        "Jisoo",
-        "Kim Ji-soo"
-      ]
-    ],
-    "explanation": "Rosé, Lisa, Jennie and Jisoo.",
-    "source": "https://en.wikipedia.org/wiki/Blackpink",
-    "bankId": "band-blackpink",
-    "ease": 33.3
-  },
-  {
-    "id": "2026-12-28-r18",
-    "date": "2026-12-28",
-    "round": 18,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Kendrick Lamar",
-    "answers": [
-      [
-        "To Pimp a Butterfly",
-        "TPAB"
-      ],
-      [
-        "Good Kid, M.A.A.D City",
-        "GKMC"
-      ],
-      [
-        "Damn",
-        "DAMN."
-      ],
-      [
-        "Mr. Morale & the Big Steppers",
-        "Mr. Morale"
-      ],
-      [
-        "Section.80",
-        "Section 80"
-      ],
-      [
-        "GNX",
-        "GN"
-      ],
-      "Untitled Unmastered",
-      [
-        "Black Panther",
-        "Black Panther: The Album"
-      ],
-      "Overly Dedicated",
-      "C4"
-    ],
-    "explanation": "10 answers, including To Pimp a Butterfly, Good Kid, M.A.A.D City, Damn, Mr. Morale & the Big Steppers, Section.80, GNX.",
-    "source": "https://en.wikipedia.org/wiki/Kendrick_Lamar_discography",
-    "bankId": "album-kendrick-lamar",
-    "ease": 30
-  },
-  {
-    "id": "2026-12-28-r19",
-    "date": "2026-12-28",
-    "round": 19,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A Best Actor Oscar winner in the 2000s",
-    "answers": [
-      [
-        "Russell Crowe",
-        "Russell Ira Crowe",
-        "Russel Crowe",
-        "Crowe"
-      ],
-      [
-        "Denzel Washington",
-        "Denzel Washington Jr.",
-        "Denzel Hayes Washington",
-        "Washington"
+        "Leonardo DiCaprio",
+        "Di Caprio",
+        "DiCaprio",
+        "Leonardo Wilhelm DiCaprio",
+        "Leo DiCaprio",
+        "Leonardo di Caprio",
+        "Leo di Caprio",
+        "Leonardo Wilhelm di Caprio",
+        "Lenny Williams"
       ],
       [
         "Daniel Day-Lewis",
@@ -687,21 +1292,33 @@
         "Day-Lewis"
       ],
       [
+        "Gary Oldman",
+        "Gary Leonard Oldman",
+        "Oldman"
+      ],
+      [
         "Sean Penn",
         "Sean Justin Penn",
         "Penn"
       ],
       [
-        "Philip Seymour Hoffman",
-        "Philip Hoffman",
-        "Phil Hoffman",
-        "Philip S. Hoffman",
-        "Hoffman"
+        "Matthew McConaughey",
+        "Matthew David McConaughey",
+        "McConaughey"
       ],
       [
-        "Kevin Spacey",
-        "Kevin Spacey Fowler",
-        "Spacey"
+        "Joaquin Phoenix",
+        "Leaf Rafael Phoenix",
+        "Joaquin Bottom",
+        "Joaquin Rafael Bottom",
+        "Joaquin Rafael Phoenix",
+        "Leaf Phoenix",
+        "Phoenix"
+      ],
+      [
+        "Colin Firth",
+        "Colin Andrew Firth",
+        "Firth"
       ],
       [
         "Jeff Bridges",
@@ -710,64 +1327,203 @@
         "Bridges"
       ],
       [
-        "Jamie Foxx",
-        "Eric Bishop",
-        "Eric Marlon Bishop",
-        "Foxx"
+        "Rami Malek",
+        "Rami Said Malek",
+        "Malek"
       ],
       [
-        "Forest Whitaker",
-        "Forest Steven Whitaker",
-        "Whitaker"
+        "Eddie Redmayne",
+        "Edward John David Redmayne",
+        "Redmayne"
       ],
       [
-        "Adrien Brody",
-        "Adrien Nicholas Brody",
-        "Brody"
+        "Jean Dujardin",
+        "Jean Edmond Dujardin",
+        "Dujardin"
+      ],
+      [
+        "Casey Affleck",
+        "Caleb Casey Affleck",
+        "Caleb Casey McGuire Affleck-Boldt",
+        "Affleck"
       ]
     ],
-    "explanation": "11 answers, including Russell Crowe, Denzel Washington, Daniel Day-Lewis, Sean Penn, Philip Seymour Hoffman, Kevin Spacey.",
+    "explanation": "12 answers, including Leonardo DiCaprio, Daniel Day-Lewis, Gary Oldman, Sean Penn, Matthew McConaughey, Joaquin Phoenix.",
     "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actor",
-    "bankId": "oscar-academy-award-for-best-actor-2000",
-    "ease": 21.7
+    "bankId": "oscar-academy-award-for-best-actor-2010",
+    "ease": 35
+  },
+  {
+    "id": "2026-12-28-r16",
+    "date": "2026-12-28",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A country that borders Israel",
+    "answers": [
+      [
+        "Egypt",
+        "Misr",
+        "Republic of Egypt",
+        "Arab Rep. Egypt",
+        "Arab Republic of Egypt",
+        "Rep. Egypt",
+        "EG",
+        "EGY"
+      ],
+      [
+        "Syria",
+        "SYR",
+        "Sūriyā",
+        "Syrian Arab Republic",
+        "SY"
+      ],
+      [
+        "Lebanon",
+        "Lebanese Republic",
+        "Lubnan",
+        "Republic of Lebanon",
+        "State of Lebanon",
+        "LB",
+        "LBN"
+      ],
+      [
+        "Jordan",
+        "HKJ",
+        "Yarden",
+        "Giordania",
+        "Hashemite Kingdom of Jordan",
+        "ISO 3166-1:JO",
+        "Kingdom of Jordan",
+        "State of Jordan",
+        "JO",
+        "JOR"
+      ],
+      [
+        "Palestine",
+        "State of Palestine",
+        "PSE"
+      ]
+    ],
+    "explanation": "5 neighbours: Egypt, Syria, Lebanon, Jordan and Palestine.",
+    "source": "https://en.wikipedia.org/wiki/Israel",
+    "bankId": "borders-israel",
+    "ease": 30
+  },
+  {
+    "id": "2026-12-28-r17",
+    "date": "2026-12-28",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "sport & games",
+    "question": "A Formula One world champion of the 1990s",
+    "answers": [
+      [
+        "Michael Schumacher",
+        "Schumacher"
+      ],
+      [
+        "Ayrton Senna",
+        "Senna"
+      ],
+      [
+        "Alain Prost",
+        "Prost"
+      ],
+      [
+        "Mika Häkkinen",
+        "Hakkinen",
+        "Mika Hakkinen"
+      ],
+      [
+        "Jacques Villeneuve",
+        "Villeneuve"
+      ],
+      "Damon Hill",
+      [
+        "Nigel Mansell",
+        "Mansell"
+      ]
+    ],
+    "reject": [
+      "Graham Hill"
+    ],
+    "explanation": "Senna, Mansell, Prost, Schumacher, Damon Hill, Villeneuve and Häkkinen.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
+    "bankId": "hand-formula-one-world-champion-of-the-1990s",
+    "ease": 22.3
+  },
+  {
+    "id": "2026-12-28-r18",
+    "date": "2026-12-28",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "maths & logic",
+    "question": "A perfect number under 10,000",
+    "answers": [
+      "6",
+      "496",
+      "8128",
+      "28"
+    ],
+    "reject": [
+      "12",
+      "100"
+    ],
+    "explanation": "6, 28, 496 and 8128: each the sum of its own divisors.",
+    "source": "https://en.wikipedia.org/wiki/Perfect_number",
+    "bankId": "hand-perfect-number-under-10-000",
+    "ease": 20
+  },
+  {
+    "id": "2026-12-28-r19",
+    "date": "2026-12-28",
+    "round": 19,
+    "difficulty": "brutal",
+    "category": "ideas & mind",
+    "question": "A suit of the tarot's minor arcana",
+    "answers": [
+      [
+        "Wands",
+        "Batons",
+        "Rods",
+        "Staves"
+      ],
+      "Cups",
+      "Swords",
+      [
+        "Pentacles",
+        "Coins",
+        "Disks"
+      ]
+    ],
+    "reject": [
+      "Hearts",
+      "Clubs"
+    ],
+    "explanation": "Wands, cups, swords and pentacles.",
+    "source": "https://en.wikipedia.org/wiki/Minor_Arcana",
+    "bankId": "hand-suit-of-the-tarots-minor-arcana",
+    "ease": 12.7
   },
   {
     "id": "2026-12-28-r20",
     "date": "2026-12-28",
     "round": 20,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film directed by Darren Aronofsky",
+    "category": "science",
+    "question": "A moon of Mars",
     "answers": [
-      "Black Swan",
-      "Requiem for a Dream",
-      "Noah",
-      [
-        "The Wrestler",
-        "Wrestler"
-      ],
-      [
-        "Mother!",
-        "Mother"
-      ],
-      "The Whale",
-      [
-        "The Fountain",
-        "Fountain"
-      ],
-      [
-        "Pi",
-        "Pi: Faith in Chaos"
-      ],
-      "Caught Stealing",
-      [
-        "Postcard from Earth",
-        "Postcard From Earth"
-      ]
+      "Phobos",
+      "Deimos"
     ],
-    "explanation": "10 answers, including Black Swan, Requiem for a Dream, Noah, The Wrestler, Mother!, The Whale.",
-    "source": "https://en.wikipedia.org/wiki/Darren_Aronofsky",
-    "bankId": "director-darren-aronofsky",
+    "reject": [
+      "Titan",
+      "Io"
+    ],
+    "explanation": "Phobos and Deimos: 'fear' and 'dread'.",
+    "source": "https://en.wikipedia.org/wiki/Moons_of_Mars",
+    "bankId": "hand-moon-of-mars",
     "ease": 10.7
   }
 ]

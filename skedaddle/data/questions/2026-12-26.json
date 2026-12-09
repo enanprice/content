@@ -4,293 +4,376 @@
     "date": "2026-12-26",
     "round": 1,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "A sign of the zodiac",
+    "category": "sport & games",
+    "question": "A club that won the Premier League before 2026",
     "answers": [
-      "Cancer",
-      "Aries",
-      "Taurus",
-      "Gemini",
-      "Leo",
-      "Virgo",
-      "Libra",
-      "Scorpio",
-      "Sagittarius",
-      "Capricorn",
-      "Aquarius",
-      "Pisces"
+      "Liverpool",
+      "Arsenal",
+      [
+        "Manchester United",
+        "Man United",
+        "Man Utd"
+      ],
+      [
+        "Blackburn Rovers",
+        "Blackburn"
+      ],
+      "Chelsea",
+      [
+        "Manchester City",
+        "Man City"
+      ],
+      [
+        "Leicester City",
+        "Leicester"
+      ]
     ],
     "reject": [
-      "Ophiuchus"
+      "Tottenham Hotspur",
+      "Tottenham",
+      "Spurs",
+      "Newcastle United"
     ],
-    "explanation": "Twelve signs, from Aries to Pisces.",
-    "source": "https://en.wikipedia.org/wiki/Astrological_sign",
-    "bankId": "hand-sign-of-the-zodiac",
-    "ease": 97.7
+    "explanation": "Seven clubs since 1992-93, including Blackburn in 1995 and Leicester in 2016.",
+    "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+    "bankId": "hand-club-that-won-the-premier-league-before-2026",
+    "ease": 96
   },
   {
     "id": "2026-12-26-r02",
     "date": "2026-12-26",
     "round": 2,
     "difficulty": "easy",
-    "category": "history",
-    "question": "A British monarch since 1900",
+    "category": "sport & games",
+    "question": "A stroke in competitive swimming",
     "answers": [
+      "Butterfly",
+      "Breaststroke",
+      "Backstroke",
       [
-        "Elizabeth II",
-        "Queen Elizabeth II"
-      ],
-      [
-        "Charles III",
-        "King Charles"
-      ],
-      [
-        "George VI",
-        "King George VI"
-      ],
-      [
-        "George V",
-        "King George V"
-      ],
-      [
-        "Edward VIII",
-        "King Edward VIII"
-      ],
-      [
-        "Edward VII",
-        "King Edward VII"
-      ],
-      [
-        "Victoria",
-        "Queen Victoria"
+        "Freestyle",
+        "Front crawl",
+        "Crawl"
       ]
     ],
     "reject": [
-      "Elizabeth I",
-      "George III"
+      "Doggy paddle"
     ],
-    "explanation": "Victoria (until 1901), Edward VII, George V, Edward VIII, George VI, Elizabeth II and Charles III.",
-    "source": "https://en.wikipedia.org/wiki/List_of_British_monarchs",
-    "bankId": "hand-british-monarch-since-1900",
-    "ease": 96
+    "explanation": "Freestyle, backstroke, breaststroke and butterfly.",
+    "source": "https://en.wikipedia.org/wiki/Swimming_(sport)",
+    "bankId": "hand-stroke-in-competitive-swimming",
+    "ease": 92.3
   },
   {
     "id": "2026-12-26-r03",
     "date": "2026-12-26",
     "round": 3,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "A co-founder of Apple",
+    "category": "geography",
+    "question": "A country whose name begins with T",
     "answers": [
       [
-        "Steve Jobs",
-        "Jobs"
+        "Turkey",
+        "Türkiye",
+        "Turkiye",
+        "TR",
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "TUR"
       ],
       [
-        "Steve Wozniak",
-        "Wozniak",
-        "Woz"
+        "Thailand",
+        "Thai",
+        "Siam",
+        "TH",
+        "Kingdom of Siam",
+        "Kingdom of Thailand",
+        "THA",
+        "The Kingdom of Siam",
+        "The Kingdom of Thailand",
+        "Prathet Thai",
+        "Ratcha-anachak Thai"
       ],
       [
-        "Ronald Wayne",
-        "Wayne"
+        "Tunisia",
+        "TUN",
+        "TN",
+        "Republic of Tunisia",
+        "Tunisian Republic"
+      ],
+      [
+        "Tanzania",
+        "United Republic of Tanzania",
+        "United Republic of Tanganyika and Zanzibar",
+        "TZ",
+        "TZA"
+      ],
+      [
+        "Taiwan",
+        "ROC",
+        "Chinese Taipei",
+        "TWN",
+        "TW",
+        "Republic of China",
+        "Nationalist China",
+        "Free China",
+        "Taiwan ROC",
+        "Chunghwa Minkuo",
+        "Chunghwa Minkwo",
+        "The ROC",
+        "Chinese Republic"
+      ],
+      [
+        "Tajikistan",
+        "Republic of Tajikistan",
+        "TJ",
+        "TJK"
+      ],
+      [
+        "Togo",
+        "TOG",
+        "Togolese Republic",
+        "TG",
+        "TGO"
+      ],
+      [
+        "Turkmenistan",
+        "TM",
+        "Turkmenia",
+        "TKM"
+      ],
+      [
+        "Timor-Leste",
+        "East Timor",
+        "TL",
+        "Democratic Republic of Timor-Leste",
+        "Timor Leste"
+      ],
+      [
+        "Tonga",
+        "TO",
+        "Kingdom of Tonga",
+        "Tonga Islands",
+        "TON",
+        "Friendly Islands",
+        "TGA"
+      ],
+      [
+        "Tuvalu",
+        "TUV",
+        "Ellice Islands"
+      ],
+      [
+        "Trinidad and Tobago",
+        "TT",
+        "Republic of Trinidad and Tobago",
+        "Trinidad & Tobago",
+        "TRI",
+        "TTO"
       ]
     ],
     "reject": [
-      "Tim Cook",
-      "Bill Gates"
+      "Tasmania"
     ],
-    "explanation": "Steve Jobs, Steve Wozniak and Ronald Wayne.",
-    "source": "https://en.wikipedia.org/wiki/Apple_Inc.",
-    "bankId": "hand-co-founder-of-apple",
-    "ease": 94
+    "explanation": "12 answers, including Turkey, Thailand, Tunisia, Tanzania, Taiwan, Tajikistan.",
+    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
+    "bankId": "country-letter-t",
+    "ease": 91.7
   },
   {
     "id": "2026-12-26-r04",
     "date": "2026-12-26",
     "round": 4,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A team in the Six Nations rugby championship",
+    "category": "geography",
+    "question": "A national capital city beginning with L",
     "answers": [
-      "France",
-      "Italy",
-      "England",
-      "Scotland",
-      "Wales",
-      "Ireland"
+      [
+        "London",
+        "Augusta",
+        "Lunden",
+        "LDN",
+        "Londinium",
+        "Trinovantum",
+        "Big Smoke",
+        "Lond.",
+        "Londinio",
+        "Kaerlud",
+        "Karelundein",
+        "Llan Dian",
+        "Llyn Dain",
+        "Loñ",
+        "Lon.",
+        "Loñ.",
+        "Londini",
+        "Londiniensium",
+        "Londinion",
+        "London U.K.",
+        "London UK",
+        "Loniniensi",
+        "Lundenburgh",
+        "Lundenburh",
+        "Lundenwic",
+        "the Big Smoke"
+      ],
+      [
+        "Lisbon",
+        "Lisboa"
+      ],
+      [
+        "Lima",
+        "City of the Kings"
+      ],
+      [
+        "Ljubljana",
+        "Aemona",
+        "Labacum",
+        "Lublana",
+        "Laibach"
+      ],
+      [
+        "Luanda",
+        "Loanda",
+        "Saint Paul of Loanda",
+        "Saint Paul of Luanda",
+        "São Paulo da Assunção de Loanda",
+        "Sao Paulo de Loanda",
+        "São Paulo de Loanda",
+        "St Paul of Loanda",
+        "St Paul of Luanda",
+        "St. Paul of Loanda",
+        "St. Paul of Luanda"
+      ],
+      [
+        "Luxembourg City",
+        "Luxembourg",
+        "Luxemburg",
+        "City of Luxembourg"
+      ],
+      "Lusaka",
+      [
+        "Lomé",
+        "Lome"
+      ],
+      "Libreville",
+      [
+        "La Paz",
+        "Chuqi Yapu",
+        "Chuqiyapu",
+        "Nuestra Señora de La Paz"
+      ],
+      "Lilongwe",
+      "Lobamba"
     ],
-    "reject": [
-      "Argentina",
-      "South Africa"
-    ],
-    "explanation": "England, France, Ireland, Italy, Scotland and Wales.",
-    "source": "https://en.wikipedia.org/wiki/Six_Nations_Championship",
-    "bankId": "hand-team-in-the-six-nations-rugby-championship",
-    "ease": 93.7
+    "explanation": "12 answers, including London, Lisbon, Lima, Ljubljana, Luanda, Luxembourg City.",
+    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
+    "bankId": "capital-letter-l",
+    "ease": 89.3
   },
   {
     "id": "2026-12-26-r05",
     "date": "2026-12-26",
     "round": 5,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film starring Will Smith",
+    "category": "words",
+    "question": "A letter of the Greek alphabet",
     "answers": [
-      [
-        "Independence Day",
-        "ID4"
-      ],
-      "Suicide Squad",
-      [
-        "Men in Black",
-        "MIB"
-      ],
-      [
-        "Aladdin",
-        "Aladdin 2019",
-        "Aladdin remake",
-        "Disney's Aladdin remake"
-      ],
-      "I Am Legend",
-      [
-        "The Pursuit of Happyness",
-        "Pursuit of Happyness"
-      ],
-      "I, Robot",
-      [
-        "Men in Black II",
-        "Men in Black 2",
-        "MIB 2"
-      ],
-      [
-        "Men in Black 3",
-        "Men in Black III",
-        "MIB3",
-        "MIB³"
-      ],
-      "Hancock",
-      "Hitch",
-      "Bad Boys",
-      "Wild Wild West",
-      "After Earth",
-      "Seven Pounds",
-      "Enemy of the State",
-      [
-        "Bad Boys for Life",
-        "Bad Boys 3",
-        "Bad Boys III"
-      ],
-      "Ali",
-      "Focus",
-      "Bad Boys II",
-      "Collateral Beauty",
-      [
-        "Bad Boys: Ride or Die",
-        "Bad Boys 4",
-        "Bad Boys IV",
-        "Bad Boys",
-        "Ride or Die"
-      ],
-      "King Richard",
-      "Gemini Man",
-      "Jersey Girl",
-      [
-        "Anchorman 2: The Legend Continues",
-        "Anchorman 2",
-        "Anchorman 2: The Legend of Continues",
-        "The Legend Continues"
-      ],
-      [
-        "The Legend of Bagger Vance",
-        "Legend of Bagger Vance"
-      ],
-      "Concussion",
-      "Winter's Tale",
-      "Made in America",
-      "Bright",
-      "Six Degrees of Separation",
-      "Emancipation",
-      "Where the Day Takes You",
-      "Welcome to Hollywood",
-      "Rockin' Through the Decades",
-      "Shark Tale",
-      "Spies in Disguise"
+      "Pi",
+      "Alpha",
+      "Beta",
+      "Gamma",
+      "Theta",
+      "Phi",
+      "Omega",
+      "Omicron",
+      "Tau",
+      "Epsilon",
+      "Zeta",
+      "Kappa",
+      "Lambda",
+      "Eta",
+      "Iota",
+      "Rho",
+      "Sigma",
+      "Upsilon",
+      "Delta",
+      "Mu",
+      "Nu",
+      "Xi",
+      "Chi",
+      "Psi"
     ],
     "reject": [
-      "Aftermath"
+      "Digamma"
     ],
-    "explanation": "36 answers, including Independence Day, Suicide Squad, Men in Black, Aladdin, I Am Legend, The Pursuit of Happyness.",
-    "source": "https://en.wikipedia.org/wiki/Will_Smith_filmography",
-    "bankId": "actor-will-smith",
-    "ease": 90.7
+    "explanation": "24 answers, including Pi, Alpha, Beta, Gamma, Theta, Phi.",
+    "source": "https://en.wikipedia.org/wiki/Greek_alphabet",
+    "bankId": "hand-letter-of-the-greek-alphabet",
+    "ease": 84
   },
   {
     "id": "2026-12-26-r06",
     "date": "2026-12-26",
     "round": 6,
     "difficulty": "medium",
-    "category": "history",
-    "question": "A queen regnant of England or Britain",
+    "category": "geography",
+    "question": "A country in Scandinavia",
     "answers": [
-      "Elizabeth II",
-      "Elizabeth I",
-      [
-        "Mary I",
-        "Bloody Mary"
-      ],
-      [
-        "Lady Jane Grey",
-        "Jane Grey",
-        "Jane"
-      ],
-      "Mary II",
-      [
-        "Anne",
-        "Queen Anne"
-      ],
-      [
-        "Victoria",
-        "Queen Victoria"
-      ],
-      [
-        "Matilda",
-        "Empress Matilda"
-      ]
+      "Norway",
+      "Sweden",
+      "Denmark"
     ],
-    "reject": [
-      "Catherine of Aragon",
-      "Anne Boleyn"
-    ],
-    "explanation": "Elizabeth II, Elizabeth I, Mary I, Lady Jane Grey, Mary II, Anne, Victoria and Matilda.",
-    "source": "https://en.wikipedia.org/wiki/Monarchy_of_the_United_Kingdom",
-    "bankId": "hand-queen-regnant-of-england-or-britain",
-    "ease": 90.7
+    "explanation": "Denmark, Norway and Sweden. Finland and Iceland are Nordic, not strictly Scandinavian.",
+    "source": "https://en.wikipedia.org/wiki/Scandinavia",
+    "bankId": "hand-country-in-scandinavia",
+    "ease": 80.7
   },
   {
     "id": "2026-12-26-r07",
     "date": "2026-12-26",
     "round": 7,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A Teletubby",
+    "category": "sport & games",
+    "question": "A Formula One world champion between 2005 and 2025",
     "answers": [
-      "Tinky Winky",
-      "Dipsy",
       [
-        "Laa-Laa",
-        "Laa Laa",
-        "LaaLaa"
+        "Fernando Alonso",
+        "Alonso"
       ],
-      "Po"
+      [
+        "Lewis Hamilton",
+        "Hamilton"
+      ],
+      [
+        "Max Verstappen",
+        "Verstappen"
+      ],
+      [
+        "Sebastian Vettel",
+        "Vettel"
+      ],
+      [
+        "Kimi Räikkönen",
+        "Raikkonen",
+        "Kimi Raikkonen"
+      ],
+      [
+        "Jenson Button",
+        "Button"
+      ],
+      "Nico Rosberg",
+      [
+        "Lando Norris",
+        "Norris"
+      ]
     ],
     "reject": [
-      "Noo-Noo"
+      "Michael Schumacher"
     ],
-    "explanation": "Tinky Winky, Dipsy, Laa-Laa and Po.",
-    "source": "https://en.wikipedia.org/wiki/Teletubbies",
-    "bankId": "hand-teletubby",
-    "ease": 86.7
+    "explanation": "Alonso, Räikkönen, Hamilton, Button, Vettel, Nico Rosberg, Verstappen and, in 2025, Lando Norris.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
+    "bankId": "hand-formula-one-world-champion-between-2005-and-2025",
+    "ease": 75
   },
   {
     "id": "2026-12-26-r08",
@@ -298,794 +381,634 @@
     "round": 8,
     "difficulty": "medium",
     "category": "sport & games",
-    "question": "A hand in poker",
+    "question": "A country that has won the Rugby World Cup",
     "answers": [
-      "Straight flush",
-      "Two pair",
-      "High card",
-      "Royal flush",
       [
-        "Four of a kind",
-        "Quads"
-      ],
-      "Full house",
-      "Flush",
-      "Straight",
-      [
-        "Three of a kind",
-        "Trips",
-        "Set"
+        "Australia",
+        "Wallabies"
       ],
       [
-        "Pair",
-        "One pair"
-      ]
+        "South Africa",
+        "Springboks"
+      ],
+      [
+        "New Zealand",
+        "All Blacks"
+      ],
+      "England"
     ],
-    "explanation": "From a royal flush down to high card.",
-    "source": "https://en.wikipedia.org/wiki/List_of_poker_hands",
-    "bankId": "hand-hand-in-poker",
-    "ease": 85.3
+    "reject": [
+      "Wales",
+      "France",
+      "Ireland"
+    ],
+    "explanation": "Only four: New Zealand, South Africa, Australia and England (2003).",
+    "source": "https://en.wikipedia.org/wiki/Rugby_World_Cup",
+    "bankId": "hand-country-that-has-won-the-rugby-world-cup",
+    "ease": 70.7
   },
   {
     "id": "2026-12-26-r09",
     "date": "2026-12-26",
     "round": 9,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "An event in the decathlon",
+    "category": "music & film",
+    "question": "A member of One Direction",
     "answers": [
-      "Long jump",
-      "High jump",
-      "Pole vault",
-      "Shot put",
       [
-        "Javelin throw",
-        "Javelin"
+        "Harry Styles",
+        "Harry Edward Styles",
+        "Styles",
+        "Harry"
       ],
       [
-        "Discus throw",
-        "Discus"
+        "Zayn Malik",
+        "Zayn",
+        "Zayn Javadd Malik",
+        "Zain Javadd Malik",
+        "ZAYN",
+        "Malik"
       ],
       [
-        "100 metres",
-        "100m",
-        "100 m"
+        "Liam Payne",
+        "Liam James Payne",
+        "Payne",
+        "Liam"
       ],
       [
-        "400 metres",
-        "400m",
-        "400 m"
+        "Louis Tomlinson",
+        "Louis William Tomlinson.",
+        "Louis Troy Austin",
+        "Tomlinson",
+        "Louis"
       ],
       [
-        "1500 metres",
-        "1500m",
-        "1500 m"
-      ],
-      [
-        "110 metres hurdles",
-        "110m hurdles",
-        "Hurdles"
+        "Niall Horan",
+        "Niall James Horan",
+        "Horan",
+        "Niall"
       ]
     ],
-    "reject": [
-      "Triple jump",
-      "Hammer"
-    ],
-    "explanation": "Ten events over two days, from the 100 metres to the 1500 metres.",
-    "source": "https://en.wikipedia.org/wiki/Decathlon",
-    "bankId": "hand-event-in-the-decathlon",
-    "ease": 80
+    "explanation": "Harry Styles, Zayn Malik, Liam Payne, Louis Tomlinson and Niall Horan.",
+    "source": "https://en.wikipedia.org/wiki/One_Direction",
+    "bankId": "band-one-direction",
+    "ease": 65
   },
   {
     "id": "2026-12-26-r10",
     "date": "2026-12-26",
     "round": 10,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A piece of equipment in women's artistic gymnastics",
+    "category": "geography",
+    "question": "A country the Rhône flows through",
     "answers": [
       [
-        "Floor",
-        "Floor exercise"
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
       ],
       [
-        "Balance beam",
-        "Beam"
-      ],
-      [
-        "Uneven bars",
-        "Asymmetric bars"
-      ],
-      "Vault"
+        "Switzerland",
+        "Swiss",
+        "CH",
+        "Confoederatio Helvetica",
+        "SUI",
+        "Swiss Confederation",
+        "CHE",
+        "Schweizerische Eidgenossenschaft"
+      ]
     ],
-    "reject": [
-      "Rings",
-      "Pommel horse"
-    ],
-    "explanation": "Vault, uneven bars, balance beam and floor.",
-    "source": "https://en.wikipedia.org/wiki/Artistic_gymnastics",
-    "bankId": "hand-piece-of-equipment-in-womens-artistic-gymnastics",
-    "ease": 77.3
+    "explanation": "France and Switzerland.",
+    "source": "https://en.wikipedia.org/wiki/Rh%C3%B4ne",
+    "bankId": "river-rhone",
+    "ease": 63.3
   },
   {
     "id": "2026-12-26-r11",
     "date": "2026-12-26",
     "round": 11,
     "difficulty": "hard",
-    "category": "history",
-    "question": "A Vice President of the United States",
+    "category": "words",
+    "question": "A day of the week named after a Norse god",
     "answers": [
-      [
-        "Joe Biden",
-        "Biden",
-        "Joseph Robinette Biden Jr.",
-        "Joseph Biden",
-        "Joseph R. Biden",
-        "Joe R. Biden Jr.",
-        "Joseph R. Biden Jr.",
-        "Joseph Robinette Biden",
-        "JRB",
-        "President Biden",
-        "Uncle Joe",
-        "Diamond Joe",
-        "The Onion's Joe Biden"
-      ],
-      [
-        "Thomas Jefferson",
-        "President Jefferson",
-        "T. Jefferson",
-        "Jefferson"
-      ],
-      [
-        "Harry S. Truman",
-        "Truman",
-        "H. S. Truman",
-        "H. Truman",
-        "Harry S Truman",
-        "Harry Truman",
-        "President Truman"
-      ],
-      [
-        "George H. W. Bush",
-        "George H. Bush",
-        "George H.W. Bush",
-        "George Bush",
-        "President Bush",
-        "Bush 41",
-        "Bush I",
-        "Bush Senior",
-        "Bush Sr.",
-        "G H W Bush",
-        "G. H. W. Bush",
-        "G.H.W. Bush",
-        "George Bush Senior",
-        "George Bush Snr.",
-        "George Bush Sr",
-        "George Bush Sr.",
-        "George H Bush",
-        "George H W",
-        "George H W Bush",
-        "George H. W",
-        "George H. W.",
-        "George H.W.",
-        "George Herbert Bush",
-        "George W. Bush Senior",
-        "GHW Bush",
-        "GHWB",
-        "H W Bush",
-        "H. W. Bush",
-        "H.W. Bush",
-        "Herbert Walker Bush",
-        "President George H. W. Bush",
-        "President George H.W. Bush",
-        "Vice President Bush",
-        "George Herbert Walker Bush",
-        "Bush"
-      ],
-      [
-        "Theodore Roosevelt",
-        "Teddy Roosevelt",
-        "Theodore Roosevelt Jr.",
-        "T. Roosevelt",
-        "Roosevelt"
-      ],
-      [
-        "Richard Nixon",
-        "President Richard Nixon",
-        "R. M. Nixon",
-        "R. Nixon",
-        "Richard Milhous Nixon",
-        "Richard M. Nixon",
-        "Nixon",
-        "Dick Nixon",
-        "Tricky Dick",
-        "President Nixon"
-      ],
-      [
-        "Kamala Harris",
-        "Kamala Devi Harris",
-        "Kamala",
-        "Kamala Devi",
-        "Momala",
-        "Kamala Iyer Harris",
-        "Mrs Emhoff",
-        "Mrs. Emhoff",
-        "Sen. Harris",
-        "Senator Harris",
-        "Vice President Harris",
-        "VP 46",
-        "VP Harris",
-        "VPOTUS46",
-        "Kamala Iyer",
-        "Harris"
-      ],
-      [
-        "John Adams",
-        "J. Adams",
-        "Adams"
-      ],
-      [
-        "Lyndon B. Johnson",
-        "LBJ",
-        "Lyndon Baines Johnson",
-        "Lyndon Johnson",
-        "President Johnson",
-        "L. B. Johnson",
-        "President Lyndon Johnson",
-        "Johnson"
-      ],
-      [
-        "Gerald Ford",
-        "Ford",
-        "Jerry Nixon",
-        "Leslie King",
-        "Leslie Lynch King",
-        "Gerald R. Ford",
-        "President Ford",
-        "G. R. Ford",
-        "Gerald Ford Jr.",
-        "Gerald R. Ford Jr.",
-        "Gerald Rudolph \"Jerry\" Ford Jr.",
-        "Gerald Rudolph Ford Jr.",
-        "Leslie Lynch King Jr.",
-        "Gerald Rudolph Ford"
-      ],
-      [
-        "Calvin Coolidge",
-        "John Calvin Coolidge",
-        "C. Coolidge",
-        "J. C. Coolidge",
-        "John Calvin Coolidge Jr.",
-        "President Coolidge",
-        "Silent Cal",
-        "Silent Cal Coolidge",
-        "Coolidge"
-      ],
-      [
-        "Martin Van Buren",
-        "Buren",
-        "President Van Buren",
-        "Van Buren",
-        "M. van Buren",
-        "Old Kinderhook",
-        "President Martin Van Buren",
-        "President van Buren",
-        "Martin van Ruin",
-        "The Mistletoe Politician",
-        "The Red Fox of Kinderhook",
-        "Maarten van Buren"
-      ],
-      [
-        "Andrew Johnson",
-        "A. Johnson",
-        "President Johnson",
-        "President Andrew Johnson",
-        "Johnson"
-      ],
-      [
-        "John Tyler",
-        "J. Tyler",
-        "John Tyler Jr",
-        "John Tyler Jr.",
-        "President Tyler",
-        "Tyler"
-      ],
-      [
-        "Millard Fillmore",
-        "M. Fillmore",
-        "President Fillmore",
-        "Fillmore"
-      ],
-      [
-        "Al Gore",
-        "Gore",
-        "Albert Gore",
-        "Al Gore Jr.",
-        "Albert Arnold \"Al\" Gore Jr.",
-        "Albert Arnold Gore",
-        "Albert Arnold Gore Jr.",
-        "Albert Gore Jr."
-      ],
-      [
-        "Chester A. Arthur",
-        "Chester Arthur",
-        "C. A. Arthur",
-        "C. Arthur",
-        "President Arthur",
-        "Chester Alan Arthur",
-        "Arthur"
-      ],
-      [
-        "Mike Pence",
-        "VPOTUS",
-        "Congressman Mike Pence",
-        "Governor Mike Pence",
-        "Michael Pence",
-        "Michael Richard \"Mike\" Pence",
-        "Rep. Mike Pence",
-        "Michael Richard Pence",
-        "Governor Pence",
-        "Michael R. Pence",
-        "Pence"
-      ],
-      [
-        "Dick Cheney",
-        "Cheney",
-        "Richard Bruce Chemey"
-      ],
-      [
-        "JD Vance",
-        "J. D. Vance",
-        "J.D. Vance",
-        "James David Vance",
-        "James David Aikins",
-        "J. D. Hamel",
-        "James David Hamel",
-        "James Donald Bowman",
-        "Vance"
-      ],
-      [
-        "Dan Quayle",
-        "J. Danforth Quayle",
-        "James Danforth \"Dan\" Quayle",
-        "James Danforth Quayle",
-        "Quayle"
-      ],
-      [
-        "Walter Mondale",
-        "Fritz Mondale",
-        "Walter Frederick Mondale",
-        "Mondale"
-      ],
-      [
-        "Aaron Burr",
-        "Vice-President Aaron Burr",
-        "Burr"
-      ],
-      [
-        "Charles G. Dawes",
-        "C. G. Dawes",
-        "Charles Dawes",
-        "Charles Gates Dawes",
-        "Chas. G. Dawes",
-        "Dawes"
-      ],
-      [
-        "Hubert Humphrey",
-        "HHH",
-        "Hubert Horatio Humphrey",
-        "Hubert Humphrey Jr.",
-        "Hubert Horatio Humphrey Jr.",
-        "Hubert H. Humphrey",
-        "Humphrey"
-      ],
-      [
-        "Nelson Rockefeller",
-        "Nelson A. Rockefeller",
-        "Nelson Aldrich Rockefeller",
-        "Rockefeller"
-      ],
-      [
-        "John C. Calhoun",
-        "John Calhoun",
-        "John Caldwell Calhoun",
-        "Calhoun"
-      ],
-      [
-        "Spiro Agnew",
-        "Spiro T. Agnew",
-        "Spiro Theodore Agnew",
-        "Agnew"
-      ],
-      [
-        "Henry A. Wallace",
-        "Henry Wallace",
-        "Henry Agard Wallace",
-        "Vice President Henry Wallace",
-        "Vice President Wallace",
-        "Wallace"
-      ],
-      [
-        "Alben W. Barkley",
-        "Alben Barkley",
-        "Alben William Barkley",
-        "Barkley"
-      ],
-      [
-        "John Nance Garner",
-        "John Garner",
-        "John Nance Garner III",
-        "John N. Garner",
-        "John Nance \"Cactus Jack\" Garner",
-        "John Nance Garner IV",
-        "Garner"
-      ],
-      [
-        "Elbridge Gerry",
-        "Elbridge Thomas Gerry",
-        "Gerry"
-      ],
-      [
-        "Daniel D. Tompkins",
-        "Daniel Tompkins",
-        "Vice President Tompkins",
-        "Tompkins"
-      ],
-      [
-        "Thomas R. Marshall",
-        "Thomas Marshall",
-        "Thomas Riley Marshall",
-        "Marshall"
-      ],
-      [
-        "George Clinton",
-        "Clinton"
-      ],
-      [
-        "Charles Curtis",
-        "Curtis"
-      ],
-      [
-        "Hannibal Hamlin",
-        "Hamlin"
-      ],
-      [
-        "William R. King",
-        "William Rufus de Vane King",
-        "William Rufus DeVane King",
-        "King"
-      ],
-      [
-        "Richard Mentor Johnson",
-        "Richard Johnson",
-        "Richard M. Johnson",
-        "Johnson"
-      ],
-      [
-        "John C. Breckinridge",
-        "John Cabell Breckinridge",
-        "J. C. Breckinridge",
-        "John Breckinridge",
-        "Breckinridge"
-      ],
-      [
-        "Henry Wilson",
-        "Jeremiah Jones Colbath",
-        "Wilson"
-      ],
-      [
-        "Charles W. Fairbanks",
-        "Charles Fairbanks",
-        "Charles Warren Fairbanks",
-        "Fairbanks"
-      ],
-      [
-        "George M. Dallas",
-        "George Dallas",
-        "George Mifflin Dallas",
-        "George Miffin Dallas",
-        "Dallas"
-      ],
-      [
-        "Levi P. Morton",
-        "Levi Morton",
-        "Levi Parsons Morton",
-        "Morton"
-      ],
-      [
-        "William A. Wheeler",
-        "William Wheeler",
-        "William Almon Wheeler",
-        "Wheeler"
-      ],
-      [
-        "Garret Hobart",
-        "Garret A. Hobart",
-        "Garret Augustus Hobart",
-        "Hobart"
-      ],
-      [
-        "Thomas A. Hendricks",
-        "Thomas Andrews Hendricks",
-        "Thomas Hendricks",
-        "Hendricks"
-      ],
-      [
-        "Schuyler Colfax",
-        "Schuyler Colfax Jr.",
-        "Colfax"
-      ],
-      [
-        "Adlai Stevenson I",
-        "Adlai E. Stevenson",
-        "Adlai E. Stevenson I",
-        "Adlai Ewing Stevenson",
-        "Adlai Ewing Stevenson I",
-        "Adlai Stevenson"
-      ],
-      [
-        "James S. Sherman",
-        "James Sherman",
-        "James Schoolcraft Sherman",
-        "Sherman"
-      ]
+      "Tuesday",
+      "Thursday",
+      "Friday",
+      "Wednesday"
     ],
     "reject": [
-      "George W. Bush",
-      "Andrew Jackson",
-      "John Turner"
+      "Saturday",
+      "Sunday",
+      "Monday"
     ],
-    "explanation": "59 answers, including Joe Biden, Thomas Jefferson, Harry S. Truman, George H. W. Bush, Theodore Roosevelt, Richard Nixon.",
-    "source": "https://en.wikipedia.org/wiki/Vice_President_of_the_United_States",
-    "bankId": "office-a-vice-president-of-the-united-states",
-    "ease": 70
+    "explanation": "Tuesday (Týr), Wednesday (Odin), Thursday (Thor) and Friday (Frigg).",
+    "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+    "bankId": "hand-day-of-the-week-named-after-a-norse-god",
+    "ease": 53.3
   },
   {
     "id": "2026-12-26-r12",
     "date": "2026-12-26",
     "round": 12,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Paraguay",
+    "category": "books",
+    "question": "A book by Stephen King",
     "answers": [
+      "It",
+      "The Shining",
+      "Carrie",
+      "The Stand",
+      "Misery",
       [
-        "Brazil",
-        "BR",
-        "Federative Republic of Brazil",
-        "Brasil",
-        "BRA"
+        "'Salem's Lot",
+        "Salem's Lot"
+      ],
+      "The Green Mile",
+      "Pet Sematary",
+      "The Dead Zone",
+      "Firestarter",
+      "11/22/63",
+      "Cujo",
+      "Cell",
+      "Christine",
+      "Under the Dome",
+      "The Eyes of the Dragon",
+      "Needful Things",
+      "The Long Walk",
+      "The Running Man",
+      "Bag of Bones",
+      [
+        "The Dark Tower: The Gunslinger",
+        "The Gunslinger",
+        "The Dark Tower"
       ],
       [
-        "Argentina",
-        "ARG",
-        "Argentine Republic",
-        "AR",
-        "Republic of Argentina",
-        "Republica Argentina"
+        "Doctor Sleep",
+        "Dr. Sleep"
+      ],
+      "Thinner",
+      "Night Shift",
+      "The Tommyknockers",
+      "Rage",
+      "Dreamcatcher",
+      "The Dark Half",
+      "Dolores Claiborne",
+      "Different Seasons",
+      "Hearts in Atlantis",
+      "Mr. Mercedes",
+      [
+        "Everything's Eventual",
+        "Everything's Eventual: 14 Dark Tales"
+      ],
+      "Gerald's Game",
+      "Desperation",
+      "The Girl Who Loved Tom Gordon",
+      "Insomnia",
+      "Lisey's Story",
+      [
+        "The Dark Tower II: The Drawing of the Three",
+        "The Dark Tower II",
+        "The Drawing of the Three"
       ],
       [
-        "Bolivia",
-        "Plurinational State of Bolivia",
-        "Republic of Bolivia",
-        "BO",
-        "BOL"
-      ]
+        "Cycle of the Werewolf",
+        "The Argent family"
+      ],
+      [
+        "Rita Hayworth and Shawshank Redemption",
+        "The Shawshank Redemption",
+        "Hope Springs Eternal",
+        "Shawshank Redemption"
+      ],
+      "The Talisman",
+      [
+        "The Dark Tower IV: Wizard and Glass",
+        "Wizard and Glass",
+        "The Dark Tower IV"
+      ],
+      [
+        "The Body",
+        "Fall from Innocence"
+      ],
+      [
+        "The Dark Tower: The Wind Through the Keyhole",
+        "The Wind Through the Keyhole",
+        "The Dark Tower"
+      ],
+      "Rose Madder",
+      "Skeleton Crew",
+      [
+        "The Dark Tower III: The Waste Lands",
+        "The Dark Tower III",
+        "The Waste Lands"
+      ],
+      [
+        "Black House",
+        "Talisman 2"
+      ],
+      [
+        "The Dark Tower V: Wolves of the Calla",
+        "The Dark Tower V",
+        "Wolves of the Calla"
+      ],
+      "Blaze",
+      "Duma Key",
+      "Full Dark, No Stars",
+      "From a Buick 8",
+      "Joyland",
+      [
+        "The Dark Tower VII: The Dark Tower",
+        "The Dark Tower",
+        "The Dark Tower VII"
+      ],
+      [
+        "The Dark Tower VI: Song of Susannah",
+        "Song of Susannah",
+        "The Dark Tower VI"
+      ],
+      "Roadwork",
+      "Nightmares & Dreamscapes",
+      "Just After Sunset",
+      "The Mist",
+      "Finders Keepers",
+      "Four Past Midnight",
+      "Children of the Corn",
+      "Revival",
+      "End of Watch",
+      "The Institute",
+      [
+        "The Colorado Kid",
+        "Colorado Kid"
+      ],
+      [
+        "Apt Pupil",
+        "Summer of Corruption"
+      ],
+      "The Regulators",
+      "The Outsider",
+      "1408",
+      "The Bazaar of Bad Dreams",
+      "Billy Summers",
+      [
+        "You Like It Darker",
+        "You Like It Darker: Stories"
+      ],
+      "The Little Sisters of Eluria",
+      "Sleeping Beauties",
+      "The Langoliers",
+      "The Man in the Black Suit",
+      "I Am the Doorway",
+      "Elevation",
+      "Later",
+      "Riding the Bullet",
+      "American Vampire",
+      "The Mangler",
+      "The Boogeyman",
+      "If It Bleeds",
+      [
+        "The Breathing Method",
+        "A Winter's Tale"
+      ],
+      "The Monkey",
+      "The Jaunt",
+      "Jerusalem's Lot",
+      "The Ledge",
+      "Secret Window, Secret Garden",
+      "Trucks",
+      "Gwendy's Button Box",
+      "Here There Be Tygers",
+      "The Plant",
+      "Quitters, Inc.",
+      "Mile 81",
+      "Autopsy Room Four",
+      "The Lawnmower Man",
+      "Battleground",
+      "One for the Road",
+      "Fairy Tale",
+      "In the Tall Grass",
+      "Mrs. Todd's Shortcut",
+      "The Wedding Gig",
+      "Sometimes They Come Back",
+      "The Gingerbread Girl",
+      "Dolan's Cadillac",
+      "Big Driver",
+      "The Library Policeman",
+      "Word Processor of the Gods",
+      "The Woman in the Room",
+      "Graveyard Shift",
+      "Holly",
+      "The Last Rung on the Ladder",
+      [
+        "Lunch at the Gotham Café",
+        "Gotham Cafe",
+        "Gotham Café",
+        "Lunch at the Gotham Cafe"
+      ],
+      [
+        "The Death of Jack Hamilton",
+        "Death of Jack Hamilton"
+      ],
+      "Cain Rose Up",
+      "Willa",
+      "Ur",
+      "Six Stories",
+      "1922",
+      "Fair Extension",
+      "The Bachman Books",
+      "The Night Flier",
+      "Blockade Billy",
+      "The Ballad of the Flexible Bullet",
+      "Strawberry Spring",
+      "The End of the Whole Mess",
+      "The Man Who Loved Flowers",
+      "In the Deathroom",
+      "Gray Matter",
+      "Suffer the Little Children",
+      "Never Flinch",
+      "The Raft",
+      [
+        "The Reach",
+        "Do The Dead Sing?"
+      ],
+      "People, Places and Things",
+      "Legends",
+      "Luckey Quarter",
+      "The Things They Left Behind",
+      "The Sun Dog",
+      "A Good Marriage",
+      "All That You Love Will Be Carried Away",
+      "Night Surf",
+      "Gramma",
+      "The House on Maple Street",
+      "Home Delivery",
+      "Harvey's Dream",
+      "Survivor Type",
+      "Crouch End",
+      "N.",
+      "The Road Virus Heads North",
+      "The Fifth Step",
+      [
+        "Other Worlds Than These",
+        "Talisman 3"
+      ],
+      "Premium Harmony",
+      "Stationary Bike",
+      "Squad D",
+      "A Face in the Crowd",
+      "Ayana",
+      "Morning Deliveries",
+      "The Doctor's Case",
+      [
+        "Paranoid: A Chant",
+        "A Chant"
+      ],
+      "Chattery Teeth",
+      "The Cat from Hell",
+      "Sneakers",
+      "The Moving Finger",
+      "Umney's Last Case",
+      "You Know They Got a Hell of a Band",
+      "The Man Who Would Not Shake Hands",
+      "Dedication",
+      "L. T.'s Theory of Pets",
+      "Morality",
+      "Popsy",
+      "Rainy Season",
+      "Sorry, Right Number",
+      "The New York Times at Special Bargain Rates",
+      "Gwendy's Final Task",
+      "Two Talented Bastids",
+      "The Dune",
+      [
+        "Weeds",
+        "The Lonesome Death of Jordy Verrill"
+      ],
+      [
+        "I Know What You Need",
+        "I know What You Need"
+      ],
+      "Memory",
+      "Slade",
+      "A Very Tight Place",
+      "Beachworld",
+      "Graduation Afternoon",
+      "That Feeling, You Can Only Say What It Is in French",
+      "Heroes for Hope",
+      "Mute",
+      "My Pretty Pony",
+      "Nona",
+      "Rest Stop",
+      "The Fifth Quarter",
+      "The Reaper's Image",
+      "The Ten O'Clock People",
+      "Uncle Otto's Truck",
+      "Under the Weather",
+      "The Crate",
+      [
+        "Herman Wouk Is Still Alive",
+        "Herman Wouk is Still Alive"
+      ],
+      "The Old Dude's Ticker",
+      "The Night of the Tiger",
+      [
+        "Dark Visions",
+        "Night Visions 5"
+      ],
+      [
+        "Big Wheels: A Tale of the Laundry Game",
+        "Big Wheels: A Tale of the Laundry Game (Milkman No. 2)",
+        "Big Wheels",
+        "A Tale of the Laundry Game"
+      ],
+      "For Owen",
+      "It Grows on You",
+      "The Beggar and the Diamond",
+      "The Blue Air Compressor",
+      "The Bone Church",
+      "The Gunslinger",
+      "The Gunslinger and the Dark Man",
+      "Red Screen",
+      "Willie the Weirdo",
+      "The Answer Man",
+      "The Dreamers",
+      "The Oracle and the Mountains",
+      "The Reploids",
+      "The Slow Mutants",
+      "The Way Station",
+      "Throttle",
+      "The Dark Man",
+      "Guns",
+      "Nightmares in the Sky",
+      "That Bus Is Another World",
+      "Bad Little Kid",
+      "Batman and Robin Have an Altercation",
+      "A Death",
+      "Mister Yummy",
+      "Afterlife",
+      "Tommy",
+      "Obits",
+      "Summer Thunder",
+      "The Little Green God of Agony",
+      "Drunken Fireworks",
+      "Cookie Jar",
+      "Rat",
+      "Secret Windows",
+      [
+        "Before the Play",
+        "The Shining Prologue"
+      ],
+      [
+        "After the Play",
+        "The Shining Epilogue"
+      ],
+      "Brooklyn August",
+      "Road Rage",
+      "The New Lieutenant's Rap",
+      "Laurie",
+      "The Music Room",
+      "The Turbulence Expert",
+      "Never Look Behind You",
+      "Stud City",
+      "The Revenge of Lard Ass Hogan",
+      "Rattlesnakes",
+      "Finn",
+      "The End Times",
+      "The Revelations of 'Becka Paulson",
+      "On Slide Inn Road",
+      "The Glass Floor"
     ],
-    "explanation": "3 neighbours: Brazil, Argentina and Bolivia.",
-    "source": "https://en.wikipedia.org/wiki/Paraguay",
-    "bankId": "borders-paraguay",
-    "ease": 63.3
+    "reject": [
+      "Bleak House",
+      "Boy",
+      "The Dream",
+      "After the Ball",
+      "The Long War",
+      "Skeleton Key"
+    ],
+    "explanation": "257 answers, including It, The Shining, Carrie, The Stand, Misery, 'Salem's Lot.",
+    "source": "https://en.wikipedia.org/wiki/Stephen_King_bibliography",
+    "bankId": "author-stephen-king",
+    "ease": 51.7
   },
   {
     "id": "2026-12-26-r13",
     "date": "2026-12-26",
     "round": 13,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A US state capital",
+    "category": "food & drink",
+    "question": "An ingredient in a classic margarita",
     "answers": [
-      "Boston",
-      "Atlanta",
-      "Honolulu",
-      "Denver",
-      "Indianapolis",
-      "Salt Lake City",
-      "Oklahoma City",
-      "Dover",
-      "Cheyenne",
-      "Pierre",
-      "Montgomery",
-      "Juneau",
-      "Phoenix",
-      "Little Rock",
-      "Sacramento",
-      "Hartford",
-      "Tallahassee",
-      "Boise",
-      "Springfield",
-      "Des Moines",
-      "Topeka",
-      "Frankfort",
-      "Baton Rouge",
-      "Augusta",
-      "Annapolis",
-      "Lansing",
+      "Salt",
+      "Tequila",
       [
-        "Saint Paul",
-        "St Paul",
-        "St. Paul"
+        "Triple sec",
+        "Cointreau",
+        "Orange liqueur"
       ],
-      "Jackson",
-      "Jefferson City",
-      "Helena",
-      "Lincoln",
-      "Carson City",
-      "Concord",
-      "Trenton",
-      "Santa Fe",
-      "Albany",
-      "Raleigh",
-      "Bismarck",
-      "Columbus",
-      "Salem",
-      "Harrisburg",
-      "Providence",
-      "Columbia",
-      "Nashville",
-      "Austin",
-      "Montpelier",
-      "Richmond",
-      "Olympia",
-      "Charleston",
-      "Madison"
+      [
+        "Lime",
+        "Lime juice"
+      ]
     ],
     "reject": [
-      "New York City",
-      "Los Angeles",
-      "Chicago",
-      "Houston",
-      "Seattle",
-      "Miami",
-      "Las Vegas",
-      "Philadelphia",
-      "Colombia",
-      "Colombo",
-      "Atlantic"
+      "Vodka",
+      "Rum"
     ],
-    "explanation": "50 answers, including Boston, Atlanta, Honolulu, Denver, Indianapolis, Salt Lake City.",
-    "source": "https://en.wikipedia.org/wiki/List_of_capitals_in_the_United_States",
-    "bankId": "hand-us-state-capital",
-    "ease": 60
+    "explanation": "Tequila, triple sec and lime juice, with salt on the rim.",
+    "source": "https://en.wikipedia.org/wiki/Margarita",
+    "bankId": "hand-ingredient-in-a-classic-margarita",
+    "ease": 45
   },
   {
     "id": "2026-12-26-r14",
     "date": "2026-12-26",
     "round": 14,
     "difficulty": "hard",
-    "category": "books",
-    "question": "A book by Mark Twain",
+    "category": "history",
+    "question": "One of the original Thirteen Colonies that became the US",
     "answers": [
-      [
-        "The Adventures of Tom Sawyer",
-        "Tom Sawyer"
-      ],
-      [
-        "Adventures of Huckleberry Finn",
-        "Huckleberry Finn",
-        "The Adventures of Huckleberry Finn"
-      ],
-      "The Prince and the Pauper",
-      "A Connecticut Yankee in King Arthur's Court",
-      "The Mysterious Stranger",
-      "Tom Sawyer, Detective",
-      [
-        "Pudd'nhead Wilson",
-        "The Tragedy of Pudd'nhead Wilson",
-        "Puddinhead Wilson"
-      ],
-      "Letters from the Earth",
-      "The Celebrated Jumping Frog of Calaveras County",
-      "Roughing It",
-      "The War Prayer",
-      [
-        "The Gilded Age: A Tale of Today",
-        "The Gilded Age",
-        "A Tale of Today"
-      ],
-      [
-        "Extracts from Adam's Diary",
-        "Extracts from Adam’s Diary"
-      ],
-      "Eve's Diary",
-      "A Tramp Abroad",
-      "A Murder, a Mystery, and a Marriage",
-      "Following the Equator",
-      "The Stolen White Elephant",
-      "The American Claimant",
-      "A Literary Nightmare",
-      "Is He Dead?",
-      "A Dog's Tale",
-      "The Man That Corrupted Hadleyburg",
-      "Concerning the Jews",
-      "1601",
-      "Sketches New and Old",
-      "Cannibalism in the Cars",
-      "Christian Science",
-      "What Is Man?",
-      "Mark Twain's (Burlesque) Autobiography and First Romance",
-      "Letters from Hawaii",
-      [
-        "Advice for Good Little Girls",
-        "Advice to Little Girls"
-      ],
-      "Luck",
-      "Merry Tales",
-      "My Platonic Sweetheart",
-      "The $30,000 Bequest and Other Stories",
-      "The Private History of a Campaign That Failed",
-      [
-        "A Double Barrelled Detective Story",
-        "A Double-Barrelled Detective Story"
-      ],
-      "Jap Herron",
-      "The Curious Republic of Gondour",
-      "Hellfire Hotchkiss",
-      "Mark Twain's Library of Humor",
-      "Old Times on the Mississippi",
-      "Life on the Mississippi",
-      [
-        "The Innocents Abroad",
-        "Innocents Abroad"
-      ],
-      [
-        "Personal Recollections of Joan of Arc",
-        "Joan of Arc"
-      ],
-      "Tom Sawyer Abroad",
-      [
-        "Autobiography of Mark Twain",
-        "Mark Twain's Autobiography"
-      ],
-      "Captain Stormfield's Visit to Heaven"
+      "Pennsylvania",
+      "Virginia",
+      "New Jersey",
+      "Massachusetts",
+      "Maryland",
+      "Connecticut",
+      "Delaware",
+      "South Carolina",
+      "North Carolina",
+      "New Hampshire",
+      "Rhode Island",
+      "Georgia",
+      "New York"
     ],
-    "explanation": "43 answers, including The Adventures of Tom Sawyer, Adventures of Huckleberry Finn, The Prince and the Pauper, A Connecticut Yankee in King Arthur's Court, The Mysterious Stranger, Tom Sawyer, Detective.",
-    "source": "https://en.wikipedia.org/wiki/Mark_Twain_bibliography",
-    "bankId": "author-mark-twain",
-    "ease": 50
+    "reject": [
+      "Florida",
+      "Maine",
+      "Vermont"
+    ],
+    "explanation": "From Delaware, the first state, to Rhode Island, the last of the thirteen.",
+    "source": "https://en.wikipedia.org/wiki/Thirteen_Colonies",
+    "bankId": "hand-one-of-the-original-thirteen-colonies-that-became-the-us",
+    "ease": 36.7
   },
   {
     "id": "2026-12-26-r15",
     "date": "2026-12-26",
     "round": 15,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Ecuador",
+    "category": "music & film",
+    "question": "A film directed by Tim Burton",
     "answers": [
+      "Alice in Wonderland",
+      "Charlie and the Chocolate Factory",
+      "Batman",
       [
-        "Colombia",
-        "Colombiá",
-        "Republic of Colombia",
-        "The Republic of Colombia",
-        "COL",
-        "CO"
+        "Corpse Bride",
+        "The Corpse Bride",
+        "Tim Burton's Corpse Bride"
       ],
+      "Batman Returns",
+      "Edward Scissorhands",
       [
-        "Peru",
-        "PE",
-        "Republic of Peru",
-        "Republica del Peru",
-        "PER",
-        "República del Perú"
-      ]
+        "Sweeney Todd: The Demon Barber of Fleet Street",
+        "Sweeney Todd",
+        "The Demon Barber of Fleet Street"
+      ],
+      "Sleepy Hollow",
+      [
+        "Beetlejuice",
+        "Beetle Juice"
+      ],
+      "Big Fish",
+      "Planet of the Apes",
+      "Ed Wood",
+      "Mars Attacks!",
+      "Dumbo",
+      "Frankenweenie",
+      "Dark Shadows",
+      "Big Eyes",
+      "Miss Peregrine's Home for Peculiar Children",
+      [
+        "Beetlejuice Beetlejuice",
+        "Beetlejuice 2"
+      ],
+      "Vincent",
+      "Pee-wee's Big Adventure",
+      "Hansel and Gretel",
+      [
+        "The Island of Doctor Agor",
+        "Island of Doctor Agor"
+      ],
+      "Stalk of the Celery Monster",
+      "Luau"
     ],
-    "reject": [
-      "Colombo",
-      "Columbia"
-    ],
-    "explanation": "2 neighbours: Colombia and Peru.",
-    "source": "https://en.wikipedia.org/wiki/Ecuador",
-    "bankId": "borders-ecuador",
-    "ease": 48.3
+    "explanation": "26 answers, including Alice in Wonderland, Charlie and the Chocolate Factory, Batman, Corpse Bride, Batman Returns, Edward Scissorhands.",
+    "source": "https://en.wikipedia.org/wiki/Tim_Burton_filmography",
+    "bankId": "director-tim-burton",
+    "ease": 35
   },
   {
     "id": "2026-12-26-r16",
@@ -1093,61 +1016,275 @@
     "round": 16,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "An album by Drake",
+    "question": "A film directed by Alfred Hitchcock",
     "answers": [
-      "Scorpion",
-      "Take Care",
-      "Views",
-      "Thank Me Later",
-      "Certified Lover Boy",
-      "Nothing Was the Same",
-      "If You're Reading This It's Too Late",
-      "For All the Dogs",
-      "Honestly, Nevermind",
-      "Her Loss",
       [
-        "More Life",
-        "More Life: A Playlist by October Firm"
+        "Psycho",
+        "Alfred Hitchcock's Psycho",
+        "Psycho 1960"
       ],
-      "What a Time to Be Alive",
-      "Dark Lane Demo Tapes",
+      "Vertigo",
+      "Rebecca",
+      "Rear Window",
       [
-        "Some Sexy Songs 4 U",
-        "$ome $exy $ongs 4 U"
+        "The Birds",
+        "Birds"
       ],
-      "So Far Gone",
-      "Iceman",
-      "Comeback Season",
-      "Room for Improvement",
-      "Care Package",
-      "Habibti",
-      "Maid of Honour",
+      "North by Northwest",
       [
-        "For All the Dogs Scary Hours Edition",
-        "Scary Hours 3"
+        "The 39 Steps",
+        "39 Steps",
+        "The Thirty Nine Steps",
+        "The Thirty-nine Steps",
+        "Thirty-nine Steps"
       ],
-      "100 Gigs"
+      "Topaz",
+      "Rope",
+      "Shadow of a Doubt",
+      "Dial M for Murder",
+      "Notorious",
+      [
+        "The Man Who Knew Too Much",
+        "Man Who Knew Too Much"
+      ],
+      "Spellbound",
+      [
+        "The Lady Vanishes",
+        "Lady Vanishes"
+      ],
+      "To Catch a Thief",
+      "Strangers on a Train",
+      "Marnie",
+      "Suspicion",
+      "Frenzy",
+      "Foreign Correspondent",
+      "Torn Curtain",
+      "Family Plot",
+      [
+        "The Trouble with Harry",
+        "Trouble with Harry"
+      ],
+      [
+        "The Lodger: A Story of the London Fog",
+        "The Lodger",
+        "Lodger",
+        "Lodger: A Story of the London Fog",
+        "The Case of Jonathan Drew",
+        "A Story of the London Fog"
+      ],
+      [
+        "The Paradine Case",
+        "Paradine Case"
+      ],
+      [
+        "The Wrong Man",
+        "Wrong Man"
+      ],
+      "Lifeboat",
+      "Stage Fright",
+      "I Confess",
+      "Jamaica Inn",
+      "Blackmail",
+      "Under Capricorn",
+      [
+        "Saboteur",
+        "Sabotör"
+      ],
+      [
+        "Mr. & Mrs. Smith",
+        "Mr. and Mrs. Smith"
+      ],
+      [
+        "Young and Innocent",
+        "The Girl Was Young"
+      ],
+      "Murder!",
+      [
+        "Sabotage",
+        "The Woman Alone"
+      ],
+      [
+        "Secret Agent",
+        "The Secret Agent",
+        "Laugh Track: Secret Agent"
+      ],
+      [
+        "The Pleasure Garden",
+        "Pleasure Garden"
+      ],
+      [
+        "The Mountain Eagle",
+        "Mountain Eagle"
+      ],
+      [
+        "The Manxman",
+        "Manxman"
+      ],
+      [
+        "Rich and Strange",
+        "East of Shanghai"
+      ],
+      [
+        "The Ring",
+        "Ring"
+      ],
+      "Juno and the Paycock",
+      [
+        "Number Seventeen",
+        "Number 17"
+      ],
+      "Downhill",
+      [
+        "The Farmer's Wife",
+        "Farmer's Wife"
+      ],
+      "Champagne",
+      "Easy Virtue",
+      [
+        "The Skin Game",
+        "Skin Game"
+      ],
+      [
+        "Waltzes from Vienna",
+        "Strauss' Great Waltz"
+      ],
+      "Elstree Calling",
+      [
+        "Aventure Malgache",
+        "Aventure malgache"
+      ],
+      "Mary",
+      "Woman to Woman",
+      "Bon Voyage",
+      [
+        "The White Shadow",
+        "White Shadow"
+      ],
+      "Always Tell Your Wife",
+      [
+        "The Passionate Adventure",
+        "Passionate Adventure"
+      ],
+      [
+        "The Fighting Generation",
+        "Fighting Generation"
+      ],
+      [
+        "An Elastic Affair",
+        "Elastic Affair"
+      ],
+      "German Concentration Camps Factual Survey",
+      "Incident at a Corner"
     ],
-    "explanation": "23 answers, including Scorpion, Take Care, Views, Thank Me Later, Certified Lover Boy, Nothing Was the Same.",
-    "source": "https://en.wikipedia.org/wiki/Drake_(musician)",
-    "bankId": "album-drake-musician",
-    "ease": 41.7
+    "reject": [
+      "Black Rain",
+      "Black Magic",
+      "Roped"
+    ],
+    "explanation": "65 answers, including Psycho, Vertigo, Rebecca, Rear Window, The Birds, North by Northwest.",
+    "source": "https://en.wikipedia.org/wiki/Alfred_Hitchcock_filmography",
+    "bankId": "director-alfred-hitchcock",
+    "ease": 28.3
   },
   {
     "id": "2026-12-26-r17",
     "date": "2026-12-26",
     "round": 17,
     "difficulty": "brutal",
+    "category": "music & film",
+    "question": "An album by Eminem",
+    "answers": [
+      "The Eminem Show",
+      [
+        "The Slim Shady LP",
+        "Sinister",
+        "Rockstar",
+        "Tony Moreno",
+        "Kountry Boi Charm"
+      ],
+      "Relapse",
+      [
+        "The Marshall Mathers LP",
+        "Marshall Mathers LP"
+      ],
+      "Encore",
+      "Recovery",
+      "Infinite",
+      "The Marshall Mathers LP 2",
+      "Music to Be Murdered By",
+      "Revival",
+      "Kamikaze",
+      [
+        "Curtain Call: The Hits",
+        "Curtain Call",
+        "The Hits"
+      ],
+      [
+        "The Death of Slim Shady",
+        "The Death of Slim Shady (Coup de Grâce)"
+      ],
+      "Straight from the Lab",
+      "The Singles",
+      "Curtain Call 2",
+      "Anger Management Tour",
+      "All Access Europe",
+      "Fucking Yzarc",
+      [
+        "Eminem Presents: The Anger Management Tour",
+        "Eminem Presents the Anger Management Tour",
+        "Eminem Presents",
+        "The Anger Management Tour"
+      ]
+    ],
+    "explanation": "20 answers, including The Eminem Show, The Slim Shady LP, Relapse, The Marshall Mathers LP, Encore, Recovery.",
+    "source": "https://en.wikipedia.org/wiki/Eminem_discography",
+    "bankId": "album-eminem",
+    "ease": 25
+  },
+  {
+    "id": "2026-12-26-r18",
+    "date": "2026-12-26",
+    "round": 18,
+    "difficulty": "brutal",
     "category": "geography",
-    "question": "A US state that borders Arkansas",
+    "question": "A US state that borders Kentucky",
     "answers": [
       [
-        "Texas",
-        "Lone Star State",
-        "State of Texas",
-        "Tex.",
-        "US-TX",
-        "TX"
+        "Illinois",
+        "Prairie State",
+        "Land of Lincoln",
+        "IL",
+        "Ill.",
+        "Ills.",
+        "Lincoln State",
+        "State of Illinois",
+        "The Land of Lincoln",
+        "The Prairie State",
+        "US-IL"
+      ],
+      [
+        "Ohio",
+        "OH",
+        "Buckeye State",
+        "State of Ohio",
+        "US-OH"
+      ],
+      [
+        "Virginia",
+        "VA",
+        "Old Dominion",
+        "Commonwealth of Virginia",
+        "State of Virginia",
+        "US-VA",
+        "Va."
+      ],
+      [
+        "Indiana",
+        "Hoosier State",
+        "Ind.",
+        "State of Indiana",
+        "US-IN",
+        "IN"
       ],
       [
         "Tennessee",
@@ -1159,14 +1296,6 @@
         "Volunteer State"
       ],
       [
-        "Louisiana",
-        "18th State",
-        "State of Louisiana",
-        "LA",
-        "US-LA",
-        "Pelican State"
-      ],
-      [
         "Missouri",
         "MO",
         "Mo.",
@@ -1175,237 +1304,84 @@
         "US-MO"
       ],
       [
-        "Oklahoma",
-        "Oklahoma Territory",
-        "OK",
-        "Okla.",
-        "Sooner State",
-        "State of Oklahoma",
-        "The Sooner State",
-        "Territory of Oklahoma",
-        "Ekelahema",
-        "Ogalahoma",
-        "Oklahumma",
-        "Uukaalaasuumaa",
-        "US-OK"
-      ],
-      [
-        "Mississippi",
-        "MS",
-        "Magnolia State",
-        "Miss.",
-        "State of Mississippi",
-        "US-MS"
+        "West Virginia",
+        "WV",
+        "Almost Heaven",
+        "State of West Virginia",
+        "The Mountain State",
+        "US-WV",
+        "W. Va.",
+        "W.Va."
       ]
     ],
-    "explanation": "Texas, Tennessee, Louisiana, Missouri, Oklahoma and Mississippi.",
-    "source": "https://en.wikipedia.org/wiki/Arkansas",
-    "bankId": "us-border-arkansas",
-    "ease": 38.3
-  },
-  {
-    "id": "2026-12-26-r18",
-    "date": "2026-12-26",
-    "round": 18,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by ABBA",
-    "answers": [
-      "Voyage",
-      "Ring Ring",
-      "Waterloo",
-      "ABBA",
-      "Super Trouper",
-      "The Visitors",
-      [
-        "ABBA: The Album",
-        "The Album"
-      ],
-      "Arrival",
-      "Voulez-Vous",
-      [
-        "ABBA Gold",
-        "Gold – Greatest Hits",
-        "Gold: Greatest Hits",
-        "Abba Gold",
-        "ABBA gold",
-        "ABBA Gold: Greatest Hits"
-      ],
-      [
-        "Greatest Hits",
-        "ABBA - Greatest Hits"
-      ],
-      "Greatest Hits Vol. 2",
-      [
-        "The Singles: The First Ten Years",
-        "The Singles – The First Ten Years",
-        "The Singles",
-        "The First Ten Years"
-      ],
-      [
-        "More ABBA Gold: More ABBA Hits",
-        "More ABBA Gold – More ABBA Hits",
-        "More ABBA Gold",
-        "More ABBA Hits"
-      ],
-      [
-        "Gracias Por La Música",
-        "Gracias por la música"
-      ],
-      "ABBA Live",
-      "Thank You for the Music",
-      "The Definitive Collection",
-      "Number Ones",
-      [
-        "Oro: Grandes Éxitos",
-        "Oro – Grandes Éxitos",
-        "ABBA Oro",
-        "ABBA Oro: Grandes Exitos",
-        "ABBA Oro: Grandes Éxitos",
-        "Mas ABBA Oro",
-        "Más ABBA Oro",
-        "Oro: Grandes Exitos",
-        "Grandes Éxitos"
-      ],
-      "The Albums",
-      "The Complete Studio Recordings",
-      "Live at Wembley Arena",
-      "18 Hits",
-      "The Best of ABBA",
-      "Love Stories"
-    ],
     "reject": [
-      "Greatest Hits Volume 2",
-      "Greatest Hits II",
-      "Aerial"
+      "India",
+      "Indian",
+      "Lincolnshire"
     ],
-    "explanation": "29 answers, including Voyage, Ring Ring, Waterloo, ABBA, Super Trouper, The Visitors.",
-    "source": "https://en.wikipedia.org/wiki/ABBA_discography",
-    "bankId": "album-abba",
-    "ease": 33.3
+    "explanation": "Illinois, Ohio, Virginia, Indiana, Tennessee, Missouri and West Virginia.",
+    "source": "https://en.wikipedia.org/wiki/Kentucky",
+    "bankId": "us-border-kentucky",
+    "ease": 20
   },
   {
     "id": "2026-12-26-r19",
     "date": "2026-12-26",
     "round": 19,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A Taoiseach of Ireland",
+    "category": "science",
+    "question": "A Space Shuttle orbiter that flew in space",
     "answers": [
-      [
-        "Éamon de Valera",
-        "Eamon de Valera",
-        "Valera",
-        "de Valera"
-      ],
-      [
-        "Leo Varadkar",
-        "Leo de Varad",
-        "Leo Eric Varadkar",
-        "Varadkar"
-      ],
-      [
-        "Enda Kenny",
-        "Kenny"
-      ],
-      [
-        "Micheál Martin",
-        "Micheal Martin",
-        "Martin"
-      ],
-      [
-        "Bertie Ahern",
-        "Patrick Bartholomew Ahern",
-        "Patrick Bartholemew Ahern",
-        "Ahern"
-      ],
-      [
-        "Brian Cowen",
-        "Brian Bernard Cowen",
-        "Cowen"
-      ],
-      [
-        "Simon Harris",
-        "Harris"
-      ],
-      [
-        "John Bruton",
-        "John Gerard Bruton",
-        "Bruton"
-      ],
-      [
-        "Garret FitzGerald",
-        "Garret Desmond FitzGerald",
-        "FitzGerald"
-      ],
-      [
-        "Liam Cosgrave",
-        "Cosgrave"
-      ],
-      [
-        "Charles Haughey",
-        "Charles J. Haughey",
-        "Charles James Haughey",
-        "Charlie Haughey",
-        "Cathal Ó hEochaidh",
-        "Cathal Séamas Ó hEochaidh",
-        "Haughey"
-      ],
-      [
-        "Jack Lynch",
-        "John Mary Lynch",
-        "Seán Ó Loingsigh",
-        "Lynch"
-      ],
-      [
-        "John A. Costello",
-        "John Aloysius Costello",
-        "Costello"
-      ],
-      [
-        "Albert Reynolds",
-        "Albert Martin Reynolds",
-        "Reynolds"
-      ],
-      [
-        "Seán Lemass",
-        "Sean Lemass",
-        "Lemass"
-      ]
+      "Atlantis",
+      "Columbia",
+      "Challenger",
+      "Discovery",
+      "Endeavour"
     ],
-    "explanation": "15 answers, including Éamon de Valera, Leo Varadkar, Enda Kenny, Micheál Martin, Bertie Ahern, Brian Cowen.",
-    "source": "https://en.wikipedia.org/wiki/Taoiseach",
-    "bankId": "office-a-taoiseach-of-ireland",
-    "ease": 21.7
+    "reject": [
+      "Enterprise",
+      "Apollo"
+    ],
+    "explanation": "Columbia, Challenger, Discovery, Atlantis and Endeavour. Enterprise never reached space.",
+    "source": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter",
+    "bankId": "hand-space-shuttle-orbiter-that-flew-in-space",
+    "ease": 13.3
   },
   {
     "id": "2026-12-26-r20",
     "date": "2026-12-26",
     "round": 20,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A type of quark",
+    "category": "words",
+    "question": "A country where Tamil is an official language",
     "answers": [
-      "Up",
-      "Down",
-      "Charm",
-      "Strange",
       [
-        "Top",
-        "Truth"
+        "Singapore",
+        "Garden City",
+        "SG",
+        "Lion City",
+        "Singapore City",
+        "Republic of Singapore",
+        "S'pore",
+        "SGP",
+        "SIN"
       ],
       [
-        "Bottom",
-        "Beauty"
+        "Sri Lanka",
+        "LK",
+        "LKA",
+        "Ceylon",
+        "SRI",
+        "Ceylan",
+        "Serendib",
+        "Taprobane",
+        "Srilanka",
+        "Democratic Socialist Republic of Sri Lanka"
       ]
     ],
-    "reject": [
-      "Electron",
-      "Neutrino"
-    ],
-    "explanation": "Six flavours: up, down, charm, strange, top and bottom.",
-    "source": "https://en.wikipedia.org/wiki/Quark",
-    "bankId": "hand-type-of-quark",
-    "ease": 13.3
+    "explanation": "Singapore and Sri Lanka.",
+    "source": "https://en.wikipedia.org/wiki/Tamil_language",
+    "bankId": "language-tamil",
+    "ease": 12
   }
 ]

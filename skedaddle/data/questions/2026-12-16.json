@@ -4,61 +4,297 @@
     "date": "2026-12-16",
     "round": 1,
     "difficulty": "easy",
-    "category": "science",
-    "question": "One of the five senses",
+    "category": "food & drink",
+    "question": "An ingredient of basic pancake batter",
     "answers": [
+      "Milk",
+      "Flour",
       [
-        "Taste",
-        "Gustation"
-      ],
-      [
-        "Hearing",
-        "Sound"
-      ],
-      [
-        "Touch",
-        "Feeling"
-      ],
-      [
-        "Sight",
-        "Vision",
-        "Seeing"
-      ],
-      [
-        "Smell",
-        "Olfaction"
+        "Eggs",
+        "Egg"
       ]
     ],
-    "explanation": "Sight, hearing, smell, taste and touch, the traditional five.",
-    "source": "https://en.wikipedia.org/wiki/Sense",
-    "bankId": "hand-one-of-the-five-senses",
-    "ease": 99
+    "explanation": "Flour, eggs and milk.",
+    "source": "https://en.wikipedia.org/wiki/Pancake",
+    "bankId": "hand-ingredient-of-basic-pancake-batter",
+    "ease": 95.3
   },
   {
     "id": "2026-12-16-r02",
     "date": "2026-12-16",
     "round": 2,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A country whose name begins with J",
+    "category": "science",
+    "question": "A vitamin, by its letter",
     "answers": [
       [
-        "Japan",
-        "Land of the Rising Sun",
-        "JP",
-        "Nippon",
-        "Jap",
-        "JA",
-        "Iapan",
-        "Iapon",
-        "Land of Rising Sun",
-        "Nihon-koku",
-        "Nippon-koku",
-        "State of Japan",
-        "Ja",
-        "JAP",
-        "JPN",
-        "Nihon"
+        "Vitamin C",
+        "C"
+      ],
+      [
+        "Vitamin A",
+        "A"
+      ],
+      [
+        "Vitamin D",
+        "D"
+      ],
+      [
+        "Vitamin K",
+        "K"
+      ],
+      [
+        "Vitamin E",
+        "E"
+      ],
+      [
+        "Vitamin B",
+        "B"
+      ]
+    ],
+    "explanation": "A, the B group, C, D, E and K.",
+    "source": "https://en.wikipedia.org/wiki/Vitamin",
+    "bankId": "hand-vitamin-by-its-letter",
+    "ease": 92.3
+  },
+  {
+    "id": "2026-12-16-r03",
+    "date": "2026-12-16",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "nature",
+    "question": "A phase of the Moon",
+    "answers": [
+      [
+        "Full moon",
+        "Full"
+      ],
+      "New moon",
+      [
+        "Crescent",
+        "Waxing crescent",
+        "Waning crescent"
+      ],
+      [
+        "First quarter",
+        "Half moon",
+        "Quarter"
+      ],
+      [
+        "Gibbous",
+        "Waxing gibbous",
+        "Waning gibbous"
+      ],
+      [
+        "Last quarter",
+        "Third quarter"
+      ]
+    ],
+    "reject": [
+      "Blue moon",
+      "Harvest moon"
+    ],
+    "explanation": "Full moon, New moon, Crescent, First quarter, Gibbous and Last quarter.",
+    "source": "https://en.wikipedia.org/wiki/Lunar_phase",
+    "bankId": "hand-phase-of-the-moon",
+    "ease": 90.7
+  },
+  {
+    "id": "2026-12-16-r04",
+    "date": "2026-12-16",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "A country that has soft-landed a spacecraft on the Moon",
+    "answers": [
+      [
+        "United States",
+        "USA",
+        "US",
+        "America"
+      ],
+      "Japan",
+      "India",
+      "China",
+      [
+        "Soviet Union",
+        "USSR",
+        "Russia"
+      ]
+    ],
+    "reject": [
+      "Israel"
+    ],
+    "explanation": "The Soviet Union, the US, China, India (2023) and Japan (2024).",
+    "source": "https://en.wikipedia.org/wiki/Moon_landing",
+    "bankId": "hand-country-that-has-soft-landed-a-spacecraft-on-the-moon",
+    "ease": 86.7
+  },
+  {
+    "id": "2026-12-16-r05",
+    "date": "2026-12-16",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A tennis Grand Slam tournament",
+    "answers": [
+      [
+        "French Open",
+        "Roland Garros",
+        "Roland-Garros",
+        "French"
+      ],
+      [
+        "Australian Open",
+        "Australian"
+      ],
+      "Wimbledon",
+      [
+        "US Open",
+        "U.S. Open",
+        "American Open"
+      ]
+    ],
+    "explanation": "The Australian Open, French Open, Wimbledon and US Open.",
+    "source": "https://en.wikipedia.org/wiki/Grand_Slam_(tennis)",
+    "bankId": "hand-tennis-grand-slam-tournament",
+    "ease": 86.7
+  },
+  {
+    "id": "2026-12-16-r06",
+    "date": "2026-12-16",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "words",
+    "question": "A country where Arabic is an official language",
+    "answers": [
+      [
+        "Egypt",
+        "Misr",
+        "Republic of Egypt",
+        "Arab Rep. Egypt",
+        "Arab Republic of Egypt",
+        "Rep. Egypt",
+        "EG",
+        "EGY"
+      ],
+      [
+        "Algeria",
+        "Djazaïr",
+        "Dzayer",
+        "People's Democratic Republic of Algeria",
+        "ALG",
+        "DZ",
+        "DZA"
+      ],
+      [
+        "Afghanistan",
+        "Affghanistan",
+        "Affghanisthan",
+        "Affghaunistan",
+        "Afghania",
+        "Afghanisthan",
+        "Afghaunistan",
+        "Afghaunistaun",
+        "AF",
+        "AFG"
+      ],
+      [
+        "Saudi Arabia",
+        "Kingdom of Saudi Arabia",
+        "Saudi",
+        "SA",
+        "SAU",
+        "KSA"
+      ],
+      [
+        "Iraq",
+        "IQ",
+        "Republic of Iraq",
+        "IRQ"
+      ],
+      [
+        "Syria",
+        "SYR",
+        "Sūriyā",
+        "Syrian Arab Republic",
+        "SY"
+      ],
+      [
+        "Sudan",
+        "al-Sudan",
+        "as-Sudan",
+        "as-Sūdān",
+        "North Sudan",
+        "Republic of Sudan",
+        "Republic of the Sudan",
+        "Soudan",
+        "SUD",
+        "the Sudan"
+      ],
+      [
+        "Morocco",
+        "al-Maġrib",
+        "Kingdom of Morocco",
+        "Lmaġrib",
+        "Maroc",
+        "Marocco",
+        "MA",
+        "MAR"
+      ],
+      [
+        "Libya",
+        "LBA",
+        "State of Libya",
+        "LBY",
+        "LY"
+      ],
+      [
+        "Lebanon",
+        "Lebanese Republic",
+        "Lubnan",
+        "Republic of Lebanon",
+        "State of Lebanon",
+        "LB",
+        "LBN"
+      ],
+      [
+        "Tunisia",
+        "TUN",
+        "TN",
+        "Republic of Tunisia",
+        "Tunisian Republic"
+      ],
+      [
+        "Somalia",
+        "Federal Republic of Somalia"
+      ],
+      [
+        "United Arab Emirates",
+        "UAE",
+        "ARE",
+        "the Emirates",
+        "the U.A.E.",
+        "the UAE",
+        "U.A.E.",
+        "Emirates",
+        "the United Arab Emirates",
+        "AE"
+      ],
+      [
+        "Chad",
+        "GUM",
+        "CHA",
+        "TD",
+        "Republic of Chad",
+        "TCD"
+      ],
+      [
+        "Yemen",
+        "Rep. Yemen",
+        "Republic of Yemen",
+        "YE",
+        "YEM"
       ],
       [
         "Jordan",
@@ -73,987 +309,675 @@
         "JOR"
       ],
       [
-        "Jamaica",
-        "JA",
-        "Commonwealth of Jamaica",
-        "JAM",
-        "JM"
-      ]
-    ],
-    "explanation": "Japan, Jordan and Jamaica.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-j",
-    "ease": 96.3
-  },
-  {
-    "id": "2026-12-16-r03",
-    "date": "2026-12-16",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "geography",
-    "question": "A country in Oceania",
-    "answers": [
-      [
-        "Australia",
-        "Aussieland",
-        "New Hollandia",
-        "Stralia",
-        "The Commonwealth of Australia",
-        "Down Under",
-        "Oz",
-        "Stria",
-        "Commonwealth of Australia",
-        "New Holland",
-        "Straya",
-        "Nova Hollandia",
-        "AU",
-        "AUS",
-        "'Straya"
+        "Eritrea",
+        "ERI",
+        "Ertrā",
+        "Iritriyā",
+        "State of Eritrea",
+        "ER",
+        "IRI"
       ],
       [
-        "New Zealand",
-        "NZL",
-        "Aotearoa",
-        "NZ",
-        "Dominion of New Zealand",
-        "Aotearoa New Zealand",
-        "Niu Tīreni"
+        "Bahrain",
+        "BH",
+        "BAH",
+        "Bahrein Islands",
+        "Dawlat al-Bahrain",
+        "ISO 3166-1:BH",
+        "Kingdom of Bahrain",
+        "Mamlakat al-Baḥrayn",
+        "BHR",
+        "Bahrein"
       ],
       [
-        "Papua New Guinea",
-        "PNG",
-        "Independent State of Papua New Guinea"
+        "Mauritania",
+        "Agawej",
+        "Gannaar",
+        "Gànnaar",
+        "Islamic Republic of Mauritania",
+        "Mauretania",
+        "Moritani",
+        "Muritanya",
+        "Murutaane",
+        "MR",
+        "MRT",
+        "MTN"
       ],
       [
-        "Nauru",
-        "Pleasant Island",
-        "Naoero",
-        "Republic of Nauru",
-        "Republic of Naoero"
+        "Kuwait",
+        "State of Kuwait",
+        "KUW",
+        "KW",
+        "KWT"
       ],
       [
-        "Samoa",
-        "Independent State of Samoa",
-        "SAM",
-        "Western Samoa"
+        "Djibouti",
+        "DJ",
+        "DJI",
+        "Jabuuti",
+        "Gabuuti",
+        "Jībūtī",
+        "Republic of Djibouti"
       ],
       [
-        "Tonga",
-        "TO",
-        "Kingdom of Tonga",
-        "Tonga Islands",
-        "TON",
-        "Friendly Islands",
-        "TGA"
+        "Oman",
+        "Uman",
+        "Sultanate of Oman",
+        "OM",
+        "OMN"
       ],
       [
-        "Palau",
-        "Belau",
-        "Pellew",
-        "Peeloo",
-        "Pelew",
-        "Pelew islands",
-        "Republic of Belau",
-        "Republic of Palau"
+        "Qatar",
+        "State of Qatar",
+        "QA",
+        "QAT"
       ],
       [
-        "Tuvalu",
-        "TUV",
-        "Ellice Islands"
+        "Comoros",
+        "the Comoros",
+        "KM",
+        "al-Ittiḥād al-Qumurī",
+        "Juzur al-Qamar",
+        "Juzur al-Qumur",
+        "Massiwa ya komori",
+        "ouvoimoja wakomori",
+        "Udzima wa Komori",
+        "Union des Comores",
+        "Union of the Comoros",
+        "COM"
       ],
       [
-        "Kiribati",
-        "KI",
-        "Republic of Kiribati",
-        "KIR"
-      ],
-      [
-        "Solomon Islands",
-        "the Solomon Islands",
-        "SOL"
-      ],
-      [
-        "Marshall Islands",
-        "Republic of the Marshall Islands",
-        "MH",
-        "MHL"
-      ],
-      [
-        "Micronesia",
-        "Federated States of Micronesia",
-        "FSM",
-        "Fed. Sts. Micronesia",
-        "Fed. Sts. of Micronesia"
-      ],
-      [
-        "Fiji",
-        "Republic of Fiji"
-      ],
-      [
-        "Vanuatu",
-        "Republic of Vanuatu",
-        "New Hebrides"
+        "Palestine",
+        "State of Palestine",
+        "PSE"
       ]
     ],
     "reject": [
-      "Syria",
-      "Austria",
-      "Belarus",
-      "Somalia",
-      "Western Sahara"
+      "Iran",
+      "Alberta"
     ],
-    "explanation": "12 answers, including Australia, New Zealand, Papua New Guinea, Nauru, Samoa, Tonga.",
-    "source": "https://en.wikipedia.org/wiki/Oceania",
-    "bankId": "continent-oceania",
-    "ease": 95.7
-  },
-  {
-    "id": "2026-12-16-r04",
-    "date": "2026-12-16",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "words",
-    "question": "A country where Korean is an official language",
-    "answers": [
-      [
-        "South Korea",
-        "Korea",
-        "Republic of Korea",
-        "Silla",
-        "SK",
-        "Choson",
-        "Hanguk",
-        "Daehan Minguk",
-        "Daehanminguk",
-        "Korea Republic",
-        "Rep. Korea",
-        "S. Korea",
-        "KOR",
-        "KR",
-        "ROK"
-      ],
-      [
-        "North Korea",
-        "Korea",
-        "DPR Korea",
-        "KP",
-        "NK",
-        "Democratic People's Republic of Korea",
-        "DPRK",
-        "N. Korea",
-        "PRK"
-      ]
-    ],
-    "explanation": "South Korea and North Korea.",
-    "source": "https://en.wikipedia.org/wiki/Korean_language",
-    "bankId": "language-korean",
-    "ease": 94
-  },
-  {
-    "id": "2026-12-16-r05",
-    "date": "2026-12-16",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "science",
-    "question": "An astronaut on Apollo 11",
-    "answers": [
-      [
-        "Neil Armstrong",
-        "Armstrong"
-      ],
-      [
-        "Buzz Aldrin",
-        "Aldrin",
-        "Edwin Aldrin"
-      ],
-      [
-        "Michael Collins",
-        "Collins"
-      ]
-    ],
-    "reject": [
-      "Yuri Gagarin",
-      "John Glenn"
-    ],
-    "explanation": "Neil Armstrong, Buzz Aldrin and Michael Collins.",
-    "source": "https://en.wikipedia.org/wiki/Apollo_11",
-    "bankId": "hand-astronaut-on-apollo-11",
-    "ease": 91.3
-  },
-  {
-    "id": "2026-12-16-r06",
-    "date": "2026-12-16",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "science",
-    "question": "A planet with rings",
-    "answers": [
-      "Jupiter",
-      "Saturn",
-      "Uranus",
-      "Neptune"
-    ],
-    "reject": [
-      "Mars",
-      "Venus"
-    ],
-    "explanation": "All four giant planets have rings; Saturn's are just the brightest.",
-    "source": "https://en.wikipedia.org/wiki/Planetary_ring",
-    "bankId": "hand-planet-with-rings",
-    "ease": 90.7
+    "explanation": "25 answers, including Egypt, Algeria, Afghanistan, Saudi Arabia, Iraq, Syria.",
+    "source": "https://en.wikipedia.org/wiki/Arabic",
+    "bankId": "language-arabic",
+    "ease": 80
   },
   {
     "id": "2026-12-16-r07",
     "date": "2026-12-16",
     "round": 7,
     "difficulty": "medium",
-    "category": "food & drink",
-    "question": "An ingredient in a piña colada",
+    "category": "geography",
+    "question": "A country on the Scandinavian Peninsula",
     "answers": [
-      "Rum",
-      [
-        "Pineapple juice",
-        "Pineapple"
-      ],
-      [
-        "Coconut cream",
-        "Coconut",
-        "Coconut milk",
-        "Cream of coconut"
-      ]
+      "Finland",
+      "Norway",
+      "Sweden"
     ],
-    "explanation": "Rum, coconut cream and pineapple juice.",
-    "source": "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada",
-    "bankId": "hand-ingredient-in-a-pina-colada",
-    "ease": 89
+    "reject": [
+      "Denmark",
+      "Iceland"
+    ],
+    "explanation": "Norway and Sweden, plus a sliver of Finland.",
+    "source": "https://en.wikipedia.org/wiki/Scandinavian_Peninsula",
+    "bankId": "hand-country-on-the-scandinavian-peninsula",
+    "ease": 76
   },
   {
     "id": "2026-12-16-r08",
     "date": "2026-12-16",
     "round": 8,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A country that borders Norway",
+    "category": "sport & games",
+    "question": "An event in the decathlon",
     "answers": [
+      "Long jump",
+      "High jump",
+      "Pole vault",
+      "Shot put",
       [
-        "Russia",
-        "Russian Federation",
-        "RU",
-        "RF",
-        "RUS"
+        "Javelin throw",
+        "Javelin"
       ],
       [
-        "Finland",
-        "Suomi",
-        "Finnia",
-        "Land of Thousand Lakes",
-        "Republic of Finland",
-        "Republiken Finland",
-        "Suomen tasavalta",
-        "FI",
-        "FIN"
+        "Discus throw",
+        "Discus"
       ],
       [
-        "Sweden",
-        "Kingdom of Sweden",
-        "SE",
-        "Swedish Kingdom",
-        "SWE"
+        "100 metres",
+        "100m",
+        "100 m"
+      ],
+      [
+        "400 metres",
+        "400m",
+        "400 m"
+      ],
+      [
+        "1500 metres",
+        "1500m",
+        "1500 m"
+      ],
+      [
+        "110 metres hurdles",
+        "110m hurdles",
+        "Hurdles"
       ]
     ],
-    "explanation": "3 neighbours: Russia, Finland and Sweden.",
-    "source": "https://en.wikipedia.org/wiki/Norway",
-    "bankId": "borders-norway",
-    "ease": 83.3
+    "reject": [
+      "Triple jump",
+      "Hammer"
+    ],
+    "explanation": "Ten events over two days, from the 100 metres to the 1500 metres.",
+    "source": "https://en.wikipedia.org/wiki/Decathlon",
+    "bankId": "hand-event-in-the-decathlon",
+    "ease": 71.7
   },
   {
     "id": "2026-12-16-r09",
     "date": "2026-12-16",
     "round": 9,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "An actor who has played Sherlock Holmes",
+    "category": "sport & games",
+    "question": "A Formula One team in the 2025 season",
     "answers": [
+      "Ferrari",
+      "Aston Martin",
+      "McLaren",
       [
-        "Robert Downey Jr.",
-        "Robert Downey Jr",
-        "Downey"
-      ],
-      "Christopher Lee",
-      "Michael Caine",
-      "Christopher Plummer",
-      "Roger Moore",
-      "Charlton Heston",
-      [
-        "Ian McKellen",
-        "McKellen"
+        "Red Bull",
+        "Red Bull Racing"
       ],
       [
-        "Benedict Cumberbatch",
-        "Cumberbatch"
+        "Racing Bulls",
+        "RB",
+        "VCARB"
       ],
+      "Mercedes",
+      "Alpine",
+      "Williams",
+      "Haas",
       [
-        "Henry Cavill",
-        "Cavill"
-      ],
-      "Will Ferrell",
-      "Rupert Everett",
-      [
-        "Peter Cushing",
-        "Cushing"
-      ],
-      [
-        "Basil Rathbone",
-        "Rathbone"
-      ],
-      [
-        "Jeremy Brett",
-        "Brett"
-      ],
-      "Jonny Lee Miller",
-      "Tom Baker",
-      "Peter Cook",
-      "Nicol Williamson",
-      "Robert Stephens",
-      "Douglas Wilmer",
-      "Nicholas Rowe",
-      "Ian Richardson",
-      "Richard Roxburgh",
-      "Clive Merrison",
-      "Edward Woodward",
-      "Stewart Granger",
-      "Arthur Wontner",
-      "Ronald Howard"
+        "Sauber",
+        "Kick Sauber",
+        "Stake"
+      ]
     ],
     "reject": [
-      "Martin Freeman",
-      "Jude Law"
+      "Renault",
+      "Toyota",
+      "Lotus",
+      "Audi"
     ],
-    "explanation": "Rathbone, Brett, Cumberbatch and Downey Jr. among more than seventy.",
-    "source": "https://en.wikipedia.org/wiki/List_of_actors_who_have_played_Sherlock_Holmes",
-    "bankId": "hand-actor-who-has-played-sherlock-holmes",
-    "ease": 80
+    "explanation": "10 answers, including Ferrari, Aston Martin, McLaren, Red Bull, Racing Bulls, Mercedes.",
+    "source": "https://en.wikipedia.org/wiki/2025_Formula_One_World_Championship",
+    "bankId": "hand-formula-one-team-in-the-2025-season",
+    "ease": 66.7
   },
   {
     "id": "2026-12-16-r10",
     "date": "2026-12-16",
     "round": 10,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A part of the blood",
+    "category": "books",
+    "question": "A book by George Orwell",
     "answers": [
       [
-        "Red blood cells",
-        "Red blood cell",
-        "Red cells",
-        "Erythrocytes"
+        "Nineteen Eighty-Four",
+        "1984"
       ],
       [
-        "White blood cells",
-        "White blood cell",
-        "White cells",
-        "Leukocytes"
+        "Animal Farm",
+        "Animal Farm: A Fairy Story",
+        "The Animal Farm"
       ],
+      "Homage to Catalonia",
+      "Down and Out in Paris and London",
+      "Burmese Days",
+      "Coming Up for Air",
+      "Keep the Aspidistra Flying",
+      "A Clergyman's Daughter",
       [
-        "Platelets",
-        "Platelet"
+        "Politics and the English Language",
+        "\"Politics and the English Language\""
       ],
-      "Plasma"
+      "Shooting an Elephant",
+      "A Nice Cup of Tea",
+      "Why I Write",
+      "Notes on Nationalism",
+      "Critical Essays",
+      "Decline of the English Murder",
+      "Inside the Whale and Other Essays"
     ],
-    "explanation": "Red cells, white cells, platelets and plasma.",
-    "source": "https://en.wikipedia.org/wiki/Blood",
-    "bankId": "hand-part-of-the-blood",
-    "ease": 75
+    "explanation": "16 answers, including Nineteen Eighty-Four, Animal Farm, Homage to Catalonia, Down and Out in Paris and London, Burmese Days, Coming Up for Air.",
+    "source": "https://en.wikipedia.org/wiki/George_Orwell_bibliography",
+    "bankId": "author-george-orwell",
+    "ease": 60
   },
   {
     "id": "2026-12-16-r11",
     "date": "2026-12-16",
     "round": 11,
     "difficulty": "hard",
-    "category": "books",
-    "question": "A book by Agatha Christie",
+    "category": "geography",
+    "question": "A country whose name begins with H",
     "answers": [
       [
-        "And Then There Were None",
-        "Ten Little Niggers",
-        "Ten Little Indians"
+        "Hungary",
+        "HU",
+        "HUN"
       ],
       [
-        "Murder on the Orient Express",
-        "Murder in the Calais Coach"
+        "Vatican City",
+        "Vatican",
+        "Holy See",
+        "VA",
+        "VAT",
+        "Civitas Vaticana",
+        "The Vatican",
+        "Papal State",
+        "Città del Vaticano",
+        "State of Vatican City",
+        "Stato della Città del Vaticano",
+        "Status Civitatis Vaticanae",
+        "Vatican City State"
       ],
       [
-        "The Murder of Roger Ackroyd",
-        "Who Killed Ackroyd?",
-        "Murder of Roger Ackroyd"
+        "Honduras",
+        "HN",
+        "HND",
+        "HON",
+        "Honduran Republic",
+        "Republic of Honduras"
       ],
       [
-        "The Mysterious Affair at Styles",
-        "Mysterious Affair at Styles"
-      ],
-      "Death on the Nile",
-      [
-        "The Mousetrap",
-        "Mousetrap"
-      ],
-      [
-        "The A.B.C. Murders",
-        "ABC Murders",
-        "The ABC Murders",
-        "A.B.C. Murders"
-      ],
-      "The Murder at the Vicarage",
-      "A Murder Is Announced",
-      "The Mystery of the Blue Train",
-      "Elephants Can Remember",
-      "The Body in the Library",
-      [
-        "Curtain: Poirot's Last Case",
-        "Curtain",
-        "Poirot's Last Case"
+        "Haiti",
+        "Hayti",
+        "HAI",
+        "Ayiti",
+        "Haitian Republic",
+        "Republic of Haiti",
+        "HT",
+        "HTI"
       ],
       [
-        "Lord Edgware Dies",
-        "Thirteen At Dinner"
-      ],
-      [
-        "Dumb Witness",
-        "Murder At Littlegreen House",
-        "Mystery At Littlegreen House",
-        "Poirot Loses a Client"
-      ],
-      [
-        "Death in the Clouds",
-        "Death in the Air"
-      ],
-      "Murder in Mesopotamia",
-      [
-        "After the Funeral",
-        "Murder at the Gallop",
-        "Funerals are Fatal"
-      ],
-      [
-        "Five Little Pigs",
-        "Murder in Retrospect"
-      ],
-      "Cards on the Table",
-      "The Big Four",
-      "Evil Under the Sun",
-      "Appointment with Death",
-      "Cat Among the Pigeons",
-      "Sad Cypress",
-      [
-        "Hercule Poirot's Christmas",
-        "Murder for Christmas"
-      ],
-      [
-        "The Murder on the Links",
-        "Murder on the Links",
-        "The Girl with the Anxious Eyes"
-      ],
-      [
-        "4:50 from Paddington",
-        "4.50 from Paddington",
-        "What Mrs. McGillicuddy Saw!"
-      ],
-      "Crooked House",
-      "Sleeping Murder",
-      [
-        "Three Act Tragedy",
-        "Murder in Three Acts"
-      ],
-      [
-        "The Mirror Crack'd from Side to Side",
-        "The Mirror Crack'd"
-      ],
-      "The Clocks",
-      [
-        "The Hollow",
-        "Murder After Hours"
-      ],
-      "The Man in the Brown Suit",
-      "A Pocket Full of Rye",
-      [
-        "They Do It with Mirrors",
-        "Murder with Mirrors",
-        "They Do It with Mirrors/Murder with Mirrors"
-      ],
-      [
-        "The Sittaford Mystery",
-        "The Murder At Hazelmoor"
-      ],
-      [
-        "One, Two, Buckle My Shoe",
-        "The Patriotic Murders",
-        "An Overdose of Death"
-      ],
-      "At Bertram's Hotel",
-      "A Caribbean Mystery",
-      [
-        "Sparkling Cyanide",
-        "Remembered Death"
-      ],
-      "Peril at End House",
-      "Dead Man's Folly",
-      "The Moving Finger",
-      [
-        "Taken at the Flood",
-        "There is a Tide"
-      ],
-      [
-        "Why Didn't They Ask Evans?",
-        "The Boomerang Clue"
-      ],
-      "The Seven Dials Mystery",
-      "The Secret Adversary",
-      "Third Girl",
-      [
-        "Murder Is Easy",
-        "Easy to Kill"
-      ],
-      [
-        "The Thirteen Problems",
-        "The Thursday Club Murders"
-      ],
-      [
-        "Murder in the Mews",
-        "Dead Man's Mirror"
-      ],
-      "N or M?",
-      "The Secret of Chimneys",
-      "Hallowe'en Party",
-      [
-        "The Labours of Hercules",
-        "The Labors of Hercules"
-      ],
-      [
-        "Mrs McGinty's Dead",
-        "Blood Will Tell"
-      ],
-      "Towards Zero",
-      [
-        "Hickory Dickory Dock",
-        "Hickory Dickory Death"
-      ],
-      "The Pale Horse",
-      "Nemesis",
-      "Endless Night",
-      "Ordeal by Innocence",
-      [
-        "Destination Unknown",
-        "So Many Steps to Death"
-      ],
-      "Poirot Investigates",
-      "By the Pricking of My Thumbs",
-      "The Adventure of the Christmas Pudding",
-      "Postern of Fate",
-      [
-        "Poirot's Early Cases",
-        "Hercule Poirot's Early Cases"
-      ],
-      [
-        "The Hound of Death",
-        "The Hound of Death and Other Stories"
-      ],
-      "The Mysterious Mr Quin",
-      "They Came to Baghdad",
-      "Passenger to Frankfurt",
-      "The Listerdale Mystery",
-      "Partners in Crime",
-      "Parker Pyne Investigates",
-      [
-        "While the Light Lasts and Other Stories",
-        "While the Lights Last and Other Stories"
-      ],
-      "Miss Marple's Final Cases and Two Other Stories",
-      "Three Blind Mice and Other Stories",
-      "The Regatta Mystery",
-      "The Unexpected Guest",
-      "The Floating Admiral",
-      "Problem at Pollensa Bay and Other Stories",
-      "Black Coffee",
-      "Double Sin and Other Stories",
-      "Witness for the Prosecution",
-      [
-        "The Witness for the Prosecution and Other Stories",
-        "Witness for the Prosecution and Other Stories"
-      ],
-      "Absent in the Spring",
-      "A Daughter's a Daughter",
-      "The Under Dog and Other Stories",
-      "Spider's Web",
-      "Akhnaton",
-      "Unfinished Portrait",
-      "Fiddlers Three",
-      [
-        "The Harlequin Tea Set",
-        "The Harlequin Tea Set and Other Stories"
-      ],
-      "Verdict",
-      [
-        "The Witness for the Prosecution",
-        "Witness for the Prosecution"
-      ],
-      "The Golden Ball and Other Stories",
-      [
-        "Murder on the Nile",
-        "Hidden Horizon"
-      ],
-      "Come, Tell Me How You Live",
-      "The Burden",
-      "Star Over Bethlehem",
-      "The Road of Dreams",
-      "Three Blind Mice",
-      "Chimneys",
-      "Agatha Christie's Secret Notebooks",
-      "Go Back for Murder",
-      "Surprise! Surprise!",
-      [
-        "The Adventure of the Clapham Cook",
-        "The Adventures of the Clapham Cook"
-      ],
-      "The Scoop and Behind the Screen",
-      "The Mousetrap and Other Plays",
-      "Death Comes as the End",
-      [
-        "An Autobiography",
-        "Agatha Christie: An Autobiography"
-      ],
-      "Giant's Bread",
-      "The Rose and the Yew Tree"
+        "Netherlands",
+        "Kingdom of the Netherlands",
+        "Holland",
+        "The Netherlands",
+        "Koninkrijk der Nederlanden",
+        "Reino Hulandes",
+        "the Netherlands",
+        "NL",
+        "Nederlanden",
+        "NED",
+        "Kingdom of Netherlands"
+      ]
     ],
     "reject": [
-      "The Chimes",
-      "A Drama in the Air"
+      "Honiara"
     ],
-    "explanation": "116 answers, including And Then There Were None, Murder on the Orient Express, The Murder of Roger Ackroyd, The Mysterious Affair at Styles, Death on the Nile, The Mousetrap.",
-    "source": "https://en.wikipedia.org/wiki/Agatha_Christie_bibliography",
-    "bankId": "author-agatha-christie",
-    "ease": 69
+    "explanation": "Hungary, Vatican City, Honduras, Haiti and Netherlands.",
+    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
+    "bankId": "country-letter-h",
+    "ease": 55
   },
   {
     "id": "2026-12-16-r12",
     "date": "2026-12-16",
     "round": 12,
     "difficulty": "hard",
-    "category": "sport & games",
-    "question": "An apparatus in men's artistic gymnastics",
+    "category": "ideas & mind",
+    "question": "A month named after a number",
     "answers": [
-      [
-        "Floor",
-        "Floor exercise"
-      ],
-      [
-        "Horizontal bar",
-        "High bar"
-      ],
-      "Parallel bars",
-      "Pommel horse",
-      [
-        "Rings",
-        "Still rings"
-      ],
-      "Vault"
+      "October",
+      "November",
+      "December",
+      "September"
     ],
     "reject": [
-      "Balance beam",
-      "Beam",
-      "Uneven bars"
+      "August"
     ],
-    "explanation": "Floor, Horizontal bar, Parallel bars, Pommel horse, Rings and Vault.",
-    "source": "https://en.wikipedia.org/wiki/Artistic_gymnastics",
-    "bankId": "hand-apparatus-in-mens-artistic-gymnastics",
-    "ease": 66.7
+    "explanation": "September to December: seven to ten in Latin, from when the year began in March.",
+    "source": "https://en.wikipedia.org/wiki/Month",
+    "bankId": "hand-month-named-after-a-number",
+    "ease": 48.3
   },
   {
     "id": "2026-12-16-r13",
     "date": "2026-12-16",
     "round": 13,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A member of Foo Fighters",
+    "category": "sport & games",
+    "question": "A Grand Tour in cycling",
     "answers": [
+      "Tour de France",
       [
-        "Dave Grohl",
-        "David Eric Grohl",
-        "David Grohl",
-        "Grohl"
+        "Giro d'Italia",
+        "Giro"
       ],
       [
-        "Taylor Hawkins",
-        "Oliver Taylor Hawkins",
-        "Hawkins"
-      ],
-      [
-        "Pat Smear",
-        "Georg Ruthenberg",
-        "Smear"
-      ],
-      [
-        "Chris Shiflett",
-        "Christopher Aubrey Shiflett",
-        "Christopher Shiflett",
-        "Shiflett"
-      ],
-      [
-        "Nate Mendel",
-        "Nathan Gregor Mendel",
-        "Mendel"
-      ],
-      [
-        "Josh Freese",
-        "Freese"
-      ],
-      [
-        "William Goldsmith",
-        "Goldsmith"
-      ],
-      [
-        "Ilan Rubin",
-        "Rubin"
-      ],
-      [
-        "Rami Jaffee",
-        "Jaffee"
-      ],
-      [
-        "Franz Stahl",
-        "Franz Kenneth Stahl",
-        "Stahl"
+        "Vuelta a España",
+        "Vuelta",
+        "Tour of Spain"
       ]
     ],
-    "explanation": "10 answers, including Dave Grohl, Taylor Hawkins, Pat Smear, Chris Shiflett, Nate Mendel, Josh Freese.",
-    "source": "https://en.wikipedia.org/wiki/Foo_Fighters",
-    "bankId": "band-foo-fighters",
-    "ease": 61.7
+    "explanation": "The Tour de France, the Giro d'Italia and the Vuelta a España.",
+    "source": "https://en.wikipedia.org/wiki/Grand_Tour_(cycling)",
+    "bankId": "hand-grand-tour-in-cycling",
+    "ease": 46.7
   },
   {
     "id": "2026-12-16-r14",
     "date": "2026-12-16",
     "round": 14,
     "difficulty": "hard",
-    "category": "history",
-    "question": "A dynasty of imperial China",
+    "category": "science",
+    "question": "A lobe of the brain",
     "answers": [
       [
-        "Song",
-        "Northern Song",
-        "Southern Song"
-      ],
-      "Qin",
-      [
-        "Han",
-        "Western Han",
-        "Eastern Han"
+        "Occipital lobe",
+        "Occipital"
       ],
       [
-        "Jin",
-        "Western Jin",
-        "Eastern Jin"
-      ],
-      "Sui",
-      "Tang",
-      "Yuan",
-      "Ming",
-      "Qing",
-      "Xin",
-      "Liao",
-      [
-        "Western Xia",
-        "Xi Xia"
-      ],
-      "Northern Wei",
-      [
-        "Cao Wei",
-        "Wei"
+        "Frontal lobe",
+        "Frontal"
       ],
       [
-        "Shu Han",
-        "Shu"
+        "Parietal lobe",
+        "Parietal"
       ],
       [
-        "Eastern Wu",
-        "Wu"
+        "Temporal lobe",
+        "Temporal"
       ],
-      "Liang",
-      "Chen"
+      [
+        "Insular cortex",
+        "Insula",
+        "Insular lobe"
+      ],
+      [
+        "Limbic lobe",
+        "Limbic"
+      ]
     ],
     "reject": [
-      "Shogun",
-      "Mao"
+      "Cerebellum"
     ],
-    "explanation": "10 answers, including Song, Qin, Han, Jin, Sui, Tang.",
-    "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
-    "bankId": "hand-dynasty-of-imperial-china",
-    "ease": 50
+    "explanation": "Frontal, parietal, temporal and occipital, plus the insula and limbic lobe in some schemes.",
+    "source": "https://en.wikipedia.org/wiki/Lobes_of_the_brain",
+    "bankId": "hand-lobe-of-the-brain",
+    "ease": 40
   },
   {
     "id": "2026-12-16-r15",
     "date": "2026-12-16",
     "round": 15,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "An album by Olivia Rodrigo",
+    "category": "geography",
+    "question": "A country the Moselle flows through",
     "answers": [
-      "Sour",
-      "Guts",
-      "You Seem Pretty Sad for a Girl So in Love",
       [
-        "Live from Glastonbury",
-        "Live from Glastonbury (A BBC Recording)"
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
+      ],
+      [
+        "Germany",
+        "Federal Republic of Germany",
+        "FRG",
+        "BRD",
+        "DE",
+        "DEU",
+        "GER"
+      ],
+      [
+        "Luxembourg",
+        "LU",
+        "LUX",
+        "Grand Duchy of Luxembourg",
+        "Luxemburg"
       ]
     ],
-    "explanation": "Sour, Guts, You Seem Pretty Sad for a Girl So in Love and Live from Glastonbury.",
-    "source": "https://en.wikipedia.org/wiki/Olivia_Rodrigo_discography",
-    "bankId": "album-olivia-rodrigo",
-    "ease": 46.7
+    "explanation": "France, Germany and Luxembourg.",
+    "source": "https://en.wikipedia.org/wiki/Moselle",
+    "bankId": "river-moselle",
+    "ease": 36.7
   },
   {
     "id": "2026-12-16-r16",
     "date": "2026-12-16",
     "round": 16,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders Connecticut",
+    "category": "music & film",
+    "question": "An album by Kendrick Lamar",
     "answers": [
       [
-        "New York",
-        "Empire State",
-        "The Empire State",
-        "New York state",
-        "NY",
-        "NY state",
-        "NYS",
-        "State of New York",
-        "US-NY"
+        "To Pimp a Butterfly",
+        "TPAB"
       ],
       [
-        "Massachusetts",
-        "MA",
-        "Mass.",
-        "Bay State",
-        "Commonwealth of Massachusetts",
-        "6th State",
-        "Commonwealth of MA",
-        "Massachusetts state",
-        "Masshole Commonwealth",
-        "State of Massachusetts",
-        "Taxachusetts",
-        "The Bay State",
-        "The Commonwealth of Massachusetts",
-        "US-MA"
+        "Good Kid, M.A.A.D City",
+        "GKMC"
       ],
       [
-        "Rhode Island",
-        "RI",
-        "13th State",
-        "Little Rhody",
-        "Ocean State",
-        "Providence Plantations",
-        "Rhode Island and Providence Plantations",
-        "Rhode Island State",
-        "Road Island",
-        "State of Rhode Island",
-        "The Ocean State",
-        "US-RI",
-        "Little Rhodie"
-      ]
+        "Damn",
+        "DAMN."
+      ],
+      "Mr. Morale & the Big Steppers",
+      [
+        "Section.80",
+        "Section 80"
+      ],
+      [
+        "GNX",
+        "GN"
+      ],
+      "Untitled Unmastered",
+      [
+        "Black Panther",
+        "Black Panther: The Album"
+      ],
+      "Overly Dedicated",
+      "C4"
     ],
-    "reject": [
-      "Newport"
-    ],
-    "explanation": "New York, Massachusetts and Rhode Island.",
-    "source": "https://en.wikipedia.org/wiki/Connecticut",
-    "bankId": "us-border-connecticut",
-    "ease": 40
+    "explanation": "10 answers, including To Pimp a Butterfly, Good Kid, M.A.A.D City, Damn, Mr. Morale & the Big Steppers, Section.80, GNX.",
+    "source": "https://en.wikipedia.org/wiki/Kendrick_Lamar_discography",
+    "bankId": "album-kendrick-lamar",
+    "ease": 31
   },
   {
     "id": "2026-12-16-r17",
     "date": "2026-12-16",
     "round": 17,
     "difficulty": "brutal",
-    "category": "food & drink",
-    "question": "A spice in Chinese five-spice powder",
+    "category": "geography",
+    "question": "A US state that borders Colorado",
     "answers": [
       [
-        "Cinnamon",
-        "Cassia",
-        "Chinese cinnamon"
+        "Arizona",
+        "AZ",
+        "Ariz.",
+        "Grand Canyon State",
+        "State of Arizona",
+        "The Grand Canyon State",
+        "US-AZ"
       ],
       [
-        "Sichuan pepper",
-        "Szechuan pepper",
-        "Sichuan peppercorns"
+        "Utah",
+        "UT",
+        "Beehive State",
+        "State of Utah",
+        "US-UT",
+        "Mormon State"
       ],
       [
-        "Cloves",
-        "Clove"
+        "Kansas",
+        "KS",
+        "Kan.",
+        "Kans.",
+        "State of Kansas",
+        "Sunflower State",
+        "US-KS"
       ],
       [
-        "Star anise",
-        "Anise"
+        "Oklahoma",
+        "Oklahoma Territory",
+        "OK",
+        "Okla.",
+        "Sooner State",
+        "State of Oklahoma",
+        "The Sooner State",
+        "Territory of Oklahoma",
+        "Ekelahema",
+        "Ogalahoma",
+        "Oklahumma",
+        "Uukaalaasuumaa",
+        "US-OK"
       ],
       [
-        "Fennel seeds",
-        "Fennel"
+        "New Mexico",
+        "Land of Enchantment",
+        "N.M.",
+        "N. Mex.",
+        "State of New Mexico",
+        "NM",
+        "US-NM"
+      ],
+      [
+        "Nebraska",
+        "Cornhusker State",
+        "Neb.",
+        "Nebr.",
+        "State of Nebraska",
+        "US-NE",
+        "NE"
+      ],
+      [
+        "Wyoming",
+        "Big Wyoming",
+        "State of Wyoming",
+        "The Cowboy State",
+        "The Equality State",
+        "US-WY",
+        "WY",
+        "Wyo",
+        "Wyo."
       ]
     ],
-    "reject": [
-      "Ginger",
-      "Cumin"
-    ],
-    "explanation": "Cinnamon, Sichuan pepper, Cloves, Star anise and Fennel seeds.",
-    "source": "https://en.wikipedia.org/wiki/Five-spice_powder",
-    "bankId": "hand-spice-in-chinese-five-spice-powder",
-    "ease": 36.7
+    "explanation": "Arizona, Utah, Kansas, Oklahoma, New Mexico, Nebraska and Wyoming.",
+    "source": "https://en.wikipedia.org/wiki/Colorado",
+    "bankId": "us-border-colorado",
+    "ease": 26.7
   },
   {
     "id": "2026-12-16-r18",
     "date": "2026-12-16",
     "round": 18,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A Plantagenet king of England",
+    "category": "music & film",
+    "question": "A film starring Eddie Murphy",
     "answers": [
       [
-        "Edward I",
-        "Longshanks",
-        "Edward Longshanks"
+        "Beverly Hills Cop",
+        "Beverly Hills Cop: the Pilot"
       ],
-      "Edward III",
-      "Edward II",
-      "Edward IV",
-      "Edward V",
-      "Henry II",
-      "Henry III",
+      "Coming to America",
+      "Trading Places",
+      "Dreamgirls",
+      "48 Hrs.",
       [
-        "Richard I",
-        "Richard the Lionheart",
-        "Richard the Lionhearted"
+        "Beverly Hills Cop II",
+        "Beverly Hills Cop 2"
+      ],
+      "Another 48 Hrs.",
+      "Norbit",
+      [
+        "Beverly Hills Cop III",
+        "Beverly Hills Cop 3"
       ],
       [
-        "John",
-        "King John",
-        "John Lackland"
+        "The Haunted Mansion",
+        "Haunted Mansion"
       ],
-      "Richard II",
       [
-        "Henry IV",
-        "Henry Bolingbroke"
+        "The Nutty Professor",
+        "Nutty Professor"
       ],
-      "Henry V",
-      "Henry VI",
-      "Richard III"
+      "Tower Heist",
+      "Meet Dave",
+      "Vampire in Brooklyn",
+      "Dr. Dolittle",
+      "I Spy",
+      [
+        "A Thousand Words",
+        "Thousand Words"
+      ],
+      "Lorenzo's Oil",
+      [
+        "The Adventures of Pluto Nash",
+        "Adventures of Pluto Nash"
+      ],
+      "Daddy Day Care",
+      "Dr. Dolittle 2",
+      "Coming 2 America",
+      [
+        "Beverly Hills Cop: Axel F",
+        "Beverly Hills Cop 4",
+        "Beverly Hills Cop",
+        "Axel F"
+      ],
+      "Showtime",
+      "Bowfinger",
+      [
+        "Nutty Professor II: The Klumps",
+        "Nutty Professor 2",
+        "Nutty Professor 2: The Klumps",
+        "Nutty Professor II",
+        "The Klumps"
+      ],
+      "Boomerang",
+      [
+        "The Distinguished Gentleman",
+        "Distinguished Gentleman"
+      ],
+      [
+        "The Golden Child",
+        "Golden Child"
+      ],
+      "Imagine That",
+      "Harlem Nights",
+      "Holy Man",
+      "Metro",
+      "Best Defense",
+      "Dolemite Is My Name",
+      "Life",
+      "You People",
+      "Mr. Church",
+      [
+        "The Pickup",
+        "The Pick Up"
+      ],
+      "Candy Cane Lane",
+      "Far Far Away Idol",
+      [
+        "Saturday Night Live 50th Anniversary Special",
+        "SNL 50",
+        "SNL 50th Anniversary Special",
+        "SNL50"
+      ]
     ],
     "reject": [
-      "Henry VII",
-      "Henry VIII",
-      "William I"
+      "The Young People",
+      "Dolittle",
+      "A Thousand Acres"
     ],
-    "explanation": "14 answers, including Edward I, Edward III, Edward II, Edward IV, Edward V, Henry II.",
-    "source": "https://en.wikipedia.org/wiki/House_of_Plantagenet",
-    "bankId": "hand-plantagenet-king-of-england",
-    "ease": 33.3
+    "explanation": "43 answers, including Beverly Hills Cop, Coming to America, Trading Places, Dreamgirls, 48 Hrs., Beverly Hills Cop II.",
+    "source": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+    "bankId": "actor-eddie-murphy",
+    "ease": 21.7
   },
   {
     "id": "2026-12-16-r19",
@@ -1061,69 +985,44 @@
     "round": 19,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A member of the Beach Boys",
+    "question": "An album by Lana Del Rey",
     "answers": [
+      "Born to Die",
+      "Ultraviolence",
       [
-        "Brian Wilson",
-        "Brian Douglas Wilson",
-        "Wilson"
+        "Norman Fucking Rockwell!",
+        "NFR!",
+        "Norman F**King Rockwell"
       ],
       [
-        "Glen Campbell",
-        "Glen Travis Campbell",
-        "Campbell"
+        "Lana Del Ray",
+        "Lana Del Ray a.k.a. Lizzy Grant"
+      ],
+      "Lust for Life",
+      "Did You Know That There's a Tunnel Under Ocean Blvd",
+      [
+        "Chemtrails over the Country Club",
+        "COCC",
+        "White Hot Forever"
+      ],
+      "Honeymoon",
+      "Blue Banisters",
+      "Stove",
+      [
+        "Violet Bent Backwards over the Grass",
+        "Violet Bent Backwards Over the Grass"
       ],
       [
-        "Mike Love",
-        "Michael Edward \"Mike\" Love",
-        "Michael Edward Love",
-        "Love"
-      ],
-      [
-        "Dennis Wilson",
-        "Dennis C. Wilson",
-        "Dennis Carl Wilson",
-        "Wilson"
-      ],
-      [
-        "Al Jardine",
-        "Alan C. Jardine",
-        "Alan Charles Jardine",
-        "Jardine"
-      ],
-      [
-        "Carl Wilson",
-        "Carl Dean Wilson",
-        "Wilson"
-      ],
-      [
-        "Bruce Johnston",
-        "Bruce Arthur Johnston",
-        "Benjamin Baldwin",
-        "Johnston"
-      ],
-      [
-        "David Marks",
-        "David Lee Marks",
-        "Marks"
-      ],
-      [
-        "Blondie Chaplin",
-        "Terence William Chaplin",
-        "Chaplin"
-      ],
-      [
-        "Ricky Fataar",
-        "Fataar"
+        "Born to Die: The Paradise Edition",
+        "Born to Die – The Paradise Edition",
+        "Born to Die",
+        "The Paradise Edition"
       ]
     ],
-    "reject": [
-      "Mike Rowe"
-    ],
-    "explanation": "10 answers, including Brian Wilson, Glen Campbell, Mike Love, Dennis Wilson, Al Jardine, Carl Wilson.",
-    "source": "https://en.wikipedia.org/wiki/The_Beach_Boys",
-    "bankId": "band-the-beach-boys",
-    "ease": 25
+    "explanation": "12 answers, including Born to Die, Ultraviolence, Norman Fucking Rockwell!, Lana Del Ray, Lust for Life, Did You Know That There's a Tunnel Under Ocean Blvd.",
+    "source": "https://en.wikipedia.org/wiki/Lana_Del_Rey_discography",
+    "bankId": "album-lana-del-rey",
+    "ease": 13.3
   },
   {
     "id": "2026-12-16-r20",
@@ -1131,27 +1030,61 @@
     "round": 20,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A film directed by Danny DeVito",
+    "question": "A film directed by Sam Raimi",
     "answers": [
-      "Matilda",
-      "Duplex",
-      "Throw Momma from the Train",
+      "Spider-Man",
+      "Spider-Man 2",
+      "Spider-Man 3",
       [
-        "The War of the Roses",
-        "War of the Roses"
+        "Doctor Strange in the Multiverse of Madness",
+        "Doctor Strange 2"
       ],
-      "Hoffa",
-      "Death to Smoochy",
       [
-        "The Ratings Game",
-        "Ratings Game"
+        "The Evil Dead",
+        "Evil Dead"
       ],
-      "Curmudgeons",
-      "The Selling of Vince D'Angelo"
+      "Oz the Great and Powerful",
+      [
+        "The Quick and the Dead",
+        "Quick and the Dead"
+      ],
+      [
+        "Army of Darkness",
+        "Bruce Campbell vs Army of Darkness"
+      ],
+      [
+        "Drag Me to Hell",
+        "Spell"
+      ],
+      [
+        "Evil Dead II",
+        "Evil Dead 2",
+        "Evil Dead 2: Dead by Dawn"
+      ],
+      [
+        "Spider-Man in film",
+        "film adaptations of Spider-Man"
+      ],
+      "Send Help",
+      [
+        "The Gift",
+        "Gift"
+      ],
+      "Darkman",
+      [
+        "A Simple Plan",
+        "Simple Plan"
+      ],
+      "For Love of the Game",
+      "Crimewave",
+      "Within the Woods",
+      "It's Murder!",
+      "The Black Ghiandola",
+      "Clockwork"
     ],
-    "explanation": "9 answers, including Matilda, Duplex, Throw Momma from the Train, The War of the Roses, Hoffa, Death to Smoochy.",
-    "source": "https://en.wikipedia.org/wiki/Danny_DeVito_filmography",
-    "bankId": "director-danny-devito",
-    "ease": 15
+    "explanation": "21 answers, including Spider-Man, Spider-Man 2, Spider-Man 3, Doctor Strange in the Multiverse of Madness, The Evil Dead, Oz the Great and Powerful.",
+    "source": "https://en.wikipedia.org/wiki/Sam_Raimi",
+    "bankId": "director-sam-raimi",
+    "ease": 11
   }
 ]
