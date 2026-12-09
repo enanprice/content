@@ -4,115 +4,35 @@
     "date": "2026-12-13",
     "round": 1,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A national capital city beginning with A",
+    "category": "sport & games",
+    "question": "A position in a football team",
     "answers": [
       [
-        "Athens",
-        "Athenae",
-        "Athens city"
+        "Midfielder",
+        "Midfield"
       ],
       [
-        "Amsterdam",
-        "Mokum",
-        "A'dam"
+        "Goalkeeper",
+        "Keeper",
+        "Goalie"
       ],
       [
-        "Ankara",
-        "Angora",
-        "Ancyra"
+        "Defender",
+        "Full-back",
+        "Centre-back",
+        "Centre back"
       ],
       [
-        "Astana",
-        "Nur-Sultan",
-        "Akmolinsk",
-        "Aqmola",
-        "Akmola",
-        "Tselinograd"
-      ],
-      "Algiers",
-      [
-        "Accra",
-        "Akra"
-      ],
-      [
-        "Abuja",
-        "ABJ",
-        "ABV",
-        "FCT",
-        "Federal Capital Territory"
-      ],
-      [
-        "Addis Ababa",
-        "Addis Abäba",
-        "Finfinne",
-        "Addis Abeba"
-      ],
-      [
-        "Amman",
-        "Philadelphia",
-        "Ammon",
-        "Aman",
-        "Mint of Philadelphia",
-        "ʿAmmān"
-      ],
-      "Andorra la Vella",
-      [
-        "Abu Dhabi",
-        "Abū Dhabi",
-        "Abudhabi"
-      ],
-      [
-        "Ashgabat",
-        "'Ishqabad",
-        "`Ishqabad",
-        "`Ishqábád",
-        "Ak-Gaudan",
-        "Aschchabad",
-        "Ashabad",
-        "Ashkabad",
-        "Ashkabat",
-        "Ashqabad",
-        "Askabad",
-        "Askhabad",
-        "Ishqabad",
-        "Ishqabat",
-        "Konjikala",
-        "Asgabat",
-        "Ašgabat",
-        "Aşgabat",
-        "Ashgabad",
-        "Ashkhabad",
-        "Poltoratsk"
-      ],
-      [
-        "Asunción",
-        "Nuestra Señora Santa María de la Asunción",
-        "Assumption",
-        "Asu",
-        "Asuncion"
-      ],
-      [
-        "Asmara",
-        "Asmera"
-      ],
-      [
-        "Antananarivo",
-        "Analamanga",
-        "Iarivo",
-        "Tananarive"
-      ],
-      "Apia",
-      "Aden"
+        "Forward",
+        "Striker",
+        "Winger",
+        "Attacker"
+      ]
     ],
-    "reject": [
-      "Angola",
-      "Asia",
-      "Ajman"
-    ],
-    "explanation": "17 answers, including Athens, Amsterdam, Ankara, Astana, Algiers, Accra.",
-    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
-    "bankId": "capital-letter-a"
+    "explanation": "Midfielder, Goalkeeper, Defender and Forward.",
+    "source": "https://en.wikipedia.org/wiki/Association_football_positions",
+    "bankId": "hand-position-in-a-football-team",
+    "ease": 98
   },
   {
     "id": "2026-12-13-r02",
@@ -120,1076 +40,766 @@
     "round": 2,
     "difficulty": "easy",
     "category": "words",
-    "question": "A country where Spanish is an official language",
+    "question": "A country where Swedish is an official language",
     "answers": [
       [
-        "United States",
-        "USA",
-        "US",
-        "America",
-        "United States of America",
-        "the United States",
-        "the USA",
-        "the States",
-        "the U.S.",
-        "the U.S. of A",
-        "the U.S. of America",
-        "Murica",
-        "Merica",
-        "U.S.A.",
-        "the U.S.A.",
-        "the United States of America",
-        "the US",
-        "the US of A",
-        "the US of America",
-        "U. S.",
-        "U. S. A.",
-        "U.S. of America",
-        "US of A",
-        "US of America",
-        "U.S.",
-        "EUA",
-        "'Murica"
+        "Finland",
+        "Suomi",
+        "Finnia",
+        "Land of Thousand Lakes",
+        "Republic of Finland",
+        "Republiken Finland",
+        "Suomen tasavalta",
+        "FI",
+        "FIN"
       ],
       [
-        "Mexico",
-        "United States of Mexico",
-        "United Mexican States",
-        "MXN",
-        "MX",
-        "Mexican Republic",
-        "Mexican United States",
-        "US of M",
-        "MEX"
-      ],
-      [
-        "Spain",
-        "ES",
-        "Kingdom of Spain",
-        "ESP"
-      ],
-      [
-        "Chile",
-        "CHL",
-        "CHI",
-        "CL",
-        "Republic of Chile"
-      ],
-      [
-        "Argentina",
-        "ARG",
-        "Argentine Republic",
-        "AR",
-        "Republic of Argentina",
-        "Republica Argentina"
-      ],
-      [
-        "Colombia",
-        "Colombiá",
-        "Republic of Colombia",
-        "The Republic of Colombia",
-        "COL",
-        "CO"
-      ],
-      [
-        "Venezuela",
-        "Republic of Venezuela",
-        "Bolivarian Republic of Venezuela",
-        "BR Venezuela",
-        "VE",
-        "VEN",
-        "Vzla"
-      ],
-      [
-        "Peru",
-        "PE",
-        "Republic of Peru",
-        "Republica del Peru",
-        "PER",
-        "República del Perú"
-      ],
-      [
-        "Ecuador",
-        "Republic of Ecuador",
-        "Republic of the Equator",
-        "The Ecuadorian State",
-        "EC",
-        "ECU",
-        "Republic of Equator",
-        "República del Ecuador"
-      ],
-      [
-        "Bolivia",
-        "Plurinational State of Bolivia",
-        "Republic of Bolivia",
-        "BO",
-        "BOL"
-      ],
-      [
-        "Paraguay",
-        "Heart of South America",
-        "Republic of Paraguay",
-        "PRY",
-        "PY",
-        "PAR"
-      ],
-      [
-        "Cuba",
-        "Republic of Cuba",
-        "CU",
-        "CUB"
-      ],
-      [
-        "Panama",
-        "PAN",
-        "PA",
-        "Republic of Panama"
-      ],
-      [
-        "Costa Rica",
-        "CRI",
-        "Republic of Costa Rica",
-        "CR",
-        "CRC"
-      ],
-      [
-        "Honduras",
-        "HN",
-        "HND",
-        "HON",
-        "Honduran Republic",
-        "Republic of Honduras"
-      ],
-      [
-        "El Salvador",
-        "Salvador",
-        "ESA",
-        "Republic of El Salvador",
-        "SLV",
-        "SV"
-      ],
-      [
-        "Equatorial Guinea",
-        "Eq. Guinea",
-        "GQ",
-        "GEQ",
-        "Republic of Equatorial Guinea",
-        "GNQ"
-      ],
-      [
-        "Nicaragua",
-        "NCA",
-        "NI",
-        "NIC",
-        "Republic of Nicaragua"
-      ],
-      [
-        "Guatemala",
-        "GT",
-        "GTM",
-        "Republic of Guatemala",
-        "República de Guatemala"
-      ],
-      [
-        "Dominican Republic",
-        "Dominican Rep.",
-        "RD",
-        "DR",
-        "DO",
-        "Dominicana",
-        "DOM",
-        "DomRep",
-        "Republica Dominicana",
-        "República Dominicana"
-      ],
-      [
-        "Antigua and Barbuda",
-        "AG",
-        "Antigua-Barbuda",
-        "ANT",
-        "ATG",
-        "A&B",
-        "Antigua & Barbuda",
-        "Antigua–Barbuda"
+        "Sweden",
+        "Kingdom of Sweden",
+        "SE",
+        "Swedish Kingdom",
+        "SWE"
       ]
     ],
-    "reject": [
-      "Dominica",
-      "Colombo",
-      "Honiara",
-      "Africa",
-      "Columbia"
-    ],
-    "explanation": "21 answers, including United States, Mexico, Spain, Chile, Argentina, Colombia.",
-    "source": "https://en.wikipedia.org/wiki/Spanish_language",
-    "bankId": "language-spanish"
+    "explanation": "Finland and Sweden.",
+    "source": "https://en.wikipedia.org/wiki/Swedish_language",
+    "bankId": "language-swedish",
+    "ease": 96.3
   },
   {
     "id": "2026-12-13-r03",
     "date": "2026-12-13",
     "round": 3,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "A gift the Magi brought to Jesus",
+    "category": "sport & games",
+    "question": "A sport in the triathlon",
     "answers": [
-      "Gold",
-      "Frankincense",
-      "Myrrh"
+      [
+        "Swimming",
+        "Swim"
+      ],
+      [
+        "Cycling",
+        "Cycle",
+        "Bike",
+        "Biking"
+      ],
+      [
+        "Running",
+        "Run"
+      ]
     ],
     "reject": [
-      "Silver"
+      "Rowing",
+      "Shooting"
     ],
-    "explanation": "Gold, frankincense and myrrh.",
-    "source": "https://en.wikipedia.org/wiki/Biblical_Magi",
-    "bankId": "hand-gift-the-magi-brought-to-jesus"
+    "explanation": "Swimming, cycling and running.",
+    "source": "https://en.wikipedia.org/wiki/Triathlon",
+    "bankId": "hand-sport-in-the-triathlon",
+    "ease": 95.7
   },
   {
     "id": "2026-12-13-r04",
     "date": "2026-12-13",
     "round": 4,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A national capital city beginning with T",
+    "category": "sport & games",
+    "question": "A colour on a Twister mat",
     "answers": [
-      [
-        "Tokyo",
-        "Tokio",
-        "Edo",
-        "Tokei",
-        "Tokyo Prefecture",
-        "Tōkyō",
-        "Jedo",
-        "Tôkyô",
-        "Tokyo Metropolis",
-        "Tokyo Metropolitan prefecture",
-        "Tokyo-to",
-        "Tôkyô-to",
-        "Tōkyō-to",
-        "Yedo"
-      ],
-      [
-        "Tirana",
-        "Tiranë",
-        "Tirane"
-      ],
-      [
-        "Tehran",
-        "Ṭihrán",
-        "Teheran"
-      ],
-      [
-        "Tallinn",
-        "Revel",
-        "Kolywan",
-        "Lindanäs",
-        "Lyndanisse",
-        "Reuel",
-        "Rewel",
-        "Reval"
-      ],
-      [
-        "Tbilisi",
-        "Tblisi",
-        "Tiflis",
-        "Tbilissi",
-        "Tpilisi",
-        "Tpilissi"
-      ],
-      [
-        "Taipei",
-        "Taihoku",
-        "City of Taipei",
-        "Tai Pei",
-        "Taibei",
-        "Taipei City",
-        "Tanshoui",
-        "The City of Azaleas",
-        "Taipak",
-        "Tâi-pak",
-        "Thòi-pet",
-        "Thoipet"
-      ],
-      [
-        "Tashkent",
-        "Chach",
-        "Shosh",
-        "Binkath",
-        "Choch",
-        "Shash",
-        "Tashkand",
-        "Toshkent"
-      ],
-      [
-        "Tripoli",
-        "Tripoli, Libya",
-        "Tarabulus",
-        "Trablusgarp"
-      ],
-      "Tunis",
-      [
-        "Thimphu",
-        "Thimpu"
-      ],
-      "Tegucigalpa"
+      "Red",
+      "Green",
+      "Yellow",
+      "Blue"
     ],
-    "explanation": "11 answers, including Tokyo, Tirana, Tehran, Tallinn, Tbilisi, Taipei.",
-    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
-    "bankId": "capital-letter-t"
+    "reject": [
+      "Orange",
+      "Purple"
+    ],
+    "explanation": "Red, blue, yellow and green.",
+    "source": "https://en.wikipedia.org/wiki/Twister_(game)",
+    "bankId": "hand-colour-on-a-twister-mat",
+    "ease": 93
   },
   {
     "id": "2026-12-13-r05",
     "date": "2026-12-13",
     "round": 5,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A Formula One world champion between 2005 and 2025",
+    "category": "words",
+    "question": "A Shakespeare tragedy",
     "answers": [
+      "Julius Caesar",
+      "Hamlet",
+      "Romeo and Juliet",
+      "Macbeth",
+      "Othello",
       [
-        "Fernando Alonso",
-        "Alonso"
+        "King Lear",
+        "Lear"
       ],
-      [
-        "Lewis Hamilton",
-        "Hamilton"
-      ],
-      [
-        "Max Verstappen",
-        "Verstappen"
-      ],
-      [
-        "Sebastian Vettel",
-        "Vettel"
-      ],
-      [
-        "Kimi Räikkönen",
-        "Raikkonen",
-        "Kimi Raikkonen"
-      ],
-      [
-        "Jenson Button",
-        "Button"
-      ],
-      "Nico Rosberg",
-      [
-        "Lando Norris",
-        "Norris"
-      ]
+      "Antony and Cleopatra",
+      "Coriolanus",
+      "Titus Andronicus",
+      "Timon of Athens",
+      "Troilus and Cressida"
     ],
     "reject": [
-      "Michael Schumacher"
+      "The Tempest"
     ],
-    "explanation": "Alonso, Räikkönen, Hamilton, Button, Vettel, Nico Rosberg, Verstappen and, in 2025, Lando Norris.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
-    "bankId": "hand-formula-one-world-champion-between-2005-and-2025"
+    "explanation": "Hamlet, Macbeth, Othello, King Lear and Romeo and Juliet among them.",
+    "source": "https://en.wikipedia.org/wiki/Shakespearean_tragedy",
+    "bankId": "hand-shakespeare-tragedy",
+    "ease": 91.3
   },
   {
     "id": "2026-12-13-r06",
     "date": "2026-12-13",
     "round": 6,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A country that borders Luxembourg",
+    "category": "words",
+    "question": "A country where Turkish is an official language",
     "answers": [
       [
-        "France",
-        "FR",
-        "FRA",
-        "French Republic",
-        "Francia",
-        "République française"
+        "Turkey",
+        "Türkiye",
+        "Turkiye",
+        "TR",
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "TUR"
       ],
       [
-        "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
-      ],
-      [
-        "Belgium",
-        "BEL",
-        "BE",
-        "Kingdom of Belgium"
+        "Cyprus",
+        "Republic of Cyprus",
+        "Greek Administration of Southern Cyprus",
+        "Greek Cypriot State",
+        "CY",
+        "CYP"
       ]
     ],
-    "explanation": "3 neighbours: France, Germany and Belgium.",
-    "source": "https://en.wikipedia.org/wiki/Luxembourg",
-    "bankId": "borders-luxembourg"
+    "explanation": "Turkey and Cyprus.",
+    "source": "https://en.wikipedia.org/wiki/Turkish_language",
+    "bankId": "language-turkish",
+    "ease": 90.7
   },
   {
     "id": "2026-12-13-r07",
     "date": "2026-12-13",
     "round": 7,
     "difficulty": "medium",
-    "category": "food & drink",
-    "question": "A main ingredient of hummus",
+    "category": "sport & games",
+    "question": "A Formula One team in the 2025 season",
     "answers": [
-      "Garlic",
-      "Olive oil",
+      "Ferrari",
+      "Aston Martin",
+      "McLaren",
       [
-        "Tahini",
-        "Sesame"
+        "Red Bull",
+        "Red Bull Racing"
       ],
       [
-        "Chickpeas",
-        "Chickpea",
-        "Garbanzo beans"
+        "Racing Bulls",
+        "RB",
+        "VCARB"
       ],
+      "Mercedes",
+      "Alpine",
+      "Williams",
+      "Haas",
       [
-        "Lemon juice",
-        "Lemon"
+        "Sauber",
+        "Kick Sauber",
+        "Stake"
       ]
     ],
-    "explanation": "Chickpeas, tahini, lemon juice and garlic.",
-    "source": "https://en.wikipedia.org/wiki/Hummus",
-    "bankId": "hand-main-ingredient-of-hummus"
+    "reject": [
+      "Renault",
+      "Toyota",
+      "Lotus",
+      "Audi"
+    ],
+    "explanation": "10 answers, including Ferrari, Aston Martin, McLaren, Red Bull, Racing Bulls, Mercedes.",
+    "source": "https://en.wikipedia.org/wiki/2025_Formula_One_World_Championship",
+    "bankId": "hand-formula-one-team-in-the-2025-season",
+    "ease": 87.7
   },
   {
     "id": "2026-12-13-r08",
     "date": "2026-12-13",
     "round": 8,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A planet with rings",
+    "category": "food & drink",
+    "question": "A type of tea from the tea plant",
     "answers": [
-      "Jupiter",
-      "Saturn",
-      "Uranus",
-      "Neptune"
+      [
+        "Green tea",
+        "Green"
+      ],
+      [
+        "Black tea",
+        "Black"
+      ],
+      "Oolong",
+      [
+        "White tea",
+        "White"
+      ],
+      [
+        "Yellow tea",
+        "Yellow"
+      ],
+      [
+        "Dark tea",
+        "Pu-erh",
+        "Pu'er"
+      ]
     ],
     "reject": [
-      "Mars",
-      "Venus"
+      "Rooibos",
+      "Chamomile",
+      "Peppermint"
     ],
-    "explanation": "All four giant planets have rings; Saturn's are just the brightest.",
-    "source": "https://en.wikipedia.org/wiki/Planetary_ring",
-    "bankId": "hand-planet-with-rings"
+    "explanation": "Green tea, Black tea, Oolong, White tea, Yellow tea and Dark tea.",
+    "source": "https://en.wikipedia.org/wiki/Tea",
+    "bankId": "hand-type-of-tea-from-the-tea-plant",
+    "ease": 85
   },
   {
     "id": "2026-12-13-r09",
     "date": "2026-12-13",
     "round": 9,
     "difficulty": "medium",
-    "category": "books",
-    "question": "A book by Agatha Christie",
+    "category": "ideas & mind",
+    "question": "A pope since 1900",
     "answers": [
       [
-        "And Then There Were None",
-        "Ten Little Niggers",
-        "Ten Little Indians"
+        "Pope Francis",
+        "Jorge Bergoglio",
+        "Jorge Mario Bergoglio",
+        "Jorge Mario Bergoglio Sivori",
+        "papa Francesco",
+        "papë Franciscus",
+        "Francis",
+        "Francisco",
+        "Franciscus",
+        "Franciscus I",
+        "François Bergoglio",
+        "Pope Francesco",
+        "Pope Francis I",
+        "Pope Francisco",
+        "Pope Franciscus"
       ],
       [
-        "Murder on the Orient Express",
-        "Murder in the Calais Coach"
+        "Pope John Paul II",
+        "John Paul II",
+        "Jean Paul",
+        "João Paulo",
+        "Juan Pablo",
+        "Giovanni Paolo",
+        "Saint John Paul II",
+        "Jan Paweł",
+        "Johannes Paul",
+        "Ioan Paul",
+        "Janez Pavel",
+        "JPII",
+        "Ioannes Paulus",
+        "JP II",
+        "Pope Saint John Paul II the Great",
+        "Karol Józef Wojtyła",
+        "Karol Wojtyła",
+        "Karol Wojtyla",
+        "PP Ioannes Paulus II",
+        "Andrzej Jawień",
+        "Eoin Pól",
+        "Gioan Phaolô",
+        "Hovnannēs-Poghos",
+        "Ĭoan Pavel",
+        "Ioann Pavel",
+        "Ivan Pavao",
+        "Ivan Pavlo",
+        "Jānis Pāvils",
+        "János Pál",
+        "Joannes Paulus",
+        "Jōṇ Pōḷ",
+        "Jonas Paulius",
+        "Ḳarol Ṿoiṭilah",
+        "Karolis Voityla",
+        "Karols Vojtila",
+        "Lolek Wojtyla",
+        "Stanisław Gruda",
+        "Vojtyla",
+        "Yohan Paoro",
+        "Yoḥanan Paʼulus",
+        "Yohanes Paulus",
+        "Yūḥannā Būlus",
+        "Paul"
       ],
       [
-        "The Murder of Roger Ackroyd",
-        "Who Killed Ackroyd?",
-        "Murder of Roger Ackroyd"
+        "Pope Benedict XVI",
+        "Benedict XVI",
+        "Joseph Ratzinger",
+        "Benedictus XVI",
+        "Joseph Alois Ratzinger",
+        "Josef Ratzinger",
+        "Benedetto XVI",
+        "Pope Benedictus XVI",
+        "Pope Emeritus Benedict XVI",
+        "Joseph Aloisius Ratzinger",
+        "XVI"
       ],
       [
-        "The Mysterious Affair at Styles",
-        "Mysterious Affair at Styles"
-      ],
-      "Death on the Nile",
-      [
-        "The Mousetrap",
-        "Mousetrap"
-      ],
-      [
-        "The A.B.C. Murders",
-        "ABC Murders",
-        "The ABC Murders",
-        "A.B.C. Murders"
-      ],
-      "The Murder at the Vicarage",
-      "A Murder Is Announced",
-      "The Mystery of the Blue Train",
-      "Elephants Can Remember",
-      "The Body in the Library",
-      [
-        "Curtain: Poirot's Last Case",
-        "Curtain",
-        "Poirot's Last Case"
+        "Pope John XXIII",
+        "John XXIII",
+        "Angelo Giuseppe Roncalli",
+        "Angelo Roncalli",
+        "Andzhelo Dzhuzepe Ronkali",
+        "Saint John XXIII",
+        "Angelo Josef Roncalli",
+        "Pope Saint John XXIII",
+        "XXIII"
       ],
       [
-        "Lord Edgware Dies",
-        "Thirteen At Dinner"
+        "Pope John Paul I",
+        "John Paul I",
+        "Albino Luciani",
+        "John Paul",
+        "Johannes Paulus",
+        "JPI",
+        "Blessed John Paul I",
+        "Iohannes Paulus PP. I",
+        "JP I",
+        "papa Giovanni Paolo I",
+        "Pope Giovanni Paolo I"
       ],
       [
-        "Dumb Witness",
-        "Murder At Littlegreen House",
-        "Mystery At Littlegreen House",
-        "Poirot Loses a Client"
+        "Pope Paul VI",
+        "Paul VI",
+        "Saint Paul VI",
+        "Jan Baptist Montini",
+        "Paulus VI",
+        "Giovanni Battista Montini",
+        "Paulus PP. VI"
       ],
       [
-        "Death in the Clouds",
-        "Death in the Air"
-      ],
-      "Murder in Mesopotamia",
-      [
-        "After the Funeral",
-        "Murder at the Gallop",
-        "Funerals are Fatal"
-      ],
-      [
-        "Five Little Pigs",
-        "Murder in Retrospect"
-      ],
-      "Cards on the Table",
-      "The Big Four",
-      "Evil Under the Sun",
-      "Appointment with Death",
-      "Cat Among the Pigeons",
-      "Sad Cypress",
-      [
-        "Hercule Poirot's Christmas",
-        "Murder for Christmas"
+        "Pope Pius XII",
+        "Pius XII",
+        "Eugenio Marìa Giuseppe Giovanni Pacelli",
+        "Pius PP. XII",
+        "Pope Pio XII",
+        "Venerable Pius XII",
+        "Eugenio Maria Giuseppe Giovanni Pacelli",
+        "Eugenio Pacelli",
+        "XII"
       ],
       [
-        "The Murder on the Links",
-        "Murder on the Links",
-        "The Girl with the Anxious Eyes"
+        "Pope Pius XI",
+        "Pius XI",
+        "A. Ratti",
+        "Ambrogio Ratti",
+        "papa Pio XI",
+        "Papa Pío XI",
+        "pape Pie XI",
+        "paus Pius XI",
+        "Pius PP. XI",
+        "Pius XI. Papst",
+        "Pope Pio XI",
+        "Achille Ratti",
+        "Ambrogio Damiano Achille Ratti"
       ],
       [
-        "4:50 from Paddington",
-        "4.50 from Paddington",
-        "What Mrs. McGillicuddy Saw!"
-      ],
-      "Crooked House",
-      "Sleeping Murder",
-      [
-        "Three Act Tragedy",
-        "Murder in Three Acts"
+        "Pope Pius X",
+        "Pius X",
+        "Saint Pius X",
+        "Pius PP. X",
+        "Pope Saint Pius X",
+        "Giuseppe Melchiorre Sarto",
+        "Giuseppe Sarto"
       ],
       [
-        "The Mirror Crack'd from Side to Side",
-        "The Mirror Crack'd"
-      ],
-      "The Clocks",
-      "The Hollow",
-      "The Man in the Brown Suit",
-      "A Pocket Full of Rye",
-      [
-        "They Do It with Mirrors",
-        "Murder with Mirrors",
-        "They Do It with Mirrors/Murder with Mirrors"
+        "Pope Leo XIII",
+        "Leo XIII",
+        "Gioacchino Vincenzo Pecci",
+        "Leo PP. XIII",
+        "Gioacchino Pecci",
+        "Vincenzo Gioacchino Raffaele Luigi Pecci",
+        "Vincenzo Pecci",
+        "XIII"
       ],
       [
-        "The Sittaford Mystery",
-        "The Murder At Hazelmoor"
-      ],
-      "One, Two, Buckle My Shoe",
-      "At Bertram's Hotel",
-      "A Caribbean Mystery",
-      "Sparkling Cyanide",
-      "Peril at End House",
-      "Dead Man's Folly",
-      "The Moving Finger",
-      [
-        "Taken at the Flood",
-        "There is a Tide"
-      ],
-      [
-        "Why Didn't They Ask Evans?",
-        "The Boomerang Clue"
-      ],
-      "The Seven Dials Mystery",
-      "The Secret Adversary",
-      "Third Girl",
-      "Murder Is Easy",
-      [
-        "The Thirteen Problems",
-        "The Thursday Club Murders"
-      ],
-      [
-        "Murder in the Mews",
-        "Dead Man's Mirror"
-      ],
-      "N or M?",
-      "The Secret of Chimneys",
-      "Hallowe'en Party",
-      [
-        "The Labours of Hercules",
-        "The Labors of Hercules"
-      ],
-      "Mrs McGinty's Dead",
-      "Towards Zero",
-      "Hickory Dickory Dock",
-      "The Pale Horse",
-      "Nemesis",
-      "Endless Night",
-      "Ordeal by Innocence",
-      "Destination Unknown",
-      "Poirot Investigates",
-      "By the Pricking of My Thumbs",
-      "The Adventure of the Christmas Pudding",
-      "Postern of Fate",
-      "Poirot's Early Cases",
-      [
-        "The Hound of Death",
-        "The Hound of Death and Other Stories"
-      ],
-      "The Mysterious Mr Quin",
-      "They Came to Baghdad",
-      "Passenger to Frankfurt",
-      "The Listerdale Mystery",
-      "Partners in Crime",
-      "Parker Pyne Investigates",
-      [
-        "While the Light Lasts and Other Stories",
-        "While the Lights Last and Other Stories"
-      ],
-      "Miss Marple's Final Cases and Two Other Stories",
-      "Three Blind Mice and Other Stories",
-      "The Regatta Mystery",
-      "The Unexpected Guest",
-      "The Floating Admiral",
-      "Problem at Pollensa Bay and Other Stories",
-      "Black Coffee",
-      "Double Sin and Other Stories",
-      "Witness for the Prosecution",
-      [
-        "The Witness for the Prosecution and Other Stories",
-        "Witness for the Prosecution and Other Stories"
-      ],
-      "Absent in the Spring",
-      "A Daughter's a Daughter",
-      "The Under Dog and Other Stories",
-      "Spider's Web",
-      "Akhnaton",
-      "Unfinished Portrait",
-      "Fiddlers Three",
-      [
-        "The Harlequin Tea Set",
-        "The Harlequin Tea Set and Other Stories"
-      ],
-      "Verdict",
-      [
-        "The Witness for the Prosecution",
-        "Witness for the Prosecution"
-      ],
-      "The Golden Ball and Other Stories",
-      [
-        "Murder on the Nile",
-        "Hidden Horizon"
-      ],
-      "Come, Tell Me How You Live",
-      "The Burden",
-      "Star Over Bethlehem",
-      "The Road of Dreams",
-      "Three Blind Mice",
-      "Chimneys",
-      "Agatha Christie's Secret Notebooks",
-      "Go Back for Murder",
-      "Surprise! Surprise!",
-      [
-        "The Adventure of the Clapham Cook",
-        "The Adventures of the Clapham Cook"
-      ],
-      "The Scoop and Behind the Screen",
-      "The Mousetrap and Other Plays"
+        "Pope Benedict XV",
+        "Benedict XV",
+        "Giacomo Giambattista della Chiesa",
+        "Giacomo Paolo Giovanni Battista della Chiesa"
+      ]
     ],
-    "reject": [
-      "The Chimes",
-      "A Drama in the Air"
-    ],
-    "explanation": "116 answers, including And Then There Were None, Murder on the Orient Express, The Murder of Roger Ackroyd, The Mysterious Affair at Styles, Death on the Nile, The Mousetrap.",
-    "source": "https://en.wikipedia.org/wiki/Agatha_Christie_bibliography",
-    "bankId": "author-agatha-christie"
+    "explanation": "11 answers, including Pope Francis, Pope John Paul II, Pope Benedict XVI, Pope John XXIII, Pope John Paul I, Pope Paul VI.",
+    "source": "https://en.wikipedia.org/wiki/Pope",
+    "bankId": "office-a-pope-since-1900",
+    "ease": 81.7
   },
   {
     "id": "2026-12-13-r10",
     "date": "2026-12-13",
     "round": 10,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A period of the age of the dinosaurs",
+    "category": "geography",
+    "question": "A member state of the Arab League",
     "answers": [
-      "Cretaceous",
-      "Jurassic",
-      "Triassic"
+      [
+        "Egypt",
+        "Misr",
+        "Republic of Egypt",
+        "Arab Rep. Egypt",
+        "Arab Republic of Egypt",
+        "Rep. Egypt",
+        "EG",
+        "EGY"
+      ],
+      [
+        "Algeria",
+        "Djazaïr",
+        "Dzayer",
+        "People's Democratic Republic of Algeria",
+        "ALG",
+        "DZ",
+        "DZA"
+      ],
+      [
+        "Saudi Arabia",
+        "Kingdom of Saudi Arabia",
+        "Saudi",
+        "SA",
+        "SAU",
+        "KSA"
+      ],
+      [
+        "Iraq",
+        "IQ",
+        "Republic of Iraq",
+        "IRQ"
+      ],
+      [
+        "Syria",
+        "SYR",
+        "Sūriyā",
+        "Syrian Arab Republic",
+        "SY"
+      ],
+      [
+        "Morocco",
+        "al-Maġrib",
+        "Kingdom of Morocco",
+        "Lmaġrib",
+        "Maroc",
+        "Marocco",
+        "MA",
+        "MAR"
+      ],
+      [
+        "Sudan",
+        "al-Sudan",
+        "as-Sudan",
+        "as-Sūdān",
+        "North Sudan",
+        "Republic of Sudan",
+        "Republic of the Sudan",
+        "Soudan",
+        "SUD",
+        "the Sudan"
+      ],
+      [
+        "Libya",
+        "LBA",
+        "State of Libya",
+        "LBY",
+        "LY"
+      ],
+      [
+        "Lebanon",
+        "Lebanese Republic",
+        "Lubnan",
+        "Republic of Lebanon",
+        "State of Lebanon",
+        "LB",
+        "LBN"
+      ],
+      [
+        "Tunisia",
+        "TUN",
+        "TN",
+        "Republic of Tunisia",
+        "Tunisian Republic"
+      ],
+      [
+        "Somalia",
+        "Federal Republic of Somalia"
+      ],
+      [
+        "United Arab Emirates",
+        "UAE",
+        "ARE",
+        "the Emirates",
+        "the U.A.E.",
+        "the UAE",
+        "U.A.E.",
+        "Emirates",
+        "the United Arab Emirates",
+        "AE"
+      ],
+      [
+        "Yemen",
+        "Rep. Yemen",
+        "Republic of Yemen",
+        "YE",
+        "YEM"
+      ],
+      [
+        "Jordan",
+        "HKJ",
+        "Yarden",
+        "Giordania",
+        "Hashemite Kingdom of Jordan",
+        "ISO 3166-1:JO",
+        "Kingdom of Jordan",
+        "State of Jordan",
+        "JO",
+        "JOR"
+      ],
+      [
+        "Bahrain",
+        "BH",
+        "BAH",
+        "Bahrein Islands",
+        "Dawlat al-Bahrain",
+        "ISO 3166-1:BH",
+        "Kingdom of Bahrain",
+        "Mamlakat al-Baḥrayn",
+        "BHR",
+        "Bahrein"
+      ],
+      [
+        "Mauritania",
+        "Agawej",
+        "Gannaar",
+        "Gànnaar",
+        "Islamic Republic of Mauritania",
+        "Mauretania",
+        "Moritani",
+        "Muritanya",
+        "Murutaane",
+        "MR",
+        "MRT",
+        "MTN"
+      ],
+      [
+        "Kuwait",
+        "State of Kuwait",
+        "KUW",
+        "KW",
+        "KWT"
+      ],
+      [
+        "Djibouti",
+        "DJ",
+        "DJI",
+        "Jabuuti",
+        "Gabuuti",
+        "Jībūtī",
+        "Republic of Djibouti"
+      ],
+      [
+        "Oman",
+        "Uman",
+        "Sultanate of Oman",
+        "OM",
+        "OMN"
+      ],
+      [
+        "Qatar",
+        "State of Qatar",
+        "QA",
+        "QAT"
+      ],
+      [
+        "Comoros",
+        "the Comoros",
+        "KM",
+        "al-Ittiḥād al-Qumurī",
+        "Juzur al-Qamar",
+        "Juzur al-Qumur",
+        "Massiwa ya komori",
+        "ouvoimoja wakomori",
+        "Udzima wa Komori",
+        "Union des Comores",
+        "Union of the Comoros",
+        "COM"
+      ],
+      [
+        "Palestine",
+        "State of Palestine",
+        "PSE"
+      ]
     ],
     "reject": [
-      "Cambrian",
-      "Permian"
+      "Iran",
+      "Alberta"
     ],
-    "explanation": "Triassic, Jurassic and Cretaceous: together, the Mesozoic.",
-    "source": "https://en.wikipedia.org/wiki/Mesozoic",
-    "bankId": "hand-period-of-the-age-of-the-dinosaurs"
+    "explanation": "22 answers, including Egypt, Algeria, Saudi Arabia, Iraq, Syria, Morocco.",
+    "source": "https://en.wikipedia.org/wiki/Arab_League",
+    "bankId": "org-a-member-state-of-the-arab-league",
+    "ease": 78.3
   },
   {
     "id": "2026-12-13-r11",
     "date": "2026-12-13",
     "round": 11,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film directed by Ridley Scott",
+    "category": "geography",
+    "question": "A country that borders Afghanistan",
     "answers": [
-      "Gladiator",
-      "Blade Runner",
-      "Alien",
       [
-        "The Martian",
-        "Martian"
-      ],
-      "Kingdom of Heaven",
-      "Prometheus",
-      "Robin Hood",
-      "American Gangster",
-      "Black Hawk Down",
-      [
-        "Gladiator II",
-        "Gladiator 2"
+        "China",
+        "People's Republic of China",
+        "Red China",
+        "PRC",
+        "Communist China",
+        "China PR",
+        "P.R.C.",
+        "PR China",
+        "The PRC",
+        "the People's Republic of China",
+        "Zhongguo"
       ],
       [
-        "Thelma & Louise",
-        "Thelma and Louise"
-      ],
-      "Hannibal",
-      [
-        "Alien: Covenant",
-        "Prometheus 2",
-        "Alien Covenant"
+        "Iran",
+        "IRI",
+        "IR",
+        "IRN",
+        "Islamic Rep. Iran",
+        "Islamic Republic of Iran"
       ],
       [
-        "Exodus: Gods and Kings",
-        "Gods and Kings"
-      ],
-      "Body of Lies",
-      [
-        "A Good Year",
-        "Good Year"
-      ],
-      [
-        "Napoleon",
-        "Napoléon"
+        "Pakistan",
+        "PK",
+        "Islamic Republic of Pakistan",
+        "Republic of Pakistan",
+        "PAK",
+        "Hồi Quốc",
+        "Tây Hồi"
       ],
       [
-        "1492: Conquest of Paradise",
-        "1492 – Conquest of Paradise",
-        "Conquest of Paradise"
-      ],
-      "House of Gucci",
-      [
-        "The Last Duel",
-        "Last Duel"
+        "Uzbekistan",
+        "Republic of Uzbekistan",
+        "UZ",
+        "UZB"
       ],
       [
-        "The Counselor",
-        "Counselor"
-      ],
-      "G.I. Jane",
-      "All the Money in the World",
-      "Legend",
-      [
-        "Matchstick Men",
-        "The Matchstick Men"
+        "Tajikistan",
+        "Republic of Tajikistan",
+        "TJ",
+        "TJK"
       ],
       [
-        "The Duellists",
-        "Duellists"
-      ],
-      [
-        "1984",
-        "Apple Mac: 1984"
-      ],
-      "Black Rain",
-      "The Dog Stars",
-      "Someone to Watch Over Me",
-      "White Squall",
-      "All the Invisible Children",
-      "Boy and Bicycle",
-      [
-        "The Bike Ride",
-        "Bike round",
-        "Boy on Bike",
-        "Boy on the Bike",
-        "Boy-on-the-bike",
-        "Hovis 'Bike' advert"
+        "Turkmenistan",
+        "TM",
+        "Turkmenia",
+        "TKM"
       ]
     ],
     "reject": [
-      "Blackmail",
-      "Alien 3"
+      "Iraq"
     ],
-    "explanation": "34 answers, including Gladiator, Blade Runner, Alien, The Martian, Kingdom of Heaven, Prometheus.",
-    "source": "https://en.wikipedia.org/wiki/Ridley_Scott_filmography",
-    "bankId": "director-ridley-scott"
+    "explanation": "6 neighbours: China, Iran, Pakistan, Uzbekistan, Tajikistan and Turkmenistan.",
+    "source": "https://en.wikipedia.org/wiki/Afghanistan",
+    "bankId": "borders-afghanistan",
+    "ease": 70
   },
   {
     "id": "2026-12-13-r12",
     "date": "2026-12-13",
     "round": 12,
     "difficulty": "hard",
-    "category": "sport & games",
-    "question": "A Wimbledon men's singles champion of the 1980s",
+    "category": "science",
+    "question": "An element that is liquid at room temperature",
     "answers": [
-      [
-        "Björn Borg",
-        "Borg",
-        "Bjorn Borg"
-      ],
-      [
-        "Boris Becker",
-        "Becker"
-      ],
-      [
-        "John McEnroe",
-        "McEnroe"
-      ],
-      [
-        "Jimmy Connors",
-        "Connors"
-      ],
-      [
-        "Stefan Edberg",
-        "Edberg"
-      ],
-      [
-        "Pat Cash",
-        "Cash"
-      ]
+      "Bromine",
+      "Mercury"
     ],
     "reject": [
-      "Ivan Lendl",
-      "Lendl"
+      "Water",
+      "Gallium"
     ],
-    "explanation": "Borg, McEnroe, Connors, Becker, Cash and Edberg. Ivan Lendl never won it.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Wimbledon_gentlemen's_singles_champions",
-    "bankId": "hand-wimbledon-mens-singles-champion-of-the-1980s"
+    "explanation": "Only two: mercury and bromine.",
+    "source": "https://en.wikipedia.org/wiki/Bromine",
+    "bankId": "hand-element-that-is-liquid-at-room-temperature",
+    "ease": 65
   },
   {
     "id": "2026-12-13-r13",
     "date": "2026-12-13",
     "round": 13,
     "difficulty": "hard",
-    "category": "science",
-    "question": "A chamber of the human heart",
+    "category": "geography",
+    "question": "A US state that borders Oregon",
     "answers": [
       [
-        "Left atrium",
-        "Atrium"
+        "California",
+        "The Golden State",
+        "CA",
+        "Golden State",
+        "State of California",
+        "Cal.",
+        "US-CA",
+        "Cali.",
+        "Calif."
       ],
-      "Right atrium",
       [
-        "Left ventricle",
-        "Ventricle"
+        "Nevada",
+        "The Silver State",
+        "Silver State",
+        "State of Nevada",
+        "US-NV",
+        "NV",
+        "Nev."
       ],
-      "Right ventricle"
+      [
+        "Idaho",
+        "ID",
+        "Gem State",
+        "Potato State",
+        "State of Idaho",
+        "US-ID"
+      ],
+      [
+        "Washington",
+        "WA",
+        "Evergreen State",
+        "State of Washington",
+        "US-WA",
+        "Washington State"
+      ]
     ],
-    "reject": [
-      "Aorta"
-    ],
-    "explanation": "Two atria above two ventricles.",
-    "source": "https://en.wikipedia.org/wiki/Heart",
-    "bankId": "hand-chamber-of-the-human-heart"
+    "explanation": "California, Nevada, Idaho and Washington.",
+    "source": "https://en.wikipedia.org/wiki/Oregon",
+    "bankId": "us-border-oregon",
+    "ease": 58.3
   },
   {
     "id": "2026-12-13-r14",
     "date": "2026-12-13",
     "round": 14,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A Studio Ghibli film",
-    "answers": [
-      [
-        "Spirited Away",
-        "Sen to Chihiro no Kamikakushi"
-      ],
-      [
-        "Princess Mononoke",
-        "Mononoke-hime"
-      ],
-      [
-        "My Neighbor Totoro",
-        "Tonari no Totoro"
-      ],
-      [
-        "Howl's Moving Castle",
-        "Howl no Ugoku Shiro"
-      ],
-      [
-        "Castle in the Sky",
-        "Laputa",
-        "Laputa: Castle in the Sky",
-        "Tenkū no Shiro Laputa",
-        "Tenkuu no Shiro Laputa"
-      ],
-      [
-        "Grave of the Fireflies",
-        "Hotaru no Haka"
-      ],
-      [
-        "Ponyo",
-        "Gake no ue no Ponyo",
-        "Ponyo on the Cliff by the Sea"
-      ],
-      [
-        "Porco Rosso",
-        "Kurenai no Buta"
-      ],
-      [
-        "Kiki's Delivery Service",
-        "Kiki the Little Witch",
-        "Majo no Takkyūbin",
-        "Majo no Takkyuubin",
-        "Witch Delivery Service"
-      ],
-      [
-        "The Wind Rises",
-        "Kaze Tachinu",
-        "Wind Rises"
-      ],
-      [
-        "The Cat Returns",
-        "Baron: The Cat Returns",
-        "Cat Returns",
-        "Neko no Ongaeshi"
-      ],
-      [
-        "Arrietty",
-        "The Secret World of Arrietty",
-        "Karigurashi no Arrietty",
-        "The Borrower Arrietty"
-      ],
-      [
-        "The Boy and the Heron",
-        "How Do You Live?",
-        "Kimitachi wa Do Ikiru ka"
-      ],
-      [
-        "Only Yesterday",
-        "Omohide Poro Poro",
-        "Omoide Poro Poro"
-      ],
-      [
-        "Whisper of the Heart",
-        "Mimi o Sumaseba",
-        "Mimi wo Sumaseba"
-      ],
-      [
-        "Tales from Earthsea",
-        "Gedo Senki"
-      ],
-      [
-        "The Tale of the Princess Kaguya",
-        "Kaguya-Hime no Monogatari",
-        "Tale of the Princess Kaguya"
-      ],
-      [
-        "When Marnie Was There",
-        "Marnie of [My] Memories",
-        "Omoide no Marnie"
-      ],
-      [
-        "Pom Poko",
-        "Heisei Tanuki Gassen Ponpoko",
-        "Pompoko"
-      ],
-      [
-        "From Up on Poppy Hill",
-        "Coquelicot-zaka kara",
-        "Kokuriko-zaka kara"
-      ],
-      [
-        "Ghost in the Shell 2: Innocence",
-        "Innocence",
-        "Ghost in the Shell 2"
-      ],
-      [
-        "My Neighbors the Yamadas",
-        "Hōhokekyo Tonari no Yamada-kun",
-        "My Neighbours the Yamadas"
-      ],
-      [
-        "The Red Turtle",
-        "Red Turtle"
-      ],
-      [
-        "Ocean Waves",
-        "I Can Hear the Sea",
-        "Umi ga Kikoeru"
-      ],
-      [
-        "Earwig and the Witch",
-        "Aya and the Witch",
-        "Aya to Majo",
-        "Āya to Majo"
-      ],
-      "On Your Mark",
-      [
-        "Boro the Caterpillar",
-        "Kemushi no Boro"
-      ],
-      "Mizugumo Monmon",
-      [
-        "Kūsō no Sora Tobu Kikaitachi",
-        "Kuusou no Sora Tobu Kikaitachi"
-      ],
-      [
-        "Looking for a Home",
-        "Yadosagashi"
-      ],
-      [
-        "The Whale Hunt",
-        "Kujiratori"
-      ],
-      [
-        "Koro's Big Day Out",
-        "Koro no Daisanpo"
-      ],
-      [
-        "The Night of Taneyamagahara",
-        "Night of Taneyamagahara",
-        "Taneyamagahara no Yoru"
-      ],
-      [
-        "The Story of Yanagawa's Canals",
-        "Yanagawa Horiwari Monogatari"
-      ],
-      "Iblard Jikan",
-      "Hoshi o Katta Hi",
-      [
-        "A Sumo Wrestler's Tail",
-        "Nezumi no Sumo",
-        "Nezumi no Sumō",
-        "Sumo Wrestler's Tail"
-      ],
-      [
-        "Nandarō",
-        "Nandarou"
-      ]
-    ],
-    "explanation": "38 answers, including Spirited Away, Princess Mononoke, My Neighbor Totoro, Howl's Moving Castle, Castle in the Sky, Grave of the Fireflies.",
-    "source": "https://en.wikipedia.org/wiki/Studio_Ghibli",
-    "bankId": "studio-studio-ghibli"
-  },
-  {
-    "id": "2026-12-13-r15",
-    "date": "2026-12-13",
-    "round": 15,
-    "difficulty": "hard",
     "category": "geography",
-    "question": "A country that borders South Africa",
+    "question": "A country that borders Zimbabwe",
     "answers": [
       [
-        "Zimbabwe",
-        "Rhodesia",
-        "ZWE",
-        "ZIM",
-        "Southern Rhodesia",
-        "Zimbabwe Rhodesia",
-        "Republic of Zimbabwe",
-        "ZW"
-      ],
-      [
-        "Namibia",
-        "Republic of Namibia",
-        "NA",
-        "NAM"
+        "South Africa",
+        "SA",
+        "RSA",
+        "R.S.A.",
+        "Republic of South Africa",
+        "ZA",
+        "ZAF"
       ],
       [
         "Botswana",
@@ -1200,55 +810,229 @@
         "BWA"
       ],
       [
+        "Zambia",
+        "Zed",
+        "ZED",
+        "ZAM",
+        "Republic of Zambia",
+        "ZM",
+        "ZMB"
+      ],
+      [
         "Mozambique",
         "Moçambique",
         "Republic of Mozambique",
         "República de Moçambique",
         "MOZ",
         "MZ"
-      ],
-      [
-        "Eswatini",
-        "Swaziland",
-        "eSwatini",
-        "Kingdom of Swaziland",
-        "Umbuso weSwatini",
-        "SWZ",
-        "SZ",
-        "Kingdom of Eswatini"
-      ],
-      [
-        "Lesotho",
-        "Kingdom of Lesotho",
-        "LES",
-        "The Mountain Kingdom"
       ]
     ],
-    "explanation": "6 neighbours: Zimbabwe, Namibia, Botswana, Mozambique, Eswatini and Lesotho.",
-    "source": "https://en.wikipedia.org/wiki/South_Africa",
-    "bankId": "borders-south-africa"
+    "reject": [
+      "South America"
+    ],
+    "explanation": "4 neighbours: South Africa, Botswana, Zambia and Mozambique.",
+    "source": "https://en.wikipedia.org/wiki/Zimbabwe",
+    "bankId": "borders-zimbabwe",
+    "ease": 51.7
+  },
+  {
+    "id": "2026-12-13-r15",
+    "date": "2026-12-13",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "history",
+    "question": "One of the original Thirteen Colonies that became the US",
+    "answers": [
+      "Pennsylvania",
+      "Virginia",
+      "New Jersey",
+      "Massachusetts",
+      "Maryland",
+      "Connecticut",
+      "Delaware",
+      "South Carolina",
+      "North Carolina",
+      "New Hampshire",
+      "Rhode Island",
+      "Georgia",
+      "New York"
+    ],
+    "reject": [
+      "Florida",
+      "Maine",
+      "Vermont"
+    ],
+    "explanation": "From Delaware, the first state, to Rhode Island, the last of the thirteen.",
+    "source": "https://en.wikipedia.org/wiki/Thirteen_Colonies",
+    "bankId": "hand-one-of-the-original-thirteen-colonies-that-became-the-us",
+    "ease": 48.3
   },
   {
     "id": "2026-12-13-r16",
     "date": "2026-12-13",
     "round": 16,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A Space Shuttle orbiter that flew in space",
+    "category": "music & film",
+    "question": "A film starring Gary Oldman",
     "answers": [
-      "Atlantis",
-      "Columbia",
-      "Challenger",
-      "Discovery",
-      "Endeavour"
+      [
+        "The Dark Knight",
+        "Batman: The Dark Knight",
+        "Dark Knight"
+      ],
+      "Harry Potter and the Goblet of Fire",
+      "Harry Potter and the Prisoner of Azkaban",
+      "Harry Potter and the Order of the Phoenix",
+      "Batman Begins",
+      [
+        "Harry Potter and the Deathly Hallows – Part 2",
+        "Harry Potter and the Deathly Hallows: Part 2"
+      ],
+      "Oppenheimer",
+      [
+        "Léon: The Professional",
+        "The Professional",
+        "Léon"
+      ],
+      [
+        "The Dark Knight Rises",
+        "Dark Knight Rises"
+      ],
+      [
+        "The Fifth Element",
+        "Fifth Element",
+        "Le cinquieme element",
+        "Le cinquième élément",
+        "Le Cinquième Élément"
+      ],
+      [
+        "Bram Stoker's Dracula",
+        "Dracula"
+      ],
+      "Dawn of the Planet of the Apes",
+      "Hannibal",
+      "JFK",
+      "Darkest Hour",
+      [
+        "The Book of Eli",
+        "Book of Eli"
+      ],
+      "Air Force One",
+      "True Romance",
+      "Tinker Tailor Soldier Spy",
+      "RoboCop",
+      "Child 44",
+      [
+        "The Hitman's Bodyguard",
+        "Hitman's Bodyguard"
+      ],
+      "Red Riding Hood",
+      "Mank",
+      "Lawless",
+      [
+        "The Space Between Us",
+        "Space Between Us"
+      ],
+      "Lost in Space",
+      [
+        "The Woman in the Window",
+        "Woman in the Window"
+      ],
+      [
+        "The Laundromat",
+        "Laundromat"
+      ],
+      [
+        "Sid and Nancy",
+        "Sid & Nancy"
+      ],
+      [
+        "Interstate 60",
+        "Interstate 60: episodes of the road"
+      ],
+      "Hunter Killer",
+      [
+        "Harry Potter 20th Anniversary: Return to Hogwarts",
+        "Return to Hogwarts",
+        "Harry Potter 20th Anniversary"
+      ],
+      "Criminal",
+      "Paranoia",
+      "Immortal Beloved",
+      [
+        "The Unborn",
+        "Unborn"
+      ],
+      [
+        "Rosencrantz & Guildenstern Are Dead",
+        "Rosencrantz and Guildenstern Are Dead"
+      ],
+      "Basquiat",
+      [
+        "Henry & June",
+        "Henry and June"
+      ],
+      "Murder in the First",
+      [
+        "The Contender",
+        "Contender"
+      ],
+      [
+        "The Scarlet Letter",
+        "Scarlet Letter"
+      ],
+      "Tau",
+      "Parthenope",
+      "State of Grace",
+      [
+        "Tiptoes",
+        "Tiny Tiptoes",
+        "Tip Toes"
+      ],
+      "Jesus",
+      "Romeo Is Bleeding",
+      "The Courier",
+      "Criminal Law",
+      "Prick Up Your Ears",
+      [
+        "Crisis",
+        "Dreamland"
+      ],
+      "Man Down",
+      "Guns, Girls and Gambling",
+      [
+        "The Backwoods",
+        "Backwoods",
+        "Bosque de Sombras"
+      ],
+      "Killers Anonymous",
+      "Mary",
+      "Track 29",
+      [
+        "The Firm",
+        "Firm"
+      ],
+      "Chattahoochee",
+      "Dead Fish",
+      "Rain Fall",
+      "We Think the World of You",
+      "Meantime",
+      "Lennon or McCartney",
+      "Nobody's Baby",
+      "Sin",
+      "Remembrance",
+      "One Night in Turin"
     ],
     "reject": [
-      "Enterprise",
-      "Apollo"
+      "Lion",
+      "The Mask",
+      "The Man",
+      "Harry Potter and the Deathly Hallows – Part 1"
     ],
-    "explanation": "Columbia, Challenger, Discovery, Atlantis and Endeavour. Enterprise never reached space.",
-    "source": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter",
-    "bankId": "hand-space-shuttle-orbiter-that-flew-in-space"
+    "explanation": "70 answers, including The Dark Knight, Harry Potter and the Goblet of Fire, Harry Potter and the Prisoner of Azkaban, Harry Potter and the Order of the Phoenix, Batman Begins, Harry Potter and the Deathly Hallows – Part 2.",
+    "source": "https://en.wikipedia.org/wiki/Gary_Oldman_filmography",
+    "bankId": "actor-gary-oldman",
+    "ease": 41.7
   },
   {
     "id": "2026-12-13-r17",
@@ -1256,80 +1040,158 @@
     "round": 17,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "An album by Rihanna",
+    "question": "A film directed by David Fincher",
     "answers": [
-      "Loud",
-      "Music of the Sun",
-      "Good Girl Gone Bad",
-      "Talk That Talk",
-      "Unapologetic",
-      "Rated R",
-      "A Girl Like Me",
-      "Anti",
+      "Fight Club",
       [
-        "Good Girl Gone Bad: The Remixes",
-        "Good Girl Gone Bad",
-        "The Remixes"
+        "The Social Network",
+        "Social Network"
       ],
       [
-        "Rated R: Remixed",
-        "Rated R"
+        "Seven",
+        "Se7en"
       ],
       [
-        "Good Girl Gone Bad: Reloaded",
-        "Good Girl Gone Bad"
+        "The Curious Case of Benjamin Button",
+        "Curious Case of Benjamin Button"
+      ],
+      "Gone Girl",
+      [
+        "Alien 3",
+        "Alien III",
+        "Alien3",
+        "Alien³",
+        "ALIEN³"
+      ],
+      "Zodiac",
+      [
+        "The Girl with the Dragon Tattoo",
+        "Girl with the Dragon Tattoo"
+      ],
+      "Panic Room",
+      [
+        "The Game",
+        "Game"
+      ],
+      "Mank",
+      "The Killer",
+      [
+        "The Further Mis-Adventures of Cliff Booth",
+        "Further Mis-Adventures of Cliff Booth",
+        "The Further Misadventures of Cliff Booth"
       ]
     ],
     "reject": [
-      "The Remix",
-      "Load"
+      "Aliens",
+      "Alien"
     ],
-    "explanation": "11 answers, including Loud, Music of the Sun, Good Girl Gone Bad, Talk That Talk, Unapologetic, Rated R.",
-    "source": "https://en.wikipedia.org/wiki/Rihanna",
-    "bankId": "album-rihanna"
+    "explanation": "13 answers, including Fight Club, The Social Network, Seven, The Curious Case of Benjamin Button, Gone Girl, Alien 3.",
+    "source": "https://en.wikipedia.org/wiki/David_Fincher_filmography",
+    "bankId": "director-david-fincher",
+    "ease": 35
   },
   {
     "id": "2026-12-13-r18",
     "date": "2026-12-13",
     "round": 18,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film that won the Best Picture Oscar in the 2010s",
+    "category": "books",
+    "question": "A book by Ernest Hemingway",
     "answers": [
-      "Slumdog Millionaire",
+      "The Old Man and the Sea",
+      "For Whom the Bell Tolls",
       [
-        "Parasite",
-        "Gisaengchung"
+        "A Farewell to Arms",
+        "Caporetto"
       ],
       [
-        "The King's Speech",
-        "King's Speech"
+        "The Sun Also Rises",
+        "Fiesta"
+      ],
+      "To Have and Have Not",
+      "A Moveable Feast",
+      [
+        "The Snows of Kilimanjaro",
+        "The Snows of Kilimanjaro and Other Stories"
       ],
       [
-        "12 Years a Slave",
-        "Twelve Years a Slave"
+        "For sale: baby shoes, never worn",
+        "For sale",
+        "baby shoes, never worn"
       ],
-      "Birdman",
+      "Across the River and into the Trees",
+      "In Our Time",
+      "The Killers",
+      "Indian Camp",
+      "Men Without Women",
+      "The Short Happy Life of Francis Macomber",
+      "The Torrents of Spring",
+      "Cat in the Rain",
+      "Big Two-Hearted River",
+      "Winner Take Nothing",
+      "The Undefeated",
+      "Hills Like White Elephants",
+      "The Fifth Column and the First Forty-Nine Stories",
+      "A Day's Wait",
+      "Fifty Grand",
+      "The Nick Adams Stories",
+      "Three Stories and Ten Poems",
+      "A Very Short Story",
+      "In Another Country",
+      "88 Poems",
+      "The Capital of the World",
+      "Under Kilimanjaro",
       [
-        "The Artist",
-        "Artist"
+        "Che Ti Dice La Patria?",
+        "What does the homeland say?"
       ],
+      "My Old Man",
+      "On the Quai at Smyrna",
+      "Up in Michigan",
+      "Soldier's Home",
+      "A Way You'll Never Be",
+      "The Battler",
+      "The Doctor and the Doctor's Wife",
+      "The End of Something",
+      "The Revolutionist",
+      "A Canary for One",
       [
-        "The Shape of Water",
-        "Shape of Water"
+        "Ten Indians",
+        "Ten indians"
       ],
-      "Green Book",
+      "Cross Country Snow",
+      "A Simple Enquiry",
+      "Now I Lay Me",
+      "The Gambler, the Nun, and the Radio",
+      "Out of Season",
       [
-        "The Hurt Locker",
-        "Hurt Locker"
+        "A Natural History of the Dead",
+        "Natural History of the Dead"
       ],
-      "Argo",
-      "Spotlight",
-      "Moonlight"
+      "Dateline: Toronto",
+      "On Writing",
+      [
+        "Complete Poems",
+        "The Complete Poems"
+      ],
+      "The Fifth Column and Four Stories of the Spanish Civil War",
+      "An Alpine Idyll",
+      "A Pursuit Race",
+      "Banal Story",
+      "The Three-Day Blow",
+      [
+        "Today Is Friday",
+        "Today is Friday"
+      ]
     ],
-    "explanation": "12 answers, including Slumdog Millionaire, Parasite, The King's Speech, 12 Years a Slave, Birdman, The Artist.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture",
-    "bankId": "oscar-academy-award-for-best-picture-2010"
+    "reject": [
+      "The Cat in the Hat",
+      "Farewell to Legs"
+    ],
+    "explanation": "58 answers, including The Old Man and the Sea, For Whom the Bell Tolls, A Farewell to Arms, The Sun Also Rises, To Have and Have Not, A Moveable Feast.",
+    "source": "https://en.wikipedia.org/wiki/Ernest_Hemingway_bibliography",
+    "bankId": "author-ernest-hemingway",
+    "ease": 31.7
   },
   {
     "id": "2026-12-13-r19",
@@ -1337,37 +1199,77 @@
     "round": 19,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A film directed by Darren Aronofsky",
+    "question": "An album by Fleetwood Mac",
     "answers": [
-      "Black Swan",
-      "Requiem for a Dream",
-      "Noah",
+      "Rumours",
       [
-        "The Wrestler",
-        "Wrestler"
+        "Fleetwood Mac",
+        "The White Album",
+        "White album",
+        "Peter Green's Fleetwood Mac"
+      ],
+      "Tusk",
+      "Tango in the Night",
+      "Then Play On",
+      "Mr. Wonderful",
+      "Mirage",
+      "Penguin",
+      "Kiln House",
+      "Behind the Mask",
+      "Time",
+      "Mystery to Me",
+      "Heroes Are Hard to Find",
+      "Bare Trees",
+      "Future Games",
+      "Say You Will",
+      "The Dance",
+      "English Rose",
+      "Live",
+      "Greatest Hits",
+      "The Very Best of Fleetwood Mac",
+      "50 Years – Don't Stop",
+      [
+        "25 Years – The Chain",
+        "25 Years - The Chain"
       ],
       [
-        "Mother!",
-        "Mother"
-      ],
-      "The Whale",
-      [
-        "The Fountain",
-        "Fountain"
+        "Live in Boston",
+        "\"Live\" in Boston",
+        "Jumping at Shadows",
+        "Boston Live"
       ],
       [
-        "Pi",
-        "Pi: Faith in Chaos"
+        "Fleetwood Mac: Live in Boston",
+        "Fleetwood Mac",
+        "Live in Boston"
       ],
-      "Caught Stealing",
+      "The Pious Bird of Good Omen",
+      "Live at the BBC",
+      "Albatross",
+      "Fleetwood Mac in Chicago",
+      "Black Magic Woman",
       [
-        "Postcard from Earth",
-        "Postcard From Earth"
-      ]
+        "Madison Blues",
+        "Preaching The Blues"
+      ],
+      "Show-Biz Blues",
+      "Shrine '69",
+      "The Best of Peter Green's Fleetwood Mac",
+      "The Complete Blue Horizon Sessions 1967–1969",
+      "The Essential Fleetwood Mac",
+      "The Original Fleetwood Mac",
+      "The Vaudeville Years",
+      "Vintage Years"
     ],
-    "explanation": "10 answers, including Black Swan, Requiem for a Dream, Noah, The Wrestler, Mother!, The Whale.",
-    "source": "https://en.wikipedia.org/wiki/Darren_Aronofsky",
-    "bankId": "director-darren-aronofsky"
+    "reject": [
+      "Love",
+      "Greatest Hits II",
+      "Live in London"
+    ],
+    "explanation": "41 answers, including Rumours, Fleetwood Mac, Fleetwood Mac, Tusk, Tango in the Night, Then Play On.",
+    "source": "https://en.wikipedia.org/wiki/Fleetwood_Mac_discography",
+    "bankId": "album-fleetwood-mac",
+    "ease": 25.7
   },
   {
     "id": "2026-12-13-r20",
@@ -1375,150 +1277,175 @@
     "round": 20,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "An album by Dolly Parton",
+    "question": "A film starring Cary Grant",
     "answers": [
-      "Trio",
+      "North by Northwest",
+      "Charade",
+      "Notorious",
+      "Bringing Up Baby",
       [
-        "Coat of Many Colors",
-        "Coat of Many Colours"
+        "The Philadelphia Story",
+        "Philadelphia Story"
+      ],
+      "To Catch a Thief",
+      "Suspicion",
+      [
+        "The Awful Truth",
+        "Awful Truth"
+      ],
+      "His Girl Friday",
+      [
+        "An Affair to Remember",
+        "Affair to Remember"
+      ],
+      "Arsenic and Old Lace",
+      "Trumbo",
+      [
+        "She Done Him Wrong",
+        "Lady Lou"
+      ],
+      "Monkey Business",
+      "Only Angels Have Wings",
+      [
+        "The Bishop's Wife",
+        "Bishop's Wife"
       ],
       [
-        "Hello, I'm Dolly",
-        "Hello I'm Dolly"
+        "The Talk of the Town",
+        "Talk of the Town"
+      ],
+      "Operation Petticoat",
+      [
+        "The Pride and the Passion",
+        "Pride and the Passion"
+      ],
+      "Father Goose",
+      "Gunga Din",
+      "My Favorite Wife",
+      [
+        "Blonde Venus",
+        "'' Blonde Venus ''"
+      ],
+      "Holiday",
+      "Indiscreet",
+      "Penny Serenade",
+      "Alice in Wonderland",
+      "Dead Men Don't Wear Plaid",
+      [
+        "The Grass Is Greener",
+        "Grass Is Greener"
       ],
       [
-        "Trio II",
-        "Trio Two"
+        "The Bachelor and the Bobby-Soxer",
+        "Bachelor and the Bobby-Soxer",
+        "Bachelor Knight"
       ],
-      "9 to 5 and Odd Jobs",
-      "Jolene",
+      "That Touch of Mink",
+      "Mr. Blandings Builds His Dream House",
+      "None but the Lonely Heart",
+      "Topper",
+      "I Was a Male War Bride",
+      "Houseboat",
       [
-        "Halos & Horns",
-        "Halos and Horns"
-      ],
-      "All I Can Do",
-      "Dolly",
-      "Backwoods Barbie",
-      "My Tennessee Mountain Home",
-      "Here You Come Again",
-      "Just Because I'm a Woman",
-      "Once Upon a Christmas",
-      [
-        "Rockstar",
-        "Rock Star"
-      ],
-      "The Grass Is Blue",
-      "A Real Live Dolly",
-      "For God and Country",
-      [
-        "In the Good Old Days",
-        "In the Good Old Days (When Times Were Bad)"
-      ],
-      "Joshua",
-      "A Holly Dolly Christmas",
-      [
-        "Burlap & Satin",
-        "Burlap and Satin"
+        "Destination Tokyo",
+        "Destination Tokio"
       ],
       [
-        "Dolly, Dolly, Dolly",
-        "Dolly Dolly Dolly"
+        "I'm No Angel",
+        "'''''I'm No Angel'''''"
       ],
-      "Slow Dancing with the Moon",
-      "Love Is Like a Butterfly",
-      "Real Love",
-      "Better Day",
-      "Bubbling Over",
-      "The Great Pretender",
-      "Touch Your Woman",
-      "Eagle When She Flies",
-      "Heartbreak Express",
-      "Home for Christmas",
-      "Hungry Again",
-      "Those Were the Days",
-      "Little Sparrow",
-      "My Blue Ridge Mountain Boy",
-      "My Favorite Songwriter, Porter Wagoner",
-      "Something Special",
-      "White Limozeen",
-      "Pure & Simple",
+      "Sylvia Scarlett",
+      "Once Upon a Honeymoon",
+      "That's Entertainment!",
+      "Night and Day",
+      "People Will Talk",
+      "Walk, Don't Run",
       [
-        "New Harvest...First Gathering",
-        "New Harvest… First Gathering",
-        "New Harvest - First Gathering"
+        "Suzy",
+        "'' Suzy ''"
       ],
-      "Treasures",
-      "Rainbow",
-      "As Long as I Love",
+      "Crisis",
+      "Room for One More",
+      "Every Girl Should Be Married",
       [
-        "The Golden Streets of Glory",
-        "Golden Streets of Glory"
-      ],
-      "Great Balls of Fire",
-      "Heartbreaker",
-      "Live and Well",
-      "The Bargain Store",
-      "The Best of Dolly Parton",
-      "The Fairest of Them All",
-      "Blue Smoke",
-      "Honky Tonk Angels",
-      "The Winning Hand",
-      "Once More",
-      "The Complete Trio Collection",
-      "I Believe in You",
-      "Run, Rose, Run",
-      "Straight Talk",
-      "Best of Dolly Parton, Vol. 3",
-      "Best of Dolly Parton",
-      "Collector's Series",
-      [
-        "Greatest Hits",
-        "Dolly Parton's Greatest Hits"
-      ],
-      "The Essential Dolly Parton",
-      [
-        "Heartsongs: Live from Home",
-        "Live from Home"
-      ],
-      "I Will Always Love You and Other Greatest Hits",
-      "Just the Way I Am",
-      "Mine",
-      [
-        "Playlist: The Very Best of Dolly Parton",
-        "The Very Best of Dolly Parton"
-      ],
-      "Precious Memories",
-      "Rhinestone",
-      "Sha-Kon-O-Hey! Land of Blue Smoke",
-      "The Best There Is",
-      "Think About Love",
-      "Ultimate Dolly Parton",
-      "The Very Best of Dolly Parton",
-      [
-        "Diamonds & Rhinestones: The Greatest Hits Collection",
-        "Diamonds & Rhinestones",
-        "The Greatest Hits Collection"
+        "The Toast of New York",
+        "Toast of New York"
       ],
       [
-        "Just Because I'm a Woman: Songs of Dolly Parton",
-        "Just Because I'm a Woman",
-        "Songs of Dolly Parton"
+        "The Howards of Virginia",
+        "Howards of Virginia"
       ],
-      "Singer, Songwriter & Legendary Performer",
-      "Dumplin'",
-      "Hits Made Famous by Country Queens",
-      "The Collection",
-      "The Acoustic Collection"
+      "In Name Only",
+      "Without Reservations",
+      "Ladies Should Listen",
+      "Dream Wife",
+      "Topper Takes a Trip",
+      "Kiss Them for Me",
+      "Big Brown Eyes",
+      [
+        "The Eagle and the Hawk",
+        "Eagle and the Hawk"
+      ],
+      [
+        "Kiss and Make-Up",
+        "Kiss and Make Up"
+      ],
+      "Devil and the Deep",
+      "This Is Elvis",
+      "Mr. Lucky",
+      "Hot Saturday",
+      "This Is the Night",
+      [
+        "Thirty-Day Princess",
+        "Thirty Day Princess"
+      ],
+      "Born to Be Bad",
+      "Wings in the Dark",
+      "Sinners in the Sun",
+      "Enter Madame",
+      [
+        "The Last Outpost",
+        "Last Outpost"
+      ],
+      [
+        "The Amazing Quest of Ernest Bliss",
+        "Amazing Quest of Ernest Bliss",
+        "The Amazing Adventure"
+      ],
+      "Merrily We Go to Hell",
+      "Madame Butterfly",
+      "Wedding Present",
+      "Brother, Can You Spare a Dime?",
+      "Once Upon a Time",
+      [
+        "The Woman Accused",
+        "Woman Accused"
+      ],
+      [
+        "Nearest to Heaven",
+        "Au plus près du paradis"
+      ],
+      [
+        "When You're in Love",
+        "Interlude"
+      ],
+      [
+        "Canciones para después de una guerra",
+        "Canciones para despues de una guerra"
+      ],
+      "Gambling Ship",
+      "Terror in the Aisles",
+      "Singapore Sue",
+      [
+        "Road to Victory",
+        "The Road to Victory"
+      ],
+      "George White's Scandals",
+      "Hollywood Without Make-Up"
     ],
-    "reject": [
-      "Greatest Hits II",
-      "Blue Moves",
-      "Mixes",
-      "Real Live",
-      "A Treasury"
-    ],
-    "explanation": "85 answers, including Trio, Coat of Many Colors, Hello, I'm Dolly, Trio II, 9 to 5 and Odd Jobs, Jolene.",
-    "source": "https://en.wikipedia.org/wiki/Dolly_Parton_discography",
-    "bankId": "album-dolly-parton"
+    "explanation": "86 answers, including North by Northwest, Charade, Notorious, Bringing Up Baby, The Philadelphia Story, To Catch a Thief.",
+    "source": "https://en.wikipedia.org/wiki/Cary_Grant",
+    "bankId": "actor-cary-grant",
+    "ease": 11
   }
 ]

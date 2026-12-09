@@ -4,8 +4,136 @@
     "date": "2026-12-24",
     "round": 1,
     "difficulty": "easy",
+    "category": "words",
+    "question": "A vowel in the English alphabet",
+    "answers": [
+      "A",
+      "E",
+      "I",
+      "O",
+      "U"
+    ],
+    "explanation": "A, E, I, O and U (and sometimes Y).",
+    "source": "https://en.wikipedia.org/wiki/Vowel",
+    "bankId": "hand-vowel-in-the-english-alphabet",
+    "ease": 99
+  },
+  {
+    "id": "2026-12-24-r02",
+    "date": "2026-12-24",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "maths & logic",
+    "question": "A prime number under 20",
+    "answers": [
+      "2",
+      "3",
+      "5",
+      "7",
+      "11",
+      "13",
+      "17",
+      "19"
+    ],
+    "reject": [
+      "1",
+      "9",
+      "15"
+    ],
+    "explanation": "2, 3, 5, 7, 11, 13, 17 and 19. One isn't prime.",
+    "source": "https://en.wikipedia.org/wiki/Prime_number",
+    "bankId": "hand-prime-number-under-20",
+    "ease": 95.7
+  },
+  {
+    "id": "2026-12-24-r03",
+    "date": "2026-12-24",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A Premier League club in the 2024–25 season",
+    "answers": [
+      "Liverpool",
+      "Southampton",
+      [
+        "Bournemouth",
+        "AFC Bournemouth"
+      ],
+      "Arsenal",
+      "Fulham",
+      "Brentford",
+      [
+        "Aston Villa",
+        "Villa"
+      ],
+      [
+        "Brighton & Hove Albion",
+        "Brighton"
+      ],
+      "Chelsea",
+      [
+        "Crystal Palace",
+        "Palace"
+      ],
+      "Everton",
+      [
+        "Ipswich Town",
+        "Ipswich"
+      ],
+      [
+        "Leicester City",
+        "Leicester"
+      ],
+      [
+        "Manchester City",
+        "Man City"
+      ],
+      [
+        "Manchester United",
+        "Man United",
+        "Man Utd"
+      ],
+      [
+        "Newcastle United",
+        "Newcastle"
+      ],
+      [
+        "Nottingham Forest",
+        "Forest"
+      ],
+      [
+        "Tottenham Hotspur",
+        "Tottenham",
+        "Spurs"
+      ],
+      [
+        "West Ham United",
+        "West Ham"
+      ],
+      [
+        "Wolverhampton Wanderers",
+        "Wolves"
+      ]
+    ],
+    "reject": [
+      "Leeds United",
+      "Burnley",
+      "Sunderland",
+      "Sheffield United",
+      "Luton Town"
+    ],
+    "explanation": "20 answers, including Liverpool, Southampton, Bournemouth, Arsenal, Fulham, Brentford.",
+    "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Premier_League",
+    "bankId": "hand-premier-league-club-in-the-2024-25-season",
+    "ease": 95
+  },
+  {
+    "id": "2026-12-24-r04",
+    "date": "2026-12-24",
+    "round": 4,
+    "difficulty": "easy",
     "category": "geography",
-    "question": "A country in Europe",
+    "question": "A country in the G20",
     "answers": [
       [
         "Turkey",
@@ -25,11 +153,58 @@
         "République française"
       ],
       [
+        "United States",
+        "USA",
+        "US",
+        "America",
+        "United States of America",
+        "the United States",
+        "the USA",
+        "the States",
+        "the U.S.",
+        "the U.S. of A",
+        "the U.S. of America",
+        "Murica",
+        "Merica",
+        "U.S.A.",
+        "the U.S.A.",
+        "the United States of America",
+        "the US",
+        "the US of A",
+        "the US of America",
+        "U. S.",
+        "U. S. A.",
+        "U.S. of America",
+        "US of A",
+        "US of America",
+        "U.S.",
+        "EUA",
+        "'Murica"
+      ],
+      [
         "Russia",
         "Russian Federation",
         "RU",
         "RF",
         "RUS"
+      ],
+      [
+        "Japan",
+        "Land of the Rising Sun",
+        "JP",
+        "Nippon",
+        "Jap",
+        "JA",
+        "Iapan",
+        "Iapon",
+        "Land of Rising Sun",
+        "Nihon-koku",
+        "Nippon-koku",
+        "State of Japan",
+        "Ja",
+        "JAP",
+        "JPN",
+        "Nihon"
       ],
       [
         "Italy",
@@ -49,21 +224,66 @@
         "GER"
       ],
       [
-        "Finland",
-        "Suomi",
-        "Finnia",
-        "Land of Thousand Lakes",
-        "Republic of Finland",
-        "Republiken Finland",
-        "Suomen tasavalta",
-        "FI",
-        "FIN"
+        "India",
+        "Hindustan",
+        "Bharat",
+        "Bharata",
+        "Tianzhu",
+        "Hindoostan",
+        "Al Hind",
+        "IN",
+        "IND",
+        "Bharatvarsh",
+        "Tenjiku",
+        "Bharat Ganarajya",
+        "Indostan",
+        "Republic of India"
       ],
       [
-        "Spain",
-        "ES",
-        "Kingdom of Spain",
-        "ESP"
+        "Mexico",
+        "United States of Mexico",
+        "United Mexican States",
+        "MXN",
+        "MX",
+        "Mexican Republic",
+        "Mexican United States",
+        "US of M",
+        "MEX"
+      ],
+      [
+        "Australia",
+        "Aussieland",
+        "New Hollandia",
+        "Stralia",
+        "The Commonwealth of Australia",
+        "Down Under",
+        "Oz",
+        "Stria",
+        "Commonwealth of Australia",
+        "New Holland",
+        "Straya",
+        "Nova Hollandia",
+        "AU",
+        "AUS",
+        "'Straya"
+      ],
+      [
+        "China",
+        "People's Republic of China",
+        "Red China",
+        "PRC",
+        "Communist China",
+        "China PR",
+        "P.R.C.",
+        "PR China",
+        "The PRC",
+        "the People's Republic of China",
+        "Zhongguo"
+      ],
+      [
+        "Canada",
+        "CA",
+        "CAN"
       ],
       [
         "United Kingdom",
@@ -86,17 +306,129 @@
         "U K"
       ],
       [
-        "Norway",
-        "NOR",
-        "NO",
-        "Kingdom of Norway"
+        "Brazil",
+        "BR",
+        "Federative Republic of Brazil",
+        "Brasil",
+        "BRA"
       ],
       [
-        "Poland",
-        "POL",
-        "Polonia",
-        "Republic of Poland",
-        "PL"
+        "Argentina",
+        "ARG",
+        "Argentine Republic",
+        "AR",
+        "Republic of Argentina",
+        "Republica Argentina"
+      ],
+      [
+        "South Africa",
+        "SA",
+        "RSA",
+        "R.S.A.",
+        "Republic of South Africa",
+        "ZA",
+        "ZAF"
+      ],
+      [
+        "Indonesia",
+        "IDN",
+        "Republik Indonesia",
+        "ID",
+        "INA",
+        "Republic of Indonesia"
+      ],
+      [
+        "South Korea",
+        "Korea",
+        "Republic of Korea",
+        "Silla",
+        "SK",
+        "Choson",
+        "Hanguk",
+        "Daehan Minguk",
+        "Daehanminguk",
+        "Korea Republic",
+        "Rep. Korea",
+        "S. Korea",
+        "KOR",
+        "KR",
+        "ROK"
+      ],
+      [
+        "Saudi Arabia",
+        "Kingdom of Saudi Arabia",
+        "Saudi",
+        "SA",
+        "SAU",
+        "KSA"
+      ]
+    ],
+    "reject": [
+      "Syria",
+      "Austria",
+      "Somalia",
+      "Africa",
+      "South America",
+      "Indian"
+    ],
+    "explanation": "19 answers, including Turkey, France, United States, Russia, Japan, Italy.",
+    "source": "https://en.wikipedia.org/wiki/G20",
+    "bankId": "org-a-country-in-the-g20",
+    "ease": 93
+  },
+  {
+    "id": "2026-12-24-r05",
+    "date": "2026-12-24",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A tennis Grand Slam tournament",
+    "answers": [
+      [
+        "French Open",
+        "Roland Garros",
+        "Roland-Garros",
+        "French"
+      ],
+      [
+        "Australian Open",
+        "Australian"
+      ],
+      "Wimbledon",
+      [
+        "US Open",
+        "U.S. Open",
+        "American Open"
+      ]
+    ],
+    "explanation": "The Australian Open, French Open, Wimbledon and US Open.",
+    "source": "https://en.wikipedia.org/wiki/Grand_Slam_(tennis)",
+    "bankId": "hand-tennis-grand-slam-tournament",
+    "ease": 92
+  },
+  {
+    "id": "2026-12-24-r06",
+    "date": "2026-12-24",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "geography",
+    "question": "A country that borders Poland",
+    "answers": [
+      [
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
+      ],
+      [
+        "Germany",
+        "Federal Republic of Germany",
+        "FRG",
+        "BRD",
+        "DE",
+        "DEU",
+        "GER"
       ],
       [
         "Ukraine",
@@ -106,73 +438,6 @@
         "Ukraïna",
         "UA",
         "UKR"
-      ],
-      [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
-      ],
-      [
-        "Albania",
-        "AL",
-        "Republic of Albania",
-        "People's Republic of Albania",
-        "People's Socialist Republic of Albania",
-        "Republika Popullore e Shqiperise",
-        "Republika Popullore Socialiste e Shqiperise",
-        "Shqipërisë",
-        "ALB",
-        "Republika e Shqipërisë"
-      ],
-      [
-        "Belgium",
-        "BEL",
-        "BE",
-        "Kingdom of Belgium"
-      ],
-      [
-        "Greece",
-        "GR",
-        "Hellas",
-        "Hellenic Republic",
-        "Greek Republic",
-        "GRC",
-        "GRE",
-        "Ellada"
-      ],
-      [
-        "Portugal",
-        "República Portuguesa",
-        "POR",
-        "Portuguese Republic",
-        "PT",
-        "PRT"
-      ],
-      [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
-      ],
-      [
-        "Sweden",
-        "Kingdom of Sweden",
-        "SE",
-        "Swedish Kingdom",
-        "SWE"
-      ],
-      [
-        "Bulgaria",
-        "Republic of Bulgaria",
-        "BG",
-        "BGR",
-        "BUL",
-        "Bulgarian Republic"
       ],
       [
         "Belarus",
@@ -190,28 +455,6 @@
         "BY"
       ],
       [
-        "Hungary",
-        "HU",
-        "HUN"
-      ],
-      [
-        "Croatia",
-        "RH",
-        "HR",
-        "Republic of Croatia",
-        "CRO",
-        "HRV"
-      ],
-      [
-        "Iceland",
-        "Ysland",
-        "Icelandic republic",
-        "Isl.",
-        "Republic of Iceland",
-        "IS",
-        "ISL"
-      ],
-      [
         "Czech Republic",
         "Czechia",
         "Česká republika",
@@ -219,21 +462,6 @@
         "CZE",
         "CZR",
         "the Czech Republic"
-      ],
-      [
-        "Estonia",
-        "Estland",
-        "Eesti Vabariik",
-        "Republic of Estonia",
-        "EE",
-        "EST",
-        "Eesti"
-      ],
-      [
-        "Serbia",
-        "Republika Srbija",
-        "RS",
-        "Republic of Serbia"
       ],
       [
         "Lithuania",
@@ -244,586 +472,245 @@
         "Republic of Lithuania"
       ],
       [
-        "Georgia",
-        "Sakartvelo",
-        "Republic of Georgia",
-        "GE",
-        "GEO"
-      ],
-      [
-        "Kazakhstan",
-        "KZ",
-        "Republic of Kazakhstan",
-        "Republic of Qazaqstan",
-        "KAZ",
-        "Qazaqstan"
-      ],
-      [
-        "Romania",
-        "Roumania",
-        "Rumania",
-        "RO",
-        "ROU",
-        "Ro",
-        "România"
-      ],
-      [
-        "Vatican City",
-        "Vatican",
-        "Holy See",
-        "VA",
-        "VAT",
-        "Civitas Vaticana",
-        "The Vatican",
-        "Papal State",
-        "Città del Vaticano",
-        "State of Vatican City",
-        "Stato della Città del Vaticano",
-        "Status Civitatis Vaticanae",
-        "Vatican City State"
-      ],
-      [
-        "Ireland",
-        "Republic of Ireland",
-        "IR",
-        "Southern Ireland",
-        "IRL",
-        "Irish Republic",
-        "IE",
-        "Hibernia",
-        "Irlandia",
-        "Irlanda",
-        "Éire"
-      ],
-      [
-        "Bosnia and Herzegovina",
-        "Bosnia",
-        "B&H",
-        "Bosnia & Herzegovina",
-        "Bosnia and Hercegovina",
-        "Bosnia-Herzegovina",
-        "BiH"
-      ],
-      [
         "Slovakia",
         "SVK",
         "SK",
         "SR",
         "Slovak Republic"
-      ],
-      [
-        "Latvia",
-        "LAT",
-        "LV",
-        "Latveja",
-        "Latvejas Republika",
-        "Latvian Republic",
-        "Latvija",
-        "Latvijas Republika",
-        "Leţmо̄",
-        "Leţmо̄ Vabāmо̄",
-        "Republic of Latvia",
-        "LVA"
-      ],
-      [
-        "Luxembourg",
-        "LU",
-        "LUX",
-        "Grand Duchy of Luxembourg",
-        "Luxemburg"
-      ],
-      [
-        "Andorra",
-        "AND",
-        "AD",
-        "Principality of Andorra",
-        "Principality of the Valleys of Andorra"
-      ],
-      [
-        "Slovenia",
-        "SI",
-        "Slovenija",
-        "Republika Slovenija",
-        "Republic of Slovenia",
-        "SLO",
-        "SVN"
-      ],
-      [
-        "Moldova",
-        "MD",
-        "Republic of Moldova",
-        "MDA"
-      ],
-      [
-        "North Macedonia",
-        "Macedonia",
-        "NM",
-        "MK",
-        "Makedonia",
-        "MKD",
-        "Former Yugoslav Republic of Macedonia",
-        "FYR Macedonia",
-        "Republic of Macedonia",
-        "Republic of North Macedonia"
-      ],
-      [
-        "Cyprus",
-        "Republic of Cyprus",
-        "Greek Administration of Southern Cyprus",
-        "Greek Cypriot State",
-        "CY",
-        "CYP"
-      ],
-      [
-        "Malta",
-        "Republic of Malta",
-        "MLT",
-        "MT"
-      ],
-      [
-        "Montenegro",
-        "Republic of Montenegro",
-        "ME",
-        "MNE",
-        "Cernogoria"
-      ],
-      [
-        "Monaco",
-        "MC",
-        "MCO",
-        "Fort-Hercule",
-        "Mùnegu",
-        "Principality and Diocese of Monaco",
-        "Principality of Monaco",
-        "Principato di Monaco",
-        "Principatu de Mu̍negu",
-        "Prinçipatu de Mùnegu",
-        "Principauté de Monaco",
-        "MON"
-      ],
-      [
-        "Liechtenstein",
-        "FL",
-        "Principality of Liechtenstein",
-        "LI",
-        "LIE"
-      ],
-      [
-        "San Marino",
-        "SM",
-        "Most Serene Republic of San Marino",
-        "SMR"
-      ],
-      [
-        "Kosovo",
-        "Republic of Kosovo",
-        "RKS",
-        "Kosova",
-        "KOS",
-        "KV",
-        "XK",
-        "XKX"
-      ],
-      [
-        "Netherlands",
-        "Kingdom of the Netherlands",
-        "Holland",
-        "The Netherlands",
-        "Koninkrijk der Nederlanden",
-        "Reino Hulandes",
-        "the Netherlands",
-        "NL",
-        "Nederlanden",
-        "NED",
-        "Kingdom of Netherlands"
-      ],
-      [
-        "Danish Realm",
-        "Kingdom of Denmark",
-        "Denmark",
-        "Danmarkar Ríki",
-        "Danmarkip Naalagaaffik",
-        "Danmarks Rige",
-        "Kongeriget Danmark",
-        "Kongsríki Danmarkar",
-        "Kunngeqarfik Danmarki",
-        "Realm of Denmark",
-        "Danish Commonwealth"
       ]
     ],
     "reject": [
-      "Australia",
-      "Erie",
-      "England",
-      "Albany",
-      "Austin",
-      "Asturias"
+      "Slovenia"
     ],
-    "explanation": "49 answers, including Turkey, France, Russia, Italy, Germany, Finland.",
-    "source": "https://en.wikipedia.org/wiki/Europe",
-    "bankId": "continent-europe"
-  },
-  {
-    "id": "2026-12-24-r02",
-    "date": "2026-12-24",
-    "round": 2,
-    "difficulty": "easy",
-    "category": "nature",
-    "question": "A species of bear",
-    "answers": [
-      "Polar bear",
-      [
-        "Giant panda",
-        "Panda"
-      ],
-      [
-        "Brown bear",
-        "Grizzly",
-        "Grizzly bear",
-        "Kodiak bear"
-      ],
-      [
-        "American black bear",
-        "Black bear"
-      ],
-      [
-        "Asian black bear",
-        "Moon bear"
-      ],
-      "Sun bear",
-      "Sloth bear",
-      [
-        "Spectacled bear",
-        "Andean bear"
-      ]
-    ],
-    "reject": [
-      "Koala",
-      "Red panda"
-    ],
-    "explanation": "Eight: brown, American black, Asian black, polar, giant panda, sloth, sun and spectacled. Koalas aren't bears.",
-    "source": "https://en.wikipedia.org/wiki/Bear",
-    "bankId": "hand-species-of-bear"
-  },
-  {
-    "id": "2026-12-24-r03",
-    "date": "2026-12-24",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "words",
-    "question": "A vowel in the English alphabet",
-    "answers": [
-      "A",
-      "E",
-      "I",
-      "O",
-      "U"
-    ],
-    "explanation": "A, E, I, O and U (and sometimes Y).",
-    "source": "https://en.wikipedia.org/wiki/Vowel",
-    "bankId": "hand-vowel-in-the-english-alphabet"
-  },
-  {
-    "id": "2026-12-24-r04",
-    "date": "2026-12-24",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "music & film",
-    "question": "A house at Hogwarts",
-    "answers": [
-      "Gryffindor",
-      "Slytherin",
-      "Hufflepuff",
-      "Ravenclaw"
-    ],
-    "explanation": "The four houses are named after the school's founders.",
-    "source": "https://en.wikipedia.org/wiki/Hogwarts",
-    "bankId": "hand-house-at-hogwarts"
-  },
-  {
-    "id": "2026-12-24-r05",
-    "date": "2026-12-24",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "An animal of the Chinese zodiac",
-    "answers": [
-      "Dog",
-      "Horse",
-      "Tiger",
-      "Snake",
-      [
-        "Pig",
-        "Boar"
-      ],
-      [
-        "Goat",
-        "Sheep",
-        "Ram"
-      ],
-      "Monkey",
-      "Dragon",
-      [
-        "Rabbit",
-        "Hare"
-      ],
-      [
-        "Rooster",
-        "Chicken",
-        "Cockerel"
-      ],
-      [
-        "Ox",
-        "Cow",
-        "Bull",
-        "Buffalo"
-      ],
-      "Rat"
-    ],
-    "reject": [
-      "Cat",
-      "Mouse"
-    ],
-    "explanation": "12 answers, including Dog, Horse, Tiger, Snake, Pig, Goat.",
-    "source": "https://en.wikipedia.org/wiki/Chinese_zodiac",
-    "bankId": "hand-animal-of-the-chinese-zodiac"
-  },
-  {
-    "id": "2026-12-24-r06",
-    "date": "2026-12-24",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "nature",
-    "question": "A great ape",
-    "answers": [
-      [
-        "Human",
-        "Humans",
-        "Homo sapiens"
-      ],
-      "Gorilla",
-      [
-        "Orangutan",
-        "Orang-utan"
-      ],
-      [
-        "Chimpanzee",
-        "Chimp"
-      ],
-      "Bonobo"
-    ],
-    "reject": [
-      "Gibbon",
-      "Baboon"
-    ],
-    "explanation": "Chimpanzees, bonobos, gorillas, orangutans and humans.",
-    "source": "https://en.wikipedia.org/wiki/Hominidae",
-    "bankId": "hand-great-ape"
+    "explanation": "7 neighbours: Russia, Germany, Ukraine, Belarus, Czech Republic, Lithuania and Slovakia.",
+    "source": "https://en.wikipedia.org/wiki/Poland",
+    "bankId": "borders-poland",
+    "ease": 89
   },
   {
     "id": "2026-12-24-r07",
     "date": "2026-12-24",
     "round": 7,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A symbol on a PlayStation controller button",
+    "category": "geography",
+    "question": "A country that borders Pakistan",
     "answers": [
-      "Triangle",
-      "Circle",
-      "Square",
       [
-        "Cross",
-        "X"
+        "India",
+        "Hindustan",
+        "Bharat",
+        "Bharata",
+        "Tianzhu",
+        "Hindoostan",
+        "Al Hind",
+        "IN",
+        "IND",
+        "Bharatvarsh",
+        "Tenjiku",
+        "Bharat Ganarajya",
+        "Indostan",
+        "Republic of India"
+      ],
+      [
+        "China",
+        "People's Republic of China",
+        "Red China",
+        "PRC",
+        "Communist China",
+        "China PR",
+        "P.R.C.",
+        "PR China",
+        "The PRC",
+        "the People's Republic of China",
+        "Zhongguo"
+      ],
+      [
+        "Iran",
+        "IRI",
+        "IR",
+        "IRN",
+        "Islamic Rep. Iran",
+        "Islamic Republic of Iran"
+      ],
+      [
+        "Afghanistan",
+        "Affghanistan",
+        "Affghanisthan",
+        "Affghaunistan",
+        "Afghania",
+        "Afghanisthan",
+        "Afghaunistan",
+        "Afghaunistaun",
+        "AF",
+        "AFG"
       ]
     ],
     "reject": [
-      "Star",
-      "Diamond"
+      "Iraq",
+      "Indian"
     ],
-    "explanation": "Triangle, circle, cross and square.",
-    "source": "https://en.wikipedia.org/wiki/DualShock",
-    "bankId": "hand-symbol-on-a-playstation-controller-button"
+    "explanation": "4 neighbours: India, China, Iran and Afghanistan.",
+    "source": "https://en.wikipedia.org/wiki/Pakistan",
+    "bankId": "borders-pakistan",
+    "ease": 88.3
   },
   {
     "id": "2026-12-24-r08",
     "date": "2026-12-24",
     "round": 8,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A film starring Scarlett Johansson",
+    "category": "sport & games",
+    "question": "A Six Nations winner between 2000 and 2025",
+    "answers": [
+      "France",
+      "England",
+      "Wales",
+      "Ireland"
+    ],
+    "reject": [
+      "Scotland",
+      "Italy"
+    ],
+    "explanation": "England, France, Ireland and Wales. Scotland and Italy have yet to win it.",
+    "source": "https://en.wikipedia.org/wiki/Six_Nations_Championship",
+    "bankId": "hand-six-nations-winner-between-2000-and-2025",
+    "ease": 86
+  },
+  {
+    "id": "2026-12-24-r09",
+    "date": "2026-12-24",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "A magnetic element",
+    "answers": [
+      "Iron",
+      "Cobalt",
+      "Nickel"
+    ],
+    "reject": [
+      "Copper",
+      "Aluminium",
+      "Steel"
+    ],
+    "explanation": "Iron, nickel and cobalt.",
+    "source": "https://en.wikipedia.org/wiki/Ferromagnetism",
+    "bankId": "hand-magnetic-element",
+    "ease": 81.7
+  },
+  {
+    "id": "2026-12-24-r10",
+    "date": "2026-12-24",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "A bone in the human leg",
     "answers": [
       [
-        "The Avengers",
-        "Avengers",
-        "Avengers Assemble",
-        "Marvel Avengers Assemble",
-        "Marvel's The Avengers"
+        "Femur",
+        "Thigh bone"
       ],
       [
-        "Avengers: Endgame",
-        "Endgame",
-        "Avengers 4"
+        "Tibia",
+        "Shin bone",
+        "Shinbone"
       ],
       [
-        "Avengers: Infinity War",
-        "Avengers 3",
-        "Avengers Infinity War",
-        "Avengers Infinity War - Part-I",
-        "Avengers Infinity War Part 1",
-        "Avengers: Infinity War - Part-I",
-        "Avengers: Infinity War Part 1",
-        "Infinity War"
+        "Patella",
+        "Kneecap",
+        "Knee cap"
+      ],
+      "Fibula"
+    ],
+    "reject": [
+      "Humerus",
+      "Ulna"
+    ],
+    "explanation": "The femur, the patella, and the tibia and fibula below the knee.",
+    "source": "https://en.wikipedia.org/wiki/Human_leg",
+    "bankId": "hand-bone-in-the-human-leg",
+    "ease": 75
+  },
+  {
+    "id": "2026-12-24-r11",
+    "date": "2026-12-24",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "music & film",
+    "question": "A film starring Emma Stone",
+    "answers": [
+      [
+        "La La Land",
+        "LaLa Land",
+        "LaLaLand"
+      ],
+      "Birdman",
+      [
+        "The Amazing Spider-Man",
+        "Amazing Spider-Man"
       ],
       [
-        "Avengers: Age of Ultron",
-        "Age of Ultron",
-        "The Avengers 2",
-        "The Avengers: Age of Ultron",
-        "The Avengers2"
+        "The Amazing Spider-Man 2",
+        "Amazing Spider-Man 2",
+        "The Amazing Spider-Man 2: Rise of Electro"
       ],
       [
-        "The Prestige",
-        "Prestige"
+        "The Help",
+        "Help"
       ],
-      "Iron Man 2",
+      "Zombieland",
+      "Cruella",
+      "Poor Things",
+      "The Favourite",
+      "Superbad",
       [
-        "Captain America: Civil War",
-        "Civil War",
-        "Captain America 3",
-        "The Avengers2.5",
-        "Captain America"
+        "Crazy, Stupid, Love",
+        "Crazy, Stupid, Love."
       ],
+      "Friends with Benefits",
+      "Gangster Squad",
+      "Easy A",
       [
-        "Captain America: The Winter Soldier",
-        "Captain America 2",
-        "Captain America",
-        "The Winter Soldier"
+        "Zombieland: Double Tap",
+        "Zombieland 2",
+        "Zombieland 2: Double Tap",
+        "Zombieland Too",
+        "Double Tap"
       ],
-      "Lost in Translation",
-      "Captain Marvel",
+      "Bugonia",
+      "Ghosts of Girlfriends Past",
+      "Magic in the Moonlight",
+      "Movie 43",
       [
-        "The Jungle Book",
-        "Jungle Book"
+        "The House Bunny",
+        "House Bunny"
       ],
+      "Aloha",
+      "Irrational Man",
+      "Battle of the Sexes",
       [
-        "Lucy",
-        "LUCY"
-      ],
-      "Her",
-      "Black Widow",
-      "Jojo Rabbit",
-      "Vicky Cristina Barcelona",
-      "Home Alone 3",
-      [
-        "The Island",
-        "Island"
-      ],
-      [
-        "Jurassic World Rebirth",
-        "Jurassic World 4",
-        "Jurassic World: Rebirth"
-      ],
-      "Match Point",
-      "Girl with a Pearl Earring",
-      "Marriage Story",
-      "Ghost in the Shell",
-      [
-        "The Other Boleyn Girl",
-        "Other Boleyn Girl"
+        "Kinds of Kindness",
+        "And"
       ],
       [
-        "He's Just Not That into You",
-        "He's Just Not That Into You"
+        "Spider-Man in film",
+        "film adaptations of Spider-Man"
       ],
-      "Asteroid City",
+      "Marmaduke",
       [
-        "The Man Who Wasn't There",
-        "Man Who Wasn't There"
+        "The Rocker",
+        "Rocker"
       ],
+      "Eddington",
+      "Paper Man",
       [
-        "Don Jon",
-        "Don Juan",
-        "Don John",
-        "Don Jon's Addiction"
+        "Popstar: Never Stop Never Stopping",
+        "Popstar",
+        "Conner4real",
+        "Never Stop Never Stopping",
+        "Popstar Never Stop Never Stopping"
       ],
-      "We Bought a Zoo",
-      "Chef",
-      "Hail, Caesar!",
-      "Hitchcock",
-      [
-        "The Horse Whisperer",
-        "Horse Whisperer"
-      ],
-      [
-        "The Black Dahlia",
-        "Black Dahlia"
-      ],
-      "Ghost World",
-      "Under the Skin",
-      "Scoop",
-      [
-        "Fly Me to the Moon",
-        "Project Artemis"
-      ],
-      [
-        "The Nanny Diaries",
-        "Nanny Diaries"
-      ],
-      [
-        "Rough Night",
-        "Rock That Body"
-      ],
-      "Eight Legged Freaks",
-      "The Phoenician Scheme",
-      [
-        "A Love Song for Bobby Long",
-        "Love Song for Bobby Long"
-      ],
-      [
-        "The Spirit",
-        "Spirit"
-      ],
-      "North",
-      [
-        "A Good Woman",
-        "Good Woman"
-      ],
-      "Just Cause",
-      [
-        "The Perfect Score",
-        "Perfect Score"
-      ],
-      "In Good Company",
-      "Paper Tiger",
-      [
-        "The Batman: Part II",
-        "The Batman 2",
-        "The Batman Part II",
-        "The Batman – Part II",
-        "The Batman",
-        "Part II"
-      ],
-      "If Lucy Fell",
-      "Manny & Lo",
-      [
-        "An American Rhapsody",
-        "American Rhapsody"
-      ],
-      [
-        "The Exorcist: Martyrs",
-        "The Exorcist"
-      ],
-      "My Brother the Pig",
-      [
-        "My Mother's Wedding",
-        "North Star"
-      ],
-      "Fall",
-      [
-        "Woody Allen: A Documentary",
-        "Woody Allen",
-        "A Documentary"
-      ],
+      "The Catch",
       [
         "Saturday Night Live 50th Anniversary Special",
         "SNL 50",
@@ -832,594 +719,557 @@
       ]
     ],
     "reject": [
-      "Ender's Game",
-      "The Bag Man",
-      "Iron Man"
+      "Alpha",
+      "The Big Man"
     ],
-    "explanation": "60 answers, including The Avengers, Avengers: Endgame, Avengers: Infinity War, Avengers: Age of Ultron, The Prestige, Iron Man 2.",
-    "source": "https://en.wikipedia.org/wiki/Scarlett_Johansson",
-    "bankId": "actor-scarlett-johansson"
-  },
-  {
-    "id": "2026-12-24-r09",
-    "date": "2026-12-24",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "science",
-    "question": "A dwarf planet",
-    "answers": [
-      "Pluto",
-      "Makemake",
-      "Haumea",
-      "Eris",
-      "Ceres"
-    ],
-    "reject": [
-      "Charon",
-      "Moon"
-    ],
-    "explanation": "Five are officially recognised: Pluto, Eris, Ceres, Haumea and Makemake.",
-    "source": "https://en.wikipedia.org/wiki/Dwarf_planet",
-    "bankId": "hand-dwarf-planet"
-  },
-  {
-    "id": "2026-12-24-r10",
-    "date": "2026-12-24",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "food & drink",
-    "question": "An ingredient in a Long Island Iced Tea",
-    "answers": [
-      "Vodka",
-      [
-        "Rum",
-        "White rum"
-      ],
-      [
-        "Cola",
-        "Coca-Cola",
-        "Coke"
-      ],
-      "Tequila",
-      "Gin",
-      [
-        "Triple sec",
-        "Cointreau"
-      ],
-      [
-        "Lemon juice",
-        "Lemon",
-        "Sour mix"
-      ],
-      [
-        "Sugar syrup",
-        "Simple syrup",
-        "Syrup"
-      ]
-    ],
-    "reject": [
-      "Tea",
-      "Whisky",
-      "Whiskey"
-    ],
-    "explanation": "Vodka, tequila, rum, gin and triple sec, with lemon juice and cola. No tea.",
-    "source": "https://en.wikipedia.org/wiki/Long_Island_iced_tea",
-    "bankId": "hand-ingredient-in-a-long-island-iced-tea"
-  },
-  {
-    "id": "2026-12-24-r11",
-    "date": "2026-12-24",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "history",
-    "question": "A country that was part of Yugoslavia",
-    "answers": [
-      "Croatia",
-      "Serbia",
-      [
-        "Bosnia and Herzegovina",
-        "Bosnia"
-      ],
-      "Slovenia",
-      [
-        "North Macedonia",
-        "Macedonia"
-      ],
-      "Montenegro",
-      "Kosovo"
-    ],
-    "reject": [
-      "Albania",
-      "Bulgaria"
-    ],
-    "explanation": "Croatia, Serbia, Bosnia and Herzegovina, Slovenia, North Macedonia, Montenegro and Kosovo.",
-    "source": "https://en.wikipedia.org/wiki/Breakup_of_Yugoslavia",
-    "bankId": "hand-country-that-was-part-of-yugoslavia"
+    "explanation": "32 answers, including La La Land, Birdman, The Amazing Spider-Man, The Amazing Spider-Man 2, The Help, Zombieland.",
+    "source": "https://en.wikipedia.org/wiki/Emma_Stone",
+    "bankId": "actor-emma-stone",
+    "ease": 70
   },
   {
     "id": "2026-12-24-r12",
     "date": "2026-12-24",
     "round": 12,
     "difficulty": "hard",
-    "category": "words",
-    "question": "A day of the week named after a Norse god",
+    "category": "geography",
+    "question": "A member state of the Gulf Cooperation Council",
     "answers": [
-      "Tuesday",
-      "Thursday",
-      "Friday",
-      "Wednesday"
+      [
+        "Saudi Arabia",
+        "Kingdom of Saudi Arabia",
+        "Saudi",
+        "SA",
+        "SAU",
+        "KSA"
+      ],
+      [
+        "United Arab Emirates",
+        "UAE",
+        "ARE",
+        "the Emirates",
+        "the U.A.E.",
+        "the UAE",
+        "U.A.E.",
+        "Emirates",
+        "the United Arab Emirates",
+        "AE"
+      ],
+      [
+        "Bahrain",
+        "BH",
+        "BAH",
+        "Bahrein Islands",
+        "Dawlat al-Bahrain",
+        "ISO 3166-1:BH",
+        "Kingdom of Bahrain",
+        "Mamlakat al-Baḥrayn",
+        "BHR",
+        "Bahrein"
+      ],
+      [
+        "Kuwait",
+        "State of Kuwait",
+        "KUW",
+        "KW",
+        "KWT"
+      ],
+      [
+        "Oman",
+        "Uman",
+        "Sultanate of Oman",
+        "OM",
+        "OMN"
+      ],
+      [
+        "Qatar",
+        "State of Qatar",
+        "QA",
+        "QAT"
+      ]
     ],
-    "reject": [
-      "Saturday",
-      "Sunday",
-      "Monday"
-    ],
-    "explanation": "Tuesday (Týr), Wednesday (Odin), Thursday (Thor) and Friday (Frigg).",
-    "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
-    "bankId": "hand-day-of-the-week-named-after-a-norse-god"
+    "explanation": "Saudi Arabia, United Arab Emirates, Bahrain, Kuwait, Oman and Qatar.",
+    "source": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council",
+    "bankId": "org-a-member-state-of-the-gulf-cooperation-council",
+    "ease": 68.3
   },
   {
     "id": "2026-12-24-r13",
     "date": "2026-12-24",
     "round": 13,
     "difficulty": "hard",
-    "category": "sport & games",
-    "question": "A Grand Tour in cycling",
+    "category": "music & film",
+    "question": "A member of the Bee Gees",
     "answers": [
-      "Tour de France",
       [
-        "Giro d'Italia",
-        "Giro"
+        "Robin Gibb",
+        "Robin Hugh Gibb",
+        "Gibb",
+        "Robin"
       ],
       [
-        "Vuelta a España",
-        "Vuelta",
-        "Tour of Spain"
+        "Barry Gibb",
+        "Sir Barry Alan Crompton Gibb",
+        "Sir Barry Gibb",
+        "Gibb",
+        "Barry"
+      ],
+      [
+        "Maurice Gibb",
+        "Maurice Ernest Gibb",
+        "Gibb",
+        "Maurice"
+      ],
+      [
+        "Vince Melouney",
+        "Vincent Kevin Melouney",
+        "Melouney",
+        "Vince"
       ]
     ],
-    "explanation": "The Tour de France, the Giro d'Italia and the Vuelta a España.",
-    "source": "https://en.wikipedia.org/wiki/Grand_Tour_(cycling)",
-    "bankId": "hand-grand-tour-in-cycling"
+    "explanation": "Robin Gibb, Barry Gibb, Maurice Gibb and Vince Melouney.",
+    "source": "https://en.wikipedia.org/wiki/Bee_Gees",
+    "bankId": "band-bee-gees",
+    "ease": 60
   },
   {
     "id": "2026-12-24-r14",
     "date": "2026-12-24",
     "round": 14,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country the Rhône flows through",
+    "category": "music & film",
+    "question": "A member of Guns N' Roses",
     "answers": [
       [
-        "France",
-        "FR",
-        "FRA",
-        "French Republic",
-        "Francia",
-        "République française"
+        "Axl Rose",
+        "Bill Bailey",
+        "Billy Bailey",
+        "Bill Rose",
+        "William Rose",
+        "WAR",
+        "Billy Rose",
+        "W. Axl Rose",
+        "W. Rose",
+        "William \"Bill\" Bailey",
+        "William Axl Rose",
+        "William Bruce Bailey",
+        "William Bruce Rose",
+        "Rose"
       ],
       [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
+        "Slash",
+        "Saul 'Slash' Hudson",
+        "Saul Hudson"
+      ],
+      [
+        "Duff McKagan",
+        "Duff \"Rose\" McKagan",
+        "Michael Andrew McKagan",
+        "McKagan"
+      ],
+      [
+        "Steven Adler",
+        "Michael Coletti",
+        "Adler"
+      ],
+      [
+        "Buckethead",
+        "Brian Carroll",
+        "Bucketheadland",
+        "Brian Patrick Carroll",
+        "Bucket head",
+        "Death Cube K"
+      ],
+      [
+        "Izzy Stradlin",
+        "Jeffrey Dean Isbell",
+        "Stradlin"
+      ],
+      [
+        "Dave Navarro",
+        "David Michael Navarro",
+        "Navarro"
+      ],
+      [
+        "Dizzy Reed",
+        "Darren Arthur Reed",
+        "Reed"
+      ],
+      [
+        "Matt Sorum",
+        "Matthew William Sorum",
+        "Sorum"
+      ],
+      [
+        "DJ Ashba",
+        "Ashba",
+        "Daren Jay Ashba",
+        "Darren Jay Ashba"
+      ],
+      [
+        "Tracii Guns",
+        "Tracy Richard Irving Ulrich",
+        "Guns"
+      ],
+      [
+        "Gilby Clarke",
+        "Clarke"
+      ],
+      [
+        "Richard Fortus",
+        "Fortus"
+      ],
+      [
+        "Josh Freese",
+        "Freese"
+      ],
+      [
+        "Ron \"Bumblefoot\" Thal",
+        "Bumblefoot",
+        "Ron Thal",
+        "Ronald Jay Blumenthal",
+        "Thal"
+      ],
+      [
+        "Frank Ferrer",
+        "Ferrer"
+      ],
+      [
+        "Tommy Stinson",
+        "Thomas Eugene Stinson",
+        "Stinson"
+      ],
+      [
+        "Chris Pitman",
+        "Pitman"
+      ],
+      [
+        "Brain",
+        "Bryan Mantia",
+        "Bryan Kei Mantia"
+      ],
+      [
+        "Rob Gardner",
+        "Robert Gardner",
+        "Gardner"
+      ],
+      [
+        "Melissa Reese",
+        "Reese"
+      ],
+      [
+        "Paul Tobias",
+        "Tobias"
       ]
     ],
-    "explanation": "France and Switzerland.",
-    "source": "https://en.wikipedia.org/wiki/Rh%C3%B4ne",
-    "bankId": "river-rhone"
+    "reject": [
+      "Steven Tyler"
+    ],
+    "explanation": "22 answers, including Axl Rose, Slash, Duff McKagan, Steven Adler, Buckethead, Izzy Stradlin.",
+    "source": "https://en.wikipedia.org/wiki/Guns_N'_Roses",
+    "bankId": "band-guns-n-roses",
+    "ease": 56.7
   },
   {
     "id": "2026-12-24-r15",
     "date": "2026-12-24",
     "round": 15,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Meg Ryan",
+    "category": "science",
+    "question": "A major tectonic plate",
     "answers": [
-      "Top Gun",
       [
-        "When Harry Met Sally...",
-        "When Harry Met Sally"
-      ],
-      "Sleepless in Seattle",
-      "You've Got Mail",
-      "City of Angels",
-      [
-        "The Doors",
-        "Doors"
+        "Pacific Plate",
+        "Pacific"
       ],
       [
-        "Kate & Leopold",
-        "Kate and Leopold"
+        "North American Plate",
+        "North American"
       ],
-      "Joe Versus the Volcano",
-      "Innerspace",
-      "Courage Under Fire",
-      "French Kiss",
-      "Proof of Life",
-      "In the Cut",
       [
-        "The Women",
-        "Women"
+        "Eurasian Plate",
+        "Eurasian"
       ],
-      "I.Q.",
-      "Addicted to Love",
-      "In the Land of Women",
-      "When a Man Loves a Woman",
       [
-        "The Presidio",
-        "Presidio"
+        "African Plate",
+        "African"
       ],
-      "My Mom's New Boyfriend",
-      "Armed and Dangerous",
-      "Hanging Up",
       [
-        "Amityville 3-D",
-        "Amityville: The Demon",
-        "Amityville III: The Demon",
-        "Amityville 3",
-        "Amityville III"
+        "Antarctic Plate",
+        "Antarctic"
       ],
-      "Prelude to a Kiss",
-      "Restoration",
       [
-        "D.O.A.",
-        "D.O.A. - Dead on Arrival"
+        "Indo-Australian Plate",
+        "Indo-Australian",
+        "Australian Plate",
+        "Australian"
       ],
-      "Against the Ropes",
-      "Serious Moonlight",
-      "Rich and Famous",
-      "Ithaca",
-      "Hurlyburly",
-      "Flesh and Bone",
-      "Good Sex",
-      "Promised Land",
       [
-        "The Deal",
-        "Deal"
+        "South American Plate",
+        "South American"
       ],
-      "Searching for Debra Winger",
-      "Fan Girl",
-      "What Happens Later"
+      [
+        "Indian Plate",
+        "Indian"
+      ]
     ],
-    "reject": [
-      "Doom"
-    ],
-    "explanation": "38 answers, including Top Gun, When Harry Met Sally..., Sleepless in Seattle, You've Got Mail, City of Angels, The Doors.",
-    "source": "https://en.wikipedia.org/wiki/Meg_Ryan_filmography",
-    "bankId": "actor-meg-ryan"
+    "explanation": "Pacific Plate, North American Plate, Eurasian Plate, African Plate, Antarctic Plate, Indo-Australian Plate, South American Plate and Indian Plate.",
+    "source": "https://en.wikipedia.org/wiki/List_of_tectonic_plates",
+    "bankId": "hand-major-tectonic-plate",
+    "ease": 48.3
   },
   {
     "id": "2026-12-24-r16",
     "date": "2026-12-24",
     "round": 16,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A Prime Minister of New Zealand since 1945",
+    "category": "music & film",
+    "question": "A film starring Jodie Foster",
     "answers": [
       [
-        "Jacinda Ardern",
-        "Jacinda Kate Laurell Ardern",
-        "Ardern"
+        "The Silence of the Lambs",
+        "Silence of the Lambs"
+      ],
+      "Taxi Driver",
+      "Contact",
+      "Elysium",
+      "Anna and the King",
+      "Panic Room",
+      "Alice Doesn't Live Here Anymore",
+      "Inside Man",
+      [
+        "The Accused",
+        "Accused"
+      ],
+      "Maverick",
+      [
+        "Carnage",
+        "'' Carnage ''"
+      ],
+      "Flightplan",
+      [
+        "A Very Long Engagement",
+        "Un long dimanche de fiançailles",
+        "'' A Very Long Engagement ''",
+        "Very Long Engagement"
       ],
       [
-        "Helen Clark",
-        "Helen E. Clark",
-        "Helen Elizabeth Clark",
-        "The Right Honourable Helen Elizabeth Clark",
-        "Clark"
+        "The Brave One",
+        "Brave One"
+      ],
+      "Nim's Island",
+      "Nell",
+      "Shadows and Fog",
+      [
+        "The Mauritanian",
+        "Prisoner 760"
+      ],
+      "Bugsy Malone",
+      [
+        "The Beaver",
+        "Beaver"
+      ],
+      "Nyad",
+      [
+        "The Little Girl Who Lives Down the Lane",
+        "Little Girl Who Lives Down the Lane"
+      ],
+      "Sommersby",
+      "Hotel Artemis",
+      "Freaky Friday",
+      [
+        "The Hotel New Hampshire",
+        "Hotel New Hampshire"
+      ],
+      "Foxes",
+      "Tom Sawyer",
+      "Little Man Tate",
+      "Five Corners",
+      "One Little Indian",
+      [
+        "Catchfire",
+        "Backtrack"
       ],
       [
-        "John Key",
-        "John P. Key",
-        "John Philip Key",
-        "John Phillip Key",
-        "Sir John Key",
-        "Sir John Philip Key",
-        "Sir John Phillip Key",
-        "Key"
+        "The Dangerous Lives of Altar Boys",
+        "Dangerous Lives of Altar Boys"
       ],
       [
-        "Chris Hipkins",
-        "Christopher John Hipkins",
-        "Hipkins"
+        "The Blood of Others",
+        "Blood of Others"
       ],
+      "Candleshoe",
+      "Napoleon and Samantha",
+      "A Private Life",
+      "Motherhood",
       [
-        "Bill English",
-        "William English",
-        "Simon William \"Bill\" English",
-        "Simon William English",
-        "Sir Bill English",
-        "Sir Simon William English",
-        "Sir William English",
-        "English"
+        "Beach House",
+        "Casotto",
+        "In the Beach House"
       ],
+      "Fast Company",
+      "Siesta",
+      "Stealing Home",
+      "Kansas City Bomber",
       [
-        "Jenny Shipley",
-        "Jennifer Robson",
-        "Jenny Robson",
-        "Dame Jennifer Mary Shipley",
-        "Dame Jennifer Shipley",
-        "Dame Jenny Shipley",
-        "Jennifer Mary Robson",
-        "Jennifer Mary Shipley",
-        "Jennifer Shipley",
-        "The Honourable Jennifer Mary Shipley",
-        "Shipley"
+        "Mesmerized",
+        "My Letter to George",
+        "Shocked"
       ],
+      "Carny",
+      "Echoes of a Summer",
+      "Abby Singer",
       [
-        "David Lange",
-        "David Russell Lange",
-        "Lange"
+        "Moi, fleur bleue",
+        "Stop Calling Me Baby!"
       ],
+      "Svengali",
       [
-        "Jim Bolger",
-        "James Bolger",
-        "James Brendan Bolger",
-        "The Right Honourable James Brendan Bolger",
-        "Bolger"
+        "The Cutting Edge: The Magic of Movie Editing",
+        "The Cutting Edge",
+        "The Magic of Movie Editing"
       ],
-      [
-        "Mike Moore",
-        "Michael Moore",
-        "Michael Kenneth Moore",
-        "Michael K. Moore",
-        "Moore"
-      ],
-      [
-        "Keith Holyoake",
-        "K. J. Holyoake",
-        "Keith Jacka Holyoake",
-        "Sir Keith Holyoake",
-        "Sir Keith Jacka Holyoake",
-        "Holyoake"
-      ],
-      [
-        "Robert Muldoon",
-        "Rob Muldoon",
-        "Robert David Muldoon",
-        "Sir Rob Muldoon",
-        "Sir Robert David Muldoon",
-        "Sir Robert Muldoon",
-        "Muldoon"
-      ],
-      [
-        "Peter Fraser",
-        "Fraser"
-      ],
-      [
-        "Norman Kirk",
-        "Norm Kirk",
-        "Norman E. Kirk",
-        "Norman Eric Eirk",
-        "Norman Eric Kirk",
-        "Kirk"
-      ],
-      [
-        "Geoffrey Palmer",
-        "Geoffrey Winston Russell Palmer",
-        "Sir Geoffrey Palmer",
-        "Sir Geoffrey Winston Russell Palmer",
-        "Palmer"
-      ],
-      [
-        "Bill Rowling",
-        "Sir Wallace Edward Rowling",
-        "Sir Wallace Rowling",
-        "Sir Wallance Edward Rowling",
-        "Wallace Edward Rowling",
-        "Rowling"
-      ],
-      [
-        "Walter Nash",
-        "Sir Walter Nash",
-        "Nash"
-      ],
-      [
-        "Sidney Holland",
-        "Sidney George Holland",
-        "Sir Sidney George Holland",
-        "Sir Sidney Holland",
-        "Holland"
-      ],
-      [
-        "Jack Marshall",
-        "John Ross Marshall",
-        "Sir John Ross Marshall",
-        "Marshall"
-      ],
-      [
-        "Hugh Watt",
-        "Watt"
-      ]
+      "O'Hara's Wife"
     ],
     "reject": [
-      "Michael Foot"
+      "The Contract",
+      "Backtrace"
     ],
-    "explanation": "19 answers, including Jacinda Ardern, Helen Clark, John Key, Chris Hipkins, Bill English, Jenny Shipley.",
-    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_New_Zealand",
-    "bankId": "office-a-prime-minister-of-new-zealand-since-1945"
+    "explanation": "51 answers, including The Silence of the Lambs, Taxi Driver, Contact, Elysium, Anna and the King, Panic Room.",
+    "source": "https://en.wikipedia.org/wiki/Jodie_Foster_filmography",
+    "bankId": "actor-jodie-foster",
+    "ease": 40
   },
   {
     "id": "2026-12-24-r17",
     "date": "2026-12-24",
     "round": 17,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A Best Actress Oscar winner in the 2000s",
+    "category": "science",
+    "question": "A planet that has no moons",
     "answers": [
-      [
-        "Nicole Kidman",
-        "Hōkūlani",
-        "Nicole Mary Kidman",
-        "Kidman"
-      ],
-      [
-        "Kate Winslet",
-        "Kate Elizabeth Winslet",
-        "Winslet"
-      ],
-      [
-        "Julia Roberts",
-        "Julia Fiona Roberts",
-        "Roberts"
-      ],
-      [
-        "Gwyneth Paltrow",
-        "Gwyneth Kate Paltrow",
-        "Gwyneth Kate Paltrow Martin",
-        "Gwyneth Kate Paltrow Falchuk",
-        "Gwyneth Paltrow Falchuk",
-        "Gwyneth Paltrow Martin",
-        "Paltrow"
-      ],
-      [
-        "Sandra Bullock",
-        "Sandra Annette Bullock",
-        "Bullock"
-      ],
-      [
-        "Halle Berry",
-        "Maria Halle Berry",
-        "Halle Maria Berry",
-        "Berry"
-      ],
-      [
-        "Charlize Theron",
-        "Theron"
-      ],
-      [
-        "Reese Witherspoon",
-        "Laura Jeanne Reese Witherspoon",
-        "Witherspoon"
-      ],
-      [
-        "Helen Mirren",
-        "Helen Lydia Mironoff",
-        "Illiana Lydia Petrovna Mironova",
-        "Dame Helen Lydia Mirren",
-        "Mirren"
-      ],
-      [
-        "Hilary Swank",
-        "Hilary Ann Swank",
-        "Swank"
-      ],
-      [
-        "Marion Cotillard",
-        "Cotillard"
-      ]
+      "Venus",
+      "Mercury"
     ],
-    "explanation": "11 answers, including Nicole Kidman, Kate Winslet, Julia Roberts, Gwyneth Paltrow, Sandra Bullock, Halle Berry.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actress",
-    "bankId": "oscar-academy-award-for-best-actress-2000"
+    "reject": [
+      "Mars",
+      "Earth"
+    ],
+    "explanation": "Mercury and Venus are the only planets without one.",
+    "source": "https://en.wikipedia.org/wiki/Natural_satellite",
+    "bankId": "hand-planet-that-has-no-moons",
+    "ease": 40
   },
   {
     "id": "2026-12-24-r18",
     "date": "2026-12-24",
     "round": 18,
     "difficulty": "brutal",
-    "category": "food & drink",
-    "question": "A grape variety used in Champagne",
+    "category": "words",
+    "question": "One of Enid Blyton's Famous Five",
     "answers": [
-      "Chardonnay",
+      "Julian",
+      "Anne",
+      "Dick",
       [
-        "Pinot Meunier",
-        "Meunier"
+        "George",
+        "Georgina"
       ],
-      "Arbane",
-      "Petit Meslier",
-      "Pinot Noir",
-      "Pinot Blanc",
-      "Pinot Gris"
+      [
+        "Timmy",
+        "Timmy the dog"
+      ]
     ],
-    "reject": [
-      "Merlot",
-      "Sauvignon Blanc"
-    ],
-    "explanation": "Chardonnay, Pinot Noir and Pinot Meunier make almost all of it.",
-    "source": "https://en.wikipedia.org/wiki/Champagne",
-    "bankId": "hand-grape-variety-used-in-champagne"
+    "explanation": "Julian, Dick, Anne, George and Timmy the dog.",
+    "source": "https://en.wikipedia.org/wiki/The_Famous_Five_(novel_series)",
+    "bankId": "hand-one-of-enid-blytons-famous-five",
+    "ease": 30
   },
   {
     "id": "2026-12-24-r19",
     "date": "2026-12-24",
     "round": 19,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country of the Visegrád Group",
+    "category": "sport & games",
+    "question": "A Wimbledon women's singles champion of the 1990s",
     "answers": [
-      "Poland",
-      "Hungary",
       [
-        "Czech Republic",
-        "Czechia"
+        "Martina Navratilova",
+        "Navratilova"
       ],
-      "Slovakia"
+      [
+        "Steffi Graf",
+        "Graf"
+      ],
+      [
+        "Martina Hingis",
+        "Hingis"
+      ],
+      [
+        "Lindsay Davenport",
+        "Davenport"
+      ],
+      [
+        "Jana Novotná",
+        "Novotna",
+        "Jana Novotna"
+      ],
+      [
+        "Conchita Martínez",
+        "Conchita Martinez",
+        "Martinez"
+      ]
     ],
     "reject": [
-      "Austria",
-      "Romania",
-      "Slovenia"
+      "Monica Seles"
     ],
-    "explanation": "Czechia, Hungary, Poland and Slovakia.",
-    "source": "https://en.wikipedia.org/wiki/Visegr%C3%A1d_Group",
-    "bankId": "hand-country-of-the-visegrad-group"
+    "explanation": "Steffi Graf won five; Navratilova, Martínez, Hingis, Novotná and Davenport one each.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wimbledon_ladies'_singles_champions",
+    "bankId": "hand-wimbledon-womens-singles-champion-of-the-1990s",
+    "ease": 26.7
   },
   {
     "id": "2026-12-24-r20",
     "date": "2026-12-24",
     "round": 20,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders Maryland",
+    "category": "books",
+    "question": "A book by Salman Rushdie",
     "answers": [
+      "The Satanic Verses",
       [
-        "Pennsylvania",
-        "PA",
-        "Commonwealth of Pennsylvania",
-        "Keystone State",
-        "Pa.",
-        "Penna.",
-        "State of Pennsylvania",
-        "US-PA"
+        "Midnight's Children",
+        "''Midnight's Children''"
+      ],
+      "Haroun and the Sea of Stories",
+      "The Enchantress of Florence",
+      "Shalimar the Clown",
+      [
+        "The Moor's Last Sigh",
+        "The Moors Last Sigh"
+      ],
+      "Grimus",
+      "Fury",
+      "Two Years Eight Months and Twenty-Eight Nights",
+      "The Golden House",
+      [
+        "Knife: Meditations After an Attempted Murder",
+        "Meditations After an Attempted Murder"
       ],
       [
-        "Virginia",
-        "VA",
-        "Old Dominion",
-        "Commonwealth of Virginia",
-        "State of Virginia",
-        "US-VA",
-        "Va."
+        "Joseph Anton: A Memoir",
+        "Joseph Anton",
+        "A Memoir"
       ],
-      [
-        "Delaware",
-        "The Diamond State",
-        "DE",
-        "Blue Hen State",
-        "State of Delaware",
-        "The First State",
-        "The Small Wonder",
-        "US-DE"
-      ],
-      [
-        "West Virginia",
-        "WV",
-        "Almost Heaven",
-        "State of West Virginia",
-        "The Mountain State",
-        "US-WV",
-        "W. Va.",
-        "W.Va."
-      ]
+      "Quichotte",
+      "East, West",
+      "Languages of Truth",
+      "Imaginary Homelands",
+      "Victory City"
     ],
-    "explanation": "Pennsylvania, Virginia, Delaware and West Virginia.",
-    "source": "https://en.wikipedia.org/wiki/Maryland",
-    "bankId": "us-border-maryland"
+    "explanation": "17 answers, including The Satanic Verses, Midnight's Children, Haroun and the Sea of Stories, The Enchantress of Florence, Shalimar the Clown, The Moor's Last Sigh.",
+    "source": "https://en.wikipedia.org/wiki/Salman_Rushdie",
+    "bankId": "author-salman-rushdie",
+    "ease": 13.3
   }
 ]

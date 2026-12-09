@@ -4,439 +4,263 @@
     "date": "2026-12-28",
     "round": 1,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "A film directed by Steven Spielberg",
+    "category": "ideas & mind",
+    "question": "A colour of a traffic light",
     "answers": [
-      "Schindler's List",
-      "Jurassic Park",
-      "Saving Private Ryan",
+      "Red",
+      "Green",
       [
-        "Raiders of the Lost Ark",
-        "Indiana Jones and the Raiders of the Lost Ark"
-      ],
-      "Catch Me If You Can",
-      "Jaws",
-      [
-        "Indiana Jones and the Temple of Doom",
-        "Temple of Doom"
-      ],
-      [
-        "E.T. the Extra-Terrestrial",
-        "ET",
-        "E.T."
-      ],
-      [
-        "Indiana Jones and the Last Crusade",
-        "The Last Crusade",
-        "Last Crusade"
-      ],
-      [
-        "The Lost World: Jurassic Park",
-        "Jurassic Park 2",
-        "Jurassic Park: The Lost World",
-        "Lost World: Jurassic Park",
-        "The Lost World",
-        "Jurassic Park"
-      ],
-      [
-        "The Terminal",
-        "Terminal"
-      ],
-      [
-        "Indiana Jones and the Kingdom of the Crystal Skull",
-        "Indiana Jones IV",
-        "Kingdom of the Crystal Skull"
-      ],
-      "Munich",
-      [
-        "The Adventures of Tintin",
-        "The Secret of the Unicorn"
-      ],
-      [
-        "A.I. Artificial Intelligence",
-        "A.I.",
-        "AI",
-        "Artificial Intelligence",
-        "A.I.: Artificial Intelligence",
-        "Artificial Intelligence: A.I."
-      ],
-      [
-        "War of the Worlds",
-        "The War of the Worlds",
-        "Planetary War",
-        "Planetary War 3D",
-        "War of the Worlds 3D"
-      ],
-      "Bridge of Spies",
-      "Lincoln",
-      "Minority Report",
-      "Empire of the Sun",
-      "Close Encounters of the Third Kind",
-      "War Horse",
-      [
-        "Ready Player One",
-        "Ready Player 1"
-      ],
-      [
-        "The Color Purple",
-        "Color Purple"
-      ],
-      "Amistad",
-      "Hook",
-      "The Post",
-      "Duel",
-      "1941",
-      "West Side Story",
-      [
-        "The BFG",
-        "Roald Dahl's The BFG"
-      ],
-      "The Fabelmans",
-      [
-        "Disclosure Day",
-        "The Dish"
-      ],
-      [
-        "The Sugarland Express",
-        "Sugarland Express"
-      ],
-      "Always",
-      [
-        "Twilight Zone: The Movie",
-        "Twilight Zone",
-        "The Movie"
-      ],
-      "Amblin'",
-      "Firelight",
-      "Something Evil",
-      "Savage"
+        "Amber",
+        "Yellow",
+        "Orange"
+      ]
     ],
-    "explanation": "40 answers, including Schindler's List, Jurassic Park, Saving Private Ryan, Raiders of the Lost Ark, Catch Me If You Can, Jaws.",
-    "source": "https://en.wikipedia.org/wiki/Steven_Spielberg_filmography",
-    "bankId": "director-steven-spielberg"
+    "explanation": "Red, amber and green.",
+    "source": "https://en.wikipedia.org/wiki/Traffic_light",
+    "bankId": "hand-colour-of-a-traffic-light",
+    "ease": 99
   },
   {
     "id": "2026-12-28-r02",
     "date": "2026-12-28",
     "round": 2,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "An app owned by Meta",
+    "category": "science",
+    "question": "A primary colour of light, as in RGB",
     "answers": [
-      "Facebook",
-      "Instagram",
-      "WhatsApp",
-      [
-        "Messenger",
-        "Facebook Messenger"
-      ],
-      "Threads"
+      "Red",
+      "Green",
+      "Blue"
     ],
     "reject": [
-      "TikTok",
-      "Snapchat",
-      "Twitter",
-      "X"
+      "Yellow"
     ],
-    "explanation": "Facebook, Instagram, WhatsApp, Messenger and Threads.",
-    "source": "https://en.wikipedia.org/wiki/Meta_Platforms",
-    "bankId": "hand-app-owned-by-meta"
+    "explanation": "Red, green and blue: mixed, they make white.",
+    "source": "https://en.wikipedia.org/wiki/RGB_color_model",
+    "bankId": "hand-primary-colour-of-light-as-in-rgb",
+    "ease": 97
   },
   {
     "id": "2026-12-28-r03",
     "date": "2026-12-28",
     "round": 3,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A sport in the triathlon",
+    "category": "history",
+    "question": "A child of Queen Elizabeth II",
     "answers": [
       [
-        "Swimming",
-        "Swim"
+        "Edward",
+        "Prince Edward"
       ],
       [
-        "Cycling",
-        "Cycle",
-        "Bike",
-        "Biking"
+        "Charles",
+        "King Charles",
+        "Charles III",
+        "Prince Charles"
       ],
       [
-        "Running",
-        "Run"
+        "Andrew",
+        "Prince Andrew",
+        "Andrew Mountbatten-Windsor"
+      ],
+      [
+        "Anne",
+        "Princess Anne"
       ]
     ],
-    "reject": [
-      "Rowing",
-      "Shooting"
-    ],
-    "explanation": "Swimming, cycling and running.",
-    "source": "https://en.wikipedia.org/wiki/Triathlon",
-    "bankId": "hand-sport-in-the-triathlon"
+    "explanation": "Charles, Anne, Andrew and Edward.",
+    "source": "https://en.wikipedia.org/wiki/Elizabeth_II",
+    "bankId": "hand-child-of-queen-elizabeth-ii",
+    "ease": 94
   },
   {
     "id": "2026-12-28-r04",
     "date": "2026-12-28",
     "round": 4,
     "difficulty": "easy",
-    "category": "maths & logic",
-    "question": "A type of triangle",
+    "category": "sport & games",
+    "question": "A colour of one of the five Olympic rings",
     "answers": [
-      "Equilateral",
-      "Isosceles",
-      "Scalene",
-      [
-        "Right-angled",
-        "Right",
-        "Right angle",
-        "Right-angle"
-      ],
-      "Acute",
-      "Obtuse"
+      "Red",
+      "Black",
+      "Green",
+      "Yellow",
+      "Blue"
     ],
     "reject": [
-      "Square",
-      "Isometric"
+      "White",
+      "Orange",
+      "Purple"
     ],
-    "explanation": "Equilateral, Isosceles, Scalene, Right-angled, Acute and Obtuse.",
-    "source": "https://en.wikipedia.org/wiki/Triangle",
-    "bankId": "hand-type-of-triangle"
+    "explanation": "Blue, yellow, black, green and red, on a white background.",
+    "source": "https://en.wikipedia.org/wiki/Olympic_symbols",
+    "bankId": "hand-colour-of-one-of-the-five-olympic-rings",
+    "ease": 94
   },
   {
     "id": "2026-12-28-r05",
     "date": "2026-12-28",
     "round": 5,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A country that borders India",
+    "category": "sport & games",
+    "question": "A Wimbledon men's singles champion of the 2010s",
     "answers": [
       [
-        "China",
-        "People's Republic of China",
-        "Red China",
-        "PRC",
-        "Communist China",
-        "China PR",
-        "P.R.C.",
-        "PR China",
-        "The PRC",
-        "the People's Republic of China",
-        "Zhongguo"
+        "Roger Federer",
+        "Federer"
       ],
       [
-        "Pakistan",
-        "PK",
-        "Islamic Republic of Pakistan",
-        "Republic of Pakistan",
-        "PAK",
-        "Hồi Quốc",
-        "Tây Hồi"
+        "Rafael Nadal",
+        "Nadal",
+        "Rafa Nadal"
       ],
       [
-        "Bangladesh",
-        "Country of Bengal",
-        "Land of Bengal",
-        "People's Republic of Bangladesh",
-        "BAN",
-        "BGD",
-        "BD",
-        "Bangla Desh"
+        "Novak Djokovic",
+        "Djokovic"
       ],
       [
-        "Nepal",
-        "Palpa",
-        "Balbo",
-        "NP",
-        "Nekbal",
-        "Bal-bo",
-        "Bal-po'i yul",
-        "Bal-yul",
-        "Balpo",
-        "Balpo-yul",
-        "Federal Democratic Republic of Nepal",
-        "Naipál",
-        "Naipala",
-        "Naipála",
-        "Ne-pel",
-        "Necbal",
-        "Nehpal",
-        "Nei-pal",
-        "Nekpal",
-        "Népaal",
-        "Nepál",
-        "Népál",
-        "Nepall",
-        "Nepaul",
-        "Nercerri",
-        "Ni-po-lo",
-        "Ni-po-louo",
-        "Niepal",
-        "Nipal",
-        "Pa-eul-pou",
-        "Pa-le-pou",
-        "Pa-lo-pou",
-        "Pai-pou",
-        "Paï-pou",
-        "Palpou",
-        "NEP",
-        "NPL"
-      ],
-      [
-        "Myanmar",
-        "Burma",
-        "MMR",
-        "MM",
-        "Union of Burma",
-        "Birma",
-        "Birmania",
-        "BUR",
-        "Republic of the Union of Myanmar",
-        "MYA"
-      ],
-      [
-        "Bhutan",
-        "BHU",
-        "Kingdom of Bhutan"
+        "Andy Murray",
+        "Murray"
       ]
     ],
-    "explanation": "6 neighbours: China, Pakistan, Bangladesh, Nepal, Myanmar and Bhutan.",
-    "source": "https://en.wikipedia.org/wiki/India",
-    "bankId": "borders-india"
+    "explanation": "Djokovic (five), Federer and Murray (two each) and Nadal (one).",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wimbledon_gentlemen's_singles_champions",
+    "bankId": "hand-wimbledon-mens-singles-champion-of-the-2010s",
+    "ease": 92
   },
   {
     "id": "2026-12-28-r06",
     "date": "2026-12-28",
     "round": 6,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A city in Wales",
+    "category": "history",
+    "question": "A US president who was assassinated",
     "answers": [
-      "Cardiff",
-      "Swansea",
       [
-        "St Davids",
-        "St David's"
+        "Abraham Lincoln",
+        "Lincoln"
       ],
-      "Wrexham",
-      "St Asaph",
-      "Newport",
-      "Bangor"
+      [
+        "John F. Kennedy",
+        "Kennedy",
+        "JFK",
+        "John Kennedy"
+      ],
+      [
+        "William McKinley",
+        "McKinley"
+      ],
+      [
+        "James Garfield",
+        "Garfield",
+        "James A. Garfield"
+      ]
     ],
     "reject": [
-      "Chester",
-      "Bristol",
-      "New York"
+      "Ronald Reagan",
+      "Donald Trump"
     ],
-    "explanation": "Seven: Cardiff, Swansea, Newport, Bangor, St Davids, St Asaph and Wrexham.",
-    "source": "https://en.wikipedia.org/wiki/List_of_cities_in_the_United_Kingdom",
-    "bankId": "hand-city-in-wales"
+    "explanation": "Lincoln, Garfield, McKinley and Kennedy.",
+    "source": "https://en.wikipedia.org/wiki/List_of_United_States_presidential_assassination_attempts_and_plots",
+    "bankId": "hand-us-president-who-was-assassinated",
+    "ease": 89
   },
   {
     "id": "2026-12-28-r07",
     "date": "2026-12-28",
     "round": 7,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A planet made mostly of rock",
+    "category": "history",
+    "question": "A US president before Abraham Lincoln",
     "answers": [
-      "Earth",
-      "Mars",
-      "Venus",
-      "Mercury"
+      [
+        "George Washington",
+        "Washington"
+      ],
+      [
+        "Thomas Jefferson",
+        "Jefferson"
+      ],
+      [
+        "John Adams",
+        "Adams"
+      ],
+      [
+        "James Madison",
+        "Madison"
+      ],
+      "John Quincy Adams",
+      [
+        "Andrew Jackson",
+        "Jackson"
+      ],
+      [
+        "James Monroe",
+        "Monroe"
+      ],
+      [
+        "Martin Van Buren",
+        "Van Buren"
+      ],
+      [
+        "James K. Polk",
+        "Polk"
+      ],
+      [
+        "John Tyler",
+        "Tyler"
+      ],
+      [
+        "Zachary Taylor",
+        "Taylor"
+      ],
+      [
+        "James Buchanan",
+        "Buchanan"
+      ],
+      [
+        "William Henry Harrison",
+        "Harrison"
+      ],
+      [
+        "Millard Fillmore",
+        "Fillmore"
+      ],
+      [
+        "Franklin Pierce",
+        "Pierce"
+      ]
     ],
     "reject": [
-      "Pluto",
-      "Moon"
+      "Lincoln",
+      "Benjamin Franklin",
+      "Alexander Hamilton"
     ],
-    "explanation": "Mercury, Venus, Earth and Mars.",
-    "source": "https://en.wikipedia.org/wiki/Terrestrial_planet",
-    "bankId": "hand-planet-made-mostly-of-rock"
+    "explanation": "15 answers, including George Washington, Thomas Jefferson, John Adams, James Madison, John Quincy Adams, Andrew Jackson.",
+    "source": "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States",
+    "bankId": "hand-us-president-before-abraham-lincoln",
+    "ease": 87.7
   },
   {
     "id": "2026-12-28-r08",
     "date": "2026-12-28",
     "round": 8,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A member of Black Sabbath",
+    "category": "science",
+    "question": "A period of the age of the dinosaurs",
     "answers": [
-      [
-        "Ozzy Osbourne",
-        "John Michael Osbourne",
-        "Prince of Darkness",
-        "John Osbourne",
-        "Ozzy",
-        "John Michael \"Ozzy\" Osbourne",
-        "The Prince of Darkness",
-        "Osbourne"
-      ],
-      [
-        "Ronnie James Dio",
-        "Dio",
-        "Ronald James Padavona",
-        "Ronald Padavona"
-      ],
-      [
-        "Tony Iommi",
-        "Anthony Frank Iommi",
-        "Anthony Frank Iommi Jr.",
-        "Frank Iommi",
-        "Iommi"
-      ],
-      [
-        "Ian Gillan",
-        "Gillan"
-      ],
-      [
-        "Geezer Butler",
-        "Terence Michael Butler",
-        "Terence Michael Joseph Butler",
-        "Butler"
-      ],
-      [
-        "Bill Ward",
-        "William Thomas Ward",
-        "W. T. Ward",
-        "Ward"
-      ],
-      [
-        "Glenn Hughes",
-        "Glenn William Hughes",
-        "Hughes"
-      ],
-      [
-        "Cozy Powell",
-        "Colin Trevor Powell",
-        "Powell"
-      ],
-      [
-        "Vinny Appice",
-        "Vincent Appice",
-        "Vincent Samson Appice",
-        "Appice"
-      ],
-      [
-        "Tony Martin",
-        "Anthony Martin Harford",
-        "Martin"
-      ],
-      [
-        "Neil Murray",
-        "Philip Neil Murray",
-        "Murray"
-      ],
-      [
-        "Geoff Nicholls",
-        "Geoffrey James Nicholls",
-        "Nicholls"
-      ],
-      [
-        "Adam Wakeman",
-        "Wakeman"
-      ]
+      "Cretaceous",
+      "Jurassic",
+      "Triassic"
     ],
-    "explanation": "13 answers, including Ozzy Osbourne, Ronnie James Dio, Tony Iommi, Ian Gillan, Geezer Butler, Bill Ward.",
-    "source": "https://en.wikipedia.org/wiki/Black_Sabbath",
-    "bankId": "band-black-sabbath"
+    "reject": [
+      "Cambrian",
+      "Permian"
+    ],
+    "explanation": "Triassic, Jurassic and Cretaceous: together, the Mesozoic.",
+    "source": "https://en.wikipedia.org/wiki/Mesozoic",
+    "bankId": "hand-period-of-the-age-of-the-dinosaurs",
+    "ease": 85
   },
   {
     "id": "2026-12-28-r09",
@@ -444,235 +268,64 @@
     "round": 9,
     "difficulty": "medium",
     "category": "history",
-    "question": "A President of France",
+    "question": "One of the New Seven Wonders of the World",
     "answers": [
       [
-        "Charles de Gaulle",
-        "Charles André Joseph Marie de Gaulle",
-        "général de Gaulle",
-        "General Charles de Gaulle",
-        "Charles Andre Joseph Marie de Gaulle",
-        "Gaulle",
-        "de Gaulle"
+        "Great Wall of China",
+        "Great Wall"
       ],
       [
-        "François Hollande",
-        "Francois Hollande",
-        "François Gérard Georges Nicolas Hollande",
-        "Hollande",
-        "Francois Gerard Georges Nicolas Hollande"
+        "Taj Mahal",
+        "Taj"
+      ],
+      "Machu Picchu",
+      [
+        "Colosseum",
+        "Coliseum"
+      ],
+      "Petra",
+      [
+        "Chichen Itza",
+        "Chichén Itzá"
       ],
       [
-        "Emmanuel Macron",
-        "Jupiter",
-        "Macron",
-        "Emmanuel Jean-Michel Frédéric Macron"
-      ],
-      [
-        "Nicolas Sarkozy",
-        "Sarko",
-        "Sarkozy",
-        "Nicolas Sarközy",
-        "Nicolas Paul Stéphane Sarközy de Nagy-Bocsa",
-        "Nicolas Sarközy de Nagy-Bocsa"
-      ],
-      [
-        "Jacques Chirac",
-        "Chirac",
-        "Jacques René Chirac"
-      ],
-      [
-        "Georges Pompidou",
-        "Georges Jean Raymond Pompidou",
-        "Pompidou"
-      ],
-      [
-        "François Mitterrand",
-        "François Marie Adrien Maurice Mitterrand",
-        "François Maurice Adrien Marie Mitterrand",
-        "Francois Mitterrand",
-        "Francois Marie Adrien Maurice Mitterrand",
-        "Mitterrand"
-      ],
-      [
-        "Napoleon III",
-        "Louis Napoleon",
-        "Louis-Napoleon Bonaparte",
-        "Louis-Napoléon Bonaparte",
-        "Napoléon III"
-      ],
-      [
-        "Valéry Giscard d'Estaing",
-        "VGE",
-        "Giscard d'Estaing",
-        "Giscard",
-        "Valéry René Marie Georges Giscard d'Estaing",
-        "Valery Giscard d'Estaing",
-        "Valery Rene Marie Georges Giscard d'Estaing",
-        "d'Estaing"
-      ],
-      [
-        "Adolphe Thiers",
-        "Louis-Adolphe Thiers",
-        "Louis Adolphe Thiers",
-        "Marie Joseph Louis Adolphe Thiers",
-        "Thiers"
-      ],
-      [
-        "Raymond Poincaré",
-        "Raymond Nicolas Landry Poincaré",
-        "Raymond Poincare",
-        "Poincaré"
-      ],
-      [
-        "Patrice de MacMahon",
-        "MacMahon",
-        "de MacMahon"
-      ],
-      [
-        "Albert Lebrun",
-        "Albert François Lebrun",
-        "Lebrun"
-      ],
-      [
-        "Vincent Auriol",
-        "Vincent Jules Auriol",
-        "Jules-Vincent Auriol",
-        "Auriol"
-      ],
-      [
-        "Alexandre Millerand",
-        "Millerand"
-      ],
-      [
-        "Paul Doumer",
-        "Joseph Athanase Doumer",
-        "Joseph Athanase Gaston Paul Doumer",
-        "Joseph Athanase Paul Doumer",
-        "Doumer"
-      ],
-      [
-        "Armand Fallières",
-        "Clément Armand Fallières",
-        "Fallières"
-      ],
-      [
-        "Sadi Carnot",
-        "Marie François Carnot",
-        "Marie François Sadi Carnot",
-        "Carnot"
-      ],
-      [
-        "Gaston Doumergue",
-        "Pierre-Paul-Henri-Gaston Doumer",
-        "Pierre-Paul-Henri-Gaston Doumergue",
-        "Doumergue"
-      ],
-      [
-        "Jules Grévy",
-        "François Paul Jules Grévy",
-        "Jules Grevy",
-        "Grévy"
-      ],
-      [
-        "René Coty",
-        "Rene Jules Gustave Coty",
-        "Rene Coty",
-        "René Jules Gustave Coty",
-        "Coty"
-      ],
-      [
-        "Félix Faure",
-        "François Felix Faure",
-        "Felix Faure",
-        "Faure"
-      ],
-      [
-        "Émile Loubet",
-        "Émile François Loubet",
-        "Emile Loubet",
-        "Loubet"
-      ],
-      [
-        "Jean Casimir-Perier",
-        "Casimir-Perier",
-        "Jean Casimir Perier",
-        "Jean Casimir-Périer",
-        "Jean Paul Pierre Casimir-Perier"
-      ],
-      [
-        "Paul Deschanel",
-        "Paul Eugène Louis Deschanel",
-        "Deschanel"
-      ],
-      [
-        "Alain Poher",
-        "Alain Émile Louis Marie Poher",
-        "Poher"
-      ],
-      [
-        "Georges Bidault",
-        "Georges-Augustin Bidault",
-        "Bidault"
-      ],
-      [
-        "Louis-Eugène Cavaignac",
-        "General Cavaignac",
-        "Eugène Cavaignac",
-        "Louis Eugene Cavaignac",
-        "Louis Eugène Cavaignac",
-        "Louis-Eugene Cavaignac",
-        "Cavaignac"
-      ],
-      [
-        "Louis-Jules Trochu",
-        "Louis Jules Trochu",
-        "Trochu"
-      ],
-      [
-        "Jacques-Charles Dupont de l'Eure",
-        "Jacques Charles Dupont de l'Eure",
-        "Irénée Bonfils",
-        "Jacques-Charles Dupont",
-        "l'Eure",
-        "de l'Eure"
-      ],
-      [
-        "Charles Dupuy",
-        "Charles Alexandre Dupuy",
-        "Dupuy"
-      ],
-      [
-        "Frédéric François-Marsal",
-        "François-Marsal"
+        "Christ the Redeemer",
+        "Cristo Redentor"
       ]
     ],
-    "explanation": "32 answers, including Charles de Gaulle, François Hollande, Emmanuel Macron, Nicolas Sarkozy, Jacques Chirac, Georges Pompidou.",
-    "source": "https://en.wikipedia.org/wiki/President_of_France",
-    "bankId": "office-a-president-of-france"
+    "reject": [
+      "Eiffel Tower",
+      "Stonehenge"
+    ],
+    "explanation": "Chosen by public vote in 2007.",
+    "source": "https://en.wikipedia.org/wiki/New_7_Wonders_of_the_World",
+    "bankId": "hand-one-of-the-new-seven-wonders-of-the-world",
+    "ease": 78.3
   },
   {
     "id": "2026-12-28-r10",
     "date": "2026-12-28",
     "round": 10,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "An album by Amy Winehouse",
+    "category": "geography",
+    "question": "A country with a Black Sea coastline",
     "answers": [
-      "Back to Black",
-      "Frank",
-      [
-        "Lioness: Hidden Treasures",
-        "Hidden Treasures"
-      ],
-      "Amy Winehouse at the BBC"
+      "Turkey",
+      "Russia",
+      "Ukraine",
+      "Bulgaria",
+      "Romania",
+      "Georgia"
     ],
     "reject": [
-      "Back in Black"
+      "Greece",
+      "Moldova",
+      "Armenia"
     ],
-    "explanation": "Back to Black, Frank, Lioness: Hidden Treasures and Amy Winehouse at the BBC.",
-    "source": "https://en.wikipedia.org/wiki/Amy_Winehouse_discography",
-    "bankId": "album-amy-winehouse"
+    "explanation": "Turkey, Bulgaria, Romania, Ukraine, Russia and Georgia.",
+    "source": "https://en.wikipedia.org/wiki/Black_Sea",
+    "bankId": "hand-country-with-a-black-sea-coastline",
+    "ease": 73.3
   },
   {
     "id": "2026-12-28-r11",
@@ -680,57 +333,41 @@
     "round": 11,
     "difficulty": "hard",
     "category": "sport & games",
-    "question": "A place that has hosted the Winter Olympics",
+    "question": "An event in the heptathlon",
     "answers": [
-      "Beijing",
-      "Oslo",
+      "High jump",
+      "Long jump",
       [
-        "Milan",
-        "Milano"
-      ],
-      "Sarajevo",
-      "Vancouver",
-      "Sochi",
-      [
-        "Turin",
-        "Torino"
-      ],
-      "Sapporo",
-      "Salt Lake City",
-      "Innsbruck",
-      "Calgary",
-      "Grenoble",
-      "Chamonix",
-      [
-        "Cortina d'Ampezzo",
-        "Cortina"
-      ],
-      "Albertville",
-      "Lillehammer",
-      [
-        "St. Moritz",
-        "St Moritz",
-        "Saint Moritz"
+        "Shot put",
+        "Shot"
       ],
       [
-        "Garmisch-Partenkirchen",
-        "Garmisch"
+        "Javelin throw",
+        "Javelin"
       ],
-      "Lake Placid",
       [
-        "Squaw Valley",
-        "Palisades Tahoe"
+        "200 metres",
+        "200m"
       ],
-      "Nagano",
-      "Pyeongchang"
+      [
+        "800 metres",
+        "800m"
+      ],
+      [
+        "100 metres hurdles",
+        "100m hurdles",
+        "Hurdles"
+      ]
     ],
     "reject": [
-      "Davos",
-      "Zermatt"
+      "Pole vault",
+      "Discus",
+      "Triple jump"
     ],
-    "explanation": "From Chamonix in 1924 to Milan and Cortina in 2026.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities",
-    "bankId": "hand-place-that-has-hosted-the-winter-olympics"
+    "explanation": "High jump, Long jump, Shot put, Javelin throw, 200 metres, 800 metres and 100 metres hurdles.",
+    "source": "https://en.wikipedia.org/wiki/Heptathlon",
+    "bankId": "hand-event-in-the-heptathlon",
+    "ease": 73.3
   },
   {
     "id": "2026-12-28-r12",
@@ -738,166 +375,14 @@
     "round": 12,
     "difficulty": "hard",
     "category": "geography",
-    "question": "A capital city in South America",
+    "question": "A country that borders Egypt",
     "answers": [
       [
-        "Bogotá",
-        "Bogota",
-        "Santa Fe de Bogotá",
-        "Santafé de Bogotá"
-      ],
-      [
-        "Buenos Aires",
-        "Ciudad Autonoma de Buenos Aires",
-        "Ciudad de Buenos Aires",
-        "Buenos Ayres",
-        "Ciudad Autónoma de Buenos Aires"
-      ],
-      [
-        "Santiago",
-        "Greater Santiago",
-        "Santiago de Chile"
-      ],
-      "Brasília",
-      [
-        "Lima",
-        "City of the Kings"
-      ],
-      [
-        "Caracas",
-        "Carracas",
-        "CCS",
-        "Santiago de León de Caracas"
-      ],
-      "Montevideo",
-      [
-        "Quito",
-        "Kitu",
-        "San Francisco de Quito",
-        "UIO"
-      ],
-      [
-        "Asunción",
-        "Assumption",
-        "Asu",
-        "Asuncion",
-        "Nuestra Señora Santa María de la Asunción"
-      ],
-      [
-        "Paramaribo",
-        "Parbo"
-      ],
-      [
-        "La Paz",
-        "Chuqi Yapu",
-        "Chuqiyapu",
-        "Nuestra Señora de La Paz"
-      ],
-      [
-        "Sucre",
-        "La Plata",
-        "Chuquisaca",
-        "Charcas",
-        "The Illustrious and Heroic Sucre"
-      ],
-      [
-        "Georgetown, Guyana",
-        "Georgetown",
-        "Garden City of the Caribbean"
-      ]
-    ],
-    "reject": [
-      "La Palma"
-    ],
-    "explanation": "13 answers, including Bogotá, Buenos Aires, Santiago, Brasília, Lima, Caracas.",
-    "source": "https://en.wikipedia.org/wiki/South_America",
-    "bankId": "continent-capital-south-america"
-  },
-  {
-    "id": "2026-12-28-r13",
-    "date": "2026-12-28",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "words",
-    "question": "A country where Malay is an official language",
-    "answers": [
-      [
-        "Malaysia",
-        "MY",
-        "Federation of Malaysia",
-        "Malaysia Federation",
-        "MAS",
-        "MYS"
-      ],
-      [
-        "Singapore",
-        "Garden City",
-        "SG",
-        "Lion City",
-        "Singapore City",
-        "Republic of Singapore",
-        "S'pore",
-        "SGP",
-        "SIN"
-      ],
-      [
-        "Brunei",
-        "BN",
-        "Negara Brunei Darussalam",
-        "BRN",
-        "BRU",
-        "Brunei Darussalam"
-      ]
-    ],
-    "explanation": "Malaysia, Singapore and Brunei.",
-    "source": "https://en.wikipedia.org/wiki/Malay_language",
-    "bankId": "language-malay"
-  },
-  {
-    "id": "2026-12-28-r14",
-    "date": "2026-12-28",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "books",
-    "question": "A book by David Walliams",
-    "answers": [
-      "The Boy in the Dress",
-      "Gangsta Granny",
-      "Mr Stink",
-      "Grandpa's Great Escape",
-      "Ratburger",
-      "Awful Auntie"
-    ],
-    "explanation": "The Boy in the Dress, Gangsta Granny, Mr Stink, Grandpa's Great Escape, Ratburger and Awful Auntie.",
-    "source": "https://en.wikipedia.org/wiki/David_Walliams_bibliography",
-    "bankId": "author-david-walliams"
-  },
-  {
-    "id": "2026-12-28-r15",
-    "date": "2026-12-28",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Libya",
-    "answers": [
-      [
-        "Egypt",
-        "Misr",
-        "Republic of Egypt",
-        "Arab Rep. Egypt",
-        "Arab Republic of Egypt",
-        "Rep. Egypt",
-        "EG",
-        "EGY"
-      ],
-      [
-        "Algeria",
-        "Djazaïr",
-        "Dzayer",
-        "People's Democratic Republic of Algeria",
-        "ALG",
-        "DZ",
-        "DZA"
+        "Israel",
+        "State of Israel",
+        "IL",
+        "Yisrael",
+        "ISR"
       ],
       [
         "Sudan",
@@ -912,104 +397,155 @@
         "the Sudan"
       ],
       [
-        "Tunisia",
-        "TUN",
-        "TN",
-        "Republic of Tunisia",
-        "Tunisian Republic"
+        "Libya",
+        "LBA",
+        "State of Libya",
+        "LBY",
+        "LY"
       ],
       [
-        "Chad",
-        "GUM",
-        "CHA",
-        "TD",
-        "Republic of Chad",
-        "TCD"
-      ],
-      [
-        "Niger",
-        "Republic Niger",
-        "Republic of Niger",
-        "Republic of the Niger",
-        "The Niger"
+        "Palestine",
+        "State of Palestine",
+        "PSE"
       ]
     ],
-    "reject": [
-      "Alberta"
+    "explanation": "4 neighbours: Israel, Sudan, Libya and Palestine.",
+    "source": "https://en.wikipedia.org/wiki/Egypt",
+    "bankId": "borders-egypt",
+    "ease": 66.7
+  },
+  {
+    "id": "2026-12-28-r13",
+    "date": "2026-12-28",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "words",
+    "question": "A Romance language",
+    "answers": [
+      "Spanish",
+      "Portuguese",
+      "French",
+      "Italian",
+      "Romanian",
+      "Catalan",
+      "Galician",
+      "Occitan",
+      "Romansh",
+      "Sardinian",
+      "Corsican",
+      "Walloon",
+      "Friulian",
+      "Aromanian"
     ],
-    "explanation": "6 neighbours: Egypt, Algeria, Sudan, Tunisia, Chad and Niger.",
-    "source": "https://en.wikipedia.org/wiki/Libya",
-    "bankId": "borders-libya"
+    "reject": [
+      "Latin",
+      "English",
+      "Greek"
+    ],
+    "explanation": "14 answers, including Spanish, Portuguese, French, Italian, Romanian, Catalan.",
+    "source": "https://en.wikipedia.org/wiki/Romance_languages",
+    "bankId": "hand-romance-language",
+    "ease": 61.7
+  },
+  {
+    "id": "2026-12-28-r14",
+    "date": "2026-12-28",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country the Elbe flows through",
+    "answers": [
+      [
+        "Germany",
+        "Federal Republic of Germany",
+        "FRG",
+        "BRD",
+        "DE",
+        "DEU",
+        "GER"
+      ],
+      [
+        "Czech Republic",
+        "Czechia",
+        "Česká republika",
+        "CZ",
+        "CZE",
+        "CZR",
+        "the Czech Republic"
+      ]
+    ],
+    "explanation": "Germany and Czech Republic.",
+    "source": "https://en.wikipedia.org/wiki/Elbe",
+    "bankId": "river-elbe",
+    "ease": 50
+  },
+  {
+    "id": "2026-12-28-r15",
+    "date": "2026-12-28",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country that borders Somalia",
+    "answers": [
+      [
+        "Ethiopia",
+        "ET",
+        "Federal Democratic Republic of Ethiopia",
+        "ETH"
+      ],
+      [
+        "Kenya",
+        "Republic of Kenya",
+        "KE",
+        "KEN"
+      ],
+      [
+        "Djibouti",
+        "DJ",
+        "DJI",
+        "Jabuuti",
+        "Gabuuti",
+        "Jībūtī",
+        "Republic of Djibouti"
+      ]
+    ],
+    "explanation": "3 neighbours: Ethiopia, Kenya and Djibouti.",
+    "source": "https://en.wikipedia.org/wiki/Somalia",
+    "bankId": "borders-somalia",
+    "ease": 48.3
   },
   {
     "id": "2026-12-28-r16",
     "date": "2026-12-28",
     "round": 16,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A Prime Minister of Italy since 1990",
+    "category": "books",
+    "question": "A book by Jane Austen",
     "answers": [
       [
-        "Silvio Berlusconi",
-        "Berlusconi"
+        "Pride and Prejudice",
+        "Pride & Prejudice",
+        "First Impressions"
       ],
+      "Sense and Sensibility",
+      "Emma",
+      "Persuasion",
+      "Mansfield Park",
+      "Northanger Abbey",
+      "Sanditon",
+      "The Watsons",
+      "Pride and Prejudice and Zombies",
+      "The History of England",
+      "The Beautifull Cassandra",
       [
-        "Matteo Renzi",
-        "HE Matteo Renzi",
-        "Sen. Matteo Renzi",
-        "Senator Matteo Renzi",
-        "Renzi"
-      ],
-      [
-        "Romano Prodi",
-        "Romano Antonio Prodi",
-        "Prodi"
-      ],
-      [
-        "Giuseppe Conte",
-        "Conte"
-      ],
-      [
-        "Mario Draghi",
-        "Draghi"
-      ],
-      [
-        "Giulio Andreotti",
-        "Andreotti"
-      ],
-      [
-        "Paolo Gentiloni",
-        "Paolo Gentiloni Silveri",
-        "Gentiloni"
-      ],
-      [
-        "Mario Monti",
-        "Monti"
-      ],
-      [
-        "Enrico Letta",
-        "Letta"
-      ],
-      [
-        "Carlo Azeglio Ciampi",
-        "Ciampi"
-      ],
-      [
-        "Giuliano Amato",
-        "Amato"
-      ],
-      [
-        "Massimo D'Alema",
-        "D'Alema"
-      ],
-      [
-        "Lamberto Dini",
-        "Dini"
+        "Catharine, or The Bower",
+        "Catherine, or The Bower"
       ]
     ],
-    "explanation": "13 answers, including Silvio Berlusconi, Matteo Renzi, Romano Prodi, Giuseppe Conte, Mario Draghi, Giulio Andreotti.",
-    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Italy",
-    "bankId": "office-a-prime-minister-of-italy-since-1990"
+    "explanation": "12 answers, including Pride and Prejudice, Sense and Sensibility, Emma, Persuasion, Mansfield Park, Northanger Abbey.",
+    "source": "https://en.wikipedia.org/wiki/Jane_Austen",
+    "bankId": "author-jane-austen",
+    "ease": 40
   },
   {
     "id": "2026-12-28-r17",
@@ -1017,388 +553,196 @@
     "round": 17,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A film starring Humphrey Bogart",
+    "question": "A member of Blackpink",
     "answers": [
-      "Casablanca",
       [
-        "The African Queen",
-        "African Queen"
+        "Rosé",
+        "Park Chae-young",
+        "Roseanne Park",
+        "ROSÉ"
       ],
       [
-        "The Maltese Falcon",
-        "Maltese Falcon"
-      ],
-      "Sabrina",
-      [
-        "The Treasure of the Sierra Madre",
-        "Treasure of the Sierra Madre"
+        "Lisa",
+        "Lalisa Manobal",
+        "Lalisa Manoban",
+        "Lisa Manobal",
+        "Pranpriya Manobal"
       ],
       [
-        "The Big Sleep",
-        "Big Sleep"
-      ],
-      "To Have and Have Not",
-      [
-        "The Barefoot Contessa",
-        "Barefoot Contessa"
-      ],
-      "Angels with Dirty Faces",
-      "Key Largo",
-      "Trumbo",
-      [
-        "The Caine Mutiny",
-        "Caine Mutiny"
-      ],
-      "Dark Victory",
-      "We're No Angels",
-      "Dark Passage",
-      "Beat the Devil",
-      [
-        "The Petrified Forest",
-        "Petrified Forest",
-        "'' The Petrified Forest ''"
-      ],
-      "High Sierra",
-      [
-        "The Roaring Twenties",
-        "Roaring Twenties"
-      ],
-      "In a Lonely Place",
-      [
-        "The Harder They Fall",
-        "Harder They Fall"
-      ],
-      "Dead End",
-      [
-        "Marked Woman",
-        "'' Marked Woman ''"
-      ],
-      "Across the Pacific",
-      "Sahara",
-      [
-        "The Desperate Hours",
-        "Desperate Hours"
-      ],
-      "Passage to Marseille",
-      "They Drive by Night",
-      "Dead Reckoning",
-      "Dead Men Don't Wear Plaid",
-      "Virginia City",
-      "Road to Bali",
-      [
-        "Knock on Any Door",
-        "'' Knock on Any Door ''"
-      ],
-      "Kid Galahad",
-      [
-        "Bad Sister",
-        "The Bad Sister"
+        "Jennie",
+        "Jennie Kim",
+        "Jennie Ruby Jane",
+        "Kim Jennie"
       ],
       [
-        "The Left Hand of God",
-        "Left Hand of God"
-      ],
-      "Tokyo Joe",
-      "Invisible Stripes",
-      "All Through the Night",
-      [
-        "The Two Mrs. Carrolls",
-        "Two Mrs. Carrolls"
-      ],
-      "Battle Circus",
-      "Three on a Match",
-      "Deadline – U.S.A.",
-      "Bullets or Ballots",
-      "Up the River",
-      [
-        "The Happy Ending",
-        "Happy Ending"
-      ],
-      "Action in the North Atlantic",
-      [
-        "The Enforcer",
-        "Enforcer"
-      ],
-      "Conflict",
-      "Sirocco",
-      [
-        "The Amazing Dr. Clitterhouse",
-        "Amazing Dr. Clitterhouse"
-      ],
-      "Chain Lightning",
-      "San Quentin",
-      [
-        "The Oklahoma Kid",
-        "Oklahoma Kid"
-      ],
-      "Midnight",
-      "Black Legion",
-      "Brother Orchid",
-      "Thank Your Lucky Stars",
-      "You Can't Get Away with Murder",
-      [
-        "The Return of Doctor X",
-        "Return of Doctor X"
-      ],
-      "Stand-In",
-      [
-        "The Great O'Malley",
-        "Great O'Malley",
-        "Rise of the O'Malleys",
-        "The Rise of the O'Malleys"
-      ],
-      [
-        "The Wagons Roll at Night",
-        "Wagons Roll at Night"
-      ],
-      "China Clipper",
-      [
-        "A Devil with Women",
-        "Devil with Women"
-      ],
-      [
-        "The Big Shot",
-        "Big Shot"
-      ],
-      "It All Came True",
-      "Big City Blues",
-      "Racket Busters",
-      [
-        "A Holy Terror",
-        "Holy Terror"
-      ],
-      "King of the Underworld",
-      [
-        "The Dancing Town",
-        "Dancing Town"
-      ],
-      "Brother, Can You Spare a Dime?",
-      "Body and Soul",
-      "Isle of Fury",
-      "Crime School",
-      "Swing Your Lady",
-      "Always Together",
-      "Broadway's Like That",
-      "Love Affair",
-      "Reagan",
-      "Two Against the World",
-      "Swingtime in the Movies",
-      "I.O.U.S.A.",
-      [
-        "Imaginary Witness",
-        "Hollywood and the Holocaust"
-      ],
-      "Hollywood Without Make-Up"
+        "Jisoo",
+        "Kim Ji-soo"
+      ]
     ],
-    "reject": [
-      "The Big Short"
-    ],
-    "explanation": "86 answers, including Casablanca, The African Queen, The Maltese Falcon, Sabrina, The Treasure of the Sierra Madre, The Big Sleep.",
-    "source": "https://en.wikipedia.org/wiki/Humphrey_Bogart",
-    "bankId": "actor-humphrey-bogart"
+    "explanation": "Rosé, Lisa, Jennie and Jisoo.",
+    "source": "https://en.wikipedia.org/wiki/Blackpink",
+    "bankId": "band-blackpink",
+    "ease": 33.3
   },
   {
     "id": "2026-12-28-r18",
     "date": "2026-12-28",
     "round": 18,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A noble gas heavier than argon",
+    "category": "music & film",
+    "question": "An album by Kendrick Lamar",
     "answers": [
-      "Krypton",
-      "Radon",
-      "Xenon",
-      "Oganesson"
+      [
+        "To Pimp a Butterfly",
+        "TPAB"
+      ],
+      [
+        "Good Kid, M.A.A.D City",
+        "GKMC"
+      ],
+      [
+        "Damn",
+        "DAMN."
+      ],
+      "Mr. Morale & the Big Steppers",
+      [
+        "Section.80",
+        "Section 80"
+      ],
+      [
+        "GNX",
+        "GN"
+      ],
+      "Untitled Unmastered",
+      [
+        "Black Panther",
+        "Black Panther: The Album"
+      ],
+      "Overly Dedicated",
+      "C4"
     ],
-    "reject": [
-      "Neon",
-      "Helium"
-    ],
-    "explanation": "Krypton, xenon, radon and oganesson.",
-    "source": "https://en.wikipedia.org/wiki/Noble_gas",
-    "bankId": "hand-noble-gas-heavier-than-argon"
+    "explanation": "10 answers, including To Pimp a Butterfly, Good Kid, M.A.A.D City, Damn, Mr. Morale & the Big Steppers, Section.80, GNX.",
+    "source": "https://en.wikipedia.org/wiki/Kendrick_Lamar_discography",
+    "bankId": "album-kendrick-lamar",
+    "ease": 30
   },
   {
     "id": "2026-12-28-r19",
     "date": "2026-12-28",
     "round": 19,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A French winner of the Nobel Prize in Literature",
+    "category": "music & film",
+    "question": "A Best Actor Oscar winner in the 2000s",
     "answers": [
       [
-        "Albert Camus",
-        "Camus"
+        "Russell Crowe",
+        "Russell Ira Crowe",
+        "Russel Crowe",
+        "Crowe"
       ],
       [
-        "Jean-Paul Sartre",
-        "Sartre",
-        "J.-P. Sartre",
-        "J.P. Sartre",
-        "Jacques Guillemin",
-        "Jean Paul Sartre",
-        "Jean-Paul Charles Aymard Sartre"
+        "Denzel Washington",
+        "Denzel Washington Jr.",
+        "Denzel Hayes Washington",
+        "Washington"
       ],
       [
-        "Anatole France",
-        "Anatole Thibault",
-        "Jacques François-Anatole Thibault",
-        "François-Anatole Thibault",
-        "Jacques Anatole François Thibault",
-        "France"
+        "Daniel Day-Lewis",
+        "Daniel Michael Blake Day-Lewis",
+        "Sir Daniel Michael Blake Day-Lewis",
+        "Daniel Day Lewis",
+        "Day-Lewis"
       ],
       [
-        "André Gide",
-        "Gide",
-        "Andre Gide",
-        "Andre Paul Guillaume Gide",
-        "André Paul Guillaume Gide"
+        "Sean Penn",
+        "Sean Justin Penn",
+        "Penn"
       ],
       [
-        "Romain Rolland",
-        "R.Rolland",
-        "Rolland"
+        "Philip Seymour Hoffman",
+        "Philip Hoffman",
+        "Phil Hoffman",
+        "Philip S. Hoffman",
+        "Hoffman"
       ],
       [
-        "Samuel Beckett",
-        "Beckett",
-        "Sam Beckett",
-        "Andrew Belis",
-        "Sa-miao-erh Pei-kʻo-tʻe",
-        "Samuel Beḳeṭ",
-        "Samuel Barclay Beckett"
+        "Kevin Spacey",
+        "Kevin Spacey Fowler",
+        "Spacey"
       ],
       [
-        "Henri Bergson",
-        "Bergson",
-        "Berxon",
-        "H. Bergson",
-        "Henri Louis Bergson",
-        "Henry Bergson",
-        "Henri-Louis Bergson"
+        "Roberto Benigni",
+        "Benigni",
+        "R. Benigni",
+        "R. R. Benigni",
+        "Roberto R. Benigni",
+        "Roberto Remigio Benigni"
       ],
       [
-        "Ivan Bunin",
-        "Ivan Alekseyevich Bunin",
-        "Bunin"
+        "Jeff Bridges",
+        "Jeffrey Leon \"Jeff\" Bridges",
+        "Jeffrey Leon Bridges",
+        "Bridges"
       ],
       [
-        "Sully Prudhomme",
-        "René François Armand Prudhomme",
-        "Rene-Francois Armand Sully-Prudhomme",
-        "René-François Sully-Prudhomme",
-        "Sully-Prudhomme",
-        "Prudhomme"
+        "Jamie Foxx",
+        "Eric Bishop",
+        "Eric Marlon Bishop",
+        "Foxx"
       ],
       [
-        "Frédéric Mistral",
-        "Frederi Mistral",
-        "Frederic Mistral",
-        "Frederick Mistral",
-        "Joseph Étienne Frédéric Mistral",
-        "Mistral"
+        "Forest Whitaker",
+        "Forest Steven Whitaker",
+        "Whitaker"
       ],
       [
-        "François Mauriac",
-        "Francois Charles Mauriac",
-        "François Charles Mauriac",
-        "Francois Mauriac",
-        "Fransua Moris",
-        "Mauriac"
-      ],
-      [
-        "Gao Xingjian",
-        "Hành Kiện Cao",
-        "Hsing-chien Kao",
-        "Xingjian Gao",
-        "Xingjian"
-      ],
-      [
-        "J. M. G. Le Clézio",
-        "Jean-Marie Gustave Le Clézio",
-        "J. M. G. Le Clezio",
-        "Jean-Marie Gustave Le Clezio",
-        "Clézio",
-        "Le Clézio"
-      ],
-      [
-        "Roger Martin du Gard",
-        "Roger Martin Gard",
-        "Gard",
-        "du Gard"
-      ],
-      [
-        "Patrick Modiano",
-        "Jean Patrick Modiano",
-        "Modiano"
-      ],
-      [
-        "Annie Ernaux",
-        "Annie Duchesne",
-        "Ernaux"
-      ],
-      [
-        "Saint-John Perse",
-        "Alexis Léger",
-        "Alexis Leger",
-        "Marie René Auguste Alexis Leger",
-        "Saint John Perse",
-        "St John Perse",
-        "Perse"
-      ],
-      [
-        "Claude Simon",
-        "Claude Eugène Henri Simon",
-        "Simon"
+        "Adrien Brody",
+        "Adrien Nicholas Brody",
+        "Brody"
       ]
     ],
-    "explanation": "18 answers, including Albert Camus, Jean-Paul Sartre, Anatole France, André Gide, Romain Rolland, Samuel Beckett.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates",
-    "bankId": "nobel-a-french-winner-of-the-nobel-prize-in-literature"
+    "explanation": "11 answers, including Russell Crowe, Denzel Washington, Daniel Day-Lewis, Sean Penn, Philip Seymour Hoffman, Kevin Spacey.",
+    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actor",
+    "bankId": "oscar-academy-award-for-best-actor-2000",
+    "ease": 21.7
   },
   {
     "id": "2026-12-28-r20",
     "date": "2026-12-28",
     "round": 20,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "One of the Mercury Seven astronauts",
+    "category": "music & film",
+    "question": "A film directed by Darren Aronofsky",
     "answers": [
+      "Black Swan",
+      "Requiem for a Dream",
+      "Noah",
       [
-        "John Glenn",
-        "Glenn"
+        "The Wrestler",
+        "Wrestler"
       ],
       [
-        "Alan Shepard",
-        "Shepard"
+        "Mother!",
+        "Mother"
+      ],
+      "The Whale",
+      [
+        "The Fountain",
+        "Fountain"
       ],
       [
-        "Gus Grissom",
-        "Grissom"
+        "Pi",
+        "Pi: Faith in Chaos"
       ],
+      "Caught Stealing",
       [
-        "Scott Carpenter",
-        "Carpenter"
-      ],
-      [
-        "Wally Schirra",
-        "Schirra"
-      ],
-      [
-        "Gordon Cooper",
-        "Cooper"
-      ],
-      [
-        "Deke Slayton",
-        "Slayton"
+        "Postcard from Earth",
+        "Postcard From Earth"
       ]
     ],
-    "reject": [
-      "Neil Armstrong",
-      "Buzz Aldrin"
-    ],
-    "explanation": "John Glenn, Alan Shepard, Gus Grissom, Scott Carpenter, Wally Schirra, Gordon Cooper and Deke Slayton.",
-    "source": "https://en.wikipedia.org/wiki/Mercury_Seven",
-    "bankId": "hand-one-of-the-mercury-seven-astronauts"
+    "explanation": "10 answers, including Black Swan, Requiem for a Dream, Noah, The Wrestler, Mother!, The Whale.",
+    "source": "https://en.wikipedia.org/wiki/Darren_Aronofsky",
+    "bankId": "director-darren-aronofsky",
+    "ease": 10.7
   }
 ]

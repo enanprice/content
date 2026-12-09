@@ -66,6 +66,28 @@ export function validateDay(date, questions, recent = new Map()) {
   return errors;
 }
 
+/** Validate the practice pool: every question must be playable, with enough in each tier for a run. */
+export function validatePool(questions) {
+  const errors = [];
+  if (!Array.isArray(questions)) return ["practice: file must contain an array of questions"];
+  const ids = new Set();
+  for (const q of questions) {
+    const say = msg => errors.push(`practice ${q && q.id}: ${msg}`);
+    if (!q || !q.id) { errors.push("practice: a question is missing its id"); continue; }
+    if (ids.has(q.id)) say("duplicate id"); ids.add(q.id);
+    if (!DIFFICULTIES.includes(q.difficulty)) say(`difficulty "${q.difficulty}" must be one of ${DIFFICULTIES.join(", ")}`);
+    if (!q.category) say("is missing a category");
+    if (!q.question || String(q.question).trim().length < 8) say("question text is missing or too short");
+    if (!q.explanation) say("is missing a one-line explanation");
+    for (const problem of checkAnswer(q)) say(problem);
+  }
+  for (const t of CONFIG.TIERS) {
+    const n = questions.filter(q => q && q.difficulty === t.name).length;
+    if (n < t.to - t.from + 1) errors.push(`practice: only ${n} ${t.name} questions, a run needs ${t.to - t.from + 1}`);
+  }
+  return errors;
+}
+
 /** Validate every day, including the rule that no question repeats within 60 days. */
 export function validateAll(days) {
   const dates = Object.keys(days).sort();
@@ -89,7 +111,9 @@ export function pickRun(pool, seed, date) {
   const out = [];
   for (const tier of CONFIG.TIERS) {
     const candidates = pool.filter(q => q.difficulty === tier.name).sort((a, b) => String(a.id).localeCompare(String(b.id)));
-    const picked = seededShuffle(candidates, `${seed}|${tier.name}`).slice(0, tier.to - tier.from + 1);
+    // Within a tier, easiest first when the questions carry a rating, so a run still climbs.
+    const picked = seededShuffle(candidates, `${seed}|${tier.name}`).slice(0, tier.to - tier.from + 1)
+      .sort((a, b) => (b.ease ?? 0) - (a.ease ?? 0));
     picked.forEach((q, i) => out.push(Object.assign({}, q, { round: tier.from + i, date })));
   }
   if (out.length !== CONFIG.ROUNDS) throw new Error(`Question pool too small to build a run for ${date}`);

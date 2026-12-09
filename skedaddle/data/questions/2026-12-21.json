@@ -4,190 +4,388 @@
     "date": "2026-12-21",
     "round": 1,
     "difficulty": "easy",
-    "category": "history",
-    "question": "A child of Queen Elizabeth II",
+    "category": "geography",
+    "question": "A country whose name begins with U",
     "answers": [
       [
-        "Edward",
-        "Prince Edward"
+        "United States",
+        "USA",
+        "US",
+        "America",
+        "United States of America",
+        "the United States",
+        "the USA",
+        "the States",
+        "the U.S.",
+        "the U.S. of A",
+        "the U.S. of America",
+        "Murica",
+        "Merica",
+        "U.S.A.",
+        "the U.S.A.",
+        "the United States of America",
+        "the US",
+        "the US of A",
+        "the US of America",
+        "U. S.",
+        "U. S. A.",
+        "U.S. of America",
+        "US of A",
+        "US of America",
+        "U.S.",
+        "EUA",
+        "'Murica"
       ],
       [
-        "Charles",
-        "King Charles",
-        "Charles III",
-        "Prince Charles"
+        "United Kingdom",
+        "UK",
+        "Britain",
+        "Great Britain",
+        "Northern Ireland",
+        "GB",
+        "GBR",
+        "G. B.",
+        "G. B. R.",
+        "G.B.",
+        "G.B.R.",
+        "U. K.",
+        "U.K.",
+        "the UK",
+        "the United Kingdom",
+        "G B",
+        "Great Britain and Northern Ireland",
+        "U K"
       ],
       [
-        "Andrew",
-        "Prince Andrew",
-        "Andrew Mountbatten-Windsor"
+        "Ukraine",
+        "Ukrainia",
+        "Ukraina",
+        "Ukr.",
+        "Ukraïna",
+        "UA",
+        "UKR"
       ],
       [
-        "Anne",
-        "Princess Anne"
+        "Uruguay",
+        "URU",
+        "Eastern Republic of Uruguay",
+        "Oriental Republic of Uruguay",
+        "URY",
+        "UY"
+      ],
+      [
+        "United Arab Emirates",
+        "UAE",
+        "ARE",
+        "the Emirates",
+        "the U.A.E.",
+        "the UAE",
+        "U.A.E.",
+        "Emirates",
+        "the United Arab Emirates",
+        "AE"
+      ],
+      [
+        "Uganda",
+        "+256",
+        "Ouganda",
+        "Pearl of Africa",
+        "Republic of Uganda",
+        "The Republic of Uganda",
+        "Ugandah",
+        "UG",
+        "UGA"
+      ],
+      [
+        "Uzbekistan",
+        "Republic of Uzbekistan",
+        "UZ",
+        "UZB"
       ]
     ],
-    "explanation": "Charles, Anne, Andrew and Edward.",
-    "source": "https://en.wikipedia.org/wiki/Elizabeth_II",
-    "bankId": "hand-child-of-queen-elizabeth-ii"
+    "reject": [
+      "Africa"
+    ],
+    "explanation": "United States, United Kingdom, Ukraine, Uruguay, United Arab Emirates, Uganda and Uzbekistan.",
+    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
+    "bankId": "country-letter-u",
+    "ease": 98
   },
   {
     "id": "2026-12-21-r02",
     "date": "2026-12-21",
     "round": 2,
     "difficulty": "easy",
-    "category": "history",
-    "question": "A Tudor monarch",
+    "category": "sport & games",
+    "question": "A club that won the Premier League in the 2010s",
     "answers": [
-      "Elizabeth I",
-      "Henry VIII",
+      "Chelsea",
       [
-        "Mary I",
-        "Bloody Mary",
-        "Mary Tudor"
+        "Manchester United",
+        "Man United",
+        "Man Utd"
       ],
-      "Edward VI",
       [
-        "Lady Jane Grey",
-        "Jane Grey"
+        "Manchester City",
+        "Man City"
       ],
-      "Henry VII"
+      [
+        "Leicester City",
+        "Leicester"
+      ]
     ],
     "reject": [
-      "Henry VI",
-      "James I"
+      "Liverpool",
+      "Arsenal"
     ],
-    "explanation": "Henry VII, Henry VIII, Edward VI, Mary I and Elizabeth I, and for nine days Lady Jane Grey.",
-    "source": "https://en.wikipedia.org/wiki/House_of_Tudor",
-    "bankId": "hand-tudor-monarch"
+    "explanation": "Man City (four), Chelsea (three), Man United (two) and Leicester (2016).",
+    "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
+    "bankId": "hand-club-that-won-the-premier-league-in-the-2010s",
+    "ease": 96
   },
   {
     "id": "2026-12-21-r03",
     "date": "2026-12-21",
     "round": 3,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "A gift in 'The Twelve Days of Christmas'",
+    "category": "sport & games",
+    "question": "A colour of ball in snooker",
     "answers": [
-      [
-        "A partridge in a pear tree",
-        "Partridge",
-        "Pear tree"
-      ],
-      [
-        "Turtle doves",
-        "Turtle dove",
-        "Doves"
-      ],
-      [
-        "French hens",
-        "Hens"
-      ],
-      [
-        "Calling birds",
-        "Colly birds"
-      ],
-      [
-        "Gold rings",
-        "Golden rings",
-        "Rings"
-      ],
-      [
-        "Geese a-laying",
-        "Geese"
-      ],
-      [
-        "Swans a-swimming",
-        "Swans"
-      ],
-      [
-        "Maids a-milking",
-        "Maids"
-      ],
-      [
-        "Ladies dancing",
-        "Ladies"
-      ],
-      [
-        "Lords a-leaping",
-        "Lords"
-      ],
-      [
-        "Pipers piping",
-        "Pipers"
-      ],
-      [
-        "Drummers drumming",
-        "Drummers"
-      ]
+      "Red",
+      "Black",
+      "Green",
+      "Yellow",
+      "Blue",
+      "White",
+      "Brown",
+      "Pink"
     ],
-    "explanation": "12 answers, including A partridge in a pear tree, Turtle doves, French hens, Calling birds, Gold rings, Geese a-laying.",
-    "source": "https://en.wikipedia.org/wiki/The_Twelve_Days_of_Christmas_(song)",
-    "bankId": "hand-gift-in-the-twelve-days-of-christmas"
+    "reject": [
+      "Orange",
+      "Purple"
+    ],
+    "explanation": "Fifteen reds, then yellow, green, brown, blue, pink and black, and the white cue ball.",
+    "source": "https://en.wikipedia.org/wiki/Snooker",
+    "bankId": "hand-colour-of-ball-in-snooker",
+    "ease": 95.3
   },
   {
     "id": "2026-12-21-r04",
     "date": "2026-12-21",
     "round": 4,
     "difficulty": "easy",
-    "category": "science",
-    "question": "One of the five senses",
+    "category": "food & drink",
+    "question": "A topping on a pizza Margherita",
     "answers": [
       [
-        "Taste",
-        "Gustation"
+        "Tomato",
+        "Tomatoes",
+        "Tomato sauce"
       ],
+      "Basil",
+      "Olive oil",
       [
-        "Hearing",
-        "Sound"
-      ],
-      [
-        "Touch",
-        "Feeling"
-      ],
-      [
-        "Sight",
-        "Vision",
-        "Seeing"
-      ],
-      [
-        "Smell",
-        "Olfaction"
+        "Mozzarella",
+        "Cheese"
       ]
     ],
-    "explanation": "Sight, hearing, smell, taste and touch, the traditional five.",
-    "source": "https://en.wikipedia.org/wiki/Sense",
-    "bankId": "hand-one-of-the-five-senses"
+    "reject": [
+      "Pepperoni",
+      "Ham"
+    ],
+    "explanation": "Tomato, mozzarella and basil: the colours of the Italian flag.",
+    "source": "https://en.wikipedia.org/wiki/Pizza_Margherita",
+    "bankId": "hand-topping-on-a-pizza-margherita",
+    "ease": 94
   },
   {
     "id": "2026-12-21-r05",
     "date": "2026-12-21",
     "round": 5,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "A co-founder of Apple",
+    "category": "music & film",
+    "question": "A film starring Brad Pitt",
     "answers": [
+      "Fight Club",
       [
-        "Steve Jobs",
-        "Jobs"
+        "Inglourious Basterds",
+        "Inglorious Basterds"
       ],
       [
-        "Steve Wozniak",
-        "Wozniak",
-        "Woz"
+        "12 Years a Slave",
+        "Twelve Years a Slave"
+      ],
+      "Troy",
+      [
+        "Seven",
+        "Se7en"
       ],
       [
-        "Ronald Wayne",
-        "Wayne"
+        "Once Upon a Time in Hollywood",
+        "Once In Hollywood",
+        "Once Upon a Time in ... Hollywood",
+        "Once Upon a Time... In Hollywood",
+        "OUATIH"
+      ],
+      [
+        "12 Monkeys",
+        "Twelve Monkeys"
+      ],
+      [
+        "Mr. & Mrs. Smith",
+        "Mr. and Mrs. Smith"
+      ],
+      [
+        "The Curious Case of Benjamin Button",
+        "Curious Case of Benjamin Button"
+      ],
+      "Babel",
+      [
+        "Ocean's Eleven",
+        "Ocean's 11"
+      ],
+      [
+        "Snatch",
+        "Pigs and Diamonds",
+        "Snatch - Pigs and Diamonds"
+      ],
+      "World War Z",
+      [
+        "Deadpool 2",
+        "DP2",
+        "Deadpool II",
+        "Deadpool Two"
+      ],
+      "Interview with the Vampire",
+      "Fury",
+      "Moneyball",
+      [
+        "Thelma & Louise",
+        "Thelma and Louise"
+      ],
+      "Being John Malkovich",
+      [
+        "The Tree of Life",
+        "Tree of Life"
+      ],
+      "Meet Joe Black",
+      [
+        "The Big Short",
+        "Big Short"
+      ],
+      "Ocean's Twelve",
+      "Seven Years in Tibet",
+      "Ocean's Thirteen",
+      "Legends of the Fall",
+      "Burn After Reading",
+      "Bullet Train",
+      [
+        "F1",
+        "F1: The Movie",
+        "F1 the Movie",
+        "F1® The Movie"
+      ],
+      "True Romance",
+      "Ad Astra",
+      "Sleepers",
+      "The Assassination of Jesse James by the Coward Robert Ford",
+      "Babylon",
+      "Spy Game",
+      [
+        "The Devil's Own",
+        "Devil's Own"
+      ],
+      [
+        "The Counselor",
+        "Counselor"
+      ],
+      [
+        "Allied",
+        "Five Seconds of Silence"
+      ],
+      "Confessions of a Dangerous Mind",
+      "Killing Them Softly",
+      [
+        "The Mexican",
+        "Mexican"
+      ],
+      [
+        "A River Runs Through It",
+        "River Runs Through It"
+      ],
+      [
+        "The Lost City",
+        "Lost City Of D"
+      ],
+      "Kalifornia",
+      "Heart of the Beast",
+      "By the Sea",
+      "Cool World",
+      "War Machine",
+      [
+        "Wolfs",
+        "Wolves"
+      ],
+      [
+        "The Further Mis-Adventures of Cliff Booth",
+        "Further Mis-Adventures of Cliff Booth",
+        "The Further Misadventures of Cliff Booth"
+      ],
+      [
+        "The Dark Side of the Sun",
+        "Dark Side of the Sun"
+      ],
+      [
+        "Less than Zero",
+        "Less Than Zero"
+      ],
+      [
+        "The Favor",
+        "Favor"
+      ],
+      "Exit Through the Gift Shop",
+      "Full Frontal",
+      "No Man's Land",
+      "Cutting Class",
+      "Across the Tracks",
+      [
+        "Voyage of Time",
+        "Voyage of Time: Life's Journey"
+      ],
+      "Johnny Suede",
+      "Too Young to Die?",
+      "Happy Together",
+      [
+        "The Audition",
+        "Audition"
+      ],
+      "The Riders",
+      "Two-Fisted Tales",
+      "Abby Singer",
+      "Contact",
+      "Hunk",
+      [
+        "A Stoning in Fulham County",
+        "Stoning in Fulham County"
+      ],
+      [
+        "If God Is Willing and da Creek Don't Rise",
+        "If God Is Willing and Da Creek Don't Rise"
       ]
     ],
     "reject": [
-      "Tim Cook",
-      "Bill Gates"
+      "The Contract",
+      "Fur",
+      "Ocean's 8",
+      "The Dead Pool",
+      "Toys",
+      "The Big Shot",
+      "Snitch"
     ],
-    "explanation": "Steve Jobs, Steve Wozniak and Ronald Wayne.",
-    "source": "https://en.wikipedia.org/wiki/Apple_Inc.",
-    "bankId": "hand-co-founder-of-apple"
+    "explanation": "70 answers, including Fight Club, Inglourious Basterds, 12 Years a Slave, Troy, Seven, Once Upon a Time in Hollywood.",
+    "source": "https://en.wikipedia.org/wiki/Brad_Pitt_filmography",
+    "bankId": "actor-brad-pitt",
+    "ease": 91.7
   },
   {
     "id": "2026-12-21-r06",
@@ -195,386 +393,513 @@
     "round": 6,
     "difficulty": "medium",
     "category": "geography",
-    "question": "A colour in the German flag",
+    "question": "A London Underground line",
     "answers": [
+      "Circle",
+      "District",
+      "Piccadilly",
+      "Jubilee",
+      "Bakerloo",
+      "Central",
       [
-        "Gold",
-        "Yellow"
+        "Hammersmith & City",
+        "Hammersmith and City"
       ],
-      "Red",
-      "Black"
+      "Metropolitan",
+      "Northern",
+      "Victoria",
+      [
+        "Waterloo & City",
+        "Waterloo and City"
+      ],
+      [
+        "Elizabeth",
+        "Elizabeth line"
+      ]
     ],
     "reject": [
-      "White"
+      "Overground",
+      "DLR"
     ],
-    "explanation": "Black, red and gold.",
-    "source": "https://en.wikipedia.org/wiki/Flag_of_Germany",
-    "bankId": "hand-colour-in-the-german-flag"
+    "explanation": "Eleven lines, from the Bakerloo to the Waterloo & City.",
+    "source": "https://en.wikipedia.org/wiki/London_Underground",
+    "bankId": "hand-london-underground-line",
+    "ease": 90
   },
   {
     "id": "2026-12-21-r07",
     "date": "2026-12-21",
     "round": 7,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A member of the Addams Family",
+    "category": "music & film",
+    "question": "A film starring Margot Robbie",
     "answers": [
-      "Wednesday",
       [
-        "Uncle Fester",
-        "Fester"
+        "The Wolf of Wall Street",
+        "Wolf of Wall Street"
       ],
       [
-        "Cousin Itt",
-        "Itt"
+        "Barbie",
+        "Barbie The Movie",
+        "Barbie: The Movie"
       ],
-      "Pugsley",
-      "Gomez",
-      "Morticia",
       [
-        "Grandmama",
-        "Granny",
-        "Grandma"
+        "Once Upon a Time in Hollywood",
+        "Once In Hollywood",
+        "Once Upon a Time in ... Hollywood",
+        "Once Upon a Time... In Hollywood",
+        "OUATIH"
       ],
-      "Lurch",
-      "Thing"
+      "Suicide Squad",
+      [
+        "The Suicide Squad",
+        "Suicide Squad 2"
+      ],
+      [
+        "The Big Short",
+        "Big Short"
+      ],
+      [
+        "Birds of Prey",
+        "Harley Quinn: Birds of Prey"
+      ],
+      [
+        "I, Tonya",
+        "I Tonya"
+      ],
+      [
+        "The Legend of Tarzan",
+        "Legend of Tarzan"
+      ],
+      "About Time",
+      "Asteroid City",
+      "Babylon",
+      "Focus",
+      "Bombshell",
+      [
+        "Wuthering Heights",
+        "“Wuthering Heights”"
+      ],
+      "Amsterdam",
+      "Mary Queen of Scots",
+      [
+        "Suite Française",
+        "Suite française"
+      ],
+      "A Big Bold Beautiful Journey",
+      [
+        "Whiskey Tango Foxtrot",
+        "Fun House",
+        "The Taliban Shuffle"
+      ],
+      "Goodbye Christopher Robin",
+      "Z for Zachariah",
+      "Terminal",
+      "Dreamland",
+      [
+        "Untitled Ocean's Eleven prequel",
+        "untitled Ocean's Eleven prequel",
+        "Oceans"
+      ],
+      "I.C.U."
     ],
-    "explanation": "9 answers, including Wednesday, Uncle Fester, Cousin Itt, Pugsley, Gomez, Morticia.",
-    "source": "https://en.wikipedia.org/wiki/The_Addams_Family",
-    "bankId": "hand-member-of-the-addams-family"
+    "reject": [
+      "Ocean's 8",
+      "The Big Shot"
+    ],
+    "explanation": "26 answers, including The Wolf of Wall Street, Barbie, Once Upon a Time in Hollywood, Suicide Squad, The Suicide Squad, The Big Short.",
+    "source": "https://en.wikipedia.org/wiki/Margot_Robbie_filmography",
+    "bankId": "actor-margot-robbie",
+    "ease": 86
   },
   {
     "id": "2026-12-21-r08",
     "date": "2026-12-21",
     "round": 8,
     "difficulty": "medium",
-    "category": "words",
-    "question": "A country where Turkish is an official language",
+    "category": "history",
+    "question": "A President of France",
     "answers": [
       [
-        "Turkey",
-        "Türkiye",
-        "Turkiye",
-        "TR",
-        "Republic of Turkey",
-        "Republic of Türkiye",
-        "TUR"
+        "Charles de Gaulle",
+        "Charles André Joseph Marie de Gaulle",
+        "général de Gaulle",
+        "General Charles de Gaulle",
+        "Charles Andre Joseph Marie de Gaulle",
+        "Gaulle",
+        "de Gaulle"
       ],
       [
-        "Cyprus",
-        "Republic of Cyprus",
-        "Greek Administration of Southern Cyprus",
-        "Greek Cypriot State",
-        "CY",
-        "CYP"
+        "François Hollande",
+        "Francois Hollande",
+        "François Gérard Georges Nicolas Hollande",
+        "Hollande",
+        "Francois Gerard Georges Nicolas Hollande"
+      ],
+      [
+        "Emmanuel Macron",
+        "Jupiter",
+        "Macron",
+        "Emmanuel Jean-Michel Frédéric Macron"
+      ],
+      [
+        "Nicolas Sarkozy",
+        "Sarko",
+        "Sarkozy",
+        "Nicolas Sarközy",
+        "Nicolas Paul Stéphane Sarközy de Nagy-Bocsa",
+        "Nicolas Sarközy de Nagy-Bocsa"
+      ],
+      [
+        "Jacques Chirac",
+        "Chirac",
+        "Jacques René Chirac"
+      ],
+      [
+        "Georges Pompidou",
+        "Georges Jean Raymond Pompidou",
+        "Pompidou"
+      ],
+      [
+        "François Mitterrand",
+        "François Marie Adrien Maurice Mitterrand",
+        "François Maurice Adrien Marie Mitterrand",
+        "Francois Mitterrand",
+        "Francois Marie Adrien Maurice Mitterrand",
+        "Mitterrand"
+      ],
+      [
+        "Napoleon III",
+        "Louis Napoleon",
+        "Louis-Napoleon Bonaparte",
+        "Louis-Napoléon Bonaparte",
+        "Napoléon III"
+      ],
+      [
+        "Valéry Giscard d'Estaing",
+        "VGE",
+        "Giscard d'Estaing",
+        "Giscard",
+        "Valéry René Marie Georges Giscard d'Estaing",
+        "Valery Giscard d'Estaing",
+        "Valery Rene Marie Georges Giscard d'Estaing",
+        "d'Estaing"
+      ],
+      [
+        "Adolphe Thiers",
+        "Louis-Adolphe Thiers",
+        "Louis Adolphe Thiers",
+        "Marie Joseph Louis Adolphe Thiers",
+        "Thiers"
+      ],
+      [
+        "Raymond Poincaré",
+        "Raymond Nicolas Landry Poincaré",
+        "Raymond Poincare",
+        "Poincaré"
+      ],
+      [
+        "Patrice de MacMahon",
+        "MacMahon",
+        "de MacMahon"
+      ],
+      [
+        "Albert Lebrun",
+        "Albert François Lebrun",
+        "Lebrun"
+      ],
+      [
+        "Vincent Auriol",
+        "Vincent Jules Auriol",
+        "Jules-Vincent Auriol",
+        "Auriol"
+      ],
+      [
+        "Alexandre Millerand",
+        "Millerand"
+      ],
+      [
+        "Paul Doumer",
+        "Joseph Athanase Doumer",
+        "Joseph Athanase Gaston Paul Doumer",
+        "Joseph Athanase Paul Doumer",
+        "Doumer"
+      ],
+      [
+        "Armand Fallières",
+        "Clément Armand Fallières",
+        "Fallières"
+      ],
+      [
+        "Sadi Carnot",
+        "Marie François Carnot",
+        "Marie François Sadi Carnot",
+        "Carnot"
+      ],
+      [
+        "Gaston Doumergue",
+        "Pierre-Paul-Henri-Gaston Doumer",
+        "Pierre-Paul-Henri-Gaston Doumergue",
+        "Doumergue"
+      ],
+      [
+        "Jules Grévy",
+        "François Paul Jules Grévy",
+        "Jules Grevy",
+        "Grévy"
+      ],
+      [
+        "René Coty",
+        "Rene Jules Gustave Coty",
+        "Rene Coty",
+        "René Jules Gustave Coty",
+        "Coty"
+      ],
+      [
+        "Félix Faure",
+        "François Felix Faure",
+        "Felix Faure",
+        "Faure"
+      ],
+      [
+        "Émile Loubet",
+        "Émile François Loubet",
+        "Emile Loubet",
+        "Loubet"
+      ],
+      [
+        "Jean Casimir-Perier",
+        "Casimir-Perier",
+        "Jean Casimir Perier",
+        "Jean Casimir-Périer",
+        "Jean Paul Pierre Casimir-Perier"
+      ],
+      [
+        "Paul Deschanel",
+        "Paul Eugène Louis Deschanel",
+        "Deschanel"
+      ],
+      [
+        "Alain Poher",
+        "Alain Émile Louis Marie Poher",
+        "Poher"
+      ],
+      [
+        "Georges Bidault",
+        "Georges-Augustin Bidault",
+        "Bidault"
+      ],
+      [
+        "Louis-Eugène Cavaignac",
+        "General Cavaignac",
+        "Eugène Cavaignac",
+        "Louis Eugene Cavaignac",
+        "Louis Eugène Cavaignac",
+        "Louis-Eugene Cavaignac",
+        "Cavaignac"
+      ],
+      [
+        "Louis-Jules Trochu",
+        "Louis Jules Trochu",
+        "Trochu"
+      ],
+      [
+        "Jacques-Charles Dupont de l'Eure",
+        "Jacques Charles Dupont de l'Eure",
+        "Irénée Bonfils",
+        "Jacques-Charles Dupont",
+        "l'Eure",
+        "de l'Eure"
+      ],
+      [
+        "Charles Dupuy",
+        "Charles Alexandre Dupuy",
+        "Dupuy"
+      ],
+      [
+        "Frédéric François-Marsal",
+        "François-Marsal"
       ]
     ],
-    "explanation": "Turkey and Cyprus.",
-    "source": "https://en.wikipedia.org/wiki/Turkish_language",
-    "bankId": "language-turkish"
+    "explanation": "32 answers, including Charles de Gaulle, François Hollande, Emmanuel Macron, Nicolas Sarkozy, Jacques Chirac, Georges Pompidou.",
+    "source": "https://en.wikipedia.org/wiki/President_of_France",
+    "bankId": "office-a-president-of-france",
+    "ease": 85
   },
   {
     "id": "2026-12-21-r09",
     "date": "2026-12-21",
     "round": 9,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A film directed by Guy Ritchie",
+    "category": "history",
+    "question": "A battle in England in 1066",
     "answers": [
-      "Sherlock Holmes",
       [
-        "Aladdin",
-        "Aladdin 2019",
-        "Aladdin remake",
-        "Disney's Aladdin remake"
+        "Battle of Hastings",
+        "Hastings"
       ],
       [
-        "Sherlock Holmes: A Game of Shadows",
-        "Sherlock Holmes",
-        "A Game of Shadows"
+        "Battle of Stamford Bridge",
+        "Stamford Bridge"
       ],
       [
-        "Snatch",
-        "Pigs and Diamonds",
-        "Snatch - Pigs and Diamonds"
-      ],
-      "Lock, Stock and Two Smoking Barrels",
-      "The Man from U.N.C.L.E.",
-      [
-        "The Gentlemen",
-        "Bush",
-        "Gentlemen",
-        "Toff Guys"
-      ],
-      "RocknRolla",
-      [
-        "King Arthur: Legend of the Sword",
-        "King Arthur",
-        "Legend of the Sword"
-      ],
-      [
-        "Operation Fortune: Ruse de Guerre",
-        "Five Eyes",
-        "Operation Fortune",
-        "Ruse de Guerre"
-      ],
-      "Revolver",
-      [
-        "Guy Ritchie's The Covenant",
-        "The Covenant"
-      ],
-      "Wrath of Man",
-      "The Ministry of Ungentlemanly Warfare",
-      "Swept Away",
-      "In the Grey",
-      "Fountain of Youth",
-      [
-        "Wife & Dog",
-        "Wife and Dog"
-      ],
-      "Viva La Madness",
-      [
-        "The Hard Case",
-        "Hard Case"
+        "Battle of Fulford",
+        "Fulford"
       ]
     ],
-    "explanation": "20 answers, including Sherlock Holmes, Aladdin, Sherlock Holmes: A Game of Shadows, Snatch, Lock, Stock and Two Smoking Barrels, The Man from U.N.C.L.E..",
-    "source": "https://en.wikipedia.org/wiki/Guy_Ritchie",
-    "bankId": "director-guy-ritchie"
+    "reject": [
+      "Agincourt",
+      "Bosworth"
+    ],
+    "explanation": "Fulford, Stamford Bridge and Hastings.",
+    "source": "https://en.wikipedia.org/wiki/1066",
+    "bankId": "hand-battle-in-england-in-1066",
+    "ease": 81.7
   },
   {
     "id": "2026-12-21-r10",
     "date": "2026-12-21",
     "round": 10,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A chemical element in table salt",
+    "category": "music & film",
+    "question": "A film directed by George Lucas",
     "answers": [
-      "Sodium",
-      "Chlorine"
+      [
+        "Star Wars",
+        "Star Wars: Episode IV – A New Hope",
+        "Star Wars: A New Hope",
+        "A New Hope",
+        "Star Wars IV",
+        "Star Wars: Episode IV",
+        "Star Wars: Episode IV A New Hope",
+        "Star Wars: Episode IV: A New Hope"
+      ],
+      [
+        "Star Wars: Episode I – The Phantom Menace",
+        "Star Wars: Episode I -- The Phantom Menace",
+        "Star Wars Episode I",
+        "Star Wars Episode I - The Phantom Menace",
+        "Star Wars Episode I: The Phantom Menace",
+        "Star Wars: Episode I - The Phantom Menace",
+        "The Phantom Menace",
+        "Star Wars",
+        "Episode I – The Phantom Menace"
+      ],
+      [
+        "Star Wars: Episode III – Revenge of the Sith",
+        "Star Wars: Episode III -- Revenge of the Sith",
+        "Star Wars Episode III",
+        "Star Wars: Revenge of the Sith",
+        "Star Wars Episode III: Revenge of the Sith",
+        "Revenge of the Sith",
+        "Star Wars: Episode III - Revenge of the Sith",
+        "Star Wars",
+        "Episode III – Revenge of the Sith"
+      ],
+      [
+        "Star Wars: Episode II – Attack of the Clones",
+        "Star Wars: Episode II -- Attack of the Clones",
+        "Attack of the Clones",
+        "Star Wars Episode II: Attack of the Clones",
+        "Star Wars: Episode II - Attack of the Clones",
+        "Star Wars",
+        "Episode II – Attack of the Clones"
+      ],
+      "American Graffiti",
+      [
+        "THX 1138",
+        "THX-1138"
+      ],
+      [
+        "Electronic Labyrinth: THX 1138 4EB",
+        "Electronic Labyrinth",
+        "THX 1138 4EB"
+      ],
+      "6-18-67",
+      "Look at Life",
+      "1:42.08",
+      "Anyone Lived in a Pretty How Town",
+      "Filmmaker",
+      [
+        "Bald: The Making of THX 1138",
+        "The Making of THX 1138"
+      ],
+      [
+        "The Emperor",
+        "Emperor"
+      ],
+      "Freiheit",
+      "Herbie"
     ],
     "reject": [
-      "Potassium",
-      "Calcium"
+      "Starman"
     ],
-    "explanation": "Sodium and chlorine.",
-    "source": "https://en.wikipedia.org/wiki/Sodium_chloride",
-    "bankId": "hand-chemical-element-in-table-salt"
+    "explanation": "16 answers, including Star Wars, Star Wars: Episode I – The Phantom Menace, Star Wars: Episode III – Revenge of the Sith, Star Wars: Episode II – Attack of the Clones, American Graffiti, THX 1138.",
+    "source": "https://en.wikipedia.org/wiki/George_Lucas_filmography",
+    "bankId": "director-george-lucas",
+    "ease": 78.3
   },
   {
     "id": "2026-12-21-r11",
     "date": "2026-12-21",
     "round": 11,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Judi Dench",
+    "category": "geography",
+    "question": "A country that borders Venezuela",
     "answers": [
-      "Skyfall",
       [
-        "Pirates of the Caribbean: On Stranger Tides",
-        "On Stranger Tides",
-        "PotC 4",
-        "POTC4",
-        "Pirates of the Caribbean"
-      ],
-      "Shakespeare in Love",
-      [
-        "Spectre",
-        "SPECTRE"
-      ],
-      "Casino Royale",
-      [
-        "Quantum of Solace",
-        "Bond 22"
-      ],
-      "GoldenEye",
-      [
-        "The World Is Not Enough",
-        "World Is Not Enough"
-      ],
-      "Die Another Day",
-      "Tomorrow Never Dies",
-      [
-        "Pride & Prejudice",
-        "Pride and Prejudice"
+        "Brazil",
+        "BR",
+        "Federative Republic of Brazil",
+        "Brasil",
+        "BRA"
       ],
       [
-        "Chocolat",
-        "Le Chocolat"
+        "Colombia",
+        "Colombiá",
+        "Republic of Colombia",
+        "The Republic of Colombia",
+        "COL",
+        "CO"
       ],
       [
-        "J. Edgar",
-        "'' J. Edgar ''"
-      ],
-      "Murder on the Orient Express",
-      "My Week with Marilyn",
-      "Miss Peregrine's Home for Peculiar Children",
-      "Philomena",
-      [
-        "The Chronicles of Riddick",
-        "Chronicles of Riddick"
-      ],
-      "Belfast",
-      [
-        "The Best Exotic Marigold Hotel",
-        "Best Exotic Marigold Hotel"
-      ],
-      [
-        "A Room with a View",
-        "Room with a View"
-      ],
-      [
-        "Victoria & Abdul",
-        "Victoria and Abdul"
-      ],
-      "Iris",
-      "Cats",
-      "Nine",
-      "Jane Eyre",
-      "Henry V",
-      "Notes on a Scandal",
-      [
-        "The Shipping News",
-        "Shipping News"
-      ],
-      "Artemis Fowl",
-      [
-        "Mrs Henderson Presents",
-        "Mrs. Henderson Presents"
-      ],
-      "Hamlet",
-      [
-        "The Second Best Exotic Marigold Hotel",
-        "Best Exotic Marigold Hotel 2",
-        "Second Best Exotic Marigold Hotel",
-        "The Best Exotic Marigold Hotel 2"
-      ],
-      [
-        "Mrs Brown",
-        "Mrs. Brown"
-      ],
-      "Tea with Mussolini",
-      "Tulip Fever",
-      [
-        "The Importance of Being Earnest",
-        "Importance of Being Earnest"
-      ],
-      "Ladies in Lavender",
-      [
-        "Into the Arms of Strangers: Stories of the Kindertransport",
-        "Into the Arms of Strangers",
-        "Stories of the Kindertransport"
-      ],
-      "Red Joan",
-      "84 Charing Cross Road",
-      "Wetherby",
-      "Blithe Spirit",
-      [
-        "Six Minutes to Midnight",
-        "Six Minutes To Midnight"
-      ],
-      [
-        "A Study in Terror",
-        "Study in Terror"
-      ],
-      [
-        "A Handful of Dust",
-        "Handful of Dust"
-      ],
-      "All Is True",
-      [
-        "Jack and Sarah",
-        "Jack & Sarah"
-      ],
-      [
-        "The Third Secret",
-        "Third Secret"
-      ],
-      "Four in the Morning",
-      [
-        "The Angelic Conversation",
-        "Angelic Conversation"
-      ],
-      "Rage",
-      [
-        "The Cherry Orchard",
-        "Cherry Orchard"
-      ],
-      "Dead Cert",
-      "Macbeth",
-      "Luther",
-      "He Who Rides a Tiger",
-      [
-        "The Last of the Blonde Bombshells",
-        "Last of the Blonde Bombshells"
-      ],
-      "Stars in Shorts",
-      "Friend Request Pending",
-      "Henry VI, Part 1",
-      "Richard III",
-      "Off the Rails",
-      [
-        "Saigon: Year of the Cat",
-        "Year of the Cat"
+        "Guyana",
+        "Co-operative Republic of Guyana",
+        "Republic of Guyana",
+        "GUY",
+        "GY"
       ]
     ],
     "reject": [
-      "Machete",
-      "The Beast"
+      "Colombo",
+      "Columbia"
     ],
-    "explanation": "64 answers, including Skyfall, Pirates of the Caribbean: On Stranger Tides, Shakespeare in Love, Spectre, Casino Royale, Quantum of Solace.",
-    "source": "https://en.wikipedia.org/wiki/Judi_Dench",
-    "bankId": "actor-judi-dench"
+    "explanation": "3 neighbours: Brazil, Colombia and Guyana.",
+    "source": "https://en.wikipedia.org/wiki/Venezuela",
+    "bankId": "borders-venezuela",
+    "ease": 68.3
   },
   {
     "id": "2026-12-21-r12",
     "date": "2026-12-21",
     "round": 12,
     "difficulty": "hard",
-    "category": "books",
-    "question": "A book by John Steinbeck",
+    "category": "food & drink",
+    "question": "An ingredient in a classic martini",
     "answers": [
-      "The Grapes of Wrath",
-      "Of Mice and Men",
-      "East of Eden",
-      "The Pearl",
-      "Tortilla Flat",
-      "Cannery Row",
-      "The Moon Is Down",
-      "To a God Unknown",
-      "Sweet Thursday",
-      "The Winter of Our Discontent",
-      "The Red Pony",
-      "Cup of Gold",
-      "The Pastures of Heaven",
-      "In Dubious Battle",
-      "The Wayward Bus",
+      "Gin",
       [
-        "The Acts of King Arthur and His Noble Knights",
-        "The Acts of King Arthur and his Noble Knights"
-      ],
-      "The Long Valley",
-      "The Short Reign of Pippin IV",
-      "A Russian Journal",
-      "Burning Bright",
-      [
-        "Journal of a Novel",
-        "Journal of a Novel: The East of Eden Letters",
-        "The East of Eden Letters",
-        "East of Eden Letters"
-      ],
-      [
-        "The Chrysanthemums",
-        "Chrysanthemums"
-      ],
-      "Steinbeck in Vietnam",
-      "The Murder",
-      "Saint Katy the Virgin",
-      "Flight"
+        "Vermouth",
+        "Dry vermouth"
+      ]
     ],
-    "explanation": "27 answers, including The Grapes of Wrath, Of Mice and Men, East of Eden, The Pearl, Tortilla Flat, Cannery Row.",
-    "source": "https://en.wikipedia.org/wiki/John_Steinbeck_bibliography",
-    "bankId": "author-john-steinbeck"
+    "reject": [
+      "Vodka"
+    ],
+    "explanation": "Gin and vermouth (vodka makes it a vodka martini).",
+    "source": "https://en.wikipedia.org/wiki/Martini_(cocktail)",
+    "bankId": "hand-ingredient-in-a-classic-martini",
+    "ease": 65
   },
   {
     "id": "2026-12-21-r13",
@@ -582,215 +907,282 @@
     "round": 13,
     "difficulty": "hard",
     "category": "science",
-    "question": "A magnetic element",
+    "question": "A chamber of the human heart",
     "answers": [
-      "Iron",
-      "Cobalt",
-      "Nickel"
+      [
+        "Left atrium",
+        "Atrium"
+      ],
+      "Right atrium",
+      [
+        "Left ventricle",
+        "Ventricle"
+      ],
+      "Right ventricle"
     ],
     "reject": [
-      "Copper",
-      "Aluminium",
-      "Steel"
+      "Aorta"
     ],
-    "explanation": "Iron, nickel and cobalt.",
-    "source": "https://en.wikipedia.org/wiki/Ferromagnetism",
-    "bankId": "hand-magnetic-element"
+    "explanation": "Two atria above two ventricles.",
+    "source": "https://en.wikipedia.org/wiki/Heart",
+    "bankId": "hand-chamber-of-the-human-heart",
+    "ease": 58.3
   },
   {
     "id": "2026-12-21-r14",
     "date": "2026-12-21",
     "round": 14,
     "difficulty": "hard",
-    "category": "history",
-    "question": "A Prime Minister of India",
+    "category": "ideas & mind",
+    "question": "A member of the Fantastic Four",
     "answers": [
       [
-        "Jawaharlal Nehru",
-        "Jawahar",
-        "Nehru",
-        "Chacha Nehru",
-        "Pandit Nehru",
-        "Jawahar Lal",
-        "Jawahar Lal Nehru",
-        "Jawaharlal",
-        "Nehruji",
-        "Pandit Jawahar Lal Nehru",
-        "Pandit Jawaharlal Nehru",
-        "Pt Jawahar Lal Nehru",
-        "Pt Jawaharlal Nehru",
-        "Pt Nehru"
+        "Human Torch",
+        "Johnny Storm"
       ],
       [
-        "Indira Gandhi",
-        "Indira Ghandi",
-        "Gandhi Indira",
-        "Indira Feroze Gandhi",
-        "Indira Nehru",
-        "Indira Priyadarshini Nehru",
-        "Nehru Indira",
-        "Indira Priyadarshini Gandhi",
-        "indira Gandi",
-        "Gandhi"
+        "Mister Fantastic",
+        "Mr Fantastic",
+        "Reed Richards"
       ],
       [
-        "Narendra Modi",
-        "NaMo",
-        "Narendra Damodardas Modi",
-        "Modi"
+        "Invisible Woman",
+        "Invisible Girl",
+        "Sue Storm"
       ],
       [
-        "Manmohan Singh",
-        "Dr Manmohan Singh",
-        "Dr. Manmohan Singh",
-        "Singh"
-      ],
-      [
-        "Rajiv Gandhi",
-        "Rajiv Ratna Gandhi",
-        "Gandhi"
-      ],
-      [
-        "Atal Bihari Vajpayee",
-        "Vajpayee"
-      ],
-      [
-        "Lal Bahadur Shastri",
-        "Shastri",
-        "Lal Bahadur Srivastava",
-        "Lal Shastri",
-        "Lal Srivastava",
-        "Shastri Ji",
-        "Shastriji"
-      ],
-      [
-        "Morarji Desai",
-        "Morarji Ranchhodji Desai",
-        "Shri Morarji Ranchhodji Desai",
-        "Desai"
-      ],
-      [
-        "P. V. Narasimha Rao",
-        "Pamulaparti Venkata Narasimha Rao",
-        "Pamulaparthi Venkata Narasimha Rao",
-        "Rao"
-      ],
-      [
-        "Charan Singh",
-        "Chaudhary Charan Singh",
-        "Chaudhuri Charan Singh",
-        "Chauduri Charan Singh",
-        "Singh"
-      ],
-      [
-        "Gulzarilal Nanda",
-        "Nanda"
-      ],
-      [
-        "Chandra Shekhar",
-        "Chandra Shekhar Singh",
-        "Shekhar"
-      ],
-      [
-        "Inder Kumar Gujral",
-        "Gujral"
-      ],
-      [
-        "V. P. Singh",
-        "Vishwanath Pratap Singh",
-        "Singh"
-      ],
-      [
-        "H. D. Deve Gowda",
-        "Haradanahalli Doddegowda Deve Gowda",
-        "Gowda"
+        "The Thing",
+        "Thing",
+        "Ben Grimm"
       ]
     ],
-    "explanation": "15 answers, including Jawaharlal Nehru, Indira Gandhi, Narendra Modi, Manmohan Singh, Rajiv Gandhi, Atal Bihari Vajpayee.",
-    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_India",
-    "bankId": "office-a-prime-minister-of-india"
+    "reject": [
+      "Silver Surfer",
+      "Doctor Doom"
+    ],
+    "explanation": "Mister Fantastic, the Invisible Woman, the Human Torch and the Thing.",
+    "source": "https://en.wikipedia.org/wiki/Fantastic_Four",
+    "bankId": "hand-member-of-the-fantastic-four",
+    "ease": 53.3
   },
   {
     "id": "2026-12-21-r15",
     "date": "2026-12-21",
     "round": 15,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Albania",
+    "category": "history",
+    "question": "A German winner of the Nobel Prize in Physics",
     "answers": [
       [
-        "Greece",
-        "GR",
-        "Hellas",
-        "Hellenic Republic",
-        "Greek Republic",
-        "GRC",
-        "GRE",
-        "Ellada"
+        "Albert Einstein",
+        "Einstein",
+        "A. Einstein"
       ],
       [
-        "Serbia",
-        "Republika Srbija",
-        "RS",
-        "Republic of Serbia"
+        "Erwin Schrödinger",
+        "Schrödinger",
+        "Schrodinger",
+        "Erwin Rudolf Josef Alexander Schröndinger",
+        "Erwin Schrodinger",
+        "Erwin Schroedinger"
       ],
       [
-        "North Macedonia",
-        "Macedonia",
-        "NM",
-        "MK",
-        "Makedonia",
-        "MKD",
-        "Former Yugoslav Republic of Macedonia",
-        "FYR Macedonia",
-        "Republic of Macedonia",
-        "Republic of North Macedonia"
+        "Wilhelm Röntgen",
+        "Wilhelm C. Röntgen",
+        "Wilhelm Konrad von Röntgen",
+        "W. C. Röntgen",
+        "Wilhelm Conrad Roentgen",
+        "Wilhelm Conrad Rontgen",
+        "Wilhelm Roentgen",
+        "Wilhelm Rontgen",
+        "Röntgen"
       ],
       [
-        "Montenegro",
-        "Republic of Montenegro",
-        "ME",
-        "MNE",
-        "Cernogoria"
+        "Werner Heisenberg",
+        "Heisenberg",
+        "Werner K. Heisenberg",
+        "Werner Karl Heisenberg"
       ],
       [
-        "Kosovo",
-        "Republic of Kosovo",
-        "RKS",
-        "Kosova",
-        "KOS",
-        "KV",
-        "XK",
-        "XKX"
+        "Maria Goeppert Mayer",
+        "Maria Göppert Mayer",
+        "Maria Mayer",
+        "Maria G. Mayer",
+        "Maria Gertrude Goeppert Mayer",
+        "Maria Göppert",
+        "Maria Göppert-Mayer",
+        "M. Göppert‐Mayer",
+        "Mayer"
+      ],
+      [
+        "Philipp Lenard",
+        "Philipp Eduard Anton von Lenard",
+        "Philipp von Lenard",
+        "Lenard"
+      ],
+      [
+        "Wilhelm Wien",
+        "Wilhelm Carl Werner Otto Fritz Franz Wien",
+        "Wien"
+      ],
+      [
+        "Max von Laue",
+        "Max Theodor Felix von Laue",
+        "Max Felix Theodor von Laue",
+        "Max Laue",
+        "Laue",
+        "von Laue"
+      ],
+      [
+        "Otto Stern",
+        "O Stern",
+        "O. Stern",
+        "Stern"
+      ],
+      [
+        "James Franck",
+        "Franck"
+      ],
+      [
+        "Johannes Stark",
+        "Johannes Nikolaus Stark",
+        "Stark"
+      ],
+      [
+        "Arno Allan Penzias",
+        "Arno A. Penzias",
+        "Arno Penzias",
+        "Penzias"
+      ],
+      [
+        "Walther Bothe",
+        "Bothe",
+        "Walter Bothe",
+        "Walther Wilhelm Georg Bothe"
+      ],
+      [
+        "Peter Grünberg",
+        "Grünberg",
+        "Gruenberg",
+        "Grunberg",
+        "Peter Andreas Gruenberg",
+        "Peter Andreas Grunberg",
+        "Peter Andreas Grünberg",
+        "Peter Gruenberg",
+        "Peter Grunberg"
+      ],
+      [
+        "J. Hans D. Jensen",
+        "Johannes Hans Daniel Jensen",
+        "Hans Jensen",
+        "Jensen"
+      ],
+      [
+        "Rudolf Mössbauer",
+        "Rudolf Ludwig Mössbauer",
+        "Rudolf L. Mössbauer",
+        "Mössbauer"
+      ],
+      [
+        "Ernst Ruska",
+        "Ernst August Friedrich Ruska",
+        "Ruska"
+      ],
+      [
+        "Gerd Binnig",
+        "Binnig",
+        "Gerd K. Binnig",
+        "Gerd Karl Binnig"
+      ],
+      [
+        "Georg Bednorz",
+        "Johannes Bednorz",
+        "Johannes Georg Bednorz",
+        "Bednorz"
+      ],
+      [
+        "Klaus von Klitzing",
+        "von Klitzing",
+        "K v Klitzing",
+        "K von Klitzing",
+        "K. v. Klitzing",
+        "K. von Klitzing",
+        "von Klitzing K",
+        "Klitzing"
+      ],
+      [
+        "Wolfgang Paul",
+        "Paul"
+      ],
+      [
+        "Horst Ludwig Störmer",
+        "Störmer"
+      ],
+      [
+        "Theodor W. Hänsch",
+        "Hänsch TW",
+        "T. W. Hänsch",
+        "Ted Hänsch",
+        "Th. W. Hänsch",
+        "Theo Hänsch",
+        "Theodor Haensch",
+        "Theodor Hansch",
+        "Theodor Hänsch",
+        "Theodor W Hänsch",
+        "Theodor W. HAENSCH",
+        "Theodor W. Hansch",
+        "Theodor W. HANSCH",
+        "Theodor Wolfgang Haensch",
+        "Theodor Wolfgang Hansch",
+        "Theodor Wolfgang Hänsch",
+        "Theodore Wolfgang Hansch",
+        "Theodore Wolfgang Hänsch",
+        "Theodorus Hänsch",
+        "Theodorus Wolfgangus Hänsch",
+        "Hänsch"
+      ],
+      [
+        "Wolfgang Ketterle",
+        "Ketterle"
+      ],
+      [
+        "Jack Steinberger",
+        "J. Steinberger",
+        "Hans Jakob Steinberger",
+        "Steinberger"
+      ],
+      [
+        "Hans Georg Dehmelt",
+        "Dehmelt"
+      ],
+      [
+        "Herbert Kroemer",
+        "Kroemer"
+      ],
+      [
+        "Reinhard Genzel",
+        "Genzel",
+        "Genzel R",
+        "Genzel R.",
+        "R Genzel",
+        "R. Genzel"
+      ],
+      [
+        "Klaus Hasselmann",
+        "Klaus Ferdinand Hasselmann",
+        "K. F. Hasselmann",
+        "Hasselmann"
       ]
     ],
-    "explanation": "5 neighbours: Greece, Serbia, North Macedonia, Montenegro and Kosovo.",
-    "source": "https://en.wikipedia.org/wiki/Albania",
-    "bankId": "borders-albania"
+    "explanation": "29 answers, including Albert Einstein, Erwin Schrödinger, Wilhelm Röntgen, Werner Heisenberg, Maria Goeppert Mayer, Philipp Lenard.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates",
+    "bankId": "nobel-a-german-winner-of-the-nobel-prize-in-physics",
+    "ease": 46.7
   },
   {
     "id": "2026-12-21-r16",
     "date": "2026-12-21",
     "round": 16,
-    "difficulty": "brutal",
-    "category": "science",
-    "question": "A planet that has no moons",
-    "answers": [
-      "Venus",
-      "Mercury"
-    ],
-    "reject": [
-      "Mars",
-      "Earth"
-    ],
-    "explanation": "Mercury and Venus are the only planets without one.",
-    "source": "https://en.wikipedia.org/wiki/Natural_satellite",
-    "bankId": "hand-planet-that-has-no-moons"
-  },
-  {
-    "id": "2026-12-21-r17",
-    "date": "2026-12-21",
-    "round": 17,
     "difficulty": "brutal",
     "category": "music & film",
     "question": "An album by Dua Lipa",
@@ -817,48 +1209,50 @@
     ],
     "explanation": "Future Nostalgia, Dua Lipa, Radical Optimism, Club Future Nostalgia, Live from the Royal Albert Hall, Dua Lipa – Live from Mexico, Deezer Sessions and Dua Lipa: Complete Edition.",
     "source": "https://en.wikipedia.org/wiki/Dua_Lipa_discography",
-    "bankId": "album-dua-lipa"
+    "bankId": "album-dua-lipa",
+    "ease": 41.7
+  },
+  {
+    "id": "2026-12-21-r17",
+    "date": "2026-12-21",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "science",
+    "question": "A chemical element named after a planet or dwarf planet",
+    "answers": [
+      "Uranium",
+      "Plutonium",
+      "Tellurium",
+      "Neptunium",
+      "Cerium",
+      "Mercury"
+    ],
+    "reject": [
+      "Helium",
+      "Selenium"
+    ],
+    "explanation": "Uranium, neptunium and plutonium follow the planets out from Uranus; cerium is named after Ceres.",
+    "source": "https://en.wikipedia.org/wiki/List_of_chemical_element_name_etymologies",
+    "bankId": "hand-chemical-element-named-after-a-planet-or-dwarf-planet",
+    "ease": 40
   },
   {
     "id": "2026-12-21-r18",
     "date": "2026-12-21",
     "round": 18,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film directed by Mel Brooks",
+    "category": "words",
+    "question": "One of the March sisters in Little Women",
     "answers": [
-      "Spaceballs",
-      "Young Frankenstein",
-      "Blazing Saddles",
-      [
-        "The Producers",
-        "Producers"
-      ],
-      [
-        "Robin Hood: Men in Tights",
-        "Robin Hood",
-        "Men in Tights"
-      ],
-      [
-        "Dracula: Dead and Loving It",
-        "Dead and Loving It"
-      ],
-      [
-        "History of the World, Part I",
-        "History of the World: Part I"
-      ],
-      "Silent Movie",
-      "High Anxiety",
-      [
-        "The Twelve Chairs",
-        "12 Chairs",
-        "Twelve Chairs"
-      ],
-      "Life Stinks"
+      "Amy",
+      "Meg",
+      "Jo",
+      "Beth"
     ],
-    "explanation": "11 answers, including Spaceballs, Young Frankenstein, Blazing Saddles, The Producers, Robin Hood: Men in Tights, Dracula: Dead and Loving It.",
-    "source": "https://en.wikipedia.org/wiki/Mel_Brooks_filmography",
-    "bankId": "director-mel-brooks"
+    "explanation": "Meg, Jo, Beth and Amy.",
+    "source": "https://en.wikipedia.org/wiki/Little_Women",
+    "bankId": "hand-one-of-the-march-sisters-in-little-women",
+    "ease": 30
   },
   {
     "id": "2026-12-21-r19",
@@ -921,42 +1315,39 @@
     ],
     "explanation": "Wisconsin, Michigan, Iowa, South Dakota and North Dakota.",
     "source": "https://en.wikipedia.org/wiki/Minnesota",
-    "bankId": "us-border-minnesota"
+    "bankId": "us-border-minnesota",
+    "ease": 21.7
   },
   {
     "id": "2026-12-21-r20",
     "date": "2026-12-21",
     "round": 20,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country the Paraná flows through",
+    "category": "books",
+    "question": "A book by Cormac McCarthy",
     "answers": [
+      "The Road",
+      "Blood Meridian",
+      "No Country for Old Men",
+      "All the Pretty Horses",
+      "The Crossing",
+      "The Sunset Limited",
+      "Child of God",
+      "Stella Maris",
+      "Cities of the Plain",
+      "The Orchard Keeper",
+      "Outer Dark",
+      "The Passenger",
+      "Suttree",
       [
-        "Brazil",
-        "BR",
-        "Federative Republic of Brazil",
-        "Brasil",
-        "BRA"
+        "The Kekulé Problem",
+        "Kekulé Problem"
       ],
-      [
-        "Argentina",
-        "ARG",
-        "Argentine Republic",
-        "AR",
-        "Republic of Argentina",
-        "Republica Argentina"
-      ],
-      [
-        "Paraguay",
-        "Heart of South America",
-        "Republic of Paraguay",
-        "PRY",
-        "PY",
-        "PAR"
-      ]
+      "The Stonemason"
     ],
-    "explanation": "Brazil, Argentina and Paraguay.",
-    "source": "https://en.wikipedia.org/wiki/Paran%C3%A1_River",
-    "bankId": "river-parana-river"
+    "explanation": "15 answers, including The Road, Blood Meridian, No Country for Old Men, All the Pretty Horses, The Crossing, The Sunset Limited.",
+    "source": "https://en.wikipedia.org/wiki/Cormac_McCarthy_bibliography",
+    "bankId": "author-cormac-mccarthy",
+    "ease": 15
   }
 ]

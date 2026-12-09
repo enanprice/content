@@ -4,59 +4,623 @@
     "date": "2026-12-25",
     "round": 1,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A country whose name begins with C",
+    "category": "ideas & mind",
+    "question": "An app owned by Meta",
+    "answers": [
+      "Facebook",
+      "Instagram",
+      "WhatsApp",
+      [
+        "Messenger",
+        "Facebook Messenger"
+      ],
+      "Threads"
+    ],
+    "reject": [
+      "TikTok",
+      "Snapchat",
+      "Twitter",
+      "X"
+    ],
+    "explanation": "Facebook, Instagram, WhatsApp, Messenger and Threads.",
+    "source": "https://en.wikipedia.org/wiki/Meta_Platforms",
+    "bankId": "hand-app-owned-by-meta",
+    "ease": 97.3
+  },
+  {
+    "id": "2026-12-25-r02",
+    "date": "2026-12-25",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "maths & logic",
+    "question": "A square number under 50",
+    "answers": [
+      "1",
+      "4",
+      "9",
+      "16",
+      "25",
+      "36",
+      "49"
+    ],
+    "reject": [
+      "2",
+      "8",
+      "50"
+    ],
+    "explanation": "1, 4, 9, 16, 25, 36 and 49.",
+    "source": "https://en.wikipedia.org/wiki/Square_number",
+    "bankId": "hand-square-number-under-50",
+    "ease": 97
+  },
+  {
+    "id": "2026-12-25-r03",
+    "date": "2026-12-25",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A Formula One world champion between 2005 and 2025",
     "answers": [
       [
-        "China",
-        "People's Republic of China",
-        "Red China",
-        "PRC",
-        "Communist China",
-        "China PR",
-        "P.R.C.",
-        "PR China",
-        "The PRC",
-        "the People's Republic of China",
-        "Zhongguo"
+        "Fernando Alonso",
+        "Alonso"
       ],
       [
-        "Canada",
-        "CA",
-        "CAN"
+        "Lewis Hamilton",
+        "Hamilton"
       ],
       [
-        "Chile",
-        "CHL",
-        "CHI",
-        "CL",
-        "Republic of Chile"
+        "Max Verstappen",
+        "Verstappen"
       ],
       [
-        "Colombia",
-        "Colombiá",
-        "Republic of Colombia",
-        "The Republic of Colombia",
-        "COL",
-        "CO"
+        "Sebastian Vettel",
+        "Vettel"
       ],
       [
-        "Croatia",
-        "RH",
-        "HR",
-        "Republic of Croatia",
-        "CRO",
-        "HRV"
+        "Kimi Räikkönen",
+        "Raikkonen",
+        "Kimi Raikkonen"
       ],
       [
-        "Czech Republic",
-        "Czechia",
-        "Česká republika",
-        "CZ",
-        "CZE",
-        "CZR",
-        "the Czech Republic"
+        "Jenson Button",
+        "Button"
       ],
+      "Nico Rosberg",
+      [
+        "Lando Norris",
+        "Norris"
+      ]
+    ],
+    "reject": [
+      "Michael Schumacher"
+    ],
+    "explanation": "Alonso, Räikkönen, Hamilton, Button, Vettel, Nico Rosberg, Verstappen and, in 2025, Lando Norris.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
+    "bankId": "hand-formula-one-world-champion-between-2005-and-2025",
+    "ease": 94
+  },
+  {
+    "id": "2026-12-25-r04",
+    "date": "2026-12-25",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "geography",
+    "question": "A city in Wales",
+    "answers": [
+      "Cardiff",
+      "Swansea",
+      [
+        "St Davids",
+        "St David's"
+      ],
+      "Wrexham",
+      "St Asaph",
+      "Newport",
+      "Bangor"
+    ],
+    "reject": [
+      "Chester",
+      "Bristol",
+      "New York"
+    ],
+    "explanation": "Seven: Cardiff, Swansea, Newport, Bangor, St Davids, St Asaph and Wrexham.",
+    "source": "https://en.wikipedia.org/wiki/List_of_cities_in_the_United_Kingdom",
+    "bankId": "hand-city-in-wales",
+    "ease": 93.3
+  },
+  {
+    "id": "2026-12-25-r05",
+    "date": "2026-12-25",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A throwing event in athletics",
+    "answers": [
+      [
+        "Hammer",
+        "Hammer throw"
+      ],
+      [
+        "Shot put",
+        "Shot"
+      ],
+      [
+        "Javelin",
+        "Javelin throw"
+      ],
+      [
+        "Discus",
+        "Discus throw"
+      ]
+    ],
+    "reject": [
+      "Caber"
+    ],
+    "explanation": "Shot put, discus, javelin and hammer.",
+    "source": "https://en.wikipedia.org/wiki/Track_and_field",
+    "bankId": "hand-throwing-event-in-athletics",
+    "ease": 91.3
+  },
+  {
+    "id": "2026-12-25-r06",
+    "date": "2026-12-25",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "A country that has soft-landed a spacecraft on the Moon",
+    "answers": [
+      [
+        "United States",
+        "USA",
+        "US",
+        "America"
+      ],
+      "Japan",
+      "India",
+      "China",
+      [
+        "Soviet Union",
+        "USSR",
+        "Russia"
+      ]
+    ],
+    "reject": [
+      "Israel"
+    ],
+    "explanation": "The Soviet Union, the US, China, India (2023) and Japan (2024).",
+    "source": "https://en.wikipedia.org/wiki/Moon_landing",
+    "bankId": "hand-country-that-has-soft-landed-a-spacecraft-on-the-moon",
+    "ease": 90
+  },
+  {
+    "id": "2026-12-25-r07",
+    "date": "2026-12-25",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "history",
+    "question": "A President of South Africa",
+    "answers": [
+      [
+        "Nelson Mandela",
+        "Father of the Nation",
+        "Mandela",
+        "Madiba",
+        "Nelson Rolihlahla Mandela",
+        "Rolihllahla",
+        "Rolihllahla Mandela",
+        "Prisoner 46664"
+      ],
+      [
+        "Thabo Mbeki",
+        "Thabo Mvuyelwa Mbeki",
+        "Mbeki"
+      ],
+      [
+        "Jacob Zuma",
+        "JZ",
+        "Jacob G. Zuma",
+        "Jacob Gedleyihlekisa Zuma",
+        "Msholozi",
+        "Zuma"
+      ],
+      [
+        "Cyril Ramaphosa",
+        "Ramaphosa",
+        "Cyril M. Ramaphosa",
+        "Matamela Cyril Ramaphosa"
+      ],
+      [
+        "Kgalema Motlanthe",
+        "Kgalema Petrus Motlanthe",
+        "Motlanthe"
+      ],
+      [
+        "Ivy Matsepe-Casaburri",
+        "Ivy Florence Matsepe-Casaburri",
+        "Ivy Matsepe Cassaburri",
+        "Matsepe-Casaburri"
+      ]
+    ],
+    "explanation": "Nelson Mandela, Thabo Mbeki, Jacob Zuma, Cyril Ramaphosa, Kgalema Motlanthe and Ivy Matsepe-Casaburri.",
+    "source": "https://en.wikipedia.org/wiki/President_of_South_Africa",
+    "bankId": "office-a-president-of-south-africa",
+    "ease": 88.3
+  },
+  {
+    "id": "2026-12-25-r08",
+    "date": "2026-12-25",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A film starring Jennifer Lawrence",
+    "answers": [
+      [
+        "The Hunger Games",
+        "Hunger Games"
+      ],
+      [
+        "X-Men: Days of Future Past",
+        "Days of Future Past"
+      ],
+      "Silver Linings Playbook",
+      "American Hustle",
+      "X-Men: Apocalypse",
+      [
+        "X-Men: First Class",
+        "First Class"
+      ],
+      [
+        "The Hunger Games: Catching Fire",
+        "Hunger Games: Catching Fire",
+        "The Hunger Games",
+        "Catching Fire"
+      ],
+      "Passengers",
+      "Don't Look Up",
+      [
+        "Dark Phoenix",
+        "X-Men Dark Phoenix",
+        "X-Men: Dark Phoenix"
+      ],
+      [
+        "The Hunger Games: Mockingjay – Part 1",
+        "Hunger Games: Mockingjay – Part 1",
+        "Mockingjay Part 1",
+        "The Hunger Games",
+        "Mockingjay – Part 1"
+      ],
+      [
+        "The Hunger Games: Mockingjay – Part 2",
+        "Hunger Games: Mockingjay – Part 2",
+        "Mockingjay Part 2",
+        "The Hunger Games",
+        "Mockingjay – Part 2"
+      ],
+      "Joy",
+      [
+        "Mother!",
+        "Mother"
+      ],
+      "Winter's Bone",
+      "Red Sparrow",
+      "No Hard Feelings",
+      "Serena",
+      "Die My Love",
+      "House at the End of the Street",
+      "Like Crazy",
+      [
+        "The Beaver",
+        "Beaver"
+      ],
+      "Causeway",
+      [
+        "The Burning Plain",
+        "Burning Plain"
+      ],
+      [
+        "The Poker House",
+        "Poker House"
+      ],
+      "Garden Party",
+      "What Happens at Night",
+      [
+        "The Devil You Know",
+        "Devil You Know"
+      ],
+      [
+        "Dior and I",
+        "Dior et moi"
+      ]
+    ],
+    "reject": [
+      "Catchfire"
+    ],
+    "explanation": "29 answers, including The Hunger Games, X-Men: Days of Future Past, Silver Linings Playbook, American Hustle, X-Men: Apocalypse, X-Men: First Class.",
+    "source": "https://en.wikipedia.org/wiki/Jennifer_Lawrence",
+    "bankId": "actor-jennifer-lawrence",
+    "ease": 83.3
+  },
+  {
+    "id": "2026-12-25-r09",
+    "date": "2026-12-25",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "geography",
+    "question": "A country the Colorado flows through",
+    "answers": [
+      [
+        "United States",
+        "USA",
+        "US",
+        "America",
+        "United States of America",
+        "the United States",
+        "the USA",
+        "the States",
+        "the U.S.",
+        "the U.S. of A",
+        "the U.S. of America",
+        "Murica",
+        "Merica",
+        "U.S.A.",
+        "the U.S.A.",
+        "the United States of America",
+        "the US",
+        "the US of A",
+        "the US of America",
+        "U. S.",
+        "U. S. A.",
+        "U.S. of America",
+        "US of A",
+        "US of America",
+        "U.S.",
+        "EUA",
+        "'Murica"
+      ],
+      [
+        "Mexico",
+        "United States of Mexico",
+        "United Mexican States",
+        "MXN",
+        "MX",
+        "Mexican Republic",
+        "Mexican United States",
+        "US of M",
+        "MEX"
+      ]
+    ],
+    "reject": [
+      "Africa"
+    ],
+    "explanation": "United States and Mexico.",
+    "source": "https://en.wikipedia.org/wiki/Colorado_River",
+    "bankId": "river-colorado-river",
+    "ease": 81.7
+  },
+  {
+    "id": "2026-12-25-r10",
+    "date": "2026-12-25",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "sport & games",
+    "question": "A Grand Tour in cycling",
+    "answers": [
+      "Tour de France",
+      [
+        "Giro d'Italia",
+        "Giro"
+      ],
+      [
+        "Vuelta a España",
+        "Vuelta",
+        "Tour of Spain"
+      ]
+    ],
+    "explanation": "The Tour de France, the Giro d'Italia and the Vuelta a España.",
+    "source": "https://en.wikipedia.org/wiki/Grand_Tour_(cycling)",
+    "bankId": "hand-grand-tour-in-cycling",
+    "ease": 76.7
+  },
+  {
+    "id": "2026-12-25-r11",
+    "date": "2026-12-25",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country the Andes run through",
+    "answers": [
+      "Chile",
+      "Argentina",
+      "Colombia",
+      "Venezuela",
+      "Peru",
+      "Ecuador",
+      "Bolivia"
+    ],
+    "reject": [
+      "Brazil",
+      "Uruguay",
+      "Paraguay",
+      "Colombo",
+      "Columbia"
+    ],
+    "explanation": "Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina.",
+    "source": "https://en.wikipedia.org/wiki/Andes",
+    "bankId": "hand-country-the-andes-run-through",
+    "ease": 70.7
+  },
+  {
+    "id": "2026-12-25-r12",
+    "date": "2026-12-25",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "history",
+    "question": "A state of the Confederacy in the American Civil War",
+    "answers": [
+      "Florida",
+      "Texas",
+      "Alabama",
+      "Virginia",
+      "Tennessee",
+      "Louisiana",
+      "Arkansas",
+      "Mississippi",
+      "South Carolina",
+      "North Carolina",
+      "Georgia"
+    ],
+    "reject": [
+      "Maryland",
+      "West Virginia"
+    ],
+    "explanation": "11 answers, including Florida, Texas, Alabama, Virginia, Tennessee, Louisiana.",
+    "source": "https://en.wikipedia.org/wiki/Confederate_States_of_America",
+    "bankId": "hand-state-of-the-confederacy-in-the-american-civil-war",
+    "ease": 63.3
+  },
+  {
+    "id": "2026-12-25-r13",
+    "date": "2026-12-25",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "sport & games",
+    "question": "A Formula One world champion of the 1990s",
+    "answers": [
+      [
+        "Michael Schumacher",
+        "Schumacher"
+      ],
+      [
+        "Ayrton Senna",
+        "Senna"
+      ],
+      [
+        "Alain Prost",
+        "Prost"
+      ],
+      [
+        "Mika Häkkinen",
+        "Hakkinen",
+        "Mika Hakkinen"
+      ],
+      [
+        "Jacques Villeneuve",
+        "Villeneuve"
+      ],
+      "Damon Hill",
+      [
+        "Nigel Mansell",
+        "Mansell"
+      ]
+    ],
+    "reject": [
+      "Graham Hill"
+    ],
+    "explanation": "Senna, Mansell, Prost, Schumacher, Damon Hill, Villeneuve and Häkkinen.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
+    "bankId": "hand-formula-one-world-champion-of-the-1990s",
+    "ease": 60
+  },
+  {
+    "id": "2026-12-25-r14",
+    "date": "2026-12-25",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "history",
+    "question": "A leader at the Yalta Conference",
+    "answers": [
+      [
+        "Joseph Stalin",
+        "Stalin"
+      ],
+      [
+        "Winston Churchill",
+        "Churchill"
+      ],
+      [
+        "Franklin D. Roosevelt",
+        "Roosevelt",
+        "FDR",
+        "Franklin Roosevelt"
+      ]
+    ],
+    "reject": [
+      "Truman",
+      "Hitler",
+      "Attlee"
+    ],
+    "explanation": "Churchill, Roosevelt and Stalin, in February 1945.",
+    "source": "https://en.wikipedia.org/wiki/Yalta_Conference",
+    "bankId": "hand-leader-at-the-yalta-conference",
+    "ease": 56.7
+  },
+  {
+    "id": "2026-12-25-r15",
+    "date": "2026-12-25",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "ideas & mind",
+    "question": "A virtue among the seven heavenly virtues",
+    "answers": [
+      "Justice",
+      "Hope",
+      "Faith",
+      "Prudence",
+      [
+        "Charity",
+        "Love"
+      ],
+      "Temperance",
+      [
+        "Fortitude",
+        "Courage"
+      ]
+    ],
+    "reject": [
+      "Patience",
+      "Kindness",
+      "Humility"
+    ],
+    "explanation": "Justice, Hope, Faith, Prudence, Charity, Temperance and Fortitude.",
+    "source": "https://en.wikipedia.org/wiki/Seven_virtues",
+    "bankId": "hand-virtue-among-the-seven-heavenly-virtues",
+    "ease": 45
+  },
+  {
+    "id": "2026-12-25-r16",
+    "date": "2026-12-25",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "science",
+    "question": "A type of synovial joint",
+    "answers": [
+      "Saddle",
+      "Hinge",
+      "Ball and socket",
+      "Pivot",
+      [
+        "Plane",
+        "Gliding"
+      ],
+      [
+        "Condyloid",
+        "Ellipsoid"
+      ]
+    ],
+    "explanation": "Saddle, Hinge, Ball and socket, Pivot, Plane and Condyloid.",
+    "source": "https://en.wikipedia.org/wiki/Synovial_joint",
+    "bankId": "hand-type-of-synovial-joint",
+    "ease": 43.3
+  },
+  {
+    "id": "2026-12-25-r17",
+    "date": "2026-12-25",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A country that borders Zambia",
+    "answers": [
       [
         "DR Congo",
         "Democratic Republic of the Congo",
@@ -75,989 +639,123 @@
         "Kongo-Kinshasa"
       ],
       [
-        "Cambodia",
-        "Kamboja",
-        "Kingdom of Cambodia",
-        "Camboya",
-        "Campuchia",
-        "Kambodzha",
-        "Kampuchea",
-        "KH",
-        "KHM",
-        "KKH"
+        "Angola",
+        "AO",
+        "Ngola",
+        "ANG",
+        "Republic of Angola",
+        "AGO"
       ],
       [
-        "Cyprus",
-        "Republic of Cyprus",
-        "Greek Administration of Southern Cyprus",
-        "Greek Cypriot State",
-        "CY",
-        "CYP"
+        "Tanzania",
+        "United Republic of Tanzania",
+        "United Republic of Tanganyika and Zanzibar",
+        "TZ",
+        "TZA"
       ],
       [
-        "Chad",
-        "GUM",
-        "CHA",
-        "TD",
-        "Republic of Chad",
-        "TCD"
+        "Zimbabwe",
+        "Rhodesia",
+        "ZWE",
+        "ZIM",
+        "Southern Rhodesia",
+        "Zimbabwe Rhodesia",
+        "Republic of Zimbabwe",
+        "ZW"
       ],
       [
-        "Ivory Coast",
-        "Côte d'Ivoire",
-        "Cote d'Ivoire",
-        "Cote d'lvoire",
-        "Cote Ivoire",
-        "Cote-d'Ivoire",
-        "Côte-d'Ivoire",
-        "Republic of Cote d'Ivoire",
-        "Republic of Côte d'Ivoire",
-        "Republic of Ivory Coast",
-        "Republic of the Ivory Coast",
-        "The Ivory Coast",
-        "CI",
-        "CIV",
-        "Côte d’Ivoire"
+        "Namibia",
+        "Republic of Namibia",
+        "NA",
+        "NAM"
       ],
       [
-        "Cameroon",
-        "Republic of Cameroon",
-        "CM",
-        "CAM",
-        "CMR"
+        "Botswana",
+        "Lefatshe la Botswana",
+        "Republic of Botswana",
+        "BOT",
+        "BW",
+        "BWA"
       ],
       [
-        "Cuba",
-        "Republic of Cuba",
-        "CU",
-        "CUB"
+        "Mozambique",
+        "Moçambique",
+        "Republic of Mozambique",
+        "República de Moçambique",
+        "MOZ",
+        "MZ"
       ],
       [
-        "Costa Rica",
-        "CRI",
-        "Republic of Costa Rica",
-        "CR",
-        "CRC"
-      ],
-      [
-        "Central African Republic",
-        "CAR",
-        "Central Africa",
-        "CF",
-        "CAF"
-      ],
-      [
-        "Republic of the Congo",
-        "Congo",
-        "Congo-Brazzaville",
-        "CGO",
-        "CG",
-        "Congo Republic",
-        "Rep. Congo",
-        "Republic of Congo",
-        "Republique du Congo",
-        "République du Congo",
-        "COG"
-      ],
-      [
-        "Cape Verde",
-        "Cabo Verde",
-        "CPV",
-        "CV",
-        "Cape Verde Islands",
-        "Republic of Cabo Verde",
-        "Republic of Cape Verde"
-      ],
-      [
-        "Comoros",
-        "the Comoros",
-        "KM",
-        "al-Ittiḥād al-Qumurī",
-        "Juzur al-Qamar",
-        "Juzur al-Qumur",
-        "Massiwa ya komori",
-        "ouvoimoja wakomori",
-        "Udzima wa Komori",
-        "Union des Comores",
-        "Union of the Comoros",
-        "COM"
+        "Malawi",
+        "MAW",
+        "Republic of Malawi",
+        "MW",
+        "MWI"
       ]
     ],
     "reject": [
-      "Colombo",
-      "Columbia"
+      "Tasmania"
     ],
-    "explanation": "18 answers, including China, Canada, Chile, Colombia, Croatia, Czech Republic.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-c"
-  },
-  {
-    "id": "2026-12-25-r02",
-    "date": "2026-12-25",
-    "round": 2,
-    "difficulty": "easy",
-    "category": "books",
-    "question": "A book by Charles Dickens",
-    "answers": [
-      [
-        "Oliver Twist",
-        "The Adventures of Oliver Twist",
-        "The Parish Boy's Progress"
-      ],
-      [
-        "A Christmas Carol",
-        "A Christmas Carol in Prose"
-      ],
-      "Great Expectations",
-      "David Copperfield",
-      [
-        "A Tale of Two Cities",
-        "Tale of Two Cities"
-      ],
-      [
-        "The Pickwick Papers",
-        "The Posthumous Papers of the Pickwick Club"
-      ],
-      "Bleak House",
-      [
-        "Nicholas Nickleby",
-        "The Life and Adventures of Nicholas Nickleby",
-        "The life & adventures of Nicholas Nickleby"
-      ],
-      [
-        "Hard Times",
-        "Hard Times: For These Times",
-        "Hard Times - For These Times"
-      ],
-      "Little Dorrit",
-      "The Old Curiosity Shop",
-      [
-        "Barnaby Rudge",
-        "Barnaby Rudge: A Tale of the Riots of Eighty"
-      ],
-      "The Mystery of Edwin Drood",
-      "Our Mutual Friend",
-      [
-        "Martin Chuzzlewit",
-        "The Life and Adventures of Martin Chuzzlewit"
-      ],
-      [
-        "Dombey and Son",
-        "Dealings with the firm of Dombey and son"
-      ],
-      "The Chimes",
-      "The Cricket on the Hearth",
-      [
-        "The Battle of Life",
-        "The Battle of Life: A Love Story"
-      ],
-      "Sketches by Boz",
-      [
-        "The Signal-Man",
-        "The Signal Man",
-        "The Signalman"
-      ],
-      [
-        "The Haunted Man and the Ghost's Bargain",
-        "The Haunted Man"
-      ],
-      "The Life of Our Lord",
-      "The Haunted House",
-      "No Thoroughfare",
-      "Mugby Junction",
-      "The Life and Adventures of Nicholas Nickleby",
-      "The Uncommercial Traveller",
-      [
-        "The Trial for Murder",
-        "To Be Taken with a Grain of Salt"
-      ],
-      "The Long Voyage",
-      "A House to Let",
-      "A Message from the Sea",
-      "The Mudfog Papers",
-      "Folklore, legends and myths in Dombey and Son",
-      "To Be Read at Dusk",
-      "The Frozen Deep",
-      "Characters in Dombey and Son",
-      [
-        "Depiction of contemporary England in Dickens's Dombey and Son",
-        "Vision of Contemporary England in Dombey and Son"
-      ],
-      [
-        "Memoirs of Joseph Grimaldi",
-        "Memoirs of Grimaldi"
-      ]
-    ],
-    "reject": [
-      "Black House"
-    ],
-    "explanation": "40 answers, including Oliver Twist, A Christmas Carol, Great Expectations, David Copperfield, A Tale of Two Cities, The Pickwick Papers.",
-    "source": "https://en.wikipedia.org/wiki/Charles_Dickens_bibliography",
-    "bankId": "author-charles-dickens"
-  },
-  {
-    "id": "2026-12-25-r03",
-    "date": "2026-12-25",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "food & drink",
-    "question": "A topping on a pizza Margherita",
-    "answers": [
-      [
-        "Tomato",
-        "Tomatoes",
-        "Tomato sauce"
-      ],
-      "Basil",
-      "Olive oil",
-      [
-        "Mozzarella",
-        "Cheese"
-      ]
-    ],
-    "reject": [
-      "Pepperoni",
-      "Ham"
-    ],
-    "explanation": "Tomato, mozzarella and basil: the colours of the Italian flag.",
-    "source": "https://en.wikipedia.org/wiki/Pizza_Margherita",
-    "bankId": "hand-topping-on-a-pizza-margherita"
-  },
-  {
-    "id": "2026-12-25-r04",
-    "date": "2026-12-25",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A score in a game of tennis",
-    "answers": [
-      "Love",
-      [
-        "Fifteen",
-        "15"
-      ],
-      [
-        "Thirty",
-        "30"
-      ],
-      [
-        "Forty",
-        "40"
-      ],
-      "Deuce",
-      "Advantage"
-    ],
-    "reject": [
-      "Ten",
-      "Twenty"
-    ],
-    "explanation": "Love, fifteen, thirty, forty, deuce and advantage.",
-    "source": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
-    "bankId": "hand-score-in-a-game-of-tennis"
-  },
-  {
-    "id": "2026-12-25-r05",
-    "date": "2026-12-25",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "geography",
-    "question": "A US state beginning with A",
-    "answers": [
-      [
-        "Alaska",
-        "The Last Frontier",
-        "AK",
-        "Russian America",
-        "State of Alaska",
-        "US-AK"
-      ],
-      [
-        "Arizona",
-        "AZ",
-        "Ariz.",
-        "Grand Canyon State",
-        "State of Arizona",
-        "The Grand Canyon State",
-        "US-AZ"
-      ],
-      [
-        "Alabama",
-        "Ala",
-        "Bama",
-        "AL",
-        "Ala.",
-        "Heart of Dixie",
-        "State of Alabama",
-        "The Yellowhammer State",
-        "US-AL",
-        "Yellowhammer State"
-      ],
-      [
-        "Arkansas",
-        "AR",
-        "AR-kən-saw",
-        "Ark.",
-        "Arkansaw",
-        "Arkensaw",
-        "ARkənsaw",
-        "State of Arkansas",
-        "The Natural State",
-        "US-AR"
-      ]
-    ],
-    "explanation": "Alaska, Arizona, Alabama and Arkansas.",
-    "source": "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States",
-    "bankId": "us-letter-a"
-  },
-  {
-    "id": "2026-12-25-r06",
-    "date": "2026-12-25",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "nature",
-    "question": "A big cat in the genus Panthera",
-    "answers": [
-      "Lion",
-      "Tiger",
-      "Leopard",
-      "Snow leopard",
-      "Jaguar"
-    ],
-    "reject": [
-      "Cheetah",
-      "Puma",
-      "Cougar",
-      "Lynx"
-    ],
-    "explanation": "Lion, tiger, leopard, jaguar and snow leopard. Cheetahs and pumas aren't in it.",
-    "source": "https://en.wikipedia.org/wiki/Panthera",
-    "bankId": "hand-big-cat-in-the-genus-panthera"
-  },
-  {
-    "id": "2026-12-25-r07",
-    "date": "2026-12-25",
-    "round": 7,
-    "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A colour of one of the five Olympic rings",
-    "answers": [
-      "Red",
-      "Black",
-      "Green",
-      "Yellow",
-      "Blue"
-    ],
-    "reject": [
-      "White",
-      "Orange",
-      "Purple"
-    ],
-    "explanation": "Blue, yellow, black, green and red, on a white background.",
-    "source": "https://en.wikipedia.org/wiki/Olympic_symbols",
-    "bankId": "hand-colour-of-one-of-the-five-olympic-rings"
-  },
-  {
-    "id": "2026-12-25-r08",
-    "date": "2026-12-25",
-    "round": 8,
-    "difficulty": "medium",
-    "category": "science",
-    "question": "A giant planet",
-    "answers": [
-      "Jupiter",
-      "Saturn",
-      "Uranus",
-      "Neptune"
-    ],
-    "reject": [
-      "Mars",
-      "Earth"
-    ],
-    "explanation": "Jupiter and Saturn (gas giants), Uranus and Neptune (ice giants).",
-    "source": "https://en.wikipedia.org/wiki/Giant_planet",
-    "bankId": "hand-giant-planet"
-  },
-  {
-    "id": "2026-12-25-r09",
-    "date": "2026-12-25",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "history",
-    "question": "An Apollo mission that landed on the Moon",
-    "answers": [
-      [
-        "Apollo 11",
-        "11"
-      ],
-      [
-        "Apollo 17",
-        "17"
-      ],
-      [
-        "Apollo 12",
-        "12"
-      ],
-      [
-        "Apollo 14",
-        "14"
-      ],
-      [
-        "Apollo 15",
-        "15"
-      ],
-      [
-        "Apollo 16",
-        "16"
-      ]
-    ],
-    "reject": [
-      "Apollo 13",
-      "13",
-      "Apollo 10"
-    ],
-    "explanation": "Six: 11, 12, 14, 15, 16 and 17. Apollo 13 never landed.",
-    "source": "https://en.wikipedia.org/wiki/Apollo_program",
-    "bankId": "hand-apollo-mission-that-landed-on-the-moon"
-  },
-  {
-    "id": "2026-12-25-r10",
-    "date": "2026-12-25",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "history",
-    "question": "A First Minister of Scotland",
-    "answers": [
-      [
-        "Nicola Sturgeon",
-        "Nicola Ferguson Sturgeon",
-        "Sturgeon"
-      ],
-      [
-        "Alex Salmond",
-        "Alexander Elliot Anderson Salmond",
-        "Salmond"
-      ],
-      [
-        "Humza Yousaf",
-        "Humza Haroon Yousaf",
-        "Yousaf"
-      ],
-      [
-        "John Swinney",
-        "John Ramsay Swinney",
-        "Swinney"
-      ],
-      [
-        "Donald Dewar",
-        "Donald Campbell Dewar",
-        "Dewar"
-      ],
-      [
-        "Jack McConnell",
-        "McConnell"
-      ],
-      [
-        "Henry McLeish",
-        "Henry Baird McLeish",
-        "McLeish"
-      ],
-      [
-        "Jim Wallace, Baron Wallace of Tankerness",
-        "Jim Wallace",
-        "Baron Wallace",
-        "Baron James Robert Wallace",
-        "Baron James Wallace",
-        "Baron Jim Wallace",
-        "Baron Wallace of Tankerness",
-        "Lord Wallace of Tankerness",
-        "James Robert Wallace",
-        "Wallace of Tankerness",
-        "Wallace"
-      ]
-    ],
-    "explanation": "Nicola Sturgeon, Alex Salmond, Humza Yousaf, John Swinney, Donald Dewar, Jack McConnell, Henry McLeish and Jim Wallace, Baron Wallace of Tankerness.",
-    "source": "https://en.wikipedia.org/wiki/First_Minister_of_Scotland",
-    "bankId": "office-a-first-minister-of-scotland"
-  },
-  {
-    "id": "2026-12-25-r11",
-    "date": "2026-12-25",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country on the Arabian Peninsula",
-    "answers": [
-      "Saudi Arabia",
-      [
-        "United Arab Emirates",
-        "UAE"
-      ],
-      "Yemen",
-      "Bahrain",
-      "Kuwait",
-      "Oman",
-      "Qatar"
-    ],
-    "reject": [
-      "Iran",
-      "Egypt"
-    ],
-    "explanation": "Saudi Arabia, United Arab Emirates, Yemen, Bahrain, Kuwait, Oman and Qatar.",
-    "source": "https://en.wikipedia.org/wiki/Arabian_Peninsula",
-    "bankId": "hand-country-on-the-arabian-peninsula"
-  },
-  {
-    "id": "2026-12-25-r12",
-    "date": "2026-12-25",
-    "round": 12,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Vietnam",
-    "answers": [
-      [
-        "China",
-        "People's Republic of China",
-        "Red China",
-        "PRC",
-        "Communist China",
-        "China PR",
-        "P.R.C.",
-        "PR China",
-        "The PRC",
-        "the People's Republic of China",
-        "Zhongguo"
-      ],
-      [
-        "Cambodia",
-        "Kamboja",
-        "Kingdom of Cambodia",
-        "Camboya",
-        "Campuchia",
-        "Kambodzha",
-        "Kampuchea",
-        "KH",
-        "KHM",
-        "KKH"
-      ],
-      [
-        "Laos",
-        "Lao",
-        "LA",
-        "Lao PDR",
-        "Lao People's Democratic Republic",
-        "LAO"
-      ]
-    ],
-    "explanation": "3 neighbours: China, Cambodia and Laos.",
-    "source": "https://en.wikipedia.org/wiki/Vietnam",
-    "bankId": "borders-vietnam"
-  },
-  {
-    "id": "2026-12-25-r13",
-    "date": "2026-12-25",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "words",
-    "question": "A Celtic language",
-    "answers": [
-      "Scottish Gaelic",
-      [
-        "Irish",
-        "Irish Gaelic",
-        "Gaelic"
-      ],
-      "Welsh",
-      "Breton",
-      "Cornish",
-      "Manx"
-    ],
-    "reject": [
-      "Basque",
-      "Scots"
-    ],
-    "explanation": "Scottish Gaelic, Irish, Welsh, Breton, Cornish and Manx.",
-    "source": "https://en.wikipedia.org/wiki/Celtic_languages",
-    "bankId": "hand-celtic-language"
-  },
-  {
-    "id": "2026-12-25-r14",
-    "date": "2026-12-25",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "history",
-    "question": "One of the Four Horsemen of the Apocalypse",
-    "answers": [
-      "War",
-      "Death",
-      "Famine",
-      [
-        "Conquest",
-        "Pestilence",
-        "Plague"
-      ]
-    ],
-    "explanation": "Conquest (or pestilence), war, famine and death.",
-    "source": "https://en.wikipedia.org/wiki/Four_Horsemen_of_the_Apocalypse",
-    "bankId": "hand-one-of-the-four-horsemen-of-the-apocalypse"
-  },
-  {
-    "id": "2026-12-25-r15",
-    "date": "2026-12-25",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "history",
-    "question": "A President of Brazil since 1985",
-    "answers": [
-      [
-        "Luiz Inácio Lula da Silva",
-        "Luiz Inàcio",
-        "Luiz Inàcio \"Lula\" da Silva",
-        "Luiz Inàcio da Silva",
-        "Lula",
-        "Silva",
-        "da Silva"
-      ],
-      [
-        "Jair Bolsonaro",
-        "Bolsonaro",
-        "Jair Messias Bolsonaro",
-        "President Bolsonaro",
-        "President Jair Bolsonaro"
-      ],
-      [
-        "Dilma Rousseff",
-        "Dilma Larpsseff",
-        "Dilma Vana Rousseff",
-        "Rousseff"
-      ],
-      [
-        "Michel Temer",
-        "Michel Miguel Elias Temer Lulia",
-        "Temer"
-      ],
-      [
-        "Itamar Franco",
-        "Itamar Augusto Cautiero Franco",
-        "Franco"
-      ],
-      [
-        "Fernando Henrique Cardoso",
-        "Cardoso"
-      ],
-      [
-        "Fernando Collor de Mello",
-        "Fernando Collor",
-        "Fernando Affonso Collor de Mello",
-        "Mello",
-        "de Mello"
-      ],
-      [
-        "José Sarney",
-        "Jose Sarney",
-        "Sarney"
-      ],
-      [
-        "João Figueiredo",
-        "João Baptista Figueiredo",
-        "Figueiredo"
-      ]
-    ],
-    "explanation": "9 answers, including Luiz Inácio Lula da Silva, Jair Bolsonaro, Dilma Rousseff, Michel Temer, Itamar Franco, Fernando Henrique Cardoso.",
-    "source": "https://en.wikipedia.org/wiki/President_of_Brazil",
-    "bankId": "office-a-president-of-brazil-since-1985"
-  },
-  {
-    "id": "2026-12-25-r16",
-    "date": "2026-12-25",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film directed by Jordan Peele",
-    "answers": [
-      "Get Out",
-      "Us",
-      "Nope"
-    ],
-    "explanation": "Get Out, Us and Nope.",
-    "source": "https://en.wikipedia.org/wiki/Jordan_Peele_filmography",
-    "bankId": "director-jordan-peele"
-  },
-  {
-    "id": "2026-12-25-r17",
-    "date": "2026-12-25",
-    "round": 17,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film starring Florence Pugh",
-    "answers": [
-      "Oppenheimer",
-      "Black Widow",
-      [
-        "Dune: Part Two",
-        "Dune II",
-        "Dune 2",
-        "Dune Part 2",
-        "Dune Part Two",
-        "Part Two"
-      ],
-      [
-        "Spider-Man: Brand New Day",
-        "Spider-Man 4",
-        "Brand New Day"
-      ],
-      [
-        "Avengers: Doomsday",
-        "Avengers Doomsday",
-        "Marvel's Avengers 5",
-        "Marvel's Avengers: Doomsday"
-      ],
-      "Little Women",
-      [
-        "Thunderbolts*",
-        "*The New Avengers",
-        "The New Avengers",
-        "Thunderbolts",
-        "Thunderbolts*The New Avengers"
-      ],
-      "Midsommar",
-      [
-        "Dune: Part Three",
-        "Dune 3",
-        "Dune: Part 3",
-        "Part Three"
-      ],
-      "Don't Worry Darling",
-      [
-        "The Commuter",
-        "Commuter"
-      ],
-      "Outlaw King",
-      [
-        "Lady Macbeth",
-        "Lady M"
-      ],
-      "The Wonder",
-      "We Live in Time",
-      "Fighting with My Family",
-      "King Lear",
-      "A Good Person",
-      [
-        "The Falling",
-        "Falling"
-      ],
-      "Father of the Bride Part 3"
-    ],
-    "reject": [
-      "Fallen",
-      "Flying",
-      "Dune"
-    ],
-    "explanation": "20 answers, including Oppenheimer, Black Widow, Dune: Part Two, Spider-Man: Brand New Day, Avengers: Doomsday, Little Women.",
-    "source": "https://en.wikipedia.org/wiki/Florence_Pugh",
-    "bankId": "actor-florence-pugh"
+    "explanation": "8 neighbours: DR Congo, Angola, Tanzania, Zimbabwe, Namibia, Botswana, Mozambique and Malawi.",
+    "source": "https://en.wikipedia.org/wiki/Zambia",
+    "bankId": "borders-zambia",
+    "ease": 36.7
   },
   {
     "id": "2026-12-25-r18",
     "date": "2026-12-25",
     "round": 18,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A Mars rover",
+    "category": "music & film",
+    "question": "One of the four main characters in Seinfeld",
     "answers": [
-      "Curiosity",
-      "Zhurong",
-      "Sojourner",
-      "Spirit",
-      "Opportunity",
-      "Perseverance"
+      [
+        "Jerry",
+        "Jerry Seinfeld"
+      ],
+      [
+        "George",
+        "George Costanza"
+      ],
+      [
+        "Elaine",
+        "Elaine Benes"
+      ],
+      [
+        "Kramer",
+        "Cosmo Kramer"
+      ]
     ],
     "reject": [
-      "Pathfinder",
-      "Viking",
-      "InSight",
-      "Ingenuity"
+      "Newman"
     ],
-    "explanation": "Sojourner, Spirit, Opportunity, Curiosity, Perseverance and China's Zhurong.",
-    "source": "https://en.wikipedia.org/wiki/Mars_rover",
-    "bankId": "hand-mars-rover"
+    "explanation": "Jerry, George, Elaine and Kramer.",
+    "source": "https://en.wikipedia.org/wiki/Seinfeld",
+    "bankId": "hand-one-of-the-four-main-characters-in-seinfeld",
+    "ease": 30
   },
   {
     "id": "2026-12-25-r19",
     "date": "2026-12-25",
     "round": 19,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by The Beach Boys",
+    "category": "history",
+    "question": "One of Christopher Columbus's three ships in 1492",
     "answers": [
-      "Pet Sounds",
-      "Smiley Smile",
       [
-        "The Beach Boys Today!",
-        "Today!"
+        "Santa María",
+        "Santa Maria"
       ],
       [
-        "Beach Boys' Party!",
-        "Party!"
+        "Niña",
+        "Nina"
       ],
-      "All Summer Long",
-      "15 Big Ones",
-      "The Beach Boys' Christmas Album",
-      "Little Deuce Coupe",
-      "Surfin' U.S.A.",
-      "20/20",
-      [
-        "Summer Days",
-        "Summer Days (and Summer Nights!!)"
-      ],
-      "Sunflower",
-      "Friends",
-      "Surfer Girl",
-      "Surfin' Safari",
-      "Surf's Up",
-      "Wild Honey",
-      "Shut Down Volume 2",
-      "That's Why God Made the Radio",
-      "Beach Boys Concert",
-      "Carl and the Passions – \"So Tough\"",
-      "Summer in Paradise",
-      "Holland",
-      "The Beach Boys",
-      "Keepin' the Summer Alive",
-      [
-        "The Beach Boys Love You",
-        "Love You"
-      ],
-      "Still Cruisin'",
-      "M.I.U. Album",
-      "L.A.",
-      [
-        "The Beach Boys in Concert",
-        "In Concert"
-      ],
-      "Stars and Stripes Vol. 1",
-      "Live in London",
-      [
-        "Stack-o-Tracks",
-        "Stack-O-Tracks"
-      ],
-      "Endless Summer",
-      [
-        "Best of the Beach Boys",
-        "Best of The Beach Boys"
-      ],
-      [
-        "The Best of the Beach Boys Vol. 3",
-        "Best of The Beach Boys Vol. 3"
-      ],
-      [
-        "Best of the Beach Boys Vol. 2",
-        "Best of The Beach Boys Vol. 2"
-      ],
-      "The Smile Sessions",
-      [
-        "Sounds of Summer: The Very Best of the Beach Boys",
-        "Sounds of Summer: The Very Best of The Beach Boys",
-        "Sounds of Summer",
-        "The Very Best of the Beach Boys"
-      ],
-      [
-        "Good Timin': Live at Knebworth England 1980",
-        "Good Timin'",
-        "Live at Knebworth England 1980"
-      ],
-      "Spirit of America",
-      [
-        "The Greatest Hits – Volume 2: 20 More Good Vibrations",
-        "The Greatest Hits – Volume 2",
-        "20 More Good Vibrations"
-      ],
-      "20 Golden Greats",
-      [
-        "Good Vibrations: Thirty Years of the Beach Boys",
-        "Good Vibrations: Thirty Years of The Beach Boys",
-        "Good Vibrations",
-        "Thirty Years of the Beach Boys"
-      ],
-      [
-        "The Greatest Hits – Volume 1: 20 Good Vibrations",
-        "The Greatest Hits – Volume 1",
-        "20 Good Vibrations"
-      ],
-      [
-        "Lost & Found",
-        "Lost & Found 1961–1962",
-        "Lost & Found!"
-      ],
-      [
-        "The Very Best of the Beach Boys",
-        "The Very Best of The Beach Boys"
-      ],
-      [
-        "Greatest Hits Volume Three: Best of the Brother Years 1970–1986",
-        "Greatest Hits Volume Three",
-        "Best of the Brother Years 1970–1986"
-      ],
-      "The Pet Sounds Sessions",
-      "1967 – Sunshine Tomorrow",
-      [
-        "Ten Years of Harmony",
-        "Ten Years Of Harmony"
-      ],
-      "The Platinum Collection",
-      "Classics Selected by Brian Wilson",
-      "The Warmth of the Sun",
-      "Hawthorne, CA",
-      [
-        "Endless Harmony Soundtrack",
-        "Endless Harmony – Soundtrack"
-      ],
-      "Ultimate Christmas",
-      "The Capitol Years",
-      "Made in California",
-      "Live – The 50th Anniversary Tour",
-      [
-        "The Beach Boys' unreleased and bootleg recordings",
-        "The Beach Boys bootleg recordings"
-      ],
-      [
-        "Feel Flows",
-        "Feel Flows: The Sunflower & Surf's Up Sessions 1969–1971"
-      ],
-      "Sail On Sailor – 1972",
-      "Graduation Day 1966",
-      "The Beach Boys with the Royal Philharmonic Orchestra",
-      [
-        "Good Vibrations – Best of the Beach Boys",
-        "Good Vibrations – Best of The Beach Boys"
-      ],
-      "Made in U.S.A.",
-      "Hits",
-      "Summer Love Songs",
-      "Rarities",
-      "Songs from Here & Back",
-      "Sunshine Dream",
-      "The Original US Singles Collection The Capitol Years 1962–1965",
-      "The Big Beat 1963",
-      "Keep an Eye on Summer – The Beach Boys Sessions 1964",
-      "Live in Sacramento 1964",
-      "Lei'd in Hawaii",
-      "Beach Boys' Party! Uncovered and Unplugged",
-      "Live in Chicago 1965",
-      "Fifty Big Ones",
-      "Good Vibrations",
-      [
-        "The Beach Boys On Tour: 1968",
-        "The Beach Boys On Tour"
-      ]
+      "Pinta"
     ],
-    "reject": [
-      "Greatest Hits Vol. 2",
-      "Live in Boston",
-      "Love Goes"
-    ],
-    "explanation": "82 answers, including Pet Sounds, Smiley Smile, The Beach Boys Today!, Beach Boys' Party!, All Summer Long, 15 Big Ones.",
-    "source": "https://en.wikipedia.org/wiki/The_Beach_Boys_discography",
-    "bankId": "album-the-beach-boys"
+    "explanation": "The Santa María, the Niña and the Pinta.",
+    "source": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus",
+    "bankId": "hand-one-of-christopher-columbuss-three-ships-in-1492",
+    "ease": 21.7
   },
   {
     "id": "2026-12-25-r20",
@@ -1065,69 +763,61 @@
     "round": 20,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "An album by Joni Mitchell",
+    "question": "An album by Metallica",
     "answers": [
-      "Blue",
-      "Court and Spark",
-      "The Hissing of Summer Lawns",
+      "Kill 'Em All",
+      "Master of Puppets",
+      "Ride the Lightning",
       [
-        "Ladies of the Canyon",
-        "RS 6376"
+        "Metallica",
+        "Black Album",
+        "The Black Album"
       ],
-      "Hejira",
       [
-        "Song to a Seagull",
-        "Joni Mitchell"
+        "...And Justice for All",
+        "And Justice for All"
       ],
-      "Clouds",
-      "For the Roses",
-      "Mingus",
-      "Don Juan's Reckless Daughter",
-      "Wild Things Run Fast",
-      "Night Ride Home",
-      "Shadows and Light",
-      "Miles of Aisles",
-      "Both Sides Now",
-      "Taming the Tiger",
-      "Chalk Mark in a Rain Storm",
-      "Dog Eat Dog",
-      "Turbulent Indigo",
-      "Shine",
-      "Travelogue",
-      "Hits",
-      "Amchitka",
-      "Dreamland",
-      "Misses",
-      "Songs of a Prairie Girl",
-      "The Beginning of Survival",
-      "Joni Mitchell at Newport",
+      "Death Magnetic",
+      "Reload",
+      "Load",
+      "St. Anger",
       [
-        "Joni Mitchell Archives – Vol. 1: The Early Years",
-        "Joni Mitchell Archives – Vol. 1: The Early Years (1963–1967)",
-        "Joni Mitchell Archives – Vol. 1",
-        "The Early Years"
+        "Hardwired... to Self-Destruct",
+        "Hardwired… to Self-Destruct",
+        "Hardwired…to Self-Destruct"
       ],
-      "The Reprise Albums",
+      "Garage Inc.",
+      "72 Seasons",
+      "S&M",
       [
-        "Joni Mitchell Archives – Vol. 2: The Reprise Years",
-        "Archives – Volume 2: The Reprise Years",
-        "Joni Mitchell Archives – Vol. 2",
-        "The Reprise Years"
+        "Live Shit: Binge & Purge",
+        "Live Shit",
+        "Binge & Purge"
       ],
-      "Live at Canterbury House – 1967",
-      "Early Joni – 1963",
-      "Live at Carnegie Hall – 1969",
+      "Lulu",
+      "Cunning Stunts",
       [
-        "The Asylum Albums",
-        "The Asylum Albums (1972–1975)"
-      ]
+        "S&M2",
+        "S&M²"
+      ],
+      "Live at Grimey's",
+      "The Metallica Collection",
+      "Limited-Edition Vinyl Box Set",
+      "The Good, the Bad & the Live",
+      [
+        "Metallica: Through the Never",
+        "Through the Never (Music from the Motion Picture)",
+        "Through the Never"
+      ],
+      "The 30th Anniversary Celebration"
     ],
     "reject": [
-      "Blur",
-      "Live at Carnegie Hall 1963"
+      "Stage",
+      "Loud"
     ],
-    "explanation": "35 answers, including Blue, Court and Spark, The Hissing of Summer Lawns, Ladies of the Canyon, Hejira, Song to a Seagull.",
-    "source": "https://en.wikipedia.org/wiki/Joni_Mitchell_discography",
-    "bankId": "album-joni-mitchell"
+    "explanation": "23 answers, including Kill 'Em All, Master of Puppets, Ride the Lightning, Metallica, ...And Justice for All, Death Magnetic.",
+    "source": "https://en.wikipedia.org/wiki/Metallica_discography",
+    "bankId": "album-metallica",
+    "ease": 12.7
   }
 ]

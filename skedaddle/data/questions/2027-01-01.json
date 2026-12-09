@@ -4,114 +4,21 @@
     "date": "2027-01-01",
     "round": 1,
     "difficulty": "easy",
-    "category": "art & design",
-    "question": "A painting by Leonardo da Vinci",
+    "category": "food & drink",
+    "question": "An ingredient in a BLT",
     "answers": [
-      [
-        "Mona Lisa",
-        "The Mona Lisa",
-        "La Joconde",
-        "La Gioconda",
-        "Monna Lisa"
-      ],
-      [
-        "Lady with an Ermine",
-        "Portrait of Cecilia Gallerani",
-        "The Lady with an Ermine",
-        "La dama"
-      ],
-      [
-        "Salvator Mundi",
-        "Salvator Mundi Leonardo"
-      ],
-      [
-        "Ginevra de' Benci",
-        "'Ginevra de’ Benci' Portrait",
-        "Portrait of Ginevra de' Benci"
-      ],
-      [
-        "The Virgin and Child with Saint Anne",
-        "The Virgin and Child with St Anne",
-        "The Virgin and Child with St. Anne"
-      ],
-      [
-        "Benois Madonna",
-        "Madonna and Child with Flowers"
-      ],
-      [
-        "La Belle Ferronnière",
-        "Portrait of a Woman",
-        "La belle ferronnière",
-        "Portrait of a Lady from the Court of Milan"
-      ],
-      [
-        "Saint John the Baptist",
-        "John the Baptist",
-        "St John the Baptist",
-        "St. John the Baptist"
-      ],
-      "Adoration of the Magi",
-      [
-        "Annunciation",
-        "The Annunciation",
-        "Annunciation of San Martino"
-      ],
-      [
-        "Madonna of the Carnation",
-        "Madonna with Child",
-        "The Madonna of the Carnation",
-        "Madonna with Vase",
-        "Virgin with Flower"
-      ],
-      [
-        "The Baptism of Christ",
-        "Baptism of Christ"
-      ],
-      "Madonna Litta",
-      "Portrait of a Musician",
-      [
-        "The Battle of Anghiari",
-        "The Battle of Anghiari 1505",
-        "The Battle of Anghiari 1505.",
-        "The Battle of Anghiari Leonardo"
-      ],
-      [
-        "Saint Jerome in the Wilderness",
-        "St Jerome in the Wilderness",
-        "St. Jerome in the Wilderness",
-        "Saint Jerome in the Wilderness Leonardo"
-      ],
-      [
-        "La Bella Principessa",
-        "Portrait of a Young Fiancée",
-        "Portrait of a Young Fiancee"
-      ],
-      [
-        "Leda and the Swan",
-        "Leda and the Swan Leonardo",
-        "Spiridon Leda"
-      ],
-      [
-        "La Scapigliata",
-        "Head of a Woman"
-      ],
-      "Isleworth Mona Lisa",
-      "Sala delle Asse",
-      "Tavola Doria",
-      [
-        "The Holy Infants Embracing",
-        "The Infant Christ and Saint John Embracing",
-        "Holy Infants Embracing"
-      ],
-      "Head of Christ"
+      "Tomato",
+      "Lettuce",
+      "Bacon"
     ],
     "reject": [
-      "Bardi Madonna",
-      "Portrait of a Man"
+      "Ham",
+      "Cheese"
     ],
-    "explanation": "25 answers, including Mona Lisa, Lady with an Ermine, Salvator Mundi, Ginevra de' Benci, The Virgin and Child with Saint Anne, Benois Madonna.",
-    "source": "https://en.wikipedia.org/wiki/List_of_works_by_Leonardo_da_Vinci",
-    "bankId": "painter-leonardo-da-vinci"
+    "explanation": "Bacon, lettuce and tomato.",
+    "source": "https://en.wikipedia.org/wiki/BLT",
+    "bankId": "hand-ingredient-in-a-blt",
+    "ease": 99
   },
   {
     "id": "2027-01-01-r02",
@@ -119,7 +26,372 @@
     "round": 2,
     "difficulty": "easy",
     "category": "geography",
-    "question": "A country that borders Belgium",
+    "question": "A country that uses the euro",
+    "answers": [
+      [
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
+      ],
+      [
+        "Italy",
+        "Italia",
+        "ITA",
+        "Italian Republic",
+        "Republic of Italy",
+        "IT"
+      ],
+      [
+        "Germany",
+        "Federal Republic of Germany",
+        "FRG",
+        "BRD",
+        "DE",
+        "DEU",
+        "GER"
+      ],
+      [
+        "Finland",
+        "Suomi",
+        "Finnia",
+        "Land of Thousand Lakes",
+        "Republic of Finland",
+        "Republiken Finland",
+        "Suomen tasavalta",
+        "FI",
+        "FIN"
+      ],
+      [
+        "Spain",
+        "ES",
+        "Kingdom of Spain",
+        "ESP"
+      ],
+      [
+        "Belgium",
+        "BEL",
+        "BE",
+        "Kingdom of Belgium"
+      ],
+      [
+        "Greece",
+        "GR",
+        "Hellas",
+        "Hellenic Republic",
+        "Greek Republic",
+        "GRC",
+        "GRE",
+        "Ellada"
+      ],
+      [
+        "Portugal",
+        "República Portuguesa",
+        "POR",
+        "Portuguese Republic",
+        "PT",
+        "PRT"
+      ],
+      [
+        "Austria",
+        "Republic of Austria",
+        "AT",
+        "AUT"
+      ],
+      [
+        "Bulgaria",
+        "Republic of Bulgaria",
+        "BG",
+        "BGR",
+        "BUL",
+        "Bulgarian Republic"
+      ],
+      [
+        "Croatia",
+        "RH",
+        "HR",
+        "Republic of Croatia",
+        "CRO",
+        "HRV"
+      ],
+      [
+        "Estonia",
+        "Estland",
+        "Eesti Vabariik",
+        "Republic of Estonia",
+        "EE",
+        "EST",
+        "Eesti"
+      ],
+      [
+        "Lithuania",
+        "LT",
+        "LTU",
+        "Lietuvos Respublika",
+        "LR",
+        "Republic of Lithuania"
+      ],
+      [
+        "Vatican City",
+        "Vatican",
+        "Holy See",
+        "VA",
+        "VAT",
+        "Civitas Vaticana",
+        "The Vatican",
+        "Papal State",
+        "Città del Vaticano",
+        "State of Vatican City",
+        "Stato della Città del Vaticano",
+        "Status Civitatis Vaticanae",
+        "Vatican City State"
+      ],
+      [
+        "Ireland",
+        "Republic of Ireland",
+        "IR",
+        "Southern Ireland",
+        "IRL",
+        "Irish Republic",
+        "IE",
+        "Hibernia",
+        "Irlandia",
+        "Irlanda",
+        "Éire"
+      ],
+      [
+        "Slovakia",
+        "SVK",
+        "SK",
+        "SR",
+        "Slovak Republic"
+      ],
+      [
+        "Latvia",
+        "LAT",
+        "LV",
+        "Latveja",
+        "Latvejas Republika",
+        "Latvian Republic",
+        "Latvija",
+        "Latvijas Republika",
+        "Leţmо̄",
+        "Leţmо̄ Vabāmо̄",
+        "Republic of Latvia",
+        "LVA"
+      ],
+      [
+        "Luxembourg",
+        "LU",
+        "LUX",
+        "Grand Duchy of Luxembourg",
+        "Luxemburg"
+      ],
+      [
+        "Andorra",
+        "AND",
+        "AD",
+        "Principality of Andorra",
+        "Principality of the Valleys of Andorra"
+      ],
+      [
+        "Slovenia",
+        "SI",
+        "Slovenija",
+        "Republika Slovenija",
+        "Republic of Slovenia",
+        "SLO",
+        "SVN"
+      ],
+      [
+        "Cyprus",
+        "Republic of Cyprus",
+        "Greek Administration of Southern Cyprus",
+        "Greek Cypriot State",
+        "CY",
+        "CYP"
+      ],
+      [
+        "Malta",
+        "Republic of Malta",
+        "MLT",
+        "MT"
+      ],
+      [
+        "Montenegro",
+        "Republic of Montenegro",
+        "ME",
+        "MNE",
+        "Cernogoria"
+      ],
+      [
+        "Monaco",
+        "MC",
+        "MCO",
+        "Fort-Hercule",
+        "Mùnegu",
+        "Principality and Diocese of Monaco",
+        "Principality of Monaco",
+        "Principato di Monaco",
+        "Principatu de Mu̍negu",
+        "Prinçipatu de Mùnegu",
+        "Principauté de Monaco",
+        "MON"
+      ],
+      [
+        "San Marino",
+        "SM",
+        "Most Serene Republic of San Marino",
+        "SMR"
+      ],
+      [
+        "Kosovo",
+        "Republic of Kosovo",
+        "RKS",
+        "Kosova",
+        "KOS",
+        "KV",
+        "XK",
+        "XKX"
+      ],
+      [
+        "Netherlands",
+        "Kingdom of the Netherlands",
+        "Holland",
+        "The Netherlands",
+        "Koninkrijk der Nederlanden",
+        "Reino Hulandes",
+        "the Netherlands",
+        "NL",
+        "Nederlanden",
+        "NED",
+        "Kingdom of Netherlands"
+      ]
+    ],
+    "reject": [
+      "Australia",
+      "Iceland",
+      "Erie",
+      "England",
+      "Austin",
+      "Asturias"
+    ],
+    "explanation": "27 answers, including France, Italy, Germany, Finland, Spain, Belgium.",
+    "source": "https://en.wikipedia.org/wiki/Euro",
+    "bankId": "org-a-country-that-uses-the-euro",
+    "ease": 96
+  },
+  {
+    "id": "2027-01-01-r03",
+    "date": "2027-01-01",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "history",
+    "question": "A Labour prime minister",
+    "answers": [
+      [
+        "Tony Blair",
+        "Blair"
+      ],
+      [
+        "Gordon Brown",
+        "Brown"
+      ],
+      [
+        "Keir Starmer",
+        "Starmer"
+      ],
+      [
+        "Clement Attlee",
+        "Attlee"
+      ],
+      [
+        "Harold Wilson",
+        "Wilson"
+      ],
+      [
+        "James Callaghan",
+        "Callaghan"
+      ],
+      [
+        "Ramsay MacDonald",
+        "MacDonald"
+      ]
+    ],
+    "reject": [
+      "Neil Kinnock",
+      "Jeremy Corbyn",
+      "Michael Foot"
+    ],
+    "explanation": "Tony Blair, Gordon Brown, Keir Starmer, Clement Attlee, Harold Wilson, James Callaghan and Ramsay MacDonald.",
+    "source": "https://en.wikipedia.org/wiki/Labour_Party_(UK)",
+    "bankId": "hand-labour-prime-minister",
+    "ease": 94.7
+  },
+  {
+    "id": "2027-01-01-r04",
+    "date": "2027-01-01",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "ideas & mind",
+    "question": "A co-founder of Microsoft",
+    "answers": [
+      [
+        "Bill Gates",
+        "Gates"
+      ],
+      [
+        "Paul Allen",
+        "Allen"
+      ]
+    ],
+    "reject": [
+      "Steve Jobs",
+      "Steve Ballmer"
+    ],
+    "explanation": "Bill Gates and Paul Allen, in 1975.",
+    "source": "https://en.wikipedia.org/wiki/Microsoft",
+    "bankId": "hand-co-founder-of-microsoft",
+    "ease": 92.7
+  },
+  {
+    "id": "2027-01-01-r05",
+    "date": "2027-01-01",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "words",
+    "question": "A country where Romanian is an official language",
+    "answers": [
+      [
+        "Romania",
+        "Roumania",
+        "Rumania",
+        "RO",
+        "ROU",
+        "Ro",
+        "România"
+      ],
+      [
+        "Moldova",
+        "MD",
+        "Republic of Moldova",
+        "MDA"
+      ]
+    ],
+    "explanation": "Romania and Moldova.",
+    "source": "https://en.wikipedia.org/wiki/Romanian_language",
+    "bankId": "language-romanian",
+    "ease": 91.3
+  },
+  {
+    "id": "2027-01-01-r06",
+    "date": "2027-01-01",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "geography",
+    "question": "A country that borders Netherlands",
     "answers": [
       [
         "France",
@@ -139,1024 +411,441 @@
         "GER"
       ],
       [
-        "Luxembourg",
-        "LU",
-        "LUX",
-        "Grand Duchy of Luxembourg",
-        "Luxemburg"
-      ],
-      [
-        "Netherlands",
-        "Kingdom of the Netherlands",
-        "Holland",
-        "The Netherlands",
-        "Koninkrijk der Nederlanden",
-        "Reino Hulandes",
-        "the Netherlands",
-        "NL",
-        "Nederlanden",
-        "NED",
-        "Kingdom of Netherlands"
+        "Belgium",
+        "BEL",
+        "BE",
+        "Kingdom of Belgium"
       ]
     ],
-    "explanation": "4 neighbours: France, Germany, Luxembourg and Netherlands.",
-    "source": "https://en.wikipedia.org/wiki/Belgium",
-    "bankId": "borders-belgium"
-  },
-  {
-    "id": "2027-01-01-r03",
-    "date": "2027-01-01",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "words",
-    "question": "A country where Italian is an official language",
-    "answers": [
-      [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
-      ],
-      [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
-      ],
-      [
-        "Vatican City",
-        "Vatican",
-        "Holy See",
-        "VA",
-        "VAT",
-        "Civitas Vaticana",
-        "The Vatican",
-        "Papal State",
-        "Città del Vaticano",
-        "State of Vatican City",
-        "Stato della Città del Vaticano",
-        "Status Civitatis Vaticanae",
-        "Vatican City State"
-      ],
-      [
-        "San Marino",
-        "SM",
-        "Most Serene Republic of San Marino",
-        "SMR"
-      ]
-    ],
-    "explanation": "Italy, Switzerland, Vatican City and San Marino.",
-    "source": "https://en.wikipedia.org/wiki/Italian_language",
-    "bankId": "language-italian"
-  },
-  {
-    "id": "2027-01-01-r04",
-    "date": "2027-01-01",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A German car maker",
-    "answers": [
-      [
-        "Volkswagen",
-        "VW"
-      ],
-      [
-        "Mercedes-Benz",
-        "Mercedes"
-      ],
-      "BMW",
-      "Audi",
-      "Porsche",
-      "Opel",
-      "Wartburg",
-      "Trabant",
-      "Maybach",
-      "Borgward",
-      "Smart"
-    ],
-    "reject": [
-      "Volvo",
-      "Vauxhall"
-    ],
-    "explanation": "11 answers, including Volkswagen, Mercedes-Benz, BMW, Audi, Porsche, Opel.",
-    "source": "https://en.wikipedia.org/wiki/Automotive_industry_in_Germany",
-    "bankId": "hand-german-car-maker"
-  },
-  {
-    "id": "2027-01-01-r05",
-    "date": "2027-01-01",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "words",
-    "question": "A letter in the NATO phonetic alphabet",
-    "answers": [
-      "India",
-      "November",
-      "Lima",
-      "Quebec",
-      "Golf",
-      "Hotel",
-      "X-ray",
-      "Tango",
-      "Echo",
-      "Uniform",
-      "Foxtrot",
-      "Yankee",
-      "Romeo",
-      "Alfa",
-      "Bravo",
-      "Charlie",
-      "Delta",
-      "Juliett",
-      "Kilo",
-      "Mike",
-      "Oscar",
-      "Papa",
-      "Sierra",
-      "Victor",
-      "Whiskey",
-      "Zulu"
-    ],
-    "explanation": "Alfa, Bravo, Charlie… through to Zulu.",
-    "source": "https://en.wikipedia.org/wiki/NATO_phonetic_alphabet",
-    "bankId": "hand-letter-in-the-nato-phonetic-alphabet"
-  },
-  {
-    "id": "2027-01-01-r06",
-    "date": "2027-01-01",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A country that has won the Rugby World Cup",
-    "answers": [
-      [
-        "Australia",
-        "Wallabies"
-      ],
-      [
-        "South Africa",
-        "Springboks"
-      ],
-      [
-        "New Zealand",
-        "All Blacks"
-      ],
-      "England"
-    ],
-    "reject": [
-      "Wales",
-      "France",
-      "Ireland"
-    ],
-    "explanation": "Only four: New Zealand, South Africa, Australia and England (2003).",
-    "source": "https://en.wikipedia.org/wiki/Rugby_World_Cup",
-    "bankId": "hand-country-that-has-won-the-rugby-world-cup"
+    "explanation": "3 neighbours: France, Germany and Belgium.",
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_the_Netherlands",
+    "bankId": "borders-netherlands",
+    "ease": 89.7
   },
   {
     "id": "2027-01-01-r07",
     "date": "2027-01-01",
     "round": 7,
     "difficulty": "medium",
-    "category": "ideas & mind",
-    "question": "One of Jesus's twelve apostles",
+    "category": "music & film",
+    "question": "A film starring Robin Williams",
     "answers": [
+      "Dead Poets Society",
+      "Good Will Hunting",
+      "Jumanji",
       [
-        "Judas Iscariot",
-        "Judas"
+        "A.I. Artificial Intelligence",
+        "A.I.",
+        "AI",
+        "Artificial Intelligence",
+        "A.I.: Artificial Intelligence",
+        "Artificial Intelligence: A.I."
       ],
-      "Andrew",
-      "Philip",
-      "Matthias",
+      "Night at the Museum",
+      "Mrs. Doubtfire",
+      "Good Morning, Vietnam",
       [
-        "Thaddeus",
-        "Jude",
-        "Judas Thaddaeus",
-        "Thaddaeus"
+        "Night at the Museum: Battle of the Smithsonian",
+        "Night at the Museum 2",
+        "Night at the Museum",
+        "Battle of the Smithsonian"
+      ],
+      "Insomnia",
+      "Hook",
+      [
+        "Night at the Museum: Secret of the Tomb",
+        "Night at the Museum",
+        "Secret of the Tomb"
+      ],
+      "What Dreams May Come",
+      "Awakenings",
+      [
+        "The Fisher King",
+        "Fisher King"
+      ],
+      "August Rush",
+      "One Hour Photo",
+      "Bicentennial Man",
+      [
+        "The Birdcage",
+        "Birdcage"
       ],
       [
-        "Peter",
-        "Simon Peter"
-      ],
-      "James",
-      "John",
-      [
-        "Bartholomew",
-        "Nathanael"
+        "The Adventures of Baron Munchausen",
+        "Adventures of Baron Munchausen"
       ],
       [
-        "Thomas",
-        "Doubting Thomas"
+        "The Butler",
+        "Butler",
+        "Lee Daniels' The Butler"
+      ],
+      "Deconstructing Harry",
+      [
+        "The Big Wedding",
+        "The Wedding",
+        "Big Wedding",
+        "Gently Down the Stream"
+      ],
+      "Popeye",
+      "Patch Adams",
+      "RV",
+      "Flubber",
+      "Jack",
+      "To Wong Foo, Thanks for Everything! Julie Newmar",
+      "World's Greatest Dad",
+      "Nine Months",
+      [
+        "The World According to Garp",
+        "World According to Garp"
+      ],
+      "License to Wed",
+      "Dead Again",
+      "Moscow on the Hudson",
+      "Hamlet",
+      "Cadillac Man",
+      "Old Dogs",
+      "Noel",
+      "Man of the Year",
+      [
+        "The Final Cut",
+        "Final Cut"
       ],
       [
-        "Matthew",
-        "Levi"
+        "The Angriest Man in Brooklyn",
+        "92 Minutes",
+        "Angriest Man in Brooklyn"
+      ],
+      "Jakob the Liar",
+      "Fathers' Day",
+      "Toys",
+      "Death to Smoochy",
+      [
+        "The Big White",
+        "Big White"
       ],
       [
-        "Simon",
-        "Simon the Zealot"
-      ]
+        "The Secret Agent",
+        "Secret Agent",
+        "Joseph Conrad's The Secret Agent"
+      ],
+      "Club Paradise",
+      [
+        "A Merry Friggin' Christmas",
+        "A Merry Christmas Miracle",
+        "Merry Friggin' Christmas"
+      ],
+      [
+        "The Aristocrats",
+        "Aristocrats"
+      ],
+      "House of D",
+      "Being Human",
+      "Boulevard",
+      [
+        "The Night Listener",
+        "Night Listener"
+      ],
+      [
+        "The Prince and the Pauper",
+        "Crossed Swords",
+        "Prince and the Pauper"
+      ],
+      "Shrink",
+      [
+        "The Face of Love",
+        "Face of Love"
+      ],
+      [
+        "The Best of Times",
+        "Best of Times"
+      ],
+      [
+        "The Survivors",
+        "Survivors"
+      ],
+      "Shakes the Clown",
+      [
+        "Dear America: Letters Home from Vietnam",
+        "Dear America",
+        "Letters Home from Vietnam"
+      ],
+      "Waking Sleeping Beauty",
+      "Seize the Day",
+      "Junket Whore",
+      [
+        "Can I Do It... 'Til I Need Glasses?",
+        "Can I Do It 'Till I Need Glasses?"
+      ],
+      "Certifiably Jonathan",
+      "Dreams with Sharp Teeth",
+      "Stage Left",
+      "Who Is Harry Nilsson (And Why Is Everybody Talkin' About Him)?",
+      "I'm from Hollywood",
+      [
+        "Richard Pryor: Omit the Logic",
+        "Richard Pryor",
+        "Omit the Logic"
+      ],
+      "Altman"
     ],
-    "reject": [
-      "Paul",
-      "Mark",
-      "Luke"
-    ],
-    "explanation": "Peter, Andrew, James, John, Philip, Bartholomew, Thomas, Matthew, James, Thaddeus, Simon and Judas, later replaced by Matthias.",
-    "source": "https://en.wikipedia.org/wiki/Apostles_in_the_New_Testament",
-    "bankId": "hand-one-of-jesuss-twelve-apostles"
+    "explanation": "72 answers, including Dead Poets Society, Good Will Hunting, Jumanji, A.I. Artificial Intelligence, Night at the Museum, Mrs. Doubtfire.",
+    "source": "https://en.wikipedia.org/wiki/Robin_Williams",
+    "bankId": "actor-robin-williams",
+    "ease": 87.3
   },
   {
     "id": "2027-01-01-r08",
     "date": "2027-01-01",
     "round": 8,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A film starring Anne Hathaway",
+    "category": "science",
+    "question": "A planet you can see without a telescope",
     "answers": [
-      "Interstellar",
-      "Brokeback Mountain",
-      "Alice in Wonderland",
-      [
-        "The Dark Knight Rises",
-        "Dark Knight Rises"
-      ],
-      [
-        "The Odyssey",
-        "Odyssey"
-      ],
-      "The Devil Wears Prada",
-      [
-        "Alice Through the Looking Glass",
-        "Through the Looking Glass",
-        "Alice in Wonderland 2"
-      ],
-      [
-        "Les Misérables",
-        "Les Miserables",
-        "Miserables",
-        "Misérables"
-      ],
-      "Valentine's Day",
-      [
-        "The Princess Diaries",
-        "Princess Diaries"
-      ],
-      [
-        "Ocean's 8",
-        "Ocean's Eight",
-        "Oceans 8",
-        "Oceans Eight"
-      ],
-      [
-        "The Intern",
-        "Intern"
-      ],
-      "Get Smart",
-      "Bride Wars",
-      [
-        "The Princess Diaries 2: Royal Engagement",
-        "Princess Diaries 2: Royal Engagement",
-        "The Princess Diaries 2",
-        "Royal Engagement"
-      ],
-      [
-        "Don Jon",
-        "Don Juan",
-        "Don John",
-        "Don Jon's Addiction"
-      ],
-      [
-        "Love & Other Drugs",
-        "Love and Other Drugs",
-        "Love And Other Drugs"
-      ],
-      "Becoming Jane",
-      "The Devil Wears Prada 2",
-      [
-        "The Witches",
-        "Witches",
-        "Roald Dahl's The Witches"
-      ],
-      "One Day",
-      "Rachel Getting Married",
-      [
-        "The End of Oak Street",
-        "Flowervale Street"
-      ],
-      [
-        "The Hustle",
-        "Nasty Women"
-      ],
-      "Ella Enchanted",
-      [
-        "Dark Waters",
-        "Dry Run"
-      ],
-      "Passengers",
-      "Serenity",
-      "Verity",
-      "Havoc",
-      "The Idea of You",
-      "Colossal",
-      "Locked Down",
-      "Armageddon Time",
-      "Nicholas Nickleby",
-      "She Came to Me",
-      "Mother Mary",
-      "The Last Thing He Wanted",
-      [
-        "Mothers' Instinct",
-        "Mothers’ Instinct"
-      ],
-      [
-        "The Other Side of Heaven",
-        "Other Side of Heaven"
-      ],
-      "Eileen",
-      "Song One",
-      [
-        "Get Smart's Bruce and Lloyd: Out of Control",
-        "Get Smart's Bruce and Lloyd Out of Control",
-        "Get Smart's Bruce and Lloyd",
-        "Out of Control"
-      ],
-      "Alone at Dawn",
-      [
-        "Valentino: The Last Emperor",
-        "The Last Emperor"
-      ]
+      "Mars",
+      "Venus",
+      "Jupiter",
+      "Saturn",
+      "Mercury"
     ],
     "reject": [
-      "Dark Matter",
-      "Mother's Day"
+      "Neptune"
     ],
-    "explanation": "45 answers, including Interstellar, Brokeback Mountain, Alice in Wonderland, The Dark Knight Rises, The Odyssey, The Devil Wears Prada.",
-    "source": "https://en.wikipedia.org/wiki/Anne_Hathaway",
-    "bankId": "actor-anne-hathaway"
+    "explanation": "Mercury, Venus, Mars, Jupiter and Saturn.",
+    "source": "https://en.wikipedia.org/wiki/Classical_planet",
+    "bankId": "hand-planet-you-can-see-without-a-telescope",
+    "ease": 85
   },
   {
     "id": "2027-01-01-r09",
     "date": "2027-01-01",
     "round": 9,
     "difficulty": "medium",
-    "category": "history",
-    "question": "A leader at the Yalta Conference",
+    "category": "nature",
+    "question": "A species of penguin",
     "answers": [
       [
-        "Joseph Stalin",
-        "Stalin"
+        "Emperor penguin",
+        "Emperor"
       ],
       [
-        "Winston Churchill",
-        "Churchill"
+        "King penguin",
+        "King"
       ],
       [
-        "Franklin D. Roosevelt",
-        "Roosevelt",
-        "FDR",
-        "Franklin Roosevelt"
+        "Adélie penguin",
+        "Adelie"
+      ],
+      [
+        "African penguin",
+        "Jackass penguin"
+      ],
+      [
+        "Gentoo penguin",
+        "Gentoo"
+      ],
+      [
+        "Little penguin",
+        "Little blue penguin",
+        "Fairy penguin",
+        "Blue penguin"
+      ],
+      [
+        "Humboldt penguin",
+        "Humboldt"
+      ],
+      [
+        "Chinstrap penguin",
+        "Chinstrap"
+      ],
+      [
+        "Magellanic penguin",
+        "Magellanic"
+      ],
+      "Yellow-eyed penguin",
+      [
+        "Macaroni penguin",
+        "Macaroni"
+      ],
+      "Royal penguin",
+      "Fiordland penguin",
+      "Snares penguin",
+      "Erect-crested penguin",
+      [
+        "Rockhopper penguin",
+        "Rockhopper"
+      ],
+      [
+        "Galápagos penguin",
+        "Galapagos"
       ]
     ],
-    "reject": [
-      "Truman",
-      "Hitler",
-      "Attlee"
-    ],
-    "explanation": "Churchill, Roosevelt and Stalin, in February 1945.",
-    "source": "https://en.wikipedia.org/wiki/Yalta_Conference",
-    "bankId": "hand-leader-at-the-yalta-conference"
+    "explanation": "17 answers, including Emperor penguin, King penguin, Adélie penguin, African penguin, Gentoo penguin, Little penguin.",
+    "source": "https://en.wikipedia.org/wiki/Penguin",
+    "bankId": "hand-species-of-penguin",
+    "ease": 80
   },
   {
     "id": "2027-01-01-r10",
     "date": "2027-01-01",
     "round": 10,
     "difficulty": "medium",
-    "category": "words",
-    "question": "A Romance language",
+    "category": "geography",
+    "question": "A country that borders Belarus",
     "answers": [
-      "Spanish",
-      "Portuguese",
-      "French",
-      "Italian",
-      "Romanian",
-      "Catalan",
-      "Galician",
-      "Occitan",
-      "Romansh",
-      "Sardinian",
-      "Corsican",
-      "Walloon",
-      "Friulian",
-      "Aromanian"
+      [
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
+      ],
+      [
+        "Poland",
+        "POL",
+        "Polonia",
+        "Republic of Poland",
+        "PL"
+      ],
+      [
+        "Ukraine",
+        "Ukrainia",
+        "Ukraina",
+        "Ukr.",
+        "Ukraïna",
+        "UA",
+        "UKR"
+      ],
+      [
+        "Lithuania",
+        "LT",
+        "LTU",
+        "Lietuvos Respublika",
+        "LR",
+        "Republic of Lithuania"
+      ],
+      [
+        "Latvia",
+        "LAT",
+        "LV",
+        "Latveja",
+        "Latvejas Republika",
+        "Latvian Republic",
+        "Latvija",
+        "Latvijas Republika",
+        "Leţmо̄",
+        "Leţmо̄ Vabāmо̄",
+        "Republic of Latvia",
+        "LVA"
+      ]
     ],
-    "reject": [
-      "Latin",
-      "English",
-      "Greek"
-    ],
-    "explanation": "14 answers, including Spanish, Portuguese, French, Italian, Romanian, Catalan.",
-    "source": "https://en.wikipedia.org/wiki/Romance_languages",
-    "bankId": "hand-romance-language"
+    "explanation": "5 neighbours: Russia, Poland, Ukraine, Lithuania and Latvia.",
+    "source": "https://en.wikipedia.org/wiki/Belarus",
+    "bankId": "borders-belarus",
+    "ease": 75
   },
   {
     "id": "2027-01-01-r11",
     "date": "2027-01-01",
     "round": 11,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Serbia",
+    "category": "sport & games",
+    "question": "A men's golf major",
     "answers": [
       [
-        "Albania",
-        "AL",
-        "Republic of Albania",
-        "People's Republic of Albania",
-        "People's Socialist Republic of Albania",
-        "Republika Popullore e Shqiperise",
-        "Republika Popullore Socialiste e Shqiperise",
-        "Shqipërisë",
-        "ALB",
-        "Republika e Shqipërisë"
+        "The Open Championship",
+        "The Open",
+        "Open Championship",
+        "British Open"
       ],
       [
-        "Bulgaria",
-        "Republic of Bulgaria",
-        "BG",
-        "BGR",
-        "BUL",
-        "Bulgarian Republic"
+        "PGA Championship",
+        "PGA"
       ],
       [
-        "Hungary",
-        "HU",
-        "HUN"
+        "The Masters",
+        "Masters",
+        "Masters Tournament"
       ],
       [
-        "Croatia",
-        "RH",
-        "HR",
-        "Republic of Croatia",
-        "CRO",
-        "HRV"
-      ],
-      [
-        "Romania",
-        "Roumania",
-        "Rumania",
-        "RO",
-        "ROU",
-        "Ro",
-        "România"
-      ],
-      [
-        "Bosnia and Herzegovina",
-        "Bosnia",
-        "B&H",
-        "Bosnia & Herzegovina",
-        "Bosnia and Hercegovina",
-        "Bosnia-Herzegovina",
-        "BiH"
-      ],
-      [
-        "North Macedonia",
-        "Macedonia",
-        "NM",
-        "MK",
-        "Makedonia",
-        "MKD",
-        "Former Yugoslav Republic of Macedonia",
-        "FYR Macedonia",
-        "Republic of Macedonia",
-        "Republic of North Macedonia"
-      ],
-      [
-        "Montenegro",
-        "Republic of Montenegro",
-        "ME",
-        "MNE",
-        "Cernogoria"
-      ],
-      [
-        "Kosovo",
-        "Republic of Kosovo",
-        "RKS",
-        "Kosova",
-        "KOS",
-        "KV",
-        "XK",
-        "XKX"
+        "US Open",
+        "U.S. Open"
       ]
     ],
     "reject": [
-      "Albany"
+      "Ryder Cup"
     ],
-    "explanation": "9 neighbours: Albania, Bulgaria, Hungary, Croatia, Romania, Bosnia and Herzegovina and 3 more.",
-    "source": "https://en.wikipedia.org/wiki/Serbia",
-    "bankId": "borders-serbia"
+    "explanation": "The Masters, the US Open, the Open Championship and the PGA Championship.",
+    "source": "https://en.wikipedia.org/wiki/Men's_major_golf_championships",
+    "bankId": "hand-mens-golf-major",
+    "ease": 70
   },
   {
     "id": "2027-01-01-r12",
     "date": "2027-01-01",
     "round": 12,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film directed by Orson Welles",
+    "category": "words",
+    "question": "A day of the week named after a Norse god",
     "answers": [
-      "Citizen Kane",
-      "Touch of Evil",
-      [
-        "The Lady from Shanghai",
-        "Lady from Shanghai"
-      ],
-      [
-        "The Magnificent Ambersons",
-        "Magnificent Ambersons"
-      ],
-      [
-        "The Stranger",
-        "Stranger"
-      ],
-      [
-        "The Trial",
-        "Trial"
-      ],
-      [
-        "Mr. Arkadin",
-        "Confidential Report"
-      ],
-      [
-        "Chimes at Midnight",
-        "Falstaff"
-      ],
-      "Othello",
-      "Macbeth",
-      [
-        "F for Fake",
-        "Verites et Mensonges",
-        "Vérités et Mensonges"
-      ],
-      [
-        "The Other Side of the Wind",
-        "Other Side of the Wind"
-      ],
-      "Journey into Fear",
-      "Too Much Johnson",
-      [
-        "The Immortal Story",
-        "Immortal Story",
-        "Une histoire immortelle"
-      ],
-      [
-        "The Hearts of Age",
-        "Hearts of Age"
-      ],
-      [
-        "Black Magic",
-        "Cagliostro"
-      ],
-      "Citizen Kane trailer",
-      [
-        "The Fountain of Youth",
-        "Fountain of Youth"
-      ],
-      "Filming Othello",
-      [
-        "The Miracle of St. Anne",
-        "Miracle of St. Anne"
-      ],
-      [
-        "The Spirit of Charles Lindbergh",
-        "Spirit of Charles Lindbergh"
-      ],
-      [
-        "In the Land of Don Quixote",
-        "Nella terra di Don Chisciotte"
-      ],
-      "Three Cases of Murder",
-      "Portrait of Gina",
-      "Twelfth Night",
-      [
-        "One Man Band",
-        "Orson's Bag"
-      ],
-      "Magic Trick",
-      "Vienna"
+      "Tuesday",
+      "Thursday",
+      "Friday",
+      "Wednesday"
     ],
     "reject": [
-      "Blackmail",
-      "Miracle at St. Anna"
+      "Saturday",
+      "Sunday",
+      "Monday"
     ],
-    "explanation": "29 answers, including Citizen Kane, Touch of Evil, The Lady from Shanghai, The Magnificent Ambersons, The Stranger, The Trial.",
-    "source": "https://en.wikipedia.org/wiki/Orson_Welles_filmography",
-    "bankId": "director-orson-welles"
+    "explanation": "Tuesday (Týr), Wednesday (Odin), Thursday (Thor) and Friday (Frigg).",
+    "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+    "bankId": "hand-day-of-the-week-named-after-a-norse-god",
+    "ease": 68.3
   },
   {
     "id": "2027-01-01-r13",
     "date": "2027-01-01",
     "round": 13,
     "difficulty": "hard",
-    "category": "science",
-    "question": "An alkali metal",
+    "category": "books",
+    "question": "A book by David Walliams",
     "answers": [
-      "Lithium",
-      "Sodium",
-      "Potassium",
-      "Francium",
-      "Rubidium",
-      [
-        "Caesium",
-        "Cesium"
-      ]
+      "The Boy in the Dress",
+      "Gangsta Granny",
+      "Mr Stink",
+      "Grandpa's Great Escape",
+      "Ratburger",
+      "Awful Auntie"
     ],
-    "reject": [
-      "Calcium",
-      "Magnesium"
-    ],
-    "explanation": "Lithium, sodium, potassium, rubidium, caesium and francium.",
-    "source": "https://en.wikipedia.org/wiki/Alkali_metal",
-    "bankId": "hand-alkali-metal"
+    "explanation": "The Boy in the Dress, Gangsta Granny, Mr Stink, Grandpa's Great Escape, Ratburger and Awful Auntie.",
+    "source": "https://en.wikipedia.org/wiki/David_Walliams_bibliography",
+    "bankId": "author-david-walliams",
+    "ease": 60
   },
   {
     "id": "2027-01-01-r14",
     "date": "2027-01-01",
     "round": 14,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "An album by Beyoncé",
-    "answers": [
-      [
-        "I Am... Sasha Fierce",
-        "I Am… Sasha Fierce"
-      ],
-      "B'Day",
-      "Dangerously in Love",
-      "4",
-      "Lemonade",
-      "Beyoncé",
-      "Renaissance",
-      [
-        "Cowboy Carter",
-        "Act II: Cowboy Carter"
-      ],
-      [
-        "The Lion King: The Gift",
-        "The Gift",
-        "The Lion King"
-      ],
-      [
-        "Homecoming: The Live Album",
-        "The Live Album"
-      ],
-      [
-        "Beyoncé: Platinum Edition",
-        "Beyoncé – Platinum Edition",
-        "Platinum Edition"
-      ]
-    ],
-    "explanation": "11 answers, including I Am... Sasha Fierce, B'Day, Dangerously in Love, 4, Lemonade, Beyoncé.",
-    "source": "https://en.wikipedia.org/wiki/Beyonc%C3%A9_discography",
-    "bankId": "album-beyonce"
-  },
-  {
-    "id": "2027-01-01-r15",
-    "date": "2027-01-01",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "books",
-    "question": "A book by Mark Twain",
-    "answers": [
-      [
-        "The Adventures of Tom Sawyer",
-        "Tom Sawyer"
-      ],
-      [
-        "Adventures of Huckleberry Finn",
-        "Huckleberry Finn",
-        "The Adventures of Huckleberry Finn"
-      ],
-      "The Prince and the Pauper",
-      "A Connecticut Yankee in King Arthur's Court",
-      "The Mysterious Stranger",
-      "Tom Sawyer, Detective",
-      [
-        "Pudd'nhead Wilson",
-        "The Tragedy of Pudd'nhead Wilson",
-        "Puddinhead Wilson"
-      ],
-      "Letters from the Earth",
-      "The Celebrated Jumping Frog of Calaveras County",
-      "Roughing It",
-      "The War Prayer",
-      [
-        "The Gilded Age: A Tale of Today",
-        "The Gilded Age",
-        "A Tale of Today"
-      ],
-      [
-        "Extracts from Adam's Diary",
-        "Extracts from Adam’s Diary"
-      ],
-      "Eve's Diary",
-      "A Tramp Abroad",
-      "A Murder, a Mystery, and a Marriage",
-      "Following the Equator",
-      "The Stolen White Elephant",
-      "The American Claimant",
-      "A Literary Nightmare",
-      "Is He Dead?",
-      "A Dog's Tale",
-      "The Man That Corrupted Hadleyburg",
-      "Concerning the Jews",
-      "1601",
-      "Sketches New and Old",
-      "Cannibalism in the Cars",
-      "Christian Science",
-      "What Is Man?",
-      "Mark Twain's (Burlesque) Autobiography and First Romance",
-      "Letters from Hawaii",
-      [
-        "Advice for Good Little Girls",
-        "Advice to Little Girls"
-      ],
-      "Luck",
-      "Merry Tales",
-      "My Platonic Sweetheart",
-      "The $30,000 Bequest and Other Stories",
-      "The Private History of a Campaign That Failed",
-      [
-        "A Double Barrelled Detective Story",
-        "A Double-Barrelled Detective Story"
-      ],
-      "Jap Herron",
-      "The Curious Republic of Gondour",
-      "Hellfire Hotchkiss",
-      "Mark Twain's Library of Humor",
-      "Old Times on the Mississippi"
-    ],
-    "explanation": "43 answers, including The Adventures of Tom Sawyer, Adventures of Huckleberry Finn, The Prince and the Pauper, A Connecticut Yankee in King Arthur's Court, The Mysterious Stranger, Tom Sawyer, Detective.",
-    "source": "https://en.wikipedia.org/wiki/Mark_Twain_bibliography",
-    "bankId": "author-mark-twain"
-  },
-  {
-    "id": "2027-01-01-r16",
-    "date": "2027-01-01",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "sport & games",
-    "question": "One of the sports in the modern pentathlon",
-    "answers": [
-      "Swimming",
-      "Fencing",
-      "Running",
-      [
-        "Show jumping",
-        "Riding",
-        "Equestrian",
-        "Horse riding"
-      ],
-      [
-        "Shooting",
-        "Pistol shooting"
-      ],
-      [
-        "Obstacle racing",
-        "Obstacle"
-      ]
-    ],
-    "reject": [
-      "Cycling",
-      "Archery"
-    ],
-    "explanation": "Fencing, swimming, riding, and a run with laser-pistol shooting; obstacle racing is replacing riding from 2028.",
-    "source": "https://en.wikipedia.org/wiki/Modern_pentathlon",
-    "bankId": "hand-one-of-the-sports-in-the-modern-pentathlon"
-  },
-  {
-    "id": "2027-01-01-r17",
-    "date": "2027-01-01",
-    "round": 17,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A member of AC/DC",
-    "answers": [
-      [
-        "Angus Young",
-        "Angus McKinnon Young",
-        "Young"
-      ],
-      [
-        "Bon Scott",
-        "Ronald Belford \"Bon\" Scott",
-        "Ronald Belford Scott",
-        "Scott"
-      ],
-      [
-        "Malcolm Young",
-        "Malcolm Mitchell Young",
-        "Young"
-      ],
-      [
-        "Brian Johnson",
-        "Brian Francis Johnson",
-        "Johnson"
-      ],
-      [
-        "Cliff Williams",
-        "Clifford Williams",
-        "Williams"
-      ],
-      [
-        "Phil Rudd",
-        "Phillip Hugh Norman Rudd",
-        "Phillip Hugh Norman Witschke Rudzevecuis",
-        "Rudd"
-      ],
-      [
-        "Stevie Young",
-        "Stephen Crawford Young Jr.",
-        "Young"
-      ],
-      [
-        "Mark Evans",
-        "Mark Whitmore Evans",
-        "Evans"
-      ],
-      [
-        "Dave Evans",
-        "David Evans",
-        "Evans"
-      ],
-      [
-        "Chris Slade",
-        "Christopher Rees",
-        "Christopher Slade Rees",
-        "Christopher Wayne Slade Rees",
-        "Slade"
-      ],
-      [
-        "Colin Burgess",
-        "Colin John Burgess",
-        "Burgess"
-      ],
-      [
-        "Chris Chaney",
-        "Chaney"
-      ],
-      [
-        "Matt Laug",
-        "Laug"
-      ],
-      [
-        "Russell Coleman",
-        "Coleman"
-      ],
-      [
-        "Ron Carpenter",
-        "Carpenter"
-      ]
-    ],
-    "explanation": "15 answers, including Angus Young, Bon Scott, Malcolm Young, Brian Johnson, Cliff Williams, Phil Rudd.",
-    "source": "https://en.wikipedia.org/wiki/AC/DC",
-    "bankId": "band-ac-dc"
-  },
-  {
-    "id": "2027-01-01-r18",
-    "date": "2027-01-01",
-    "round": 18,
-    "difficulty": "brutal",
     "category": "geography",
-    "question": "A country the Mekong flows through",
+    "question": "A US state that borders Virginia",
     "answers": [
       [
-        "China",
-        "People's Republic of China",
-        "Red China",
-        "PRC",
-        "Communist China",
-        "China PR",
-        "P.R.C.",
-        "PR China",
-        "The PRC",
-        "the People's Republic of China",
-        "Zhongguo"
+        "Maryland",
+        "US-MD",
+        "Md.",
+        "MD",
+        "Old Line State",
+        "State of Maryland"
       ],
       [
-        "Vietnam",
-        "Viet Nam",
-        "VNM",
-        "SRV",
-        "VN",
-        "VIE",
-        "Socialist Republic of Viet Nam",
-        "Cộng hòa Xã hội chủ nghĩa Việt Nam",
-        "Socialist Republic of Vietnam",
-        "Việt Nam"
-      ],
-      [
-        "Thailand",
-        "Thai",
-        "Siam",
-        "TH",
-        "Kingdom of Siam",
-        "Kingdom of Thailand",
-        "THA",
-        "The Kingdom of Siam",
-        "The Kingdom of Thailand",
-        "Prathet Thai",
-        "Ratcha-anachak Thai"
-      ],
-      [
-        "Cambodia",
-        "Kamboja",
-        "Kingdom of Cambodia",
-        "Camboya",
-        "Campuchia",
-        "Kambodzha",
-        "Kampuchea",
-        "KH",
-        "KHM",
-        "KKH"
-      ],
-      [
-        "Laos",
-        "Lao",
-        "LA",
-        "Lao PDR",
-        "Lao People's Democratic Republic",
-        "LAO"
-      ],
-      [
-        "Myanmar",
-        "Burma",
-        "MMR",
-        "MM",
-        "Union of Burma",
-        "Birma",
-        "Birmania",
-        "BUR",
-        "Republic of the Union of Myanmar",
-        "MYA"
-      ]
-    ],
-    "reject": [
-      "Vienna"
-    ],
-    "explanation": "China, Vietnam, Thailand, Cambodia, Laos and Myanmar.",
-    "source": "https://en.wikipedia.org/wiki/Mekong",
-    "bankId": "river-mekong"
-  },
-  {
-    "id": "2027-01-01-r19",
-    "date": "2027-01-01",
-    "round": 19,
-    "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders Tennessee",
-    "answers": [
-      [
-        "Alabama",
-        "Ala",
-        "Bama",
-        "AL",
-        "Ala.",
-        "Heart of Dixie",
-        "State of Alabama",
-        "The Yellowhammer State",
-        "US-AL",
-        "Yellowhammer State"
-      ],
-      [
-        "Virginia",
-        "VA",
-        "Old Dominion",
-        "Commonwealth of Virginia",
-        "State of Virginia",
-        "US-VA",
-        "Va."
-      ],
-      [
-        "Georgia",
-        "State of Georgia",
-        "The Empire State of the South",
-        "The Goober State",
-        "The Peach State",
-        "GA",
-        "US-GA"
-      ],
-      [
-        "Missouri",
-        "MO",
-        "Mo.",
-        "State of Missouri",
-        "The Show Me State",
-        "US-MO"
+        "Tennessee",
+        "TN",
+        "State of Tennessee",
+        "Tenn.",
+        "The Volunteer State",
+        "US-TN",
+        "Volunteer State"
       ],
       [
         "Kentucky",
@@ -1167,26 +856,6 @@
         "US-KY"
       ],
       [
-        "Arkansas",
-        "AR",
-        "AR-kən-saw",
-        "Ark.",
-        "Arkansaw",
-        "Arkensaw",
-        "ARkənsaw",
-        "State of Arkansas",
-        "The Natural State",
-        "US-AR"
-      ],
-      [
-        "Mississippi",
-        "MS",
-        "Magnolia State",
-        "Miss.",
-        "State of Mississippi",
-        "US-MS"
-      ],
-      [
         "North Carolina",
         "State of North Carolina",
         "Tar Heel State",
@@ -1194,11 +863,303 @@
         "NC",
         "N.C.",
         "US-NC"
+      ],
+      [
+        "West Virginia",
+        "WV",
+        "Almost Heaven",
+        "State of West Virginia",
+        "The Mountain State",
+        "US-WV",
+        "W. Va.",
+        "W.Va."
       ]
     ],
-    "explanation": "Alabama, Virginia, Georgia, Missouri, Kentucky, Arkansas, Mississippi and North Carolina.",
-    "source": "https://en.wikipedia.org/wiki/Tennessee",
-    "bankId": "us-border-tennessee"
+    "explanation": "Maryland, Tennessee, Kentucky, North Carolina and West Virginia.",
+    "source": "https://en.wikipedia.org/wiki/Virginia",
+    "bankId": "us-border-virginia",
+    "ease": 50
+  },
+  {
+    "id": "2027-01-01-r15",
+    "date": "2027-01-01",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "music & film",
+    "question": "A film directed by Stanley Kubrick",
+    "answers": [
+      [
+        "2001: A Space Odyssey",
+        "2001 A Space Odyssey",
+        "2001 Space Odyssey",
+        "2001: Space Odyssey",
+        "A Space Odyssey"
+      ],
+      [
+        "The Shining",
+        "Shining"
+      ],
+      "Dr. Strangelove",
+      [
+        "A Clockwork Orange",
+        "Clockwork Orange"
+      ],
+      "Spartacus",
+      "Eyes Wide Shut",
+      "Full Metal Jacket",
+      "Barry Lyndon",
+      "Lolita",
+      "Paths of Glory",
+      [
+        "The Killing",
+        "Killing"
+      ],
+      [
+        "Fear and Desire",
+        "Shape of Fear"
+      ],
+      "Killer's Kiss",
+      "Day of the Fight",
+      [
+        "The Seafarers",
+        "Seafarers"
+      ],
+      "Flying Padre"
+    ],
+    "explanation": "16 answers, including 2001: A Space Odyssey, The Shining, Dr. Strangelove, A Clockwork Orange, Spartacus, Eyes Wide Shut.",
+    "source": "https://en.wikipedia.org/wiki/Stanley_Kubrick_filmography",
+    "bankId": "director-stanley-kubrick",
+    "ease": 46.7
+  },
+  {
+    "id": "2027-01-01-r16",
+    "date": "2027-01-01",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "history",
+    "question": "A Roman emperor of the Julio-Claudian dynasty",
+    "answers": [
+      [
+        "Augustus",
+        "Octavian"
+      ],
+      "Nero",
+      "Caligula",
+      "Tiberius",
+      "Claudius"
+    ],
+    "reject": [
+      "Julius Caesar",
+      "Caesar",
+      "Vespasian"
+    ],
+    "explanation": "Augustus, Tiberius, Caligula, Claudius and Nero. Julius Caesar was never emperor.",
+    "source": "https://en.wikipedia.org/wiki/Julio-Claudian_dynasty",
+    "bankId": "hand-roman-emperor-of-the-julio-claudian-dynasty",
+    "ease": 41.7
+  },
+  {
+    "id": "2027-01-01-r17",
+    "date": "2027-01-01",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "history",
+    "question": "A Secretary-General of the United Nations",
+    "answers": [
+      [
+        "Kofi Annan",
+        "Annan",
+        "Kofi A. Annan",
+        "Kofi Atta Annan",
+        "Busumuru Kofi Atta Annan"
+      ],
+      [
+        "Ban Ki-moon",
+        "Ban Ki Moon",
+        "Ban Kimoon",
+        "H.E. Ban Ki-moon",
+        "HE Ban Ki Moon",
+        "Ki-moon Ban",
+        "Ki-moon"
+      ],
+      [
+        "António Guterres",
+        "António Manuel de Oliveira Guterres",
+        "Antonio Guterres",
+        "Antonio Manuel de Oliveira Guterres",
+        "Mr. António Guterres",
+        "Guterres"
+      ],
+      [
+        "Dag Hammarskjöld",
+        "Dag Hjalmar Agne Carl Hammarskjöld",
+        "tenia cancer en el seno",
+        "Hammarskjöld"
+      ],
+      [
+        "Boutros Boutros-Ghali",
+        "Ghali",
+        "Boutros-Ghali"
+      ],
+      [
+        "Kurt Waldheim",
+        "Kurt Josef Waldheim",
+        "Kurt Waclawik",
+        "Waldheim"
+      ],
+      [
+        "U Thant",
+        "Pantanaw U Thant",
+        "SitPantanawu U Thant",
+        "Thant",
+        "Thiripyanchi U Thant",
+        "Maha Thray Sithu U Thant"
+      ],
+      [
+        "Javier Pérez de Cuéllar",
+        "Javier Perez de Cuellar",
+        "Cuéllar",
+        "de Cuéllar"
+      ],
+      [
+        "Trygve Lie",
+        "Rodney Witherspoon",
+        "Trygve Halvdan Lie",
+        "Lie"
+      ],
+      [
+        "Gladwyn Jebb",
+        "1st Baron Gladwyn",
+        "Hubert M. Gladwyn",
+        "The Lord Gladwyn",
+        "Hubert Miles Gladwyn Jebb",
+        "Jebb"
+      ]
+    ],
+    "explanation": "10 answers, including Kofi Annan, Ban Ki-moon, António Guterres, Dag Hammarskjöld, Boutros Boutros-Ghali, Kurt Waldheim.",
+    "source": "https://en.wikipedia.org/wiki/Secretary-General_of_the_United_Nations",
+    "bankId": "office-a-secretary-general-of-the-united-nations",
+    "ease": 35
+  },
+  {
+    "id": "2027-01-01-r18",
+    "date": "2027-01-01",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "music & film",
+    "question": "A film directed by Clint Eastwood",
+    "answers": [
+      "Million Dollar Baby",
+      "Unforgiven",
+      "Gran Torino",
+      "Mystic River",
+      "American Sniper",
+      "Letters from Iwo Jima",
+      "Changeling",
+      [
+        "The Bridges of Madison County",
+        "Bridges of Madison County"
+      ],
+      [
+        "Sully",
+        "Sully: Miracle on the Hudson"
+      ],
+      [
+        "J. Edgar",
+        "'' J. Edgar ''"
+      ],
+      "Invictus",
+      "Absolute Power",
+      [
+        "The Outlaw Josey Wales",
+        "Outlaw Josey Wales"
+      ],
+      "Flags of Our Fathers",
+      [
+        "A Perfect World",
+        "Perfect World"
+      ],
+      "Sudden Impact",
+      "Space Cowboys",
+      [
+        "The Eiger Sanction",
+        "Eiger Sanction"
+      ],
+      "Pale Rider",
+      "Blood Work",
+      "Heartbreak Ridge",
+      "Hereafter",
+      "Firefox",
+      "The Mule",
+      "High Plains Drifter",
+      [
+        "The 15:17 to Paris",
+        "15:17 to Paris",
+        "The 1517 to Paris"
+      ],
+      [
+        "Richard Jewell",
+        "The Ballad of Richard Jewell"
+      ],
+      "True Crime",
+      "White Hunter Black Heart",
+      "Play Misty for Me",
+      [
+        "The Gauntlet",
+        "Gauntlet"
+      ],
+      "Bronco Billy",
+      "Midnight in the Garden of Good and Evil",
+      "Jersey Boys",
+      "Bird",
+      "Cry Macho",
+      [
+        "Juror No. 2",
+        "Juror #2",
+        "Juror number 2"
+      ],
+      [
+        "The Rookie",
+        "Rookie"
+      ],
+      [
+        "Honkytonk Man",
+        "Honky Tonk Man"
+      ],
+      "Breezy",
+      "Piano Blues"
+    ],
+    "explanation": "41 answers, including Million Dollar Baby, Unforgiven, Gran Torino, Mystic River, American Sniper, Letters from Iwo Jima.",
+    "source": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
+    "bankId": "director-clint-eastwood",
+    "ease": 30
+  },
+  {
+    "id": "2027-01-01-r19",
+    "date": "2027-01-01",
+    "round": 19,
+    "difficulty": "brutal",
+    "category": "history",
+    "question": "One of Rome's 'Five Good Emperors'",
+    "answers": [
+      "Marcus Aurelius",
+      "Trajan",
+      "Hadrian",
+      [
+        "Antoninus Pius",
+        "Antoninus"
+      ],
+      "Nerva"
+    ],
+    "reject": [
+      "Augustus",
+      "Nero",
+      "Caligula"
+    ],
+    "explanation": "Nerva, Trajan, Hadrian, Antoninus Pius and Marcus Aurelius.",
+    "source": "https://en.wikipedia.org/wiki/Five_Good_Emperors",
+    "bankId": "hand-one-of-romes-five-good-emperors",
+    "ease": 21.7
   },
   {
     "id": "2027-01-01-r20",
@@ -1206,61 +1167,59 @@
     "round": 20,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "An album by Depeche Mode",
+    "question": "A member of Duran Duran",
     "answers": [
-      "Violator",
-      "Playing the Angel",
-      "Construction Time Again",
-      "Songs of Faith and Devotion",
-      "Ultra",
-      "Music for the Masses",
-      "Sounds of the Universe",
       [
-        "A Broken Frame",
-        "Broken Frame"
-      ],
-      "Speak & Spell",
-      "Some Great Reward",
-      "Black Celebration",
-      "Exciter",
-      "Delta Machine",
-      [
-        "101",
-        "Depeche Mode 101"
-      ],
-      "Spirit",
-      [
-        "The Singles 81→85",
-        "The Singles 81-85",
-        "The Singles 81>85"
+        "Simon Le Bon",
+        "Simon leBon",
+        "Simon John Charles Le Bon",
+        "Bon",
+        "Le Bon"
       ],
       [
-        "The Singles 86–98",
-        "The Singles 86-98",
-        "The Singles 86>98"
+        "John Taylor",
+        "Nigel Taylor",
+        "John Nigel Taylor",
+        "Nigel John Taylor",
+        "Taylor"
       ],
-      "Memento Mori",
-      "People Are People",
-      "The Best of Depeche Mode Volume 1",
-      "Remixes 81–04",
-      "Songs of Faith and Devotion Live",
-      "Catching Up with Depeche Mode",
       [
-        "Remixes 2: 81–11",
-        "Remixes 2"
+        "Andy Taylor",
+        "Andrew Taylor",
+        "Andrew Arthur Taylor",
+        "Taylor"
       ],
-      "Recording the Angel",
-      "Greatest Hits",
-      "Recording the Universe"
+      [
+        "Nick Rhodes",
+        "Nicholas James Bates",
+        "Rhodes"
+      ],
+      [
+        "Roger Taylor",
+        "Roger Andrew Taylor",
+        "Taylor"
+      ],
+      [
+        "Sterling Campbell",
+        "Campbell"
+      ],
+      [
+        "Warren Cuccurullo",
+        "Warren Bruce Cuccurullo",
+        "Cuccurullo"
+      ],
+      [
+        "Stephen Duffy",
+        "Duffy",
+        "Stephen 'Tin Tin' Duffy",
+        "Tin Tin",
+        "Stephen Anthony James Duffy",
+        "Stephen Tin Tin Duffy"
+      ]
     ],
-    "reject": [
-      "Greatest Hits II",
-      "The Remix",
-      "The Remixes",
-      "Singles 90/98"
-    ],
-    "explanation": "27 answers, including Violator, Playing the Angel, Construction Time Again, Songs of Faith and Devotion, Ultra, Music for the Masses.",
-    "source": "https://en.wikipedia.org/wiki/Depeche_Mode_discography",
-    "bankId": "album-depeche-mode"
+    "explanation": "Simon Le Bon, John Taylor, Andy Taylor, Nick Rhodes, Roger Taylor, Sterling Campbell, Warren Cuccurullo and Stephen Duffy.",
+    "source": "https://en.wikipedia.org/wiki/Duran_Duran",
+    "bankId": "band-duran-duran",
+    "ease": 20
   }
 ]

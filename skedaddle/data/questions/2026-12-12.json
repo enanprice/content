@@ -4,32 +4,812 @@
     "date": "2026-12-12",
     "round": 1,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A country whose name begins with S",
+    "category": "sport & games",
+    "question": "A German car maker",
     "answers": [
       [
-        "Spain",
-        "ES",
-        "Kingdom of Spain",
-        "ESP"
+        "Volkswagen",
+        "VW"
       ],
       [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
+        "Mercedes-Benz",
+        "Mercedes"
+      ],
+      "BMW",
+      "Audi",
+      "Porsche",
+      "Opel",
+      "Wartburg",
+      "Trabant",
+      "Maybach",
+      "Borgward",
+      "Smart"
+    ],
+    "reject": [
+      "Volvo",
+      "Vauxhall"
+    ],
+    "explanation": "11 answers, including Volkswagen, Mercedes-Benz, BMW, Audi, Porsche, Opel.",
+    "source": "https://en.wikipedia.org/wiki/Automotive_industry_in_Germany",
+    "bankId": "hand-german-car-maker",
+    "ease": 97.7
+  },
+  {
+    "id": "2026-12-12-r02",
+    "date": "2026-12-12",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "geography",
+    "question": "A city in Scotland",
+    "answers": [
+      "Edinburgh",
+      "Perth",
+      "Glasgow",
+      "Aberdeen",
+      "Dundee",
+      "Inverness",
+      "Stirling",
+      "Dunfermline"
+    ],
+    "reject": [
+      "Newcastle",
+      "Carlisle"
+    ],
+    "explanation": "Eight: Edinburgh, Glasgow, Aberdeen, Dundee, Inverness, Perth, Stirling and Dunfermline.",
+    "source": "https://en.wikipedia.org/wiki/List_of_cities_in_the_United_Kingdom",
+    "bankId": "hand-city-in-scotland",
+    "ease": 96
+  },
+  {
+    "id": "2026-12-12-r03",
+    "date": "2026-12-12",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "words",
+    "question": "A country where Russian is an official language",
+    "answers": [
+      [
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
       ],
       [
-        "Sweden",
-        "Kingdom of Sweden",
-        "SE",
-        "Swedish Kingdom",
-        "SWE"
+        "Belarus",
+        "White Russia",
+        "Belorussia",
+        "Bielaruś",
+        "Bielorussia",
+        "Byeloruss",
+        "Byelorussia",
+        "Republic of Belarus",
+        "Respublika Belarus'",
+        "Respublika Bielaruś",
+        "White Ruthenia",
+        "BLR",
+        "BY"
       ],
+      [
+        "Kazakhstan",
+        "KZ",
+        "Republic of Kazakhstan",
+        "Republic of Qazaqstan",
+        "KAZ",
+        "Qazaqstan"
+      ],
+      [
+        "Kyrgyzstan",
+        "KG",
+        "Kyrgyz Republic",
+        "KGZ"
+      ]
+    ],
+    "explanation": "Russia, Belarus, Kazakhstan and Kyrgyzstan.",
+    "source": "https://en.wikipedia.org/wiki/Russian_language",
+    "bankId": "language-russian",
+    "ease": 95.7
+  },
+  {
+    "id": "2026-12-12-r04",
+    "date": "2026-12-12",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A club in the North London derby",
+    "answers": [
+      "Arsenal",
+      [
+        "Tottenham Hotspur",
+        "Tottenham",
+        "Spurs"
+      ]
+    ],
+    "reject": [
+      "Chelsea",
+      "West Ham"
+    ],
+    "explanation": "Arsenal and Tottenham.",
+    "source": "https://en.wikipedia.org/wiki/North_London_derby",
+    "bankId": "hand-club-in-the-north-london-derby",
+    "ease": 93
+  },
+  {
+    "id": "2026-12-12-r05",
+    "date": "2026-12-12",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "words",
+    "question": "A letter of the Greek alphabet",
+    "answers": [
+      "Pi",
+      "Alpha",
+      "Beta",
+      "Gamma",
+      "Theta",
+      "Phi",
+      "Omega",
+      "Omicron",
+      "Tau",
+      "Epsilon",
+      "Zeta",
+      "Kappa",
+      "Lambda",
+      "Eta",
+      "Iota",
+      "Rho",
+      "Sigma",
+      "Upsilon",
+      "Delta",
+      "Mu",
+      "Nu",
+      "Xi",
+      "Chi",
+      "Psi"
+    ],
+    "reject": [
+      "Digamma"
+    ],
+    "explanation": "24 answers, including Pi, Alpha, Beta, Gamma, Theta, Phi.",
+    "source": "https://en.wikipedia.org/wiki/Greek_alphabet",
+    "bankId": "hand-letter-of-the-greek-alphabet",
+    "ease": 92.3
+  },
+  {
+    "id": "2026-12-12-r06",
+    "date": "2026-12-12",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "history",
+    "question": "A leader of the Soviet Union",
+    "answers": [
+      [
+        "Vladimir Lenin",
+        "Lenin"
+      ],
+      [
+        "Joseph Stalin",
+        "Stalin"
+      ],
+      [
+        "Mikhail Gorbachev",
+        "Gorbachev"
+      ],
+      [
+        "Nikita Khrushchev",
+        "Khrushchev"
+      ],
+      [
+        "Leonid Brezhnev",
+        "Brezhnev"
+      ],
+      [
+        "Yuri Andropov",
+        "Andropov"
+      ],
+      [
+        "Konstantin Chernenko",
+        "Chernenko"
+      ],
+      [
+        "Georgy Malenkov",
+        "Malenkov"
+      ]
+    ],
+    "reject": [
+      "Putin",
+      "Yeltsin",
+      "Trotsky"
+    ],
+    "explanation": "Vladimir Lenin, Joseph Stalin, Mikhail Gorbachev, Nikita Khrushchev, Leonid Brezhnev, Yuri Andropov, Konstantin Chernenko and Georgy Malenkov.",
+    "source": "https://en.wikipedia.org/wiki/List_of_leaders_of_the_Soviet_Union",
+    "bankId": "hand-leader-of-the-soviet-union",
+    "ease": 89
+  },
+  {
+    "id": "2026-12-12-r07",
+    "date": "2026-12-12",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "nature",
+    "question": "A great ape",
+    "answers": [
+      [
+        "Human",
+        "Humans",
+        "Homo sapiens"
+      ],
+      "Gorilla",
+      [
+        "Orangutan",
+        "Orang-utan"
+      ],
+      [
+        "Chimpanzee",
+        "Chimp"
+      ],
+      "Bonobo"
+    ],
+    "reject": [
+      "Gibbon",
+      "Baboon"
+    ],
+    "explanation": "Chimpanzees, bonobos, gorillas, orangutans and humans.",
+    "source": "https://en.wikipedia.org/wiki/Hominidae",
+    "bankId": "hand-great-ape",
+    "ease": 88
+  },
+  {
+    "id": "2026-12-12-r08",
+    "date": "2026-12-12",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "maths & logic",
+    "question": "A cube number under 100",
+    "answers": [
+      "1",
+      "8",
+      "27",
+      "64"
+    ],
+    "reject": [
+      "9",
+      "16",
+      "81",
+      "100"
+    ],
+    "explanation": "1, 8, 27 and 64.",
+    "source": "https://en.wikipedia.org/wiki/Cube_(algebra)",
+    "bankId": "hand-cube-number-under-100",
+    "ease": 85
+  },
+  {
+    "id": "2026-12-12-r09",
+    "date": "2026-12-12",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "geography",
+    "question": "A country that borders Argentina",
+    "answers": [
+      [
+        "Brazil",
+        "BR",
+        "Federative Republic of Brazil",
+        "Brasil",
+        "BRA"
+      ],
+      [
+        "Chile",
+        "CHL",
+        "CHI",
+        "CL",
+        "Republic of Chile"
+      ],
+      [
+        "Uruguay",
+        "URU",
+        "Eastern Republic of Uruguay",
+        "Oriental Republic of Uruguay",
+        "URY",
+        "UY"
+      ],
+      [
+        "Bolivia",
+        "Plurinational State of Bolivia",
+        "Republic of Bolivia",
+        "BO",
+        "BOL"
+      ],
+      [
+        "Paraguay",
+        "Heart of South America",
+        "Republic of Paraguay",
+        "PRY",
+        "PY",
+        "PAR"
+      ]
+    ],
+    "explanation": "5 neighbours: Brazil, Chile, Uruguay, Bolivia and Paraguay.",
+    "source": "https://en.wikipedia.org/wiki/Argentina",
+    "bankId": "borders-argentina",
+    "ease": 78.3
+  },
+  {
+    "id": "2026-12-12-r10",
+    "date": "2026-12-12",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "A chemical element with a one-letter symbol",
+    "answers": [
+      "Hydrogen",
+      "Oxygen",
+      "Carbon",
+      "Nitrogen",
+      [
+        "Sulfur",
+        "Sulphur"
+      ],
+      "Potassium",
+      "Fluorine",
+      "Phosphorus",
+      "Uranium",
+      "Boron",
+      "Iodine",
+      "Vanadium",
+      "Tungsten",
+      "Yttrium"
+    ],
+    "reject": [
+      "Helium",
+      "Iron",
+      "Sodium"
+    ],
+    "explanation": "14 answers, including Hydrogen, Oxygen, Carbon, Nitrogen, Sulfur, Potassium.",
+    "source": "https://en.wikipedia.org/wiki/Chemical_symbol",
+    "bankId": "hand-chemical-element-with-a-one-letter-symbol",
+    "ease": 78.3
+  },
+  {
+    "id": "2026-12-12-r11",
+    "date": "2026-12-12",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "music & film",
+    "question": "An Indiana Jones film",
+    "answers": [
+      "Raiders of the Lost Ark",
+      [
+        "Indiana Jones and the Temple of Doom",
+        "Temple of Doom"
+      ],
+      [
+        "Indiana Jones and the Last Crusade",
+        "Last Crusade"
+      ],
+      [
+        "Indiana Jones and the Kingdom of the Crystal Skull",
+        "Kingdom of the Crystal Skull",
+        "Crystal Skull"
+      ],
+      [
+        "Indiana Jones and the Dial of Destiny",
+        "Dial of Destiny"
+      ]
+    ],
+    "explanation": "Five, from Raiders of the Lost Ark (1981) to Dial of Destiny (2023).",
+    "source": "https://en.wikipedia.org/wiki/Indiana_Jones",
+    "bankId": "hand-indiana-jones-film",
+    "ease": 73.3
+  },
+  {
+    "id": "2026-12-12-r12",
+    "date": "2026-12-12",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "sport & games",
+    "question": "A team in the NFL",
+    "answers": [
+      [
+        "New England Patriots",
+        "Patriots"
+      ],
+      [
+        "Green Bay Packers",
+        "Packers"
+      ],
+      [
+        "Kansas City Chiefs",
+        "Chiefs"
+      ],
+      [
+        "Chicago Bears",
+        "Bears"
+      ],
+      [
+        "New York Giants",
+        "Giants"
+      ],
+      [
+        "Washington Commanders",
+        "Commanders",
+        "Washington Redskins",
+        "Redskins"
+      ],
+      [
+        "Atlanta Falcons",
+        "Falcons"
+      ],
+      [
+        "Philadelphia Eagles",
+        "Eagles"
+      ],
+      [
+        "Pittsburgh Steelers",
+        "Steelers"
+      ],
+      [
+        "Seattle Seahawks",
+        "Seahawks"
+      ],
+      [
+        "Cincinnati Bengals",
+        "Bengals"
+      ],
+      [
+        "Dallas Cowboys",
+        "Cowboys"
+      ],
+      [
+        "Las Vegas Raiders",
+        "Raiders",
+        "Oakland Raiders"
+      ],
+      [
+        "Los Angeles Rams",
+        "Rams"
+      ],
+      [
+        "San Francisco 49ers",
+        "49ers",
+        "Niners"
+      ],
+      [
+        "Denver Broncos",
+        "Broncos"
+      ],
+      [
+        "Detroit Lions",
+        "Lions"
+      ],
+      [
+        "Indianapolis Colts",
+        "Colts"
+      ],
+      [
+        "Los Angeles Chargers",
+        "Chargers"
+      ],
+      [
+        "Minnesota Vikings",
+        "Vikings"
+      ],
+      [
+        "New Orleans Saints",
+        "Saints"
+      ],
+      [
+        "Tennessee Titans",
+        "Titans"
+      ],
+      [
+        "Arizona Cardinals",
+        "Cardinals"
+      ],
+      [
+        "Baltimore Ravens",
+        "Ravens"
+      ],
+      [
+        "Buffalo Bills",
+        "Bills"
+      ],
+      [
+        "Cleveland Browns",
+        "Browns"
+      ],
+      [
+        "Houston Texans",
+        "Texans"
+      ],
+      [
+        "Jacksonville Jaguars",
+        "Jaguars"
+      ],
+      [
+        "Tampa Bay Buccaneers",
+        "Buccaneers",
+        "Bucs"
+      ],
+      [
+        "Carolina Panthers",
+        "Panthers"
+      ],
+      [
+        "Miami Dolphins",
+        "Dolphins"
+      ],
+      [
+        "New York Jets",
+        "Jets"
+      ]
+    ],
+    "explanation": "32 teams, from the Arizona Cardinals to the Washington Commanders.",
+    "source": "https://en.wikipedia.org/wiki/National_Football_League",
+    "bankId": "hand-team-in-the-nfl",
+    "ease": 63.3
+  },
+  {
+    "id": "2026-12-12-r13",
+    "date": "2026-12-12",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "science",
+    "question": "A lobe of the brain",
+    "answers": [
+      [
+        "Occipital lobe",
+        "Occipital"
+      ],
+      [
+        "Frontal lobe",
+        "Frontal"
+      ],
+      [
+        "Parietal lobe",
+        "Parietal"
+      ],
+      [
+        "Temporal lobe",
+        "Temporal"
+      ],
+      [
+        "Insular cortex",
+        "Insula",
+        "Insular lobe"
+      ],
+      [
+        "Limbic lobe",
+        "Limbic"
+      ]
+    ],
+    "reject": [
+      "Cerebellum"
+    ],
+    "explanation": "Frontal, parietal, temporal and occipital, plus the insula and limbic lobe in some schemes.",
+    "source": "https://en.wikipedia.org/wiki/Lobes_of_the_brain",
+    "bankId": "hand-lobe-of-the-brain",
+    "ease": 58.3
+  },
+  {
+    "id": "2026-12-12-r14",
+    "date": "2026-12-12",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country that borders Thailand",
+    "answers": [
+      [
+        "Malaysia",
+        "MY",
+        "Federation of Malaysia",
+        "Malaysia Federation",
+        "MAS",
+        "MYS"
+      ],
+      [
+        "Cambodia",
+        "Kamboja",
+        "Kingdom of Cambodia",
+        "Camboya",
+        "Campuchia",
+        "Kambodzha",
+        "Kampuchea",
+        "KH",
+        "KHM",
+        "KKH"
+      ],
+      [
+        "Laos",
+        "Lao",
+        "LA",
+        "Lao PDR",
+        "Lao People's Democratic Republic",
+        "LAO"
+      ],
+      [
+        "Myanmar",
+        "Burma",
+        "MMR",
+        "MM",
+        "Union of Burma",
+        "Birma",
+        "Birmania",
+        "BUR",
+        "Republic of the Union of Myanmar",
+        "MYA"
+      ]
+    ],
+    "explanation": "4 neighbours: Malaysia, Cambodia, Laos and Myanmar.",
+    "source": "https://en.wikipedia.org/wiki/Thailand",
+    "bankId": "borders-thailand",
+    "ease": 53.3
+  },
+  {
+    "id": "2026-12-12-r15",
+    "date": "2026-12-12",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "music & film",
+    "question": "A film that won the Best Picture Oscar in the 2000s",
+    "answers": [
+      "Gladiator",
+      [
+        "The Lord of the Rings: The Return of the King",
+        "Return of the King",
+        "Lord of the Rings: The Return of the King",
+        "The Lord of the Rings",
+        "The Return of the King"
+      ],
+      "Slumdog Millionaire",
+      [
+        "A Beautiful Mind",
+        "Beautiful Mind"
+      ],
+      [
+        "The Departed",
+        "Departed"
+      ],
+      "American Beauty",
+      "No Country for Old Men",
+      "Million Dollar Baby",
+      "Shakespeare in Love",
+      [
+        "The Hurt Locker",
+        "Hurt Locker"
+      ],
+      "Chicago"
+    ],
+    "explanation": "11 answers, including Gladiator, The Lord of the Rings: The Return of the King, Slumdog Millionaire, A Beautiful Mind, The Departed, American Beauty.",
+    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture",
+    "bankId": "oscar-academy-award-for-best-picture-2000",
+    "ease": 46.7
+  },
+  {
+    "id": "2026-12-12-r16",
+    "date": "2026-12-12",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "history",
+    "question": "A Prime Minister of Italy since 1990",
+    "answers": [
+      [
+        "Silvio Berlusconi",
+        "Berlusconi"
+      ],
+      [
+        "Matteo Renzi",
+        "HE Matteo Renzi",
+        "Sen. Matteo Renzi",
+        "Senator Matteo Renzi",
+        "Renzi"
+      ],
+      [
+        "Romano Prodi",
+        "Romano Antonio Prodi",
+        "Prodi"
+      ],
+      [
+        "Giuseppe Conte",
+        "Conte"
+      ],
+      [
+        "Mario Draghi",
+        "Draghi"
+      ],
+      [
+        "Giulio Andreotti",
+        "Andreotti"
+      ],
+      [
+        "Paolo Gentiloni",
+        "Paolo Gentiloni Silveri",
+        "Gentiloni"
+      ],
+      [
+        "Mario Monti",
+        "Monti"
+      ],
+      [
+        "Enrico Letta",
+        "Letta"
+      ],
+      [
+        "Carlo Azeglio Ciampi",
+        "Ciampi"
+      ],
+      [
+        "Giuliano Amato",
+        "Amato"
+      ],
+      [
+        "Massimo D'Alema",
+        "D'Alema"
+      ],
+      [
+        "Lamberto Dini",
+        "Dini"
+      ]
+    ],
+    "explanation": "13 answers, including Silvio Berlusconi, Matteo Renzi, Romano Prodi, Giuseppe Conte, Mario Draghi, Giulio Andreotti.",
+    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Italy",
+    "bankId": "office-a-prime-minister-of-italy-since-1990",
+    "ease": 40
+  },
+  {
+    "id": "2026-12-12-r17",
+    "date": "2026-12-12",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "music & film",
+    "question": "A member of Radiohead",
+    "answers": [
+      [
+        "Thom Yorke",
+        "Thomas Edward Yorke",
+        "Yorke",
+        "Thom"
+      ],
+      [
+        "Jonny Greenwood",
+        "Jonathan Richard Guy Greenwood",
+        "Greenwood",
+        "Jonny"
+      ],
+      [
+        "Ed O'Brien",
+        "EOB",
+        "Edward O'Brien",
+        "Edward John O'Brien",
+        "O'Brien"
+      ],
+      [
+        "Philip Selway",
+        "Phil Selway",
+        "Philip James Selway",
+        "Selway",
+        "Philip"
+      ],
+      [
+        "Colin Greenwood",
+        "Colin Charles Greenwood",
+        "Greenwood",
+        "Colin"
+      ]
+    ],
+    "explanation": "Thom Yorke, Jonny Greenwood, Ed O'Brien, Philip Selway and Colin Greenwood.",
+    "source": "https://en.wikipedia.org/wiki/Radiohead",
+    "bankId": "band-radiohead",
+    "ease": 35
+  },
+  {
+    "id": "2026-12-12-r18",
+    "date": "2026-12-12",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A country the Orange flows through",
+    "answers": [
       [
         "South Africa",
         "SA",
@@ -40,1553 +820,113 @@
         "ZAF"
       ],
       [
-        "South Korea",
-        "Korea",
-        "Republic of Korea",
-        "Silla",
-        "SK",
-        "Choson",
-        "Hanguk",
-        "Daehan Minguk",
-        "Daehanminguk",
-        "Korea Republic",
-        "Rep. Korea",
-        "S. Korea",
-        "KOR",
-        "KR",
-        "ROK"
+        "Namibia",
+        "Republic of Namibia",
+        "NA",
+        "NAM"
       ],
       [
-        "Serbia",
-        "Republika Srbija",
-        "RS",
-        "Republic of Serbia"
-      ],
-      [
-        "Saudi Arabia",
-        "Kingdom of Saudi Arabia",
-        "Saudi",
-        "SA",
-        "SAU",
-        "KSA"
-      ],
-      [
-        "Slovakia",
-        "SVK",
-        "SK",
-        "SR",
-        "Slovak Republic"
-      ],
-      [
-        "Syria",
-        "SYR",
-        "Sūriyā",
-        "Syrian Arab Republic",
-        "SY"
-      ],
-      [
-        "Sudan",
-        "al-Sudan",
-        "as-Sudan",
-        "as-Sūdān",
-        "North Sudan",
-        "Republic of Sudan",
-        "Republic of the Sudan",
-        "Soudan",
-        "SUD",
-        "the Sudan"
-      ],
-      [
-        "Singapore",
-        "Garden City",
-        "SG",
-        "Lion City",
-        "Singapore City",
-        "Republic of Singapore",
-        "S'pore",
-        "SGP",
-        "SIN"
-      ],
-      [
-        "Slovenia",
-        "SI",
-        "Slovenija",
-        "Republika Slovenija",
-        "Republic of Slovenia",
-        "SLO",
-        "SVN"
-      ],
-      [
-        "Somalia",
-        "Federal Republic of Somalia"
-      ],
-      [
-        "San Marino",
-        "SM",
-        "Most Serene Republic of San Marino",
-        "SMR"
-      ],
-      [
-        "Sri Lanka",
-        "LK",
-        "LKA",
-        "Ceylon",
-        "SRI",
-        "Ceylan",
-        "Serendib",
-        "Taprobane",
-        "Srilanka",
-        "Democratic Socialist Republic of Sri Lanka"
-      ],
-      [
-        "Senegal",
-        "Republic of Senegal",
-        "SN",
-        "SEN"
-      ],
-      [
-        "Sierra Leone",
-        "Republic of Sierra Leone",
-        "SLE"
-      ],
-      [
-        "Suriname",
-        "Surinam",
-        "SR",
-        "Dutch Guiana",
-        "Republic of Surinam",
-        "Republic of Suriname",
-        "Surrinam",
-        "SUR"
-      ],
-      [
-        "Eswatini",
-        "Swaziland",
-        "eSwatini",
-        "Kingdom of Swaziland",
-        "Umbuso weSwatini",
-        "SWZ",
-        "SZ",
-        "Kingdom of Eswatini"
-      ],
-      [
-        "South Sudan",
-        "SS",
-        "Southern Sudan",
-        "SSD",
-        "Republic of South Sudan"
-      ],
-      [
-        "Seychelles",
-        "Republic of Seychelles",
-        "SEY",
-        "SC",
-        "SYC"
-      ],
-      [
-        "São Tomé and Príncipe",
-        "Sao Tome and Principe",
-        "Sao Tome",
-        "São Tomé",
-        "Democratic Republic of São Tomé and Príncipe",
-        "Sao Tome & Principe",
-        "São Tomé og Príncipe",
-        "ST",
-        "STP"
-      ],
-      [
-        "Samoa",
-        "Independent State of Samoa",
-        "SAM",
-        "Western Samoa"
-      ],
-      [
-        "Solomon Islands",
-        "the Solomon Islands",
-        "SOL"
-      ],
-      [
-        "Saint Kitts and Nevis",
-        "St Kitts and Nevis",
-        "Saint Kitts",
-        "Federation of Saint Christopher and Nevis",
-        "Federation of Saint Kitts and Nevis",
-        "Kitts & Nevis",
-        "Kitts and Nevis",
-        "Saint Christopher and Nevis",
-        "St Kitts & Nevis",
-        "St. Kitts & Nevis",
-        "St. Kitts and Nevis",
-        "KN",
-        "KNA",
-        "SKN"
-      ],
-      [
-        "Saint Vincent and the Grenadines",
-        "St Vincent and the Grenadines",
-        "Saint Vincent",
-        "St. Vincent and the Grenadines",
-        "VC",
-        "VCT",
-        "St. Vincent",
-        "St Vincent"
-      ],
-      [
-        "Saint Lucia",
-        "St Lucia",
-        "St. Lucia",
-        "Hewanorra",
-        "Iyonola",
-        "LC",
-        "LCA"
+        "Lesotho",
+        "Kingdom of Lesotho",
+        "LES",
+        "The Mountain Kingdom"
       ]
     ],
     "reject": [
-      "Western Sahara",
       "South America"
     ],
-    "explanation": "27 answers, including Spain, Switzerland, Sweden, South Africa, South Korea, Serbia.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-s"
-  },
-  {
-    "id": "2026-12-12-r02",
-    "date": "2026-12-12",
-    "round": 2,
-    "difficulty": "easy",
-    "category": "words",
-    "question": "A country where French is an official language",
-    "answers": [
-      [
-        "France",
-        "FR",
-        "FRA",
-        "French Republic",
-        "Francia",
-        "République française"
-      ],
-      [
-        "Canada",
-        "CA",
-        "CAN"
-      ],
-      [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
-      ],
-      [
-        "Belgium",
-        "BEL",
-        "BE",
-        "Kingdom of Belgium"
-      ],
-      [
-        "Luxembourg",
-        "LU",
-        "LUX",
-        "Grand Duchy of Luxembourg",
-        "Luxemburg"
-      ],
-      [
-        "DR Congo",
-        "Democratic Republic of the Congo",
-        "Congo",
-        "Congo-Kinshasa",
-        "Zaire",
-        "DRC",
-        "D.R.C.",
-        "COD",
-        "CD",
-        "Dem. Rep. Congo",
-        "Dem. Republic of Congo",
-        "Dem. Republic of the Congo",
-        "Democratic Republic of Congo",
-        "DR Kongo",
-        "Kongo-Kinshasa"
-      ],
-      [
-        "Monaco",
-        "MC",
-        "MCO",
-        "Fort-Hercule",
-        "Mùnegu",
-        "Principality and Diocese of Monaco",
-        "Principality of Monaco",
-        "Principato di Monaco",
-        "Principatu de Mu̍negu",
-        "Prinçipatu de Mùnegu",
-        "Principauté de Monaco",
-        "MON"
-      ],
-      [
-        "Madagascar",
-        "Malagascar",
-        "Malagaskar",
-        "Republic of Madagascar",
-        "MAD",
-        "MDG",
-        "MG"
-      ],
-      [
-        "Chad",
-        "GUM",
-        "CHA",
-        "TD",
-        "Republic of Chad",
-        "TCD"
-      ],
-      [
-        "Ivory Coast",
-        "Côte d'Ivoire",
-        "Cote d'Ivoire",
-        "Cote d'lvoire",
-        "Cote Ivoire",
-        "Cote-d'Ivoire",
-        "Côte-d'Ivoire",
-        "Republic of Cote d'Ivoire",
-        "Republic of Côte d'Ivoire",
-        "Republic of Ivory Coast",
-        "Republic of the Ivory Coast",
-        "The Ivory Coast",
-        "CI",
-        "CIV",
-        "Côte d’Ivoire"
-      ],
-      [
-        "Cameroon",
-        "Republic of Cameroon",
-        "CM",
-        "CAM",
-        "CMR"
-      ],
-      [
-        "Senegal",
-        "Republic of Senegal",
-        "SN",
-        "SEN"
-      ],
-      [
-        "Benin",
-        "Republic of Benin",
-        "BEN",
-        "Dahomey",
-        "BJ"
-      ],
-      [
-        "Mauritania",
-        "Agawej",
-        "Gannaar",
-        "Gànnaar",
-        "Islamic Republic of Mauritania",
-        "Mauretania",
-        "Moritani",
-        "Muritanya",
-        "Murutaane",
-        "MR",
-        "MRT",
-        "MTN"
-      ],
-      [
-        "Burundi",
-        "Gouvernement du Burundi",
-        "Republic of Burundi",
-        "Republika y'Uburundi",
-        "BDI",
-        "BI"
-      ],
-      [
-        "Rwanda",
-        "Republic of Rwanda",
-        "The Land of a Thousand Hills",
-        "RW",
-        "RWA"
-      ],
-      [
-        "Central African Republic",
-        "CAR",
-        "Central Africa",
-        "CF",
-        "CAF"
-      ],
-      [
-        "Togo",
-        "TOG",
-        "Togolese Republic",
-        "TG",
-        "TGO"
-      ],
-      [
-        "Guinea",
-        "GUI",
-        "Guinea-Conakry",
-        "Republic of Guinea",
-        "GIN",
-        "GN"
-      ],
-      [
-        "Republic of the Congo",
-        "Congo",
-        "Congo-Brazzaville",
-        "CGO",
-        "CG",
-        "Congo Republic",
-        "Rep. Congo",
-        "Republic of Congo",
-        "Republique du Congo",
-        "République du Congo",
-        "COG"
-      ],
-      [
-        "Djibouti",
-        "DJ",
-        "DJI",
-        "Jabuuti",
-        "Gabuuti",
-        "Jībūtī",
-        "Republic of Djibouti"
-      ],
-      [
-        "Gabon",
-        "GAB",
-        "Gabonese Republic",
-        "Republique Gabonaise",
-        "République Gabonaise"
-      ],
-      [
-        "Haiti",
-        "Hayti",
-        "HAI",
-        "Ayiti",
-        "Haitian Republic",
-        "Republic of Haiti",
-        "HT",
-        "HTI"
-      ],
-      [
-        "Equatorial Guinea",
-        "Eq. Guinea",
-        "GQ",
-        "GEQ",
-        "Republic of Equatorial Guinea",
-        "GNQ"
-      ],
-      [
-        "Mauritius",
-        "Maurice",
-        "MRI",
-        "MU",
-        "Moris",
-        "Republic of Mauritius"
-      ],
-      [
-        "Comoros",
-        "the Comoros",
-        "KM",
-        "al-Ittiḥād al-Qumurī",
-        "Juzur al-Qamar",
-        "Juzur al-Qumur",
-        "Massiwa ya komori",
-        "ouvoimoja wakomori",
-        "Udzima wa Komori",
-        "Union des Comores",
-        "Union of the Comoros",
-        "COM"
-      ],
-      [
-        "Seychelles",
-        "Republic of Seychelles",
-        "SEY",
-        "SC",
-        "SYC"
-      ],
-      [
-        "Vanuatu",
-        "VAN",
-        "Republic of Vanuatu",
-        "VU"
-      ]
-    ],
-    "reject": [
-      "Brunei"
-    ],
-    "explanation": "28 answers, including France, Canada, Switzerland, Belgium, Luxembourg, DR Congo.",
-    "source": "https://en.wikipedia.org/wiki/French_language",
-    "bankId": "language-french"
-  },
-  {
-    "id": "2026-12-12-r03",
-    "date": "2026-12-12",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A club that won the Premier League in the 2010s",
-    "answers": [
-      "Chelsea",
-      [
-        "Manchester United",
-        "Man United",
-        "Man Utd"
-      ],
-      [
-        "Manchester City",
-        "Man City"
-      ],
-      [
-        "Leicester City",
-        "Leicester"
-      ]
-    ],
-    "reject": [
-      "Liverpool",
-      "Arsenal"
-    ],
-    "explanation": "Man City (four), Chelsea (three), Man United (two) and Leicester (2016).",
-    "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
-    "bankId": "hand-club-that-won-the-premier-league-in-the-2010s"
-  },
-  {
-    "id": "2026-12-12-r04",
-    "date": "2026-12-12",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "music & film",
-    "question": "A member of the Jackson 5",
-    "answers": [
-      [
-        "Michael Jackson",
-        "Michael Joseph Jackson",
-        "King of Pop",
-        "Michael Joe Jackson",
-        "The King",
-        "King of Music",
-        "Jackson"
-      ],
-      [
-        "Jermaine Jackson",
-        "Jermaine La Juane Jackson",
-        "Jermaine La Jaune Jackson",
-        "Jermaine LaJaune Jackson",
-        "Jackson"
-      ],
-      [
-        "Tito Jackson",
-        "Toriano Adaryll Jackson",
-        "Toriano Jackson",
-        "Jackson"
-      ],
-      [
-        "Jackie Jackson",
-        "Sigmund Esco Jackson",
-        "Jackson"
-      ],
-      [
-        "Marlon Jackson",
-        "Fred Jackson",
-        "Marlon David \"Fred\" Jackson",
-        "Marlon David Jackson",
-        "Jackson"
-      ],
-      [
-        "Randy Jackson",
-        "Steven Randall \"Randy\" Jackson",
-        "Steven Randall Randy Jackson",
-        "Steven Randall Jackson",
-        "Jackson"
-      ],
-      [
-        "Johnny Jackson",
-        "Johnny Porter Jackson",
-        "Jackson"
-      ],
-      [
-        "Ronnie Rancifer",
-        "Rancifer"
-      ]
-    ],
-    "reject": [
-      "Jack Irons",
-      "Jack Sonni"
-    ],
-    "explanation": "Michael Jackson, Jermaine Jackson, Tito Jackson, Jackie Jackson, Marlon Jackson, Randy Jackson, Johnny Jackson and Ronnie Rancifer.",
-    "source": "https://en.wikipedia.org/wiki/The_Jackson_5",
-    "bankId": "band-the-jackson-5"
-  },
-  {
-    "id": "2026-12-12-r05",
-    "date": "2026-12-12",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "geography",
-    "question": "A national capital city beginning with V",
-    "answers": [
-      [
-        "Vatican City",
-        "Vatican",
-        "The Vatican",
-        "Holy See",
-        "Papal State",
-        "Città del Vaticano",
-        "State of Vatican City",
-        "Stato della Città del Vaticano",
-        "Status Civitatis Vaticanae",
-        "Vatican City State",
-        "VA",
-        "VAT",
-        "Civitas Vaticana"
-      ],
-      [
-        "Vienna",
-        "Wien"
-      ],
-      [
-        "Vilnius",
-        "Vilnyus",
-        "Vilnia",
-        "Viļņa",
-        "Vilnė",
-        "Viĺnia",
-        "Vilno",
-        "Wilna",
-        "Wilno",
-        "Vilna"
-      ],
-      "Vaduz",
-      [
-        "Valletta",
-        "La Valleta",
-        "Capital of Malta",
-        "Citta Umilissima",
-        "Città Umilissima",
-        "Il-Belt Valletta",
-        "Valleta",
-        "La Valletta",
-        "Valetta"
-      ],
-      [
-        "Vientiane",
-        "Viangchan",
-        "Bientani",
-        "Nakhon Viangchan",
-        "urban Vientiane",
-        "Viang chan",
-        "Vieṅ Čan",
-        "Vien Chang",
-        "Vienchan",
-        "Vieng-Cæn",
-        "Vieṅg-Čăn",
-        "Viengchan",
-        "Vientane",
-        "Vyentyan",
-        "Wei-t'ien",
-        "Wiangcan",
-        "Wīangčhan"
-      ],
-      [
-        "Victoria",
-        "Victoria, Seychelles",
-        "Port Victoria"
-      ]
-    ],
-    "explanation": "Vatican City, Vienna, Vilnius, Vaduz, Valletta, Vientiane and Victoria.",
-    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
-    "bankId": "capital-letter-v"
-  },
-  {
-    "id": "2026-12-12-r06",
-    "date": "2026-12-12",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "music & film",
-    "question": "A film starring Hugh Grant",
-    "answers": [
-      "Love Actually",
-      "Notting Hill",
-      "Four Weddings and a Funeral",
-      "Sense and Sensibility",
-      "Cloud Atlas",
-      "The Man from U.N.C.L.E.",
-      [
-        "The Remains of the Day",
-        "Remains of the Day"
-      ],
-      [
-        "The Gentlemen",
-        "Bush",
-        "Gentlemen",
-        "Toff Guys"
-      ],
-      "Bridget Jones's Diary",
-      "Wonka",
-      [
-        "Paddington 2",
-        "P:2"
-      ],
-      [
-        "Bridget Jones: The Edge of Reason",
-        "Bridget Jones",
-        "The Edge of Reason"
-      ],
-      [
-        "Glass Onion: A Knives Out Mystery",
-        "Glass Onion",
-        "Glass Onion A Knives Out Mystery",
-        "Knives Out 2",
-        "A Knives Out Mystery"
-      ],
-      "Two Weeks Notice",
-      [
-        "Bitter Moon",
-        "Lunes de fiel"
-      ],
-      [
-        "About a Boy",
-        "Un niño grande"
-      ],
-      [
-        "Dungeons & Dragons: Honor Among Thieves",
-        "Chainmail",
-        "Dungeons & Dragons: Honour Among Thieves",
-        "Honor Among Thieves",
-        "Dungeons & Dragons"
-      ],
-      [
-        "Florence Foster Jenkins",
-        "Florence Foster Jenkins."
-      ],
-      "Music and Lyrics",
-      "Heretic",
-      [
-        "Operation Fortune: Ruse de Guerre",
-        "Five Eyes",
-        "Operation Fortune",
-        "Ruse de Guerre"
-      ],
-      "Did You Hear About the Morgans?",
-      "Maurice",
-      [
-        "Bridget Jones: Mad About the Boy",
-        "Bridget Jones 4",
-        "Bridget Jones",
-        "Mad About the Boy"
-      ],
-      "Nine Months",
-      "Small Time Crooks",
-      [
-        "The Englishman Who Went up a Hill but Came down a Mountain",
-        "The Englishman Who Went Up a Hill But Came Down a Mountain"
-      ],
-      "Mickey Blue Eyes",
-      "American Dreamz",
-      "Extreme Measures",
-      "Restoration",
-      "Impromptu",
-      [
-        "The Rewrite",
-        "Rewrite"
-      ],
-      [
-        "Unfrosted",
-        "Pop Tart Movie"
-      ],
-      "Sirens",
-      "I'm Still Here",
-      [
-        "The Lair of the White Worm",
-        "Lair of the White Worm"
-      ],
-      "White Mischief",
-      [
-        "An Awfully Big Adventure",
-        "Awfully Big Adventure"
-      ],
-      [
-        "The Big Man",
-        "Crossing the Line",
-        "Big Man"
-      ],
-      "Rowing with the Wind",
-      [
-        "The Curse of Fatal Death",
-        "Doctor Who and the Curse of Fatal Death",
-        "Doctor Who: The Curse of Fatal Death"
-      ],
-      "Night Train to Venice",
-      "Death to 2020",
-      [
-        "The Dawning",
-        "Dawning"
-      ],
-      [
-        "The Bengali Night",
-        "Bengali Night",
-        "La nuit bengali"
-      ],
-      [
-        "The Lady and the Highwayman",
-        "Lady and the Highwayman"
-      ],
-      "Junket Whore",
-      "Red Nose Day Actually",
-      "Champagne Charlie",
-      "Privileged",
-      [
-        "The Trials of Oz",
-        "Trials of Oz"
-      ]
-    ],
-    "reject": [
-      "Marie",
-      "Paddington",
-      "Malice",
-      "Bridget Jones's Baby",
-      "The Bag Man"
-    ],
-    "explanation": "52 answers, including Love Actually, Notting Hill, Four Weddings and a Funeral, Sense and Sensibility, Cloud Atlas, The Man from U.N.C.L.E..",
-    "source": "https://en.wikipedia.org/wiki/Hugh_Grant_filmography",
-    "bankId": "actor-hugh-grant"
-  },
-  {
-    "id": "2026-12-12-r07",
-    "date": "2026-12-12",
-    "round": 7,
-    "difficulty": "medium",
-    "category": "science",
-    "question": "A primary colour of light, as in RGB",
-    "answers": [
-      "Red",
-      "Green",
-      "Blue"
-    ],
-    "reject": [
-      "Yellow"
-    ],
-    "explanation": "Red, green and blue: mixed, they make white.",
-    "source": "https://en.wikipedia.org/wiki/RGB_color_model",
-    "bankId": "hand-primary-colour-of-light-as-in-rgb"
-  },
-  {
-    "id": "2026-12-12-r08",
-    "date": "2026-12-12",
-    "round": 8,
-    "difficulty": "medium",
-    "category": "history",
-    "question": "A battle in England in 1066",
-    "answers": [
-      [
-        "Battle of Hastings",
-        "Hastings"
-      ],
-      [
-        "Battle of Stamford Bridge",
-        "Stamford Bridge"
-      ],
-      [
-        "Battle of Fulford",
-        "Fulford"
-      ]
-    ],
-    "reject": [
-      "Agincourt",
-      "Bosworth"
-    ],
-    "explanation": "Fulford, Stamford Bridge and Hastings.",
-    "source": "https://en.wikipedia.org/wiki/1066",
-    "bankId": "hand-battle-in-england-in-1066"
-  },
-  {
-    "id": "2026-12-12-r09",
-    "date": "2026-12-12",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "geography",
-    "question": "A country that borders Chile",
-    "answers": [
-      [
-        "Argentina",
-        "ARG",
-        "Argentine Republic",
-        "AR",
-        "Republic of Argentina",
-        "Republica Argentina"
-      ],
-      [
-        "Peru",
-        "PE",
-        "Republic of Peru",
-        "Republica del Peru",
-        "PER",
-        "República del Perú"
-      ],
-      [
-        "Bolivia",
-        "Plurinational State of Bolivia",
-        "Republic of Bolivia",
-        "BO",
-        "BOL"
-      ]
-    ],
-    "explanation": "3 neighbours: Argentina, Peru and Bolivia.",
-    "source": "https://en.wikipedia.org/wiki/Chile",
-    "bankId": "borders-chile"
-  },
-  {
-    "id": "2026-12-12-r10",
-    "date": "2026-12-12",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "food & drink",
-    "question": "A type of tea from the tea plant",
-    "answers": [
-      [
-        "Green tea",
-        "Green"
-      ],
-      [
-        "Black tea",
-        "Black"
-      ],
-      "Oolong",
-      [
-        "White tea",
-        "White"
-      ],
-      [
-        "Yellow tea",
-        "Yellow"
-      ],
-      [
-        "Dark tea",
-        "Pu-erh",
-        "Pu'er"
-      ]
-    ],
-    "reject": [
-      "Rooibos",
-      "Chamomile",
-      "Peppermint"
-    ],
-    "explanation": "Green tea, Black tea, Oolong, White tea, Yellow tea and Dark tea.",
-    "source": "https://en.wikipedia.org/wiki/Tea",
-    "bankId": "hand-type-of-tea-from-the-tea-plant"
-  },
-  {
-    "id": "2026-12-12-r11",
-    "date": "2026-12-12",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "music & film",
-    "question": "A member of Nirvana",
-    "answers": [
-      [
-        "Kurt Cobain",
-        "Kurt D. Cobain",
-        "Kurt Donald Cobain",
-        "Cobain"
-      ],
-      [
-        "Dave Grohl",
-        "David Eric Grohl",
-        "David Grohl",
-        "Grohl"
-      ],
-      [
-        "Krist Novoselic",
-        "Chris Novoselic",
-        "Krist Anthony Novoselic",
-        "Novoselic"
-      ],
-      [
-        "Chad Channing",
-        "Chad D. Channing",
-        "Channing"
-      ],
-      [
-        "Jason Everman",
-        "Everman"
-      ],
-      [
-        "Dale Crover",
-        "Crover"
-      ],
-      [
-        "Aaron Burckhard",
-        "Burckhard"
-      ],
-      [
-        "Dave Foster",
-        "Foster"
-      ],
-      [
-        "Dan Peters",
-        "Daniel Joe Peters",
-        "Peters"
-      ]
-    ],
-    "explanation": "9 answers, including Kurt Cobain, Dave Grohl, Krist Novoselic, Chad Channing, Jason Everman, Dale Crover.",
-    "source": "https://en.wikipedia.org/wiki/Nirvana_(band)",
-    "bankId": "band-nirvana-band"
-  },
-  {
-    "id": "2026-12-12-r12",
-    "date": "2026-12-12",
-    "round": 12,
-    "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film that won the Best Picture Oscar in the 1990s",
-    "answers": [
-      "Titanic",
-      "Forrest Gump",
-      [
-        "The Silence of the Lambs",
-        "Silence of the Lambs"
-      ],
-      "Schindler's List",
-      "Braveheart",
-      "American Beauty",
-      [
-        "Rain Man",
-        "Rainman"
-      ],
-      [
-        "The English Patient",
-        "English Patient"
-      ],
-      "Shakespeare in Love",
-      [
-        "Dances With Wolves",
-        "Dances with Wolves"
-      ],
-      "Unforgiven",
-      "Driving Miss Daisy"
-    ],
-    "explanation": "12 answers, including Titanic, Forrest Gump, The Silence of the Lambs, Schindler's List, Braveheart, American Beauty.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture",
-    "bankId": "oscar-academy-award-for-best-picture-1990"
-  },
-  {
-    "id": "2026-12-12-r13",
-    "date": "2026-12-12",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "food & drink",
-    "question": "An ingredient in a Cosmopolitan cocktail",
-    "answers": [
-      "Vodka",
-      [
-        "Triple sec",
-        "Cointreau"
-      ],
-      [
-        "Cranberry juice",
-        "Cranberry"
-      ],
-      [
-        "Lime juice",
-        "Lime"
-      ]
-    ],
-    "reject": [
-      "Gin",
-      "Rum"
-    ],
-    "explanation": "Vodka, triple sec, cranberry juice and lime juice.",
-    "source": "https://en.wikipedia.org/wiki/Cosmopolitan_(cocktail)",
-    "bankId": "hand-ingredient-in-a-cosmopolitan-cocktail"
-  },
-  {
-    "id": "2026-12-12-r14",
-    "date": "2026-12-12",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "history",
-    "question": "A state of the Confederacy in the American Civil War",
-    "answers": [
-      "Florida",
-      "Texas",
-      "Alabama",
-      "Virginia",
-      "Tennessee",
-      "Louisiana",
-      "Arkansas",
-      "Mississippi",
-      "South Carolina",
-      "North Carolina",
-      "Georgia"
-    ],
-    "reject": [
-      "Maryland",
-      "West Virginia"
-    ],
-    "explanation": "11 answers, including Florida, Texas, Alabama, Virginia, Tennessee, Louisiana.",
-    "source": "https://en.wikipedia.org/wiki/Confederate_States_of_America",
-    "bankId": "hand-state-of-the-confederacy-in-the-american-civil-war"
-  },
-  {
-    "id": "2026-12-12-r15",
-    "date": "2026-12-12",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "history",
-    "question": "A UK prime minister of the 19th century",
-    "answers": [
-      [
-        "Benjamin Disraeli",
-        "Dizzy",
-        "Lord Beaconsfield",
-        "1st Earl of Beaconsfield Benjamin Disraeli",
-        "Disraeli"
-      ],
-      [
-        "Arthur Wellesley, 1st Duke of Wellington",
-        "Wellington",
-        "Iron Duke",
-        "The Duke of Wellington",
-        "Duke of Wellington",
-        "Great Duke",
-        "1st Duke of Wellington",
-        "1st Duke of Wellington Arthur Wellesley",
-        "Arthur Wellesley Wellington 1st Duke of",
-        "Duke of Wellington Arthur Wellesley",
-        "His Grace the Duker of Wellington",
-        "Nosey",
-        "Lord Wellington",
-        "Wellesley"
-      ],
-      [
-        "William Ewart Gladstone",
-        "Gladstone",
-        "The Rt Hon William Ewart Gladstone",
-        "W. E. Gladstone",
-        "William Gladstone"
-      ],
-      [
-        "William Pitt the Younger",
-        "William Pitt",
-        "Pitt the Younger",
-        "Younger"
-      ],
-      [
-        "Robert Peel",
-        "2nd Baronet Peel",
-        "Sir Robert Peel",
-        "2nd Bart. Sir Robert Peel",
-        "Peel Collection [2nd Bart.]",
-        "Peel"
-      ],
-      [
-        "Henry John Temple, 3rd Viscount Palmerston",
-        "Henry Temple, 3rd Viscount Palmerston",
-        "Henry John Temple",
-        "Lord Palmerston",
-        "Viscount Palmerston",
-        "Palmerston",
-        "Temple"
-      ],
-      [
-        "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
-        "Robert Arthur Talbot Gascoyne-Cecil",
-        "Robert Gascoyne-Cecil",
-        "Marquess of Salisbury",
-        "Lord Salisbury",
-        "Salisbury",
-        "Gascoyne-Cecil"
-      ],
-      [
-        "George Canning",
-        "Canning"
-      ],
-      [
-        "John Russell, 1st Earl Russell",
-        "Finality John",
-        "Lord John Russell",
-        "Earl of Russell",
-        "Lord Russell",
-        "Russell"
-      ],
-      [
-        "George Hamilton-Gordon, 4th Earl of Aberdeen",
-        "George Gordon",
-        "Earl of Aberdeen",
-        "4th Earl of Aberdeen",
-        "George Aberdeen",
-        "George Hamilton Gordon",
-        "George Hamilton Gordon Aberdeen",
-        "Lord Aberdeen",
-        "Aberdeen",
-        "Hamilton-Gordon"
-      ],
-      [
-        "Spencer Perceval",
-        "Perceval"
-      ],
-      [
-        "Edward Smith-Stanley, 14th Earl of Derby",
-        "Edward George Geoffrey Smith Stanley",
-        "Earl of Derby",
-        "Lord Derby",
-        "Derby",
-        "Smith-Stanley"
-      ],
-      [
-        "Robert Jenkinson, 2nd Earl of Liverpool",
-        "Lord Liverpool",
-        "Earl of Liverpool",
-        "Liverpool",
-        "Jenkinson"
-      ],
-      [
-        "Charles Grey, 2nd Earl Grey",
-        "Viscount Howick",
-        "The Earl Grey",
-        "Earl of Grey",
-        "Lord Grey",
-        "Grey"
-      ],
-      [
-        "Archibald Primrose, 5th Earl of Rosebery",
-        "Archibald",
-        "Lord Dalmeny",
-        "5th Earl of Rosebery",
-        "Archibald Philip Primrose",
-        "Earl Midlothian",
-        "fifth earl of Rosebery",
-        "first earl of Midlothian",
-        "Earl of Rosebery",
-        "Lord Rosebery",
-        "Rosebery",
-        "Primrose"
-      ],
-      [
-        "William Lamb, 2nd Viscount Melbourne",
-        "Lord Melbourne",
-        "Viscount Melbourne",
-        "Melbourne",
-        "Lamb"
-      ],
-      [
-        "Henry Addington",
-        "Henry Addington, 1st Viscount Sidmouth",
-        "Addington"
-      ],
-      [
-        "William Cavendish-Bentinck, 3rd Duke of Portland",
-        "William Portland",
-        "William Titchfield",
-        "Duke of Portland",
-        "Lord Portland",
-        "Portland",
-        "Cavendish-Bentinck"
-      ],
-      [
-        "William Grenville, 1st Baron Grenville",
-        "William Wyndham Grenville, 1st Baron Grenville",
-        "Lord Grenville",
-        "William Grenville",
-        "William Wyndham Grenville",
-        "Baron Grenville",
-        "Grenville"
-      ],
-      [
-        "F. J. Robinson, 1st Viscount Goderich",
-        "Lord Goderich",
-        "Viscount Goderich",
-        "Goderich",
-        "Robinson"
-      ]
-    ],
-    "explanation": "20 answers, including Benjamin Disraeli, Arthur Wellesley, 1st Duke of Wellington, William Ewart Gladstone, William Pitt the Younger, Robert Peel, Henry John Temple, 3rd Viscount Palmerston.",
-    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom",
-    "bankId": "office-a-uk-prime-minister-of-the-19th-century"
-  },
-  {
-    "id": "2026-12-12-r16",
-    "date": "2026-12-12",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders North Dakota",
-    "answers": [
-      [
-        "Minnesota",
-        "Minn.",
-        "North Star State",
-        "State of Minnesota",
-        "US-MN",
-        "MN"
-      ],
-      [
-        "Montana",
-        "MT",
-        "Mont.",
-        "Big Sky Country",
-        "State of Montana",
-        "Treasure State",
-        "US-MT"
-      ],
-      [
-        "South Dakota",
-        "SD",
-        "S. Dak.",
-        "S. Dakota",
-        "S.D.",
-        "SoDak",
-        "State of South Dakota",
-        "The Coyote State",
-        "The Mount Rushmore State",
-        "US-SD"
-      ]
-    ],
-    "explanation": "Minnesota, Montana and South Dakota.",
-    "source": "https://en.wikipedia.org/wiki/North_Dakota",
-    "bankId": "us-border-north-dakota"
-  },
-  {
-    "id": "2026-12-12-r17",
-    "date": "2026-12-12",
-    "round": 17,
-    "difficulty": "brutal",
-    "category": "books",
-    "question": "A book by Ernest Hemingway",
-    "answers": [
-      "The Old Man and the Sea",
-      "For Whom the Bell Tolls",
-      [
-        "A Farewell to Arms",
-        "Caporetto"
-      ],
-      [
-        "The Sun Also Rises",
-        "Fiesta"
-      ],
-      "To Have and Have Not",
-      "A Moveable Feast",
-      [
-        "The Snows of Kilimanjaro",
-        "The Snows of Kilimanjaro and Other Stories"
-      ],
-      [
-        "For sale: baby shoes, never worn",
-        "For sale",
-        "baby shoes, never worn"
-      ],
-      "Across the River and into the Trees",
-      "In Our Time",
-      "The Killers",
-      "Indian Camp",
-      "Men Without Women",
-      "The Short Happy Life of Francis Macomber",
-      "The Torrents of Spring",
-      "Cat in the Rain",
-      "Big Two-Hearted River",
-      "Winner Take Nothing",
-      "The Undefeated",
-      "Hills Like White Elephants",
-      "The Fifth Column and the First Forty-Nine Stories",
-      "A Day's Wait",
-      "Fifty Grand",
-      "The Nick Adams Stories",
-      "Three Stories and Ten Poems",
-      "A Very Short Story",
-      "In Another Country",
-      "88 Poems",
-      "The Capital of the World",
-      "Under Kilimanjaro",
-      [
-        "Che Ti Dice La Patria?",
-        "What does the homeland say?"
-      ],
-      "My Old Man",
-      "On the Quai at Smyrna",
-      "Up in Michigan",
-      "Soldier's Home",
-      "A Way You'll Never Be",
-      "The Battler",
-      "The Doctor and the Doctor's Wife",
-      "The End of Something",
-      "The Revolutionist",
-      "A Canary for One",
-      [
-        "Ten Indians",
-        "Ten indians"
-      ],
-      "Cross Country Snow",
-      "A Simple Enquiry",
-      "Now I Lay Me",
-      "The Gambler, the Nun, and the Radio",
-      "Out of Season",
-      [
-        "A Natural History of the Dead",
-        "Natural History of the Dead"
-      ],
-      "Dateline: Toronto",
-      "On Writing",
-      [
-        "Complete Poems",
-        "The Complete Poems"
-      ],
-      "The Fifth Column and Four Stories of the Spanish Civil War",
-      "An Alpine Idyll",
-      "A Pursuit Race",
-      "Banal Story",
-      "The Three-Day Blow",
-      [
-        "Today Is Friday",
-        "Today is Friday"
-      ]
-    ],
-    "reject": [
-      "The Cat in the Hat",
-      "Farewell to Legs"
-    ],
-    "explanation": "58 answers, including The Old Man and the Sea, For Whom the Bell Tolls, A Farewell to Arms, The Sun Also Rises, To Have and Have Not, A Moveable Feast.",
-    "source": "https://en.wikipedia.org/wiki/Ernest_Hemingway_bibliography",
-    "bankId": "author-ernest-hemingway"
-  },
-  {
-    "id": "2026-12-12-r18",
-    "date": "2026-12-12",
-    "round": 18,
-    "difficulty": "brutal",
-    "category": "sport & games",
-    "question": "One of the Tracy brothers in Thunderbirds",
-    "answers": [
-      "Virgil",
-      "Scott",
-      "John",
-      "Gordon",
-      "Alan"
-    ],
-    "reject": [
-      "Jeff",
-      "Parker",
-      "Brains"
-    ],
-    "explanation": "Scott, John, Virgil, Gordon and Alan, named after the Mercury Seven astronauts.",
-    "source": "https://en.wikipedia.org/wiki/Thunderbirds_(TV_series)",
-    "bankId": "hand-one-of-the-tracy-brothers-in-thunderbirds"
+    "explanation": "South Africa, Namibia and Lesotho.",
+    "source": "https://en.wikipedia.org/wiki/Orange_River",
+    "bankId": "river-orange-river",
+    "ease": 30
   },
   {
     "id": "2026-12-12-r19",
     "date": "2026-12-12",
     "round": 19,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "One of the three tiny bones in the middle ear",
+    "category": "music & film",
+    "question": "A film directed by Denis Villeneuve",
     "answers": [
       [
-        "Malleus",
-        "Hammer"
+        "Dune",
+        "Dune: Part One"
+      ],
+      "Arrival",
+      [
+        "Blade Runner 2049",
+        "Blade Runner 2"
       ],
       [
-        "Incus",
-        "Anvil"
+        "Dune: Part Two",
+        "Dune II",
+        "Dune 2",
+        "Dune Part 2",
+        "Dune Part Two",
+        "Part Two"
+      ],
+      "Sicario",
+      "Prisoners",
+      [
+        "Dune: Part Three",
+        "Dune 3",
+        "Dune: Part 3",
+        "Part Three"
+      ],
+      "Incendies",
+      "Enemy",
+      "Polytechnique",
+      [
+        "August 32nd on Earth",
+        "Un 32 août sur terre"
       ],
       [
-        "Stapes",
-        "Stirrup"
+        "Maelström",
+        "Maelstrom"
+      ],
+      "Cosmos",
+      "Next Floor",
+      [
+        "Bond 26",
+        "Bullets for Winter"
       ]
     ],
     "reject": [
-      "Cochlea"
+      "Blade Runner",
+      "Prison"
     ],
-    "explanation": "The hammer, anvil and stirrup: malleus, incus and stapes.",
-    "source": "https://en.wikipedia.org/wiki/Ossicles",
-    "bankId": "hand-one-of-the-three-tiny-bones-in-the-middle-ear"
+    "explanation": "15 answers, including Dune, Arrival, Blade Runner 2049, Dune: Part Two, Sicario, Prisoners.",
+    "source": "https://en.wikipedia.org/wiki/Denis_Villeneuve",
+    "bankId": "director-denis-villeneuve",
+    "ease": 25
   },
   {
     "id": "2026-12-12-r20",
     "date": "2026-12-12",
     "round": 20,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A British winner of the Nobel Peace Prize",
+    "category": "words",
+    "question": "A country where Guarani is an official language",
     "answers": [
       [
-        "Mairead Maguire",
-        "Mairead Corrigan Maguire",
-        "Maguire"
+        "Bolivia",
+        "Plurinational State of Bolivia",
+        "Republic of Bolivia",
+        "BO",
+        "BOL"
       ],
       [
-        "Betty Williams",
-        "Elizabeth Williams",
-        "Elisabeth Smyth",
-        "Williams"
-      ],
-      [
-        "Austen Chamberlain",
-        "Sir Joseph Austen Chamberlain",
-        "Chamberlain"
-      ],
-      [
-        "Randal Cremer",
-        "Sir William Randal Cremer",
-        "William Cremer",
-        "William Randal Cremer",
-        "Cremer"
-      ],
-      [
-        "David Trimble",
-        "Baron Trimble",
-        "Lord Trimble",
-        "William David Trimble",
-        "Trimble"
-      ],
-      [
-        "John Hume",
-        "Hume"
-      ],
-      [
-        "Norman Angell",
-        "Ralph Norman Angell",
-        "Sir Ralph Norman Angell",
-        "Sir Ralph Norman Angell Lane",
-        "Angell"
-      ],
-      [
-        "Joseph Rotblat",
-        "Sir Joseph Rotblat",
-        "Rotblat"
-      ],
-      [
-        "Philip Noel-Baker",
-        "Philip Noel-Baker, Baron Noel-Baker",
-        "Philip Baker",
-        "Baron Noel-Baker",
-        "Philip John Baker",
-        "Philip John Noel-Baker",
-        "Philipp John Noel-Baker",
-        "Noel-Baker"
-      ],
-      [
-        "Robert Cecil, Viscount Cecil of Chelwood",
-        "Robert Cecil",
-        "Edgar Algernon Robert Cecil",
-        "Edgar Algernon Robert Gascoyne-Cecil",
-        "Lord Robert Cecil",
-        "Viscount Cecil of Chelwood",
-        "Lord Cecil of Chelwood",
-        "Cecil of Chelwood",
-        "Cecil"
-      ],
-      [
-        "Arthur Henderson",
-        "Rt. Hon. Arthur Henderson",
-        "Henderson"
-      ],
-      [
-        "John Boyd Orr",
-        "Lord Boyd Orr of Brechin",
-        "Orr"
+        "Paraguay",
+        "Heart of South America",
+        "Republic of Paraguay",
+        "PRY",
+        "PY",
+        "PAR"
       ]
     ],
-    "explanation": "12 answers, including Mairead Maguire, Betty Williams, Austen Chamberlain, Randal Cremer, David Trimble, John Hume.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates",
-    "bankId": "nobel-a-british-winner-of-the-nobel-peace-prize"
+    "explanation": "Bolivia and Paraguay.",
+    "source": "https://en.wikipedia.org/wiki/Guarani_language",
+    "bankId": "language-guarani",
+    "ease": 14
   }
 ]

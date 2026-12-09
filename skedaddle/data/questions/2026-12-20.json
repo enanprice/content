@@ -4,85 +4,46 @@
     "date": "2026-12-20",
     "round": 1,
     "difficulty": "easy",
-    "category": "history",
-    "question": "A Conservative prime minister since 1979",
+    "category": "ideas & mind",
+    "question": "A child of King Charles III",
     "answers": [
       [
-        "Margaret Thatcher",
-        "Thatcher"
+        "Prince William",
+        "William"
       ],
       [
-        "David Cameron",
-        "Cameron"
-      ],
-      [
-        "Boris Johnson",
-        "Johnson"
-      ],
-      [
-        "Theresa May",
-        "May"
-      ],
-      [
-        "Rishi Sunak",
-        "Sunak"
-      ],
-      [
-        "Liz Truss",
-        "Truss"
-      ],
-      [
-        "John Major",
-        "Major"
+        "Prince Harry",
+        "Harry"
       ]
     ],
     "reject": [
-      "Tony Blair",
-      "Gordon Brown",
-      "Kemi Badenoch"
+      "George",
+      "Andrew"
     ],
-    "explanation": "Margaret Thatcher, David Cameron, Boris Johnson, Theresa May, Rishi Sunak, Liz Truss and John Major.",
-    "source": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_the_United_Kingdom",
-    "bankId": "hand-conservative-prime-minister-since-1979"
+    "explanation": "William and Harry.",
+    "source": "https://en.wikipedia.org/wiki/Charles_III",
+    "bankId": "hand-child-of-king-charles-iii",
+    "ease": 97.7
   },
   {
     "id": "2026-12-20-r02",
     "date": "2026-12-20",
     "round": 2,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A club that won the Premier League before 2026",
+    "category": "science",
+    "question": "A chemical element in water",
     "answers": [
-      "Liverpool",
-      "Arsenal",
-      [
-        "Manchester United",
-        "Man United",
-        "Man Utd"
-      ],
-      [
-        "Blackburn Rovers",
-        "Blackburn"
-      ],
-      "Chelsea",
-      [
-        "Manchester City",
-        "Man City"
-      ],
-      [
-        "Leicester City",
-        "Leicester"
-      ]
+      "Hydrogen",
+      "Oxygen"
     ],
     "reject": [
-      "Tottenham Hotspur",
-      "Tottenham",
-      "Spurs",
-      "Newcastle United"
+      "Helium",
+      "Nitrogen"
     ],
-    "explanation": "Seven clubs since 1992-93, including Blackburn in 1995 and Leicester in 2016.",
-    "source": "https://en.wikipedia.org/wiki/List_of_English_football_champions",
-    "bankId": "hand-club-that-won-the-premier-league-before-2026"
+    "explanation": "Hydrogen and oxygen: H2O.",
+    "source": "https://en.wikipedia.org/wiki/Properties_of_water",
+    "bankId": "hand-chemical-element-in-water",
+    "ease": 96.7
   },
   {
     "id": "2026-12-20-r03",
@@ -90,488 +51,241 @@
     "round": 3,
     "difficulty": "easy",
     "category": "science",
-    "question": "A vitamin, by its letter",
+    "question": "A precious gemstone",
     "answers": [
-      [
-        "Vitamin C",
-        "C"
-      ],
-      [
-        "Vitamin A",
-        "A"
-      ],
-      [
-        "Vitamin D",
-        "D"
-      ],
-      [
-        "Vitamin K",
-        "K"
-      ],
-      [
-        "Vitamin E",
-        "E"
-      ],
-      [
-        "Vitamin B",
-        "B"
-      ]
+      "Diamond",
+      "Emerald",
+      "Ruby",
+      "Sapphire"
     ],
-    "explanation": "A, the B group, C, D, E and K.",
-    "source": "https://en.wikipedia.org/wiki/Vitamin",
-    "bankId": "hand-vitamin-by-its-letter"
+    "reject": [
+      "Pearl",
+      "Opal",
+      "Amethyst"
+    ],
+    "explanation": "Diamond, ruby, sapphire and emerald.",
+    "source": "https://en.wikipedia.org/wiki/Gemstone",
+    "bankId": "hand-precious-gemstone",
+    "ease": 95
   },
   {
     "id": "2026-12-20-r04",
     "date": "2026-12-20",
     "round": 4,
     "difficulty": "easy",
-    "category": "maths & logic",
-    "question": "A square number under 50",
+    "category": "nature",
+    "question": "A species of bear",
     "answers": [
-      "1",
-      "4",
-      "9",
-      "16",
-      "25",
-      "36",
-      "49"
+      "Polar bear",
+      [
+        "Giant panda",
+        "Panda"
+      ],
+      [
+        "Brown bear",
+        "Grizzly",
+        "Grizzly bear",
+        "Kodiak bear"
+      ],
+      [
+        "American black bear",
+        "Black bear"
+      ],
+      [
+        "Asian black bear",
+        "Moon bear"
+      ],
+      "Sun bear",
+      "Sloth bear",
+      [
+        "Spectacled bear",
+        "Andean bear"
+      ]
     ],
     "reject": [
-      "2",
-      "8",
-      "50"
+      "Koala",
+      "Red panda"
     ],
-    "explanation": "1, 4, 9, 16, 25, 36 and 49.",
-    "source": "https://en.wikipedia.org/wiki/Square_number",
-    "bankId": "hand-square-number-under-50"
+    "explanation": "Eight: brown, American black, Asian black, polar, giant panda, sloth, sun and spectacled. Koalas aren't bears.",
+    "source": "https://en.wikipedia.org/wiki/Bear",
+    "bankId": "hand-species-of-bear",
+    "ease": 94
   },
   {
     "id": "2026-12-20-r05",
     "date": "2026-12-20",
     "round": 5,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A British Formula One world champion before 2026",
+    "category": "words",
+    "question": "A Harry Potter book",
     "answers": [
       [
-        "Lewis Hamilton",
-        "Hamilton"
+        "Harry Potter and the Philosopher's Stone",
+        "Philosopher's Stone",
+        "Sorcerer's Stone",
+        "Philosophers Stone"
       ],
       [
-        "Jenson Button",
-        "Button"
+        "Harry Potter and the Chamber of Secrets",
+        "Chamber of Secrets"
       ],
       [
-        "Jackie Stewart",
-        "Stewart"
+        "Harry Potter and the Prisoner of Azkaban",
+        "Prisoner of Azkaban"
       ],
       [
-        "Lando Norris",
-        "Norris"
-      ],
-      "Damon Hill",
-      [
-        "James Hunt",
-        "Hunt"
+        "Harry Potter and the Order of the Phoenix",
+        "Order of the Phoenix"
       ],
       [
-        "Nigel Mansell",
-        "Mansell"
+        "Harry Potter and the Goblet of Fire",
+        "Goblet of Fire"
       ],
       [
-        "Mike Hawthorn",
-        "Hawthorn"
+        "Harry Potter and the Half-Blood Prince",
+        "Half-Blood Prince",
+        "Half Blood Prince"
       ],
       [
-        "Jim Clark",
-        "Clark"
-      ],
-      "Graham Hill",
-      [
-        "John Surtees",
-        "Surtees"
+        "Harry Potter and the Deathly Hallows",
+        "Deathly Hallows"
       ]
     ],
-    "reject": [
-      "Stirling Moss",
-      "David Coulthard"
-    ],
-    "explanation": "Eleven, from Mike Hawthorn in 1958 to Lando Norris in 2025. Stirling Moss never won it.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
-    "bankId": "hand-british-formula-one-world-champion-before-2026"
+    "explanation": "Seven, from the Philosopher's Stone to the Deathly Hallows.",
+    "source": "https://en.wikipedia.org/wiki/Harry_Potter",
+    "bankId": "hand-harry-potter-book",
+    "ease": 90.7
   },
   {
     "id": "2026-12-20-r06",
     "date": "2026-12-20",
     "round": 6,
     "difficulty": "medium",
-    "category": "history",
-    "question": "A queen regnant of England or Britain",
+    "category": "nature",
+    "question": "A big cat in the genus Panthera",
     "answers": [
-      "Elizabeth II",
-      "Elizabeth I",
-      [
-        "Mary I",
-        "Bloody Mary"
-      ],
-      [
-        "Lady Jane Grey",
-        "Jane Grey",
-        "Jane"
-      ],
-      "Mary II",
-      [
-        "Anne",
-        "Queen Anne"
-      ],
-      [
-        "Victoria",
-        "Queen Victoria"
-      ],
-      [
-        "Matilda",
-        "Empress Matilda"
-      ]
+      "Lion",
+      "Tiger",
+      "Leopard",
+      "Snow leopard",
+      "Jaguar"
     ],
     "reject": [
-      "Catherine of Aragon",
-      "Anne Boleyn"
+      "Cheetah",
+      "Puma",
+      "Cougar",
+      "Lynx"
     ],
-    "explanation": "Elizabeth II, Elizabeth I, Mary I, Lady Jane Grey, Mary II, Anne, Victoria and Matilda.",
-    "source": "https://en.wikipedia.org/wiki/Monarchy_of_the_United_Kingdom",
-    "bankId": "hand-queen-regnant-of-england-or-britain"
+    "explanation": "Lion, tiger, leopard, jaguar and snow leopard. Cheetahs and pumas aren't in it.",
+    "source": "https://en.wikipedia.org/wiki/Panthera",
+    "bankId": "hand-big-cat-in-the-genus-panthera",
+    "ease": 89.7
   },
   {
     "id": "2026-12-20-r07",
     "date": "2026-12-20",
     "round": 7,
     "difficulty": "medium",
-    "category": "words",
-    "question": "A country where Arabic is an official language",
+    "category": "science",
+    "question": "A planet made mostly of rock",
     "answers": [
-      [
-        "Egypt",
-        "Misr",
-        "Republic of Egypt",
-        "Arab Rep. Egypt",
-        "Arab Republic of Egypt",
-        "Rep. Egypt",
-        "EG",
-        "EGY"
-      ],
-      [
-        "Algeria",
-        "Djazaïr",
-        "Dzayer",
-        "People's Democratic Republic of Algeria",
-        "ALG",
-        "DZ",
-        "DZA"
-      ],
-      [
-        "Afghanistan",
-        "Affghanistan",
-        "Affghanisthan",
-        "Affghaunistan",
-        "Afghania",
-        "Afghanisthan",
-        "Afghaunistan",
-        "Afghaunistaun",
-        "AF",
-        "AFG"
-      ],
-      [
-        "Saudi Arabia",
-        "Kingdom of Saudi Arabia",
-        "Saudi",
-        "SA",
-        "SAU",
-        "KSA"
-      ],
-      [
-        "Iraq",
-        "IQ",
-        "Republic of Iraq",
-        "IRQ"
-      ],
-      [
-        "Syria",
-        "SYR",
-        "Sūriyā",
-        "Syrian Arab Republic",
-        "SY"
-      ],
-      [
-        "Sudan",
-        "al-Sudan",
-        "as-Sudan",
-        "as-Sūdān",
-        "North Sudan",
-        "Republic of Sudan",
-        "Republic of the Sudan",
-        "Soudan",
-        "SUD",
-        "the Sudan"
-      ],
-      [
-        "Morocco",
-        "al-Maġrib",
-        "Kingdom of Morocco",
-        "Lmaġrib",
-        "Maroc",
-        "Marocco",
-        "MA",
-        "MAR"
-      ],
-      [
-        "Libya",
-        "LBA",
-        "State of Libya",
-        "LBY",
-        "LY"
-      ],
-      [
-        "Lebanon",
-        "Lebanese Republic",
-        "Lubnan",
-        "Republic of Lebanon",
-        "State of Lebanon",
-        "LB",
-        "LBN"
-      ],
-      [
-        "Tunisia",
-        "TUN",
-        "TN",
-        "Republic of Tunisia",
-        "Tunisian Republic"
-      ],
-      [
-        "Somalia",
-        "Federal Republic of Somalia"
-      ],
-      [
-        "United Arab Emirates",
-        "UAE",
-        "ARE",
-        "the Emirates",
-        "the U.A.E.",
-        "the UAE",
-        "U.A.E.",
-        "Emirates",
-        "the United Arab Emirates",
-        "AE"
-      ],
-      [
-        "Chad",
-        "GUM",
-        "CHA",
-        "TD",
-        "Republic of Chad",
-        "TCD"
-      ],
-      [
-        "Yemen",
-        "Rep. Yemen",
-        "Republic of Yemen",
-        "YE",
-        "YEM"
-      ],
-      [
-        "Jordan",
-        "HKJ",
-        "Yarden",
-        "Giordania",
-        "Hashemite Kingdom of Jordan",
-        "ISO 3166-1:JO",
-        "Kingdom of Jordan",
-        "State of Jordan",
-        "JO",
-        "JOR"
-      ],
-      [
-        "Eritrea",
-        "ERI",
-        "Ertrā",
-        "Iritriyā",
-        "State of Eritrea",
-        "ER",
-        "IRI"
-      ],
-      [
-        "Bahrain",
-        "BH",
-        "BAH",
-        "Bahrein Islands",
-        "Dawlat al-Bahrain",
-        "ISO 3166-1:BH",
-        "Kingdom of Bahrain",
-        "Mamlakat al-Baḥrayn",
-        "BHR",
-        "Bahrein"
-      ],
-      [
-        "Mauritania",
-        "Agawej",
-        "Gannaar",
-        "Gànnaar",
-        "Islamic Republic of Mauritania",
-        "Mauretania",
-        "Moritani",
-        "Muritanya",
-        "Murutaane",
-        "MR",
-        "MRT",
-        "MTN"
-      ],
-      [
-        "Kuwait",
-        "State of Kuwait",
-        "KUW",
-        "KW",
-        "KWT"
-      ],
-      [
-        "Djibouti",
-        "DJ",
-        "DJI",
-        "Jabuuti",
-        "Gabuuti",
-        "Jībūtī",
-        "Republic of Djibouti"
-      ],
-      [
-        "Oman",
-        "Uman",
-        "Sultanate of Oman",
-        "OM",
-        "OMN"
-      ],
-      [
-        "Qatar",
-        "State of Qatar",
-        "QA",
-        "QAT"
-      ],
-      [
-        "Comoros",
-        "the Comoros",
-        "KM",
-        "al-Ittiḥād al-Qumurī",
-        "Juzur al-Qamar",
-        "Juzur al-Qumur",
-        "Massiwa ya komori",
-        "ouvoimoja wakomori",
-        "Udzima wa Komori",
-        "Union des Comores",
-        "Union of the Comoros",
-        "COM"
-      ],
-      [
-        "Palestine",
-        "State of Palestine",
-        "PSE"
-      ]
+      "Earth",
+      "Mars",
+      "Venus",
+      "Mercury"
     ],
     "reject": [
-      "Iran",
-      "Alberta"
+      "Pluto",
+      "Moon"
     ],
-    "explanation": "25 answers, including Egypt, Algeria, Afghanistan, Saudi Arabia, Iraq, Syria.",
-    "source": "https://en.wikipedia.org/wiki/Arabic",
-    "bankId": "language-arabic"
+    "explanation": "Mercury, Venus, Earth and Mars.",
+    "source": "https://en.wikipedia.org/wiki/Terrestrial_planet",
+    "bankId": "hand-planet-made-mostly-of-rock",
+    "ease": 86.7
   },
   {
     "id": "2026-12-20-r08",
     "date": "2026-12-20",
     "round": 8,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A US state beginning with M",
+    "category": "words",
+    "question": "A country where Dutch is an official language",
     "answers": [
       [
-        "Massachusetts",
-        "MA",
-        "Mass.",
-        "Bay State",
-        "Commonwealth of Massachusetts",
-        "6th State",
-        "Commonwealth of MA",
-        "Massachusetts state",
-        "Masshole Commonwealth",
-        "State of Massachusetts",
-        "Taxachusetts",
-        "The Bay State",
-        "The Commonwealth of Massachusetts",
-        "US-MA"
+        "Belgium",
+        "BEL",
+        "BE",
+        "Kingdom of Belgium"
       ],
       [
-        "Maryland",
-        "US-MD",
-        "Md.",
-        "MD",
-        "Old Line State",
-        "State of Maryland"
+        "Suriname",
+        "Surinam",
+        "SR",
+        "Dutch Guiana",
+        "Republic of Surinam",
+        "Republic of Suriname",
+        "Surrinam",
+        "SUR"
       ],
       [
-        "Michigan",
-        "Wolverine State",
-        "Great Lakes State",
-        "Mich.",
-        "State of Michigan",
-        "US-MI",
-        "MI"
-      ],
-      [
-        "Minnesota",
-        "Minn.",
-        "North Star State",
-        "State of Minnesota",
-        "US-MN",
-        "MN"
-      ],
-      [
-        "Missouri",
-        "MO",
-        "Mo.",
-        "State of Missouri",
-        "The Show Me State",
-        "US-MO"
-      ],
-      [
-        "Mississippi",
-        "MS",
-        "Magnolia State",
-        "Miss.",
-        "State of Mississippi",
-        "US-MS"
-      ],
-      [
-        "Maine",
-        "ME",
-        "State of Maine",
-        "The Pine Tree State",
-        "US-ME"
-      ],
-      [
-        "Montana",
-        "MT",
-        "Mont.",
-        "Big Sky Country",
-        "State of Montana",
-        "Treasure State",
-        "US-MT"
+        "Netherlands",
+        "Kingdom of the Netherlands",
+        "Holland",
+        "The Netherlands",
+        "Koninkrijk der Nederlanden",
+        "Reino Hulandes",
+        "the Netherlands",
+        "NL",
+        "Nederlanden",
+        "NED",
+        "Kingdom of Netherlands"
       ]
     ],
-    "explanation": "Massachusetts, Maryland, Michigan, Minnesota, Missouri, Mississippi, Maine and Montana.",
-    "source": "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States",
-    "bankId": "us-letter-m"
+    "explanation": "Belgium, Suriname and Netherlands.",
+    "source": "https://en.wikipedia.org/wiki/Dutch_language",
+    "bankId": "language-dutch",
+    "ease": 85
   },
   {
     "id": "2026-12-20-r09",
     "date": "2026-12-20",
     "round": 9,
+    "difficulty": "medium",
+    "category": "sport & games",
+    "question": "A country that has won the men's European Championship in football",
+    "answers": [
+      "France",
+      "Italy",
+      [
+        "Germany",
+        "West Germany"
+      ],
+      "Spain",
+      "Greece",
+      [
+        "Netherlands",
+        "Holland"
+      ],
+      "Portugal",
+      "Denmark",
+      [
+        "Soviet Union",
+        "USSR"
+      ],
+      "Czechoslovakia"
+    ],
+    "reject": [
+      "England"
+    ],
+    "explanation": "Ten, including Denmark in 1992 and Greece in 2004. England have never won it.",
+    "source": "https://en.wikipedia.org/wiki/UEFA_European_Championship",
+    "bankId": "hand-country-that-has-won-the-mens-european-championship-in-footb",
+    "ease": 81.7
+  },
+  {
+    "id": "2026-12-20-r10",
+    "date": "2026-12-20",
+    "round": 10,
     "difficulty": "medium",
     "category": "books",
     "question": "A book by Stephen King",
@@ -949,164 +663,68 @@
     ],
     "explanation": "257 answers, including It, The Shining, Carrie, The Stand, Misery, 'Salem's Lot.",
     "source": "https://en.wikipedia.org/wiki/Stephen_King_bibliography",
-    "bankId": "author-stephen-king"
-  },
-  {
-    "id": "2026-12-20-r10",
-    "date": "2026-12-20",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "geography",
-    "question": "A country on the Scandinavian Peninsula",
-    "answers": [
-      "Finland",
-      "Norway",
-      "Sweden"
-    ],
-    "reject": [
-      "Denmark",
-      "Iceland"
-    ],
-    "explanation": "Norway and Sweden, plus a sliver of Finland.",
-    "source": "https://en.wikipedia.org/wiki/Scandinavian_Peninsula",
-    "bankId": "hand-country-on-the-scandinavian-peninsula"
+    "bankId": "author-stephen-king",
+    "ease": 78.3
   },
   {
     "id": "2026-12-20-r11",
     "date": "2026-12-20",
     "round": 11,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A member of Genesis",
+    "category": "words",
+    "question": "A month named after a Roman god or ruler",
     "answers": [
-      [
-        "Phil Collins",
-        "Collins",
-        "Philip David Charles Collins",
-        "Philip David Charles \"Phil\" Collins"
-      ],
-      [
-        "Peter Gabriel",
-        "Peter B. Gabriel",
-        "Peter Brian Gabriel",
-        "Gabriel"
-      ],
-      [
-        "Steve Hackett",
-        "Stephen Hackett",
-        "Stephen Richard Hackett",
-        "Hackett"
-      ],
-      [
-        "Bill Bruford",
-        "William Bruford",
-        "William Scott Bruford",
-        "Bruford"
-      ],
-      [
-        "Mike Rutherford",
-        "Michael Rutherford",
-        "Michael John Cloete Crawford Rutherford",
-        "Rutherford"
-      ],
-      [
-        "Tony Banks",
-        "Anthony George \"Tony\" Banks",
-        "Anthony George Banks",
-        "Banks"
-      ],
-      [
-        "Ray Wilson",
-        "Raymond Wilson",
-        "Wilson"
-      ],
-      [
-        "Anthony Phillips",
-        "Ant Phillips",
-        "Anthony Edwin Phillips",
-        "Phillips"
-      ],
-      [
-        "Chester Thompson",
-        "Thompson"
-      ],
-      [
-        "Daryl Stuermer",
-        "Stuermer"
-      ],
-      [
-        "John Mayhew",
-        "Mayhew"
-      ],
-      [
-        "Chris Stewart",
-        "Christopher Stewart",
-        "Stewart"
-      ],
-      [
-        "Nir Z",
-        "Nir Zidkyahu"
-      ]
+      "January",
+      "June",
+      "March",
+      "May",
+      "August",
+      "July"
     ],
     "reject": [
-      "Steve Mackey"
+      "April",
+      "September"
     ],
-    "explanation": "13 answers, including Phil Collins, Peter Gabriel, Steve Hackett, Bill Bruford, Mike Rutherford, Tony Banks.",
-    "source": "https://en.wikipedia.org/wiki/Genesis_(band)",
-    "bankId": "band-genesis-band"
+    "explanation": "January (Janus), March (Mars), May (Maia), June (Juno), July (Julius Caesar) and August (Augustus).",
+    "source": "https://en.wikipedia.org/wiki/Month",
+    "bankId": "hand-month-named-after-a-roman-god-or-ruler",
+    "ease": 73.3
   },
   {
     "id": "2026-12-20-r12",
     "date": "2026-12-20",
     "round": 12,
     "difficulty": "hard",
-    "category": "history",
-    "question": "A President of South Africa",
+    "category": "geography",
+    "question": "A sea that borders Greece",
     "answers": [
       [
-        "Nelson Mandela",
-        "Father of the Nation",
-        "Mandela",
-        "Madiba",
-        "Nelson Rolihlahla Mandela",
-        "Rolihllahla",
-        "Rolihllahla Mandela",
-        "Prisoner 46664"
+        "Mediterranean Sea",
+        "Mediterranean"
       ],
       [
-        "Thabo Mbeki",
-        "Thabo Mvuyelwa Mbeki",
-        "Mbeki"
+        "Aegean Sea",
+        "Aegean"
       ],
       [
-        "Jacob Zuma",
-        "JZ",
-        "Jacob G. Zuma",
-        "Jacob Gedleyihlekisa Zuma",
-        "Msholozi",
-        "Zuma"
+        "Ionian Sea",
+        "Ionian"
       ],
       [
-        "Cyril Ramaphosa",
-        "Ramaphosa",
-        "Cyril M. Ramaphosa",
-        "Matamela Cyril Ramaphosa"
+        "Sea of Crete",
+        "Cretan Sea"
       ],
-      [
-        "Kgalema Motlanthe",
-        "Kgalema Petrus Motlanthe",
-        "Motlanthe"
-      ],
-      [
-        "Ivy Matsepe-Casaburri",
-        "Ivy Florence Matsepe-Casaburri",
-        "Ivy Matsepe Cassaburri",
-        "Matsepe-Casaburri"
-      ]
+      "Libyan Sea",
+      "Myrtoan Sea"
     ],
-    "explanation": "Nelson Mandela, Thabo Mbeki, Jacob Zuma, Cyril Ramaphosa, Kgalema Motlanthe and Ivy Matsepe-Casaburri.",
-    "source": "https://en.wikipedia.org/wiki/President_of_South_Africa",
-    "bankId": "office-a-president-of-south-africa"
+    "reject": [
+      "Adriatic",
+      "Black Sea"
+    ],
+    "explanation": "Mediterranean Sea, Aegean Sea, Ionian Sea, Sea of Crete, Libyan Sea and Myrtoan Sea.",
+    "source": "https://en.wikipedia.org/wiki/Geography_of_Greece",
+    "bankId": "hand-sea-that-borders-greece",
+    "ease": 68.3
   },
   {
     "id": "2026-12-20-r13",
@@ -1114,264 +732,245 @@
     "round": 13,
     "difficulty": "hard",
     "category": "science",
-    "question": "One of the three main types of rock",
+    "question": "A bone in the human arm",
     "answers": [
-      "Igneous",
-      "Sedimentary",
-      "Metamorphic"
+      "Radius",
+      "Humerus",
+      "Ulna"
     ],
-    "explanation": "Igneous, sedimentary and metamorphic.",
-    "source": "https://en.wikipedia.org/wiki/Rock_(geology)",
-    "bankId": "hand-one-of-the-three-main-types-of-rock"
+    "reject": [
+      "Femur",
+      "Tibia"
+    ],
+    "explanation": "The humerus in the upper arm; the radius and ulna in the forearm.",
+    "source": "https://en.wikipedia.org/wiki/Arm",
+    "bankId": "hand-bone-in-the-human-arm",
+    "ease": 61.7
   },
   {
     "id": "2026-12-20-r14",
     "date": "2026-12-20",
     "round": 14,
     "difficulty": "hard",
-    "category": "nature",
-    "question": "A member of the camel family",
+    "category": "geography",
+    "question": "A US state that borders Texas",
     "answers": [
-      "Llama",
       [
-        "Dromedary",
-        "Arabian camel",
-        "Camel"
+        "Louisiana",
+        "18th State",
+        "State of Louisiana",
+        "LA",
+        "US-LA",
+        "Pelican State"
       ],
       [
-        "Bactrian camel",
-        "Bactrian"
+        "Arkansas",
+        "AR",
+        "AR-kən-saw",
+        "Ark.",
+        "Arkansaw",
+        "Arkensaw",
+        "ARkənsaw",
+        "State of Arkansas",
+        "The Natural State",
+        "US-AR"
       ],
-      "Guanaco",
       [
-        "Vicuña",
-        "Vicuna"
+        "Oklahoma",
+        "Oklahoma Territory",
+        "OK",
+        "Okla.",
+        "Sooner State",
+        "State of Oklahoma",
+        "The Sooner State",
+        "Territory of Oklahoma",
+        "Ekelahema",
+        "Ogalahoma",
+        "Oklahumma",
+        "Uukaalaasuumaa",
+        "US-OK"
       ],
-      "Alpaca"
+      [
+        "New Mexico",
+        "Land of Enchantment",
+        "N.M.",
+        "N. Mex.",
+        "State of New Mexico",
+        "NM",
+        "US-NM"
+      ]
     ],
-    "reject": [
-      "Giraffe"
-    ],
-    "explanation": "Llama, Dromedary, Bactrian camel, Guanaco, Vicuña and Alpaca.",
-    "source": "https://en.wikipedia.org/wiki/Camelid",
-    "bankId": "hand-member-of-the-camel-family"
+    "explanation": "Louisiana, Arkansas, Oklahoma and New Mexico.",
+    "source": "https://en.wikipedia.org/wiki/Texas",
+    "bankId": "us-border-texas",
+    "ease": 50
   },
   {
     "id": "2026-12-20-r15",
     "date": "2026-12-20",
     "round": 15,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Slovenia",
+    "category": "history",
+    "question": "A beach in the D-Day landings",
     "answers": [
-      [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
-      ],
-      [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
-      ],
-      [
-        "Hungary",
-        "HU",
-        "HUN"
-      ],
-      [
-        "Croatia",
-        "RH",
-        "HR",
-        "Republic of Croatia",
-        "CRO",
-        "HRV"
-      ]
+      "Gold",
+      "Utah",
+      "Sword",
+      "Omaha",
+      "Juno"
     ],
-    "reject": [
-      "Australia",
-      "Austin",
-      "Asturias"
-    ],
-    "explanation": "4 neighbours: Italy, Austria, Hungary and Croatia.",
-    "source": "https://en.wikipedia.org/wiki/Slovenia",
-    "bankId": "borders-slovenia"
+    "explanation": "Utah and Omaha (American), Gold and Sword (British) and Juno (Canadian).",
+    "source": "https://en.wikipedia.org/wiki/Normandy_landings",
+    "bankId": "hand-beach-in-the-d-day-landings",
+    "ease": 48.3
   },
   {
     "id": "2026-12-20-r16",
     "date": "2026-12-20",
     "round": 16,
     "difficulty": "brutal",
-    "category": "food & drink",
-    "question": "A spice in Chinese five-spice powder",
+    "category": "geography",
+    "question": "A country the Meuse flows through",
     "answers": [
       [
-        "Cinnamon",
-        "Cassia",
-        "Chinese cinnamon"
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
       ],
       [
-        "Sichuan pepper",
-        "Szechuan pepper",
-        "Sichuan peppercorns"
+        "Belgium",
+        "BEL",
+        "BE",
+        "Kingdom of Belgium"
       ],
       [
-        "Cloves",
-        "Clove"
-      ],
-      [
-        "Star anise",
-        "Anise"
-      ],
-      [
-        "Fennel seeds",
-        "Fennel"
+        "Netherlands",
+        "Kingdom of the Netherlands",
+        "Holland",
+        "The Netherlands",
+        "Koninkrijk der Nederlanden",
+        "Reino Hulandes",
+        "the Netherlands",
+        "NL",
+        "Nederlanden",
+        "NED",
+        "Kingdom of Netherlands"
       ]
     ],
-    "reject": [
-      "Ginger",
-      "Cumin"
-    ],
-    "explanation": "Cinnamon, Sichuan pepper, Cloves, Star anise and Fennel seeds.",
-    "source": "https://en.wikipedia.org/wiki/Five-spice_powder",
-    "bankId": "hand-spice-in-chinese-five-spice-powder"
+    "explanation": "France, Belgium and Netherlands.",
+    "source": "https://en.wikipedia.org/wiki/Meuse",
+    "bankId": "river-meuse",
+    "ease": 43.3
   },
   {
     "id": "2026-12-20-r17",
     "date": "2026-12-20",
     "round": 17,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by U2",
+    "category": "geography",
+    "question": "A country that borders North Macedonia",
     "answers": [
-      "The Joshua Tree",
-      "Boy",
-      "October",
-      "Achtung Baby",
-      "No Line on the Horizon",
-      "All That You Can't Leave Behind",
-      "War",
-      "How to Dismantle an Atomic Bomb",
-      "The Unforgettable Fire",
-      "Rattle and Hum",
-      "Zooropa",
-      "Pop",
-      "Songs of Innocence",
-      "Songs of Experience",
-      "Under a Blood Red Sky",
-      "U218 Singles",
       [
-        "The Best of 1990–2000",
-        "The Best of 1990-2000"
-      ],
-      "The Best of 1980–1990",
-      "Songs of Surrender",
-      "7",
-      "The Complete U2",
-      [
-        "U2.Communication",
-        "U2.COMmunication"
-      ],
-      "The Million Dollar Hotel",
-      "Carnaval de Luz",
-      [
-        "Melon: Remixes for Propaganda",
-        "Remixes for Propaganda"
+        "Albania",
+        "AL",
+        "Republic of Albania",
+        "People's Republic of Albania",
+        "People's Socialist Republic of Albania",
+        "Republika Popullore e Shqiperise",
+        "Republika Popullore Socialiste e Shqiperise",
+        "Shqipërisë",
+        "ALB",
+        "Republika e Shqipërisë"
       ],
       [
-        "Zoo TV: Live from Sydney",
-        "Zoo TV",
-        "Live from Sydney"
+        "Greece",
+        "GR",
+        "Hellas",
+        "Hellenic Republic",
+        "Greek Republic",
+        "GRC",
+        "GRE",
+        "Ellada"
       ],
       [
-        "PopMart: Live from Mexico City",
-        "Live from Mexico City"
+        "Bulgaria",
+        "Republic of Bulgaria",
+        "BG",
+        "BGR",
+        "BUL",
+        "Bulgarian Republic"
       ],
       [
-        "Elevation 2001: Live from Boston",
-        "Elevation 2001",
-        "Live from Boston"
+        "Serbia",
+        "Republika Srbija",
+        "RS",
+        "Republic of Serbia"
       ],
       [
-        "Live from Paris",
-        "Live from Paris – Hippodrome de Vincennes, Paris, 4th July 1987"
-      ],
-      "U22",
-      "Medium, Rare & Remastered",
-      "Duals",
-      "Artificial Horizon",
-      "Zoo TV Live",
-      "Live from the Point Depot",
-      [
-        "From the Ground Up: Edge's Picks from U2360°",
-        "From the Ground Up",
-        "Edge's Picks from U2360°"
-      ],
-      [
-        "In the Name of Love: Artists United for Africa",
-        "In the Name of Love",
-        "Artists United for Africa"
-      ],
-      "Early Demos"
+        "Kosovo",
+        "Republic of Kosovo",
+        "RKS",
+        "Kosova",
+        "KOS",
+        "KV",
+        "XK",
+        "XKX"
+      ]
     ],
     "reject": [
-      "Complete"
+      "Albany"
     ],
-    "explanation": "38 answers, including The Joshua Tree, Boy, October, Achtung Baby, No Line on the Horizon, All That You Can't Leave Behind.",
-    "source": "https://en.wikipedia.org/wiki/U2_discography",
-    "bankId": "album-u2"
+    "explanation": "5 neighbours: Albania, Greece, Bulgaria, Serbia and Kosovo.",
+    "source": "https://en.wikipedia.org/wiki/North_Macedonia",
+    "bankId": "borders-north-macedonia",
+    "ease": 35
   },
   {
     "id": "2026-12-20-r18",
     "date": "2026-12-20",
     "round": 18,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A member of the European Free Trade Association (EFTA)",
+    "category": "music & film",
+    "question": "A film that won the Best Picture Oscar in the 2010s",
     "answers": [
+      "Slumdog Millionaire",
       [
-        "Norway",
-        "NOR",
-        "NO",
-        "Kingdom of Norway"
+        "Parasite",
+        "Gisaengchung"
       ],
       [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
+        "The King's Speech",
+        "King's Speech"
       ],
       [
-        "Iceland",
-        "Ysland",
-        "Icelandic republic",
-        "Isl.",
-        "Republic of Iceland",
-        "IS",
-        "ISL"
+        "12 Years a Slave",
+        "Twelve Years a Slave"
+      ],
+      "Birdman",
+      [
+        "The Artist",
+        "Artist"
       ],
       [
-        "Liechtenstein",
-        "FL",
-        "Principality of Liechtenstein",
-        "LI",
-        "LIE"
-      ]
+        "The Shape of Water",
+        "Shape of Water"
+      ],
+      "Green Book",
+      [
+        "The Hurt Locker",
+        "Hurt Locker"
+      ],
+      "Argo",
+      "Spotlight",
+      "Moonlight"
     ],
-    "reject": [
-      "Ireland"
-    ],
-    "explanation": "Norway, Switzerland, Iceland and Liechtenstein.",
-    "source": "https://en.wikipedia.org/wiki/European_Free_Trade_Association",
-    "bankId": "org-a-member-of-the-european-free-trade-association-efta"
+    "explanation": "12 answers, including Slumdog Millionaire, Parasite, The King's Speech, 12 Years a Slave, Birdman, The Artist.",
+    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture",
+    "bankId": "oscar-academy-award-for-best-picture-2010",
+    "ease": 33.3
   },
   {
     "id": "2026-12-20-r19",
@@ -1379,88 +978,46 @@
     "round": 19,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A member of Beastie Boys",
+    "question": "A film directed by Wes Anderson",
     "answers": [
       [
-        "Rick Rubin",
-        "Rubin",
-        "DJ Double R",
-        "Frederick Jay Rubin",
-        "Frederick Rubin"
+        "The Grand Budapest Hotel",
+        "Grand Budapest Hotel"
+      ],
+      "Fantastic Mr. Fox",
+      "Moonrise Kingdom",
+      "Isle of Dogs",
+      [
+        "The Royal Tenenbaums",
+        "Royal Tenenbaums"
+      ],
+      "Asteroid City",
+      [
+        "The Darjeeling Limited",
+        "Darjeeling Limited"
       ],
       [
-        "Adam Yauch",
-        "MCA",
-        "MC Adam",
-        "Nathanial Hörnblowér",
-        "Adam Nathaniel Yauch",
-        "Yauch"
+        "The Life Aquatic with Steve Zissou",
+        "Life Aquatic with Steve Zissou"
       ],
+      "The French Dispatch",
+      "Rushmore",
+      "The Wonderful Story of Henry Sugar",
+      "Bottle Rocket",
+      "The Phoenician Scheme",
+      "Hotel Chevalier",
+      "Castello Cavalcanti",
+      "The Wonderful Story of Henry Sugar and Three More",
       [
-        "Ad-Rock",
-        "Adam Horowitz",
-        "41 Small Stars",
-        "Ad Rock",
-        "Adam Horovitz",
-        "Adam O'Keefe",
-        "DJ Ham & Cheese On Rye",
-        "King Ad-Rock",
-        "Adam Keefe Horovitz"
-      ],
-      [
-        "Mike D",
-        "Michael Diamond",
-        "Michael Louis Diamond"
-      ],
-      [
-        "Money Mark",
-        "Mark Ramos Nishita",
-        "Mark"
-      ],
-      [
-        "Eric Bobo",
-        "Eric \"Bobo\" Correa",
-        "Eric Correa",
-        "Bobo"
-      ],
-      [
-        "Mix Master Mike",
-        "Michael Schwartz",
-        "Mixmaster Mike",
-        "Mike"
-      ],
-      [
-        "John Berry",
-        "John Berry IV",
-        "Berry"
-      ],
-      [
-        "Doctor Dré",
-        "Andre A. Brown",
-        "Doctor Dre",
-        "Dré"
-      ],
-      [
-        "DJ Hurricane",
-        "Wendell Fite",
-        "Wendell Timothy Fite",
-        "Hurricane"
-      ],
-      [
-        "Kate Schellenbach",
-        "Schellenbach"
-      ],
-      [
-        "Alfredo Ortiz",
-        "Ortiz"
+        "Come Together: A Fashion Picture in Motion",
+        "Come Together",
+        "A Fashion Picture in Motion"
       ]
     ],
-    "reject": [
-      "Bono"
-    ],
-    "explanation": "12 answers, including Rick Rubin, Adam Yauch, Ad-Rock, Mike D, Money Mark, Eric Bobo.",
-    "source": "https://en.wikipedia.org/wiki/Beastie_Boys",
-    "bankId": "band-beastie-boys"
+    "explanation": "17 answers, including The Grand Budapest Hotel, Fantastic Mr. Fox, Moonrise Kingdom, Isle of Dogs, The Royal Tenenbaums, Asteroid City.",
+    "source": "https://en.wikipedia.org/wiki/Wes_Anderson_filmography",
+    "bankId": "director-wes-anderson",
+    "ease": 28.3
   },
   {
     "id": "2026-12-20-r20",
@@ -1468,34 +1025,75 @@
     "round": 20,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A film directed by Sofia Coppola",
+    "question": "A member of Iron Maiden",
     "answers": [
-      "Lost in Translation",
-      "Marie Antoinette",
       [
-        "The Virgin Suicides",
-        "Virgin Suicides"
+        "Bruce Dickinson",
+        "Paul Bruce Dickinson",
+        "Dickinson"
       ],
       [
-        "The Bling Ring",
-        "Bling Ring"
+        "Steve Harris",
+        "Stephen Percy Harris",
+        "Harris"
       ],
       [
-        "The Beguiled",
-        "Beguiled"
+        "Adrian Smith",
+        "Adrian Frederick Smith",
+        "Smith"
       ],
-      "Priscilla",
-      "Somewhere",
-      "On the Rocks",
       [
-        "A Very Murray Christmas",
-        "Very Murray Christmas"
+        "Dave Murray",
+        "David Michael \"Dave\" Murray",
+        "David Michael Murray",
+        "Reggie Mental",
+        "Murray"
       ],
-      "Lick the Star",
-      "Marc by Sofia"
+      [
+        "Janick Gers",
+        "Janick Robert Gers",
+        "Gers"
+      ],
+      [
+        "Nicko McBrain",
+        "Michael Henry McBrain",
+        "McBrain"
+      ],
+      [
+        "Paul Di'Anno",
+        "Paul Andrews",
+        "Paul Michael Andrews",
+        "Di'Anno"
+      ],
+      [
+        "Clive Burr",
+        "Clive Ronald Burr",
+        "Burr"
+      ],
+      [
+        "Blaze Bayley",
+        "Blaze",
+        "The Man Who Would Not Die",
+        "Bayley Alexander Cook",
+        "Bayley Cook",
+        "Guardian of the Black Gate",
+        "Bayley Alexander Cooke",
+        "Bayley"
+      ],
+      "Thunderstick",
+      [
+        "Tony Moore",
+        "Anthony Moore",
+        "Anthony \"Tony\" Moore",
+        "Moore"
+      ]
     ],
-    "explanation": "11 answers, including Lost in Translation, Marie Antoinette, The Virgin Suicides, The Bling Ring, The Beguiled, Priscilla.",
-    "source": "https://en.wikipedia.org/wiki/Sofia_Coppola",
-    "bankId": "director-sofia-coppola"
+    "reject": [
+      "Tommy Moore"
+    ],
+    "explanation": "11 answers, including Bruce Dickinson, Steve Harris, Adrian Smith, Dave Murray, Janick Gers, Nicko McBrain.",
+    "source": "https://en.wikipedia.org/wiki/Iron_Maiden",
+    "bankId": "band-iron-maiden",
+    "ease": 15.3
   }
 ]

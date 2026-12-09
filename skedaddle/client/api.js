@@ -6,6 +6,7 @@
 import { makeService } from "../shared/service.js";
 import { pickRun, publicPool, questionsForDate } from "../shared/questions.js";
 import { londonDate } from "../shared/date.js";
+import { CONFIG } from "../shared/config.js";
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const clone = v => JSON.parse(JSON.stringify(v));
@@ -61,7 +62,8 @@ function demo({ DAYS, PRACTICE }) {
   // one whenever a day that may already have been played gets new questions; never remove one.
   const KEY = "skedaddle-demo-runs", RESETS = [
     ["2026-12-08 new bank", "2026-12-06"],
-    ["2026-12-08 uk bands", "2026-12-08"]   // Metallica and Kiss swapped for Coldplay and Take That
+    ["2026-12-08 uk bands", "2026-12-08"],  // Metallica and Kiss swapped for Coldplay and Take That
+    ["2026-12-09 ai rated", "2026-12-09"]   // every day from 9 December re-dealt on the averaged AI ratings
   ];
   let runs = {};
   try { runs = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch { runs = {}; }
@@ -93,8 +95,30 @@ function demo({ DAYS, PRACTICE }) {
   });
 }
 
+/**
+ * Practice questions this browser has already been shown, so runs don't repeat until a tier's
+ * unseen questions run out (then that tier starts over).
+ */
+const SEEN_KEY = "skedaddle-practice-seen";
+function freshPool(pool) {
+  let seen = new Set();
+  try { seen = new Set(JSON.parse(localStorage.getItem(SEEN_KEY) || "[]")); } catch { /* private mode */ }
+  const out = [];
+  for (const t of CONFIG.TIERS) {
+    const all = pool.filter(q => q.difficulty === t.name), unseen = all.filter(q => !seen.has(q.id));
+    if (unseen.length < t.to - t.from + 1) { for (const q of all) seen.delete(q.id); out.push(...all); }
+    else out.push(...unseen);
+  }
+  return { pool: out, seen };
+}
+function markSeen(seen, questions) {
+  for (const q of questions) seen.add(q.id);
+  try { localStorage.setItem(SEEN_KEY, JSON.stringify([...seen])); } catch { /* private mode */ }
+}
+
 /** A throwaway run over public questions. Same rules and timer, nothing saved. */
-export function practice(pool) {
+export function practice(all) {
+  const { pool, seen } = freshPool(all);
   const runs = {};
   const store = {
     get: (d, p) => runs[`${d}|${p}`] || null,
@@ -103,7 +127,11 @@ export function practice(pool) {
     forPlayer: p => Object.values(runs).filter(r => r.playerId === p)
   };
   const seed = Math.random().toString(36).slice(2);
-  const service = makeService({ store, questions: { forDate: date => pickRun(pool, seed, date) } });
+  let picked = null;
+  const service = makeService({ store, questions: { forDate: date => {
+    if (!picked) { picked = pickRun(pool, seed, date); markSeen(seen, picked); }
+    return picked.map(q => ({ ...q, date }));
+  } } });
   const api = local(service, "practice-" + seed, { mode: "practice" });
   api.leaderboard = async () => null;
   api.stats = async () => null;

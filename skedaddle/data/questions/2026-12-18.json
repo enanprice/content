@@ -4,126 +4,20 @@
     "date": "2026-12-18",
     "round": 1,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A country whose name begins with A",
+    "category": "food & drink",
+    "question": "An ingredient of basic pancake batter",
     "answers": [
+      "Milk",
+      "Flour",
       [
-        "Australia",
-        "Aussieland",
-        "New Hollandia",
-        "Stralia",
-        "The Commonwealth of Australia",
-        "Down Under",
-        "Oz",
-        "Stria",
-        "Commonwealth of Australia",
-        "New Holland",
-        "Straya",
-        "Nova Hollandia",
-        "AU",
-        "AUS",
-        "'Straya"
-      ],
-      [
-        "Albania",
-        "AL",
-        "Republic of Albania",
-        "People's Republic of Albania",
-        "People's Socialist Republic of Albania",
-        "Republika Popullore e Shqiperise",
-        "Republika Popullore Socialiste e Shqiperise",
-        "Shqipërisë",
-        "ALB",
-        "Republika e Shqipërisë"
-      ],
-      [
-        "Algeria",
-        "Djazaïr",
-        "Dzayer",
-        "People's Democratic Republic of Algeria",
-        "ALG",
-        "DZ",
-        "DZA"
-      ],
-      [
-        "Argentina",
-        "ARG",
-        "Argentine Republic",
-        "AR",
-        "Republic of Argentina",
-        "Republica Argentina"
-      ],
-      [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
-      ],
-      [
-        "Azerbaijan",
-        "Azərbaycan",
-        "Azərbaycan Respublikası",
-        "Republic of Azerbaijan",
-        "AZ",
-        "AZE"
-      ],
-      [
-        "Afghanistan",
-        "Affghanistan",
-        "Affghanisthan",
-        "Affghaunistan",
-        "Afghania",
-        "Afghanisthan",
-        "Afghaunistan",
-        "Afghaunistaun",
-        "AF",
-        "AFG"
-      ],
-      [
-        "Armenia",
-        "AM",
-        "Hayastani Hanrapetut’yun",
-        "Republic of Armenia",
-        "ARM",
-        "Hayastan"
-      ],
-      [
-        "Andorra",
-        "AND",
-        "AD",
-        "Principality of Andorra",
-        "Principality of the Valleys of Andorra"
-      ],
-      [
-        "Angola",
-        "AO",
-        "Ngola",
-        "ANG",
-        "Republic of Angola",
-        "AGO"
-      ],
-      [
-        "Antigua and Barbuda",
-        "AG",
-        "Antigua-Barbuda",
-        "ANT",
-        "ATG",
-        "A&B",
-        "Antigua & Barbuda",
-        "Antigua–Barbuda"
+        "Eggs",
+        "Egg"
       ]
     ],
-    "reject": [
-      "Syria",
-      "Somalia",
-      "Alberta",
-      "Albany",
-      "Austin",
-      "Asturias"
-    ],
-    "explanation": "11 answers, including Australia, Albania, Algeria, Argentina, Austria, Azerbaijan.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-a"
+    "explanation": "Flour, eggs and milk.",
+    "source": "https://en.wikipedia.org/wiki/Pancake",
+    "bankId": "hand-ingredient-of-basic-pancake-batter",
+    "ease": 97.7
   },
   {
     "id": "2026-12-18-r02",
@@ -131,155 +25,41 @@
     "round": 2,
     "difficulty": "easy",
     "category": "geography",
-    "question": "A country of the United Kingdom",
-    "answers": [
-      "England",
-      "Scotland",
-      "Wales",
-      "Northern Ireland"
-    ],
-    "reject": [
-      "Ireland",
-      "Britain"
-    ],
-    "explanation": "England, Scotland, Wales and Northern Ireland.",
-    "source": "https://en.wikipedia.org/wiki/Countries_of_the_United_Kingdom",
-    "bankId": "hand-country-of-the-united-kingdom"
-  },
-  {
-    "id": "2026-12-18-r03",
-    "date": "2026-12-18",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "history",
-    "question": "A Gunpowder Plot conspirator",
+    "question": "A country whose name begins with P",
     "answers": [
       [
-        "Guy Fawkes",
-        "Fawkes",
-        "Guido Fawkes"
+        "Poland",
+        "POL",
+        "Polonia",
+        "Republic of Poland",
+        "PL"
       ],
       [
-        "Robert Catesby",
-        "Catesby"
-      ],
-      "John Wright",
-      [
-        "Francis Tresham",
-        "Tresham"
-      ],
-      [
-        "Thomas Percy",
-        "Percy"
+        "Portugal",
+        "República Portuguesa",
+        "POR",
+        "Portuguese Republic",
+        "PT",
+        "PRT"
       ],
       [
-        "Thomas Bates",
-        "Bates"
+        "Pakistan",
+        "PK",
+        "Islamic Republic of Pakistan",
+        "Republic of Pakistan",
+        "PAK",
+        "Hồi Quốc",
+        "Tây Hồi"
       ],
       [
-        "Ambrose Rookwood",
-        "Rookwood"
-      ],
-      "John Grant",
-      [
-        "Robert Keyes",
-        "Keyes"
-      ],
-      [
-        "Everard Digby",
-        "Digby"
-      ],
-      [
-        "Thomas Wintour",
-        "Thomas Winter"
-      ],
-      [
-        "Robert Wintour",
-        "Robert Winter"
-      ],
-      "Christopher Wright"
-    ],
-    "reject": [
-      "James I"
-    ],
-    "explanation": "13 answers, including Guy Fawkes, Robert Catesby, John Wright, Francis Tresham, Thomas Percy, Thomas Bates.",
-    "source": "https://en.wikipedia.org/wiki/Gunpowder_Plot",
-    "bankId": "hand-gunpowder-plot-conspirator"
-  },
-  {
-    "id": "2026-12-18-r04",
-    "date": "2026-12-18",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A position in a football team",
-    "answers": [
-      [
-        "Midfielder",
-        "Midfield"
-      ],
-      [
-        "Goalkeeper",
-        "Keeper",
-        "Goalie"
-      ],
-      [
-        "Defender",
-        "Full-back",
-        "Centre-back",
-        "Centre back"
-      ],
-      [
-        "Forward",
-        "Striker",
-        "Winger",
-        "Attacker"
-      ]
-    ],
-    "explanation": "Midfielder, Goalkeeper, Defender and Forward.",
-    "source": "https://en.wikipedia.org/wiki/Association_football_positions",
-    "bankId": "hand-position-in-a-football-team"
-  },
-  {
-    "id": "2026-12-18-r05",
-    "date": "2026-12-18",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "geography",
-    "question": "A country that borders Brazil",
-    "answers": [
-      [
-        "France",
-        "FR",
-        "FRA",
-        "French Republic",
-        "Francia",
-        "République française"
-      ],
-      [
-        "Argentina",
-        "ARG",
-        "Argentine Republic",
-        "AR",
-        "Republic of Argentina",
-        "Republica Argentina"
-      ],
-      [
-        "Colombia",
-        "Colombiá",
-        "Republic of Colombia",
-        "The Republic of Colombia",
-        "COL",
-        "CO"
-      ],
-      [
-        "Venezuela",
-        "Republic of Venezuela",
-        "Bolivarian Republic of Venezuela",
-        "BR Venezuela",
-        "VE",
-        "VEN",
-        "Vzla"
+        "Philippines",
+        "RP",
+        "Republic of the Philippines",
+        "Philippine Islands",
+        "The Philippines",
+        "PH",
+        "PHI",
+        "PHL"
       ],
       [
         "Peru",
@@ -290,21 +70,6 @@
         "República del Perú"
       ],
       [
-        "Uruguay",
-        "URU",
-        "Eastern Republic of Uruguay",
-        "Oriental Republic of Uruguay",
-        "URY",
-        "UY"
-      ],
-      [
-        "Bolivia",
-        "Plurinational State of Bolivia",
-        "Republic of Bolivia",
-        "BO",
-        "BOL"
-      ],
-      [
         "Paraguay",
         "Heart of South America",
         "Republic of Paraguay",
@@ -313,1052 +78,1113 @@
         "PAR"
       ],
       [
-        "Suriname",
-        "Surinam",
-        "SR",
-        "Dutch Guiana",
-        "Republic of Surinam",
-        "Republic of Suriname",
-        "Surrinam",
-        "SUR"
+        "Panama",
+        "PAN",
+        "PA",
+        "Republic of Panama"
       ],
       [
-        "Guyana",
-        "Co-operative Republic of Guyana",
-        "Republic of Guyana",
-        "GUY",
-        "GY"
+        "Papua New Guinea",
+        "PNG",
+        "Independent State of Papua New Guinea"
+      ],
+      [
+        "Palau",
+        "Belau",
+        "Pellew",
+        "Peeloo",
+        "Pelew",
+        "Pelew islands",
+        "Republic of Belau",
+        "Republic of Palau"
+      ],
+      [
+        "Palestine",
+        "State of Palestine",
+        "PSE"
       ]
     ],
     "reject": [
-      "Colombo",
-      "Columbia"
+      "Belarus"
     ],
-    "explanation": "10 neighbours: France, Argentina, Colombia, Venezuela, Peru, Uruguay and 4 more.",
-    "source": "https://en.wikipedia.org/wiki/Brazil",
-    "bankId": "borders-brazil"
+    "explanation": "10 answers, including Poland, Portugal, Pakistan, Philippines, Peru, Paraguay.",
+    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
+    "bankId": "country-letter-p",
+    "ease": 96.7
+  },
+  {
+    "id": "2026-12-18-r03",
+    "date": "2026-12-18",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "A planet bigger than Earth",
+    "answers": [
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "reject": [
+      "Mars",
+      "Venus",
+      "Sun"
+    ],
+    "explanation": "The four giant planets.",
+    "source": "https://en.wikipedia.org/wiki/Solar_System",
+    "bankId": "hand-planet-bigger-than-earth",
+    "ease": 95
+  },
+  {
+    "id": "2026-12-18-r04",
+    "date": "2026-12-18",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A court card in a standard pack",
+    "answers": [
+      "King",
+      [
+        "Jack",
+        "Knave"
+      ],
+      "Queen"
+    ],
+    "reject": [
+      "Ace",
+      "Joker"
+    ],
+    "explanation": "Jack, queen and king. The ace isn't a court card.",
+    "source": "https://en.wikipedia.org/wiki/Face_card",
+    "bankId": "hand-court-card-in-a-standard-pack",
+    "ease": 94
+  },
+  {
+    "id": "2026-12-18-r05",
+    "date": "2026-12-18",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "books",
+    "question": "A book by Roald Dahl",
+    "answers": [
+      "Charlie and the Chocolate Factory",
+      "Matilda",
+      "The Witches",
+      [
+        "Fantastic Mr Fox",
+        "Fantastic Mr. Fox"
+      ],
+      "The BFG",
+      "Charlie and the Great Glass Elevator",
+      [
+        "The Twits",
+        "Twits"
+      ],
+      "James and the Giant Peach",
+      [
+        "Danny, the Champion of the World",
+        "Danny the Champion of the World"
+      ],
+      "George's Marvellous Medicine",
+      [
+        "Boy",
+        "Boy: Tales of Childhood"
+      ],
+      [
+        "The Magic Finger",
+        "The Magic Fingers",
+        "The Almost Ducks"
+      ],
+      "The Wonderful Story of Henry Sugar and Six More",
+      "The Enormous Crocodile",
+      "Revolting Rhymes",
+      "My Uncle Oswald",
+      "Esio Trot",
+      "Going Solo",
+      "The Landlady",
+      "The Giraffe and the Pelly and Me",
+      "Tales of the Unexpected",
+      "The Great Automatic Grammatizator",
+      "Kiss Kiss",
+      "Lamb to the Slaughter",
+      [
+        "Man from the South",
+        "Collector's Item"
+      ],
+      [
+        "The Minpins",
+        "Billy and the Minpins"
+      ],
+      [
+        "Someone like You",
+        "Someone Like You"
+      ],
+      [
+        "Genesis and Catastrophe: A True Story",
+        "A Fine Son",
+        "Genesis and Catastrophe",
+        "A True Story"
+      ],
+      "Skin",
+      "Dirty Beasts",
+      [
+        "Over to You: Ten Stories of Flyers and Flying",
+        "Over to You",
+        "Ten Stories of Flyers and Flying"
+      ],
+      "Dip in the Pool",
+      [
+        "Mrs. Bixby and the Colonel's Coat",
+        "Mrs Bixby and the Colonel's Coat"
+      ],
+      [
+        "The Way Up to Heaven",
+        "Going Up"
+      ],
+      [
+        "The Hitch-Hiker",
+        "The Hitchhiker"
+      ],
+      "Two Fables",
+      [
+        "Some Time Never: A Fable for Supermen",
+        "Some Time Never",
+        "A Fable for Supermen"
+      ],
+      "More Tales of the Unexpected",
+      "Switch Bitch",
+      "Edward the Conqueror",
+      "Taste",
+      [
+        "Nunc Dimittis",
+        "The Devious Bachelor"
+      ],
+      "Skin and Other Stories",
+      "The Honeys",
+      "Galloping Foxley",
+      "Parson's Pleasure",
+      "Poison",
+      "The Great Switcheroo",
+      "The Last Act",
+      "The Wonderful Story of Henry Sugar",
+      "The Visitor",
+      "Georgy Porgy",
+      "The Bookseller",
+      "The Mildenhall Treasure",
+      "Beware of the Dog",
+      "Bitch",
+      "Mr. Botibol",
+      "Neck",
+      "Pig",
+      "Roald Dahl's Guide to Railway Safety",
+      "Royal Jelly",
+      "My Lady Love, My Dove",
+      [
+        "Vengeance Is Mine Inc.",
+        "Vengeance is Mine Inc."
+      ],
+      "William and Mary",
+      "Br-r-r-!"
+    ],
+    "reject": [
+      "True Stories",
+      "Mathilda"
+    ],
+    "explanation": "65 answers, including Charlie and the Chocolate Factory, Matilda, The Witches, Fantastic Mr Fox, The BFG, Charlie and the Great Glass Elevator.",
+    "source": "https://en.wikipedia.org/wiki/Roald_Dahl_bibliography",
+    "bankId": "author-roald-dahl",
+    "ease": 92
   },
   {
     "id": "2026-12-18-r06",
     "date": "2026-12-18",
     "round": 6,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A particle found in an atom",
+    "category": "music & film",
+    "question": "A judge on The Great British Bake Off",
     "answers": [
-      "Electron",
-      "Proton",
-      "Neutron"
+      [
+        "Mary Berry",
+        "Berry"
+      ],
+      [
+        "Paul Hollywood",
+        "Hollywood"
+      ],
+      [
+        "Prue Leith",
+        "Leith"
+      ]
     ],
     "reject": [
-      "Photon",
-      "Positron"
+      "Noel Fielding",
+      "Mel Giedroyc"
     ],
-    "explanation": "Protons and neutrons in the nucleus, electrons around it.",
-    "source": "https://en.wikipedia.org/wiki/Atom",
-    "bankId": "hand-particle-found-in-an-atom"
+    "explanation": "Paul Hollywood, with Mary Berry until 2016 and Prue Leith since.",
+    "source": "https://en.wikipedia.org/wiki/The_Great_British_Bake_Off",
+    "bankId": "hand-judge-on-the-great-british-bake-off",
+    "ease": 90.7
   },
   {
     "id": "2026-12-18-r07",
     "date": "2026-12-18",
     "round": 7,
     "difficulty": "medium",
-    "category": "food & drink",
-    "question": "An ingredient of mayonnaise",
+    "category": "music & film",
+    "question": "A member of the Rolling Stones",
     "answers": [
       [
-        "Egg",
-        "Eggs",
-        "Egg yolk",
-        "Egg yolks"
+        "Mick Jagger",
+        "Michael Jagger",
+        "Sir Michael Philip Jagger",
+        "Sir Mick",
+        "Sir Mick Jagger",
+        "Michael Philip Jagger",
+        "Jagger"
       ],
       [
-        "Oil",
-        "Vegetable oil",
-        "Olive oil"
+        "Keith Richards",
+        "Keith Richard",
+        "Keef Richards",
+        "Richards"
       ],
-      "Vinegar",
       [
-        "Lemon juice",
-        "Lemon"
+        "Brian Jones",
+        "Brian Dawson Jones",
+        "Elmo Lewis",
+        "Lewis Brian Hopkin Jones",
+        "Jones"
+      ],
+      [
+        "Charlie Watts",
+        "Charles Watts",
+        "Charles Robert Watts",
+        "Charlie Boy",
+        "Charles Robert \"Charlie\" Watts",
+        "The Wembley Whammer",
+        "Wembley Whammer",
+        "Watts"
+      ],
+      [
+        "Ronnie Wood",
+        "Ron Wood",
+        "Woody",
+        "Ronald \"Ron\" David Wood",
+        "Ronald David Wood",
+        "Ronald Wood",
+        "Wood"
+      ],
+      [
+        "Bill Wyman",
+        "William George Perks Jr.",
+        "William George Wyman",
+        "Wyman"
+      ],
+      [
+        "Mick Taylor",
+        "Michael Kevin \"Mick\" Taylor",
+        "Michael Kevin Taylor",
+        "Taylor"
+      ],
+      [
+        "Ian Stewart",
+        "Stu",
+        "Ian Andrew Robert Stewart",
+        "Stewart"
+      ],
+      [
+        "Darryl Jones",
+        "The Munch",
+        "Jones"
+      ],
+      [
+        "Dick Taylor",
+        "Ricardo Jolie Chose",
+        "Richard Clifford Taylor",
+        "Sir Dickie",
+        "Taylor"
+      ],
+      [
+        "Tony Chapman",
+        "Anthony Chapman",
+        "Chapman"
+      ],
+      [
+        "Carlo Little",
+        "Carl O'Neil Little",
+        "Little"
+      ],
+      [
+        "Ricky Fenson",
+        "Richard Brown",
+        "Ricky Brown",
+        "Rick Brown",
+        "Fenson"
+      ],
+      [
+        "Colin Golding",
+        "Golding"
       ]
     ],
-    "explanation": "Egg yolk, oil, and vinegar or lemon juice.",
-    "source": "https://en.wikipedia.org/wiki/Mayonnaise",
-    "bankId": "hand-ingredient-of-mayonnaise"
+    "reject": [
+      "Tom Chapman"
+    ],
+    "explanation": "14 answers, including Mick Jagger, Keith Richards, Brian Jones, Charlie Watts, Ronnie Wood, Bill Wyman.",
+    "source": "https://en.wikipedia.org/wiki/The_Rolling_Stones",
+    "bankId": "band-the-rolling-stones",
+    "ease": 86.7
   },
   {
     "id": "2026-12-18-r08",
     "date": "2026-12-18",
     "round": 8,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A club in the North London derby",
+    "category": "history",
+    "question": "A Chancellor of Germany since 1949",
     "answers": [
-      "Arsenal",
       [
-        "Tottenham Hotspur",
-        "Tottenham",
-        "Spurs"
+        "Angela Merkel",
+        "Merkel"
+      ],
+      [
+        "Konrad Adenauer",
+        "Adenauer"
+      ],
+      [
+        "Helmut Kohl",
+        "Kohl"
+      ],
+      [
+        "Olaf Scholz",
+        "Scholz"
+      ],
+      [
+        "Willy Brandt",
+        "Brandt"
+      ],
+      [
+        "Gerhard Schröder",
+        "Schroder",
+        "Schröder"
+      ],
+      [
+        "Helmut Schmidt",
+        "Schmidt"
+      ],
+      [
+        "Friedrich Merz",
+        "Merz"
+      ],
+      [
+        "Ludwig Erhard",
+        "Erhard"
+      ],
+      [
+        "Kurt Georg Kiesinger",
+        "Kiesinger"
       ]
     ],
     "reject": [
-      "Chelsea",
-      "West Ham"
+      "Hitler",
+      "Bismarck"
     ],
-    "explanation": "Arsenal and Tottenham.",
-    "source": "https://en.wikipedia.org/wiki/North_London_derby",
-    "bankId": "hand-club-in-the-north-london-derby"
+    "explanation": "10 answers, including Angela Merkel, Konrad Adenauer, Helmut Kohl, Olaf Scholz, Willy Brandt, Gerhard Schröder.",
+    "source": "https://en.wikipedia.org/wiki/Chancellor_of_Germany",
+    "bankId": "hand-chancellor-of-germany-since-1949",
+    "ease": 83.3
   },
   {
     "id": "2026-12-18-r09",
     "date": "2026-12-18",
     "round": 9,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A country in the G20",
+    "category": "history",
+    "question": "A permanent member of the UN Security Council",
     "answers": [
-      [
-        "Turkey",
-        "Türkiye",
-        "Turkiye",
-        "TR",
-        "Republic of Turkey",
-        "Republic of Türkiye",
-        "TUR"
-      ],
-      [
-        "France",
-        "FR",
-        "FRA",
-        "French Republic",
-        "Francia",
-        "République française"
-      ],
+      "France",
       [
         "United States",
         "USA",
         "US",
-        "America",
-        "United States of America",
-        "the United States",
-        "the USA",
-        "the States",
-        "the U.S.",
-        "the U.S. of A",
-        "the U.S. of America",
-        "Murica",
-        "Merica",
-        "U.S.A.",
-        "the U.S.A.",
-        "the United States of America",
-        "the US",
-        "the US of A",
-        "the US of America",
-        "U. S.",
-        "U. S. A.",
-        "U.S. of America",
-        "US of A",
-        "US of America",
-        "U.S.",
-        "EUA",
-        "'Murica"
+        "America"
       ],
-      [
-        "Russia",
-        "Russian Federation",
-        "RU",
-        "RF",
-        "RUS"
-      ],
-      [
-        "Japan",
-        "Land of the Rising Sun",
-        "JP",
-        "Nippon",
-        "Jap",
-        "JA",
-        "Iapan",
-        "Iapon",
-        "Land of Rising Sun",
-        "Nihon-koku",
-        "Nippon-koku",
-        "State of Japan",
-        "Ja",
-        "JAP",
-        "JPN",
-        "Nihon"
-      ],
-      [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
-      ],
-      [
-        "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
-      ],
-      [
-        "India",
-        "Hindustan",
-        "Bharat",
-        "Bharata",
-        "Tianzhu",
-        "Hindoostan",
-        "Al Hind",
-        "IN",
-        "IND",
-        "Bharatvarsh",
-        "Tenjiku",
-        "Bharat Ganarajya",
-        "Indostan",
-        "Republic of India"
-      ],
-      [
-        "Mexico",
-        "United States of Mexico",
-        "United Mexican States",
-        "MXN",
-        "MX",
-        "Mexican Republic",
-        "Mexican United States",
-        "US of M",
-        "MEX"
-      ],
-      [
-        "Australia",
-        "Aussieland",
-        "New Hollandia",
-        "Stralia",
-        "The Commonwealth of Australia",
-        "Down Under",
-        "Oz",
-        "Stria",
-        "Commonwealth of Australia",
-        "New Holland",
-        "Straya",
-        "Nova Hollandia",
-        "AU",
-        "AUS",
-        "'Straya"
-      ],
-      [
-        "China",
-        "People's Republic of China",
-        "Red China",
-        "PRC",
-        "Communist China",
-        "China PR",
-        "P.R.C.",
-        "PR China",
-        "The PRC",
-        "the People's Republic of China",
-        "Zhongguo"
-      ],
-      [
-        "Canada",
-        "CA",
-        "CAN"
-      ],
+      "Russia",
+      "China",
       [
         "United Kingdom",
         "UK",
-        "Britain",
-        "Great Britain",
-        "Northern Ireland",
-        "GB",
-        "GBR",
-        "G. B.",
-        "G. B. R.",
-        "G.B.",
-        "G.B.R.",
-        "U. K.",
-        "U.K.",
-        "the UK",
-        "the United Kingdom",
-        "G B",
-        "Great Britain and Northern Ireland",
-        "U K"
-      ],
-      [
-        "Brazil",
-        "BR",
-        "Federative Republic of Brazil",
-        "Brasil",
-        "BRA"
-      ],
-      [
-        "Argentina",
-        "ARG",
-        "Argentine Republic",
-        "AR",
-        "Republic of Argentina",
-        "Republica Argentina"
-      ],
-      [
-        "South Africa",
-        "SA",
-        "RSA",
-        "R.S.A.",
-        "Republic of South Africa",
-        "ZA",
-        "ZAF"
-      ],
-      [
-        "Indonesia",
-        "IDN",
-        "Republik Indonesia",
-        "ID",
-        "INA",
-        "Republic of Indonesia"
-      ],
-      [
-        "South Korea",
-        "Korea",
-        "Republic of Korea",
-        "Silla",
-        "SK",
-        "Choson",
-        "Hanguk",
-        "Daehan Minguk",
-        "Daehanminguk",
-        "Korea Republic",
-        "Rep. Korea",
-        "S. Korea",
-        "KOR",
-        "KR",
-        "ROK"
-      ],
-      [
-        "Saudi Arabia",
-        "Kingdom of Saudi Arabia",
-        "Saudi",
-        "SA",
-        "SAU",
-        "KSA"
+        "Britain"
       ]
     ],
     "reject": [
-      "Syria",
-      "Austria",
-      "Somalia",
-      "Africa",
-      "South America",
-      "Indian"
+      "Germany",
+      "Japan",
+      "India"
     ],
-    "explanation": "19 answers, including Turkey, France, United States, Russia, Japan, Italy.",
-    "source": "https://en.wikipedia.org/wiki/G20",
-    "bankId": "org-a-country-in-the-g20"
+    "explanation": "China, France, Russia, the UK and the US.",
+    "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council",
+    "bankId": "hand-permanent-member-of-the-un-security-council",
+    "ease": 80
   },
   {
     "id": "2026-12-18-r10",
     "date": "2026-12-18",
     "round": 10,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A hand in poker",
+    "category": "history",
+    "question": "One of the Central Powers in the First World War",
     "answers": [
-      "Straight flush",
-      "Two pair",
-      "High card",
-      "Royal flush",
       [
-        "Four of a kind",
-        "Quads"
+        "Germany",
+        "German Empire"
       ],
-      "Full house",
-      "Flush",
-      "Straight",
+      "Bulgaria",
       [
-        "Three of a kind",
-        "Trips",
-        "Set"
+        "Ottoman Empire",
+        "Turkey",
+        "Ottomans"
       ],
       [
-        "Pair",
-        "One pair"
+        "Austria-Hungary",
+        "Austria",
+        "Hungary"
       ]
     ],
-    "explanation": "From a royal flush down to high card.",
-    "source": "https://en.wikipedia.org/wiki/List_of_poker_hands",
-    "bankId": "hand-hand-in-poker"
+    "reject": [
+      "Italy"
+    ],
+    "explanation": "Germany, Austria-Hungary, the Ottoman Empire and Bulgaria.",
+    "source": "https://en.wikipedia.org/wiki/Central_Powers",
+    "bankId": "hand-one-of-the-central-powers-in-the-first-world-war",
+    "ease": 75
   },
   {
     "id": "2026-12-18-r11",
     "date": "2026-12-18",
     "round": 11,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Ryan Gosling",
+    "category": "sport & games",
+    "question": "A Wimbledon women's singles champion of the 2000s",
     "answers": [
       [
-        "La La Land",
-        "LaLa Land",
-        "LaLaLand"
+        "Serena Williams",
+        "Serena"
       ],
       [
-        "Barbie",
-        "Barbie The Movie",
-        "Barbie: The Movie"
+        "Maria Sharapova",
+        "Sharapova"
       ],
       [
-        "Blade Runner 2049",
-        "Blade Runner 2"
+        "Venus Williams",
+        "Venus"
       ],
       [
-        "The Notebook",
-        "Notebook"
-      ],
-      [
-        "The Big Short",
-        "Big Short"
-      ],
-      "Drive",
-      "Project Hail Mary",
-      [
-        "Crazy, Stupid, Love",
-        "Crazy, Stupid, Love."
-      ],
-      [
-        "First Man",
-        "The First Man"
-      ],
-      "Gangster Squad",
-      [
-        "The Nice Guys",
-        "Nice Guys"
-      ],
-      [
-        "The Ides of March",
-        "Ides of March"
-      ],
-      "Murder by Numbers",
-      "Blue Valentine",
-      "Fracture",
-      "The Fall Guy",
-      "The Gray Man",
-      "Remember the Titans",
-      [
-        "Lars and the Real Girl",
-        "Lars & The Real Girl"
-      ],
-      [
-        "The Believer",
-        "Believer"
-      ],
-      [
-        "The Place Beyond the Pines",
-        "Place Beyond the Pines"
-      ],
-      "Only God Forgives",
-      [
-        "Song to Song",
-        "Weightless"
-      ],
-      "Stay",
-      "All Good Things",
-      "Half Nelson",
-      [
-        "The United States of Leland",
-        "United States of Leland"
-      ],
-      [
-        "Star Wars: Starfighter",
-        "Starfighter",
-        "Star Wars Starfighter",
-        "Star Wars"
-      ],
-      [
-        "The Slaughter Rule",
-        "Slaughter Rule"
-      ],
-      "Frankenstein and Me",
-      "Seduced and Abandoned",
-      "My Life Directed by Nicolas Winding Refn"
+        "Amélie Mauresmo",
+        "Mauresmo",
+        "Amelie Mauresmo"
+      ]
     ],
     "reject": [
-      "Blade Runner",
-      "Driven",
-      "The Big Shot"
+      "Williams"
     ],
-    "explanation": "32 answers, including La La Land, Barbie, Blade Runner 2049, The Notebook, The Big Short, Drive.",
-    "source": "https://en.wikipedia.org/wiki/Ryan_Gosling_filmography",
-    "bankId": "actor-ryan-gosling"
+    "explanation": "Venus Williams (five), Serena Williams (three), Sharapova and Mauresmo.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wimbledon_ladies'_singles_champions",
+    "bankId": "hand-wimbledon-womens-singles-champion-of-the-2000s",
+    "ease": 71.7
   },
   {
     "id": "2026-12-18-r12",
     "date": "2026-12-18",
     "round": 12,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film directed by Clint Eastwood",
+    "category": "ideas & mind",
+    "question": "A month named after a number",
     "answers": [
-      "Million Dollar Baby",
-      "Unforgiven",
-      "Gran Torino",
-      "Mystic River",
-      "American Sniper",
-      "Letters from Iwo Jima",
-      "Changeling",
-      [
-        "The Bridges of Madison County",
-        "Bridges of Madison County"
-      ],
-      [
-        "Sully",
-        "Sully: Miracle on the Hudson"
-      ],
-      [
-        "J. Edgar",
-        "'' J. Edgar ''"
-      ],
-      "Invictus",
-      "Absolute Power",
-      [
-        "The Outlaw Josey Wales",
-        "Outlaw Josey Wales"
-      ],
-      "Flags of Our Fathers",
-      [
-        "A Perfect World",
-        "Perfect World"
-      ],
-      "Sudden Impact",
-      "Space Cowboys",
-      [
-        "The Eiger Sanction",
-        "Eiger Sanction"
-      ],
-      "Pale Rider",
-      "Blood Work",
-      "Heartbreak Ridge",
-      "Hereafter",
-      "Firefox",
-      "The Mule",
-      "High Plains Drifter",
-      [
-        "The 15:17 to Paris",
-        "15:17 to Paris",
-        "The 1517 to Paris"
-      ],
-      [
-        "Richard Jewell",
-        "The Ballad of Richard Jewell"
-      ],
-      "True Crime",
-      "White Hunter Black Heart",
-      "Play Misty for Me",
-      [
-        "The Gauntlet",
-        "Gauntlet"
-      ],
-      "Bronco Billy",
-      "Midnight in the Garden of Good and Evil",
-      "Jersey Boys",
-      "Bird",
-      "Cry Macho",
-      [
-        "Juror No. 2",
-        "Juror #2",
-        "Juror number 2"
-      ],
-      [
-        "The Rookie",
-        "Rookie"
-      ],
-      [
-        "Honkytonk Man",
-        "Honky Tonk Man"
-      ],
-      "Breezy",
-      "Piano Blues"
+      "October",
+      "November",
+      "December",
+      "September"
     ],
-    "explanation": "41 answers, including Million Dollar Baby, Unforgiven, Gran Torino, Mystic River, American Sniper, Letters from Iwo Jima.",
-    "source": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
-    "bankId": "director-clint-eastwood"
+    "reject": [
+      "August"
+    ],
+    "explanation": "September to December: seven to ten in Latin, from when the year began in March.",
+    "source": "https://en.wikipedia.org/wiki/Month",
+    "bankId": "hand-month-named-after-a-number",
+    "ease": 66.7
   },
   {
     "id": "2026-12-18-r13",
     "date": "2026-12-18",
     "round": 13,
     "difficulty": "hard",
-    "category": "sport & games",
-    "question": "A piece of equipment in women's artistic gymnastics",
+    "category": "music & film",
+    "question": "A film starring Meryl Streep",
     "answers": [
       [
-        "Floor",
-        "Floor exercise"
+        "The Deer Hunter",
+        "Deer Hunter"
+      ],
+      "Kramer vs. Kramer",
+      "Out of Africa",
+      [
+        "A.I. Artificial Intelligence",
+        "A.I.",
+        "AI",
+        "Artificial Intelligence",
+        "A.I.: Artificial Intelligence",
+        "Artificial Intelligence: A.I."
+      ],
+      "The Devil Wears Prada",
+      [
+        "The Hours",
+        "Hours"
       ],
       [
-        "Balance beam",
-        "Beam"
+        "Mamma Mia!",
+        "¡Mamá Mia! La película"
+      ],
+      "Manhattan",
+      [
+        "The Bridges of Madison County",
+        "Bridges of Madison County"
+      ],
+      "Don't Look Up",
+      "Death Becomes Her",
+      [
+        "The Iron Lady",
+        "Iron Lady"
       ],
       [
-        "Uneven bars",
-        "Asymmetric bars"
+        "Mary Poppins Returns",
+        "Mary Poppins 2",
+        "Mary Poppins II"
       ],
-      "Vault"
+      "Little Women",
+      "Into the Woods",
+      "The Post",
+      [
+        "Adaptation",
+        "Adaptation.",
+        "The Orchid Thief",
+        "Orchid Thief"
+      ],
+      "Lemony Snicket's A Series of Unfortunate Events",
+      "Julie & Julia",
+      "Doubt",
+      [
+        "Mamma Mia! Here We Go Again",
+        "Mamma Mia 2",
+        "Mamma Mia Here We Go Again",
+        "mamma mia ii",
+        "Mamma Mia II",
+        "Mamma Mia! 2"
+      ],
+      "Sophie's Choice",
+      [
+        "Marvin's Room",
+        "Marvins Room"
+      ],
+      "Julia",
+      [
+        "August: Osage County",
+        "Osage County"
+      ],
+      [
+        "The Manchurian Candidate",
+        "Manchurian Candidate"
+      ],
+      "Silkwood",
+      "The Devil Wears Prada 2",
+      "Postcards from the Edge",
+      [
+        "The French Lieutenant's Woman",
+        "French Lieutenant's Woman"
+      ],
+      [
+        "The River Wild",
+        "River Wild"
+      ],
+      "Lions for Lambs",
+      "It's Complicated",
+      [
+        "The Giver",
+        "Give",
+        "Giver"
+      ],
+      [
+        "Florence Foster Jenkins",
+        "Florence Foster Jenkins."
+      ],
+      [
+        "The House of the Spirits",
+        "The house of the Spirits"
+      ],
+      "Rendition",
+      [
+        "She-Devil",
+        "She Devil"
+      ],
+      "Heartburn",
+      "One True Thing",
+      [
+        "Evil Angels",
+        "A Cry in the Dark"
+      ],
+      "The Prom",
+      [
+        "The Laundromat",
+        "Laundromat"
+      ],
+      "Music of the Heart",
+      [
+        "The Homesman",
+        "Homesman"
+      ],
+      [
+        "A Prairie Home Companion",
+        "Prairie Home Companion"
+      ],
+      "Prime",
+      "Suffragette",
+      [
+        "Hope Springs",
+        "'' Hope Springs ''"
+      ],
+      "Falling in Love",
+      "Ironweed",
+      "Defending Your Life",
+      "Stuck on You",
+      "Evening",
+      "Before and After",
+      "Still of the Night",
+      "Ricki and the Flash",
+      "Let Them All Talk",
+      [
+        "Narnia: The Magician's Nephew",
+        "The Magician's Nephew"
+      ],
+      "Dancing at Lughnasa",
+      "Plenty",
+      [
+        "The Seduction of Joe Tynan",
+        "Seduction of Joe Tynan"
+      ],
+      "Dark Matter",
+      [
+        "Roman Polanski: Wanted and Desired",
+        "Roman Polanski",
+        "Wanted and Desired"
+      ],
+      "...First Do No Harm",
+      "Wings of Life",
+      [
+        "I Knew It Was You",
+        "I Knew It Was You: Rediscovering John Cazale",
+        "Rediscovering John Cazale"
+      ],
+      [
+        "The Magic 7",
+        "Magic 7"
+      ],
+      [
+        "The Deadliest Season",
+        "Deadliest Season"
+      ],
+      "Higglety Pigglety Pop! or There Must Be More to Life",
+      "Everybody Rides the Carousel",
+      "Uncommon Women and Others",
+      "Hurricane on the Bayou",
+      [
+        "Saturday Night Live 50th Anniversary Special",
+        "SNL 50",
+        "SNL 50th Anniversary Special",
+        "SNL50"
+      ],
+      [
+        "Imaginary Witness",
+        "Hollywood and the Holocaust"
+      ]
     ],
     "reject": [
-      "Rings",
-      "Pommel horse"
+      "Pride",
+      "Magic",
+      "Orange County",
+      "Dark Waters"
     ],
-    "explanation": "Vault, uneven bars, balance beam and floor.",
-    "source": "https://en.wikipedia.org/wiki/Artistic_gymnastics",
-    "bankId": "hand-piece-of-equipment-in-womens-artistic-gymnastics"
+    "explanation": "75 answers, including The Deer Hunter, Kramer vs. Kramer, Out of Africa, A.I. Artificial Intelligence, The Devil Wears Prada, The Hours.",
+    "source": "https://en.wikipedia.org/wiki/Meryl_Streep",
+    "bankId": "actor-meryl-streep",
+    "ease": 60
   },
   {
     "id": "2026-12-18-r14",
     "date": "2026-12-18",
     "round": 14,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Jodie Foster",
+    "category": "words",
+    "question": "One of the Three Musketeers",
     "answers": [
-      [
-        "The Silence of the Lambs",
-        "Silence of the Lambs"
-      ],
-      "Taxi Driver",
-      "Contact",
-      "Elysium",
-      "Anna and the King",
-      "Panic Room",
-      "Alice Doesn't Live Here Anymore",
-      "Inside Man",
-      [
-        "The Accused",
-        "Accused"
-      ],
-      "Maverick",
-      [
-        "Carnage",
-        "'' Carnage ''"
-      ],
-      "Flightplan",
-      [
-        "A Very Long Engagement",
-        "Un long dimanche de fiançailles",
-        "'' A Very Long Engagement ''",
-        "Very Long Engagement"
-      ],
-      [
-        "The Brave One",
-        "Brave One"
-      ],
-      "Nim's Island",
-      "Nell",
-      "Shadows and Fog",
-      [
-        "The Mauritanian",
-        "Prisoner 760"
-      ],
-      "Bugsy Malone",
-      [
-        "The Beaver",
-        "Beaver"
-      ],
-      "Nyad",
-      [
-        "The Little Girl Who Lives Down the Lane",
-        "Little Girl Who Lives Down the Lane"
-      ],
-      "Sommersby",
-      "Hotel Artemis",
-      "Freaky Friday",
-      [
-        "The Hotel New Hampshire",
-        "Hotel New Hampshire"
-      ],
-      "Foxes",
-      "Tom Sawyer",
-      "Little Man Tate",
-      "Five Corners",
-      "One Little Indian",
-      [
-        "Catchfire",
-        "Backtrack"
-      ],
-      [
-        "The Dangerous Lives of Altar Boys",
-        "Dangerous Lives of Altar Boys"
-      ],
-      [
-        "The Blood of Others",
-        "Blood of Others"
-      ],
-      "Candleshoe",
-      "Napoleon and Samantha",
-      "A Private Life",
-      "Motherhood",
-      [
-        "Beach House",
-        "Casotto",
-        "In the Beach House"
-      ],
-      "Fast Company",
-      "Siesta",
-      "Stealing Home",
-      "Kansas City Bomber",
-      [
-        "Mesmerized",
-        "My Letter to George",
-        "Shocked"
-      ],
-      "Carny",
-      "Echoes of a Summer",
-      "Abby Singer",
-      [
-        "Moi, fleur bleue",
-        "Stop Calling Me Baby!"
-      ],
-      "Svengali",
-      [
-        "The Cutting Edge: The Magic of Movie Editing",
-        "The Cutting Edge",
-        "The Magic of Movie Editing"
-      ],
-      "O'Hara's Wife"
+      "Aramis",
+      "Porthos",
+      "Athos"
     ],
     "reject": [
-      "The Contract",
-      "Backtrace"
+      "D'Artagnan",
+      "Dartagnan"
     ],
-    "explanation": "51 answers, including The Silence of the Lambs, Taxi Driver, Contact, Elysium, Anna and the King, Panic Room.",
-    "source": "https://en.wikipedia.org/wiki/Jodie_Foster_filmography",
-    "bankId": "actor-jodie-foster"
+    "explanation": "Athos, Porthos and Aramis; d'Artagnan wants to join them.",
+    "source": "https://en.wikipedia.org/wiki/The_Three_Musketeers",
+    "bankId": "hand-one-of-the-three-musketeers",
+    "ease": 50
   },
   {
     "id": "2026-12-18-r15",
     "date": "2026-12-18",
     "round": 15,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "An album by Prince",
+    "category": "history",
+    "question": "A Prime Minister of New Zealand since 1945",
     "answers": [
       [
-        "Purple Rain",
-        "Music from the Motion Picture Purple Rain"
-      ],
-      "For You",
-      [
-        "Sign o' the Times",
-        "Sign \"O\" the Times"
-      ],
-      "1999",
-      "Dirty Mind",
-      "Prince",
-      "Around the World in a Day",
-      "Controversy",
-      [
-        "Parade",
-        "Parade – Music from the Motion Picture Under the Cherry Moon"
+        "Jacinda Ardern",
+        "Jacinda Kate Laurell Ardern",
+        "Ardern"
       ],
       [
-        "Batman",
-        "Batman Motion Picture Soundtrack"
-      ],
-      "3121",
-      "Diamonds and Pearls",
-      [
-        "Love Symbol",
-        "Symbol",
-        "Love Symbol Album",
-        "Symbol Album"
-      ],
-      "Planet Earth",
-      "Lovesexy",
-      "20Ten",
-      "The Gold Experience",
-      "Come",
-      "Art Official Age",
-      [
-        "Hit n Run Phase Two",
-        "HITnRUN Phase Two"
-      ],
-      "Musicology",
-      "The Black Album",
-      [
-        "Lotusflow3r",
-        "Lotusflower"
-      ],
-      "The Hits/The B-Sides",
-      "Graffiti Bridge",
-      "Rave Un2 the Joy Fantastic",
-      "Emancipation",
-      [
-        "The Vault: Old Friends 4 Sale",
-        "The Vault",
-        "Old Friends 4 Sale"
-      ],
-      "Chaos and Disorder",
-      "Plectrumelectrum",
-      [
-        "Hit n Run Phase One",
-        "HITnRUN phase one (Prince album)"
+        "Helen Clark",
+        "Helen E. Clark",
+        "Helen Elizabeth Clark",
+        "The Right Honourable Helen Elizabeth Clark",
+        "Clark"
       ],
       [
-        "N.E.W.S.",
-        "N.E.W.S"
-      ],
-      "The Rainbow Children",
-      "Crystal Ball",
-      "Welcome 2 America",
-      [
-        "Sheryl Crow and Friends: Live from Central Park",
-        "Sheryl Crow and Friends",
-        "Live from Central Park"
-      ],
-      "The Very Best of Prince",
-      "One Nite Alone...",
-      "Xpectation",
-      [
-        "Piano and a Microphone 1983",
-        "Piano & a Microphone 1983"
-      ],
-      "Indigo Nights",
-      "One Nite Alone... Live!",
-      [
-        "4Ever",
-        "Prince 4Ever"
+        "John Key",
+        "John P. Key",
+        "John Philip Key",
+        "John Phillip Key",
+        "Sir John Key",
+        "Sir John Philip Key",
+        "Sir John Phillip Key",
+        "Key"
       ],
       [
-        "Ultimate",
-        "Ultimate Prince"
+        "Chris Hipkins",
+        "Christopher John Hipkins",
+        "Hipkins"
       ],
-      "The Slaughterhouse",
-      "C-Note",
-      "The Chocolate Invasion",
-      "Anthology: 1995–2010",
-      "Originals",
-      "1-800-NEW-FUNK",
-      "Rave In2 the Joy Fantastic",
       [
-        "The Versace Experience: Prelude 2 Gold",
-        "The Versace Experience - Prelude 2 Gold",
-        "The Versace Experience",
-        "Prelude 2 Gold"
+        "Bill English",
+        "William English",
+        "Simon William \"Bill\" English",
+        "Simon William English",
+        "Sir Bill English",
+        "Sir Simon William English",
+        "Sir William English",
+        "English"
       ],
-      "Timeless",
-      "Dream Factory"
+      [
+        "Jenny Shipley",
+        "Jennifer Robson",
+        "Jenny Robson",
+        "Dame Jennifer Mary Shipley",
+        "Dame Jennifer Shipley",
+        "Dame Jenny Shipley",
+        "Jennifer Mary Robson",
+        "Jennifer Mary Shipley",
+        "Jennifer Shipley",
+        "The Honourable Jennifer Mary Shipley",
+        "Shipley"
+      ],
+      [
+        "David Lange",
+        "David Russell Lange",
+        "Lange"
+      ],
+      [
+        "Jim Bolger",
+        "James Bolger",
+        "James Brendan Bolger",
+        "The Right Honourable James Brendan Bolger",
+        "Bolger"
+      ],
+      [
+        "Mike Moore",
+        "Michael Moore",
+        "Michael Kenneth Moore",
+        "Michael K. Moore",
+        "Moore"
+      ],
+      [
+        "Keith Holyoake",
+        "K. J. Holyoake",
+        "Keith Jacka Holyoake",
+        "Sir Keith Holyoake",
+        "Sir Keith Jacka Holyoake",
+        "Holyoake"
+      ],
+      [
+        "Robert Muldoon",
+        "Rob Muldoon",
+        "Robert David Muldoon",
+        "Sir Rob Muldoon",
+        "Sir Robert David Muldoon",
+        "Sir Robert Muldoon",
+        "Muldoon"
+      ],
+      [
+        "Peter Fraser",
+        "Fraser"
+      ],
+      [
+        "Norman Kirk",
+        "Norm Kirk",
+        "Norman E. Kirk",
+        "Norman Eric Eirk",
+        "Norman Eric Kirk",
+        "Kirk"
+      ],
+      [
+        "Geoffrey Palmer",
+        "Geoffrey Winston Russell Palmer",
+        "Sir Geoffrey Palmer",
+        "Sir Geoffrey Winston Russell Palmer",
+        "Palmer"
+      ],
+      [
+        "Bill Rowling",
+        "Sir Wallace Edward Rowling",
+        "Sir Wallace Rowling",
+        "Sir Wallance Edward Rowling",
+        "Wallace Edward Rowling",
+        "Rowling"
+      ],
+      [
+        "Walter Nash",
+        "Sir Walter Nash",
+        "Nash"
+      ],
+      [
+        "Sidney Holland",
+        "Sidney George Holland",
+        "Sir Sidney George Holland",
+        "Sir Sidney Holland",
+        "Holland"
+      ],
+      [
+        "Jack Marshall",
+        "John Ross Marshall",
+        "Sir John Ross Marshall",
+        "Marshall"
+      ],
+      [
+        "Hugh Watt",
+        "Watt"
+      ]
     ],
-    "explanation": "55 answers, including Purple Rain, For You, Sign o' the Times, 1999, Dirty Mind, Prince.",
-    "source": "https://en.wikipedia.org/wiki/Prince_(musician)",
-    "bankId": "album-prince-musician"
+    "reject": [
+      "Michael Foot"
+    ],
+    "explanation": "19 answers, including Jacinda Ardern, Helen Clark, John Key, Chris Hipkins, Bill English, Jenny Shipley.",
+    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_New_Zealand",
+    "bankId": "office-a-prime-minister-of-new-zealand-since-1945",
+    "ease": 48.3
   },
   {
     "id": "2026-12-18-r16",
     "date": "2026-12-18",
     "round": 16,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A Stuart monarch of England",
+    "category": "geography",
+    "question": "A country completely surrounded by just one other country",
     "answers": [
-      "Mary II",
       [
-        "James I",
-        "James VI"
+        "Vatican City",
+        "Vatican",
+        "Holy See"
       ],
-      [
-        "William III",
-        "William of Orange"
-      ],
-      [
-        "Anne",
-        "Queen Anne"
-      ],
-      "Charles II",
-      "Charles I",
-      "James II"
+      "San Marino",
+      "Lesotho"
     ],
     "reject": [
-      "George I",
-      "Elizabeth I",
-      "Mary I"
+      "Monaco",
+      "Liechtenstein",
+      "Andorra"
     ],
-    "explanation": "Mary II, James I, William III, Anne, Charles II, Charles I and James II.",
-    "source": "https://en.wikipedia.org/wiki/House_of_Stuart",
-    "bankId": "hand-stuart-monarch-of-england"
+    "explanation": "Lesotho (inside South Africa), San Marino and Vatican City (both inside Italy).",
+    "source": "https://en.wikipedia.org/wiki/Enclave_and_exclave",
+    "bankId": "hand-country-completely-surrounded-by-just-one-other-country",
+    "ease": 40
   },
   {
     "id": "2026-12-18-r17",
     "date": "2026-12-18",
     "round": 17,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A type of synovial joint",
+    "category": "sport & games",
+    "question": "A Wimbledon men's singles champion of the 1980s",
     "answers": [
-      "Saddle",
-      "Hinge",
-      "Ball and socket",
-      "Pivot",
       [
-        "Plane",
-        "Gliding"
+        "Björn Borg",
+        "Borg",
+        "Bjorn Borg"
       ],
       [
-        "Condyloid",
-        "Ellipsoid"
+        "Boris Becker",
+        "Becker"
+      ],
+      [
+        "John McEnroe",
+        "McEnroe"
+      ],
+      [
+        "Jimmy Connors",
+        "Connors"
+      ],
+      [
+        "Stefan Edberg",
+        "Edberg"
+      ],
+      [
+        "Pat Cash",
+        "Cash"
       ]
     ],
-    "explanation": "Saddle, Hinge, Ball and socket, Pivot, Plane and Condyloid.",
-    "source": "https://en.wikipedia.org/wiki/Synovial_joint",
-    "bankId": "hand-type-of-synovial-joint"
+    "reject": [
+      "Ivan Lendl",
+      "Lendl"
+    ],
+    "explanation": "Borg, McEnroe, Connors, Becker, Cash and Edberg. Ivan Lendl never won it.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wimbledon_gentlemen's_singles_champions",
+    "bankId": "hand-wimbledon-mens-singles-champion-of-the-1980s",
+    "ease": 36.7
   },
   {
     "id": "2026-12-18-r18",
     "date": "2026-12-18",
     "round": 18,
     "difficulty": "brutal",
-    "category": "food & drink",
-    "question": "One of the five French mother sauces",
+    "category": "geography",
+    "question": "A country that borders Nigeria",
     "answers": [
       [
-        "Tomato",
-        "Sauce tomate",
-        "Tomato sauce"
+        "Chad",
+        "GUM",
+        "CHA",
+        "TD",
+        "Republic of Chad",
+        "TCD"
       ],
       [
-        "Béchamel",
-        "Bechamel"
+        "Cameroon",
+        "Republic of Cameroon",
+        "CM",
+        "CAM",
+        "CMR"
       ],
       [
-        "Velouté",
-        "Veloute"
+        "Benin",
+        "Republic of Benin",
+        "BEN",
+        "Dahomey",
+        "BJ"
       ],
-      "Espagnole",
-      "Hollandaise"
+      [
+        "Niger",
+        "Republic Niger",
+        "Republic of Niger",
+        "Republic of the Niger",
+        "The Niger"
+      ]
     ],
-    "reject": [
-      "Mornay",
-      "Béarnaise",
-      "Bearnaise"
-    ],
-    "explanation": "Béchamel, velouté, espagnole, hollandaise and tomato, as Escoffier set them out.",
-    "source": "https://en.wikipedia.org/wiki/French_mother_sauces",
-    "bankId": "hand-one-of-the-five-french-mother-sauces"
+    "explanation": "4 neighbours: Chad, Cameroon, Benin and Niger.",
+    "source": "https://en.wikipedia.org/wiki/Nigeria",
+    "bankId": "borders-nigeria",
+    "ease": 33.3
   },
   {
     "id": "2026-12-18-r19",
     "date": "2026-12-18",
     "round": 19,
     "difficulty": "brutal",
-    "category": "books",
-    "question": "A book by Cormac McCarthy",
+    "category": "music & film",
+    "question": "A film directed by Jon Favreau",
     "answers": [
-      "The Road",
-      "Blood Meridian",
-      "No Country for Old Men",
-      "All the Pretty Horses",
-      "The Crossing",
-      "The Sunset Limited",
-      "Child of God",
-      "Stella Maris",
-      "Cities of the Plain",
-      "The Orchard Keeper",
-      "Outer Dark",
-      "The Passenger",
-      "Suttree",
+      "Iron Man",
+      "Iron Man 2",
       [
-        "The Kekulé Problem",
-        "Kekulé Problem"
+        "The Jungle Book",
+        "Jungle Book"
       ],
-      "The Stonemason"
+      [
+        "The Lion King",
+        "Lion King"
+      ],
+      [
+        "Zathura: A Space Adventure",
+        "Zathura",
+        "A Space Adventure"
+      ],
+      "Elf",
+      "Cowboys & Aliens",
+      "Chef",
+      [
+        "The Mandalorian and Grogu",
+        "Mandalorian & Grogu",
+        "The Mandalorian & Grogu",
+        "Star Wars: The Mandalorian and Grogu"
+      ],
+      "Made",
+      "The Jungle Book 2"
     ],
-    "explanation": "15 answers, including The Road, Blood Meridian, No Country for Old Men, All the Pretty Horses, The Crossing, The Sunset Limited.",
-    "source": "https://en.wikipedia.org/wiki/Cormac_McCarthy_bibliography",
-    "bankId": "author-cormac-mccarthy"
+    "explanation": "11 answers, including Iron Man, Iron Man 2, The Jungle Book, The Lion King, Zathura: A Space Adventure, Elf.",
+    "source": "https://en.wikipedia.org/wiki/Jon_Favreau_filmography",
+    "bankId": "director-jon-favreau",
+    "ease": 21.7
   },
   {
     "id": "2026-12-18-r20",
     "date": "2026-12-18",
     "round": 20,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A President of Ireland",
+    "category": "geography",
+    "question": "A US state that borders Delaware",
     "answers": [
       [
-        "Michael D. Higgins",
-        "Michael Higgins",
-        "Michael Daniel Higgins",
-        "Mícheál Dónal Ó hUigínn",
-        "Mícheál Ó hUigínn",
-        "President Higgins",
-        "President Michael D. Higgins",
-        "President Michael Daniel Higgins",
-        "President Michael Higgins",
-        "Higgins"
+        "Pennsylvania",
+        "PA",
+        "Commonwealth of Pennsylvania",
+        "Keystone State",
+        "Pa.",
+        "Penna.",
+        "State of Pennsylvania",
+        "US-PA"
       ],
       [
-        "Mary Robinson",
-        "Mary Bourke",
-        "Her Excellency Mary Robinson",
-        "Maire Bean Mhic Roibin",
-        "Máire Bean Mhic Róibín",
-        "Máire Mhic Róibín",
-        "Máire Treasa Úna Mhic Róibín",
-        "Mary Therese Winifred Bourke",
-        "Mary Therese Winifred Robinson",
-        "Robinson"
+        "New Jersey",
+        "Jersey",
+        "NJ",
+        "Garden State",
+        "Iersey",
+        "N.J.",
+        "New Iersey",
+        "State of New Jersey",
+        "the Garden State",
+        "the State of New Jersey",
+        "US-NJ"
       ],
       [
-        "Éamon de Valera",
-        "Eamon de Valera",
-        "Valera",
-        "de Valera"
-      ],
-      [
-        "Mary McAleese",
-        "Mary Patricia McAleese",
-        "McAleese"
-      ],
-      [
-        "Douglas Hyde",
-        "An Craoibhin Aoibhinn",
-        "An Craoibhín Aoibhinn",
-        "Douglas Ross Hyde",
-        "Dubhghlas de hÍde",
-        "Hyde"
-      ],
-      [
-        "Catherine Connolly",
-        "Caitríona Máirtíona Áine Ní Chonghaile",
-        "Caitríona Ní Chonghaile",
-        "Catherine Martina Ann Connolly",
-        "Connolly"
-      ],
-      [
-        "Erskine Hamilton Childers",
-        "Childers"
-      ],
-      [
-        "Patrick Hillery",
-        "Patrick John \"Paddy\" Hillery",
-        "Patrick John Hillery",
-        "Hillery"
-      ],
-      [
-        "Cearbhall Ó Dálaigh",
-        "Cearbhall O Dalaigh",
-        "Dálaigh"
-      ],
-      [
-        "Seán T. O'Kelly",
-        "Sean T. O'Ceallaigh",
-        "Séan T. O'Kelly",
-        "O'Kelly"
+        "Maryland",
+        "US-MD",
+        "Md.",
+        "MD",
+        "Old Line State",
+        "State of Maryland"
       ]
     ],
-    "explanation": "10 answers, including Michael D. Higgins, Mary Robinson, Éamon de Valera, Mary McAleese, Douglas Hyde, Catherine Connolly.",
-    "source": "https://en.wikipedia.org/wiki/President_of_Ireland",
-    "bankId": "office-a-president-of-ireland"
+    "explanation": "Pennsylvania, New Jersey and Maryland.",
+    "source": "https://en.wikipedia.org/wiki/Delaware",
+    "bankId": "us-border-delaware",
+    "ease": 20
   }
 ]

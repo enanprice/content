@@ -51,14 +51,19 @@ This is the rule that matters most. A missing answer means a player types someth
 
 ## How difficulty is measured
 
-Before anyone has played, every question in the bank gets an **ease rating** from 1 to 9 in `data/bank/ease.json`: the chance a typical UK adult types one right answer before the clock runs out.
+Before anyone has played, every question in the bank gets an **ease rating** in `data/bank/ease.json`: the percentage of players expected to type one right answer before the clock runs out. It is the average of three independent AI raters, each picturing a different typical player: a 22-year-old student in England, a 31-year-old office worker in Manchester, a 26-year-old electrician in Bristol. None of them is a quiz fan. Their raw scores are in `data/bank/ease-raters.json`. They agree closely (correlation 0.97).
 
-- **9:** nearly everyone (a country that borders Germany, a Mayor of London).
-- **7:** most people (a US president before Lincoln).
-- **5:** about half.
-- **3:** a minority (a member of Metallica, the prime minister of Japan).
-- **2:** specialists (an album by Joni Mitchell).
-- **1:** almost nobody (one of the Three Graces). These are never scheduled.
+The raters share fixed anchors so their scales line up:
+
+- **99:** a colour of a traffic light.
+- **95:** a Premier League club this season.
+- **75:** a member of Oasis.
+- **45:** a country that borders Israel.
+- **40:** a book by Jane Austen. Players find this harder than it looks.
+- **12:** a member of Metallica.
+- **5:** a film by Yorgos Lanthimos.
+
+Questions under 8% are never scheduled. A new question needs all three ratings before `schedule-bank` will run.
 
 Rate the question, not the subject. Plenty of people know Hemingway who couldn't name one of his books, and Mauritania is a familiar name but few people could name its neighbours. Rate for a UK player: US states, US presidents and American bands play harder here than their fame suggests. A question with no rating stops `schedule-bank`, so new lists need one.
 

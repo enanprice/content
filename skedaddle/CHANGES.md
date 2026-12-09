@@ -196,11 +196,21 @@ The owner asked for a more detailed, more realistic look, with the whole site ab
 - **Words.** Chambers are stages, the maze is the run, and the walls are the boulder throughout, including the page description and the share image.
 - **Preview.** Add `?preview` to the address and the start screen offers *Preview the whole route*: every zone, the take-off and a crash in under a minute, with no questions.
 
-## 13. Removed
+## 13. AI-rated difficulty, bigger practice, fairer answers (9 December, reset)
+
+Players found the order wrong: "A book by Jane Austen" came second on 9 December but was harder than questions near the end.
+
+- **Rated by AI, three times over.** Each of the 1,213 bank questions was rated by three independent AI raters. Each rater estimated the percentage of a typical UK 18-to-35-year-old who would get it. The average replaces the old 1-to-9 single pass. Every day now climbs without a single step back, from about 98% in round 1 to about 15% in round 20.
+- **Reset.** Every day from 9 December was re-dealt. Runs already saved for those days are cleared once per browser, as with the earlier resets.
+- **Practice.** `practice.json` is now a pool of 170 questions, the old 20 plus 150 that no day uses. Each browser remembers which practice questions it has seen and doesn't repeat them until a tier runs out. Practice runs climb in difficulty too.
+- **Surnames count.** For questions about people, a surname on its own is accepted when no other answer shares it ("Gilmour", but not "Gallagher").
+- **Answer lists checked by AI.** Every question from 9 December, and the practice pool, was audited by AI for missing right answers and common alternative names. A second, independent AI pass verified each proposal, and only additions both passes agreed on were added.
+
+## 14. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 14. Known limits
+## 15. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.

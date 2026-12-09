@@ -4,17 +4,19 @@
 //   npm run schedule-bank -- [first day] [number of days]   (defaults: the day after the last day file, as many as the bank fills)
 //
 // 1. Tiers. Every day needs five easy, five medium, five hard and five brutal questions. Every
-//    question is ranked by its ease rating (data/bank/ease.json: how likely a UK adult is to type a
-//    right answer within the clock, 1 to 9, judged one question at a time), with Wikipedia readership
-//    only breaking ties, and the tiers are filled in that order. Rated 1 means almost nobody could:
-//    those are left out.
+//    question is ranked by its ease rating (data/bank/ease.json: the percentage of players expected to
+//    type a right answer within the clock, the average of three independent AI raters each picturing
+//    a typical UK 18-35-year-old who isn't a quiz fan; the raw ratings are in ease-raters.json), with
+//    Wikipedia readership only breaking ties, and the tiers are filled in that order. Below
+//    MIN_EASE% almost nobody could: those are left out.
 // 2. Bands. Each tier is sorted by familiarity and cut into five bands; every day takes one question
 //    from each band, in band order. That makes rounds 1 to 20 a steady slope on every day, rather
 //    than some days getting all the easy questions in a tier.
 // 3. Variety. No day gets more than two questions from the same family (two "A country that
 //    borders..."), more than eight from one category, or two about the same subject.
-// 4. Practice. Twenty questions, spread across the tiers, go to data/practice.json instead and never
-//    appear on a day.
+// 4. Practice. data/practice.json is a pool, not a day: the questions already in it stay (re-tiered
+//    by their current rating), and up to PRACTICE_EXTRA of the questions no day used join it, spread
+//    across the ratings. Practice questions never appear on a day.
 //
 // It writes data/questions/<date>.json and adds each question's evidence to data/research.json.
 // Days that already have a file are left alone: a day that has been played is never rewritten.
@@ -24,13 +26,13 @@ import { fileURLToPath } from "node:url";
 import { CONFIG } from "../shared/config.js";
 import { addDays } from "../shared/date.js";
 import { seededShuffle } from "../shared/rng.js";
-import { validateAll, validateDay } from "../shared/questions.js";
+import { validateAll, validatePool } from "../shared/questions.js";
 import { PROMPT, FAMILIAR_COUNTRIES } from "./bank/fixes.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data");
 const TIERS = CONFIG.TIERS.map(t => t.name);
-const PER_TIER = 5, PRACTICE_PER_TIER = 5, MAX_PER_FAMILY = 2;
+const PER_TIER = 5, MAX_PER_FAMILY = 2, MIN_EASE = 8, PRACTICE_EXTRA = 150;
 // At most this many questions a day from one category. Geography and films/music are the easiest
 // lists to generate and would otherwise fill half of every day.
 const CATEGORY_CAP = { geography: 4, "music & film": 4, books: 1, "art & design": 1 };
@@ -58,20 +60,18 @@ const first = process.argv[2] || (after > "2026-12-07" ? after : "2026-12-07");
 const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 const used = new Set(dayFiles
   .flatMap(f => JSON.parse(readFileSync(join(DATA, "questions", f), "utf8")).map(q => norm(q.question))));
-// The practice set is public, so its questions are held back too, and a practice set that already
-// comes from the bank is kept rather than reshuffled.
+// The practice pool is public, so its questions are held back too.
 const practiceFile = join(DATA, "practice.json");
 const oldPractice = existsSync(practiceFile) ? JSON.parse(readFileSync(practiceFile, "utf8")) : [];
-const keepPractice = oldPractice.length > 0 && oldPractice.every(q => q.bankId);
 for (const q of oldPractice) used.add(norm(q.question));
-// Ease ratings (1-9). The ratings replace the tiers hand-written lists were written with and the
-// hand placements in fixes.js: one scale for every question beats three that don't agree.
+// Ease ratings (% expected to answer). They replace the tiers hand-written lists were written with
+// and the hand placements in fixes.js: one scale for every question beats three that don't agree.
 const EASE = JSON.parse(readFileSync(join(DATA, "bank", "ease.json"), "utf8"));
 const all = JSON.parse(readFileSync(join(DATA, "bank.json"), "utf8"))
   .map(({ tier, ...q }) => ({ ...q, ...(PROMPT[q.id] ? { question: PROMPT[q.id] } : {}) }));
 const unrated = all.filter(q => !(q.id in EASE)).map(q => q.id);
 if (unrated.length) { console.error(`No ease rating for ${unrated.length} questions (add them to data/bank/ease.json): ${unrated.slice(0, 10).join(", ")}`); process.exit(1); }
-const bank = all.filter(q => !used.has(norm(q.question)) && EASE[q.id] > 1);
+const bank = all.filter(q => !used.has(norm(q.question)) && EASE[q.id] >= MIN_EASE);
 
 // ---------- rank: how well known is each question? ----------
 // The bank's raw score adds the answers' reach (Wikipedia language editions), but every country is
@@ -103,7 +103,7 @@ const RECALL = { actor: -0.2, album: 0.15, director: 0.4, author: 0.35, oscar: 1
 for (const q of bank) {
   q.readership = Math.round((LETTERS.includes(q.family) ? 5.4 + 0.3 * Math.log2(q.answers.length)
     : subjectScore(q) + within(q) - (REFERENCE[q.family] || 0) - (RECALL[q.family] || 0)) * 100) / 100;
-  // The rank: the ease rating, with readership worth at most 0.3 either way to order equal ratings.
+  // The rank: the ease rating, with readership worth at most 0.3 points either way to order equal ratings.
   q.ease = EASE[q.id];
   q.familiarity = Math.round((q.ease + Math.max(-0.3, Math.min(0.3, (q.readership - 5.3) / 5))) * 100) / 100;
 }
@@ -125,18 +125,19 @@ for (let [fam, qs] of byFamily) {
   chosen.push(...(fam === "hand" ? qs : TOP[fam] ? qs.slice(0, TOP[fam]) : spread(qs, CAPS[fam] ?? qs.length)));
 }
 
+const eligible = [...chosen];
+
 // ---------- how many days the bank can fill ----------
 // A family can't put more than MAX_PER_FAMILY questions on a day, nor a category more than its cap,
 // so trim each to what the days can take (keeping a spread from best to least known), then recount.
-const practiceNeed = keepPractice ? 0 : TIERS.length * PRACTICE_PER_TIER;
 let days = Infinity;
 for (let i = 0; i < 20; i++) {
-  days = Math.min(Number(process.argv[3]) || Infinity, Math.floor((chosen.length - practiceNeed) / (TIERS.length * PER_TIER)));
+  days = Math.min(Number(process.argv[3]) || Infinity, Math.floor(chosen.length / (TIERS.length * PER_TIER)));
   const d = Math.max(days, 1);
   let trimmed = [];
   for (const fam of byFamily.keys()) {
     const mine = chosen.filter(q => q.family === fam);
-    trimmed.push(...(fam === "hand" ? mine : spread(mine, MAX_PER_FAMILY * d + PRACTICE_PER_TIER)));
+    trimmed.push(...(fam === "hand" ? mine : spread(mine, MAX_PER_FAMILY * d + 5)));
   }
   const byCat = new Map();
   for (const q of trimmed) { if (!byCat.has(q.category)) byCat.set(q.category, []); byCat.get(q.category).push(q); }
@@ -150,7 +151,7 @@ for (let i = 0; i < 20; i++) {
 const hand = chosen.filter(q => q.tier), gen = chosen.filter(q => !q.tier).sort((a, b) => b.familiarity - a.familiarity);
 const handCount = Object.fromEntries(TIERS.map(t => [t, hand.filter(q => q.tier === t).length]));
 if (days < 1) { console.log(`Not enough unused questions in the bank for another day (${chosen.length}). Add some and run npm run build-bank.`); process.exit(0); }
-const need = days * PER_TIER + (keepPractice ? 0 : PRACTICE_PER_TIER);
+const need = days * PER_TIER;
 const tiers = Object.fromEntries(TIERS.map(t => [t, []]));
 let at = 0;
 for (const t of TIERS) {
@@ -167,14 +168,6 @@ for (const t of TIERS) {
   tiers[t].sort((a, b) => b.familiarity - a.familiarity);
 }
 const unused = gen.length - at + hand.length - TIERS.reduce((n, t) => n + Math.min(handCount[t], need), 0);
-
-// ---------- practice: an even spread through each tier ----------
-const practice = [];
-for (const t of keepPractice ? [] : TIERS) {
-  const picks = spread(tiers[t], PRACTICE_PER_TIER + 2).slice(1, -1);   // not the very easiest or hardest
-  while (picks.length < PRACTICE_PER_TIER) picks.push(tiers[t].find(q => !picks.includes(q)));
-  for (const p of picks.slice(0, PRACTICE_PER_TIER)) { practice.push(p); tiers[t].splice(tiers[t].indexOf(p), 1); }
-}
 
 // ---------- deal the days ----------
 const subject = q => norm((q.question.match(/(?:by|of|borders|starring|in|through|where) (.+)$/) || [])[1] || q.id).replace(/^the /, "");
@@ -227,7 +220,8 @@ const merge = answers => {
 const out = q => {
   const { id, date, round, difficulty, category, question, reject, explanation, source } = q;
   const answers = merge(q.answers);
-  return { id, date, round, difficulty, category, question, answers, ...(reject && reject.length ? { reject } : {}), explanation, source, bankId: q.bankId };
+  return { id, date, round, difficulty, category, question, answers, ...(reject && reject.length ? { reject } : {}), explanation, source, bankId: q.bankId,
+    ...(q.ease != null ? { ease: q.ease } : {}) };
 };
 const note = (id, q) => research[id] = {
   source: q.source, found: true, answers: merge(q.answers).length, familiarity: q.familiarity,
@@ -250,24 +244,43 @@ plan.forEach((qs, d) => {
   });
   written++;
 });
-const practiceOut = keepPractice ? oldPractice : practice.map((q, i) => {
-  const id = `practice-${String(i + 1).padStart(2, "0")}`;
-  const full = { ...q, id, date: "practice", round: i + 1, bankId: q.id };
-  note(id, full);
-  return out(full);
+// ---------- practice pool ----------
+// A question's tier is the hardest one whose easiest dealt question it still beats.
+const floor = Object.fromEntries(TIERS.map(t => [t, Math.min(...tiers[t].slice(0, days * PER_TIER).map(q => q.familiarity))]));
+const tierOf = f => TIERS.find(t => f >= floor[t]) || TIERS.at(-1);
+const dealt = new Set(plan.flat().map(q => q.id));
+const spare = spread(eligible.filter(q => !dealt.has(q.id)).sort((a, b) => b.familiarity - a.familiarity), PRACTICE_EXTRA);
+const familiarityOf = id => { const q = all.find(x => x.id === id); return q && q.id in EASE ? EASE[q.id] : null; };
+const practiceOut = [
+  ...oldPractice.map(q => { const f = familiarityOf(q.bankId); return f == null ? q : { ...q, difficulty: tierOf(f), ease: f }; }),
+  ...spare.map(q => {
+    const full = { ...q, date: "practice", round: 0, difficulty: tierOf(q.familiarity), bankId: q.id };
+    return { ...out(full), ease: q.ease };
+  })
+].map((q, i) => {
+  const id = `practice-${String(i + 1).padStart(3, "0")}`;
+  return { ...q, id, round: 0, _was: q.id };
 });
+// Research is keyed by question id: carry a renumbered question's record over, then drop stale ones.
+const carried = Object.fromEntries(practiceOut.filter(q => research[q._was]).map(q => [q.id, research[q._was]]));
+for (const k of Object.keys(research)) if (k.startsWith("practice-")) delete research[k];
+for (const q of practiceOut) {
+  if (carried[q.id]) research[q.id] = { ...carried[q.id], familiarity: q.ease ?? carried[q.id].familiarity };
+  else note(q.id, { ...q, familiarity: q.ease });
+  delete q._was;
+}
 
 // Validate before writing anything.
 const existing = {};
 for (const f of Object.keys(files)) existing[f.slice(-15, -5)] = files[f];
 const errors = validateAll(existing);
-if (!keepPractice) errors.push(...validateDay("practice", practiceOut));
+errors.push(...validatePool(practiceOut));
 if (errors.length) { console.error(errors.slice(0, 30).join("\n")); process.exit(1); }
 for (const [f, qs] of Object.entries(files)) writeFileSync(f, JSON.stringify(qs, null, 2) + "\n");
 writeFileSync(join(DATA, "practice.json"), JSON.stringify(practiceOut, null, 2) + "\n");
 writeFileSync(researchFile, JSON.stringify(Object.fromEntries(Object.entries(research).sort()), null, 2) + "\n");
 
-console.log(`${written} days written from ${first} (${kept} already existed and were left alone); practice set ${keepPractice ? "kept" : "written"}.`);
+console.log(`${written} days written from ${first} (${kept} already existed and were left alone); practice pool ${practiceOut.length} (${TIERS.map(t => `${t} ${practiceOut.filter(q => q.difficulty === t).length}`).join(", ")}).`);
 console.log(`Bank: ${all.length} questions, ${all.length - bank.length} held back as already used, ${chosen.length} after family caps, ${unused} left over for later.`);
 for (const t of TIERS) {
   const fs = tiers[t].map(q => q.familiarity);

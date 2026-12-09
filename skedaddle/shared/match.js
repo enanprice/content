@@ -149,8 +149,35 @@ export const displayAnswer = q => answerOptions(q)[0].answer;
  * first forgiven typo does (by the same rules as `judge`, including `reject`). `matched` is the
  * answer it counted as, so "name a planet" -> "mrs" reports "Mars".
  */
+// Questions whose answers are people: a surname on its own counts ("Gilmour" for a member of Pink
+// Floyd), as long as no other answer shares it ("Gallagher" names two members of Oasis, so not).
+const PEOPLE = /\b(member|winner|prime minister|president|actor|actress|director|champion|king|queen|monarch|pope|minister|archbishop|presenter|singer|founder|co-founder|player|manager|chancellor|leader|composer|author|writer|poet|painter|scientist|astronaut|footballer|cricketer|golfer|driver|apostle|beatle|judge|wife|husband|captain)s?\b/i;
+// Last words that are ordinary words, not surnames ("Invisible Woman", "Human Torch").
+const GENERIC = new Set(["woman", "man", "girl", "boy", "king", "queen", "kingdom", "states", "arabia", "republic", "island", "islands", "torch", "thing", "fantastic", "junior", "senior", "state"]);
+const looksLikeName = a => /^[A-Z][\p{L}'.-]+( [A-Z][\p{L}'.-]+){1,3}$/u.test(a) && !/\d/.test(a);
+export function surnames(q) {
+  const opts = answerOptions(q);
+  // Only what the question asks for counts, not who it's about: "A book by Stephen King" isn't about kings.
+  const head = String(q.question || "").split(/ (?:by|of|in|from|starring|for|on|with|at|since|before|after|who|whose|that) /)[0];
+  if (!PEOPLE.test(head) || /member (state|nation|country)|permanent member/i.test(head) || !Array.isArray(q.answers)) return new Map();
+  const last = o => looksLikeName(o.answer) ? o.answer.split(" ").at(-1) : null;
+  const counts = new Map(), full = new Set();
+  for (const o of opts) {
+    for (const a of [o.answer, ...o.accept]) full.add(squash(normalize(a)));
+    const l = last(o); if (l) { const k = squash(normalize(l)); counts.set(k, (counts.get(k) || 0) + 1); }
+  }
+  const out = new Map();
+  for (const o of opts) {
+    const l = last(o); if (!l) continue;
+    const k = squash(normalize(l));
+    if (k.length >= 4 && counts.get(k) === 1 && !full.has(k) && !GENERIC.has(k) && !/^[ivxlc]+$/.test(k)) out.set(o.answer, l);
+  }
+  return out;
+}
+
 export function judgeAny(input, q) {
-  const opts = answerOptions(q).map(o => ({ ...o, reject: q.reject }));
+  const short = surnames(q);
+  const opts = answerOptions(q).map(o => ({ ...o, accept: short.has(o.answer) ? [...o.accept, short.get(o.answer)] : o.accept, reject: q.reject }));
   let fuzzy = null;
   for (const o of opts) {
     const v = judge(input, o);

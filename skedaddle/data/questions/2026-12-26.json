@@ -4,143 +4,91 @@
     "date": "2026-12-26",
     "round": 1,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A national capital city beginning with R",
+    "category": "ideas & mind",
+    "question": "A sign of the zodiac",
     "answers": [
-      [
-        "Rome",
-        "Roma",
-        "Eternal City",
-        "The Eternal City",
-        "City of Seven Hills",
-        "Capital of the World",
-        "The Capital of the World",
-        "The City of Marble",
-        "City of Marble"
-      ],
-      [
-        "Riga",
-        "Riia",
-        "Rīgõ",
-        "Ryga",
-        "Rige",
-        "Rija"
-      ],
-      [
-        "Reykjavík",
-        "Reykjavik",
-        "Reykjavikurborg",
-        "Reykjavíkurborg"
-      ],
-      [
-        "Riyadh",
-        "Al Riyadh",
-        "Al-Riyadh",
-        "AlRiyadh",
-        "Reyadh",
-        "Ar-Riyadh"
-      ],
-      [
-        "Rabat",
-        "Rabbat"
-      ],
-      "Ramallah",
-      "Roseau"
+      "Cancer",
+      "Aries",
+      "Taurus",
+      "Gemini",
+      "Leo",
+      "Virgo",
+      "Libra",
+      "Scorpio",
+      "Sagittarius",
+      "Capricorn",
+      "Aquarius",
+      "Pisces"
     ],
-    "explanation": "Rome, Riga, Reykjavík, Riyadh, Rabat, Ramallah and Roseau.",
-    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
-    "bankId": "capital-letter-r"
+    "reject": [
+      "Ophiuchus"
+    ],
+    "explanation": "Twelve signs, from Aries to Pisces.",
+    "source": "https://en.wikipedia.org/wiki/Astrological_sign",
+    "bankId": "hand-sign-of-the-zodiac",
+    "ease": 97.7
   },
   {
     "id": "2026-12-26-r02",
     "date": "2026-12-26",
     "round": 2,
     "difficulty": "easy",
-    "category": "words",
-    "question": "A character in Winnie-the-Pooh",
+    "category": "history",
+    "question": "A British monarch since 1900",
     "answers": [
-      "Owl",
-      "Rabbit",
+      "Elizabeth II",
       [
-        "Winnie-the-Pooh",
-        "Pooh",
-        "Winnie the Pooh"
+        "Charles III",
+        "King Charles"
       ],
-      "Eeyore",
-      "Tigger",
-      "Christopher Robin",
-      "Roo",
-      "Heffalump",
-      "Piglet",
-      "Kanga",
-      "Woozle"
+      "George VI",
+      "George V",
+      "Edward VIII",
+      "Edward VII",
+      [
+        "Victoria",
+        "Queen Victoria"
+      ]
     ],
-    "explanation": "Pooh, Piglet, Eeyore, Tigger, Rabbit, Owl, Kanga, Roo and Christopher Robin.",
-    "source": "https://en.wikipedia.org/wiki/Winnie-the-Pooh",
-    "bankId": "hand-character-in-winnie-the-pooh"
+    "reject": [
+      "Elizabeth I",
+      "George III"
+    ],
+    "explanation": "Victoria (until 1901), Edward VII, George V, Edward VIII, George VI, Elizabeth II and Charles III.",
+    "source": "https://en.wikipedia.org/wiki/List_of_British_monarchs",
+    "bankId": "hand-british-monarch-since-1900",
+    "ease": 96
   },
   {
     "id": "2026-12-26-r03",
     "date": "2026-12-26",
     "round": 3,
     "difficulty": "easy",
-    "category": "words",
-    "question": "A country where German is an official language",
+    "category": "ideas & mind",
+    "question": "A co-founder of Apple",
     "answers": [
       [
-        "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
+        "Steve Jobs",
+        "Jobs"
       ],
       [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
+        "Steve Wozniak",
+        "Wozniak",
+        "Woz"
       ],
       [
-        "Belgium",
-        "BEL",
-        "BE",
-        "Kingdom of Belgium"
-      ],
-      [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
-      ],
-      [
-        "Luxembourg",
-        "LU",
-        "LUX",
-        "Grand Duchy of Luxembourg",
-        "Luxemburg"
-      ],
-      [
-        "Liechtenstein",
-        "FL",
-        "Principality of Liechtenstein",
-        "LI",
-        "LIE"
+        "Ronald Wayne",
+        "Wayne"
       ]
     ],
     "reject": [
-      "Australia",
-      "Austin",
-      "Asturias"
+      "Tim Cook",
+      "Bill Gates"
     ],
-    "explanation": "Germany, Switzerland, Belgium, Austria, Luxembourg and Liechtenstein.",
-    "source": "https://en.wikipedia.org/wiki/German_language",
-    "bankId": "language-german"
+    "explanation": "Steve Jobs, Steve Wozniak and Ronald Wayne.",
+    "source": "https://en.wikipedia.org/wiki/Apple_Inc.",
+    "bankId": "hand-co-founder-of-apple",
+    "ease": 94
   },
   {
     "id": "2026-12-26-r04",
@@ -148,578 +96,768 @@
     "round": 4,
     "difficulty": "easy",
     "category": "sport & games",
-    "question": "A stroke in competitive swimming",
+    "question": "A team in the Six Nations rugby championship",
     "answers": [
-      "Butterfly",
-      "Breaststroke",
-      "Backstroke",
-      [
-        "Freestyle",
-        "Front crawl",
-        "Crawl"
-      ]
+      "France",
+      "Italy",
+      "England",
+      "Scotland",
+      "Wales",
+      "Ireland"
     ],
     "reject": [
-      "Doggy paddle"
+      "Argentina",
+      "South Africa"
     ],
-    "explanation": "Freestyle, backstroke, breaststroke and butterfly.",
-    "source": "https://en.wikipedia.org/wiki/Swimming_(sport)",
-    "bankId": "hand-stroke-in-competitive-swimming"
+    "explanation": "England, France, Ireland, Italy, Scotland and Wales.",
+    "source": "https://en.wikipedia.org/wiki/Six_Nations_Championship",
+    "bankId": "hand-team-in-the-six-nations-rugby-championship",
+    "ease": 93.7
   },
   {
     "id": "2026-12-26-r05",
     "date": "2026-12-26",
     "round": 5,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A Formula One team in the 2025 season",
+    "category": "music & film",
+    "question": "A film starring Will Smith",
     "answers": [
-      "Ferrari",
-      "Aston Martin",
-      "McLaren",
       [
-        "Red Bull",
-        "Red Bull Racing"
+        "Independence Day",
+        "ID4"
+      ],
+      "Suicide Squad",
+      [
+        "Men in Black",
+        "MIB"
       ],
       [
-        "Racing Bulls",
-        "RB",
-        "VCARB"
+        "Aladdin",
+        "Aladdin 2019",
+        "Aladdin remake",
+        "Disney's Aladdin remake"
       ],
-      "Mercedes",
-      "Alpine",
-      "Williams",
-      "Haas",
+      "I Am Legend",
       [
-        "Sauber",
-        "Kick Sauber",
-        "Stake"
-      ]
+        "The Pursuit of Happyness",
+        "Pursuit of Happyness"
+      ],
+      "I, Robot",
+      [
+        "Men in Black II",
+        "Men in Black 2",
+        "MIB 2"
+      ],
+      [
+        "Men in Black 3",
+        "Men in Black III",
+        "MIB3",
+        "MIB³"
+      ],
+      "Hancock",
+      "Hitch",
+      "Bad Boys",
+      "Wild Wild West",
+      "After Earth",
+      "Seven Pounds",
+      "Enemy of the State",
+      [
+        "Bad Boys for Life",
+        "Bad Boys 3",
+        "Bad Boys III"
+      ],
+      "Ali",
+      "Focus",
+      "Bad Boys II",
+      "Collateral Beauty",
+      [
+        "Bad Boys: Ride or Die",
+        "Bad Boys 4",
+        "Bad Boys IV",
+        "Bad Boys",
+        "Ride or Die"
+      ],
+      "King Richard",
+      "Gemini Man",
+      "Jersey Girl",
+      [
+        "Anchorman 2: The Legend Continues",
+        "Anchorman 2",
+        "Anchorman 2: The Legend of Continues",
+        "The Legend Continues"
+      ],
+      [
+        "The Legend of Bagger Vance",
+        "Legend of Bagger Vance"
+      ],
+      "Concussion",
+      "Winter's Tale",
+      "Made in America",
+      "Bright",
+      "Six Degrees of Separation",
+      "Emancipation",
+      "Where the Day Takes You",
+      "Welcome to Hollywood",
+      "Rockin' Through the Decades"
     ],
     "reject": [
-      "Renault",
-      "Toyota",
-      "Lotus",
-      "Audi"
+      "Aftermath"
     ],
-    "explanation": "10 answers, including Ferrari, Aston Martin, McLaren, Red Bull, Racing Bulls, Mercedes.",
-    "source": "https://en.wikipedia.org/wiki/2025_Formula_One_World_Championship",
-    "bankId": "hand-formula-one-team-in-the-2025-season"
+    "explanation": "36 answers, including Independence Day, Suicide Squad, Men in Black, Aladdin, I Am Legend, The Pursuit of Happyness.",
+    "source": "https://en.wikipedia.org/wiki/Will_Smith_filmography",
+    "bankId": "actor-will-smith",
+    "ease": 90.7
   },
   {
     "id": "2026-12-26-r06",
     "date": "2026-12-26",
     "round": 6,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A country the Alps run through",
+    "category": "history",
+    "question": "A queen regnant of England or Britain",
     "answers": [
-      "France",
-      "Italy",
-      "Germany",
-      "Switzerland",
-      "Austria",
-      "Slovenia",
-      "Monaco",
-      "Liechtenstein"
+      "Elizabeth II",
+      "Elizabeth I",
+      [
+        "Mary I",
+        "Bloody Mary"
+      ],
+      [
+        "Lady Jane Grey",
+        "Jane Grey",
+        "Jane"
+      ],
+      "Mary II",
+      [
+        "Anne",
+        "Queen Anne"
+      ],
+      [
+        "Victoria",
+        "Queen Victoria"
+      ],
+      [
+        "Matilda",
+        "Empress Matilda"
+      ]
     ],
     "reject": [
-      "Spain",
-      "Hungary",
-      "Slovakia",
-      "Australia",
-      "Austin",
-      "Asturias"
+      "Catherine of Aragon",
+      "Anne Boleyn"
     ],
-    "explanation": "France, Switzerland, Monaco, Italy, Liechtenstein, Austria, Germany and Slovenia.",
-    "source": "https://en.wikipedia.org/wiki/Alps",
-    "bankId": "hand-country-the-alps-run-through"
+    "explanation": "Elizabeth II, Elizabeth I, Mary I, Lady Jane Grey, Mary II, Anne, Victoria and Matilda.",
+    "source": "https://en.wikipedia.org/wiki/Monarchy_of_the_United_Kingdom",
+    "bankId": "hand-queen-regnant-of-england-or-britain",
+    "ease": 90.7
   },
   {
     "id": "2026-12-26-r07",
     "date": "2026-12-26",
     "round": 7,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A part of the blood",
+    "category": "music & film",
+    "question": "A Teletubby",
     "answers": [
+      "Tinky Winky",
+      "Dipsy",
       [
-        "Red blood cells",
-        "Red blood cell",
-        "Red cells",
-        "Erythrocytes"
+        "Laa-Laa",
+        "Laa Laa",
+        "LaaLaa"
       ],
-      [
-        "White blood cells",
-        "White blood cell",
-        "White cells",
-        "Leukocytes"
-      ],
-      [
-        "Platelets",
-        "Platelet"
-      ],
-      "Plasma"
+      "Po"
     ],
-    "explanation": "Red cells, white cells, platelets and plasma.",
-    "source": "https://en.wikipedia.org/wiki/Blood",
-    "bankId": "hand-part-of-the-blood"
+    "reject": [
+      "Noo-Noo"
+    ],
+    "explanation": "Tinky Winky, Dipsy, Laa-Laa and Po.",
+    "source": "https://en.wikipedia.org/wiki/Teletubbies",
+    "bankId": "hand-teletubby",
+    "ease": 86.7
   },
   {
     "id": "2026-12-26-r08",
     "date": "2026-12-26",
     "round": 8,
     "difficulty": "medium",
-    "category": "maths & logic",
-    "question": "An average in statistics",
+    "category": "sport & games",
+    "question": "A hand in poker",
     "answers": [
-      "Median",
-      "Mean",
-      "Mode"
+      "Straight flush",
+      "Two pair",
+      "High card",
+      "Royal flush",
+      [
+        "Four of a kind",
+        "Quads"
+      ],
+      "Full house",
+      "Flush",
+      "Straight",
+      [
+        "Three of a kind",
+        "Trips",
+        "Set"
+      ],
+      [
+        "Pair",
+        "One pair"
+      ]
     ],
-    "reject": [
-      "Range"
-    ],
-    "explanation": "Mean, median and mode.",
-    "source": "https://en.wikipedia.org/wiki/Central_tendency",
-    "bankId": "hand-average-in-statistics"
+    "explanation": "From a royal flush down to high card.",
+    "source": "https://en.wikipedia.org/wiki/List_of_poker_hands",
+    "bankId": "hand-hand-in-poker",
+    "ease": 85.3
   },
   {
     "id": "2026-12-26-r09",
     "date": "2026-12-26",
     "round": 9,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A film starring Colin Firth",
+    "category": "sport & games",
+    "question": "An event in the decathlon",
     "answers": [
+      "Long jump",
+      "High jump",
+      "Pole vault",
+      "Shot put",
       [
-        "The King's Speech",
-        "King's Speech"
+        "Javelin throw",
+        "Javelin"
       ],
       [
-        "The English Patient",
-        "English Patient"
-      ],
-      "Shakespeare in Love",
-      "Love Actually",
-      "1917",
-      [
-        "Kingsman: The Secret Service",
-        "Kingsman 1",
-        "Kingsman 1: The Secret Service",
-        "Kingsman I",
-        "Kingsman I: The Secret Service",
-        "Kingsman the secret service",
-        "Kingsmen: The Secret Service",
-        "The Secret Service"
+        "Discus throw",
+        "Discus"
       ],
       [
-        "Mamma Mia!",
-        "¡Mamá Mia! La película"
+        "100 metres",
+        "100m",
+        "100 m"
       ],
       [
-        "Mary Poppins Returns",
-        "Mary Poppins 2",
-        "Mary Poppins II"
+        "400 metres",
+        "400m",
+        "400 m"
       ],
       [
-        "Kingsman: The Golden Circle",
-        "Kingsman 2",
-        "Kingsman 2: The Golden Circle",
-        "Kingsman II",
-        "Kingsman II: The Golden Circle",
-        "Kingsman: Golden Circle",
-        "Kingsman: The Secret Service 2",
-        "Kingsmen 2",
-        "Kingsmen: The Golden Circle",
-        "The Golden Circle"
-      ],
-      "Girl with a Pearl Earring",
-      [
-        "Mamma Mia! Here We Go Again",
-        "Mamma Mia 2",
-        "Mamma Mia Here We Go Again",
-        "mamma mia ii",
-        "Mamma Mia II",
-        "Mamma Mia! 2"
-      ],
-      "Tinker Tailor Soldier Spy",
-      "Bridget Jones's Diary",
-      [
-        "Bridget Jones: The Edge of Reason",
-        "Bridget Jones",
-        "The Edge of Reason"
+        "1500 metres",
+        "1500m",
+        "1500 m"
       ],
       [
-        "Disclosure Day",
-        "The Dish"
-      ],
-      "Magic in the Moonlight",
-      [
-        "A Single Man",
-        "Single Man"
-      ],
-      [
-        "The Last Legion",
-        "Last Legion"
-      ],
-      "Nanny McPhee",
-      "Bridget Jones's Baby",
-      "What a Girl Wants",
-      "Dorian Gray",
-      "Before I Go to Sleep",
-      [
-        "Bridget Jones: Mad About the Boy",
-        "Bridget Jones 4",
-        "Bridget Jones",
-        "Mad About the Boy"
-      ],
-      [
-        "The Railway Man",
-        "Railway Man"
-      ],
-      [
-        "The Accidental Husband",
-        "Accidental Husband"
-      ],
-      "Genius",
-      "Valmont",
-      [
-        "Kursk",
-        "The Command"
-      ],
-      [
-        "The Importance of Being Earnest",
-        "Importance of Being Earnest"
-      ],
-      "Where the Truth Lies",
-      "Gambit",
-      "Operation Mincemeat",
-      [
-        "St Trinian's",
-        "St. Trinian's",
-        "ST.Trinians"
-      ],
-      [
-        "The Happy Prince",
-        "Happy Prince"
-      ],
-      "Supernova",
-      [
-        "A Thousand Acres",
-        "1000 Acres",
-        "Thousand Acres"
-      ],
-      [
-        "Another Country",
-        "'' Another Country ''"
-      ],
-      "Empire of Light",
-      "Conspiracy",
-      [
-        "The Secret Garden",
-        "Secret Garden"
-      ],
-      "Easy Virtue",
-      "Devil's Knot",
-      [
-        "The Mercy",
-        "Mercy"
-      ],
-      "Circle of Friends",
-      "Then She Found Me",
-      "Genova",
-      "Hope Springs",
-      [
-        "St Trinian's 2: The Legend of Fritton's Gold",
-        "ST.Trinians 2",
-        "St Trinian's 2",
-        "The Legend of Fritton's Gold"
-      ],
-      "Mothering Sunday",
-      "Main Street",
-      "Trauma",
-      [
-        "Arthur Newman",
-        "Arthur & Mike"
-      ],
-      "Fever Pitch",
-      [
-        "Apartment Zero",
-        "Apartment 0"
-      ],
-      "And When Did You Last See Your Father?",
-      "Cry to Heaven",
-      "My Life So Far",
-      "Wings of Fame",
-      [
-        "Fourplay",
-        "Londinium"
-      ],
-      [
-        "A Month in the Country",
-        "Month in the Country"
-      ],
-      [
-        "Blackadder: Back & Forth",
-        "Blackadder Back & Forth",
-        "Back & Forth"
-      ],
-      [
-        "The Hour of the Pig",
-        "The Advocate",
-        "Hour of the Pig"
-      ],
-      "Relative Values",
-      "Rye Lane",
-      "Femme Fatale",
-      "Camille",
-      "Red Nose Day Actually",
-      "Playmaker",
-      "Steve",
-      "Tumbledown",
-      "Stars in Shorts",
-      "Born Equal",
-      "Lost Empires",
-      "Bare",
-      "Dutch Girls"
+        "110 metres hurdles",
+        "110m hurdles",
+        "Hurdles"
+      ]
     ],
     "reject": [
-      "Mean Streets",
-      "Cop Land",
-      "Commando",
-      "A Thousand Words"
+      "Triple jump",
+      "Hammer"
     ],
-    "explanation": "77 answers, including The King's Speech, The English Patient, Shakespeare in Love, Love Actually, 1917, Kingsman: The Secret Service.",
-    "source": "https://en.wikipedia.org/wiki/Colin_Firth",
-    "bankId": "actor-colin-firth"
+    "explanation": "Ten events over two days, from the 100 metres to the 1500 metres.",
+    "source": "https://en.wikipedia.org/wiki/Decathlon",
+    "bankId": "hand-event-in-the-decathlon",
+    "ease": 80
   },
   {
     "id": "2026-12-26-r10",
     "date": "2026-12-26",
     "round": 10,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A planet you can see without a telescope",
+    "category": "sport & games",
+    "question": "A piece of equipment in women's artistic gymnastics",
     "answers": [
-      "Mars",
-      "Venus",
-      "Jupiter",
-      "Saturn",
-      "Mercury"
+      [
+        "Floor",
+        "Floor exercise"
+      ],
+      [
+        "Balance beam",
+        "Beam"
+      ],
+      [
+        "Uneven bars",
+        "Asymmetric bars"
+      ],
+      "Vault"
     ],
     "reject": [
-      "Neptune"
+      "Rings",
+      "Pommel horse"
     ],
-    "explanation": "Mercury, Venus, Mars, Jupiter and Saturn.",
-    "source": "https://en.wikipedia.org/wiki/Classical_planet",
-    "bankId": "hand-planet-you-can-see-without-a-telescope"
+    "explanation": "Vault, uneven bars, balance beam and floor.",
+    "source": "https://en.wikipedia.org/wiki/Artistic_gymnastics",
+    "bankId": "hand-piece-of-equipment-in-womens-artistic-gymnastics",
+    "ease": 77.3
   },
   {
     "id": "2026-12-26-r11",
     "date": "2026-12-26",
     "round": 11,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Al Pacino",
+    "category": "history",
+    "question": "A Vice President of the United States",
     "answers": [
       [
-        "The Godfather",
-        "Godfather",
-        "Godfather Part 1",
-        "Godfather Part I",
-        "The Godfather Part I"
+        "Joe Biden",
+        "Biden",
+        "Joseph Robinette Biden Jr.",
+        "Joseph Biden",
+        "Joseph R. Biden",
+        "Joe R. Biden Jr.",
+        "Joseph R. Biden Jr.",
+        "Joseph Robinette Biden",
+        "JRB",
+        "President Biden",
+        "Uncle Joe",
+        "Diamond Joe",
+        "The Onion's Joe Biden"
       ],
       [
-        "The Godfather Part II",
-        "Godfather Part II"
+        "Thomas Jefferson",
+        "President Jefferson",
+        "T. Jefferson",
+        "Jefferson"
       ],
       [
-        "The Godfather Part III",
-        "Godfather Part III",
-        "The Godfather: Part III"
-      ],
-      "Scarface",
-      [
-        "Once Upon a Time in Hollywood",
-        "Once In Hollywood",
-        "Once Upon a Time in ... Hollywood",
-        "Once Upon a Time... In Hollywood",
-        "OUATIH"
-      ],
-      "Scent of a Woman",
-      "Heat",
-      [
-        "The Devil's Advocate",
-        "Devil's Advocate"
-      ],
-      "Dog Day Afternoon",
-      [
-        "The Irishman",
-        "I Heard You Paint Houses",
-        "Irishman"
-      ],
-      "Insomnia",
-      "Ocean's Thirteen",
-      [
-        "The Insider",
-        "Insider"
-      ],
-      "Donnie Brasco",
-      "Serpico",
-      "Carlito's Way",
-      "Any Given Sunday",
-      "House of Gucci",
-      "Righteous Kill",
-      [
-        "88 Minutes",
-        "88 Minute",
-        "88 minutes",
-        "88 minutes to live"
-      ],
-      "Glengarry Glen Ross",
-      "Dick Tracy",
-      [
-        "...And Justice for All",
-        "And Justice for All",
-        "...and justice for all.",
-        "...And Justice for All."
-      ],
-      "Scarecrow",
-      "Jack and Jill",
-      [
-        "The Recruit",
-        "Recruit"
-      ],
-      "Sea of Love",
-      [
-        "The Merchant of Venice",
-        "Merchant of Venice"
+        "Harry S. Truman",
+        "Truman",
+        "H. S. Truman",
+        "H. Truman",
+        "Harry S Truman",
+        "Harry Truman",
+        "President Truman"
       ],
       [
-        "Simone",
-        "S1m0ne"
-      ],
-      "Gigli",
-      [
-        "Frankie & Johnny",
-        "Frankie and Johnny"
-      ],
-      [
-        "The Panic in Needle Park",
-        "Panic in Needle Park"
-      ],
-      "Cruising",
-      "Two for the Money",
-      "City Hall",
-      [
-        "Madonna: Truth or Dare",
-        "Truth or Dare",
-        "IBWM",
-        "In Bed with Madonna",
-        "Madonna - Truth or Dare"
-      ],
-      "Revolution",
-      "Stand Up Guys",
-      "Danny Collins",
-      "Bobby Deerfield",
-      "Author! Author!",
-      [
-        "In the Hand of Dante",
-        "Hand of Dante"
-      ],
-      [
-        "Misconduct",
-        "Beyond Deceit"
-      ],
-      [
-        "The Son of No One",
-        "Son of No One"
-      ],
-      "Looking for Richard",
-      "People I Know",
-      "The Ritual",
-      "Dead Man's Wire",
-      [
-        "Knox Goes Away",
-        "A Killer's Memory",
-        "Assassin's Plan"
-      ],
-      "Two Bits",
-      "Me, Natalie",
-      "Manglehorn",
-      "Hangman",
-      [
-        "American Traitor: The Trial of Axis Sally",
-        "American Traitor",
-        "The Trial of Axis Sally"
+        "George H. W. Bush",
+        "George H. Bush",
+        "George H.W. Bush",
+        "George Bush",
+        "President Bush",
+        "Bush 41",
+        "Bush I",
+        "Bush Senior",
+        "Bush Sr.",
+        "G H W Bush",
+        "G. H. W. Bush",
+        "G.H.W. Bush",
+        "George Bush Senior",
+        "George Bush Snr.",
+        "George Bush Sr",
+        "George Bush Sr.",
+        "George H Bush",
+        "George H W",
+        "George H W Bush",
+        "George H. W",
+        "George H. W.",
+        "George H.W.",
+        "George Herbert Bush",
+        "George W. Bush Senior",
+        "GHW Bush",
+        "GHWB",
+        "H W Bush",
+        "H. W. Bush",
+        "H.W. Bush",
+        "Herbert Walker Bush",
+        "President George H. W. Bush",
+        "President George H.W. Bush",
+        "Vice President Bush",
+        "George Herbert Walker Bush",
+        "Bush"
       ],
       [
-        "Wilde Salomé",
-        "Wilde Salome"
+        "Theodore Roosevelt",
+        "Teddy Roosevelt",
+        "Theodore Roosevelt Jr.",
+        "T. Roosevelt",
+        "Roosevelt"
       ],
       [
-        "Modì, Three Days on the Wing of Madness",
-        "Modigliani",
-        "Modi"
+        "Richard Nixon",
+        "President Richard Nixon",
+        "R. M. Nixon",
+        "R. Nixon",
+        "Richard Milhous Nixon",
+        "Richard M. Nixon",
+        "Nixon",
+        "Dick Nixon",
+        "Tricky Dick",
+        "President Nixon"
       ],
       [
-        "The Pirates of Somalia",
-        "Into the Fire",
-        "Dabka",
-        "Pirates of Somalia"
+        "Kamala Harris",
+        "Kamala Devi Harris",
+        "Kamala",
+        "Kamala Devi",
+        "Momala",
+        "Kamala Iyer Harris",
+        "Mrs Emhoff",
+        "Mrs. Emhoff",
+        "Sen. Harris",
+        "Senator Harris",
+        "Vice President Harris",
+        "VP 46",
+        "VP Harris",
+        "VPOTUS46",
+        "Kamala Iyer",
+        "Harris"
       ],
       [
-        "The Humbling",
-        "Humbling"
+        "John Adams",
+        "J. Adams",
+        "Adams"
       ],
       [
-        "The Local Stigmatic",
-        "Local Stigmatic"
-      ],
-      "Chinese Coffee",
-      "Phil Spector",
-      [
-        "The Godfather Saga",
-        "Godfather Saga",
-        "The Godfather Epic",
-        "The Godfather Novella",
-        "The Godfather: A Novel for Television"
+        "Lyndon B. Johnson",
+        "LBJ",
+        "Lyndon Baines Johnson",
+        "Lyndon Johnson",
+        "President Johnson",
+        "L. B. Johnson",
+        "President Lyndon Johnson",
+        "Johnson"
       ],
       [
-        "Paterno",
-        "Paterno The Movie"
+        "Gerald Ford",
+        "Ford",
+        "Jerry Nixon",
+        "Leslie King",
+        "Leslie Lynch King",
+        "Gerald R. Ford",
+        "President Ford",
+        "G. R. Ford",
+        "Gerald Ford Jr.",
+        "Gerald R. Ford Jr.",
+        "Gerald Rudolph \"Jerry\" Ford Jr.",
+        "Gerald Rudolph Ford Jr.",
+        "Leslie Lynch King Jr.",
+        "Gerald Rudolph Ford"
       ],
-      "Killing Castro",
-      "Father Joe",
       [
-        "Maserati: The Brothers",
-        "The Brothers"
+        "Calvin Coolidge",
+        "John Calvin Coolidge",
+        "C. Coolidge",
+        "J. C. Coolidge",
+        "John Calvin Coolidge Jr.",
+        "President Coolidge",
+        "Silent Cal",
+        "Silent Cal Coolidge",
+        "Coolidge"
       ],
       [
-        "I Knew It Was You",
-        "I Knew It Was You: Rediscovering John Cazale",
-        "Rediscovering John Cazale"
+        "Martin Van Buren",
+        "Buren",
+        "President Van Buren",
+        "Van Buren",
+        "M. van Buren",
+        "Old Kinderhook",
+        "President Martin Van Buren",
+        "President van Buren",
+        "Martin van Ruin",
+        "The Mistletoe Politician",
+        "The Red Fox of Kinderhook",
+        "Maarten van Buren"
       ],
-      "Salomé",
-      "Easy's Waltz",
-      "Lear Rex",
-      "Pitch",
-      "Casting By",
-      "Billy Knight",
       [
-        "The Irishman: In Conversation",
-        "The Irishman",
-        "In Conversation"
+        "Andrew Johnson",
+        "A. Johnson",
+        "President Johnson",
+        "President Andrew Johnson",
+        "Johnson"
+      ],
+      [
+        "John Tyler",
+        "J. Tyler",
+        "John Tyler Jr",
+        "John Tyler Jr.",
+        "President Tyler",
+        "Tyler"
+      ],
+      [
+        "Millard Fillmore",
+        "M. Fillmore",
+        "President Fillmore",
+        "Fillmore"
+      ],
+      [
+        "Al Gore",
+        "Gore",
+        "Albert Gore",
+        "Al Gore Jr.",
+        "Albert Arnold \"Al\" Gore Jr.",
+        "Albert Arnold Gore",
+        "Albert Arnold Gore Jr.",
+        "Albert Gore Jr."
+      ],
+      [
+        "Chester A. Arthur",
+        "Chester Arthur",
+        "C. A. Arthur",
+        "C. Arthur",
+        "President Arthur",
+        "Chester Alan Arthur",
+        "Arthur"
+      ],
+      [
+        "Mike Pence",
+        "VPOTUS",
+        "Congressman Mike Pence",
+        "Governor Mike Pence",
+        "Michael Pence",
+        "Michael Richard \"Mike\" Pence",
+        "Rep. Mike Pence",
+        "Michael Richard Pence",
+        "Governor Pence",
+        "Michael R. Pence",
+        "Pence"
+      ],
+      [
+        "Dick Cheney",
+        "Cheney",
+        "Richard Bruce Chemey"
+      ],
+      [
+        "JD Vance",
+        "J. D. Vance",
+        "J.D. Vance",
+        "James David Vance",
+        "James David Aikins",
+        "J. D. Hamel",
+        "James David Hamel",
+        "James Donald Bowman",
+        "Vance"
+      ],
+      [
+        "Dan Quayle",
+        "J. Danforth Quayle",
+        "James Danforth \"Dan\" Quayle",
+        "James Danforth Quayle",
+        "Quayle"
+      ],
+      [
+        "Walter Mondale",
+        "Fritz Mondale",
+        "Walter Frederick Mondale",
+        "Mondale"
+      ],
+      [
+        "Aaron Burr",
+        "Vice-President Aaron Burr",
+        "Burr"
+      ],
+      [
+        "Charles G. Dawes",
+        "C. G. Dawes",
+        "Charles Dawes",
+        "Charles Gates Dawes",
+        "Chas. G. Dawes",
+        "Dawes"
+      ],
+      [
+        "Hubert Humphrey",
+        "HHH",
+        "Hubert Horatio Humphrey",
+        "Hubert Humphrey Jr.",
+        "Hubert Horatio Humphrey Jr.",
+        "Hubert H. Humphrey",
+        "Humphrey"
+      ],
+      [
+        "Nelson Rockefeller",
+        "Nelson A. Rockefeller",
+        "Nelson Aldrich Rockefeller",
+        "Rockefeller"
+      ],
+      [
+        "John C. Calhoun",
+        "John Calhoun",
+        "John Caldwell Calhoun",
+        "Calhoun"
+      ],
+      [
+        "Spiro Agnew",
+        "Spiro T. Agnew",
+        "Spiro Theodore Agnew",
+        "Agnew"
+      ],
+      [
+        "Henry A. Wallace",
+        "Henry Wallace",
+        "Henry Agard Wallace",
+        "Vice President Henry Wallace",
+        "Vice President Wallace",
+        "Wallace"
+      ],
+      [
+        "Alben W. Barkley",
+        "Alben Barkley",
+        "Alben William Barkley",
+        "Barkley"
+      ],
+      [
+        "John Nance Garner",
+        "John Garner",
+        "John Nance Garner III",
+        "John N. Garner",
+        "John Nance \"Cactus Jack\" Garner",
+        "John Nance Garner IV",
+        "Garner"
+      ],
+      [
+        "Elbridge Gerry",
+        "Elbridge Thomas Gerry",
+        "Gerry"
+      ],
+      [
+        "Daniel D. Tompkins",
+        "Daniel Tompkins",
+        "Vice President Tompkins",
+        "Tompkins"
+      ],
+      [
+        "Thomas R. Marshall",
+        "Thomas Marshall",
+        "Thomas Riley Marshall",
+        "Marshall"
+      ],
+      [
+        "George Clinton",
+        "Clinton"
+      ],
+      [
+        "Charles Curtis",
+        "Curtis"
+      ],
+      [
+        "Hannibal Hamlin",
+        "Hamlin"
+      ],
+      [
+        "William R. King",
+        "William Rufus de Vane King",
+        "William Rufus DeVane King",
+        "King"
+      ],
+      [
+        "Richard Mentor Johnson",
+        "Richard Johnson",
+        "Richard M. Johnson",
+        "Johnson"
+      ],
+      [
+        "John C. Breckinridge",
+        "John Cabell Breckinridge",
+        "J. C. Breckinridge",
+        "John Breckinridge",
+        "Breckinridge"
+      ],
+      [
+        "Henry Wilson",
+        "Jeremiah Jones Colbath",
+        "Wilson"
+      ],
+      [
+        "Charles W. Fairbanks",
+        "Charles Fairbanks",
+        "Charles Warren Fairbanks",
+        "Fairbanks"
+      ],
+      [
+        "George M. Dallas",
+        "George Dallas",
+        "George Mifflin Dallas",
+        "George Miffin Dallas",
+        "Dallas"
+      ],
+      [
+        "Levi P. Morton",
+        "Levi Morton",
+        "Levi Parsons Morton",
+        "Morton"
+      ],
+      [
+        "William A. Wheeler",
+        "William Wheeler",
+        "William Almon Wheeler",
+        "Wheeler"
+      ],
+      [
+        "Garret Hobart",
+        "Garret A. Hobart",
+        "Garret Augustus Hobart",
+        "Hobart"
+      ],
+      [
+        "Thomas A. Hendricks",
+        "Thomas Andrews Hendricks",
+        "Thomas Hendricks",
+        "Hendricks"
+      ],
+      [
+        "Schuyler Colfax",
+        "Schuyler Colfax Jr.",
+        "Colfax"
+      ],
+      [
+        "Adlai Stevenson I",
+        "Adlai E. Stevenson",
+        "Adlai E. Stevenson I",
+        "Adlai Ewing Stevenson",
+        "Adlai Ewing Stevenson I",
+        "Adlai Stevenson"
+      ],
+      [
+        "James S. Sherman",
+        "James Sherman",
+        "James Schoolcraft Sherman",
+        "Sherman"
+      ],
+      [
+        "Jack Ryan",
+        "Ryan"
+      ],
+      [
+        "Frank Underwood",
+        "Francis J. Underwood",
+        "Underwood"
+      ],
+      [
+        "Claire Underwood",
+        "Underwood"
+      ],
+      [
+        "Charles Logan",
+        "Logan"
+      ],
+      [
+        "John Hoynes",
+        "Senator John Hoynes",
+        "Vice President John Hoynes",
+        "Hoynes"
+      ],
+      [
+        "Selina Meyer",
+        "Meyer"
+      ],
+      [
+        "Hal Gardner",
+        "Gardner"
+      ],
+      [
+        "Bob Russell",
+        "Vice President Bob Russell",
+        "Russell"
       ]
     ],
     "reject": [
-      "Hangmen",
-      "The Good Father"
+      "George W. Bush",
+      "Andrew Jackson",
+      "John Turner"
     ],
-    "explanation": "74 answers, including The Godfather, The Godfather Part II, The Godfather Part III, Scarface, Once Upon a Time in Hollywood, Scent of a Woman.",
-    "source": "https://en.wikipedia.org/wiki/Al_Pacino",
-    "bankId": "actor-al-pacino"
+    "explanation": "59 answers, including Joe Biden, Thomas Jefferson, Harry S. Truman, George H. W. Bush, Theodore Roosevelt, Richard Nixon.",
+    "source": "https://en.wikipedia.org/wiki/Vice_President_of_the_United_States",
+    "bankId": "office-a-vice-president-of-the-united-states",
+    "ease": 70
   },
   {
     "id": "2026-12-26-r12",
@@ -727,192 +865,277 @@
     "round": 12,
     "difficulty": "hard",
     "category": "geography",
-    "question": "A country that borders Malaysia",
+    "question": "A country that borders Paraguay",
     "answers": [
       [
-        "Indonesia",
-        "IDN",
-        "Republik Indonesia",
-        "ID",
-        "INA",
-        "Republic of Indonesia"
+        "Brazil",
+        "BR",
+        "Federative Republic of Brazil",
+        "Brasil",
+        "BRA"
       ],
       [
-        "Thailand",
-        "Thai",
-        "Siam",
-        "TH",
-        "Kingdom of Siam",
-        "Kingdom of Thailand",
-        "THA",
-        "The Kingdom of Siam",
-        "The Kingdom of Thailand",
-        "Prathet Thai",
-        "Ratcha-anachak Thai"
+        "Argentina",
+        "ARG",
+        "Argentine Republic",
+        "AR",
+        "Republic of Argentina",
+        "Republica Argentina"
       ],
       [
-        "Brunei",
-        "BN",
-        "Negara Brunei Darussalam",
-        "BRN",
-        "BRU",
-        "Brunei Darussalam"
+        "Bolivia",
+        "Plurinational State of Bolivia",
+        "Republic of Bolivia",
+        "BO",
+        "BOL"
       ]
     ],
-    "explanation": "3 neighbours: Indonesia, Thailand and Brunei.",
-    "source": "https://en.wikipedia.org/wiki/Malaysia",
-    "bankId": "borders-malaysia"
+    "explanation": "3 neighbours: Brazil, Argentina and Bolivia.",
+    "source": "https://en.wikipedia.org/wiki/Paraguay",
+    "bankId": "borders-paraguay",
+    "ease": 63.3
   },
   {
     "id": "2026-12-26-r13",
     "date": "2026-12-26",
     "round": 13,
     "difficulty": "hard",
-    "category": "science",
-    "question": "A part of a plant cell that animal cells lack",
+    "category": "geography",
+    "question": "A US state capital",
     "answers": [
+      "Boston",
+      "Atlanta",
+      "Honolulu",
+      "Denver",
+      "Indianapolis",
+      "Salt Lake City",
+      "Oklahoma City",
+      "Dover",
+      "Cheyenne",
+      "Pierre",
+      "Montgomery",
+      "Juneau",
+      "Phoenix",
+      "Little Rock",
+      "Sacramento",
+      "Hartford",
+      "Tallahassee",
+      "Boise",
+      "Springfield",
+      "Des Moines",
+      "Topeka",
+      "Frankfort",
+      "Baton Rouge",
+      "Augusta",
+      "Annapolis",
+      "Lansing",
       [
-        "Chloroplast",
-        "Chloroplasts"
+        "Saint Paul",
+        "St Paul",
+        "St. Paul"
       ],
-      [
-        "Vacuole",
-        "Large vacuole",
-        "Central vacuole"
-      ],
-      "Cell wall"
+      "Jackson",
+      "Jefferson City",
+      "Helena",
+      "Lincoln",
+      "Carson City",
+      "Concord",
+      "Trenton",
+      "Santa Fe",
+      "Albany",
+      "Raleigh",
+      "Bismarck",
+      "Columbus",
+      "Salem",
+      "Harrisburg",
+      "Providence",
+      "Columbia",
+      "Nashville",
+      "Austin",
+      "Montpelier",
+      "Richmond",
+      "Olympia",
+      "Charleston",
+      "Madison"
     ],
     "reject": [
-      "Nucleus",
-      "Mitochondria"
+      "New York City",
+      "Los Angeles",
+      "Chicago",
+      "Houston",
+      "Seattle",
+      "Miami",
+      "Las Vegas",
+      "Philadelphia",
+      "Colombia",
+      "Colombo",
+      "Atlantic"
     ],
-    "explanation": "The cell wall, chloroplasts and a large central vacuole.",
-    "source": "https://en.wikipedia.org/wiki/Plant_cell",
-    "bankId": "hand-part-of-a-plant-cell-that-animal-cells-lack"
+    "explanation": "50 answers, including Boston, Atlanta, Honolulu, Denver, Indianapolis, Salt Lake City.",
+    "source": "https://en.wikipedia.org/wiki/List_of_capitals_in_the_United_States",
+    "bankId": "hand-us-state-capital",
+    "ease": 60
   },
   {
     "id": "2026-12-26-r14",
     "date": "2026-12-26",
     "round": 14,
     "difficulty": "hard",
-    "category": "food & drink",
-    "question": "An ingredient in a Bellini",
+    "category": "books",
+    "question": "A book by Mark Twain",
     "answers": [
       [
-        "Prosecco",
-        "Sparkling wine"
+        "The Adventures of Tom Sawyer",
+        "Tom Sawyer"
       ],
       [
-        "Peach purée",
-        "Peach",
-        "Peaches",
-        "Peach puree"
-      ]
+        "Adventures of Huckleberry Finn",
+        "Huckleberry Finn",
+        "The Adventures of Huckleberry Finn"
+      ],
+      "The Prince and the Pauper",
+      "A Connecticut Yankee in King Arthur's Court",
+      "The Mysterious Stranger",
+      "Tom Sawyer, Detective",
+      [
+        "Pudd'nhead Wilson",
+        "The Tragedy of Pudd'nhead Wilson",
+        "Puddinhead Wilson"
+      ],
+      "Letters from the Earth",
+      "The Celebrated Jumping Frog of Calaveras County",
+      "Roughing It",
+      "The War Prayer",
+      [
+        "The Gilded Age: A Tale of Today",
+        "The Gilded Age",
+        "A Tale of Today"
+      ],
+      [
+        "Extracts from Adam's Diary",
+        "Extracts from Adam’s Diary"
+      ],
+      "Eve's Diary",
+      "A Tramp Abroad",
+      "A Murder, a Mystery, and a Marriage",
+      "Following the Equator",
+      "The Stolen White Elephant",
+      "The American Claimant",
+      "A Literary Nightmare",
+      "Is He Dead?",
+      "A Dog's Tale",
+      "The Man That Corrupted Hadleyburg",
+      "Concerning the Jews",
+      "1601",
+      "Sketches New and Old",
+      "Cannibalism in the Cars",
+      "Christian Science",
+      "What Is Man?",
+      "Mark Twain's (Burlesque) Autobiography and First Romance",
+      "Letters from Hawaii",
+      [
+        "Advice for Good Little Girls",
+        "Advice to Little Girls"
+      ],
+      "Luck",
+      "Merry Tales",
+      "My Platonic Sweetheart",
+      "The $30,000 Bequest and Other Stories",
+      "The Private History of a Campaign That Failed",
+      [
+        "A Double Barrelled Detective Story",
+        "A Double-Barrelled Detective Story"
+      ],
+      "Jap Herron",
+      "The Curious Republic of Gondour",
+      "Hellfire Hotchkiss",
+      "Mark Twain's Library of Humor",
+      "Old Times on the Mississippi"
     ],
-    "reject": [
-      "Orange juice"
-    ],
-    "explanation": "Prosecco and peach purée.",
-    "source": "https://en.wikipedia.org/wiki/Bellini_(cocktail)",
-    "bankId": "hand-ingredient-in-a-bellini"
+    "explanation": "43 answers, including The Adventures of Tom Sawyer, Adventures of Huckleberry Finn, The Prince and the Pauper, A Connecticut Yankee in King Arthur's Court, The Mysterious Stranger, Tom Sawyer, Detective.",
+    "source": "https://en.wikipedia.org/wiki/Mark_Twain_bibliography",
+    "bankId": "author-mark-twain",
+    "ease": 50
   },
   {
     "id": "2026-12-26-r15",
     "date": "2026-12-26",
     "round": 15,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "An album by Fleetwood Mac",
+    "category": "geography",
+    "question": "A country that borders Ecuador",
     "answers": [
-      "Rumours",
       [
-        "Fleetwood Mac",
-        "The White Album",
-        "White album",
-        "Peter Green's Fleetwood Mac"
-      ],
-      "Tusk",
-      "Tango in the Night",
-      "Then Play On",
-      "Mr. Wonderful",
-      "Mirage",
-      "Penguin",
-      "Kiln House",
-      "Behind the Mask",
-      "Time",
-      "Mystery to Me",
-      "Heroes Are Hard to Find",
-      "Bare Trees",
-      "Future Games",
-      "Say You Will",
-      "The Dance",
-      "English Rose",
-      "Live",
-      "Greatest Hits",
-      "The Very Best of Fleetwood Mac",
-      "50 Years – Don't Stop",
-      [
-        "25 Years – The Chain",
-        "25 Years - The Chain"
+        "Colombia",
+        "Colombiá",
+        "Republic of Colombia",
+        "The Republic of Colombia",
+        "COL",
+        "CO"
       ],
       [
-        "Live in Boston",
-        "\"Live\" in Boston",
-        "Jumping at Shadows",
-        "Boston Live"
-      ],
-      [
-        "Fleetwood Mac: Live in Boston",
-        "Fleetwood Mac",
-        "Live in Boston"
-      ],
-      "The Pious Bird of Good Omen",
-      "Live at the BBC",
-      "Albatross",
-      "Fleetwood Mac in Chicago",
-      "Black Magic Woman",
-      [
-        "Madison Blues",
-        "Preaching The Blues"
-      ],
-      "Show-Biz Blues",
-      "Shrine '69",
-      "The Best of Peter Green's Fleetwood Mac",
-      "The Complete Blue Horizon Sessions 1967–1969",
-      "The Essential Fleetwood Mac",
-      "The Original Fleetwood Mac",
-      "The Vaudeville Years",
-      "Vintage Years"
+        "Peru",
+        "PE",
+        "Republic of Peru",
+        "Republica del Peru",
+        "PER",
+        "República del Perú"
+      ]
     ],
     "reject": [
-      "Love",
-      "Greatest Hits II",
-      "Live in London"
+      "Colombo",
+      "Columbia"
     ],
-    "explanation": "41 answers, including Rumours, Fleetwood Mac, Fleetwood Mac, Tusk, Tango in the Night, Then Play On.",
-    "source": "https://en.wikipedia.org/wiki/Fleetwood_Mac_discography",
-    "bankId": "album-fleetwood-mac"
+    "explanation": "2 neighbours: Colombia and Peru.",
+    "source": "https://en.wikipedia.org/wiki/Ecuador",
+    "bankId": "borders-ecuador",
+    "ease": 48.3
   },
   {
     "id": "2026-12-26-r16",
     "date": "2026-12-26",
     "round": 16,
     "difficulty": "brutal",
-    "category": "maths & logic",
-    "question": "A conic section",
+    "category": "music & film",
+    "question": "An album by Drake",
     "answers": [
-      "Circle",
-      "Ellipse",
-      "Parabola",
-      "Hyperbola"
+      "Scorpion",
+      "Take Care",
+      "Views",
+      "Thank Me Later",
+      "Certified Lover Boy",
+      "Nothing Was the Same",
+      "If You're Reading This It's Too Late",
+      "For All the Dogs",
+      "Honestly, Nevermind",
+      "Her Loss",
+      [
+        "More Life",
+        "More Life: A Playlist by October Firm"
+      ],
+      "What a Time to Be Alive",
+      "Dark Lane Demo Tapes",
+      [
+        "Some Sexy Songs 4 U",
+        "$ome $exy $ongs 4 U"
+      ],
+      "So Far Gone",
+      "Iceman",
+      "Comeback Season",
+      "Room for Improvement",
+      "Care Package",
+      "Habibti",
+      "Maid of Honour",
+      [
+        "For All the Dogs Scary Hours Edition",
+        "Scary Hours 3"
+      ],
+      "100 Gigs"
     ],
-    "reject": [
-      "Cone",
-      "Triangle"
-    ],
-    "explanation": "Circle, ellipse, parabola and hyperbola.",
-    "source": "https://en.wikipedia.org/wiki/Conic_section",
-    "bankId": "hand-conic-section"
+    "explanation": "23 answers, including Scorpion, Take Care, Views, Thank Me Later, Certified Lover Boy, Nothing Was the Same.",
+    "source": "https://en.wikipedia.org/wiki/Drake_(musician)",
+    "bankId": "album-drake-musician",
+    "ease": 41.7
   },
   {
     "id": "2026-12-26-r17",
@@ -920,7 +1143,7 @@
     "round": 17,
     "difficulty": "brutal",
     "category": "geography",
-    "question": "A US state that borders Oklahoma",
+    "question": "A US state that borders Arkansas",
     "answers": [
       [
         "Texas",
@@ -931,21 +1154,21 @@
         "TX"
       ],
       [
-        "Colorado",
-        "CO",
-        "Centennial State",
-        "Colo.",
-        "State of Colorado",
-        "US-CO"
+        "Tennessee",
+        "TN",
+        "State of Tennessee",
+        "Tenn.",
+        "The Volunteer State",
+        "US-TN",
+        "Volunteer State"
       ],
       [
-        "Kansas",
-        "KS",
-        "Kan.",
-        "Kans.",
-        "State of Kansas",
-        "Sunflower State",
-        "US-KS"
+        "Louisiana",
+        "18th State",
+        "State of Louisiana",
+        "LA",
+        "US-LA",
+        "Pelican State"
       ],
       [
         "Missouri",
@@ -956,30 +1179,33 @@
         "US-MO"
       ],
       [
-        "New Mexico",
-        "Land of Enchantment",
-        "N.M.",
-        "N. Mex.",
-        "State of New Mexico",
-        "NM",
-        "US-NM"
+        "Oklahoma",
+        "Oklahoma Territory",
+        "OK",
+        "Okla.",
+        "Sooner State",
+        "State of Oklahoma",
+        "The Sooner State",
+        "Territory of Oklahoma",
+        "Ekelahema",
+        "Ogalahoma",
+        "Oklahumma",
+        "Uukaalaasuumaa",
+        "US-OK"
       ],
       [
-        "Arkansas",
-        "AR",
-        "AR-kən-saw",
-        "Ark.",
-        "Arkansaw",
-        "Arkensaw",
-        "ARkənsaw",
-        "State of Arkansas",
-        "The Natural State",
-        "US-AR"
+        "Mississippi",
+        "MS",
+        "Magnolia State",
+        "Miss.",
+        "State of Mississippi",
+        "US-MS"
       ]
     ],
-    "explanation": "Texas, Colorado, Kansas, Missouri, New Mexico and Arkansas.",
-    "source": "https://en.wikipedia.org/wiki/Oklahoma",
-    "bankId": "us-border-oklahoma"
+    "explanation": "Texas, Tennessee, Louisiana, Missouri, Oklahoma and Mississippi.",
+    "source": "https://en.wikipedia.org/wiki/Arkansas",
+    "bankId": "us-border-arkansas",
+    "ease": 38.3
   },
   {
     "id": "2026-12-26-r18",
@@ -987,162 +1213,208 @@
     "round": 18,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A Best Director Oscar winner in the 1990s",
+    "question": "An album by ABBA",
     "answers": [
+      "Voyage",
+      "Ring Ring",
+      "Waterloo",
+      "ABBA",
+      "Super Trouper",
+      "The Visitors",
       [
-        "Steven Spielberg",
-        "Spielberg",
-        "Steven Allan Spielberg"
+        "ABBA: The Album",
+        "The Album"
+      ],
+      "Arrival",
+      "Voulez-Vous",
+      [
+        "ABBA Gold",
+        "Gold – Greatest Hits",
+        "Gold: Greatest Hits",
+        "Abba Gold",
+        "ABBA gold",
+        "ABBA Gold: Greatest Hits"
       ],
       [
-        "Clint Eastwood",
-        "Clinton Eastwood",
-        "Clinton Eastwood Jr.",
-        "Eastwood"
+        "Greatest Hits",
+        "ABBA - Greatest Hits"
+      ],
+      "Greatest Hits Vol. 2",
+      [
+        "The Singles: The First Ten Years",
+        "The Singles – The First Ten Years",
+        "The Singles",
+        "The First Ten Years"
       ],
       [
-        "James Cameron",
-        "James Francis Cameron",
-        "Jim Cameron",
-        "Cameron"
+        "More ABBA Gold: More ABBA Hits",
+        "More ABBA Gold – More ABBA Hits",
+        "More ABBA Gold",
+        "More ABBA Hits"
       ],
       [
-        "Mel Gibson",
-        "Mel Colm-Cille Gerard Gibson",
-        "Mel Columcille Gerard Gibson",
-        "Gibson"
+        "Gracias Por La Música",
+        "Gracias por la música"
       ],
+      "ABBA Live",
+      "Thank You for the Music",
+      "The Definitive Collection",
+      "Number Ones",
       [
-        "Kevin Costner",
-        "Kevin Michael Costner",
-        "Costner"
+        "Oro: Grandes Éxitos",
+        "Oro – Grandes Éxitos",
+        "ABBA Oro",
+        "ABBA Oro: Grandes Exitos",
+        "ABBA Oro: Grandes Éxitos",
+        "Mas ABBA Oro",
+        "Más ABBA Oro",
+        "Oro: Grandes Exitos",
+        "Grandes Éxitos"
       ],
+      "The Albums",
+      "The Complete Studio Recordings",
+      "Live at Wembley Arena",
       [
-        "Oliver Stone",
-        "William Oliver Stone",
-        "Stone"
+        "Avengers: Age of Ultron",
+        "Age of Ultron"
       ],
-      [
-        "Robert Zemeckis",
-        "Robert L. Zemeckis",
-        "Robert Lee Zemeckis",
-        "Zemeckis"
-      ],
-      [
-        "Jonathan Demme",
-        "Robert Jonathan Demme",
-        "Demme"
-      ],
-      [
-        "Sam Mendes",
-        "Samuel Alexander \"Sam\" Mendes",
-        "Sir Samuel Alexander Mendes",
-        "Samuel Alexander Mendes",
-        "Mendes"
-      ],
-      [
-        "Anthony Minghella",
-        "Anthony Mingella",
-        "Minghella"
-      ],
-      [
-        "Barry Levinson",
-        "Barry Lee Levinson",
-        "Levinson"
-      ]
+      "18 Hits",
+      "Thor",
+      "The Best of ABBA",
+      "Love Stories"
     ],
-    "explanation": "11 answers, including Steven Spielberg, Clint Eastwood, James Cameron, Mel Gibson, Kevin Costner, Oliver Stone.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Director",
-    "bankId": "oscar-academy-award-for-best-director-1990"
+    "reject": [
+      "Greatest Hits Volume 2",
+      "Greatest Hits II",
+      "Aerial"
+    ],
+    "explanation": "29 answers, including Voyage, Ring Ring, Waterloo, ABBA, Super Trouper, The Visitors.",
+    "source": "https://en.wikipedia.org/wiki/ABBA_discography",
+    "bankId": "album-abba",
+    "ease": 33.3
   },
   {
     "id": "2026-12-26-r19",
     "date": "2026-12-26",
     "round": 19,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Metallica",
+    "category": "history",
+    "question": "A Taoiseach of Ireland",
     "answers": [
-      "Kill 'Em All",
-      "Master of Puppets",
-      "Ride the Lightning",
       [
-        "Metallica",
-        "Black Album",
-        "The Black Album"
+        "Éamon de Valera",
+        "Eamon de Valera",
+        "Valera",
+        "de Valera"
       ],
       [
-        "...And Justice for All",
-        "And Justice for All"
+        "Leo Varadkar",
+        "Leo de Varad",
+        "Leo Eric Varadkar",
+        "Varadkar"
       ],
-      "Death Magnetic",
-      "Reload",
-      "Load",
-      "St. Anger",
       [
-        "Hardwired... to Self-Destruct",
-        "Hardwired… to Self-Destruct",
-        "Hardwired…to Self-Destruct"
+        "Enda Kenny",
+        "Kenny"
       ],
-      "Garage Inc.",
-      "72 Seasons",
-      "S&M",
       [
-        "Live Shit: Binge & Purge",
-        "Live Shit",
-        "Binge & Purge"
+        "Micheál Martin",
+        "Micheal Martin",
+        "Martin"
       ],
-      "Lulu",
-      "Cunning Stunts",
       [
-        "S&M2",
-        "S&M²"
+        "Bertie Ahern",
+        "Patrick Bartholomew Ahern",
+        "Patrick Bartholemew Ahern",
+        "Ahern"
       ],
-      "Live at Grimey's",
-      "The Metallica Collection",
-      "Limited-Edition Vinyl Box Set",
-      "The Good, the Bad & the Live",
       [
-        "Metallica: Through the Never",
-        "Through the Never (Music from the Motion Picture)",
-        "Through the Never"
+        "Brian Cowen",
+        "Brian Bernard Cowen",
+        "Cowen"
       ],
-      "The 30th Anniversary Celebration"
+      [
+        "Simon Harris",
+        "Harris"
+      ],
+      [
+        "John Bruton",
+        "John Gerard Bruton",
+        "Bruton"
+      ],
+      [
+        "Garret FitzGerald",
+        "Garret Desmond FitzGerald",
+        "FitzGerald"
+      ],
+      [
+        "Liam Cosgrave",
+        "Cosgrave"
+      ],
+      [
+        "Charles Haughey",
+        "Charles J. Haughey",
+        "Charles James Haughey",
+        "Charlie Haughey",
+        "Cathal Ó hEochaidh",
+        "Cathal Séamas Ó hEochaidh",
+        "Haughey"
+      ],
+      [
+        "Jack Lynch",
+        "John Mary Lynch",
+        "Seán Ó Loingsigh",
+        "Lynch"
+      ],
+      [
+        "John A. Costello",
+        "John Aloysius Costello",
+        "Costello"
+      ],
+      [
+        "Albert Reynolds",
+        "Albert Martin Reynolds",
+        "Reynolds"
+      ],
+      [
+        "Seán Lemass",
+        "Sean Lemass",
+        "Lemass"
+      ]
     ],
-    "reject": [
-      "Stage",
-      "Loud"
-    ],
-    "explanation": "23 answers, including Kill 'Em All, Master of Puppets, Ride the Lightning, Metallica, ...And Justice for All, Death Magnetic.",
-    "source": "https://en.wikipedia.org/wiki/Metallica_discography",
-    "bankId": "album-metallica"
+    "explanation": "15 answers, including Éamon de Valera, Leo Varadkar, Enda Kenny, Micheál Martin, Bertie Ahern, Brian Cowen.",
+    "source": "https://en.wikipedia.org/wiki/Taoiseach",
+    "bankId": "office-a-taoiseach-of-ireland",
+    "ease": 21.7
   },
   {
     "id": "2026-12-26-r20",
     "date": "2026-12-26",
     "round": 20,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "A country where Guarani is an official language",
+    "category": "science",
+    "question": "A type of quark",
     "answers": [
+      "Up",
+      "Down",
+      "Charm",
+      "Strange",
       [
-        "Bolivia",
-        "Plurinational State of Bolivia",
-        "Republic of Bolivia",
-        "BO",
-        "BOL"
+        "Top",
+        "Truth"
       ],
       [
-        "Paraguay",
-        "Heart of South America",
-        "Republic of Paraguay",
-        "PRY",
-        "PY",
-        "PAR"
+        "Bottom",
+        "Beauty"
       ]
     ],
-    "explanation": "Bolivia and Paraguay.",
-    "source": "https://en.wikipedia.org/wiki/Guarani_language",
-    "bankId": "language-guarani"
+    "reject": [
+      "Electron",
+      "Neutrino"
+    ],
+    "explanation": "Six flavours: up, down, charm, strange, top and bottom.",
+    "source": "https://en.wikipedia.org/wiki/Quark",
+    "bankId": "hand-type-of-quark",
+    "ease": 13.3
   }
 ]
