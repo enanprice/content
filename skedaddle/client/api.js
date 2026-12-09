@@ -11,35 +11,53 @@ import { CONFIG } from "../shared/config.js";
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const clone = v => JSON.parse(JSON.stringify(v));
 
-function remote() {
+/**
+ * The real game. `base` is the server's address when the page is hosted somewhere else (GitHub Pages
+ * talking to Cloudflare); empty when the server serves the page itself. A cross-site server can't rely
+ * on cookies, so it hands out a signed token that this browser keeps and sends back.
+ */
+function remote(base = "") {
+  const TOKEN_KEY = "skedaddle-token";
+  let token = null;
+  try { token = localStorage.getItem(TOKEN_KEY); } catch { /* private mode: this visit only */ }
   async function call(method, path, body) {
     for (let attempt = 0; ; attempt++) {
       let res;
       try {
-        res = await fetch(path, {
-          method, cache: "no-store", credentials: "same-origin",
-          headers: body ? { "content-type": "application/json" } : {},
-          body: body ? JSON.stringify(body) : undefined
+        const headers = body ? { "content-type": "application/json" } : {};
+        if (token) headers["x-skedaddle-token"] = token;
+        res = await fetch(base + path, {
+          method, cache: "no-store", credentials: base ? "omit" : "same-origin",
+          headers, body: body ? JSON.stringify(body) : undefined
         });
       } catch {
         if (attempt < 2) { await sleep(350 * (attempt + 1)); continue; }
         throw new Error("offline");
       }
+      const fresh = res.headers.get("x-skedaddle-token");
+      if (fresh && fresh !== token) { token = fresh; try { localStorage.setItem(TOKEN_KEY, fresh); } catch { /* ignore */ } }
       if (res.status === 429 && attempt < 3) { await sleep(450); continue; }
       return res.json().catch(() => ({ error: "bad-response" }));
     }
   }
   return {
     mode: "remote",
+    answersPage: Boolean(base),
     session: () => call("GET", "api/session"),
     start: () => call("POST", "api/run/start", {}),
     serve: () => call("POST", "api/run/serve", {}),
     answer: body => call("POST", "api/run/answer", body),
     state: () => call("GET", "api/run/state"),
-    leaderboard: () => call("GET", "api/leaderboard"),
+    leaderboard: date => call("GET", "api/leaderboard" + (date ? `?date=${encodeURIComponent(date)}` : "")),
     stats: () => call("GET", "api/stats"),
     practicePool: async () => (await call("GET", "api/practice")).questions || []
   };
+}
+
+/** The game server's address, if the page names one (static builds hosted away from the server). */
+export function serverBase() {
+  const meta = typeof document !== "undefined" && document.querySelector('meta[name="skedaddle-api"]');
+  return meta && meta.content ? meta.content.replace(/\/?$/, "/") : "";
 }
 
 /** Wrap a service so it looks like the server: async, and returns copies, never live objects. */
@@ -51,7 +69,7 @@ function local(service, playerId, extra) {
     serve: wrap(() => service.serve(playerId)),
     answer: wrap(body => service.answer(playerId, body)),
     state: wrap(() => service.state(playerId)),
-    leaderboard: wrap(() => service.leaderboard(null, playerId)),
+    leaderboard: wrap(date => service.leaderboard(date || null, playerId)),
     stats: wrap(() => service.stats(playerId)),
     ...extra
   };
@@ -140,10 +158,14 @@ export function practice(all) {
 
 /** Use the server if there is one; otherwise fall back to the in-browser demo if it was bundled. */
 export async function connect() {
-  try {
-    const r = await fetch("api/health", { cache: "no-store" });
-    if (r.ok) { const j = await r.json(); if (j && j.ok) return remote(); }
-  } catch { /* no server here */ }
+  const base = serverBase();
+  for (let attempt = 0; attempt < (base ? 3 : 1); attempt++) {
+    try {
+      const r = await fetch(base + "api/health", { cache: "no-store", credentials: base ? "omit" : "same-origin" });
+      if (r.ok) { const j = await r.json(); if (j && j.ok) return remote(base); }
+    } catch { /* no server here, or a blip */ }
+    if (base) await sleep(600 * (attempt + 1));
+  }
   try {
     const data = await import("./demo-data.js");
     return demo(data);

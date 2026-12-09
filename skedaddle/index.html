@@ -69,6 +69,7 @@
       </div>
       <div class="intro-bottom">
         <p class="intro-note" id="intro-note" role="status">Lighting the torches…</p>
+        <p class="intro-yday" id="intro-yday" hidden></p>
         <button class="btn primary" id="start" type="button" disabled>Start</button>
         <button class="btn" id="tour" type="button" hidden>Preview the whole route</button>
         <button class="linkish" id="practice-start" type="button" hidden>Practice run (doesn't count)</button>
@@ -104,8 +105,20 @@
           <dl class="stats-grid" id="stats"></dl>
         </section>
         <section class="board" id="board-block" aria-labelledby="board-h">
-          <h3 id="board-h">Today's runners</h3>
+          <div class="board-head">
+            <h3 id="board-h">Leaderboard</h3>
+            <div class="board-tabs" role="group" aria-label="Which day">
+              <button type="button" id="board-today" aria-pressed="true">Today</button>
+              <button type="button" id="board-yday" aria-pressed="false">Yesterday</button>
+            </div>
+          </div>
           <ol class="board-list" id="board"></ol>
+          <figure class="spread" id="spread" hidden>
+            <p class="beat" id="beat"></p>
+            <div class="bars" id="bars"></div>
+            <div class="bars-axis" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span></div>
+            <figcaption class="board-note" id="spread-cap"></figcaption>
+          </figure>
           <p class="board-note" id="board-note"></p>
         </section>
         <div class="r-actions">

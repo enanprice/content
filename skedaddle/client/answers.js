@@ -1,7 +1,8 @@
-// The host's answers page (demo build only): every question for a day with every accepted answer,
-// behind a password. Only a slow hash of the password is stored here, never the password itself.
-// This is a curtain, not a lock: the demo already ships the answers to every browser so it can
-// judge them, so anyone who reads the page's code can find them without the password.
+// The host's answers page: every question for a day with every accepted answer, behind a password.
+// With a game server (the page names one in a skedaddle-api meta tag), the browser stretches the
+// password and the server checks it, so the answers never reach a browser without it. In the demo
+// build it's only a curtain: the demo ships the answers to every browser so it can judge them.
+// Either way only slow hashes of the password are stored, never the password itself.
 import { londonDate } from "../shared/date.js";
 
 const PASSWORD = {   // PBKDF2-SHA256
@@ -9,7 +10,11 @@ const PASSWORD = {   // PBKDF2-SHA256
   iterations: 310000,
   hash: "407f2fedf88e53a55842662341130b853279b636323f8c2de4644e9b676a29f1"
 };
+// The server's check uses its own salt, so the demo hash above can't be replayed to it.
+const SERVER_SALT = "a55568ab7b73ef1755b215fb9b9150cb";
 const UNLOCKED = "skedaddle-answers-unlocked";
+const meta = document.querySelector('meta[name="skedaddle-api"]');
+const BASE = meta && meta.content ? meta.content.replace(/\/?$/, "/") : "";
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -17,13 +22,23 @@ const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, 
 const bytes = h => new Uint8Array(h.match(/../g).map(x => parseInt(x, 16)));
 const niceDate = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
-async function matches(password) {
+async function stretch(password, salt) {
   const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveBits"]);
-  const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: bytes(PASSWORD.salt), iterations: PASSWORD.iterations }, key, 256);
-  return hex(bits) === PASSWORD.hash;
+  return hex(await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: bytes(salt), iterations: PASSWORD.iterations }, key, 256));
 }
-const remembered = () => { try { return sessionStorage.getItem(UNLOCKED) === PASSWORD.hash; } catch { return false; } };
-const remember = () => { try { sessionStorage.setItem(UNLOCKED, PASSWORD.hash); } catch { /* private mode: ask again next time */ } };
+/** Ask the server for the answers with a stretched password: the days, or why not. */
+async function fetchDays(key) {
+  let res;
+  try {
+    res = await fetch(BASE + "api/answers", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ key }) });
+  } catch { return { error: "Can't reach the game server. Try again in a moment." }; }
+  if (res.status === 401) return { error: "That password isn't right." };
+  if (res.status === 429) return { error: "Too many wrong tries. Wait a minute and try again." };
+  const j = await res.json().catch(() => null);
+  return j && j.days ? { days: j.days } : { error: "The server didn't send the answers. Try again." };
+}
+const recall = () => { try { return sessionStorage.getItem(UNLOCKED); } catch { return null; } };
+const remember = v => { try { sessionStorage.setItem(UNLOCKED, v); } catch { /* private mode: ask again next time */ } };
 
 let DAYS = {}, dates = [], date = londonDate(Date.now());
 
@@ -52,9 +67,12 @@ function step(dir) {
   window.scrollTo(0, 0);
 }
 
-async function open() {
-  try { ({ DAYS } = await import("./demo-data.js")); }
-  catch { $("err").textContent = "The answers are only in the demo build of the game."; return; }
+async function open(days) {
+  if (days) DAYS = days;
+  else {
+    try { ({ DAYS } = await import("./demo-data.js")); }
+    catch { $("err").textContent = "The answers are only in the demo build of the game."; return; }
+  }
   dates = Object.keys(DAYS).sort();
   $("lock").hidden = true;
   $("day").hidden = false;
@@ -70,10 +88,20 @@ $("lock").addEventListener("submit", async e => {
   $("err").textContent = "";
   $("unlock").disabled = true;
   try {
-    if (await matches($("pw").value)) { remember(); await open(); }
+    if (BASE) {
+      const key = await stretch($("pw").value, SERVER_SALT);
+      const out = await fetchDays(key);
+      if (out.days) { remember(key); await open(out.days); }
+      else { $("err").textContent = out.error; $("pw").select(); }
+    } else if (await stretch($("pw").value, PASSWORD.salt) === PASSWORD.hash) { remember(PASSWORD.hash); await open(); }
     else { $("err").textContent = "That password isn't right."; $("pw").select(); }
   } catch {
     $("err").textContent = "This browser can't check the password here (it needs https).";
   } finally { $("unlock").disabled = false; }
 });
-if (remembered()) open(); else $("pw").focus();
+(async () => {
+  const saved = recall();
+  if (saved && BASE) { const out = await fetchDays(saved); if (out.days) return open(out.days); }
+  else if (saved && saved === PASSWORD.hash) return open();
+  $("pw").focus();
+})();

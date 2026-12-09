@@ -8,6 +8,7 @@
 // remaining time; when it hits zero we ask the server what happened.
 import { GAME_NAME, GAME_TAGLINE, CONFIG } from "../shared/config.js";
 import { normalize } from "../shared/match.js";
+import { londonDate, addDays } from "../shared/date.js";
 import { connect, practice as makePractice } from "./api.js";
 import { createScene } from "./scene.js";
 import { createAudio } from "./audio.js";
@@ -458,7 +459,7 @@ async function showResults(run) {
   say(summary + (run.last ? ` ${answerLine(run.last)}.` : ""));
   if (practice) return;
 
-  const [stats, board] = await Promise.all([game.api.stats().catch(() => null), game.api.leaderboard().catch(() => null)]);
+  const [stats] = await Promise.all([game.api.stats().catch(() => null), loadBoard("today")]);
   if (stats) {
     $("r-streak").textContent = stats.currentStreak;
     const rows = [
@@ -469,23 +470,77 @@ async function showResults(run) {
     ];
     $("stats").innerHTML = rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
   }
-  if (board) {
-    const list = $("board");
-    list.innerHTML = "";
-    const rows = board.top.slice(0, 10);
-    if (board.you && !rows.some(r => r.you)) rows.push(board.you);
-    for (const r of rows) {
-      const li = document.createElement("li");
-      if (r.you) li.className = "you";
-      li.innerHTML = `<span class="rank">${r.rank}</span><span class="who"></span><span class="sc">${r.escaped ? "Escaped" : r.score + "/20"}</span><span class="tm">${secs(r.totalMs)}</span>`;
-      li.querySelector(".who").textContent = r.name;
-      if (r.you) li.querySelector(".who").insertAdjacentHTML("beforeend", "<b>You</b>");
-      list.append(li);
-    }
-    $("board-note").textContent = game.api.mode === "demo"
-      ? "Demo build: only runs from this device are listed."
-      : `${board.total} runner${board.total === 1 ? "" : "s"} so far today. Ties go to the faster total time.`;
+}
+
+// ---------- leaderboard ----------
+// After a run: today's top 10 (plus your row), and a chart of how far everyone got with your bar lit.
+// Today's board refreshes while it's on screen; yesterday's is final.
+const boardView = { day: "today" };
+const ordinal = n => n + ((n % 100 >= 11 && n % 100 <= 13) ? "th" : ({ 1: "st", 2: "nd", 3: "rd" }[n % 10] || "th"));
+const plural = (n, word) => `${n.toLocaleString("en-GB")} ${word}${n === 1 ? "" : "s"}`;
+const todayDate = () => (game.session && game.session.date) || londonDate(Date.now());
+
+async function loadBoard(day = boardView.day) {
+  boardView.day = day;
+  $("board-today").setAttribute("aria-pressed", String(day === "today"));
+  $("board-yday").setAttribute("aria-pressed", String(day === "yday"));
+  const api = game.daily;
+  const b = await api.leaderboard(day === "yday" ? addDays(todayDate(), -1) : null).catch(() => null);
+  if (b && boardView.day === day) renderBoard(b);
+}
+
+function renderBoard(b) {
+  const yday = b.final, when = yday ? "yesterday" : "today";
+  const list = $("board");
+  list.innerHTML = "";
+  const rows = b.top.slice(0, 10);
+  if (b.you && !rows.some(r => r.you)) rows.push(b.you);
+  if (!rows.length) list.innerHTML = `<li class="board-empty">${yday ? "Nobody finished a run yesterday." : "No finished runs yet today."}</li>`;
+  for (const r of rows) {
+    const li = document.createElement("li");
+    if (r.you) li.className = "you";
+    li.innerHTML = `<span class="rank">${r.rank}</span><span class="who"></span><span class="sc">${r.escaped ? "Escaped" : r.score + "/20"}</span><span class="tm">${secs(r.totalMs)}</span>`;
+    li.querySelector(".who").textContent = r.name;
+    if (r.you) li.querySelector(".who").insertAdjacentHTML("beforeend", "<b>You</b>");
+    list.append(li);
   }
+
+  const spread = $("spread");
+  spread.hidden = !b.total;
+  if (b.total) {
+    const hist = b.histogram || [], max = Math.max(1, ...hist), mine = b.you ? b.you.score : -1;
+    $("bars").innerHTML = hist.map((n, i) =>
+      `<i class="${n ? "" : "zero"}${i === mine ? " you" : ""}" style="height:${n ? Math.max(4, (n / max) * 100) : 0}%" title="${i} stage${i === 1 ? "" : "s"}: ${plural(n, "runner")}"></i>`).join("");
+    const peak = hist.indexOf(Math.max(...hist));
+    $("bars").setAttribute("role", "img");
+    $("bars").setAttribute("aria-label", `How far ${when}'s runners got. Most reached ${peak} stage${peak === 1 ? "" : "s"}.` + (b.you ? ` You reached ${b.you.score}.` : ""));
+    const beat = $("beat");
+    if (b.you && b.beat != null) beat.innerHTML = `<strong>${b.beat}%</strong>You beat ${b.beat}% of ${yday ? "yesterday's" : "today's"} ${plural(b.total, "runner")}${b.you.rank === 1 ? ". Nobody did better." : `, ${ordinal(b.you.rank)} overall.`}`;
+    else if (b.you) beat.innerHTML = yday ? "<strong>1st</strong>You were the only runner yesterday." : "<strong>1st</strong>You're the first runner home today. Check back later to see where you land.";
+    else beat.textContent = yday ? "You didn't run yesterday." : "";
+    beat.hidden = !beat.textContent;
+    $("spread-cap").textContent = "Stages survived by every runner, 0 to 20.";
+  }
+  $("board-note").textContent = game.daily.mode === "demo"
+    ? "Demo build: only runs from this device are listed."
+    : !b.total ? ""
+    : yday ? `Final standings: ${plural(b.total, "runner")}. Ties go to the faster total time.`
+    : `${plural(b.total, "runner")} so far today, updating as people finish. Ties go to the faster total time.`;
+}
+setInterval(() => {
+  if (state === S.RESULTS && game.mode === "daily" && boardView.day === "today" && game.daily.mode === "remote" && document.visibilityState === "visible") loadBoard("today");
+}, 30_000);
+
+/** On the start screen: where you finished yesterday, if you ran. */
+async function showYesterday() {
+  const el = $("intro-yday");
+  el.hidden = true;
+  if (game.mode !== "daily" || game.daily.mode !== "remote") return;
+  const b = await game.daily.leaderboard(addDays(todayDate(), -1)).catch(() => null);
+  if (!b || !b.you || game.mode !== "daily") return;
+  el.innerHTML = b.beat == null ? "Yesterday you were the only runner."
+    : `Yesterday you came <b>${ordinal(b.you.rank)}</b> of ${plural(b.total, "runner")}, ahead of <b>${b.beat}%</b>.`;
+  el.hidden = false;
 }
 
 function copyShare() {
@@ -559,6 +614,7 @@ async function startPractice() {
   try { pool = await game.daily.practicePool(); } catch { return toast("Couldn't load practice questions."); }
   game.api = makePractice(pool);
   game.mode = "practice";
+  $("intro-yday").hidden = true;
   $("mode-badge").hidden = false; $("mode-badge").textContent = "Practice";
   scene.clearFade();
   toIntro("new");
@@ -578,6 +634,7 @@ async function loadSession() {
   game.session = s;
   game.nextAt = performance.now() + s.msToNext;
   route(s.run);
+  showYesterday();
 }
 
 // ---------- frame loop ----------
@@ -634,6 +691,8 @@ $("practice-start").addEventListener("click", startPractice);
 $("practice").addEventListener("click", startPractice);
 $("back-daily").addEventListener("click", backToDaily);
 $("share").addEventListener("click", copyShare);
+$("board-today").addEventListener("click", () => loadBoard("today"));
+$("board-yday").addEventListener("click", () => loadBoard("yday"));
 $("new-day").addEventListener("click", () => { scene.clearFade(); loadSession(); });
 $("mute").addEventListener("click", () => { audio.toggle(); setMute(); });
 form.addEventListener("submit", e => { e.preventDefault(); submit(); });
@@ -678,8 +737,8 @@ async function boot() {
   measureStage();
   if (!api) return fatal("Can't reach the game server. Check your connection and refresh.");
   game.daily = game.api = api;
+  if (api.mode === "demo" || api.answersPage) for (const a of document.querySelectorAll(".answers-link")) a.hidden = false;
   if (api.mode === "demo") {
-    for (const a of document.querySelectorAll(".answers-link")) a.hidden = false;
     // The demo ribbon is fixed to the bottom; keep the start and results screens clear of it.
     const ribbon = $("demo-ribbon"), fit = () => document.body.style.setProperty("--ribbon-h", `${ribbon.offsetHeight}px`);
     requestAnimationFrame(fit); addEventListener("resize", fit);

@@ -67,11 +67,22 @@ export function makeService({ store, questions, clock = Date.now }) {
       const { run, qs } = load(playerId);
       return { run: run ? view(run, qs) : null, msToNext: msUntilNextLondonMidnight(clock()) };
     },
-    leaderboard(date, playerId, limit = 20) {
-      const runs = store.forDate(date || today()).filter(isOver).sort(compareRuns);
+    /**
+     * The day's finished runs, best first. `top` is the first `limit`; `you` is the caller's row wherever
+     * it falls; `histogram[n]` counts runs that ended on n stages; `beat` is the share of the other runners
+     * the caller finished ahead of (null until there are two). A past date is final; today's moves.
+     */
+    leaderboard(date, playerId, limit = 10) {
+      const now = today();
+      const d = /^\d{4}-\d{2}-\d{2}$/.test(date || "") && date <= now ? date : now;
+      const runs = store.forDate(d).filter(isOver).sort(compareRuns);
       const rows = runs.map((r, i) => ({ rank: i + 1, name: tag(r.playerId), score: r.score, totalMs: r.totalMs,
                                          averageMs: averageMs(r), escaped: r.status === "escaped", you: r.playerId === playerId }));
-      return { date: date || today(), total: rows.length, top: rows.slice(0, limit), you: rows.find(r => r.you) || null };
+      const you = rows.find(r => r.you) || null;
+      const histogram = new Array(CONFIG.ROUNDS + 1).fill(0);
+      for (const r of runs) histogram[Math.max(0, Math.min(CONFIG.ROUNDS, r.score))] += 1;
+      const beat = you && rows.length > 1 ? Math.round((100 * (rows.length - you.rank)) / (rows.length - 1)) : null;
+      return { date: d, final: d < now, total: rows.length, top: rows.slice(0, limit), you, histogram, beat };
     },
     stats(playerId) {
       return playerStats(store.forPlayer(playerId), today());

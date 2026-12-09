@@ -182,6 +182,14 @@ test("leaderboard ranks by chambers, then by total time", () => {
   assert.deepEqual(board.top.map(r => r.score), [8, 5, 5]);
   assert.ok(board.top[1].totalMs < board.top[2].totalMs);
   assert.equal(board.you.rank, 3);
+  assert.equal(board.beat, 0);                       // last of three: ahead of nobody
+  assert.equal(service.leaderboard(null, "far").beat, 100);
+  assert.equal(service.leaderboard(null, "fast").beat, 50);
+  assert.equal(board.histogram.length, 21);
+  assert.equal(board.histogram[5], 2);
+  assert.equal(board.histogram[8], 1);
+  assert.equal(board.final, false);
+  assert.equal(service.leaderboard("2099-01-01", "far").date, board.date);   // the future isn't a day yet
   assert.ok(compareRuns({ score: 3, totalMs: 10 }, { score: 2, totalMs: 1 }) < 0);
 });
 

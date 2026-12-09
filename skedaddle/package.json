@@ -4,7 +4,9 @@
   "private": true,
   "description": "SKEDADDLE: outrun a boulder through 20 trivia questions. One run a day.",
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "start": "node server/server.js",
     "test": "node --test \"test/*.test.js\"",
@@ -13,6 +15,9 @@
     "question-stats": "node scripts/question-stats.js",
     "build-demo": "node scripts/build-demo.js",
     "build-bank": "node scripts/build-bank.js",
-    "schedule-bank": "node scripts/schedule-bank.js"
+    "schedule-bank": "node scripts/schedule-bank.js",
+    "build-worker": "node scripts/build-worker.js",
+    "deploy-worker": "node scripts/build-worker.js && cd worker && npx wrangler deploy",
+    "build-site": "SKEDADDLE_API=${SKEDADDLE_API:-https://skedaddle.WORKERS_SUBDOMAIN.workers.dev/} node scripts/build-demo.js"
   }
 }
