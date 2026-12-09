@@ -13,7 +13,8 @@
 //    from each band, in band order. That makes rounds 1 to 20 a steady slope on every day, rather
 //    than some days getting all the easy questions in a tier.
 // 3. Variety. No day gets more than two questions from the same family (two "A country that
-//    borders..."), more than eight from one category, or two about the same subject.
+//    borders..."), more than its cap from one category, two about the same subject, or two that share
+//    an answer when either has twelve or fewer (one would give the other away).
 // 4. Practice. data/practice.json is a pool, not a day: the questions already in it stay (re-tiered
 //    by their current rating), and up to PRACTICE_EXTRA of the questions no day used join it, spread
 //    across the ratings. Practice questions never appear on a day.
@@ -32,7 +33,9 @@ import { PROMPT, FAMILIAR_COUNTRIES } from "./bank/fixes.js";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data");
 const TIERS = CONFIG.TIERS.map(t => t.name);
-const PER_TIER = 5, MAX_PER_FAMILY = 2, MIN_EASE = 8, PRACTICE_EXTRA = 150;
+const PER_TIER = 5, MAX_PER_FAMILY = 2, MIN_EASE = 8;
+// How many unused questions join the practice pool on this run (PRACTICE_EXTRA=0 to only re-tier it).
+const PRACTICE_EXTRA = process.env.PRACTICE_EXTRA != null ? Number(process.env.PRACTICE_EXTRA) : 150;
 // At most this many questions a day from one category. Geography and films/music are the easiest
 // lists to generate and would otherwise fill half of every day.
 const CATEGORY_CAP = { geography: 4, "music & film": 4, books: 1, "art & design": 1 };
@@ -170,6 +173,19 @@ for (const t of TIERS) {
 const unused = gen.length - at + hand.length - TIERS.reduce((n, t) => n + Math.min(handCount[t], need), 0);
 
 // ---------- deal the days ----------
+// Two questions on one day mustn't share an answer when either has only a handful: "A book in The
+// Chronicles of Narnia" in round 7 hands you round 12's "A book by C. S. Lewis".
+const forms = new Map();
+const formsOf = q => {
+  if (!forms.has(q.id)) forms.set(q.id, new Set(q.answers.flatMap(a => [a].flat()).map(norm)));
+  return forms.get(q.id);
+};
+const givesAway = (a, b) => {
+  if (Math.min(a.answers.length, b.answers.length) > 12) return false;
+  const fb = formsOf(b);
+  for (const f of formsOf(a)) if (fb.has(f)) return true;
+  return false;
+};
 const subject = q => norm((q.question.match(/(?:by|of|borders|starring|in|through|where) (.+)$/) || [])[1] || q.id).replace(/^the /, "");
 const plan = Array.from({ length: days }, () => []);
 let relaxed = 0;
@@ -180,7 +196,7 @@ for (const t of TIERS) {
     for (const d of seededShuffle([...Array(days).keys()], `${first}|${t}|${b}|days`)) {
       const day = plan[d];
       const ok = q => (q.family === "hand" || day.filter(x => x.family === q.family).length < MAX_PER_FAMILY) &&
-        day.filter(x => x.category === q.category).length < MAX_PER_CATEGORY(q.category) && !day.some(x => subject(x) === subject(q));
+        day.filter(x => x.category === q.category).length < MAX_PER_CATEGORY(q.category) && !day.some(x => subject(x) === subject(q) || givesAway(x, q));
       let i = band.findIndex(ok);
       if (i < 0) {
         // Swap with an earlier day's pick from this band that fits here, if that day can take one we have left.
@@ -189,7 +205,7 @@ for (const t of TIERS) {
           if (e === d || !other[k] || other[k].band !== `${t}${b}` || !ok(other[k])) continue;
           const rest = other.slice(0, -1);
           const j = band.findIndex(q => (q.family === "hand" || rest.filter(x => x.family === q.family).length < MAX_PER_FAMILY) &&
-            rest.filter(x => x.category === q.category).length < MAX_PER_CATEGORY(q.category) && !rest.some(x => subject(x) === subject(q)));
+            rest.filter(x => x.category === q.category).length < MAX_PER_CATEGORY(q.category) && !rest.some(x => subject(x) === subject(q) || givesAway(x, q)));
           if (j >= 0) { const mine = other[k]; other[k] = { ...band[j], band: `${t}${b}` }; band.splice(j, 1); band.push(mine); i = band.length - 1; }
         }
       }
@@ -197,7 +213,7 @@ for (const t of TIERS) {
         // Nothing fits every rule: break the mildest one. A crowded category is better than a
         // third question of one family, which is better than the same subject twice.
         const cost = q => (q.family !== "hand" && day.filter(x => x.family === q.family).length >= MAX_PER_FAMILY ? 10 : 0) +
-          Math.max(0, day.filter(x => x.category === q.category).length + 1 - MAX_PER_CATEGORY(q.category)) + (day.some(x => subject(x) === subject(q)) ? 100 : 0);
+          Math.max(0, day.filter(x => x.category === q.category).length + 1 - MAX_PER_CATEGORY(q.category)) + (day.some(x => subject(x) === subject(q)) ? 100 : 0) + (day.some(x => givesAway(x, q)) ? 30 : 0);
         i = band.reduce((best, q, k) => cost(q) < cost(band[best]) ? k : best, 0);
         relaxed++;
       }
