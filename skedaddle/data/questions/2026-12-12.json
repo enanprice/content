@@ -13,7 +13,8 @@
       ],
       [
         "Mercedes-Benz",
-        "Mercedes"
+        "Mercedes",
+        "Daimler-Benz"
       ],
       "BMW",
       "Audi",
@@ -23,7 +24,16 @@
       "Trabant",
       "Maybach",
       "Borgward",
-      "Smart"
+      "Smart",
+      "DKW",
+      "NSU",
+      "Horch",
+      "Auto Union",
+      "Alpina",
+      "Messerschmitt",
+      "Wiesmann",
+      "Ruf",
+      "Glas"
     ],
     "reject": [
       "Volvo",
@@ -267,10 +277,22 @@
     "category": "maths & logic",
     "question": "A cube number under 100",
     "answers": [
-      "1",
-      "8",
-      "27",
-      "64"
+      [
+        "1",
+        "One"
+      ],
+      [
+        "8",
+        "Eight"
+      ],
+      [
+        "27",
+        "Twenty-seven"
+      ],
+      [
+        "64",
+        "Sixty-four"
+      ]
     ],
     "reject": [
       "9",
@@ -378,7 +400,11 @@
     "category": "music & film",
     "question": "An Indiana Jones film",
     "answers": [
-      "Raiders of the Lost Ark",
+      [
+        "Raiders of the Lost Ark",
+        "Indiana Jones and the Raiders of the Lost Ark",
+        "Raiders"
+      ],
       [
         "Indiana Jones and the Temple of Doom",
         "Temple of Doom"
@@ -673,12 +699,12 @@
       "American Beauty",
       "No Country for Old Men",
       "Million Dollar Baby",
-      "Shakespeare in Love",
       [
         "The Hurt Locker",
         "Hurt Locker"
       ],
-      "Chicago"
+      "Chicago",
+      "Crash"
     ],
     "explanation": "11 answers, including Gladiator, The Lord of the Rings: The Return of the King, Slumdog Millionaire, A Beautiful Mind, The Departed, American Beauty.",
     "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture",
@@ -749,7 +775,8 @@
       [
         "Lamberto Dini",
         "Dini"
-      ]
+      ],
+      "Giorgia Meloni"
     ],
     "explanation": "13 answers, including Silvio Berlusconi, Matteo Renzi, Romano Prodi, Giuseppe Conte, Mario Draghi, Giulio Andreotti.",
     "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Italy",

@@ -56,7 +56,10 @@
       "Zimbabwe",
       "Sri Lanka",
       "Ireland",
-      "West Indies"
+      [
+        "West Indies",
+        "Windies"
+      ]
     ],
     "reject": [
       "Scotland",
@@ -163,18 +166,6 @@
         "ALG",
         "DZ",
         "DZA"
-      ],
-      [
-        "Afghanistan",
-        "Affghanistan",
-        "Affghanisthan",
-        "Affghaunistan",
-        "Afghania",
-        "Afghanisthan",
-        "Afghaunistan",
-        "Afghaunistaun",
-        "AF",
-        "AFG"
       ],
       [
         "Saudi Arabia",
@@ -392,7 +383,9 @@
         "Draw Two",
         "Draw 2",
         "Plus two",
-        "+2"
+        "+2",
+        "Pick up two",
+        "Pick up 2"
       ],
       "Wild",
       [
@@ -400,7 +393,15 @@
         "Draw Four",
         "Draw 4",
         "Plus four",
-        "+4"
+        "+4",
+        "Pick up four",
+        "Pick up 4",
+        "Wild +4"
+      ],
+      "Wild Shuffle Hands",
+      [
+        "Wild Customizable",
+        "Wild Customisable"
       ]
     ],
     "explanation": "Skip, Reverse, Draw Two, Wild and Wild Draw Four.",
@@ -522,7 +523,10 @@
         "Ultraviolet",
         "UV"
       ],
-      "Infrared",
+      [
+        "Infrared",
+        "IR"
+      ],
       [
         "Radio waves",
         "Radio"
@@ -560,11 +564,6 @@
     "category": "books",
     "question": "A book by Ian Fleming",
     "answers": [
-      [
-        "James Bond",
-        "007",
-        "007 series"
-      ],
       "Casino Royale",
       [
         "Dr. No",
@@ -580,18 +579,33 @@
         "007"
       ],
       "For Your Eyes Only",
-      "Octopussy and The Living Daylights",
+      [
+        "Octopussy and The Living Daylights",
+        "Octopussy",
+        "The Living Daylights"
+      ],
       [
         "Chitty-Chitty-Bang-Bang",
         "Chitty Chitty Bang Bang",
         "Chitty-Chitty-Bang-Bang: The Magical Car"
       ],
       "The Diamond Smugglers",
+      "Quantum of Solace",
+      "Moonraker",
+      "You Only Live Twice",
       [
-        "James Bond comic strips",
-        "James Bond"
+        "On Her Majesty's Secret Service",
+        "OHMSS"
       ],
-      "Quantum of Solace"
+      [
+        "The Man with the Golden Gun",
+        "Man with the Golden Gun"
+      ],
+      [
+        "The Spy Who Loved Me",
+        "Spy Who Loved Me"
+      ],
+      "Thrilling Cities"
     ],
     "reject": [
       "Doctor Ox"
@@ -905,7 +919,8 @@
       [
         "Saigon: Year of the Cat",
         "Year of the Cat"
-      ]
+      ],
+      "Allelujah"
     ],
     "reject": [
       "Machete",
@@ -1164,7 +1179,11 @@
         "Lana Del Ray a.k.a. Lizzy Grant"
       ],
       "Lust for Life",
-      "Did You Know That There's a Tunnel Under Ocean Blvd",
+      [
+        "Did You Know That There's a Tunnel Under Ocean Blvd",
+        "Ocean Blvd",
+        "Did You Know That There's a Tunnel Under Ocean Boulevard"
+      ],
       [
         "Chemtrails over the Country Club",
         "COCC",
@@ -1182,6 +1201,10 @@
         "Born to Die – The Paradise Edition",
         "Born to Die",
         "The Paradise Edition"
+      ],
+      [
+        "Paradise",
+        "Paradise EP"
       ]
     ],
     "explanation": "12 answers, including Born to Die, Ultraviolence, Norman Fucking Rockwell!, Lana Del Ray, Lust for Life, Did You Know That There's a Tunnel Under Ocean Blvd.",

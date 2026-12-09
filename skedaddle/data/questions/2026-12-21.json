@@ -156,7 +156,10 @@
       "Green",
       "Yellow",
       "Blue",
-      "White",
+      [
+        "White",
+        "Cue ball"
+      ],
       "Brown",
       "Pink"
     ],
@@ -371,7 +374,8 @@
       [
         "If God Is Willing and da Creek Don't Rise",
         "If God Is Willing and Da Creek Don't Rise"
-      ]
+      ],
+      "Megamind"
     ],
     "reject": [
       "The Contract",
@@ -501,7 +505,12 @@
         "untitled Ocean's Eleven prequel",
         "Oceans"
       ],
-      "I.C.U."
+      "I.C.U.",
+      "Peter Rabbit",
+      [
+        "Peter Rabbit 2: The Runaway",
+        "Peter Rabbit 2"
+      ]
     ],
     "reject": [
       "Ocean's 8",
@@ -719,6 +728,14 @@
       [
         "Frédéric François-Marsal",
         "François-Marsal"
+      ],
+      [
+        "Félix Gouin",
+        "Felix Gouin"
+      ],
+      [
+        "Léon Blum",
+        "Leon Blum"
       ]
     ],
     "explanation": "32 answers, including Charles de Gaulle, François Hollande, Emmanuel Macron, Nicolas Sarkozy, Jacques Chirac, Georges Pompidou.",
@@ -891,6 +908,10 @@
       [
         "Vermouth",
         "Dry vermouth"
+      ],
+      [
+        "Olive",
+        "Olives"
       ]
     ],
     "reject": [
@@ -1172,7 +1193,15 @@
         "Klaus Ferdinand Hasselmann",
         "K. F. Hasselmann",
         "Hasselmann"
-      ]
+      ],
+      "Max Planck",
+      "Max Born",
+      "Gustav Hertz",
+      [
+        "Ferdinand Braun",
+        "Karl Ferdinand Braun"
+      ],
+      "Hans Bethe"
     ],
     "explanation": "29 answers, including Albert Einstein, Erwin Schrödinger, Wilhelm Röntgen, Werner Heisenberg, Maria Goeppert Mayer, Philipp Lenard.",
     "source": "https://en.wikipedia.org/wiki/List_of_Nobel_laureates",
@@ -1245,9 +1274,18 @@
     "question": "One of the March sisters in Little Women",
     "answers": [
       "Amy",
-      "Meg",
-      "Jo",
-      "Beth"
+      [
+        "Meg",
+        "Margaret"
+      ],
+      [
+        "Jo",
+        "Josephine"
+      ],
+      [
+        "Beth",
+        "Elizabeth"
+      ]
     ],
     "explanation": "Meg, Jo, Beth and Amy.",
     "source": "https://en.wikipedia.org/wiki/Little_Women",
@@ -1343,7 +1381,9 @@
         "The Kekulé Problem",
         "Kekulé Problem"
       ],
-      "The Stonemason"
+      "The Stonemason",
+      "The Gardener's Son",
+      "The Counselor"
     ],
     "explanation": "15 answers, including The Road, Blood Meridian, No Country for Old Men, All the Pretty Horses, The Crossing, The Sunset Limited.",
     "source": "https://en.wikipedia.org/wiki/Cormac_McCarthy_bibliography",

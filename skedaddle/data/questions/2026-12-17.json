@@ -451,44 +451,6 @@
         "President Arthur",
         "Chester Alan Arthur",
         "Arthur"
-      ],
-      [
-        "Mr. Garrison",
-        "Herbert Garrison",
-        "Janet Garrison",
-        "Garrison"
-      ],
-      [
-        "Thor",
-        "Thor Odinson",
-        "Ultimate Thor"
-      ],
-      [
-        "General Joseph Colton",
-        "G.I. Joe",
-        "General Colton",
-        "Joe Colton",
-        "Joseph B. Colton",
-        "Colton"
-      ],
-      "Prez",
-      "Zartan",
-      [
-        "Doom 2099",
-        "Victor von Doom",
-        "2099"
-      ],
-      [
-        "Ed Kealty",
-        "Kealty"
-      ],
-      [
-        "President Robert L. Booth",
-        "Booth"
-      ],
-      [
-        "President Winthrop",
-        "Winthrop"
       ]
     ],
     "explanation": "54 answers, including Barack Obama, Donald Trump, Ronald Reagan, Abraham Lincoln, George W. Bush, Joe Biden.",
@@ -518,7 +480,9 @@
       "Isuzu",
       "Acura",
       "Daihatsu",
-      "Infiniti"
+      "Infiniti",
+      "Mitsuoka",
+      "Scion"
     ],
     "reject": [
       "Hyundai",
@@ -566,8 +530,34 @@
       ],
       "Peppa",
       "George",
-      "Grandpa Pig",
-      "Granny Pig"
+      [
+        "Grandpa Pig",
+        "Grandpa"
+      ],
+      [
+        "Granny Pig",
+        "Granny"
+      ],
+      [
+        "Evie Pig",
+        "Evie",
+        "Baby Evie"
+      ],
+      "Uncle Pig",
+      [
+        "Aunty Pig",
+        "Auntie Pig"
+      ],
+      [
+        "Chloé Pig",
+        "Cousin Chloé",
+        "Chloe"
+      ],
+      [
+        "Alexander Pig",
+        "Baby Alexander",
+        "Alexander"
+      ]
     ],
     "reject": [
       "Suzy Sheep",
@@ -586,7 +576,11 @@
     "category": "sport & games",
     "question": "A score in a game of tennis",
     "answers": [
-      "Love",
+      [
+        "Love",
+        "0",
+        "Zero"
+      ],
       [
         "Fifteen",
         "15"
@@ -600,7 +594,14 @@
         "40"
       ],
       "Deuce",
-      "Advantage"
+      [
+        "Advantage",
+        "Ad",
+        "Ad in",
+        "Ad out",
+        "Advantage in",
+        "Advantage out"
+      ]
     ],
     "reject": [
       "Ten",
@@ -632,7 +633,10 @@
       "Foxtrot",
       "Yankee",
       "Romeo",
-      "Alfa",
+      [
+        "Alfa",
+        "Alpha"
+      ],
       "Bravo",
       "Charlie",
       "Delta",
@@ -665,7 +669,8 @@
         "FRA",
         "French Republic",
         "Francia",
-        "République française"
+        "République française",
+        "French Guiana"
       ],
       [
         "Argentina",
@@ -986,7 +991,20 @@
         "Fatal Deception",
         "Mrs. Lee Harvey Oswald"
       ],
-      "Jeremy Hardy Gives Good Sex"
+      "Jeremy Hardy Gives Good Sex",
+      [
+        "Corpse Bride",
+        "Tim Burton's Corpse Bride"
+      ],
+      [
+        "Wallace & Gromit: The Curse of the Were-Rabbit",
+        "The Curse of the Were-Rabbit",
+        "Wallace and Gromit: The Curse of the Were-Rabbit"
+      ],
+      [
+        "Fantastic Mr. Fox",
+        "Fantastic Mr Fox"
+      ]
     ],
     "reject": [
       "Marie",
@@ -1142,7 +1160,8 @@
       ],
       [
         "Atal Bihari Vajpayee",
-        "Vajpayee"
+        "Vajpayee",
+        "Atal Vajpayee"
       ],
       [
         "Lal Bahadur Shastri",
@@ -1183,7 +1202,8 @@
       ],
       [
         "Inder Kumar Gujral",
-        "Gujral"
+        "Gujral",
+        "I. K. Gujral"
       ],
       [
         "V. P. Singh",
@@ -1193,7 +1213,8 @@
       [
         "H. D. Deve Gowda",
         "Haradanahalli Doddegowda Deve Gowda",
-        "Gowda"
+        "Gowda",
+        "Deve Gowda"
       ]
     ],
     "explanation": "15 answers, including Jawaharlal Nehru, Indira Gandhi, Narendra Modi, Manmohan Singh, Rajiv Gandhi, Atal Bihari Vajpayee.",
@@ -1520,7 +1541,8 @@
         "Le nozze di Figaro",
         "Marriage of Figaro",
         "K 492",
-        "K. 492"
+        "K. 492",
+        "Figaro"
       ],
       [
         "Così fan tutte",
@@ -1534,7 +1556,9 @@
         "Abduction from the Seraglio",
         "Il Seraglio",
         "K. 384",
-        "The Abduction from the Seraglio"
+        "The Abduction from the Seraglio",
+        "The Seraglio",
+        "Seraglio"
       ],
       [
         "Idomeneo",
@@ -1542,7 +1566,8 @@
       ],
       [
         "La clemenza di Tito",
-        "The Clemency of Titus"
+        "The Clemency of Titus",
+        "Clemenza di Tito"
       ],
       [
         "Bastien und Bastienne",
@@ -1610,10 +1635,7 @@
         "Der Stein der Weisen",
         "Die Zauberinsel"
       ],
-      "Alexandre et Roxane",
-      "Covid fan tutte",
-      "Il pesceballo",
-      "The Jewel Box"
+      "Alexandre et Roxane"
     ],
     "reject": [
       "Imeneo"

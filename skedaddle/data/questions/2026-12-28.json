@@ -61,11 +61,13 @@
       [
         "Andrew",
         "Prince Andrew",
-        "Andrew Mountbatten-Windsor"
+        "Andrew Mountbatten-Windsor",
+        "Duke of York"
       ],
       [
         "Anne",
-        "Princess Anne"
+        "Princess Anne",
+        "Princess Royal"
       ]
     ],
     "explanation": "Charles, Anne, Andrew and Edward.",
@@ -422,20 +424,44 @@
     "category": "words",
     "question": "A Romance language",
     "answers": [
-      "Spanish",
+      [
+        "Spanish",
+        "Castilian"
+      ],
       "Portuguese",
       "French",
       "Italian",
-      "Romanian",
-      "Catalan",
+      [
+        "Romanian",
+        "Moldovan"
+      ],
+      [
+        "Catalan",
+        "Valencian"
+      ],
       "Galician",
-      "Occitan",
+      [
+        "Occitan",
+        "Provençal"
+      ],
       "Romansh",
       "Sardinian",
       "Corsican",
       "Walloon",
       "Friulian",
-      "Aromanian"
+      "Aromanian",
+      "Ladin",
+      "Aragonese",
+      "Asturian",
+      "Neapolitan",
+      "Sicilian",
+      "Venetian",
+      [
+        "Franco-Provençal",
+        "Arpitan"
+      ],
+      "Dalmatian",
+      "Mirandese"
     ],
     "reject": [
       "Latin",
@@ -534,12 +560,16 @@
       "Northanger Abbey",
       "Sanditon",
       "The Watsons",
-      "Pride and Prejudice and Zombies",
       "The History of England",
       "The Beautifull Cassandra",
       [
         "Catharine, or The Bower",
         "Catherine, or The Bower"
+      ],
+      "Lady Susan",
+      [
+        "Love and Freindship",
+        "Love and Friendship"
       ]
     ],
     "explanation": "12 answers, including Pride and Prejudice, Sense and Sensibility, Emma, Persuasion, Mansfield Park, Northanger Abbey.",
@@ -604,7 +634,10 @@
         "Damn",
         "DAMN."
       ],
-      "Mr. Morale & the Big Steppers",
+      [
+        "Mr. Morale & the Big Steppers",
+        "Mr. Morale"
+      ],
       [
         "Section.80",
         "Section 80"
@@ -669,14 +702,6 @@
         "Kevin Spacey",
         "Kevin Spacey Fowler",
         "Spacey"
-      ],
-      [
-        "Roberto Benigni",
-        "Benigni",
-        "R. Benigni",
-        "R. R. Benigni",
-        "Roberto R. Benigni",
-        "Roberto Remigio Benigni"
       ],
       [
         "Jeff Bridges",

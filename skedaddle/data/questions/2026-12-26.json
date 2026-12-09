@@ -36,15 +36,30 @@
     "category": "history",
     "question": "A British monarch since 1900",
     "answers": [
-      "Elizabeth II",
+      [
+        "Elizabeth II",
+        "Queen Elizabeth II"
+      ],
       [
         "Charles III",
         "King Charles"
       ],
-      "George VI",
-      "George V",
-      "Edward VIII",
-      "Edward VII",
+      [
+        "George VI",
+        "King George VI"
+      ],
+      [
+        "George V",
+        "King George V"
+      ],
+      [
+        "Edward VIII",
+        "King Edward VIII"
+      ],
+      [
+        "Edward VII",
+        "King Edward VII"
+      ],
       [
         "Victoria",
         "Queen Victoria"
@@ -198,7 +213,9 @@
       "Emancipation",
       "Where the Day Takes You",
       "Welcome to Hollywood",
-      "Rockin' Through the Decades"
+      "Rockin' Through the Decades",
+      "Shark Tale",
+      "Spies in Disguise"
     ],
     "reject": [
       "Aftermath"
@@ -811,42 +828,6 @@
         "James Sherman",
         "James Schoolcraft Sherman",
         "Sherman"
-      ],
-      [
-        "Jack Ryan",
-        "Ryan"
-      ],
-      [
-        "Frank Underwood",
-        "Francis J. Underwood",
-        "Underwood"
-      ],
-      [
-        "Claire Underwood",
-        "Underwood"
-      ],
-      [
-        "Charles Logan",
-        "Logan"
-      ],
-      [
-        "John Hoynes",
-        "Senator John Hoynes",
-        "Vice President John Hoynes",
-        "Hoynes"
-      ],
-      [
-        "Selina Meyer",
-        "Meyer"
-      ],
-      [
-        "Hal Gardner",
-        "Gardner"
-      ],
-      [
-        "Bob Russell",
-        "Vice President Bob Russell",
-        "Russell"
       ]
     ],
     "reject": [
@@ -1050,7 +1031,22 @@
       "The Curious Republic of Gondour",
       "Hellfire Hotchkiss",
       "Mark Twain's Library of Humor",
-      "Old Times on the Mississippi"
+      "Old Times on the Mississippi",
+      "Life on the Mississippi",
+      [
+        "The Innocents Abroad",
+        "Innocents Abroad"
+      ],
+      [
+        "Personal Recollections of Joan of Arc",
+        "Joan of Arc"
+      ],
+      "Tom Sawyer Abroad",
+      [
+        "Autobiography of Mark Twain",
+        "Mark Twain's Autobiography"
+      ],
+      "Captain Stormfield's Visit to Heaven"
     ],
     "explanation": "43 answers, including The Adventures of Tom Sawyer, Adventures of Huckleberry Finn, The Prince and the Pauper, A Connecticut Yankee in King Arthur's Court, The Mysterious Stranger, Tom Sawyer, Detective.",
     "source": "https://en.wikipedia.org/wiki/Mark_Twain_bibliography",
@@ -1274,12 +1270,7 @@
       "The Albums",
       "The Complete Studio Recordings",
       "Live at Wembley Arena",
-      [
-        "Avengers: Age of Ultron",
-        "Age of Ultron"
-      ],
       "18 Hits",
-      "Thor",
       "The Best of ABBA",
       "Love Stories"
     ],

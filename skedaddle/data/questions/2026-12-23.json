@@ -165,7 +165,8 @@
         "Ringo Starr",
         "Richard Starkey",
         "Richard Henry Parkin Starkey",
-        "Starr"
+        "Starr",
+        "Ringo"
       ],
       [
         "Pete Best",
@@ -256,8 +257,15 @@
         "Oz"
       ],
       "Grain",
-      "Hundredweight",
-      "Ton",
+      [
+        "Hundredweight",
+        "cwt"
+      ],
+      [
+        "Ton",
+        "Long ton",
+        "Imperial ton"
+      ],
       [
         "Pound",
         "Lb"
@@ -265,7 +273,8 @@
       [
         "Dram",
         "Drachm"
-      ]
+      ],
+      "Quarter"
     ],
     "reject": [
       "Gram",
@@ -423,7 +432,8 @@
       [
         "Capillary",
         "Capillaries"
-      ]
+      ],
+      "Venule"
     ],
     "reject": [
       "Nerve"
@@ -470,7 +480,8 @@
       ],
       [
         "Canine",
-        "Eye tooth"
+        "Eye tooth",
+        "Cuspid"
       ],
       [
         "Molar",
@@ -890,7 +901,45 @@
         "Red Cabbages and Garlic",
         "Red Cabbages and Onions"
       ],
-      "Farm with Stacks of Peat"
+      "Farm with Stacks of Peat",
+      [
+        "Sunflowers",
+        "Vase with Fifteen Sunflowers",
+        "Vase with Twelve Sunflowers"
+      ],
+      [
+        "Bedroom in Arles",
+        "The Bedroom",
+        "Vincent's Bedroom in Arles"
+      ],
+      [
+        "Portrait of Dr. Gachet",
+        "Dr Gachet",
+        "Portrait of Doctor Gachet"
+      ],
+      [
+        "The Sower",
+        "Sower with Setting Sun"
+      ],
+      [
+        "A Wheatfield, with Cypresses",
+        "Wheat Field with Cypresses"
+      ],
+      "Olive Trees",
+      "The Zouave",
+      [
+        "L'Arlésienne",
+        "L'Arlesienne"
+      ],
+      [
+        "Langlois Bridge at Arles",
+        "The Langlois Bridge"
+      ],
+      [
+        "Portrait of the Postman Joseph Roulin",
+        "Joseph Roulin",
+        "The Postman"
+      ]
     ],
     "explanation": "123 answers, including The Starry Night, The Potato Eaters, Wheatfield with Crows, Irises, Café Terrace at Night, The Night Café.",
     "source": "https://en.wikipedia.org/wiki/List_of_works_by_Vincent_van_Gogh",
@@ -1414,18 +1463,21 @@
       ],
       [
         "Erskine Hamilton Childers",
-        "Childers"
+        "Childers",
+        "Erskine Childers"
       ],
       [
         "Patrick Hillery",
         "Patrick John \"Paddy\" Hillery",
         "Patrick John Hillery",
-        "Hillery"
+        "Hillery",
+        "Paddy Hillery"
       ],
       [
         "Cearbhall Ó Dálaigh",
         "Cearbhall O Dalaigh",
-        "Dálaigh"
+        "Dálaigh",
+        "Carroll O'Daly"
       ],
       [
         "Seán T. O'Kelly",

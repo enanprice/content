@@ -14,7 +14,13 @@
         "Messenger",
         "Facebook Messenger"
       ],
-      "Threads"
+      "Threads",
+      "Meta AI",
+      [
+        "Horizon Worlds",
+        "Meta Horizon Worlds"
+      ],
+      "Messenger Kids"
     ],
     "reject": [
       "TikTok",
@@ -41,7 +47,11 @@
       "16",
       "25",
       "36",
-      "49"
+      "49",
+      [
+        "0",
+        "Zero"
+      ]
     ],
     "reject": [
       "2",
@@ -108,15 +118,25 @@
     "category": "geography",
     "question": "A city in Wales",
     "answers": [
-      "Cardiff",
-      "Swansea",
+      [
+        "Cardiff",
+        "Caerdydd"
+      ],
+      [
+        "Swansea",
+        "Abertawe"
+      ],
       [
         "St Davids",
-        "St David's"
+        "St David's",
+        "Tyddewi"
       ],
       "Wrexham",
       "St Asaph",
-      "Newport",
+      [
+        "Newport",
+        "Casnewydd"
+      ],
       "Bangor"
     ],
     "reject": [
@@ -240,6 +260,17 @@
         "Ivy Florence Matsepe-Casaburri",
         "Ivy Matsepe Cassaburri",
         "Matsepe-Casaburri"
+      ],
+      [
+        "F. W. de Klerk",
+        "FW de Klerk",
+        "Frederik Willem de Klerk",
+        "de Klerk"
+      ],
+      [
+        "P. W. Botha",
+        "PW Botha",
+        "Pieter Willem Botha"
       ]
     ],
     "explanation": "Nelson Mandela, Thabo Mbeki, Jacob Zuma, Cyril Ramaphosa, Kgalema Motlanthe and Ivy Matsepe-Casaburri.",
@@ -406,7 +437,10 @@
     "category": "sport & games",
     "question": "A Grand Tour in cycling",
     "answers": [
-      "Tour de France",
+      [
+        "Tour de France",
+        "Le Tour"
+      ],
       [
         "Giro d'Italia",
         "Giro"
@@ -414,7 +448,8 @@
       [
         "Vuelta a España",
         "Vuelta",
-        "Tour of Spain"
+        "Tour of Spain",
+        "La Vuelta"
       ]
     ],
     "explanation": "The Tour de France, the Giro d'Italia and the Vuelta a España.",
@@ -748,7 +783,9 @@
       ],
       [
         "Niña",
-        "Nina"
+        "Nina",
+        "La Niña",
+        "Santa Clara"
       ],
       "Pinta"
     ],

@@ -169,20 +169,6 @@
         "BJ"
       ],
       [
-        "Mauritania",
-        "Agawej",
-        "Gannaar",
-        "Gànnaar",
-        "Islamic Republic of Mauritania",
-        "Mauretania",
-        "Moritani",
-        "Muritanya",
-        "Murutaane",
-        "MR",
-        "MRT",
-        "MTN"
-      ],
-      [
         "Burundi",
         "Gouvernement du Burundi",
         "Republic of Burundi",
@@ -440,7 +426,10 @@
         "Robert Catesby",
         "Catesby"
       ],
-      "John Wright",
+      [
+        "John Wright",
+        "Jack Wright"
+      ],
       [
         "Francis Tresham",
         "Tresham"
@@ -468,13 +457,17 @@
       ],
       [
         "Thomas Wintour",
-        "Thomas Winter"
+        "Thomas Winter",
+        "Tom Wintour"
       ],
       [
         "Robert Wintour",
         "Robert Winter"
       ],
-      "Christopher Wright"
+      [
+        "Christopher Wright",
+        "Kit Wright"
+      ]
     ],
     "reject": [
       "James I"
@@ -492,25 +485,42 @@
     "category": "sport & games",
     "question": "A member of the Addams Family",
     "answers": [
-      "Wednesday",
+      [
+        "Wednesday",
+        "Wednesday Addams"
+      ],
       [
         "Uncle Fester",
-        "Fester"
+        "Fester",
+        "Fester Addams"
       ],
       [
         "Cousin Itt",
         "Itt"
       ],
-      "Pugsley",
-      "Gomez",
-      "Morticia",
+      [
+        "Pugsley",
+        "Pugsley Addams"
+      ],
+      [
+        "Gomez",
+        "Gomez Addams"
+      ],
+      [
+        "Morticia",
+        "Morticia Addams"
+      ],
       [
         "Grandmama",
         "Granny",
         "Grandma"
       ],
       "Lurch",
-      "Thing"
+      "Thing",
+      [
+        "Pubert",
+        "Pubert Addams"
+      ]
     ],
     "explanation": "9 answers, including Wednesday, Uncle Fester, Cousin Itt, Pugsley, Gomez, Morticia.",
     "source": "https://en.wikipedia.org/wiki/The_Addams_Family",
@@ -601,18 +611,16 @@
       "A House to Let",
       "A Message from the Sea",
       "The Mudfog Papers",
-      "Folklore, legends and myths in Dombey and Son",
       "To Be Read at Dusk",
       "The Frozen Deep",
-      "Characters in Dombey and Son",
-      [
-        "Depiction of contemporary England in Dickens's Dombey and Son",
-        "Vision of Contemporary England in Dombey and Son"
-      ],
       [
         "Memoirs of Joseph Grimaldi",
         "Memoirs of Grimaldi"
-      ]
+      ],
+      "American Notes",
+      "Pictures from Italy",
+      "A Child's History of England",
+      "Master Humphrey's Clock"
     ],
     "reject": [
       "Black House"
@@ -659,12 +667,24 @@
       [
         "Irish",
         "Irish Gaelic",
-        "Gaelic"
+        "Gaelic",
+        "Gaeilge"
       ],
-      "Welsh",
+      [
+        "Welsh",
+        "Cymraeg"
+      ],
       "Breton",
-      "Cornish",
-      "Manx"
+      [
+        "Cornish",
+        "Kernewek"
+      ],
+      "Manx",
+      "Gaulish",
+      "Cumbric",
+      "Celtiberian",
+      "Galatian",
+      "Lepontic"
     ],
     "reject": [
       "Basque",
@@ -774,7 +794,8 @@
       "Mesosphere",
       "Ionosphere",
       "Thermosphere",
-      "Exosphere"
+      "Exosphere",
+      "Ozone layer"
     ],
     "reject": [
       "Biosphere",
@@ -930,7 +951,10 @@
       "4",
       "Lemonade",
       "Beyoncé",
-      "Renaissance",
+      [
+        "Renaissance",
+        "Act I: Renaissance"
+      ],
       [
         "Cowboy Carter",
         "Act II: Cowboy Carter"
@@ -948,7 +972,9 @@
         "Beyoncé: Platinum Edition",
         "Beyoncé – Platinum Edition",
         "Platinum Edition"
-      ]
+      ],
+      "Everything Is Love",
+      "Live at Wembley"
     ],
     "explanation": "11 answers, including I Am... Sasha Fierce, B'Day, Dangerously in Love, 4, Lemonade, Beyoncé.",
     "source": "https://en.wikipedia.org/wiki/Beyonc%C3%A9_discography",
@@ -1154,10 +1180,6 @@
         "Evil Dead II",
         "Evil Dead 2",
         "Evil Dead 2: Dead by Dawn"
-      ],
-      [
-        "Spider-Man in film",
-        "film adaptations of Spider-Man"
       ],
       "Send Help",
       [

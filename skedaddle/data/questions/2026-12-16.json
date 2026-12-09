@@ -184,6 +184,15 @@
         "FSM",
         "Fed. Sts. Micronesia",
         "Fed. Sts. of Micronesia"
+      ],
+      [
+        "Fiji",
+        "Republic of Fiji"
+      ],
+      [
+        "Vanuatu",
+        "Republic of Vanuatu",
+        "New Hebrides"
       ]
     ],
     "reject": [
@@ -404,7 +413,17 @@
       "Jonny Lee Miller",
       "Tom Baker",
       "Peter Cook",
-      "Nicol Williamson"
+      "Nicol Williamson",
+      "Robert Stephens",
+      "Douglas Wilmer",
+      "Nicholas Rowe",
+      "Ian Richardson",
+      "Richard Roxburgh",
+      "Clive Merrison",
+      "Edward Woodward",
+      "Stewart Granger",
+      "Arthur Wontner",
+      "Ronald Howard"
     ],
     "reject": [
       "Martin Freeman",
@@ -548,7 +567,10 @@
         "The Mirror Crack'd"
       ],
       "The Clocks",
-      "The Hollow",
+      [
+        "The Hollow",
+        "Murder After Hours"
+      ],
       "The Man in the Brown Suit",
       "A Pocket Full of Rye",
       [
@@ -560,10 +582,17 @@
         "The Sittaford Mystery",
         "The Murder At Hazelmoor"
       ],
-      "One, Two, Buckle My Shoe",
+      [
+        "One, Two, Buckle My Shoe",
+        "The Patriotic Murders",
+        "An Overdose of Death"
+      ],
       "At Bertram's Hotel",
       "A Caribbean Mystery",
-      "Sparkling Cyanide",
+      [
+        "Sparkling Cyanide",
+        "Remembered Death"
+      ],
       "Peril at End House",
       "Dead Man's Folly",
       "The Moving Finger",
@@ -578,7 +607,10 @@
       "The Seven Dials Mystery",
       "The Secret Adversary",
       "Third Girl",
-      "Murder Is Easy",
+      [
+        "Murder Is Easy",
+        "Easy to Kill"
+      ],
       [
         "The Thirteen Problems",
         "The Thursday Club Murders"
@@ -594,19 +626,31 @@
         "The Labours of Hercules",
         "The Labors of Hercules"
       ],
-      "Mrs McGinty's Dead",
+      [
+        "Mrs McGinty's Dead",
+        "Blood Will Tell"
+      ],
       "Towards Zero",
-      "Hickory Dickory Dock",
+      [
+        "Hickory Dickory Dock",
+        "Hickory Dickory Death"
+      ],
       "The Pale Horse",
       "Nemesis",
       "Endless Night",
       "Ordeal by Innocence",
-      "Destination Unknown",
+      [
+        "Destination Unknown",
+        "So Many Steps to Death"
+      ],
       "Poirot Investigates",
       "By the Pricking of My Thumbs",
       "The Adventure of the Christmas Pudding",
       "Postern of Fate",
-      "Poirot's Early Cases",
+      [
+        "Poirot's Early Cases",
+        "Hercule Poirot's Early Cases"
+      ],
       [
         "The Hound of Death",
         "The Hound of Death and Other Stories"
@@ -669,7 +713,14 @@
         "The Adventures of the Clapham Cook"
       ],
       "The Scoop and Behind the Screen",
-      "The Mousetrap and Other Plays"
+      "The Mousetrap and Other Plays",
+      "Death Comes as the End",
+      [
+        "An Autobiography",
+        "Agatha Christie: An Autobiography"
+      ],
+      "Giant's Bread",
+      "The Rose and the Yew Tree"
     ],
     "reject": [
       "The Chimes",
@@ -784,16 +835,48 @@
     "category": "history",
     "question": "A dynasty of imperial China",
     "answers": [
-      "Song",
+      [
+        "Song",
+        "Northern Song",
+        "Southern Song"
+      ],
       "Qin",
-      "Han",
-      "Jin",
+      [
+        "Han",
+        "Western Han",
+        "Eastern Han"
+      ],
+      [
+        "Jin",
+        "Western Jin",
+        "Eastern Jin"
+      ],
       "Sui",
       "Tang",
       "Yuan",
       "Ming",
       "Qing",
-      "Xin"
+      "Xin",
+      "Liao",
+      [
+        "Western Xia",
+        "Xi Xia"
+      ],
+      "Northern Wei",
+      [
+        "Cao Wei",
+        "Wei"
+      ],
+      [
+        "Shu Han",
+        "Shu"
+      ],
+      [
+        "Eastern Wu",
+        "Wu"
+      ],
+      "Liang",
+      "Chen"
     ],
     "reject": [
       "Shogun",
@@ -932,7 +1015,11 @@
     "category": "history",
     "question": "A Plantagenet king of England",
     "answers": [
-      "Edward I",
+      [
+        "Edward I",
+        "Longshanks",
+        "Edward Longshanks"
+      ],
       "Edward III",
       "Edward II",
       "Edward IV",
@@ -946,10 +1033,14 @@
       ],
       [
         "John",
-        "King John"
+        "King John",
+        "John Lackland"
       ],
       "Richard II",
-      "Henry IV",
+      [
+        "Henry IV",
+        "Henry Bolingbroke"
+      ],
       "Henry V",
       "Henry VI",
       "Richard III"

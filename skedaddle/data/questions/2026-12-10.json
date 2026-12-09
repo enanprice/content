@@ -161,7 +161,8 @@
         "His Grace the Duker of Wellington",
         "Nosey",
         "Lord Wellington",
-        "Wellesley"
+        "Wellesley",
+        "Arthur Wellesley"
       ],
       [
         "William Ewart Gladstone",
@@ -321,7 +322,8 @@
         "Lord John Russell",
         "Earl of Russell",
         "Lord Russell",
-        "Russell"
+        "Russell",
+        "John Russell"
       ],
       [
         "George Hamilton-Gordon, 4th Earl of Aberdeen",
@@ -355,14 +357,16 @@
         "Earl of Derby",
         "Lord Derby",
         "Derby",
-        "Smith-Stanley"
+        "Smith-Stanley",
+        "Edward Smith-Stanley"
       ],
       [
         "Spencer Compton, 1st Earl of Wilmington",
         "Earl of Wilmington",
         "Lord Wilmington",
         "Wilmington",
-        "Compton"
+        "Compton",
+        "Spencer Compton"
       ],
       [
         "Thomas Pelham-Holles, 1st Duke of Newcastle",
@@ -383,7 +387,8 @@
         "Lord Liverpool",
         "Earl of Liverpool",
         "Liverpool",
-        "Jenkinson"
+        "Jenkinson",
+        "Robert Jenkinson"
       ],
       [
         "John Stuart, 3rd Earl of Bute",
@@ -406,7 +411,8 @@
         "The Earl Grey",
         "Earl of Grey",
         "Lord Grey",
-        "Grey"
+        "Grey",
+        "Charles Grey"
       ],
       [
         "Archibald Primrose, 5th Earl of Rosebery",
@@ -427,7 +433,8 @@
         "Lord Melbourne",
         "Viscount Melbourne",
         "Melbourne",
-        "Lamb"
+        "Lamb",
+        "William Lamb"
       ],
       [
         "Henry Addington",
@@ -451,7 +458,8 @@
         "Duke of Portland",
         "Lord Portland",
         "Portland",
-        "Cavendish-Bentinck"
+        "Cavendish-Bentinck",
+        "William Cavendish-Bentinck"
       ],
       [
         "Charles Watson-Wentworth, 2nd Marquess of Rockingham",
@@ -500,18 +508,13 @@
         "Lord Goderich",
         "Viscount Goderich",
         "Goderich",
-        "Robinson"
+        "Robinson",
+        "Frederick Robinson",
+        "Frederick John Robinson"
       ],
       [
         "Francis Urquhart",
         "Urquhart"
-      ],
-      [
-        "Basil Feilding, 6th Earl of Denbigh",
-        "Earl of Denbigh",
-        "Lord Denbigh",
-        "Denbigh",
-        "Feilding"
       ],
       [
         "Harriet Jones",
@@ -520,10 +523,6 @@
       [
         "Jim Hacker",
         "Hacker"
-      ],
-      [
-        "Judge McGruder",
-        "McGruder"
       ]
     ],
     "reject": [
@@ -610,7 +609,10 @@
     "question": "A type of quadrilateral",
     "answers": [
       "Square",
-      "Rectangle",
+      [
+        "Rectangle",
+        "Oblong"
+      ],
       "Kite",
       [
         "Rhombus",
@@ -620,6 +622,10 @@
       [
         "Trapezium",
         "Trapezoid"
+      ],
+      [
+        "Arrowhead",
+        "Dart"
       ]
     ],
     "reject": [
@@ -755,7 +761,13 @@
       "Notes on Nationalism",
       "Critical Essays",
       "Decline of the English Murder",
-      "Inside the Whale and Other Essays"
+      "Inside the Whale and Other Essays",
+      [
+        "The Road to Wigan Pier",
+        "Road to Wigan Pier"
+      ],
+      "The Lion and the Unicorn",
+      "Such, Such Were the Joys"
     ],
     "explanation": "16 answers, including Nineteen Eighty-Four, Animal Farm, Homage to Catalonia, Down and Out in Paris and London, Burmese Days, Coming Up for Air.",
     "source": "https://en.wikipedia.org/wiki/George_Orwell_bibliography",
@@ -918,7 +930,17 @@
         "Zoolander: Super Model",
         "Super Model"
       ],
-      "Working Tra$h"
+      "Working Tra$h",
+      "Madagascar",
+      [
+        "Madagascar: Escape 2 Africa",
+        "Madagascar 2"
+      ],
+      [
+        "Madagascar 3: Europe's Most Wanted",
+        "Madagascar 3"
+      ],
+      "Megamind"
     ],
     "reject": [
       "Heartbreakers"
@@ -965,7 +987,10 @@
         "Sybil Fawlty",
         "Sybil"
       ],
-      "Polly",
+      [
+        "Polly",
+        "Polly Sherman"
+      ],
       [
         "Major Gowen",
         "The Major",
@@ -973,7 +998,14 @@
       ],
       "Manuel",
       "Miss Tibbs",
-      "Miss Gatsby"
+      "Miss Gatsby",
+      "Mrs Richards",
+      "Lord Melbury",
+      "Kurt",
+      [
+        "O'Reilly",
+        "Mr O'Reilly"
+      ]
     ],
     "explanation": "Basil, Sybil, Polly and Manuel, plus the Major and the two old ladies.",
     "source": "https://en.wikipedia.org/wiki/Fawlty_Towers",
@@ -1009,7 +1041,11 @@
     "answers": [
       "Swimming",
       "Fencing",
-      "Running",
+      [
+        "Running",
+        "Laser run",
+        "Laser-run"
+      ],
       [
         "Show jumping",
         "Riding",
@@ -1314,7 +1350,8 @@
         "Taprobane",
         "Srilanka",
         "Democratic Socialist Republic of Sri Lanka"
-      ]
+      ],
+      "India"
     ],
     "explanation": "Singapore and Sri Lanka.",
     "source": "https://en.wikipedia.org/wiki/Tamil_language",
@@ -1349,6 +1386,11 @@
         "Seamus Heaney",
         "Seamus Justin Heaney",
         "Heaney"
+      ],
+      [
+        "W. B. Yeats",
+        "William Butler Yeats",
+        "WB Yeats"
       ]
     ],
     "explanation": "George Bernard Shaw, Samuel Beckett and Seamus Heaney.",

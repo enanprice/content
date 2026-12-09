@@ -481,6 +481,14 @@
         "Palestine",
         "State of Palestine",
         "PSE"
+      ],
+      [
+        "Georgia",
+        "Sakartvelo"
+      ],
+      [
+        "Cyprus",
+        "Republic of Cyprus"
       ]
     ],
     "reject": [
@@ -597,7 +605,18 @@
         "The Infant Christ and Saint John Embracing",
         "Holy Infants Embracing"
       ],
-      "Head of Christ"
+      "Head of Christ",
+      [
+        "The Last Supper",
+        "Last Supper",
+        "Il Cenacolo",
+        "L'Ultima Cena"
+      ],
+      [
+        "Virgin of the Rocks",
+        "Madonna of the Rocks",
+        "The Virgin of the Rocks"
+      ]
     ],
     "reject": [
       "Bardi Madonna",
@@ -1111,6 +1130,13 @@
         "FSM",
         "Fed. Sts. Micronesia",
         "Fed. Sts. of Micronesia"
+      ],
+      [
+        "United States",
+        "USA",
+        "US",
+        "America",
+        "United States of America"
       ]
     ],
     "reject": [
@@ -1398,6 +1424,11 @@
       [
         "Drew: The Man Behind the Poster",
         "The Man Behind the Poster"
+      ],
+      [
+        "Star Wars: The Rise of Skywalker",
+        "The Rise of Skywalker",
+        "Star Wars: Episode IX – The Rise of Skywalker"
       ]
     ],
     "reject": [
@@ -1422,7 +1453,10 @@
     "category": "maths & logic",
     "question": "A type of triangle",
     "answers": [
-      "Equilateral",
+      [
+        "Equilateral",
+        "Equiangular"
+      ],
       "Isosceles",
       "Scalene",
       [
@@ -1431,8 +1465,15 @@
         "Right angle",
         "Right-angle"
       ],
-      "Acute",
-      "Obtuse"
+      [
+        "Acute",
+        "Acute-angled"
+      ],
+      [
+        "Obtuse",
+        "Obtuse-angled"
+      ],
+      "Oblique"
     ],
     "reject": [
       "Square",
@@ -1451,7 +1492,10 @@
     "category": "geography",
     "question": "One of the Balearic Islands",
     "answers": [
-      "Ibiza",
+      [
+        "Ibiza",
+        "Eivissa"
+      ],
       [
         "Menorca",
         "Minorca"
@@ -1461,7 +1505,11 @@
         "Majorca",
         "Mallorca"
       ],
-      "Cabrera"
+      "Cabrera",
+      [
+        "Dragonera",
+        "Sa Dragonera"
+      ]
     ],
     "reject": [
       "Tenerife",
@@ -1484,7 +1532,13 @@
     "answers": [
       "Electron",
       "Proton",
-      "Neutron"
+      "Neutron",
+      [
+        "Quark",
+        "Up quark",
+        "Down quark"
+      ],
+      "Nucleon"
     ],
     "reject": [
       "Photon",
@@ -1752,7 +1806,13 @@
         "Betty White: A Celebration",
         "Betty White",
         "A Celebration"
-      ]
+      ],
+      [
+        "The Lego Movie",
+        "Lego Movie"
+      ],
+      "March of the Penguins",
+      "57 Seconds"
     ],
     "reject": [
       "Contact",
@@ -1795,7 +1855,13 @@
       "The Mortal Immortal",
       "The Evil Eye",
       "Transformation",
-      "Ferdinando Eboli"
+      "Ferdinando Eboli",
+      "History of a Six Weeks' Tour",
+      "Rambles in Germany and Italy",
+      [
+        "Maurice",
+        "Maurice, or the Fisher's Cot"
+      ]
     ],
     "reject": [
       "Matilda"
@@ -1905,7 +1971,10 @@
       "Oslo",
       [
         "Milan",
-        "Milano"
+        "Milano",
+        "Milan Cortina",
+        "Milano Cortina",
+        "Milan-Cortina"
       ],
       "Sarajevo",
       "Vancouver",
@@ -1968,7 +2037,10 @@
         "Inclined plane",
         "Ramp"
       ],
-      "Wheel and axle"
+      [
+        "Wheel and axle",
+        "Wheel"
+      ]
     ],
     "reject": [
       "Gear"
@@ -2141,8 +2213,14 @@
     "answers": [
       "Blood",
       "Phlegm",
-      "Yellow bile",
-      "Black bile"
+      [
+        "Yellow bile",
+        "Choler"
+      ],
+      [
+        "Black bile",
+        "Melancholy"
+      ]
     ],
     "explanation": "Blood, yellow bile, black bile and phlegm.",
     "source": "https://en.wikipedia.org/wiki/Humorism",
