@@ -206,11 +206,12 @@ Players found the order wrong: "A book by Jane Austen" came second on 9 December
 - **Surnames count.** For questions about people, a surname on its own is accepted when no other answer shares it ("Gilmour", but not "Gallagher").
 - **Answer lists checked by AI.** Every question from 9 December, and the practice pool, was audited by AI for missing right answers and common alternative names. A second, independent AI pass verified each proposal, and only additions both passes agreed on were added.
 
-## 14. Rated for teenagers, and no giveaways (from 10 December)
+## 14. Rated for teenagers, no giveaways, no repeats (10 December, reset)
 
 The 18-to-35 ratings still put questions in the wrong order for the people actually playing, who are at school. The Bennet sisters came 17th, but they were harder than the middle-ear bones in 19th, which every GCSE pupil has learned.
 
-- **Re-rated.** All 1,213 questions were rated again by three independent AI raters, each picturing a UK pupil aged 14, 16 or 17. Every day from 10 December was re-dealt on the new ratings. 9 December was left alone because people are playing it. The bank now runs to 31 December.
+- **Re-rated.** All 1,213 questions were rated again by three independent AI raters, each picturing a UK pupil aged 14, 16 or 17. Every day from 10 December was re-dealt on the new ratings, and runs saved for 10 December are cleared once per browser.
+- **No repeats, ever.** The first teen deal put an Oasis album on 9 December and an Oasis member on the 10th, and the Bennet sisters before a Jane Austen book. Now no subject appears on two days ("Oasis", "Pride and Prejudice"). Two questions also count as repeats when nearly all of one's answers answer the other (Labour PMs inside UK PMs), or when one names an answer to the other. Themes count too: "car maker", "prime minister", "chemical element" and the like appear once, ever. Formats such as "A country that borders…" or "A film starring…" still recur, always with a new subject. 167 near-duplicates were dropped from the pool, so the bank now runs to 23 December.
 - **No giveaways.** Two questions on the same day can no longer share an answer when either has twelve answers or fewer. On 9 December "A book in The Chronicles of Narnia" (round 7) hands you "A book by C. S. Lewis" (round 12). That can't happen on later days.
 - **Leaderboard ready.** The game, a Cloudflare server and a site build for a daily top 10 with a percentile chart are written and tested. They are not live yet: they're waiting on a Cloudflare account.
 
@@ -227,7 +228,7 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 - Typed answers are harder than multiple choice. Expect fewer escapes and more "I knew that!" moments. If players feel cheated, the first things to tune are the `accept` lists and the brutal-tier questions, not the matcher's tolerance.
 - Generated lists are as complete as Wikidata plus the fixes. A missing film or album means a right answer marked wrong; a wrong one Wikidata includes (Planes as a Pixar film) is accepted. Both are fixed in `scripts/bank/fixes.js`, and `/admin` is where reports would show up.
 - Lists that can change (filmographies, band line-ups, office holders) are correct as of December 2026; rebuild the bank occasionally.
-- The bank covers the days to 31 December 2026. The limit is no longer the size of the bank but the supply of non-film, non-geography questions: the category caps stop a day filling up with directors. Every 20 hand-written lists outside film and music add roughly 4 days. Add them and run the two bank scripts before it runs out; if it does run out, the game falls back to reusing finished days rather than breaking.
+- The bank covers the days to 23 December 2026, and every new day needs questions on subjects and themes not used before. The limit is no longer the size of the bank but the supply of non-film, non-geography questions: the category caps stop a day filling up with directors. Every 20 hand-written lists outside film and music add roughly 4 days. Add them and run the two bank scripts before it runs out; if it does run out, the game falls back to reusing finished days rather than breaking.
 - The matcher is English-only: number words, plurals and articles are English rules.
 - Question difficulty before launch rests on two loose proxies (answer word frequency and topic pageviews) plus my judgement, and the freshness check only catches clichés that reuse the same answer and some of the same words. Until a few hundred people have played, the order of chambers 6–15 especially is an educated guess.
 

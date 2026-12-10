@@ -15,7 +15,9 @@
 //    than some days getting all the easy questions in a tier.
 // 3. Variety. No day gets more than two questions from the same family (two "A country that
 //    borders..."), more than its cap from one category, two about the same subject, or two that share
-//    an answer when either has twelve or fewer (one would give the other away).
+//    an answer when either has twelve or fewer (one would give the other away). And nothing comes back
+//    ever: no subject twice on any two days, no two questions that mostly share answers. A theme
+//    ("car maker", "prime minister") stays at least a week away from itself.
 // 4. Practice. data/practice.json is a pool, not a day: the questions already in it stay (re-tiered
 //    by their current rating), and up to PRACTICE_EXTRA of the questions no day used join it, spread
 //    across the ratings. Practice questions never appear on a day.
@@ -131,6 +133,88 @@ for (let [fam, qs] of byFamily) {
 
 const eligible = [...chosen];
 
+// ---------- which questions repeat each other ----------
+// Two questions on one day mustn't share an answer when either has only a handful: "A book in The
+// Chronicles of Narnia" in round 7 hands you round 12's "A book by C. S. Lewis".
+const forms = new Map();
+const formsOf = q => {
+  if (!forms.has(q.id)) forms.set(q.id, new Set(q.answers.flatMap(a => [a].flat()).map(norm)));
+  return forms.get(q.id);
+};
+const givesAway = (a, b) => {
+  if (Math.min(a.answers.length, b.answers.length) > 12) return false;
+  const fb = formsOf(b);
+  for (const f of formsOf(a)) if (fb.has(f)) return true;
+  return false;
+};
+// Nor does a subject ever come back, on any day: an Oasis album one day and an Oasis member another,
+// the Bennet sisters then a Jane Austen book, Labour prime ministers after UK prime ministers.
+const canons = new Map();
+const canon = q => { if (!canons.has(q.id)) canons.set(q.id, q.answers.map(a => [a].flat().map(norm))); return canons.get(q.id); };
+const answerIn = (a, b) => {
+  const qa = " " + norm(a.question) + " ";
+  for (const f of formsOf(b)) if (f.length >= 10 && f.includes(" ") && qa.includes(" " + f + " ")) return true;
+  return false;
+};
+// Country names, to tell list questions apart: two lists of countries share members all the time
+// without being the same question.
+const COUNTRIES = new Set();
+const isTopic = q => /^an? (country|nation)\b/i.test(q.question);
+const loadCountries = qs => { for (const q of qs) if (isTopic(q)) for (const fs of canon(q)) COUNTRIES.add(fs[0]); };
+const mostlyCountries = q => canon(q).filter(fs => COUNTRIES.has(fs[0])).length >= q.answers.length / 2;
+const repeats = (a, b) => {
+  const sa = subject(a);
+  if ((sa === subject(b) && !/^(\d{4}s?|\d+(st|nd|rd|th) century)$/.test(sa)) || norm(a.question) === norm(b.question)) return true;
+  // One question's answers (nearly) all answer the other: Labour PMs inside UK PMs, Charles's children
+  // inside the Queen's grandchildren.
+  const [small, big] = a.answers.length <= b.answers.length ? [a, b] : [b, a];
+  if (small.answers.length >= 2 && !mostlyCountries(small)) {
+    const forms = formsOf(big);
+    const hits = canon(small).filter(fs => fs.some(f => forms.has(f))).length;
+    if (hits / small.answers.length >= 0.8) return true;
+  }
+  return answerIn(a, b) || answerIn(b, a);
+};
+const subject = q => norm((q.question.match(/(?:by|of|borders|starring|in|through|where) (.+)$/) || [])[1] || q.id).replace(/^the /, "");
+// Every day already on file (all before `first`, since later ones are left alone and so held back).
+const before = dayFiles.filter(f => f.slice(0, 10) < first).flatMap(f => JSON.parse(readFileSync(join(DATA, "questions", f), "utf8")));
+loadCountries([...before, ...bank]);
+
+// Themes, as opposed to formats: two-word phrases that a few questions share ("car maker", "prime
+// minister", "chemical element"). Phrases in more than THEME_MAX questions are formats ("country
+// borders", "film starring") and can come back. The pool keeps at most THEME_POOL questions of a theme,
+// and on the days a theme stays at least THEME_GAP days away from itself.
+const THEME_MAX = 12, THEME_GAP = 7, THEME_POOL = 1;
+const STOP = new Set("a an the of in on for to by with that which who whose as its and or from since before after between is was has have one any s".split(" "));
+const pairsOf = q => {
+  const w = norm(q.question).split(" ").filter(x => !STOP.has(x) && !/^\d+s?$/.test(x));
+  return new Set(w.slice(1).map((x, i) => `${w[i]} ${x}`));
+};
+const themeCount = new Map();
+for (const q of [...before, ...bank]) for (const p of pairsOf(q)) themeCount.set(p, (themeCount.get(p) || 0) + 1);
+const themesOf = q => [...pairsOf(q)].filter(p => themeCount.get(p) <= THEME_MAX);
+const sameTheme = (a, b) => { const ta = themesOf(a); return themesOf(b).some(p => ta.includes(p)); };
+const beforeByDay = dayFiles.filter(f => f.slice(0, 10) < first).map(f => [f.slice(0, 10), JSON.parse(readFileSync(join(DATA, "questions", f), "utf8"))]);
+const themeNear = (d, q) => plan.some((p, e) => Math.abs(e - d) <= THEME_GAP && p.some(x => sameTheme(x, q))) ||
+  beforeByDay.some(([date, qs]) => d + 1 + Math.round((Date.parse(first) - Date.parse(date)) / 864e5) - 1 <= THEME_GAP && qs.some(x => sameTheme(x, q)));
+// ---------- no repeats, ever ----------
+// One question per subject across every day: drop anything that repeats a day already on file, then keep
+// one of each group of questions that repeat each other (picked by a seeded shuffle, so no tier is favoured).
+{
+  const kept = [];
+  const themes = new Map();
+  for (const q of before) for (const t of themesOf(q)) themes.set(t, (themes.get(t) || 0) + 1);
+  for (const q of seededShuffle(chosen, `${first}|unique`)) {
+    if (before.some(x => repeats(x, q)) || kept.some(x => repeats(x, q))) continue;
+    const ts = themesOf(q);
+    if (ts.some(t => (themes.get(t) || 0) >= THEME_POOL)) continue;
+    for (const t of ts) themes.set(t, (themes.get(t) || 0) + 1);
+    kept.push(q);
+  }
+  console.log(`No repeats: ${chosen.length - kept.length} questions dropped for repeating a subject or crowding a theme, ${kept.length} left.`);
+  chosen = kept;
+}
+
 // ---------- how many days the bank can fill ----------
 // A family can't put more than MAX_PER_FAMILY questions on a day, nor a category more than its cap,
 // so trim each to what the days can take (keeping a spread from best to least known), then recount.
@@ -174,22 +258,10 @@ for (const t of TIERS) {
 const unused = gen.length - at + hand.length - TIERS.reduce((n, t) => n + Math.min(handCount[t], need), 0);
 
 // ---------- deal the days ----------
-// Two questions on one day mustn't share an answer when either has only a handful: "A book in The
-// Chronicles of Narnia" in round 7 hands you round 12's "A book by C. S. Lewis".
-const forms = new Map();
-const formsOf = q => {
-  if (!forms.has(q.id)) forms.set(q.id, new Set(q.answers.flatMap(a => [a].flat()).map(norm)));
-  return forms.get(q.id);
-};
-const givesAway = (a, b) => {
-  if (Math.min(a.answers.length, b.answers.length) > 12) return false;
-  const fb = formsOf(b);
-  for (const f of formsOf(a)) if (fb.has(f)) return true;
-  return false;
-};
-const subject = q => norm((q.question.match(/(?:by|of|borders|starring|in|through|where) (.+)$/) || [])[1] || q.id).replace(/^the /, "");
 const plan = Array.from({ length: days }, () => []);
+const near = d => [...before, ...plan.flatMap((p, e) => e === d ? [] : p)];
 let relaxed = 0;
+const repeated = [];
 for (const t of TIERS) {
   const qs = tiers[t].slice(0, days * PER_TIER);
   for (let b = 0; b < PER_TIER; b++) {
@@ -197,7 +269,8 @@ for (const t of TIERS) {
     for (const d of seededShuffle([...Array(days).keys()], `${first}|${t}|${b}|days`)) {
       const day = plan[d];
       const ok = q => (q.family === "hand" || day.filter(x => x.family === q.family).length < MAX_PER_FAMILY) &&
-        day.filter(x => x.category === q.category).length < MAX_PER_CATEGORY(q.category) && !day.some(x => subject(x) === subject(q) || givesAway(x, q));
+        day.filter(x => x.category === q.category).length < MAX_PER_CATEGORY(q.category) && !day.some(x => subject(x) === subject(q) || givesAway(x, q)) &&
+        !near(d).some(x => repeats(x, q)) && !themeNear(d, q);
       let i = band.findIndex(ok);
       if (i < 0) {
         // Swap with an earlier day's pick from this band that fits here, if that day can take one we have left.
@@ -206,7 +279,8 @@ for (const t of TIERS) {
           if (e === d || !other[k] || other[k].band !== `${t}${b}` || !ok(other[k])) continue;
           const rest = other.slice(0, -1);
           const j = band.findIndex(q => (q.family === "hand" || rest.filter(x => x.family === q.family).length < MAX_PER_FAMILY) &&
-            rest.filter(x => x.category === q.category).length < MAX_PER_CATEGORY(q.category) && !rest.some(x => subject(x) === subject(q) || givesAway(x, q)));
+            rest.filter(x => x.category === q.category).length < MAX_PER_CATEGORY(q.category) && !rest.some(x => subject(x) === subject(q) || givesAway(x, q)) &&
+            !near(e).some(x => repeats(x, q)) && !themeNear(e, q));
           if (j >= 0) { const mine = other[k]; other[k] = { ...band[j], band: `${t}${b}` }; band.splice(j, 1); band.push(mine); i = band.length - 1; }
         }
       }
@@ -214,9 +288,10 @@ for (const t of TIERS) {
         // Nothing fits every rule: break the mildest one. A crowded category is better than a
         // third question of one family, which is better than the same subject twice.
         const cost = q => (q.family !== "hand" && day.filter(x => x.family === q.family).length >= MAX_PER_FAMILY ? 10 : 0) +
-          Math.max(0, day.filter(x => x.category === q.category).length + 1 - MAX_PER_CATEGORY(q.category)) + (day.some(x => subject(x) === subject(q)) ? 100 : 0) + (day.some(x => givesAway(x, q)) ? 30 : 0);
+          Math.max(0, day.filter(x => x.category === q.category).length + 1 - MAX_PER_CATEGORY(q.category)) + (day.some(x => subject(x) === subject(q)) ? 100 : 0) + (day.some(x => givesAway(x, q)) ? 30 : 0) + (near(d).some(x => repeats(x, q)) ? 1000 : 0) + (themeNear(d, q) ? 500 : 0);
         i = band.reduce((best, q, k) => cost(q) < cost(band[best]) ? k : best, 0);
         relaxed++;
+        if (cost(band[i]) >= 1000) repeated.push(`${addDays(first, d)}: ${band[i].question}`);
       }
       day.push({ ...band[i], band: `${t}${b}` });
       band.splice(i, 1);
@@ -304,3 +379,4 @@ for (const t of TIERS) {
   console.log(`  ${t.padEnd(6)} familiarity ${Math.min(...fs).toFixed(2)}-${Math.max(...fs).toFixed(2)}, ${Math.min(handCount[t], need)} placed by hand`);
 }
 if (relaxed) console.log(`  ${relaxed} picks had to break a variety rule.`);
+if (repeated.length) console.log(`  ${repeated.length} picks repeat an earlier subject (deal fewer days to avoid):\n    ${repeated.join("\n    ")}`);

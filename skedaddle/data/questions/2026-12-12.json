@@ -4,21 +4,465 @@
     "date": "2026-12-12",
     "round": 1,
     "difficulty": "easy",
-    "category": "food & drink",
-    "question": "An ingredient in a BLT",
+    "category": "geography",
+    "question": "A country in Europe",
     "answers": [
-      "Tomato",
-      "Lettuce",
-      "Bacon"
+      [
+        "Turkey",
+        "Türkiye",
+        "Turkiye",
+        "TR",
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "TUR"
+      ],
+      [
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
+      ],
+      [
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
+      ],
+      [
+        "Italy",
+        "Italia",
+        "ITA",
+        "Italian Republic",
+        "Republic of Italy",
+        "IT"
+      ],
+      [
+        "Germany",
+        "Federal Republic of Germany",
+        "FRG",
+        "BRD",
+        "DE",
+        "DEU",
+        "GER"
+      ],
+      [
+        "Finland",
+        "Suomi",
+        "Finnia",
+        "Land of Thousand Lakes",
+        "Republic of Finland",
+        "Republiken Finland",
+        "Suomen tasavalta",
+        "FI",
+        "FIN"
+      ],
+      [
+        "Spain",
+        "ES",
+        "Kingdom of Spain",
+        "ESP"
+      ],
+      [
+        "United Kingdom",
+        "UK",
+        "Britain",
+        "Great Britain",
+        "Northern Ireland",
+        "GB",
+        "GBR",
+        "G. B.",
+        "G. B. R.",
+        "G.B.",
+        "G.B.R.",
+        "U. K.",
+        "U.K.",
+        "the UK",
+        "the United Kingdom",
+        "G B",
+        "Great Britain and Northern Ireland",
+        "U K"
+      ],
+      [
+        "Norway",
+        "NOR",
+        "NO",
+        "Kingdom of Norway"
+      ],
+      [
+        "Poland",
+        "POL",
+        "Polonia",
+        "Republic of Poland",
+        "PL"
+      ],
+      [
+        "Ukraine",
+        "Ukrainia",
+        "Ukraina",
+        "Ukr.",
+        "Ukraïna",
+        "UA",
+        "UKR"
+      ],
+      [
+        "Switzerland",
+        "Swiss",
+        "CH",
+        "Confoederatio Helvetica",
+        "SUI",
+        "Swiss Confederation",
+        "CHE",
+        "Schweizerische Eidgenossenschaft"
+      ],
+      [
+        "Albania",
+        "AL",
+        "Republic of Albania",
+        "People's Republic of Albania",
+        "People's Socialist Republic of Albania",
+        "Republika Popullore e Shqiperise",
+        "Republika Popullore Socialiste e Shqiperise",
+        "Shqipërisë",
+        "ALB",
+        "Republika e Shqipërisë"
+      ],
+      [
+        "Belgium",
+        "BEL",
+        "BE",
+        "Kingdom of Belgium"
+      ],
+      [
+        "Greece",
+        "GR",
+        "Hellas",
+        "Hellenic Republic",
+        "Greek Republic",
+        "GRC",
+        "GRE",
+        "Ellada"
+      ],
+      [
+        "Portugal",
+        "República Portuguesa",
+        "POR",
+        "Portuguese Republic",
+        "PT",
+        "PRT"
+      ],
+      [
+        "Austria",
+        "Republic of Austria",
+        "AT",
+        "AUT"
+      ],
+      [
+        "Sweden",
+        "Kingdom of Sweden",
+        "SE",
+        "Swedish Kingdom",
+        "SWE"
+      ],
+      [
+        "Bulgaria",
+        "Republic of Bulgaria",
+        "BG",
+        "BGR",
+        "BUL",
+        "Bulgarian Republic"
+      ],
+      [
+        "Belarus",
+        "White Russia",
+        "Belorussia",
+        "Bielaruś",
+        "Bielorussia",
+        "Byeloruss",
+        "Byelorussia",
+        "Republic of Belarus",
+        "Respublika Belarus'",
+        "Respublika Bielaruś",
+        "White Ruthenia",
+        "BLR",
+        "BY"
+      ],
+      [
+        "Hungary",
+        "HU",
+        "HUN"
+      ],
+      [
+        "Croatia",
+        "RH",
+        "HR",
+        "Republic of Croatia",
+        "CRO",
+        "HRV"
+      ],
+      [
+        "Iceland",
+        "Ysland",
+        "Icelandic republic",
+        "Isl.",
+        "Republic of Iceland",
+        "IS",
+        "ISL"
+      ],
+      [
+        "Czech Republic",
+        "Czechia",
+        "Česká republika",
+        "CZ",
+        "CZE",
+        "CZR",
+        "the Czech Republic"
+      ],
+      [
+        "Estonia",
+        "Estland",
+        "Eesti Vabariik",
+        "Republic of Estonia",
+        "EE",
+        "EST",
+        "Eesti"
+      ],
+      [
+        "Serbia",
+        "Republika Srbija",
+        "RS",
+        "Republic of Serbia"
+      ],
+      [
+        "Lithuania",
+        "LT",
+        "LTU",
+        "Lietuvos Respublika",
+        "LR",
+        "Republic of Lithuania"
+      ],
+      [
+        "Georgia",
+        "Sakartvelo",
+        "Republic of Georgia",
+        "GE",
+        "GEO"
+      ],
+      [
+        "Kazakhstan",
+        "KZ",
+        "Republic of Kazakhstan",
+        "Republic of Qazaqstan",
+        "KAZ",
+        "Qazaqstan"
+      ],
+      [
+        "Romania",
+        "Roumania",
+        "Rumania",
+        "RO",
+        "ROU",
+        "Ro",
+        "România"
+      ],
+      [
+        "Vatican City",
+        "Vatican",
+        "Holy See",
+        "VA",
+        "VAT",
+        "Civitas Vaticana",
+        "The Vatican",
+        "Papal State",
+        "Città del Vaticano",
+        "State of Vatican City",
+        "Stato della Città del Vaticano",
+        "Status Civitatis Vaticanae",
+        "Vatican City State"
+      ],
+      [
+        "Ireland",
+        "Republic of Ireland",
+        "IR",
+        "Southern Ireland",
+        "IRL",
+        "Irish Republic",
+        "IE",
+        "Hibernia",
+        "Irlandia",
+        "Irlanda",
+        "Éire"
+      ],
+      [
+        "Bosnia and Herzegovina",
+        "Bosnia",
+        "B&H",
+        "Bosnia & Herzegovina",
+        "Bosnia and Hercegovina",
+        "Bosnia-Herzegovina",
+        "BiH"
+      ],
+      [
+        "Slovakia",
+        "SVK",
+        "SK",
+        "SR",
+        "Slovak Republic"
+      ],
+      [
+        "Latvia",
+        "LAT",
+        "LV",
+        "Latveja",
+        "Latvejas Republika",
+        "Latvian Republic",
+        "Latvija",
+        "Latvijas Republika",
+        "Leţmо̄",
+        "Leţmо̄ Vabāmо̄",
+        "Republic of Latvia",
+        "LVA"
+      ],
+      [
+        "Luxembourg",
+        "LU",
+        "LUX",
+        "Grand Duchy of Luxembourg",
+        "Luxemburg"
+      ],
+      [
+        "Andorra",
+        "AND",
+        "AD",
+        "Principality of Andorra",
+        "Principality of the Valleys of Andorra"
+      ],
+      [
+        "Slovenia",
+        "SI",
+        "Slovenija",
+        "Republika Slovenija",
+        "Republic of Slovenia",
+        "SLO",
+        "SVN"
+      ],
+      [
+        "Moldova",
+        "MD",
+        "Republic of Moldova",
+        "MDA"
+      ],
+      [
+        "North Macedonia",
+        "Macedonia",
+        "NM",
+        "MK",
+        "Makedonia",
+        "MKD",
+        "Former Yugoslav Republic of Macedonia",
+        "FYR Macedonia",
+        "Republic of Macedonia",
+        "Republic of North Macedonia"
+      ],
+      [
+        "Cyprus",
+        "Republic of Cyprus",
+        "Greek Administration of Southern Cyprus",
+        "Greek Cypriot State",
+        "CY",
+        "CYP"
+      ],
+      [
+        "Malta",
+        "Republic of Malta",
+        "MLT",
+        "MT"
+      ],
+      [
+        "Montenegro",
+        "Republic of Montenegro",
+        "ME",
+        "MNE",
+        "Cernogoria"
+      ],
+      [
+        "Monaco",
+        "MC",
+        "MCO",
+        "Fort-Hercule",
+        "Mùnegu",
+        "Principality and Diocese of Monaco",
+        "Principality of Monaco",
+        "Principato di Monaco",
+        "Principatu de Mu̍negu",
+        "Prinçipatu de Mùnegu",
+        "Principauté de Monaco",
+        "MON"
+      ],
+      [
+        "Liechtenstein",
+        "FL",
+        "Principality of Liechtenstein",
+        "LI",
+        "LIE"
+      ],
+      [
+        "San Marino",
+        "SM",
+        "Most Serene Republic of San Marino",
+        "SMR"
+      ],
+      [
+        "Kosovo",
+        "Republic of Kosovo",
+        "RKS",
+        "Kosova",
+        "KOS",
+        "KV",
+        "XK",
+        "XKX"
+      ],
+      [
+        "Netherlands",
+        "Kingdom of the Netherlands",
+        "Holland",
+        "The Netherlands",
+        "Koninkrijk der Nederlanden",
+        "Reino Hulandes",
+        "the Netherlands",
+        "NL",
+        "Nederlanden",
+        "NED",
+        "Kingdom of Netherlands"
+      ],
+      [
+        "Danish Realm",
+        "Kingdom of Denmark",
+        "Denmark",
+        "Danmarkar Ríki",
+        "Danmarkip Naalagaaffik",
+        "Danmarks Rige",
+        "Kongeriget Danmark",
+        "Kongsríki Danmarkar",
+        "Kunngeqarfik Danmarki",
+        "Realm of Denmark",
+        "Danish Commonwealth"
+      ]
     ],
     "reject": [
-      "Ham",
-      "Cheese"
+      "Australia",
+      "Erie",
+      "England",
+      "Albany",
+      "Austin",
+      "Asturias"
     ],
-    "explanation": "Bacon, lettuce and tomato.",
-    "source": "https://en.wikipedia.org/wiki/BLT",
-    "bankId": "hand-ingredient-in-a-blt",
-    "ease": 97.3
+    "explanation": "49 answers, including Turkey, France, Russia, Italy, Germany, Finland.",
+    "source": "https://en.wikipedia.org/wiki/Europe",
+    "bankId": "continent-europe",
+    "ease": 98
   },
   {
     "id": "2026-12-12-r02",
@@ -50,82 +494,42 @@
     "date": "2026-12-12",
     "round": 3,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A Premier League club in the 2024–25 season",
+    "category": "nature",
+    "question": "A phase of the Moon",
     "answers": [
-      "Liverpool",
-      "Southampton",
       [
-        "Bournemouth",
-        "AFC Bournemouth"
+        "Full moon",
+        "Full"
       ],
-      "Arsenal",
-      "Fulham",
-      "Brentford",
+      "New moon",
       [
-        "Aston Villa",
-        "Villa"
+        "Crescent",
+        "Waxing crescent",
+        "Waning crescent"
       ],
       [
-        "Brighton & Hove Albion",
-        "Brighton"
-      ],
-      "Chelsea",
-      [
-        "Crystal Palace",
-        "Palace"
-      ],
-      "Everton",
-      [
-        "Ipswich Town",
-        "Ipswich"
+        "First quarter",
+        "Half moon",
+        "Quarter"
       ],
       [
-        "Leicester City",
-        "Leicester"
+        "Gibbous",
+        "Waxing gibbous",
+        "Waning gibbous"
       ],
       [
-        "Manchester City",
-        "Man City"
-      ],
-      [
-        "Manchester United",
-        "Man United",
-        "Man Utd"
-      ],
-      [
-        "Newcastle United",
-        "Newcastle"
-      ],
-      [
-        "Nottingham Forest",
-        "Forest"
-      ],
-      [
-        "Tottenham Hotspur",
-        "Tottenham",
-        "Spurs"
-      ],
-      [
-        "West Ham United",
-        "West Ham"
-      ],
-      [
-        "Wolverhampton Wanderers",
-        "Wolves"
+        "Last quarter",
+        "Third quarter"
       ]
     ],
     "reject": [
-      "Leeds United",
-      "Burnley",
-      "Sunderland",
-      "Sheffield United",
-      "Luton Town"
+      "Blue moon",
+      "Harvest moon"
     ],
-    "explanation": "20 answers, including Liverpool, Southampton, Bournemouth, Arsenal, Fulham, Brentford.",
-    "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Premier_League",
-    "bankId": "hand-premier-league-club-in-the-2024-25-season",
-    "ease": 92
+    "explanation": "Full moon, New moon, Crescent, First quarter, Gibbous and Last quarter.",
+    "source": "https://en.wikipedia.org/wiki/Lunar_phase",
+    "bankId": "hand-phase-of-the-moon",
+    "ease": 90.7
   },
   {
     "id": "2026-12-12-r04",
@@ -164,300 +568,93 @@
     "date": "2026-12-12",
     "round": 5,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A country that borders Switzerland",
+    "category": "sport & games",
+    "question": "A member of the Addams Family",
     "answers": [
+      "Wednesday",
       [
-        "France",
-        "FR",
-        "FRA",
-        "French Republic",
-        "Francia",
-        "République française"
+        "Uncle Fester",
+        "Fester"
       ],
       [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
+        "Cousin Itt",
+        "Itt"
       ],
+      "Pugsley",
+      "Gomez",
+      "Morticia",
       [
-        "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
+        "Grandmama",
+        "Granny",
+        "Grandma"
       ],
-      [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
-      ],
-      [
-        "Liechtenstein",
-        "FL",
-        "Principality of Liechtenstein",
-        "LI",
-        "LIE"
-      ]
+      "Lurch",
+      "Thing"
     ],
-    "reject": [
-      "Australia",
-      "Austin",
-      "Asturias"
-    ],
-    "explanation": "5 neighbours: France, Italy, Germany, Austria and Liechtenstein.",
-    "source": "https://en.wikipedia.org/wiki/Switzerland",
-    "bankId": "borders-switzerland",
-    "ease": 85
+    "explanation": "9 answers, including Wednesday, Uncle Fester, Cousin Itt, Pugsley, Gomez, Morticia.",
+    "source": "https://en.wikipedia.org/wiki/The_Addams_Family",
+    "bankId": "hand-member-of-the-addams-family",
+    "ease": 84.3
   },
   {
     "id": "2026-12-12-r06",
     "date": "2026-12-12",
     "round": 6,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A DreamWorks Animation film",
+    "category": "history",
+    "question": "A Gunpowder Plot conspirator",
     "answers": [
-      "Madagascar",
-      "Shrek",
-      "Kung Fu Panda",
       [
-        "Madagascar: Escape 2 Africa",
-        "Madagascar 2",
-        "Madagascar 2: Escape to Africa",
-        "Madagascar: Escape to Africa",
-        "Escape 2 Africa"
-      ],
-      "Shrek 2",
-      [
-        "The Croods",
-        "Croods"
+        "Guy Fawkes",
+        "Fawkes",
+        "Guido Fawkes"
       ],
       [
-        "The Prince of Egypt",
-        "Prince of Egypt"
+        "Robert Catesby",
+        "Catesby"
+      ],
+      "John Wright",
+      [
+        "Francis Tresham",
+        "Tresham"
       ],
       [
-        "How to Train Your Dragon",
-        "HTTYD"
-      ],
-      "Antz",
-      [
-        "Shrek Forever After",
-        "Shrek 4",
-        "Shrek 4ever After",
-        "Shrek Forever After the Final Chapter",
-        "Shrek: The Final Chapter"
+        "Thomas Percy",
+        "Percy"
       ],
       [
-        "Shrek the Third",
-        "Shrek 3"
+        "Thomas Bates",
+        "Bates"
       ],
       [
-        "Madagascar 3: Europe's Most Wanted",
-        "Madagascar 3",
-        "Madagascar: Europe's Most Wanted",
-        "Europe's Most Wanted"
+        "Ambrose Rookwood",
+        "Rookwood"
       ],
-      "Over the Hedge",
+      "John Grant",
       [
-        "The Boss Baby",
-        "Boss Baby"
-      ],
-      "Puss in Boots",
-      "Kung Fu Panda 2",
-      [
-        "Bee Movie",
-        "The Bee Movie"
+        "Robert Keyes",
+        "Keyes"
       ],
       [
-        "Wallace & Gromit: The Curse of the Were-Rabbit",
-        "The Curse of the Were-Rabbit",
-        "Wallace & Gromit"
+        "Everard Digby",
+        "Digby"
       ],
       [
-        "The Bad Guys",
-        "Bad Guys"
+        "Thomas Wintour",
+        "Thomas Winter"
       ],
       [
-        "How to Train Your Dragon 2",
-        "HTTYD 2"
+        "Robert Wintour",
+        "Robert Winter"
       ],
-      [
-        "How to Train Your Dragon: The Hidden World",
-        "How to Train Your Dragon 3",
-        "HTTYD 3",
-        "HTTYD THW",
-        "How to Train Your Dragon",
-        "The Hidden World"
-      ],
-      "Kung Fu Panda 3",
-      "Penguins of Madagascar",
-      [
-        "Puss in Boots: The Last Wish",
-        "Puss in Boots 2: The Last Wish",
-        "Puss in Boots II: The Last Wish",
-        "Puss in Boots",
-        "The Last Wish"
-      ],
-      "Megamind",
-      "Monsters vs. Aliens",
-      "Flushed Away",
-      [
-        "Captain Underpants: The First Epic Movie",
-        "Captain Underpants",
-        "The First Epic Movie"
-      ],
-      [
-        "Home",
-        "Happy Smekday!"
-      ],
-      [
-        "Spirit: Stallion of the Cimarron",
-        "Spirit",
-        "Spirit：Stallion of the Cimarron",
-        "Stallion of the Cimarron"
-      ],
-      [
-        "Sinbad: Legend of the Seven Seas",
-        "Legend of the Seven Seas"
-      ],
-      "Mr. Peabody & Sherman",
-      [
-        "The Road to El Dorado",
-        "Road to El Dorado"
-      ],
-      "Shark Tale",
-      [
-        "Abominable",
-        "Everest"
-      ],
-      [
-        "The Croods: A New Age",
-        "The Croods 2",
-        "The Croods 2: A New Age",
-        "The Croods",
-        "A New Age"
-      ],
-      "Turbo",
-      "Rise of the Guardians",
-      [
-        "The Boss Baby: Family Business",
-        "The Boss Baby 2",
-        "The Boss Baby",
-        "Family Business"
-      ],
-      "Trolls",
-      "Kung Fu Panda 4",
-      [
-        "Joseph: King of Dreams",
-        "Joseph King of Dreams",
-        "King of Dreams"
-      ],
-      [
-        "Trolls World Tour",
-        "Trolls 2"
-      ],
-      "The Wild Robot",
-      "Dog Man",
-      "Shrek 5",
-      [
-        "Spirit Untamed",
-        "Spirit 2"
-      ],
-      [
-        "Ruby Gillman, Teenage Kraken",
-        "Ruby Gillman",
-        "Teenage Kraken"
-      ],
-      "Trolls Band Together",
-      "The Bad Guys 2",
-      "Orion and the Dark",
-      "Shrek the Halls",
-      "Forgotten Island",
-      [
-        "Gabby's Dollhouse: The Movie",
-        "Gabby's Dollhouse",
-        "The Movie"
-      ],
-      [
-        "Kung Fu Panda Holiday",
-        "Kung Fu Panda Holiday Special",
-        "Kung Fu Panda: Po's Winter Wonderland"
-      ],
-      [
-        "Secrets of the Furious Five",
-        "Kung Fu Panda: Secrets of the Furious Five"
-      ],
-      "Merry Madagascar",
-      "Shrek 4-D",
-      [
-        "The Madagascar Penguins in a Christmas Caper",
-        "Madagascar Penguins in a Christmas Caper"
-      ],
-      [
-        "Puss in Boots: The Three Diablos",
-        "Puss in Boots",
-        "The Three Diablos"
-      ],
-      "Scared Shrekless",
-      [
-        "Dragons: Gift of the Night Fury",
-        "Gift of the Night Fury"
-      ],
-      [
-        "Kung Fu Panda: Secrets of the Masters",
-        "Kung Fu Panda",
-        "Secrets of the Masters"
-      ],
-      "Legend of the Boneknapper Dragon",
-      [
-        "Dawn of the Dragon Racers",
-        "Dragons: Dawn of the Dragon Racers"
-      ],
-      [
-        "CoComelon: The Movie",
-        "The Movie"
-      ],
-      "Night of the Living Carrots",
-      "Madly Madagascar",
-      [
-        "Monsters vs. Aliens: Mutant Pumpkins from Outer Space",
-        "Monsters vs. Aliens",
-        "Mutant Pumpkins from Outer Space"
-      ],
-      "Book of Dragons",
-      [
-        "Megamind: The Button of Doom",
-        "The Button of Doom",
-        "The Button Of Doom"
-      ],
-      [
-        "Kung Fu Panda: Secrets of the Scroll",
-        "Kung Fu Panda",
-        "Secrets of the Scroll"
-      ],
-      "Hammy's Boomerang Adventure",
-      [
-        "How to Train Your Dragon: Homecoming",
-        "How to Train Your Dragon"
-      ],
-      [
-        "Rocky & Bullwinkle",
-        "Rocky and Bullwinkle"
-      ],
-      "B.O.B.'s Big Break",
-      "Donkey"
+      "Christopher Wright"
     ],
-    "explanation": "79 answers, including Madagascar, Shrek, Kung Fu Panda, Madagascar: Escape 2 Africa, Shrek 2, The Croods.",
-    "source": "https://en.wikipedia.org/wiki/DreamWorks_Animation",
-    "bankId": "studio-dreamworks-animation",
+    "reject": [
+      "James I"
+    ],
+    "explanation": "13 answers, including Guy Fawkes, Robert Catesby, John Wright, Francis Tresham, Thomas Percy, Thomas Bates.",
+    "source": "https://en.wikipedia.org/wiki/Gunpowder_Plot",
+    "bankId": "hand-gunpowder-plot-conspirator",
     "ease": 80
   },
   {
@@ -466,490 +663,1299 @@
     "round": 7,
     "difficulty": "medium",
     "category": "science",
-    "question": "A bone in the human leg",
+    "question": "A dwarf planet",
     "answers": [
-      [
-        "Femur",
-        "Thigh bone"
-      ],
-      [
-        "Tibia",
-        "Shin bone",
-        "Shinbone"
-      ],
-      [
-        "Patella",
-        "Kneecap",
-        "Knee cap"
-      ],
-      "Fibula"
+      "Pluto",
+      "Makemake",
+      "Haumea",
+      "Eris",
+      "Ceres"
     ],
     "reject": [
-      "Humerus",
-      "Ulna"
+      "Charon",
+      "Moon"
     ],
-    "explanation": "The femur, the patella, and the tibia and fibula below the knee.",
-    "source": "https://en.wikipedia.org/wiki/Human_leg",
-    "bankId": "hand-bone-in-the-human-leg",
-    "ease": 77.7
+    "explanation": "Five are officially recognised: Pluto, Eris, Ceres, Haumea and Makemake.",
+    "source": "https://en.wikipedia.org/wiki/Dwarf_planet",
+    "bankId": "hand-dwarf-planet",
+    "ease": 73.3
   },
   {
     "id": "2026-12-12-r08",
     "date": "2026-12-12",
     "round": 8,
     "difficulty": "medium",
-    "category": "words",
-    "question": "A country where Serbian is an official language",
+    "category": "music & film",
+    "question": "A film starring Timothée Chalamet",
     "answers": [
+      "Interstellar",
       [
-        "Serbia",
-        "Republika Srbija",
-        "RS",
-        "Republic of Serbia"
+        "Dune",
+        "Dune: Part One"
       ],
+      "Call Me by Your Name",
       [
-        "Bosnia and Herzegovina",
-        "Bosnia",
-        "B&H",
-        "Bosnia & Herzegovina",
-        "Bosnia and Hercegovina",
-        "Bosnia-Herzegovina",
-        "BiH"
+        "Dune: Part Two",
+        "Dune II",
+        "Dune 2",
+        "Dune Part 2",
+        "Dune Part Two",
+        "Part Two"
       ],
+      "Don't Look Up",
       [
-        "Kosovo",
-        "Republic of Kosovo",
-        "RKS",
-        "Kosova",
-        "KOS",
-        "KV",
-        "XK",
-        "XKX"
+        "Lady Bird",
+        "Ladybird"
+      ],
+      "Little Women",
+      "Wonka",
+      [
+        "Dune: Part Three",
+        "Dune 3",
+        "Dune: Part 3",
+        "Part Three"
+      ],
+      "A Complete Unknown",
+      "The French Dispatch",
+      "Beautiful Boy",
+      "The King",
+      "Marty Supreme",
+      "A Rainy Day in New York",
+      "Bones and All",
+      [
+        "Love the Coopers",
+        "Let It Snow"
+      ],
+      "Men, Women & Children",
+      "Hot Summer Nights",
+      "Hostiles",
+      "Miss Stevens",
+      [
+        "The Adderall Diaries",
+        "Adderall Diaries"
       ]
     ],
-    "explanation": "Serbia, Bosnia and Herzegovina and Kosovo.",
-    "source": "https://en.wikipedia.org/wiki/Serbian_language",
-    "bankId": "language-serbian",
-    "ease": 71.7
+    "reject": [
+      "Hostage",
+      "Hustle",
+      "The Hustle"
+    ],
+    "explanation": "22 answers, including Interstellar, Dune, Call Me by Your Name, Dune: Part Two, Don't Look Up, Lady Bird.",
+    "source": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
+    "bankId": "actor-timothee-chalamet",
+    "ease": 70
   },
   {
     "id": "2026-12-12-r09",
     "date": "2026-12-12",
     "round": 9,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A US state beginning with K",
+    "category": "sport & games",
+    "question": "A Formula One team in the 2025 season",
     "answers": [
+      "Ferrari",
+      "Aston Martin",
+      "McLaren",
       [
-        "Kansas",
-        "KS",
-        "Kan.",
-        "Kans.",
-        "State of Kansas",
-        "Sunflower State",
-        "US-KS"
+        "Red Bull",
+        "Red Bull Racing"
       ],
       [
-        "Kentucky",
-        "KY",
-        "Bluegrass State",
-        "Commonwealth of Kentucky",
-        "Ky.",
-        "US-KY"
+        "Racing Bulls",
+        "RB",
+        "VCARB"
+      ],
+      "Mercedes",
+      "Alpine",
+      "Williams",
+      "Haas",
+      [
+        "Sauber",
+        "Kick Sauber",
+        "Stake"
       ]
     ],
-    "explanation": "Kansas and Kentucky.",
-    "source": "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States",
-    "bankId": "us-letter-k",
-    "ease": 63.3
+    "reject": [
+      "Renault",
+      "Toyota",
+      "Lotus",
+      "Audi"
+    ],
+    "explanation": "10 answers, including Ferrari, Aston Martin, McLaren, Red Bull, Racing Bulls, Mercedes.",
+    "source": "https://en.wikipedia.org/wiki/2025_Formula_One_World_Championship",
+    "bankId": "hand-formula-one-team-in-the-2025-season",
+    "ease": 66.7
   },
   {
     "id": "2026-12-12-r10",
     "date": "2026-12-12",
     "round": 10,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A film starring Brad Pitt",
+    "category": "geography",
+    "question": "A London borough",
     "answers": [
-      "Fight Club",
+      "Greenwich",
       [
-        "Inglourious Basterds",
-        "Inglorious Basterds"
+        "Westminster",
+        "City of Westminster"
       ],
+      "Croydon",
+      "Islington",
       [
-        "12 Years a Slave",
-        "Twelve Years a Slave"
+        "Kingston upon Thames",
+        "Kingston"
       ],
-      "Troy",
+      "Southwark",
+      "Ealing",
+      "Lambeth",
+      "Wandsworth",
+      "Bromley",
+      "Hounslow",
+      "Lewisham",
+      "Bexley",
+      "Hillingdon",
       [
-        "Seven",
-        "Se7en"
+        "Barking and Dagenham",
+        "Barking",
+        "Dagenham"
       ],
+      "Barnet",
+      "Brent",
+      "Camden",
+      "Enfield",
+      "Hackney",
       [
-        "Once Upon a Time in Hollywood",
-        "Once In Hollywood",
-        "Once Upon a Time in ... Hollywood",
-        "Once Upon a Time... In Hollywood",
-        "OUATIH"
+        "Hammersmith and Fulham",
+        "Hammersmith",
+        "Fulham"
       ],
+      "Haringey",
+      "Harrow",
+      "Havering",
       [
-        "12 Monkeys",
-        "Twelve Monkeys"
+        "Kensington and Chelsea",
+        "Kensington",
+        "Chelsea"
       ],
+      "Merton",
+      "Newham",
+      "Redbridge",
       [
-        "Mr. & Mrs. Smith",
-        "Mr. and Mrs. Smith"
+        "Richmond upon Thames",
+        "Richmond"
       ],
-      [
-        "The Curious Case of Benjamin Button",
-        "Curious Case of Benjamin Button"
-      ],
-      "Babel",
-      [
-        "Ocean's Eleven",
-        "Ocean's 11"
-      ],
-      [
-        "Snatch",
-        "Pigs and Diamonds",
-        "Snatch - Pigs and Diamonds"
-      ],
-      "World War Z",
-      [
-        "Deadpool 2",
-        "DP2",
-        "Deadpool II",
-        "Deadpool Two"
-      ],
-      "Interview with the Vampire",
-      "Fury",
-      "Moneyball",
-      [
-        "Thelma & Louise",
-        "Thelma and Louise"
-      ],
-      "Being John Malkovich",
-      [
-        "The Tree of Life",
-        "Tree of Life"
-      ],
-      "Meet Joe Black",
-      [
-        "The Big Short",
-        "Big Short"
-      ],
-      "Ocean's Twelve",
-      "Seven Years in Tibet",
-      "Ocean's Thirteen",
-      "Legends of the Fall",
-      "Burn After Reading",
-      "Bullet Train",
-      [
-        "F1",
-        "F1: The Movie",
-        "F1 the Movie",
-        "F1® The Movie"
-      ],
-      "True Romance",
-      "Ad Astra",
-      "Sleepers",
-      "The Assassination of Jesse James by the Coward Robert Ford",
-      "Babylon",
-      "Spy Game",
-      [
-        "The Devil's Own",
-        "Devil's Own"
-      ],
-      [
-        "The Counselor",
-        "Counselor"
-      ],
-      [
-        "Allied",
-        "Five Seconds of Silence"
-      ],
-      "Confessions of a Dangerous Mind",
-      "Killing Them Softly",
-      [
-        "The Mexican",
-        "Mexican"
-      ],
-      [
-        "A River Runs Through It",
-        "River Runs Through It"
-      ],
-      [
-        "The Lost City",
-        "Lost City Of D"
-      ],
-      "Kalifornia",
-      "Heart of the Beast",
-      "By the Sea",
-      "Cool World",
-      "War Machine",
-      [
-        "Wolfs",
-        "Wolves"
-      ],
-      [
-        "The Further Mis-Adventures of Cliff Booth",
-        "Further Mis-Adventures of Cliff Booth",
-        "The Further Misadventures of Cliff Booth"
-      ],
-      [
-        "The Dark Side of the Sun",
-        "Dark Side of the Sun"
-      ],
-      [
-        "Less than Zero",
-        "Less Than Zero"
-      ],
-      [
-        "The Favor",
-        "Favor"
-      ],
-      "Exit Through the Gift Shop",
-      "Full Frontal",
-      "No Man's Land",
-      "Cutting Class",
-      "Across the Tracks",
-      [
-        "Voyage of Time",
-        "Voyage of Time: Life's Journey"
-      ],
-      "Johnny Suede",
-      "Too Young to Die?",
-      "Happy Together",
-      [
-        "The Audition",
-        "Audition"
-      ],
-      "The Riders",
-      "Two-Fisted Tales",
-      "Abby Singer",
-      "Contact",
-      "Hunk",
-      [
-        "A Stoning in Fulham County",
-        "Stoning in Fulham County"
-      ],
-      [
-        "If God Is Willing and da Creek Don't Rise",
-        "If God Is Willing and Da Creek Don't Rise"
-      ]
+      "Sutton",
+      "Tower Hamlets",
+      "Waltham Forest"
     ],
     "reject": [
-      "The Contract",
-      "Fur",
-      "Ocean's 8",
-      "The Dead Pool",
-      "Toys",
-      "The Big Shot",
-      "Snitch"
+      "Soho",
+      "Brixton",
+      "Shoreditch",
+      "Kingstown"
     ],
-    "explanation": "70 answers, including Fight Club, Inglourious Basterds, 12 Years a Slave, Troy, Seven, Once Upon a Time in Hollywood.",
-    "source": "https://en.wikipedia.org/wiki/Brad_Pitt_filmography",
-    "bankId": "actor-brad-pitt",
-    "ease": 58.3
+    "explanation": "32 answers, including Greenwich, Westminster, Croydon, Islington, Kingston upon Thames, Southwark.",
+    "source": "https://en.wikipedia.org/wiki/London_boroughs",
+    "bankId": "hand-london-borough",
+    "ease": 63.3
   },
   {
     "id": "2026-12-12-r11",
     "date": "2026-12-12",
     "round": 11,
     "difficulty": "hard",
-    "category": "sport & games",
-    "question": "One of Manchester United's 'Class of '92'",
+    "category": "art & design",
+    "question": "A painting by Vincent van Gogh",
     "answers": [
       [
-        "David Beckham",
-        "Beckham"
+        "The Starry Night",
+        "De sterrennacht",
+        "Starry Night"
       ],
       [
-        "Ryan Giggs",
-        "Giggs"
+        "The Potato Eaters",
+        "Potato Eaters"
+      ],
+      "Wheatfield with Crows",
+      "Irises",
+      [
+        "Café Terrace at Night",
+        "The Cafe Terrace on the Place du Forum"
       ],
       [
-        "Paul Scholes",
-        "Scholes"
+        "The Night Café",
+        "Le café de nuit"
       ],
-      "Gary Neville",
-      "Phil Neville",
       [
-        "Nicky Butt",
-        "Butt"
-      ]
+        "Starry Night Over the Rhône",
+        "Starry Night on the Rhône"
+      ],
+      [
+        "The Church at Auvers",
+        "De kerk in Auvers"
+      ],
+      "The Red Vineyard",
+      [
+        "The Yellow House",
+        "Vincent's House"
+      ],
+      "Sunset at Montmajour",
+      [
+        "At Eternity's Gate",
+        "Sorrowing Old Man"
+      ],
+      [
+        "The Parsonage Garden at Nuenen",
+        "Spring Garden",
+        "Parsonage Garden at Nuenen",
+        "Parsonage Garden at Nuenen in Spring",
+        "The Parsonage Garden at Nuenen in Spring"
+      ],
+      "Road with Cypress and Star",
+      "Skull of a Skeleton with Burning Cigarette",
+      "Portrait of Père Tanguy",
+      "White House at Night",
+      "Agostina Segatori Sitting in the Café du Tambourin",
+      [
+        "Self-portrait",
+        "Van Gogh self-portrait",
+        "Van Gogh self-portrait 1889",
+        "Van Gogh self-portrait 1889.",
+        "Self portrait"
+      ],
+      [
+        "Almond Blossoms",
+        "Almond Blossom"
+      ],
+      [
+        "Van Gogh's Chair",
+        "Van Gogh’s Chair",
+        "Vincent's Chair with His Pipe"
+      ],
+      [
+        "Prisoners' Round",
+        "Prisoners Exercising",
+        "The Prison Courtyard"
+      ],
+      "Self-portrait without beard",
+      [
+        "Poppy Flowers",
+        "Vase And Flowers"
+      ],
+      [
+        "La Mousmé",
+        "La Mousme"
+      ],
+      [
+        "Memory of the Garden at Etten",
+        "Ladies of Arles"
+      ],
+      "Tree Roots",
+      "Portrait of the Artist's Mother",
+      [
+        "Bulb Fields",
+        "Champs de fleurs en Hollande",
+        "Flower Beds in Holland",
+        "Tulip fields",
+        "Tulpenland"
+      ],
+      [
+        "Landscape with Snow",
+        "Landscape in the snow"
+      ],
+      [
+        "Green Wheat Field with Cypress",
+        "Green Wheat"
+      ],
+      [
+        "Lilac Bush",
+        "Lilacs"
+      ],
+      [
+        "Crab on its Back",
+        "A Crab on its Back"
+      ],
+      [
+        "Beach at Scheveningen in Stormy Weather",
+        "View of the Sea at Scheveningen"
+      ],
+      "View of Arles, Flowering Orchards",
+      "Les Alyscamps",
+      "Self-Portrait with Bandaged Ear",
+      [
+        "Les Arènes",
+        "Arena in Arles",
+        "Arena at Arles",
+        "The Arena at Arles"
+      ],
+      [
+        "Thatched Cottages and Houses",
+        "Cottages",
+        "Thatched Cottages"
+      ],
+      [
+        "A Lane near Arles",
+        "Allee near Arles"
+      ],
+      [
+        "Cypresses",
+        "Cypressen"
+      ],
+      [
+        "Portrait of Doctor Rey",
+        "Portrait of Doctor Felix Rey"
+      ],
+      [
+        "View of Paris from Vincent's Room in the Rue Lepic",
+        "View from Theo’s apartment"
+      ],
+      "Pink Roses",
+      "Farmhouse in Provence",
+      "Girl in White",
+      "Two Crabs",
+      [
+        "The Siesta",
+        "The siesta (after Millet)"
+      ],
+      [
+        "Girl in White in the Woods",
+        "Girl in a Wood"
+      ],
+      [
+        "Landscape with a Carriage and a Train",
+        "Landscape at Auvers after Rain",
+        "Landscape with Carriage and Train"
+      ],
+      "Wheat Field with a Lark",
+      "Peasant Woman Against a Background of Wheat",
+      "Farms near Auvers",
+      "Cart with Black Ox",
+      "Still Life with Straw Hat",
+      [
+        "The Kingfisher",
+        "Kingfisher by the Waterside"
+      ],
+      "Congregation Leaving the Reformed Church in Nuenen",
+      [
+        "The Gardener",
+        "Young Peasant"
+      ],
+      [
+        "Shoes",
+        "A Pair of Shoes"
+      ],
+      [
+        "A Meadow in the Mountains: Le Mas de Saint-Paul",
+        "A Meadow in the Mountains",
+        "Le Mas de Saint-Paul"
+      ],
+      "Blossoming Chestnut Branches",
+      [
+        "Still Life: Vase with Pink Roses",
+        "Roses",
+        "Vase with Pink Roses",
+        "Still Life"
+      ],
+      [
+        "Valley with Ploughman Seen from Above",
+        "Landscape with House and Ploughman"
+      ],
+      [
+        "Rain",
+        "Wheat Field in the Rain"
+      ],
+      [
+        "Wheatfield Under Thunderclouds",
+        "Wheatfield under Thunderclouds",
+        "Wheat field under a stormy sky"
+      ],
+      [
+        "The Large Plane Trees",
+        "The Large Plane Trees (Road Menders at Saint-Rémy)",
+        "Road Menders at Saint-Rémy"
+      ],
+      [
+        "The Blue Room",
+        "La Chambre bleue"
+      ],
+      "A Road at Saint-Remy with Female Figure",
+      [
+        "Arles: View from the Wheat Fields",
+        "View from the Wheat Fields"
+      ],
+      "Cart with Red and White Ox",
+      "Cows in the Meadow",
+      "Houses at Auvers",
+      "A Wind-Beaten Tree",
+      [
+        "Enclosed Field with Peasant",
+        "Enclosed Wheat Field with Peasant"
+      ],
+      [
+        "Plain near Auvers",
+        "Plain at Auvers with rain clouds"
+      ],
+      [
+        "The Painter on the Road to Tarascon",
+        "The Painter on His Way to Work",
+        "Painter on His Way to Work",
+        "Vincent on the way to work"
+      ],
+      [
+        "View of the Asylum and Chapel of Saint-Rémy",
+        "View of the Church of Saint-Paul-de-Mausole"
+      ],
+      [
+        "Vase with Irises Against a Yellow Background",
+        "Vase with Irises",
+        "Vase with Iris against a Yellow Background"
+      ],
+      "The Town Hall at Auvers",
+      [
+        "Pietà",
+        "Pietà (after Delacroix), The"
+      ],
+      "A Woman Walking in a Garden",
+      "Avenue of Poplars in Autumn",
+      "Two Rats",
+      [
+        "The Cows",
+        "Cows"
+      ],
+      [
+        "Landscape at Auvers in the Rain",
+        "Rain, Auvers"
+      ],
+      [
+        "Vase with Poppies",
+        "Vase with Red Poppies"
+      ],
+      [
+        "Imperial Fritillaries in a Copper Vase",
+        "Fritillaries in a Copper Vase"
+      ],
+      "Doctor Gachet's Garden in Auvers",
+      [
+        "Farmhouses Among Trees",
+        "Farmhouse Among Trees"
+      ],
+      [
+        "Portrait of Adeline Ravoux",
+        "Adeline Ravoux"
+      ],
+      [
+        "A Lane in the Public Garden at Arles",
+        "Lane in the Public Garden at Arles"
+      ],
+      "Still Life with Beer Mug and Fruit",
+      "Lane in Autumn",
+      "Vase with White and Red Carnations",
+      [
+        "Madame Roulin and Her Baby",
+        "Madame Augustine Roulin with Baby"
+      ],
+      [
+        "Blossoming Chestnut Trees",
+        "Chestnut Trees in Blossom"
+      ],
+      [
+        "A Girl in the Street, Two Coaches in the Background",
+        "Girl at a stop"
+      ],
+      [
+        "Avenue of Poplars at Sunset",
+        "Lane of Poplars at Sunset"
+      ],
+      [
+        "Landscape with Dunes",
+        "In the Dunes",
+        "Dunes-landscape at The Hague"
+      ],
+      [
+        "Village at Sunset",
+        "Farming Village at Twilight",
+        "Peasant Village at Dusk"
+      ],
+      "Peasant Woman Digging Up Potatoes",
+      [
+        "Poppy Field",
+        "Poppy field",
+        "Field with Poppies"
+      ],
+      [
+        "Head of an Old Farmer's Wife in a White Hat",
+        "Head of an Old Peasant Woman with White Cap"
+      ],
+      "Landscape with a Church at Twilight",
+      "Marshy Landscape",
+      "Outskirts of Paris",
+      [
+        "Still Life: Vase with Oleanders",
+        "Still Life",
+        "Vase with Oleanders"
+      ],
+      [
+        "Water Mill at Kollen Near Nuenen",
+        "Water Mill at Kollen near Nuenen"
+      ],
+      "Interior of a Restaurant in Arles",
+      "The Mulberry Tree",
+      "Farmhouses in Loosduinen near The Hague at Twilight",
+      [
+        "Orchard with Cypresses",
+        "Orchard with Peach Trees in Blossom",
+        "Flowering orchard with peach-trees"
+      ],
+      [
+        "The Diggers",
+        "Two Diggers among Trees"
+      ],
+      [
+        "Footbridge across a Ditch",
+        "Footbridge Across a Ditch"
+      ],
+      "Landscape with Pollard Willows",
+      [
+        "Three Figures near a Canal with Windmill",
+        "Three Figures Near a Canal with Windmill"
+      ],
+      "Water Mill at Opwetten",
+      "Peach Trees in Blossom",
+      "View of Auvers with Church",
+      [
+        "The Ravine of the Peyroulets",
+        "Ravine"
+      ],
+      [
+        "Red Cabbages and Garlic",
+        "Red Cabbages and Onions"
+      ],
+      "Farm with Stacks of Peat"
     ],
-    "reject": [
-      "Roy Keane",
-      "Eric Cantona"
-    ],
-    "explanation": "Beckham, Giggs, Scholes, Butt and the Neville brothers.",
-    "source": "https://en.wikipedia.org/wiki/Fergie's_Fledglings",
-    "bankId": "hand-one-of-manchester-uniteds-class-of-92",
-    "ease": 55
+    "explanation": "123 answers, including The Starry Night, The Potato Eaters, Wheatfield with Crows, Irises, Café Terrace at Night, The Night Café.",
+    "source": "https://en.wikipedia.org/wiki/List_of_works_by_Vincent_van_Gogh",
+    "bankId": "painter-vincent-van-gogh",
+    "ease": 56.7
   },
   {
     "id": "2026-12-12-r12",
     "date": "2026-12-12",
     "round": 12,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "One of the Channel Islands",
+    "category": "books",
+    "question": "A book by Stephen King",
     "answers": [
-      "Jersey",
-      "Sark",
-      "Alderney",
-      "Herm",
-      "Guernsey",
-      "Jethou",
-      "Brecqhou",
-      "Lihou"
+      "It",
+      "The Shining",
+      "Carrie",
+      "The Stand",
+      "Misery",
+      [
+        "'Salem's Lot",
+        "Salem's Lot"
+      ],
+      "The Green Mile",
+      "Pet Sematary",
+      "The Dead Zone",
+      "Firestarter",
+      "11/22/63",
+      "Cujo",
+      "Cell",
+      "Christine",
+      "Under the Dome",
+      "The Eyes of the Dragon",
+      "Needful Things",
+      "The Long Walk",
+      "The Running Man",
+      "Bag of Bones",
+      [
+        "The Dark Tower: The Gunslinger",
+        "The Gunslinger",
+        "The Dark Tower"
+      ],
+      [
+        "Doctor Sleep",
+        "Dr. Sleep"
+      ],
+      "Thinner",
+      "Night Shift",
+      "The Tommyknockers",
+      "Rage",
+      "Dreamcatcher",
+      "The Dark Half",
+      "Dolores Claiborne",
+      "Different Seasons",
+      "Hearts in Atlantis",
+      "Mr. Mercedes",
+      [
+        "Everything's Eventual",
+        "Everything's Eventual: 14 Dark Tales"
+      ],
+      "Gerald's Game",
+      "Desperation",
+      "The Girl Who Loved Tom Gordon",
+      "Insomnia",
+      "Lisey's Story",
+      [
+        "The Dark Tower II: The Drawing of the Three",
+        "The Dark Tower II",
+        "The Drawing of the Three"
+      ],
+      [
+        "Cycle of the Werewolf",
+        "The Argent family"
+      ],
+      [
+        "Rita Hayworth and Shawshank Redemption",
+        "The Shawshank Redemption",
+        "Hope Springs Eternal",
+        "Shawshank Redemption"
+      ],
+      "The Talisman",
+      [
+        "The Dark Tower IV: Wizard and Glass",
+        "Wizard and Glass",
+        "The Dark Tower IV"
+      ],
+      [
+        "The Body",
+        "Fall from Innocence"
+      ],
+      [
+        "The Dark Tower: The Wind Through the Keyhole",
+        "The Wind Through the Keyhole",
+        "The Dark Tower"
+      ],
+      "Rose Madder",
+      "Skeleton Crew",
+      [
+        "The Dark Tower III: The Waste Lands",
+        "The Dark Tower III",
+        "The Waste Lands"
+      ],
+      [
+        "Black House",
+        "Talisman 2"
+      ],
+      [
+        "The Dark Tower V: Wolves of the Calla",
+        "The Dark Tower V",
+        "Wolves of the Calla"
+      ],
+      "Blaze",
+      "Duma Key",
+      "Full Dark, No Stars",
+      "From a Buick 8",
+      "Joyland",
+      [
+        "The Dark Tower VII: The Dark Tower",
+        "The Dark Tower",
+        "The Dark Tower VII"
+      ],
+      [
+        "The Dark Tower VI: Song of Susannah",
+        "Song of Susannah",
+        "The Dark Tower VI"
+      ],
+      "Roadwork",
+      "Nightmares & Dreamscapes",
+      "Just After Sunset",
+      "The Mist",
+      "Finders Keepers",
+      "Four Past Midnight",
+      "Children of the Corn",
+      "Revival",
+      "End of Watch",
+      "The Institute",
+      [
+        "The Colorado Kid",
+        "Colorado Kid"
+      ],
+      [
+        "Apt Pupil",
+        "Summer of Corruption"
+      ],
+      "The Regulators",
+      "The Outsider",
+      "1408",
+      "The Bazaar of Bad Dreams",
+      "Billy Summers",
+      [
+        "You Like It Darker",
+        "You Like It Darker: Stories"
+      ],
+      "The Little Sisters of Eluria",
+      "Sleeping Beauties",
+      "The Langoliers",
+      "The Man in the Black Suit",
+      "I Am the Doorway",
+      "Elevation",
+      "Later",
+      "Riding the Bullet",
+      "American Vampire",
+      "The Mangler",
+      "The Boogeyman",
+      "If It Bleeds",
+      [
+        "The Breathing Method",
+        "A Winter's Tale"
+      ],
+      "The Monkey",
+      "The Jaunt",
+      "Jerusalem's Lot",
+      "The Ledge",
+      "Secret Window, Secret Garden",
+      "Trucks",
+      "Gwendy's Button Box",
+      "Here There Be Tygers",
+      "The Plant",
+      "Quitters, Inc.",
+      "Mile 81",
+      "Autopsy Room Four",
+      "The Lawnmower Man",
+      "Battleground",
+      "One for the Road",
+      "Fairy Tale",
+      "In the Tall Grass",
+      "Mrs. Todd's Shortcut",
+      "The Wedding Gig",
+      "Sometimes They Come Back",
+      "The Gingerbread Girl",
+      "Dolan's Cadillac",
+      "Big Driver",
+      "The Library Policeman",
+      "Word Processor of the Gods",
+      "The Woman in the Room",
+      "Graveyard Shift",
+      "Holly",
+      "The Last Rung on the Ladder",
+      [
+        "Lunch at the Gotham Café",
+        "Gotham Cafe",
+        "Gotham Café",
+        "Lunch at the Gotham Cafe"
+      ],
+      [
+        "The Death of Jack Hamilton",
+        "Death of Jack Hamilton"
+      ],
+      "Cain Rose Up",
+      "Willa",
+      "Ur",
+      "Six Stories",
+      "1922",
+      "Fair Extension",
+      "The Bachman Books",
+      "The Night Flier",
+      "Blockade Billy",
+      "The Ballad of the Flexible Bullet",
+      "Strawberry Spring",
+      "The End of the Whole Mess",
+      "The Man Who Loved Flowers",
+      "In the Deathroom",
+      "Gray Matter",
+      "Suffer the Little Children",
+      "Never Flinch",
+      "The Raft",
+      [
+        "The Reach",
+        "Do The Dead Sing?"
+      ],
+      "People, Places and Things",
+      "Legends",
+      "Luckey Quarter",
+      "The Things They Left Behind",
+      "The Sun Dog",
+      "A Good Marriage",
+      "All That You Love Will Be Carried Away",
+      "Night Surf",
+      "Gramma",
+      "The House on Maple Street",
+      "Home Delivery",
+      "Harvey's Dream",
+      "Survivor Type",
+      "Crouch End",
+      "N.",
+      "The Road Virus Heads North",
+      "The Fifth Step",
+      [
+        "Other Worlds Than These",
+        "Talisman 3"
+      ],
+      "Premium Harmony",
+      "Stationary Bike",
+      "Squad D",
+      "A Face in the Crowd",
+      "Ayana",
+      "Morning Deliveries",
+      "The Doctor's Case",
+      [
+        "Paranoid: A Chant",
+        "A Chant"
+      ],
+      "Chattery Teeth",
+      "The Cat from Hell",
+      "Sneakers",
+      "The Moving Finger",
+      "Umney's Last Case",
+      "You Know They Got a Hell of a Band",
+      "The Man Who Would Not Shake Hands",
+      "Dedication",
+      "L. T.'s Theory of Pets",
+      "Morality",
+      "Popsy",
+      "Rainy Season",
+      "Sorry, Right Number",
+      "The New York Times at Special Bargain Rates",
+      "Gwendy's Final Task",
+      "Two Talented Bastids",
+      "The Dune",
+      [
+        "Weeds",
+        "The Lonesome Death of Jordy Verrill"
+      ],
+      [
+        "I Know What You Need",
+        "I know What You Need"
+      ],
+      "Memory",
+      "Slade",
+      "A Very Tight Place",
+      "Beachworld",
+      "Graduation Afternoon",
+      "That Feeling, You Can Only Say What It Is in French",
+      "Heroes for Hope",
+      "Mute",
+      "My Pretty Pony",
+      "Nona",
+      "Rest Stop",
+      "The Fifth Quarter",
+      "The Reaper's Image",
+      "The Ten O'Clock People",
+      "Uncle Otto's Truck",
+      "Under the Weather",
+      "The Crate",
+      [
+        "Herman Wouk Is Still Alive",
+        "Herman Wouk is Still Alive"
+      ],
+      "The Old Dude's Ticker",
+      "The Night of the Tiger",
+      [
+        "Dark Visions",
+        "Night Visions 5"
+      ],
+      [
+        "Big Wheels: A Tale of the Laundry Game",
+        "Big Wheels: A Tale of the Laundry Game (Milkman No. 2)",
+        "Big Wheels",
+        "A Tale of the Laundry Game"
+      ],
+      "For Owen",
+      "It Grows on You",
+      "The Beggar and the Diamond",
+      "The Blue Air Compressor",
+      "The Bone Church",
+      "The Gunslinger",
+      "The Gunslinger and the Dark Man",
+      "Red Screen",
+      "Willie the Weirdo",
+      "The Answer Man",
+      "The Dreamers",
+      "The Oracle and the Mountains",
+      "The Reploids",
+      "The Slow Mutants",
+      "The Way Station",
+      "Throttle",
+      "The Dark Man",
+      "Guns",
+      "Nightmares in the Sky",
+      "That Bus Is Another World",
+      "Bad Little Kid",
+      "Batman and Robin Have an Altercation",
+      "A Death",
+      "Mister Yummy",
+      "Afterlife",
+      "Tommy",
+      "Obits",
+      "Summer Thunder",
+      "The Little Green God of Agony",
+      "Drunken Fireworks",
+      "Cookie Jar",
+      "Rat",
+      "Secret Windows",
+      [
+        "Before the Play",
+        "The Shining Prologue"
+      ],
+      [
+        "After the Play",
+        "The Shining Epilogue"
+      ],
+      "Brooklyn August",
+      "Road Rage",
+      "The New Lieutenant's Rap",
+      "Laurie",
+      "The Music Room",
+      "The Turbulence Expert",
+      "Never Look Behind You",
+      "Stud City",
+      "The Revenge of Lard Ass Hogan",
+      "Rattlesnakes",
+      "Finn",
+      "The End Times",
+      "The Revelations of 'Becka Paulson",
+      "On Slide Inn Road",
+      "The Glass Floor"
     ],
     "reject": [
-      "Isle of Man",
-      "Isle of Wight"
+      "Bleak House",
+      "Boy",
+      "The Dream",
+      "After the Ball",
+      "The Long War",
+      "Skeleton Key"
     ],
-    "explanation": "Jersey, Guernsey, Alderney, Sark and Herm, and a few smaller ones.",
-    "source": "https://en.wikipedia.org/wiki/Channel_Islands",
-    "bankId": "hand-one-of-the-channel-islands",
-    "ease": 50
+    "explanation": "257 answers, including It, The Shining, Carrie, The Stand, Misery, 'Salem's Lot.",
+    "source": "https://en.wikipedia.org/wiki/Stephen_King_bibliography",
+    "bankId": "author-stephen-king",
+    "ease": 51.7
   },
   {
     "id": "2026-12-12-r13",
     "date": "2026-12-12",
     "round": 13,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "An actor who has played Sherlock Holmes",
+    "category": "history",
+    "question": "A Chancellor of Germany since 1949",
     "answers": [
       [
-        "Robert Downey Jr.",
-        "Robert Downey Jr",
-        "Downey"
-      ],
-      "Christopher Lee",
-      "Michael Caine",
-      "Christopher Plummer",
-      "Roger Moore",
-      "Charlton Heston",
-      [
-        "Ian McKellen",
-        "McKellen"
+        "Angela Merkel",
+        "Merkel"
       ],
       [
-        "Benedict Cumberbatch",
-        "Cumberbatch"
+        "Konrad Adenauer",
+        "Adenauer"
       ],
       [
-        "Henry Cavill",
-        "Cavill"
-      ],
-      "Will Ferrell",
-      "Rupert Everett",
-      [
-        "Peter Cushing",
-        "Cushing"
+        "Helmut Kohl",
+        "Kohl"
       ],
       [
-        "Basil Rathbone",
-        "Rathbone"
+        "Olaf Scholz",
+        "Scholz"
       ],
       [
-        "Jeremy Brett",
-        "Brett"
+        "Willy Brandt",
+        "Brandt"
       ],
-      "Jonny Lee Miller",
-      "Tom Baker",
-      "Peter Cook",
-      "Nicol Williamson"
+      [
+        "Gerhard Schröder",
+        "Schroder",
+        "Schröder"
+      ],
+      [
+        "Helmut Schmidt",
+        "Schmidt"
+      ],
+      [
+        "Friedrich Merz",
+        "Merz"
+      ],
+      [
+        "Ludwig Erhard",
+        "Erhard"
+      ],
+      [
+        "Kurt Georg Kiesinger",
+        "Kiesinger"
+      ]
     ],
     "reject": [
-      "Martin Freeman",
-      "Jude Law"
+      "Hitler",
+      "Bismarck"
     ],
-    "explanation": "Rathbone, Brett, Cumberbatch and Downey Jr. among more than seventy.",
-    "source": "https://en.wikipedia.org/wiki/List_of_actors_who_have_played_Sherlock_Holmes",
-    "bankId": "hand-actor-who-has-played-sherlock-holmes",
-    "ease": 43.3
+    "explanation": "10 answers, including Angela Merkel, Konrad Adenauer, Helmut Kohl, Olaf Scholz, Willy Brandt, Gerhard Schröder.",
+    "source": "https://en.wikipedia.org/wiki/Chancellor_of_Germany",
+    "bankId": "hand-chancellor-of-germany-since-1949",
+    "ease": 45
   },
   {
     "id": "2026-12-12-r14",
     "date": "2026-12-12",
     "round": 14,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A US state that borders Texas",
+    "category": "sport & games",
+    "question": "A place that has hosted the Winter Olympics",
     "answers": [
+      "Beijing",
+      "Oslo",
       [
-        "Louisiana",
-        "18th State",
-        "State of Louisiana",
-        "LA",
-        "US-LA",
-        "Pelican State"
+        "Milan",
+        "Milano"
+      ],
+      "Sarajevo",
+      "Vancouver",
+      "Sochi",
+      [
+        "Turin",
+        "Torino"
+      ],
+      "Sapporo",
+      "Salt Lake City",
+      "Innsbruck",
+      "Calgary",
+      "Grenoble",
+      "Chamonix",
+      [
+        "Cortina d'Ampezzo",
+        "Cortina"
+      ],
+      "Albertville",
+      "Lillehammer",
+      [
+        "St. Moritz",
+        "St Moritz",
+        "Saint Moritz"
       ],
       [
-        "Arkansas",
-        "AR",
-        "AR-kən-saw",
-        "Ark.",
-        "Arkansaw",
-        "Arkensaw",
-        "ARkənsaw",
-        "State of Arkansas",
-        "The Natural State",
-        "US-AR"
+        "Garmisch-Partenkirchen",
+        "Garmisch"
       ],
+      "Lake Placid",
       [
-        "Oklahoma",
-        "Oklahoma Territory",
-        "OK",
-        "Okla.",
-        "Sooner State",
-        "State of Oklahoma",
-        "The Sooner State",
-        "Territory of Oklahoma",
-        "Ekelahema",
-        "Ogalahoma",
-        "Oklahumma",
-        "Uukaalaasuumaa",
-        "US-OK"
+        "Squaw Valley",
+        "Palisades Tahoe"
       ],
-      [
-        "New Mexico",
-        "Land of Enchantment",
-        "N.M.",
-        "N. Mex.",
-        "State of New Mexico",
-        "NM",
-        "US-NM"
-      ]
+      "Nagano",
+      "Pyeongchang"
     ],
-    "explanation": "Louisiana, Arkansas, Oklahoma and New Mexico.",
-    "source": "https://en.wikipedia.org/wiki/Texas",
-    "bankId": "us-border-texas",
-    "ease": 36.7
+    "reject": [
+      "Davos",
+      "Zermatt"
+    ],
+    "explanation": "From Chamonix in 1924 to Milan and Cortina in 2026.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities",
+    "bankId": "hand-place-that-has-hosted-the-winter-olympics",
+    "ease": 41.7
   },
   {
     "id": "2026-12-12-r15",
     "date": "2026-12-12",
     "round": 15,
     "difficulty": "hard",
-    "category": "food & drink",
-    "question": "An ingredient in a classic martini",
+    "category": "music & film",
+    "question": "A film starring Matt Damon",
     "answers": [
-      "Gin",
+      "Interstellar",
+      "Saving Private Ryan",
       [
-        "Vermouth",
-        "Dry vermouth"
-      ]
+        "The Departed",
+        "Departed"
+      ],
+      "Oppenheimer",
+      [
+        "The Martian",
+        "Martian"
+      ],
+      [
+        "Thor: Ragnarok",
+        "Thor 3",
+        "Thor Ragnarok"
+      ],
+      "Good Will Hunting",
+      [
+        "The Odyssey",
+        "Odyssey"
+      ],
+      [
+        "The Bourne Ultimatum",
+        "Bourne Ultimatum"
+      ],
+      [
+        "The Bourne Identity",
+        "Treadstone",
+        "Bourne Identity"
+      ],
+      [
+        "The Bourne Supremacy",
+        "Bourne Supremacy"
+      ],
+      [
+        "Ocean's Eleven",
+        "Ocean's 11"
+      ],
+      [
+        "Thor: Love and Thunder",
+        "Thor 4",
+        "Love and Thunder"
+      ],
+      [
+        "Deadpool 2",
+        "DP2",
+        "Deadpool II",
+        "Deadpool Two"
+      ],
+      "True Grit",
+      "Contagion",
+      [
+        "The Talented Mr. Ripley",
+        "Talented Mr Ripley",
+        "Talented Mr. Ripley",
+        "The Talented Mr Ripley"
+      ],
+      "Ocean's Twelve",
+      "Ocean's Thirteen",
+      [
+        "Ford v Ferrari",
+        "Ford versus Ferrari",
+        "Ford vs Ferrari",
+        "Le Mans '66",
+        "Le Mans 1966",
+        "Le Mans 66"
+      ],
+      [
+        "The Brothers Grimm",
+        "Brothers Grimm"
+      ],
+      [
+        "The Adjustment Bureau",
+        "Adjustment Bureau"
+      ],
+      "Elysium",
+      "Invictus",
+      [
+        "Jason Bourne",
+        "Bourne 5"
+      ],
+      [
+        "The Great Wall",
+        "Great Wall",
+        "Chang Cheng"
+      ],
+      "EuroTrip",
+      [
+        "The Monuments Men",
+        "Monuments Men"
+      ],
+      "Dogma",
+      "Field of Dreams",
+      [
+        "The Good Shepherd",
+        "Good Shepherd"
+      ],
+      "Syriana",
+      "We Bought a Zoo",
+      [
+        "The Last Duel",
+        "Last Duel"
+      ],
+      "Confessions of a Dangerous Mind",
+      "Chasing Amy",
+      [
+        "The Rainmaker",
+        "John Grisham's The Rainmaker",
+        "Rainmaker"
+      ],
+      "Jay and Silent Bob Strike Back",
+      "Jersey Girl",
+      "Hereafter",
+      "Rounders",
+      "Downsizing",
+      [
+        "The Legend of Bagger Vance",
+        "Legend of Bagger Vance"
+      ],
+      "Mystic Pizza",
+      "Finding Forrester",
+      [
+        "Air",
+        "Air: Courting A Legend"
+      ],
+      [
+        "The Majestic",
+        "Majestic"
+      ],
+      "Courage Under Fire",
+      "Suburbicon",
+      "School Ties",
+      [
+        "Green Zone",
+        "'' Green Zone ''"
+      ],
+      [
+        "Geronimo: An American Legend",
+        "Manueh",
+        "An American Legend"
+      ],
+      "Inside Job",
+      [
+        "The Informant!",
+        "Informant!"
+      ],
+      [
+        "The Rip",
+        "Rip"
+      ],
+      [
+        "The Zero Theorem",
+        "Zero Theorem"
+      ],
+      "Stillwater",
+      "Behind the Candelabra",
+      "Stuck on You",
+      "Gerry",
+      "No Sudden Move",
+      "Margaret",
+      "Promised Land",
+      "All the Pretty Horses",
+      "Youth Without Youth",
+      [
+        "Drive-Away Dolls",
+        "Drive-Away Dykes"
+      ],
+      "The Instigators",
+      [
+        "The Third Wheel",
+        "Third Wheel"
+      ],
+      [
+        "The Man Who Saved the World",
+        "Man Who Saved the World"
+      ],
+      [
+        "Glory Daze",
+        "Last Call"
+      ],
+      [
+        "The Good Mother",
+        "Good Mother"
+      ],
+      "Running the Sahara",
+      [
+        "The Good Old Boys",
+        "Good Old Boys"
+      ],
+      "Teenage Paparazzo",
+      [
+        "Howard Zinn: You Can't Be Neutral on a Moving Train",
+        "Howard Zinn",
+        "You Can't Be Neutral on a Moving Train"
+      ],
+      "Rising Son",
+      "American Teacher",
+      "Oh, What a Lovely Tea Party",
+      "Influenced"
     ],
     "reject": [
-      "Vodka"
+      "Ocean's 8",
+      "The Dead Pool",
+      "Thor",
+      "The Good Father"
     ],
-    "explanation": "Gin and vermouth (vodka makes it a vodka martini).",
-    "source": "https://en.wikipedia.org/wiki/Martini_(cocktail)",
-    "bankId": "hand-ingredient-in-a-classic-martini",
+    "explanation": "79 answers, including Interstellar, Saving Private Ryan, The Departed, Oppenheimer, The Martian, Thor: Ragnarok.",
+    "source": "https://en.wikipedia.org/wiki/Matt_Damon_filmography",
+    "bankId": "actor-matt-damon",
     "ease": 35
   },
   {
@@ -957,72 +1963,129 @@
     "date": "2026-12-12",
     "round": 16,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Dua Lipa",
+    "category": "geography",
+    "question": "A country that borders Israel",
     "answers": [
-      "Future Nostalgia",
-      "Dua Lipa",
-      "Radical Optimism",
-      "Club Future Nostalgia",
       [
-        "Live from the Royal Albert Hall",
-        "Live at the Royal Albert Hall",
-        "Dua Lipa Live from the Royal Albert Hall"
+        "Egypt",
+        "Misr",
+        "Republic of Egypt",
+        "Arab Rep. Egypt",
+        "Arab Republic of Egypt",
+        "Rep. Egypt",
+        "EG",
+        "EGY"
       ],
       [
-        "Dua Lipa – Live from Mexico",
-        "Live from Mexico"
+        "Syria",
+        "SYR",
+        "Sūriyā",
+        "Syrian Arab Republic",
+        "SY"
       ],
-      "Deezer Sessions",
       [
-        "Dua Lipa: Complete Edition",
-        "Dua Lipa",
-        "Complete Edition"
+        "Lebanon",
+        "Lebanese Republic",
+        "Lubnan",
+        "Republic of Lebanon",
+        "State of Lebanon",
+        "LB",
+        "LBN"
+      ],
+      [
+        "Jordan",
+        "HKJ",
+        "Yarden",
+        "Giordania",
+        "Hashemite Kingdom of Jordan",
+        "ISO 3166-1:JO",
+        "Kingdom of Jordan",
+        "State of Jordan",
+        "JO",
+        "JOR"
+      ],
+      [
+        "Palestine",
+        "State of Palestine",
+        "PSE"
       ]
     ],
-    "explanation": "Future Nostalgia, Dua Lipa, Radical Optimism, Club Future Nostalgia, Live from the Royal Albert Hall, Dua Lipa – Live from Mexico, Deezer Sessions and Dua Lipa: Complete Edition.",
-    "source": "https://en.wikipedia.org/wiki/Dua_Lipa_discography",
-    "bankId": "album-dua-lipa",
-    "ease": 28.3
+    "explanation": "5 neighbours: Egypt, Syria, Lebanon, Jordan and Palestine.",
+    "source": "https://en.wikipedia.org/wiki/Israel",
+    "bankId": "borders-israel",
+    "ease": 30
   },
   {
     "id": "2026-12-12-r17",
     "date": "2026-12-12",
     "round": 17,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A Plantagenet king of England",
+    "category": "geography",
+    "question": "A US state that borders Massachusetts",
     "answers": [
-      "Edward I",
-      "Edward III",
-      "Edward II",
-      "Edward IV",
-      "Edward V",
-      "Henry II",
-      "Henry III",
       [
-        "Richard I",
-        "Richard the Lionheart",
-        "Richard the Lionhearted"
+        "New York",
+        "Empire State",
+        "The Empire State",
+        "New York state",
+        "NY",
+        "NY state",
+        "NYS",
+        "State of New York",
+        "US-NY"
       ],
       [
-        "John",
-        "King John"
+        "Connecticut",
+        "Constitution State",
+        "The Constitution State",
+        "CT",
+        "5th State",
+        "Conn.",
+        "Conneticut",
+        "State of Connecticut",
+        "The Nutmeg State",
+        "US-CT",
+        "Nutmeg State"
       ],
-      "Richard II",
-      "Henry IV",
-      "Henry V",
-      "Henry VI",
-      "Richard III"
+      [
+        "Vermont",
+        "State of Vermont",
+        "The Green Mountain State",
+        "US-VT",
+        "Vt.",
+        "VT"
+      ],
+      [
+        "New Hampshire",
+        "Granite State",
+        "The Granite State",
+        "State of New Hampshire",
+        "US-NH",
+        "NH",
+        "N.H."
+      ],
+      [
+        "Rhode Island",
+        "RI",
+        "13th State",
+        "Little Rhody",
+        "Ocean State",
+        "Providence Plantations",
+        "Rhode Island and Providence Plantations",
+        "Rhode Island State",
+        "Road Island",
+        "State of Rhode Island",
+        "The Ocean State",
+        "US-RI",
+        "Little Rhodie"
+      ]
     ],
     "reject": [
-      "Henry VII",
-      "Henry VIII",
-      "William I"
+      "Newport"
     ],
-    "explanation": "14 answers, including Edward I, Edward III, Edward II, Edward IV, Edward V, Henry II.",
-    "source": "https://en.wikipedia.org/wiki/House_of_Plantagenet",
-    "bankId": "hand-plantagenet-king-of-england",
+    "explanation": "New York, Connecticut, Vermont, New Hampshire and Rhode Island.",
+    "source": "https://en.wikipedia.org/wiki/Massachusetts",
+    "bankId": "us-border-massachusetts",
     "ease": 26.7
   },
   {
@@ -1057,147 +2120,65 @@
     "date": "2026-12-12",
     "round": 19,
     "difficulty": "brutal",
-    "category": "books",
-    "question": "A book by Mark Twain",
+    "category": "food & drink",
+    "question": "One of the five French mother sauces",
     "answers": [
       [
-        "The Adventures of Tom Sawyer",
-        "Tom Sawyer"
+        "Tomato",
+        "Sauce tomate",
+        "Tomato sauce"
       ],
       [
-        "Adventures of Huckleberry Finn",
-        "Huckleberry Finn",
-        "The Adventures of Huckleberry Finn"
-      ],
-      "The Prince and the Pauper",
-      "A Connecticut Yankee in King Arthur's Court",
-      "The Mysterious Stranger",
-      "Tom Sawyer, Detective",
-      [
-        "Pudd'nhead Wilson",
-        "The Tragedy of Pudd'nhead Wilson",
-        "Puddinhead Wilson"
-      ],
-      "Letters from the Earth",
-      "The Celebrated Jumping Frog of Calaveras County",
-      "Roughing It",
-      "The War Prayer",
-      [
-        "The Gilded Age: A Tale of Today",
-        "The Gilded Age",
-        "A Tale of Today"
+        "Béchamel",
+        "Bechamel"
       ],
       [
-        "Extracts from Adam's Diary",
-        "Extracts from Adam’s Diary"
+        "Velouté",
+        "Veloute"
       ],
-      "Eve's Diary",
-      "A Tramp Abroad",
-      "A Murder, a Mystery, and a Marriage",
-      "Following the Equator",
-      "The Stolen White Elephant",
-      "The American Claimant",
-      "A Literary Nightmare",
-      "Is He Dead?",
-      "A Dog's Tale",
-      "The Man That Corrupted Hadleyburg",
-      "Concerning the Jews",
-      "1601",
-      "Sketches New and Old",
-      "Cannibalism in the Cars",
-      "Christian Science",
-      "What Is Man?",
-      "Mark Twain's (Burlesque) Autobiography and First Romance",
-      "Letters from Hawaii",
-      [
-        "Advice for Good Little Girls",
-        "Advice to Little Girls"
-      ],
-      "Luck",
-      "Merry Tales",
-      "My Platonic Sweetheart",
-      "The $30,000 Bequest and Other Stories",
-      "The Private History of a Campaign That Failed",
-      [
-        "A Double Barrelled Detective Story",
-        "A Double-Barrelled Detective Story"
-      ],
-      "Jap Herron",
-      "The Curious Republic of Gondour",
-      "Hellfire Hotchkiss",
-      "Mark Twain's Library of Humor",
-      "Old Times on the Mississippi"
+      "Espagnole",
+      "Hollandaise"
     ],
-    "explanation": "43 answers, including The Adventures of Tom Sawyer, Adventures of Huckleberry Finn, The Prince and the Pauper, A Connecticut Yankee in King Arthur's Court, The Mysterious Stranger, Tom Sawyer, Detective.",
-    "source": "https://en.wikipedia.org/wiki/Mark_Twain_bibliography",
-    "bankId": "author-mark-twain",
-    "ease": 16.7
+    "reject": [
+      "Mornay",
+      "Béarnaise",
+      "Bearnaise"
+    ],
+    "explanation": "Béchamel, velouté, espagnole, hollandaise and tomato, as Escoffier set them out.",
+    "source": "https://en.wikipedia.org/wiki/French_mother_sauces",
+    "bankId": "hand-one-of-the-five-french-mother-sauces",
+    "ease": 17.7
   },
   {
     "id": "2026-12-12-r20",
     "date": "2026-12-12",
     "round": 20,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A President of Brazil since 1985",
+    "category": "music & film",
+    "question": "A character in Fawlty Towers",
     "answers": [
+      "Terry",
       [
-        "Luiz Inácio Lula da Silva",
-        "Luiz Inàcio",
-        "Luiz Inàcio \"Lula\" da Silva",
-        "Luiz Inàcio da Silva",
-        "Lula",
-        "Silva",
-        "da Silva"
+        "Basil Fawlty",
+        "Basil"
       ],
       [
-        "Jair Bolsonaro",
-        "Bolsonaro",
-        "Jair Messias Bolsonaro",
-        "President Bolsonaro",
-        "President Jair Bolsonaro"
+        "Sybil Fawlty",
+        "Sybil"
       ],
+      "Polly",
       [
-        "Dilma Rousseff",
-        "Dilma Larpsseff",
-        "Dilma Vana Rousseff",
-        "Rousseff"
+        "Major Gowen",
+        "The Major",
+        "Major"
       ],
-      [
-        "Michel Temer",
-        "Michel Miguel Elias Temer Lulia",
-        "Temer"
-      ],
-      [
-        "Itamar Franco",
-        "Itamar Augusto Cautiero Franco",
-        "Franco"
-      ],
-      [
-        "Fernando Henrique Cardoso",
-        "Cardoso"
-      ],
-      [
-        "Fernando Collor de Mello",
-        "Fernando Collor",
-        "Fernando Affonso Collor de Mello",
-        "Mello",
-        "de Mello"
-      ],
-      [
-        "José Sarney",
-        "Jose Sarney",
-        "Sarney"
-      ],
-      [
-        "João Figueiredo",
-        "João Baptista Figueiredo",
-        "Figueiredo"
-      ]
+      "Manuel",
+      "Miss Tibbs",
+      "Miss Gatsby"
     ],
-    "explanation": "9 answers, including Luiz Inácio Lula da Silva, Jair Bolsonaro, Dilma Rousseff, Michel Temer, Itamar Franco, Fernando Henrique Cardoso.",
-    "source": "https://en.wikipedia.org/wiki/President_of_Brazil",
-    "bankId": "office-a-president-of-brazil-since-1985",
-    "ease": 9.7
+    "explanation": "Basil, Sybil, Polly and Manuel, plus the Major and the two old ladies.",
+    "source": "https://en.wikipedia.org/wiki/Fawlty_Towers",
+    "bankId": "hand-character-in-fawlty-towers",
+    "ease": 11.7
   }
 ]

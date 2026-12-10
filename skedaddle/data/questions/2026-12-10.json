@@ -4,20 +4,18 @@
     "date": "2026-12-10",
     "round": 1,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "A colour of a traffic light",
+    "category": "words",
+    "question": "A vowel in the English alphabet",
     "answers": [
-      "Red",
-      "Green",
-      [
-        "Amber",
-        "Yellow",
-        "Orange"
-      ]
+      "A",
+      "E",
+      "I",
+      "O",
+      "U"
     ],
-    "explanation": "Red, amber and green.",
-    "source": "https://en.wikipedia.org/wiki/Traffic_light",
-    "bankId": "hand-colour-of-a-traffic-light",
+    "explanation": "A, E, I, O and U (and sometimes Y).",
+    "source": "https://en.wikipedia.org/wiki/Vowel",
+    "bankId": "hand-vowel-in-the-english-alphabet",
     "ease": 99
   },
   {
@@ -25,109 +23,29 @@
     "date": "2026-12-10",
     "round": 2,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A country whose name begins with I",
+    "category": "maths & logic",
+    "question": "A type of quadrilateral",
     "answers": [
+      "Square",
+      "Rectangle",
+      "Kite",
       [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
+        "Rhombus",
+        "Diamond"
       ],
+      "Parallelogram",
       [
-        "India",
-        "Hindustan",
-        "Bharat",
-        "Bharata",
-        "Tianzhu",
-        "Hindoostan",
-        "Al Hind",
-        "IN",
-        "IND",
-        "Bharatvarsh",
-        "Tenjiku",
-        "Bharat Ganarajya",
-        "Indostan",
-        "Republic of India"
-      ],
-      [
-        "Israel",
-        "State of Israel",
-        "IL",
-        "Yisrael",
-        "ISR"
-      ],
-      [
-        "Iran",
-        "IRI",
-        "IR",
-        "IRN",
-        "Islamic Rep. Iran",
-        "Islamic Republic of Iran"
-      ],
-      [
-        "Indonesia",
-        "IDN",
-        "Republik Indonesia",
-        "ID",
-        "INA",
-        "Republic of Indonesia"
-      ],
-      [
-        "Iceland",
-        "Ysland",
-        "Icelandic republic",
-        "Isl.",
-        "Republic of Iceland",
-        "IS",
-        "ISL"
-      ],
-      [
-        "Iraq",
-        "IQ",
-        "Republic of Iraq",
-        "IRQ"
-      ],
-      [
-        "Ireland",
-        "Republic of Ireland",
-        "IR",
-        "Southern Ireland",
-        "IRL",
-        "Irish Republic",
-        "IE",
-        "Hibernia",
-        "Irlandia",
-        "Irlanda",
-        "Éire"
-      ],
-      [
-        "Ivory Coast",
-        "Côte d'Ivoire",
-        "Cote d'Ivoire",
-        "Cote d'lvoire",
-        "Cote Ivoire",
-        "Cote-d'Ivoire",
-        "Côte-d'Ivoire",
-        "Republic of Cote d'Ivoire",
-        "Republic of Côte d'Ivoire",
-        "Republic of Ivory Coast",
-        "Republic of the Ivory Coast",
-        "The Ivory Coast",
-        "CI",
-        "CIV",
-        "Côte d’Ivoire"
+        "Trapezium",
+        "Trapezoid"
       ]
     ],
     "reject": [
-      "Indian",
-      "Erie"
+      "Triangle",
+      "Pentagon"
     ],
-    "explanation": "9 answers, including Italy, India, Israel, Iran, Indonesia, Iceland.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-i",
+    "explanation": "Square, Rectangle, Kite, Rhombus, Parallelogram and Trapezium.",
+    "source": "https://en.wikipedia.org/wiki/Quadrilateral",
+    "bankId": "hand-type-of-quadrilateral",
     "ease": 94.3
   },
   {
@@ -175,22 +93,52 @@
     "date": "2026-12-10",
     "round": 4,
     "difficulty": "easy",
-    "category": "science",
-    "question": "A precious gemstone",
+    "category": "words",
+    "question": "A country where Italian is an official language",
     "answers": [
-      "Diamond",
-      "Emerald",
-      "Ruby",
-      "Sapphire"
+      [
+        "Italy",
+        "Italia",
+        "ITA",
+        "Italian Republic",
+        "Republic of Italy",
+        "IT"
+      ],
+      [
+        "Switzerland",
+        "Swiss",
+        "CH",
+        "Confoederatio Helvetica",
+        "SUI",
+        "Swiss Confederation",
+        "CHE",
+        "Schweizerische Eidgenossenschaft"
+      ],
+      [
+        "Vatican City",
+        "Vatican",
+        "Holy See",
+        "VA",
+        "VAT",
+        "Civitas Vaticana",
+        "The Vatican",
+        "Papal State",
+        "Città del Vaticano",
+        "State of Vatican City",
+        "Stato della Città del Vaticano",
+        "Status Civitatis Vaticanae",
+        "Vatican City State"
+      ],
+      [
+        "San Marino",
+        "SM",
+        "Most Serene Republic of San Marino",
+        "SMR"
+      ]
     ],
-    "reject": [
-      "Pearl",
-      "Opal",
-      "Amethyst"
-    ],
-    "explanation": "Diamond, ruby, sapphire and emerald.",
-    "source": "https://en.wikipedia.org/wiki/Gemstone",
-    "bankId": "hand-precious-gemstone",
+    "explanation": "Italy, Switzerland, Vatican City and San Marino.",
+    "source": "https://en.wikipedia.org/wiki/Italian_language",
+    "bankId": "language-italian",
     "ease": 89
   },
   {
@@ -198,122 +146,297 @@
     "date": "2026-12-10",
     "round": 5,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "An animal of the Chinese zodiac",
+    "category": "music & film",
+    "question": "A film starring Dwayne Johnson",
     "answers": [
-      "Dog",
-      "Horse",
-      "Tiger",
-      "Snake",
       [
-        "Pig",
-        "Boar"
+        "Furious 7",
+        "Fast & Furious 7",
+        "Fast & the Furious 7",
+        "Fast and Furious 7",
+        "Fast and the Furious 7",
+        "Furious Seven"
       ],
       [
-        "Goat",
-        "Sheep",
-        "Ram"
-      ],
-      "Monkey",
-      "Dragon",
-      [
-        "Rabbit",
-        "Hare"
+        "Fast Five",
+        "Fast & Furious 5",
+        "Fast & Furious 5: Rio Heist"
       ],
       [
-        "Rooster",
-        "Chicken",
-        "Cockerel"
+        "The Fate of the Furious",
+        "F8",
+        "F8 of the Furious",
+        "Fast & Furious 8",
+        "Fast 8",
+        "Fast and Furious 8",
+        "Fate of the Furious",
+        "Furious 8"
       ],
       [
-        "Ox",
-        "Cow",
-        "Bull",
-        "Buffalo"
+        "The Mummy Returns",
+        "Mummy Returns"
       ],
-      "Rat"
+      [
+        "Fast & Furious 6",
+        "F&F 6",
+        "Fast Six",
+        "FF6"
+      ],
+      [
+        "Jumanji: Welcome to the Jungle",
+        "Jumanji",
+        "Welcome to the Jungle",
+        "Jumanji - Welcome to the Jungle",
+        "Jumanji 2",
+        "Jumanji Welcome to the Jungle"
+      ],
+      [
+        "Hobbs & Shaw",
+        "Fast & Furious Presents: Hobbs & Shaw",
+        "Fast & Furious Presents: Hobbs and Shaw",
+        "Fast and Furious Presents: Hobbs & Shaw",
+        "Fast and Furious Presents: Hobbs and Shaw",
+        "Hobbs and Shaw"
+      ],
+      [
+        "Jumanji: The Next Level",
+        "Jumanji 3",
+        "The Next Level"
+      ],
+      "San Andreas",
+      "Baywatch",
+      "Black Adam",
+      [
+        "The Scorpion King",
+        "Scorpion King"
+      ],
+      "Get Smart",
+      [
+        "G.I. Joe: Retaliation",
+        "G.I. Joe 2",
+        "G.I. Joe"
+      ],
+      "Hercules",
+      "Doom",
+      "Central Intelligence",
+      [
+        "The Rundown",
+        "Rundown"
+      ],
+      "Rampage",
+      [
+        "The Other Guys",
+        "Other Guys"
+      ],
+      [
+        "Journey 2: The Mysterious Island",
+        "Journey 2",
+        "The Mysterious Island"
+      ],
+      "Pain & Gain",
+      "Jungle Cruise",
+      [
+        "Skyscraper",
+        "Sky Scraper"
+      ],
+      "Red One",
+      "Red Notice",
+      [
+        "Moana",
+        "Oceania",
+        "Vaiana"
+      ],
+      [
+        "Race to Witch Mountain",
+        "Witch Mountain"
+      ],
+      "Snitch",
+      "Faster",
+      [
+        "The Game Plan",
+        "Game Plan"
+      ],
+      "Be Cool",
+      "Walking Tall",
+      "Tooth Fairy",
+      "Southland Tales",
+      "You Again",
+      "The Smashing Machine",
+      "Empire State",
+      "Jem and the Holograms",
+      [
+        "Jumanji: Open World",
+        "Open World"
+      ],
+      "Gridiron Gang",
+      "Fighting with My Family",
+      [
+        "Reno 911!: Miami",
+        "Reno 911!"
+      ],
+      [
+        "Fast Forever",
+        "Fast and Furious XI",
+        "Fast X: Part 2",
+        "Fast 11",
+        "Fast XI"
+      ],
+      [
+        "Why Did I Get Married Too?",
+        "Tyler Perry's Why Did I Get Married Too?"
+      ],
+      "Beyond the Mat",
+      "Longshot",
+      "Lennon or McCartney",
+      [
+        "A Trip to Unicorn Island",
+        "Trip to Unicorn Island"
+      ]
     ],
     "reject": [
-      "Cat",
-      "Mouse"
+      "Snatch",
+      "The Bad Batch",
+      "Ocean's 8",
+      "The Doors",
+      "Rampart"
     ],
-    "explanation": "12 answers, including Dog, Horse, Tiger, Snake, Pig, Goat.",
-    "source": "https://en.wikipedia.org/wiki/Chinese_zodiac",
-    "bankId": "hand-animal-of-the-chinese-zodiac",
-    "ease": 84
+    "explanation": "49 answers, including Furious 7, Fast Five, The Fate of the Furious, The Mummy Returns, Fast & Furious 6, Jumanji: Welcome to the Jungle.",
+    "source": "https://en.wikipedia.org/wiki/Dwayne_Johnson_filmography",
+    "bankId": "actor-dwayne-johnson",
+    "ease": 86
   },
   {
     "id": "2026-12-10-r06",
     "date": "2026-12-10",
     "round": 6,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A court card in a standard pack",
+    "category": "geography",
+    "question": "A country that borders Pakistan",
     "answers": [
-      "King",
       [
-        "Jack",
-        "Knave"
+        "India",
+        "Hindustan",
+        "Bharat",
+        "Bharata",
+        "Tianzhu",
+        "Hindoostan",
+        "Al Hind",
+        "IN",
+        "IND",
+        "Bharatvarsh",
+        "Tenjiku",
+        "Bharat Ganarajya",
+        "Indostan",
+        "Republic of India"
       ],
-      "Queen"
+      [
+        "China",
+        "People's Republic of China",
+        "Red China",
+        "PRC",
+        "Communist China",
+        "China PR",
+        "P.R.C.",
+        "PR China",
+        "The PRC",
+        "the People's Republic of China",
+        "Zhongguo"
+      ],
+      [
+        "Iran",
+        "IRI",
+        "IR",
+        "IRN",
+        "Islamic Rep. Iran",
+        "Islamic Republic of Iran"
+      ],
+      [
+        "Afghanistan",
+        "Affghanistan",
+        "Affghanisthan",
+        "Affghaunistan",
+        "Afghania",
+        "Afghanisthan",
+        "Afghaunistan",
+        "Afghaunistaun",
+        "AF",
+        "AFG"
+      ]
     ],
     "reject": [
-      "Ace",
-      "Joker"
+      "Iraq",
+      "Indian"
     ],
-    "explanation": "Jack, queen and king. The ace isn't a court card.",
-    "source": "https://en.wikipedia.org/wiki/Face_card",
-    "bankId": "hand-court-card-in-a-standard-pack",
-    "ease": 81.7
+    "explanation": "4 neighbours: India, China, Iran and Afghanistan.",
+    "source": "https://en.wikipedia.org/wiki/Pakistan",
+    "bankId": "borders-pakistan",
+    "ease": 83.3
   },
   {
     "id": "2026-12-10-r07",
     "date": "2026-12-10",
     "round": 7,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A country with the Union Jack in its national flag",
+    "category": "music & film",
+    "question": "A member of the Scooby-Doo gang",
     "answers": [
-      "Australia",
       [
-        "United Kingdom",
-        "UK",
-        "Britain",
-        "Great Britain"
+        "Scooby-Doo",
+        "Scooby",
+        "Scooby Doo"
       ],
-      "New Zealand",
-      "Fiji",
-      "Tuvalu"
+      "Daphne",
+      "Fred",
+      [
+        "Scrappy-Doo",
+        "Scrappy"
+      ],
+      "Shaggy",
+      "Velma"
     ],
-    "reject": [
-      "Canada",
-      "Ireland",
-      "Austria"
-    ],
-    "explanation": "Australia, New Zealand, Fiji and Tuvalu, as well as the UK itself.",
-    "source": "https://en.wikipedia.org/wiki/Union_Jack",
-    "bankId": "hand-country-with-the-union-jack-in-its-national-flag",
-    "ease": 76.7
+    "explanation": "Scooby, Shaggy, Fred, Daphne and Velma.",
+    "source": "https://en.wikipedia.org/wiki/Scooby-Doo",
+    "bankId": "hand-member-of-the-scooby-doo-gang",
+    "ease": 78.3
   },
   {
     "id": "2026-12-10-r08",
     "date": "2026-12-10",
     "round": 8,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "One of the three starter Pokémon in Pokémon Red and Blue",
+    "category": "words",
+    "question": "A country where Serbian is an official language",
     "answers": [
-      "Bulbasaur",
-      "Charmander",
-      "Squirtle"
+      [
+        "Serbia",
+        "Republika Srbija",
+        "RS",
+        "Republic of Serbia"
+      ],
+      [
+        "Bosnia and Herzegovina",
+        "Bosnia",
+        "B&H",
+        "Bosnia & Herzegovina",
+        "Bosnia and Hercegovina",
+        "Bosnia-Herzegovina",
+        "BiH"
+      ],
+      [
+        "Kosovo",
+        "Republic of Kosovo",
+        "RKS",
+        "Kosova",
+        "KOS",
+        "KV",
+        "XK",
+        "XKX"
+      ]
     ],
-    "reject": [
-      "Pikachu"
-    ],
-    "explanation": "Bulbasaur, Charmander and Squirtle (Pikachu was Yellow's starter).",
-    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red_and_Blue",
-    "bankId": "hand-one-of-the-three-starter-pokemon-in-pokemon-red-and-blue",
-    "ease": 70
+    "explanation": "Serbia, Bosnia and Herzegovina and Kosovo.",
+    "source": "https://en.wikipedia.org/wiki/Serbian_language",
+    "bankId": "language-serbian",
+    "ease": 71.7
   },
   {
     "id": "2026-12-10-r09",
@@ -347,388 +470,658 @@
     "date": "2026-12-10",
     "round": 10,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "One of the six main characters in Friends",
+    "category": "sport & games",
+    "question": "An event in the heptathlon",
     "answers": [
+      "High jump",
+      "Long jump",
       [
-        "Rachel",
-        "Rachel Green"
+        "Shot put",
+        "Shot"
       ],
       [
-        "Monica",
-        "Monica Geller"
+        "Javelin throw",
+        "Javelin"
       ],
       [
-        "Phoebe",
-        "Phoebe Buffay"
+        "200 metres",
+        "200m"
       ],
       [
-        "Joey",
-        "Joey Tribbiani"
+        "800 metres",
+        "800m"
       ],
       [
-        "Chandler",
-        "Chandler Bing"
-      ],
-      [
-        "Ross",
-        "Ross Geller"
+        "100 metres hurdles",
+        "100m hurdles",
+        "Hurdles"
       ]
     ],
     "reject": [
-      "Gunther",
-      "Janice"
+      "Pole vault",
+      "Discus",
+      "Triple jump"
     ],
-    "explanation": "Rachel, Monica, Phoebe, Joey, Chandler and Ross.",
-    "source": "https://en.wikipedia.org/wiki/Friends",
-    "bankId": "hand-one-of-the-six-main-characters-in-friends",
-    "ease": 63.3
+    "explanation": "High jump, Long jump, Shot put, Javelin throw, 200 metres, 800 metres and 100 metres hurdles.",
+    "source": "https://en.wikipedia.org/wiki/Heptathlon",
+    "bankId": "hand-event-in-the-heptathlon",
+    "ease": 60
   },
   {
     "id": "2026-12-10-r11",
     "date": "2026-12-10",
     "round": 11,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country with a Baltic Sea coastline",
+    "category": "science",
+    "question": "An SI base unit",
     "answers": [
-      "Russia",
-      "Germany",
-      "Finland",
-      "Poland",
-      "Sweden",
-      "Denmark",
-      "Estonia",
-      "Lithuania",
-      "Latvia"
+      [
+        "Metre",
+        "Meter"
+      ],
+      "Second",
+      [
+        "Kilogram",
+        "Kilogramme"
+      ],
+      "Kelvin",
+      [
+        "Ampere",
+        "Amp"
+      ],
+      "Candela",
+      "Mole"
     ],
     "reject": [
-      "Norway",
-      "Belarus"
+      "Newton",
+      "Joule",
+      "Watt",
+      "Volt"
     ],
-    "explanation": "Nine: Sweden, Finland, Russia, the three Baltic states, Poland, Germany and Denmark.",
-    "source": "https://en.wikipedia.org/wiki/Baltic_Sea",
-    "bankId": "hand-country-with-a-baltic-sea-coastline",
-    "ease": 55
+    "explanation": "Seven: metre, kilogram, second, ampere, kelvin, mole and candela.",
+    "source": "https://en.wikipedia.org/wiki/SI_base_unit",
+    "bankId": "hand-si-base-unit",
+    "ease": 56.7
   },
   {
     "id": "2026-12-10-r12",
     "date": "2026-12-10",
     "round": 12,
     "difficulty": "hard",
-    "category": "science",
-    "question": "A major tectonic plate",
+    "category": "sport & games",
+    "question": "A team in the NFL",
     "answers": [
       [
-        "Pacific Plate",
-        "Pacific"
+        "New England Patriots",
+        "Patriots"
       ],
       [
-        "North American Plate",
-        "North American"
+        "Green Bay Packers",
+        "Packers"
       ],
       [
-        "Eurasian Plate",
-        "Eurasian"
+        "Kansas City Chiefs",
+        "Chiefs"
       ],
       [
-        "African Plate",
-        "African"
+        "Chicago Bears",
+        "Bears"
       ],
       [
-        "Antarctic Plate",
-        "Antarctic"
+        "New York Giants",
+        "Giants"
       ],
       [
-        "Indo-Australian Plate",
-        "Indo-Australian",
-        "Australian Plate",
-        "Australian"
+        "Washington Commanders",
+        "Commanders",
+        "Washington Redskins",
+        "Redskins"
       ],
       [
-        "South American Plate",
-        "South American"
+        "Atlanta Falcons",
+        "Falcons"
       ],
       [
-        "Indian Plate",
-        "Indian"
+        "Philadelphia Eagles",
+        "Eagles"
+      ],
+      [
+        "Pittsburgh Steelers",
+        "Steelers"
+      ],
+      [
+        "Seattle Seahawks",
+        "Seahawks"
+      ],
+      [
+        "Cincinnati Bengals",
+        "Bengals"
+      ],
+      [
+        "Dallas Cowboys",
+        "Cowboys"
+      ],
+      [
+        "Las Vegas Raiders",
+        "Raiders",
+        "Oakland Raiders"
+      ],
+      [
+        "Los Angeles Rams",
+        "Rams"
+      ],
+      [
+        "San Francisco 49ers",
+        "49ers",
+        "Niners"
+      ],
+      [
+        "Denver Broncos",
+        "Broncos"
+      ],
+      [
+        "Detroit Lions",
+        "Lions"
+      ],
+      [
+        "Indianapolis Colts",
+        "Colts"
+      ],
+      [
+        "Los Angeles Chargers",
+        "Chargers"
+      ],
+      [
+        "Minnesota Vikings",
+        "Vikings"
+      ],
+      [
+        "New Orleans Saints",
+        "Saints"
+      ],
+      [
+        "Tennessee Titans",
+        "Titans"
+      ],
+      [
+        "Arizona Cardinals",
+        "Cardinals"
+      ],
+      [
+        "Baltimore Ravens",
+        "Ravens"
+      ],
+      [
+        "Buffalo Bills",
+        "Bills"
+      ],
+      [
+        "Cleveland Browns",
+        "Browns"
+      ],
+      [
+        "Houston Texans",
+        "Texans"
+      ],
+      [
+        "Jacksonville Jaguars",
+        "Jaguars"
+      ],
+      [
+        "Tampa Bay Buccaneers",
+        "Buccaneers",
+        "Bucs"
+      ],
+      [
+        "Carolina Panthers",
+        "Panthers"
+      ],
+      [
+        "Miami Dolphins",
+        "Dolphins"
+      ],
+      [
+        "New York Jets",
+        "Jets"
       ]
     ],
-    "explanation": "Pacific Plate, North American Plate, Eurasian Plate, African Plate, Antarctic Plate, Indo-Australian Plate, South American Plate and Indian Plate.",
-    "source": "https://en.wikipedia.org/wiki/List_of_tectonic_plates",
-    "bankId": "hand-major-tectonic-plate",
-    "ease": 50
+    "explanation": "32 teams, from the Arizona Cardinals to the Washington Commanders.",
+    "source": "https://en.wikipedia.org/wiki/National_Football_League",
+    "bankId": "hand-team-in-the-nfl",
+    "ease": 51.7
   },
   {
     "id": "2026-12-10-r13",
     "date": "2026-12-10",
     "round": 13,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Colombia",
+    "category": "ideas & mind",
+    "question": "A month named after a number",
     "answers": [
-      [
-        "Brazil",
-        "BR",
-        "Federative Republic of Brazil",
-        "Brasil",
-        "BRA"
-      ],
-      [
-        "Venezuela",
-        "Republic of Venezuela",
-        "Bolivarian Republic of Venezuela",
-        "BR Venezuela",
-        "VE",
-        "VEN",
-        "Vzla"
-      ],
-      [
-        "Peru",
-        "PE",
-        "Republic of Peru",
-        "Republica del Peru",
-        "PER",
-        "República del Perú"
-      ],
-      [
-        "Ecuador",
-        "Republic of Ecuador",
-        "Republic of the Equator",
-        "The Ecuadorian State",
-        "EC",
-        "ECU",
-        "Republic of Equator",
-        "República del Ecuador"
-      ],
-      [
-        "Panama",
-        "PAN",
-        "PA",
-        "Republic of Panama"
-      ]
+      "October",
+      "November",
+      "December",
+      "September"
     ],
-    "explanation": "5 neighbours: Brazil, Venezuela, Peru, Ecuador and Panama.",
-    "source": "https://en.wikipedia.org/wiki/Colombia",
-    "bankId": "borders-colombia",
-    "ease": 46.7
+    "reject": [
+      "August"
+    ],
+    "explanation": "September to December: seven to ten in Latin, from when the year began in March.",
+    "source": "https://en.wikipedia.org/wiki/Month",
+    "bankId": "hand-month-named-after-a-number",
+    "ease": 48.3
   },
   {
     "id": "2026-12-10-r14",
     "date": "2026-12-10",
     "round": 14,
     "difficulty": "hard",
-    "category": "ideas & mind",
-    "question": "One of Jesus's twelve apostles",
+    "category": "geography",
+    "question": "A country the Tigris flows through",
     "answers": [
       [
-        "Judas Iscariot",
-        "Judas"
-      ],
-      "Andrew",
-      "Philip",
-      "Matthias",
-      [
-        "Thaddeus",
-        "Jude",
-        "Judas Thaddaeus",
-        "Thaddaeus"
+        "Turkey",
+        "Türkiye",
+        "Turkiye",
+        "TR",
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "TUR"
       ],
       [
-        "Peter",
-        "Simon Peter"
-      ],
-      "James",
-      "John",
-      [
-        "Bartholomew",
-        "Nathanael"
+        "Iraq",
+        "IQ",
+        "Republic of Iraq",
+        "IRQ"
       ],
       [
-        "Thomas",
-        "Doubting Thomas"
-      ],
-      [
-        "Matthew",
-        "Levi"
-      ],
-      [
-        "Simon",
-        "Simon the Zealot"
+        "Syria",
+        "SYR",
+        "Sūriyā",
+        "Syrian Arab Republic",
+        "SY"
       ]
     ],
     "reject": [
-      "Paul",
-      "Mark",
-      "Luke"
+      "Iran"
     ],
-    "explanation": "Peter, Andrew, James, John, Philip, Bartholomew, Thomas, Matthew, James, Thaddeus, Simon and Judas, later replaced by Matthias.",
-    "source": "https://en.wikipedia.org/wiki/Apostles_in_the_New_Testament",
-    "bankId": "hand-one-of-jesuss-twelve-apostles",
-    "ease": 40
+    "explanation": "Turkey, Iraq and Syria.",
+    "source": "https://en.wikipedia.org/wiki/Tigris",
+    "bankId": "river-tigris",
+    "ease": 38.3
   },
   {
     "id": "2026-12-10-r15",
     "date": "2026-12-10",
     "round": 15,
     "difficulty": "hard",
-    "category": "science",
-    "question": "A Mars rover",
+    "category": "geography",
+    "question": "A country the Moselle flows through",
     "answers": [
-      "Curiosity",
-      "Zhurong",
-      "Sojourner",
-      "Spirit",
-      "Opportunity",
-      "Perseverance"
+      [
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
+      ],
+      [
+        "Germany",
+        "Federal Republic of Germany",
+        "FRG",
+        "BRD",
+        "DE",
+        "DEU",
+        "GER"
+      ],
+      [
+        "Luxembourg",
+        "LU",
+        "LUX",
+        "Grand Duchy of Luxembourg",
+        "Luxemburg"
+      ]
     ],
-    "reject": [
-      "Pathfinder",
-      "Viking",
-      "InSight",
-      "Ingenuity"
-    ],
-    "explanation": "Sojourner, Spirit, Opportunity, Curiosity, Perseverance and China's Zhurong.",
-    "source": "https://en.wikipedia.org/wiki/Mars_rover",
-    "bankId": "hand-mars-rover",
-    "ease": 35
+    "explanation": "France, Germany and Luxembourg.",
+    "source": "https://en.wikipedia.org/wiki/Moselle",
+    "bankId": "river-moselle",
+    "ease": 36.7
   },
   {
     "id": "2026-12-10-r16",
     "date": "2026-12-10",
     "round": 16,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A dynasty of imperial China",
+    "category": "geography",
+    "question": "A US state that borders Arkansas",
     "answers": [
-      "Song",
-      "Qin",
-      "Han",
-      "Jin",
-      "Sui",
-      "Tang",
-      "Yuan",
-      "Ming",
-      "Qing",
-      "Xin"
+      [
+        "Texas",
+        "Lone Star State",
+        "State of Texas",
+        "Tex.",
+        "US-TX",
+        "TX"
+      ],
+      [
+        "Tennessee",
+        "TN",
+        "State of Tennessee",
+        "Tenn.",
+        "The Volunteer State",
+        "US-TN",
+        "Volunteer State"
+      ],
+      [
+        "Louisiana",
+        "18th State",
+        "State of Louisiana",
+        "LA",
+        "US-LA",
+        "Pelican State"
+      ],
+      [
+        "Missouri",
+        "MO",
+        "Mo.",
+        "State of Missouri",
+        "The Show Me State",
+        "US-MO"
+      ],
+      [
+        "Oklahoma",
+        "Oklahoma Territory",
+        "OK",
+        "Okla.",
+        "Sooner State",
+        "State of Oklahoma",
+        "The Sooner State",
+        "Territory of Oklahoma",
+        "Ekelahema",
+        "Ogalahoma",
+        "Oklahumma",
+        "Uukaalaasuumaa",
+        "US-OK"
+      ],
+      [
+        "Mississippi",
+        "MS",
+        "Magnolia State",
+        "Miss.",
+        "State of Mississippi",
+        "US-MS"
+      ]
     ],
-    "reject": [
-      "Shogun",
-      "Mao"
-    ],
-    "explanation": "10 answers, including Song, Qin, Han, Jin, Sui, Tang.",
-    "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
-    "bankId": "hand-dynasty-of-imperial-china",
-    "ease": 30
+    "explanation": "Texas, Tennessee, Louisiana, Missouri, Oklahoma and Mississippi.",
+    "source": "https://en.wikipedia.org/wiki/Arkansas",
+    "bankId": "us-border-arkansas",
+    "ease": 28.3
   },
   {
     "id": "2026-12-10-r17",
     "date": "2026-12-10",
     "round": 17,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A member of Oasis",
+    "category": "geography",
+    "question": "A US state that borders Connecticut",
     "answers": [
       [
-        "Noel Gallagher",
-        "Noel Thomas Gallagher",
-        "Noel Thomas David Gallagher",
-        "Gallagher"
+        "New York",
+        "Empire State",
+        "The Empire State",
+        "New York state",
+        "NY",
+        "NY state",
+        "NYS",
+        "State of New York",
+        "US-NY"
       ],
       [
-        "Liam Gallagher",
-        "William Gallagher",
-        "William John Gallagher",
-        "William John Paul Gallagher",
-        "Gallagher"
+        "Massachusetts",
+        "MA",
+        "Mass.",
+        "Bay State",
+        "Commonwealth of Massachusetts",
+        "6th State",
+        "Commonwealth of MA",
+        "Massachusetts state",
+        "Masshole Commonwealth",
+        "State of Massachusetts",
+        "Taxachusetts",
+        "The Bay State",
+        "The Commonwealth of Massachusetts",
+        "US-MA"
       ],
       [
-        "Gem Archer",
-        "Colin Murray Archer",
-        "Archer"
-      ],
-      [
-        "Andy Bell",
-        "Andrew Piran \"Andy\" Bell",
-        "Andrew Piran Bell",
-        "Bell"
-      ],
-      [
-        "Paul \"Bonehead\" Arthurs",
-        "Paul Arthurs",
-        "Bonehead",
-        "Paul Benjamin Arthurs",
-        "Arthurs"
-      ],
-      [
-        "Paul McGuigan",
-        "Guigsy",
-        "Paul Francis McGuigan",
-        "McGuigan"
-      ],
-      [
-        "Alan White",
-        "Whitey",
-        "Alan Victor White",
-        "White"
-      ],
-      [
-        "Tony McCarroll",
-        "Anthony McCarroll",
-        "McCarroll"
-      ],
-      [
-        "Chris Sharrock",
-        "Sharrock"
-      ],
-      [
-        "Mike Rowe",
-        "Michael Edward Rowe",
-        "Mikey Rowe",
-        "Rowe"
+        "Rhode Island",
+        "RI",
+        "13th State",
+        "Little Rhody",
+        "Ocean State",
+        "Providence Plantations",
+        "Rhode Island and Providence Plantations",
+        "Rhode Island State",
+        "Road Island",
+        "State of Rhode Island",
+        "The Ocean State",
+        "US-RI",
+        "Little Rhodie"
       ]
     ],
     "reject": [
-      "Mike Grose",
-      "Rosé",
-      "Mike Love"
+      "Newport"
     ],
-    "explanation": "10 answers, including Noel Gallagher, Liam Gallagher, Gem Archer, Andy Bell, Paul \"Bonehead\" Arthurs, Paul McGuigan.",
-    "source": "https://en.wikipedia.org/wiki/Oasis_(band)",
-    "bankId": "band-oasis-band",
-    "ease": 25
+    "explanation": "New York, Massachusetts and Rhode Island.",
+    "source": "https://en.wikipedia.org/wiki/Connecticut",
+    "bankId": "us-border-connecticut",
+    "ease": 23.3
   },
   {
     "id": "2026-12-10-r18",
     "date": "2026-12-10",
     "round": 18,
     "difficulty": "brutal",
-    "category": "books",
-    "question": "A book by Jane Austen",
+    "category": "music & film",
+    "question": "A film starring Al Pacino",
     "answers": [
       [
-        "Pride and Prejudice",
-        "Pride & Prejudice",
-        "First Impressions"
+        "The Godfather",
+        "Godfather",
+        "Godfather Part 1",
+        "Godfather Part I",
+        "The Godfather Part I"
       ],
-      "Sense and Sensibility",
-      "Emma",
-      "Persuasion",
-      "Mansfield Park",
-      "Northanger Abbey",
-      "Sanditon",
-      "The Watsons",
-      "Pride and Prejudice and Zombies",
-      "The History of England",
-      "The Beautifull Cassandra",
       [
-        "Catharine, or The Bower",
-        "Catherine, or The Bower"
+        "The Godfather Part II",
+        "Godfather Part II"
+      ],
+      [
+        "The Godfather Part III",
+        "Godfather Part III",
+        "The Godfather: Part III"
+      ],
+      "Scarface",
+      [
+        "Once Upon a Time in Hollywood",
+        "Once In Hollywood",
+        "Once Upon a Time in ... Hollywood",
+        "Once Upon a Time... In Hollywood",
+        "OUATIH"
+      ],
+      "Scent of a Woman",
+      "Heat",
+      [
+        "The Devil's Advocate",
+        "Devil's Advocate"
+      ],
+      "Dog Day Afternoon",
+      [
+        "The Irishman",
+        "I Heard You Paint Houses",
+        "Irishman"
+      ],
+      "Insomnia",
+      "Ocean's Thirteen",
+      [
+        "The Insider",
+        "Insider"
+      ],
+      "Donnie Brasco",
+      "Serpico",
+      "Carlito's Way",
+      "Any Given Sunday",
+      "House of Gucci",
+      "Righteous Kill",
+      [
+        "88 Minutes",
+        "88 Minute",
+        "88 minutes",
+        "88 minutes to live"
+      ],
+      "Glengarry Glen Ross",
+      "Dick Tracy",
+      [
+        "...And Justice for All",
+        "And Justice for All",
+        "...and justice for all.",
+        "...And Justice for All."
+      ],
+      "Scarecrow",
+      "Jack and Jill",
+      [
+        "The Recruit",
+        "Recruit"
+      ],
+      "Sea of Love",
+      [
+        "The Merchant of Venice",
+        "Merchant of Venice"
+      ],
+      [
+        "Simone",
+        "S1m0ne"
+      ],
+      "Gigli",
+      [
+        "Frankie & Johnny",
+        "Frankie and Johnny"
+      ],
+      [
+        "The Panic in Needle Park",
+        "Panic in Needle Park"
+      ],
+      "Cruising",
+      "Two for the Money",
+      "City Hall",
+      [
+        "Madonna: Truth or Dare",
+        "Truth or Dare",
+        "IBWM",
+        "In Bed with Madonna",
+        "Madonna - Truth or Dare"
+      ],
+      "Revolution",
+      "Stand Up Guys",
+      "Danny Collins",
+      "Bobby Deerfield",
+      "Author! Author!",
+      [
+        "In the Hand of Dante",
+        "Hand of Dante"
+      ],
+      [
+        "Misconduct",
+        "Beyond Deceit"
+      ],
+      [
+        "The Son of No One",
+        "Son of No One"
+      ],
+      "Looking for Richard",
+      "People I Know",
+      "The Ritual",
+      "Dead Man's Wire",
+      [
+        "Knox Goes Away",
+        "A Killer's Memory",
+        "Assassin's Plan"
+      ],
+      "Two Bits",
+      "Me, Natalie",
+      "Manglehorn",
+      "Hangman",
+      [
+        "American Traitor: The Trial of Axis Sally",
+        "American Traitor",
+        "The Trial of Axis Sally"
+      ],
+      [
+        "Wilde Salomé",
+        "Wilde Salome"
+      ],
+      [
+        "Modì, Three Days on the Wing of Madness",
+        "Modigliani",
+        "Modi"
+      ],
+      [
+        "The Pirates of Somalia",
+        "Into the Fire",
+        "Dabka",
+        "Pirates of Somalia"
+      ],
+      [
+        "The Humbling",
+        "Humbling"
+      ],
+      [
+        "The Local Stigmatic",
+        "Local Stigmatic"
+      ],
+      "Chinese Coffee",
+      "Phil Spector",
+      [
+        "The Godfather Saga",
+        "Godfather Saga",
+        "The Godfather Epic",
+        "The Godfather Novella",
+        "The Godfather: A Novel for Television"
+      ],
+      [
+        "Paterno",
+        "Paterno The Movie"
+      ],
+      "Killing Castro",
+      "Father Joe",
+      [
+        "Maserati: The Brothers",
+        "The Brothers"
+      ],
+      [
+        "I Knew It Was You",
+        "I Knew It Was You: Rediscovering John Cazale",
+        "Rediscovering John Cazale"
+      ],
+      "Salomé",
+      "Easy's Waltz",
+      "Lear Rex",
+      "Pitch",
+      "Casting By",
+      "Billy Knight",
+      [
+        "The Irishman: In Conversation",
+        "The Irishman",
+        "In Conversation"
       ]
     ],
-    "explanation": "12 answers, including Pride and Prejudice, Sense and Sensibility, Emma, Persuasion, Mansfield Park, Northanger Abbey.",
-    "source": "https://en.wikipedia.org/wiki/Jane_Austen",
-    "bankId": "author-jane-austen",
+    "reject": [
+      "Hangmen",
+      "The Good Father"
+    ],
+    "explanation": "74 answers, including The Godfather, The Godfather Part II, The Godfather Part III, Scarface, Once Upon a Time in Hollywood, Scent of a Woman.",
+    "source": "https://en.wikipedia.org/wiki/Al_Pacino",
+    "bankId": "actor-al-pacino",
     "ease": 20
   },
   {
@@ -736,58 +1129,85 @@
     "date": "2026-12-10",
     "round": 19,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "One of the Three Musketeers",
+    "category": "music & film",
+    "question": "An album by Lady Gaga",
     "answers": [
-      "Aramis",
-      "Porthos",
-      "Athos"
+      "The Fame",
+      "The Fame Monster",
+      "Born This Way",
+      "Mayhem",
+      "Artpop",
+      "Joanne",
+      "Chromatica",
+      "Cheek to Cheek",
+      [
+        "A Star Is Born",
+        "A Star Is Born – Soundtrack",
+        "A Star Is Born Soundtrack"
+      ],
+      "The Remix",
+      [
+        "Born This Way: The Remix",
+        "Born This Way",
+        "The Remix"
+      ],
+      "Love for Sale",
+      "Harlequin",
+      "Dawn of Chromatica",
+      "The Singles",
+      [
+        "Born This Way: The Collection",
+        "Born This Way",
+        "The Collection"
+      ],
+      [
+        "Top Gun: Maverick",
+        "Top Gun"
+      ],
+      [
+        "Joker: Folie à Deux",
+        "Joker: Folie à Deux – Music from the Motion Picture",
+        "Folie à Deux"
+      ],
+      [
+        "Born This Way The Tenth Anniversary",
+        "Born This Way Reimagined"
+      ]
     ],
     "reject": [
-      "D'Artagnan",
-      "Dartagnan"
+      "The Remixes"
     ],
-    "explanation": "Athos, Porthos and Aramis; d'Artagnan wants to join them.",
-    "source": "https://en.wikipedia.org/wiki/The_Three_Musketeers",
-    "bankId": "hand-one-of-the-three-musketeers",
-    "ease": 12
+    "explanation": "19 answers, including The Fame, The Fame Monster, Born This Way, Mayhem, Artpop, Joanne.",
+    "source": "https://en.wikipedia.org/wiki/Lady_Gaga_discography",
+    "bankId": "album-lady-gaga",
+    "ease": 15
   },
   {
     "id": "2026-12-10-r20",
     "date": "2026-12-10",
     "round": 20,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Nirvana",
+    "category": "food & drink",
+    "question": "A red grape of Bordeaux wine",
     "answers": [
-      "Nevermind",
-      "Bleach",
-      "In Utero",
-      "MTV Unplugged in New York",
-      "Incesticide",
-      "From the Muddy Banks of the Wishkah",
-      "Nirvana",
-      "With the Lights Out",
-      "Live at Reading",
+      "Cabernet Sauvignon",
+      "Merlot",
+      "Cabernet Franc",
+      "Malbec",
+      "Petit Verdot",
       [
-        "Sliver: The Best of the Box",
-        "Sliver – The Best of the Box",
-        "The Best of the Box"
-      ],
-      "Singles",
-      "Icon",
-      "Nevermind It's an Interview",
-      "Nirvana bootleg recordings",
-      [
-        "Nevermind: The Singles",
-        "The Singles"
-      ],
-      "Verse Chorus Verse",
-      "The Songs of Kurt Cobain"
+        "Carmenère",
+        "Carmenere"
+      ]
     ],
-    "explanation": "17 answers, including Nevermind, Bleach, In Utero, MTV Unplugged in New York, Incesticide, From the Muddy Banks of the Wishkah.",
-    "source": "https://en.wikipedia.org/wiki/Nirvana_(band)",
-    "bankId": "album-nirvana-band",
-    "ease": 8
+    "reject": [
+      "Pinot Noir",
+      "Syrah",
+      "Shiraz"
+    ],
+    "explanation": "Cabernet Sauvignon, Merlot, Cabernet Franc, Malbec, Petit Verdot and Carmenère.",
+    "source": "https://en.wikipedia.org/wiki/Bordeaux_wine",
+    "bankId": "hand-red-grape-of-bordeaux-wine",
+    "ease": 9.3
   }
 ]

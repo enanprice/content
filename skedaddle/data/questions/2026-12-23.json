@@ -4,626 +4,59 @@
     "date": "2026-12-23",
     "round": 1,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A position in a football team",
-    "answers": [
-      [
-        "Midfielder",
-        "Midfield"
-      ],
-      [
-        "Goalkeeper",
-        "Keeper",
-        "Goalie"
-      ],
-      [
-        "Defender",
-        "Full-back",
-        "Centre-back",
-        "Centre back"
-      ],
-      [
-        "Forward",
-        "Striker",
-        "Winger",
-        "Attacker"
-      ]
-    ],
-    "explanation": "Midfielder, Goalkeeper, Defender and Forward.",
-    "source": "https://en.wikipedia.org/wiki/Association_football_positions",
-    "bankId": "hand-position-in-a-football-team",
-    "ease": 96.7
-  },
-  {
-    "id": "2026-12-23-r02",
-    "date": "2026-12-23",
-    "round": 2,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A club in English football's 'Big Six'",
-    "answers": [
-      "Liverpool",
-      "Arsenal",
-      "Chelsea",
-      [
-        "Manchester City",
-        "Man City",
-        "City"
-      ],
-      [
-        "Manchester United",
-        "Man United",
-        "Man Utd",
-        "United"
-      ],
-      [
-        "Tottenham Hotspur",
-        "Tottenham",
-        "Spurs"
-      ]
-    ],
-    "reject": [
-      "Everton",
-      "Newcastle United",
-      "Aston Villa"
-    ],
-    "explanation": "Liverpool, Arsenal, Chelsea, Manchester City, Manchester United and Tottenham Hotspur.",
-    "source": "https://en.wikipedia.org/wiki/Big_Six_(English_football)",
-    "bankId": "hand-club-in-english-footballs-big-six",
-    "ease": 94.7
-  },
-  {
-    "id": "2026-12-23-r03",
-    "date": "2026-12-23",
-    "round": 3,
-    "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "A child of King Charles III",
-    "answers": [
-      [
-        "Prince William",
-        "William"
-      ],
-      [
-        "Prince Harry",
-        "Harry"
-      ]
-    ],
-    "reject": [
-      "George",
-      "Andrew"
-    ],
-    "explanation": "William and Harry.",
-    "source": "https://en.wikipedia.org/wiki/Charles_III",
-    "bankId": "hand-child-of-king-charles-iii",
-    "ease": 91.7
-  },
-  {
-    "id": "2026-12-23-r04",
-    "date": "2026-12-23",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A British Formula One world champion before 2026",
-    "answers": [
-      [
-        "Lewis Hamilton",
-        "Hamilton"
-      ],
-      [
-        "Jenson Button",
-        "Button"
-      ],
-      [
-        "Jackie Stewart",
-        "Stewart"
-      ],
-      [
-        "Lando Norris",
-        "Norris"
-      ],
-      "Damon Hill",
-      [
-        "James Hunt",
-        "Hunt"
-      ],
-      [
-        "Nigel Mansell",
-        "Mansell"
-      ],
-      [
-        "Mike Hawthorn",
-        "Hawthorn"
-      ],
-      [
-        "Jim Clark",
-        "Clark"
-      ],
-      "Graham Hill",
-      [
-        "John Surtees",
-        "Surtees"
-      ]
-    ],
-    "reject": [
-      "Stirling Moss",
-      "David Coulthard"
-    ],
-    "explanation": "Eleven, from Mike Hawthorn in 1958 to Lando Norris in 2025. Stirling Moss never won it.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions",
-    "bankId": "hand-british-formula-one-world-champion-before-2026",
-    "ease": 88.3
-  },
-  {
-    "id": "2026-12-23-r05",
-    "date": "2026-12-23",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A member of the Addams Family",
-    "answers": [
-      "Wednesday",
-      [
-        "Uncle Fester",
-        "Fester"
-      ],
-      [
-        "Cousin Itt",
-        "Itt"
-      ],
-      "Pugsley",
-      "Gomez",
-      "Morticia",
-      [
-        "Grandmama",
-        "Granny",
-        "Grandma"
-      ],
-      "Lurch",
-      "Thing"
-    ],
-    "explanation": "9 answers, including Wednesday, Uncle Fester, Cousin Itt, Pugsley, Gomez, Morticia.",
-    "source": "https://en.wikipedia.org/wiki/The_Addams_Family",
-    "bankId": "hand-member-of-the-addams-family",
-    "ease": 84.3
-  },
-  {
-    "id": "2026-12-23-r06",
-    "date": "2026-12-23",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "science",
-    "question": "A part of the blood",
-    "answers": [
-      [
-        "Red blood cells",
-        "Red blood cell",
-        "Red cells",
-        "Erythrocytes"
-      ],
-      [
-        "White blood cells",
-        "White blood cell",
-        "White cells",
-        "Leukocytes"
-      ],
-      [
-        "Platelets",
-        "Platelet"
-      ],
-      "Plasma"
-    ],
-    "explanation": "Red cells, white cells, platelets and plasma.",
-    "source": "https://en.wikipedia.org/wiki/Blood",
-    "bankId": "hand-part-of-the-blood",
-    "ease": 82.7
-  },
-  {
-    "id": "2026-12-23-r07",
-    "date": "2026-12-23",
-    "round": 7,
-    "difficulty": "medium",
     "category": "geography",
-    "question": "A country on the Iberian Peninsula",
-    "answers": [
-      "Spain",
-      "Portugal",
-      "Andorra"
-    ],
-    "reject": [
-      "France",
-      "Italy"
-    ],
-    "explanation": "Spain, Portugal and Andorra (plus Gibraltar, a British territory).",
-    "source": "https://en.wikipedia.org/wiki/Iberian_Peninsula",
-    "bankId": "hand-country-on-the-iberian-peninsula",
-    "ease": 76.7
-  },
-  {
-    "id": "2026-12-23-r08",
-    "date": "2026-12-23",
-    "round": 8,
-    "difficulty": "medium",
-    "category": "food & drink",
-    "question": "An ingredient in a piña colada",
-    "answers": [
-      "Rum",
-      [
-        "Pineapple juice",
-        "Pineapple"
-      ],
-      [
-        "Coconut cream",
-        "Coconut",
-        "Coconut milk",
-        "Cream of coconut"
-      ]
-    ],
-    "explanation": "Rum, coconut cream and pineapple juice.",
-    "source": "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada",
-    "bankId": "hand-ingredient-in-a-pina-colada",
-    "ease": 73.3
-  },
-  {
-    "id": "2026-12-23-r09",
-    "date": "2026-12-23",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "music & film",
-    "question": "One of Dorothy's companions in The Wizard of Oz",
-    "answers": [
-      "Scarecrow",
-      [
-        "Cowardly Lion",
-        "Lion"
-      ],
-      [
-        "Tin Man",
-        "Tin Woodman"
-      ],
-      "Toto"
-    ],
-    "explanation": "The Scarecrow, the Tin Man, the Cowardly Lion and her dog Toto.",
-    "source": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)",
-    "bankId": "hand-one-of-dorothys-companions-in-the-wizard-of-oz",
-    "ease": 65
-  },
-  {
-    "id": "2026-12-23-r10",
-    "date": "2026-12-23",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "science",
-    "question": "An element that is liquid at room temperature",
-    "answers": [
-      "Bromine",
-      "Mercury"
-    ],
-    "reject": [
-      "Water",
-      "Gallium"
-    ],
-    "explanation": "Only two: mercury and bromine.",
-    "source": "https://en.wikipedia.org/wiki/Bromine",
-    "bankId": "hand-element-that-is-liquid-at-room-temperature",
-    "ease": 61.7
-  },
-  {
-    "id": "2026-12-23-r11",
-    "date": "2026-12-23",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country with an Adriatic coastline",
-    "answers": [
-      "Italy",
-      "Albania",
-      "Croatia",
-      [
-        "Bosnia and Herzegovina",
-        "Bosnia"
-      ],
-      "Slovenia",
-      "Montenegro"
-    ],
-    "reject": [
-      "Greece",
-      "Serbia",
-      "Slovakia",
-      "Albany"
-    ],
-    "explanation": "Italy, Slovenia, Croatia, Bosnia and Herzegovina, Montenegro and Albania.",
-    "source": "https://en.wikipedia.org/wiki/Adriatic_Sea",
-    "bankId": "hand-country-with-an-adriatic-coastline",
-    "ease": 53.3
-  },
-  {
-    "id": "2026-12-23-r12",
-    "date": "2026-12-23",
-    "round": 12,
-    "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Sylvester Stallone",
-    "answers": [
-      "Rocky",
-      [
-        "Guardians of the Galaxy Vol. 2",
-        "GotG 2",
-        "Guardians of the Galaxy 2"
-      ],
-      [
-        "Men in Black",
-        "MIB"
-      ],
-      [
-        "First Blood",
-        "Rambo",
-        "Rambo 1",
-        "Rambo I"
-      ],
-      [
-        "The Expendables",
-        "Expendables"
-      ],
-      [
-        "Guardians of the Galaxy Vol. 3",
-        "GotG 3",
-        "Guardians of the Galaxy 3",
-        "Guardians of the Galaxy Volume 3"
-      ],
-      [
-        "Rambo: First Blood Part II",
-        "First Blood Part II"
-      ],
-      "Rambo III",
-      [
-        "The Expendables 2",
-        "Expendables 2"
-      ],
-      [
-        "Rambo",
-        "John Rambo",
-        "Rambo 4",
-        "Rambo IV"
-      ],
-      [
-        "Rocky IV",
-        "Rocky 4"
-      ],
-      [
-        "Rocky II",
-        "Rocky 2"
-      ],
-      [
-        "Rocky III",
-        "Rocky 3"
-      ],
-      "Demolition Man",
-      [
-        "Rocky V",
-        "Rocky 5"
-      ],
-      "Rocky Balboa",
-      [
-        "The Expendables 3",
-        "Expendables 3"
-      ],
-      [
-        "Last Action Hero",
-        "Jack Slater"
-      ],
-      [
-        "Escape Plan",
-        "The Tomb",
-        "Exit Plan"
-      ],
-      "Cliffhanger",
-      "Creed",
-      "Assassins",
-      "Daylight",
-      "Judge Dredd",
-      [
-        "Tango & Cash",
-        "Tango and Cash"
-      ],
-      [
-        "Escape to Victory",
-        "Victory"
-      ],
-      [
-        "Rambo: Last Blood",
-        "Rambo 5",
-        "Rambo 5: Last Blood",
-        "Rambo V",
-        "Rambo V: Last Blood",
-        "Last Blood"
-      ],
-      [
-        "The Specialist",
-        "Specialist"
-      ],
-      "Taxi 3",
-      "Cobra",
-      [
-        "Creed II",
-        "Creed 2",
-        "Creed Two"
-      ],
-      [
-        "Gremlins 2: The New Batch",
-        "Gremlins 2",
-        "The New Batch"
-      ],
-      [
-        "Spy Kids 3-D: Game Over",
-        "Spy Kids 3: Game Over",
-        "Spy Kids 3",
-        "Spy Kids 3-D",
-        "Game Over"
-      ],
-      "Klute",
-      "Cop Land",
-      "Bullet to the Head",
-      "Lock Up",
-      "Grudge Match",
-      [
-        "Expend4bles",
-        "The Expendables 4"
-      ],
-      "Stop! Or My Mom Will Shoot",
-      "Over the Top",
-      "Death Race 2000",
-      "Driven",
-      "Get Carter",
-      "Staying Alive",
-      "Oscar",
-      "Farewell, My Lovely",
-      [
-        "D-Tox",
-        "Eye See You"
-      ],
-      "Rhinestone",
-      [
-        "Escape Plan 2: Hades",
-        "Escape Plan 2"
-      ],
-      "Mandingo",
-      "Nighthawks",
-      "F.I.S.T.",
-      "Samaritan",
-      "Son of Rambow",
-      "Avenging Angelo",
-      "Capone",
-      "Lovers and Other Strangers",
-      "Paradise Alley",
-      [
-        "Escape Plan: The Extractors",
-        "Escape Plan 3",
-        "Escape Plan 3: Devil's Station",
-        "Escape Plan",
-        "The Extractors"
-      ],
-      [
-        "An Alan Smithee Film: Burn Hollywood Burn",
-        "Alan Smithee Film: Burn Hollywood Burn",
-        "An Alan Smithee Film",
-        "Burn Hollywood Burn"
-      ],
-      [
-        "The Party at Kitty and Stud's",
-        "Italian Stallion",
-        "Party at Kitty and Stud's",
-        "The Italian Stallion"
-      ],
-      [
-        "The Lords of Flatbush",
-        "Lords of Flatbush"
-      ],
-      "Shade",
-      "Kambakkht Ishq",
-      "Cannonball",
-      [
-        "The Prisoner of Second Avenue",
-        "Prisoner of Second Avenue"
-      ],
-      "Downhill Racer",
-      "Backtrace",
-      [
-        "Armor",
-        "Armored"
-      ],
-      "No Place to Hide",
-      "Reach Me",
-      "Alarum",
-      [
-        "Pele Eterno",
-        "Pelé Forever"
-      ],
-      "Bigger, Stronger, Faster*",
-      "Terror in the Aisles",
-      "Junket Whore",
-      "Lennon or McCartney",
-      [
-        "The Good Life",
-        "Good Life"
-      ],
-      "Make Your Own Damn Movie!",
-      "Your Studio and You",
-      "Milius",
-      [
-        "Corman's World: Exploits of a Hollywood Rebel",
-        "Corman's World",
-        "Exploits of a Hollywood Rebel"
-      ]
-    ],
-    "reject": [
-      "Men in Black II",
-      "Men in Black 3",
-      "Extraction",
-      "Drive",
-      "The Good Liar"
-    ],
-    "explanation": "83 answers, including Rocky, Guardians of the Galaxy Vol. 2, Men in Black, First Blood, The Expendables, Guardians of the Galaxy Vol. 3.",
-    "source": "https://en.wikipedia.org/wiki/Sylvester_Stallone_filmography",
-    "bankId": "actor-sylvester-stallone",
-    "ease": 48.3
-  },
-  {
-    "id": "2026-12-23-r13",
-    "date": "2026-12-23",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A US state that borders New Jersey",
+    "question": "A country in Asia",
     "answers": [
       [
-        "New York",
-        "Empire State",
-        "The Empire State",
-        "New York state",
-        "NY",
-        "NY state",
-        "NYS",
-        "State of New York",
-        "US-NY"
+        "Turkey",
+        "Türkiye",
+        "Turkiye",
+        "TR",
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "TUR"
       ],
       [
-        "Pennsylvania",
-        "PA",
-        "Commonwealth of Pennsylvania",
-        "Keystone State",
-        "Pa.",
-        "Penna.",
-        "State of Pennsylvania",
-        "US-PA"
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
       ],
       [
-        "Delaware",
-        "The Diamond State",
-        "DE",
-        "Blue Hen State",
-        "State of Delaware",
-        "The First State",
-        "The Small Wonder",
-        "US-DE"
-      ]
-    ],
-    "reject": [
-      "Newport"
-    ],
-    "explanation": "New York, Pennsylvania and Delaware.",
-    "source": "https://en.wikipedia.org/wiki/New_Jersey",
-    "bankId": "us-border-new-jersey",
-    "ease": 46.7
-  },
-  {
-    "id": "2026-12-23-r14",
-    "date": "2026-12-23",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Laos",
-    "answers": [
+        "Japan",
+        "Land of the Rising Sun",
+        "JP",
+        "Nippon",
+        "Jap",
+        "JA",
+        "Iapan",
+        "Iapon",
+        "Land of Rising Sun",
+        "Nihon-koku",
+        "Nippon-koku",
+        "State of Japan",
+        "Ja",
+        "JAP",
+        "JPN",
+        "Nihon"
+      ],
+      [
+        "India",
+        "Hindustan",
+        "Bharat",
+        "Bharata",
+        "Tianzhu",
+        "Hindoostan",
+        "Al Hind",
+        "IN",
+        "IND",
+        "Bharatvarsh",
+        "Tenjiku",
+        "Bharat Ganarajya",
+        "Indostan",
+        "Republic of India"
+      ],
       [
         "China",
         "People's Republic of China",
@@ -638,6 +71,21 @@
         "Zhongguo"
       ],
       [
+        "Israel",
+        "State of Israel",
+        "IL",
+        "Yisrael",
+        "ISR"
+      ],
+      [
+        "Iran",
+        "IRI",
+        "IR",
+        "IRN",
+        "Islamic Rep. Iran",
+        "Islamic Republic of Iran"
+      ],
+      [
         "Vietnam",
         "Viet Nam",
         "VNM",
@@ -648,6 +96,51 @@
         "Cộng hòa Xã hội chủ nghĩa Việt Nam",
         "Socialist Republic of Vietnam",
         "Việt Nam"
+      ],
+      [
+        "Indonesia",
+        "IDN",
+        "Republik Indonesia",
+        "ID",
+        "INA",
+        "Republic of Indonesia"
+      ],
+      [
+        "Afghanistan",
+        "Affghanistan",
+        "Affghanisthan",
+        "Affghaunistan",
+        "Afghania",
+        "Afghanisthan",
+        "Afghaunistan",
+        "Afghaunistaun",
+        "AF",
+        "AFG"
+      ],
+      [
+        "Azerbaijan",
+        "Azərbaycan",
+        "Azərbaycan Respublikası",
+        "Republic of Azerbaijan",
+        "AZ",
+        "AZE"
+      ],
+      [
+        "Armenia",
+        "AM",
+        "Hayastani Hanrapetut’yun",
+        "Republic of Armenia",
+        "ARM",
+        "Hayastan"
+      ],
+      [
+        "Pakistan",
+        "PK",
+        "Islamic Republic of Pakistan",
+        "Republic of Pakistan",
+        "PAK",
+        "Hồi Quốc",
+        "Tây Hồi"
       ],
       [
         "Thailand",
@@ -663,6 +156,91 @@
         "Ratcha-anachak Thai"
       ],
       [
+        "South Korea",
+        "Korea",
+        "Republic of Korea",
+        "Silla",
+        "SK",
+        "Choson",
+        "Hanguk",
+        "Daehan Minguk",
+        "Daehanminguk",
+        "Korea Republic",
+        "Rep. Korea",
+        "S. Korea",
+        "KOR",
+        "KR",
+        "ROK"
+      ],
+      [
+        "Saudi Arabia",
+        "Kingdom of Saudi Arabia",
+        "Saudi",
+        "SA",
+        "SAU",
+        "KSA"
+      ],
+      [
+        "Iraq",
+        "IQ",
+        "Republic of Iraq",
+        "IRQ"
+      ],
+      [
+        "Kazakhstan",
+        "KZ",
+        "Republic of Kazakhstan",
+        "Republic of Qazaqstan",
+        "KAZ",
+        "Qazaqstan"
+      ],
+      [
+        "Bangladesh",
+        "Country of Bengal",
+        "Land of Bengal",
+        "People's Republic of Bangladesh",
+        "BAN",
+        "BGD",
+        "BD",
+        "Bangla Desh"
+      ],
+      [
+        "Malaysia",
+        "MY",
+        "Federation of Malaysia",
+        "Malaysia Federation",
+        "MAS",
+        "MYS"
+      ],
+      [
+        "Syria",
+        "SYR",
+        "Sūriyā",
+        "Syrian Arab Republic",
+        "SY"
+      ],
+      [
+        "Philippines",
+        "RP",
+        "Republic of the Philippines",
+        "Philippine Islands",
+        "The Philippines",
+        "PH",
+        "PHI",
+        "PHL"
+      ],
+      [
+        "Singapore",
+        "Garden City",
+        "SG",
+        "Lion City",
+        "Singapore City",
+        "Republic of Singapore",
+        "S'pore",
+        "SGP",
+        "SIN"
+      ],
+      [
         "Cambodia",
         "Kamboja",
         "Kingdom of Cambodia",
@@ -675,6 +253,94 @@
         "KKH"
       ],
       [
+        "Lebanon",
+        "Lebanese Republic",
+        "Lubnan",
+        "Republic of Lebanon",
+        "State of Lebanon",
+        "LB",
+        "LBN"
+      ],
+      [
+        "Nepal",
+        "Palpa",
+        "Balbo",
+        "NP",
+        "Nekbal",
+        "Bal-bo",
+        "Bal-po'i yul",
+        "Bal-yul",
+        "Balpo",
+        "Balpo-yul",
+        "Federal Democratic Republic of Nepal",
+        "Naipál",
+        "Naipala",
+        "Naipála",
+        "Ne-pel",
+        "Necbal",
+        "Nehpal",
+        "Nei-pal",
+        "Nekpal",
+        "Népaal",
+        "Nepál",
+        "Népál",
+        "Nepall",
+        "Nepaul",
+        "Nercerri",
+        "Ni-po-lo",
+        "Ni-po-louo",
+        "Niepal",
+        "Nipal",
+        "Pa-eul-pou",
+        "Pa-le-pou",
+        "Pa-lo-pou",
+        "Pai-pou",
+        "Paï-pou",
+        "Palpou",
+        "NEP",
+        "NPL"
+      ],
+      [
+        "Mongolia",
+        "Mongol State",
+        "State of Mongolia",
+        "MN",
+        "MNG"
+      ],
+      [
+        "Kyrgyzstan",
+        "KG",
+        "Kyrgyz Republic",
+        "KGZ"
+      ],
+      [
+        "United Arab Emirates",
+        "UAE",
+        "ARE",
+        "the Emirates",
+        "the U.A.E.",
+        "the UAE",
+        "U.A.E.",
+        "Emirates",
+        "the United Arab Emirates",
+        "AE"
+      ],
+      [
+        "Yemen",
+        "Rep. Yemen",
+        "Republic of Yemen",
+        "YE",
+        "YEM"
+      ],
+      [
+        "Laos",
+        "Lao",
+        "LA",
+        "Lao PDR",
+        "Lao People's Democratic Republic",
+        "LAO"
+      ],
+      [
         "Myanmar",
         "Burma",
         "MMR",
@@ -685,217 +351,824 @@
         "BUR",
         "Republic of the Union of Myanmar",
         "MYA"
+      ],
+      [
+        "Taiwan",
+        "ROC",
+        "Chinese Taipei",
+        "TWN",
+        "TW",
+        "Republic of China",
+        "Nationalist China",
+        "Free China",
+        "Taiwan ROC",
+        "Chunghwa Minkuo",
+        "Chunghwa Minkwo",
+        "The ROC",
+        "Chinese Republic"
+      ],
+      [
+        "North Korea",
+        "Korea",
+        "DPR Korea",
+        "KP",
+        "NK",
+        "Democratic People's Republic of Korea",
+        "DPRK",
+        "N. Korea",
+        "PRK"
+      ],
+      [
+        "Jordan",
+        "HKJ",
+        "Yarden",
+        "Giordania",
+        "Hashemite Kingdom of Jordan",
+        "ISO 3166-1:JO",
+        "Kingdom of Jordan",
+        "State of Jordan",
+        "JO",
+        "JOR"
+      ],
+      [
+        "Sri Lanka",
+        "LK",
+        "LKA",
+        "Ceylon",
+        "SRI",
+        "Ceylan",
+        "Serendib",
+        "Taprobane",
+        "Srilanka",
+        "Democratic Socialist Republic of Sri Lanka"
+      ],
+      [
+        "Uzbekistan",
+        "Republic of Uzbekistan",
+        "UZ",
+        "UZB"
+      ],
+      [
+        "Tajikistan",
+        "Republic of Tajikistan",
+        "TJ",
+        "TJK"
+      ],
+      [
+        "Bahrain",
+        "BH",
+        "BAH",
+        "Bahrein Islands",
+        "Dawlat al-Bahrain",
+        "ISO 3166-1:BH",
+        "Kingdom of Bahrain",
+        "Mamlakat al-Baḥrayn",
+        "BHR",
+        "Bahrein"
+      ],
+      [
+        "Kuwait",
+        "State of Kuwait",
+        "KUW",
+        "KW",
+        "KWT"
+      ],
+      [
+        "Bhutan",
+        "BHU",
+        "Kingdom of Bhutan"
+      ],
+      [
+        "Turkmenistan",
+        "TM",
+        "Turkmenia",
+        "TKM"
+      ],
+      [
+        "Oman",
+        "Uman",
+        "Sultanate of Oman",
+        "OM",
+        "OMN"
+      ],
+      [
+        "Brunei",
+        "BN",
+        "Negara Brunei Darussalam",
+        "BRN",
+        "BRU",
+        "Brunei Darussalam"
+      ],
+      [
+        "Timor-Leste",
+        "East Timor",
+        "TL",
+        "Democratic Republic of Timor-Leste",
+        "Timor Leste"
+      ],
+      [
+        "Maldives",
+        "MDV",
+        "Republic of Maldives"
+      ],
+      [
+        "Qatar",
+        "State of Qatar",
+        "QA",
+        "QAT"
+      ],
+      [
+        "Palestine",
+        "State of Palestine",
+        "PSE"
       ]
     ],
     "reject": [
-      "Vienna"
+      "Monrovia",
+      "Vienna",
+      "Indian"
     ],
-    "explanation": "5 neighbours: China, Vietnam, Thailand, Cambodia and Myanmar.",
-    "source": "https://en.wikipedia.org/wiki/Laos",
-    "bankId": "borders-laos",
-    "ease": 40
+    "explanation": "48 answers, including Turkey, Russia, Japan, India, China, Israel.",
+    "source": "https://en.wikipedia.org/wiki/Asia",
+    "bankId": "continent-asia",
+    "ease": 96.7
+  },
+  {
+    "id": "2026-12-23-r02",
+    "date": "2026-12-23",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "ideas & mind",
+    "question": "A sign of the zodiac",
+    "answers": [
+      "Cancer",
+      "Aries",
+      "Taurus",
+      "Gemini",
+      "Leo",
+      "Virgo",
+      "Libra",
+      "Scorpio",
+      "Sagittarius",
+      "Capricorn",
+      "Aquarius",
+      "Pisces"
+    ],
+    "reject": [
+      "Ophiuchus"
+    ],
+    "explanation": "Twelve signs, from Aries to Pisces.",
+    "source": "https://en.wikipedia.org/wiki/Astrological_sign",
+    "bankId": "hand-sign-of-the-zodiac",
+    "ease": 92.3
+  },
+  {
+    "id": "2026-12-23-r03",
+    "date": "2026-12-23",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "history",
+    "question": "A queen regnant of England or Britain",
+    "answers": [
+      "Elizabeth II",
+      "Elizabeth I",
+      [
+        "Mary I",
+        "Bloody Mary"
+      ],
+      [
+        "Lady Jane Grey",
+        "Jane Grey",
+        "Jane"
+      ],
+      "Mary II",
+      [
+        "Anne",
+        "Queen Anne"
+      ],
+      [
+        "Victoria",
+        "Queen Victoria"
+      ],
+      [
+        "Matilda",
+        "Empress Matilda"
+      ]
+    ],
+    "reject": [
+      "Catherine of Aragon",
+      "Anne Boleyn"
+    ],
+    "explanation": "Elizabeth II, Elizabeth I, Mary I, Lady Jane Grey, Mary II, Anne, Victoria and Matilda.",
+    "source": "https://en.wikipedia.org/wiki/Monarchy_of_the_United_Kingdom",
+    "bankId": "hand-queen-regnant-of-england-or-britain",
+    "ease": 90
+  },
+  {
+    "id": "2026-12-23-r04",
+    "date": "2026-12-23",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "A particle found in an atom",
+    "answers": [
+      "Electron",
+      "Proton",
+      "Neutron"
+    ],
+    "reject": [
+      "Photon",
+      "Positron"
+    ],
+    "explanation": "Protons and neutrons in the nucleus, electrons around it.",
+    "source": "https://en.wikipedia.org/wiki/Atom",
+    "bankId": "hand-particle-found-in-an-atom",
+    "ease": 87.7
+  },
+  {
+    "id": "2026-12-23-r05",
+    "date": "2026-12-23",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "science",
+    "question": "A type of blood vessel",
+    "answers": [
+      [
+        "Vein",
+        "Veins"
+      ],
+      [
+        "Artery",
+        "Arteries"
+      ],
+      [
+        "Capillary",
+        "Capillaries"
+      ]
+    ],
+    "reject": [
+      "Nerve"
+    ],
+    "explanation": "Arteries, veins and capillaries.",
+    "source": "https://en.wikipedia.org/wiki/Blood_vessel",
+    "bankId": "hand-type-of-blood-vessel",
+    "ease": 84
+  },
+  {
+    "id": "2026-12-23-r06",
+    "date": "2026-12-23",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "sport & games",
+    "question": "A score in a game of tennis",
+    "answers": [
+      "Love",
+      [
+        "Fifteen",
+        "15"
+      ],
+      [
+        "Thirty",
+        "30"
+      ],
+      [
+        "Forty",
+        "40"
+      ],
+      "Deuce",
+      "Advantage"
+    ],
+    "reject": [
+      "Ten",
+      "Twenty"
+    ],
+    "explanation": "Love, fifteen, thirty, forty, deuce and advantage.",
+    "source": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+    "bankId": "hand-score-in-a-game-of-tennis",
+    "ease": 80
+  },
+  {
+    "id": "2026-12-23-r07",
+    "date": "2026-12-23",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "A bone in the human leg",
+    "answers": [
+      [
+        "Femur",
+        "Thigh bone"
+      ],
+      [
+        "Tibia",
+        "Shin bone",
+        "Shinbone"
+      ],
+      [
+        "Patella",
+        "Kneecap",
+        "Knee cap"
+      ],
+      "Fibula"
+    ],
+    "reject": [
+      "Humerus",
+      "Ulna"
+    ],
+    "explanation": "The femur, the patella, and the tibia and fibula below the knee.",
+    "source": "https://en.wikipedia.org/wiki/Human_leg",
+    "bankId": "hand-bone-in-the-human-leg",
+    "ease": 77.7
+  },
+  {
+    "id": "2026-12-23-r08",
+    "date": "2026-12-23",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "food & drink",
+    "question": "A type of tea from the tea plant",
+    "answers": [
+      [
+        "Green tea",
+        "Green"
+      ],
+      [
+        "Black tea",
+        "Black"
+      ],
+      "Oolong",
+      [
+        "White tea",
+        "White"
+      ],
+      [
+        "Yellow tea",
+        "Yellow"
+      ],
+      [
+        "Dark tea",
+        "Pu-erh",
+        "Pu'er"
+      ]
+    ],
+    "reject": [
+      "Rooibos",
+      "Chamomile",
+      "Peppermint"
+    ],
+    "explanation": "Green tea, Black tea, Oolong, White tea, Yellow tea and Dark tea.",
+    "source": "https://en.wikipedia.org/wiki/Tea",
+    "bankId": "hand-type-of-tea-from-the-tea-plant",
+    "ease": 73.3
+  },
+  {
+    "id": "2026-12-23-r09",
+    "date": "2026-12-23",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A judge on The Great British Bake Off",
+    "answers": [
+      [
+        "Mary Berry",
+        "Berry"
+      ],
+      [
+        "Paul Hollywood",
+        "Hollywood"
+      ],
+      [
+        "Prue Leith",
+        "Leith"
+      ]
+    ],
+    "reject": [
+      "Noel Fielding",
+      "Mel Giedroyc"
+    ],
+    "explanation": "Paul Hollywood, with Mary Berry until 2016 and Prue Leith since.",
+    "source": "https://en.wikipedia.org/wiki/The_Great_British_Bake_Off",
+    "bankId": "hand-judge-on-the-great-british-bake-off",
+    "ease": 65
+  },
+  {
+    "id": "2026-12-23-r10",
+    "date": "2026-12-23",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A film starring Jennifer Lawrence",
+    "answers": [
+      [
+        "The Hunger Games",
+        "Hunger Games"
+      ],
+      [
+        "X-Men: Days of Future Past",
+        "Days of Future Past"
+      ],
+      "Silver Linings Playbook",
+      "American Hustle",
+      "X-Men: Apocalypse",
+      [
+        "X-Men: First Class",
+        "First Class"
+      ],
+      [
+        "The Hunger Games: Catching Fire",
+        "Hunger Games: Catching Fire",
+        "The Hunger Games",
+        "Catching Fire"
+      ],
+      "Passengers",
+      "Don't Look Up",
+      [
+        "Dark Phoenix",
+        "X-Men Dark Phoenix",
+        "X-Men: Dark Phoenix"
+      ],
+      [
+        "The Hunger Games: Mockingjay – Part 1",
+        "Hunger Games: Mockingjay – Part 1",
+        "Mockingjay Part 1",
+        "The Hunger Games",
+        "Mockingjay – Part 1"
+      ],
+      [
+        "The Hunger Games: Mockingjay – Part 2",
+        "Hunger Games: Mockingjay – Part 2",
+        "Mockingjay Part 2",
+        "The Hunger Games",
+        "Mockingjay – Part 2"
+      ],
+      "Joy",
+      [
+        "Mother!",
+        "Mother"
+      ],
+      "Winter's Bone",
+      "Red Sparrow",
+      "No Hard Feelings",
+      "Serena",
+      "Die My Love",
+      "House at the End of the Street",
+      "Like Crazy",
+      [
+        "The Beaver",
+        "Beaver"
+      ],
+      "Causeway",
+      [
+        "The Burning Plain",
+        "Burning Plain"
+      ],
+      [
+        "The Poker House",
+        "Poker House"
+      ],
+      "Garden Party",
+      "What Happens at Night",
+      [
+        "The Devil You Know",
+        "Devil You Know"
+      ],
+      [
+        "Dior and I",
+        "Dior et moi"
+      ]
+    ],
+    "reject": [
+      "Catchfire"
+    ],
+    "explanation": "29 answers, including The Hunger Games, X-Men: Days of Future Past, Silver Linings Playbook, American Hustle, X-Men: Apocalypse, X-Men: First Class.",
+    "source": "https://en.wikipedia.org/wiki/Jennifer_Lawrence",
+    "bankId": "actor-jennifer-lawrence",
+    "ease": 58.3
+  },
+  {
+    "id": "2026-12-23-r11",
+    "date": "2026-12-23",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "sport & games",
+    "question": "A hand in poker",
+    "answers": [
+      "Straight flush",
+      "Two pair",
+      "High card",
+      "Royal flush",
+      [
+        "Four of a kind",
+        "Quads"
+      ],
+      "Full house",
+      "Flush",
+      "Straight",
+      [
+        "Three of a kind",
+        "Trips",
+        "Set"
+      ],
+      [
+        "Pair",
+        "One pair"
+      ]
+    ],
+    "explanation": "From a royal flush down to high card.",
+    "source": "https://en.wikipedia.org/wiki/List_of_poker_hands",
+    "bankId": "hand-hand-in-poker",
+    "ease": 58.3
+  },
+  {
+    "id": "2026-12-23-r12",
+    "date": "2026-12-23",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "ideas & mind",
+    "question": "A member of the Fantastic Four",
+    "answers": [
+      [
+        "Human Torch",
+        "Johnny Storm"
+      ],
+      [
+        "Mister Fantastic",
+        "Mr Fantastic",
+        "Reed Richards"
+      ],
+      [
+        "Invisible Woman",
+        "Invisible Girl",
+        "Sue Storm"
+      ],
+      [
+        "The Thing",
+        "Thing",
+        "Ben Grimm"
+      ]
+    ],
+    "reject": [
+      "Silver Surfer",
+      "Doctor Doom"
+    ],
+    "explanation": "Mister Fantastic, the Invisible Woman, the Human Torch and the Thing.",
+    "source": "https://en.wikipedia.org/wiki/Fantastic_Four",
+    "bankId": "hand-member-of-the-fantastic-four",
+    "ease": 50
+  },
+  {
+    "id": "2026-12-23-r13",
+    "date": "2026-12-23",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country that borders Bolivia",
+    "answers": [
+      [
+        "Brazil",
+        "BR",
+        "Federative Republic of Brazil",
+        "Brasil",
+        "BRA"
+      ],
+      [
+        "Chile",
+        "CHL",
+        "CHI",
+        "CL",
+        "Republic of Chile"
+      ],
+      [
+        "Argentina",
+        "ARG",
+        "Argentine Republic",
+        "AR",
+        "Republic of Argentina",
+        "Republica Argentina"
+      ],
+      [
+        "Peru",
+        "PE",
+        "Republic of Peru",
+        "Republica del Peru",
+        "PER",
+        "República del Perú"
+      ],
+      [
+        "Paraguay",
+        "Heart of South America",
+        "Republic of Paraguay",
+        "PRY",
+        "PY",
+        "PAR"
+      ]
+    ],
+    "explanation": "5 neighbours: Brazil, Chile, Argentina, Peru and Paraguay.",
+    "source": "https://en.wikipedia.org/wiki/Bolivia",
+    "bankId": "borders-bolivia",
+    "ease": 46.7
+  },
+  {
+    "id": "2026-12-23-r14",
+    "date": "2026-12-23",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "music & film",
+    "question": "A film starring Christian Bale",
+    "answers": [
+      [
+        "The Dark Knight",
+        "Batman: The Dark Knight",
+        "Dark Knight"
+      ],
+      "Batman Begins",
+      [
+        "The Prestige",
+        "Prestige"
+      ],
+      [
+        "The Dark Knight Rises",
+        "Dark Knight Rises"
+      ],
+      [
+        "Terminator Salvation",
+        "T4",
+        "Terminator: Salvation",
+        "Terminator 4"
+      ],
+      "American Psycho",
+      "American Hustle",
+      [
+        "Thor: Love and Thunder",
+        "Thor 4",
+        "Love and Thunder"
+      ],
+      "Public Enemies",
+      "3:10 to Yuma",
+      "Empire of the Sun",
+      [
+        "The Big Short",
+        "Big Short"
+      ],
+      [
+        "The Fighter",
+        "Fighter"
+      ],
+      [
+        "Exodus: Gods and Kings",
+        "Gods and Kings"
+      ],
+      [
+        "Ford v Ferrari",
+        "Ford versus Ferrari",
+        "Ford vs Ferrari",
+        "Le Mans '66",
+        "Le Mans 1966",
+        "Le Mans 66"
+      ],
+      [
+        "Equilibrium",
+        "Rebellion",
+        "Cubic"
+      ],
+      [
+        "The Machinist",
+        "Machinist"
+      ],
+      "Little Women",
+      "Vice",
+      [
+        "The New World",
+        "New World"
+      ],
+      [
+        "Mowgli: Legend of the Jungle",
+        "Mowgli",
+        "Jungle Book: Origins",
+        "Legend of the Jungle"
+      ],
+      "I'm Not There",
+      "Amsterdam",
+      "Captain Corelli's Mandolin",
+      [
+        "The Flowers of War",
+        "Flowers of War"
+      ],
+      "Henry V",
+      "Reign of Fire",
+      "Shaft",
+      [
+        "The Bride!",
+        "The Bride"
+      ],
+      "Knight of Cups",
+      "Rescue Dawn",
+      "The Pale Blue Eye",
+      [
+        "The Promise",
+        "Promise"
+      ],
+      "Velvet Goldmine",
+      [
+        "Song to Song",
+        "Weightless"
+      ],
+      "Mio in the Land of Faraway",
+      "Out of the Furnace",
+      [
+        "The Portrait of a Lady",
+        "Portrait of a Lady"
+      ],
+      [
+        "A Midsummer Night's Dream",
+        "Midsummer Night's Dream"
+      ],
+      "Harsh Times",
+      "Swing Kids",
+      "Hostiles",
+      "Newsies",
+      "Prince of Jutland",
+      [
+        "The Secret Agent",
+        "Secret Agent",
+        "Joseph Conrad's The Secret Agent"
+      ],
+      "All the Little Animals",
+      "Laurel Canyon",
+      [
+        "Madden",
+        "‘Madden’: The Dish"
+      ],
+      "Treasure Island",
+      "Mary, Mother of Jesus",
+      [
+        "Anastasia: The Mystery of Anna",
+        "The Mystery of Anna"
+      ],
+      "Metroland"
+    ],
+    "reject": [
+      "The Terminator",
+      "Hostage",
+      "Thor",
+      "Rebel Moon",
+      "The Big Shot",
+      "Hustle",
+      "The Hustle"
+    ],
+    "explanation": "52 answers, including The Dark Knight, Batman Begins, The Prestige, The Dark Knight Rises, Terminator Salvation, American Psycho.",
+    "source": "https://en.wikipedia.org/wiki/Christian_Bale_filmography",
+    "bankId": "actor-christian-bale",
+    "ease": 38.3
   },
   {
     "id": "2026-12-23-r15",
     "date": "2026-12-23",
     "round": 15,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Robin Williams",
+    "category": "geography",
+    "question": "A country in the Horn of Africa",
     "answers": [
-      "Dead Poets Society",
-      "Good Will Hunting",
-      "Jumanji",
-      [
-        "A.I. Artificial Intelligence",
-        "A.I.",
-        "AI",
-        "Artificial Intelligence",
-        "A.I.: Artificial Intelligence",
-        "Artificial Intelligence: A.I."
-      ],
-      "Night at the Museum",
-      "Mrs. Doubtfire",
-      "Good Morning, Vietnam",
-      [
-        "Night at the Museum: Battle of the Smithsonian",
-        "Night at the Museum 2",
-        "Night at the Museum",
-        "Battle of the Smithsonian"
-      ],
-      "Insomnia",
-      "Hook",
-      [
-        "Night at the Museum: Secret of the Tomb",
-        "Night at the Museum",
-        "Secret of the Tomb"
-      ],
-      "What Dreams May Come",
-      "Awakenings",
-      [
-        "The Fisher King",
-        "Fisher King"
-      ],
-      "August Rush",
-      "One Hour Photo",
-      "Bicentennial Man",
-      [
-        "The Birdcage",
-        "Birdcage"
-      ],
-      [
-        "The Adventures of Baron Munchausen",
-        "Adventures of Baron Munchausen"
-      ],
-      [
-        "The Butler",
-        "Butler",
-        "Lee Daniels' The Butler"
-      ],
-      "Deconstructing Harry",
-      [
-        "The Big Wedding",
-        "The Wedding",
-        "Big Wedding",
-        "Gently Down the Stream"
-      ],
-      "Popeye",
-      "Patch Adams",
-      "RV",
-      "Flubber",
-      "Jack",
-      "To Wong Foo, Thanks for Everything! Julie Newmar",
-      "World's Greatest Dad",
-      "Nine Months",
-      [
-        "The World According to Garp",
-        "World According to Garp"
-      ],
-      "License to Wed",
-      "Dead Again",
-      "Moscow on the Hudson",
-      "Hamlet",
-      "Cadillac Man",
-      "Old Dogs",
-      "Noel",
-      "Man of the Year",
-      [
-        "The Final Cut",
-        "Final Cut"
-      ],
-      [
-        "The Angriest Man in Brooklyn",
-        "92 Minutes",
-        "Angriest Man in Brooklyn"
-      ],
-      "Jakob the Liar",
-      "Fathers' Day",
-      "Toys",
-      "Death to Smoochy",
-      [
-        "The Big White",
-        "Big White"
-      ],
-      [
-        "The Secret Agent",
-        "Secret Agent",
-        "Joseph Conrad's The Secret Agent"
-      ],
-      "Club Paradise",
-      [
-        "A Merry Friggin' Christmas",
-        "A Merry Christmas Miracle",
-        "Merry Friggin' Christmas"
-      ],
-      [
-        "The Aristocrats",
-        "Aristocrats"
-      ],
-      "House of D",
-      "Being Human",
-      "Boulevard",
-      [
-        "The Night Listener",
-        "Night Listener"
-      ],
-      [
-        "The Prince and the Pauper",
-        "Crossed Swords",
-        "Prince and the Pauper"
-      ],
-      "Shrink",
-      [
-        "The Face of Love",
-        "Face of Love"
-      ],
-      [
-        "The Best of Times",
-        "Best of Times"
-      ],
-      [
-        "The Survivors",
-        "Survivors"
-      ],
-      "Shakes the Clown",
-      [
-        "Dear America: Letters Home from Vietnam",
-        "Dear America",
-        "Letters Home from Vietnam"
-      ],
-      "Waking Sleeping Beauty",
-      "Seize the Day",
-      "Junket Whore",
-      [
-        "Can I Do It... 'Til I Need Glasses?",
-        "Can I Do It 'Till I Need Glasses?"
-      ],
-      "Certifiably Jonathan",
-      "Dreams with Sharp Teeth",
-      "Stage Left",
-      "Who Is Harry Nilsson (And Why Is Everybody Talkin' About Him)?",
-      "I'm from Hollywood",
-      [
-        "Richard Pryor: Omit the Logic",
-        "Richard Pryor",
-        "Omit the Logic"
-      ],
-      "Altman"
+      "Ethiopia",
+      "Somalia",
+      "Eritrea",
+      "Djibouti"
     ],
-    "explanation": "72 answers, including Dead Poets Society, Good Will Hunting, Jumanji, A.I. Artificial Intelligence, Night at the Museum, Mrs. Doubtfire.",
-    "source": "https://en.wikipedia.org/wiki/Robin_Williams",
-    "bankId": "actor-robin-williams",
-    "ease": 31.7
+    "reject": [
+      "Kenya",
+      "Sudan"
+    ],
+    "explanation": "Djibouti, Eritrea, Ethiopia and Somalia.",
+    "source": "https://en.wikipedia.org/wiki/Horn_of_Africa",
+    "bankId": "hand-country-in-the-horn-of-africa",
+    "ease": 35
   },
   {
     "id": "2026-12-23-r16",
     "date": "2026-12-23",
     "round": 16,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An Indiana Jones film",
+    "category": "history",
+    "question": "A dynasty of imperial China",
     "answers": [
-      "Raiders of the Lost Ark",
-      [
-        "Indiana Jones and the Temple of Doom",
-        "Temple of Doom"
-      ],
-      [
-        "Indiana Jones and the Last Crusade",
-        "Last Crusade"
-      ],
-      [
-        "Indiana Jones and the Kingdom of the Crystal Skull",
-        "Kingdom of the Crystal Skull",
-        "Crystal Skull"
-      ],
-      [
-        "Indiana Jones and the Dial of Destiny",
-        "Dial of Destiny"
-      ]
+      "Song",
+      "Qin",
+      "Han",
+      "Jin",
+      "Sui",
+      "Tang",
+      "Yuan",
+      "Ming",
+      "Qing",
+      "Xin"
     ],
-    "explanation": "Five, from Raiders of the Lost Ark (1981) to Dial of Destiny (2023).",
-    "source": "https://en.wikipedia.org/wiki/Indiana_Jones",
-    "bankId": "hand-indiana-jones-film",
+    "reject": [
+      "Shogun",
+      "Mao"
+    ],
+    "explanation": "10 answers, including Song, Qin, Han, Jin, Sui, Tang.",
+    "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
+    "bankId": "hand-dynasty-of-imperial-china",
     "ease": 30
   },
   {
@@ -904,157 +1177,69 @@
     "round": 17,
     "difficulty": "brutal",
     "category": "books",
-    "question": "A book by Neil Gaiman",
+    "question": "A book by Oscar Wilde",
     "answers": [
-      "Coraline",
       [
-        "Good Omens",
-        "GO"
+        "The Picture of Dorian Gray",
+        "Picture of Dorian Gray",
+        "El retrato de Dorian Gray"
       ],
-      "American Gods",
+      "The Importance of Being Earnest",
       [
-        "The Sandman",
-        "Sandman"
+        "The Happy Prince and Other Tales",
+        "《The Happy Prince and Other Tales》",
+        "The Happy Prince and Other Stories"
       ],
-      "Stardust",
-      "The Graveyard Book",
-      "Neverwhere",
-      "Anansi Boys",
-      "The Ocean at the End of the Lane",
-      "Fragile Things",
-      "The Wolves in the Walls",
-      "Smoke and Mirrors",
+      "The Canterville Ghost",
+      "An Ideal Husband",
+      "Lady Windermere's Fan",
       [
-        "The Sandman: Preludes & Nocturnes",
-        "Preludes & Nocturnes",
-        "The Sandman"
+        "Salome",
+        "Salomé"
       ],
+      "De Profundis",
       [
-        "Death: The High Cost of Living",
-        "The High Cost of Living"
-      ],
-      "Marvel 1602",
-      "InterWorld",
-      "A Study in Emerald",
-      [
-        "The Sandman: Endless Nights",
-        "Sandman: Endless Nights",
-        "The Sandman",
-        "Endless Nights"
+        "A House of Pomegranates",
+        "House of Pomegranates"
       ],
       [
-        "The Sandman: The Doll's House",
-        "The Doll's House",
-        "The Sandman"
+        "The Soul of Man Under Socialism",
+        "The Soul of Man under Socialism",
+        "Soul of Man under Socialism"
       ],
+      "The Ballad of Reading Gaol",
+      "A Woman of No Importance",
+      "Teleny, or The Reverse of the Medal",
+      "Lord Arthur Savile's Crime",
+      "Lord Arthur Savile's Crime and Other Stories",
+      "The Portrait of Mr. W. H.",
+      "The Devoted Friend",
+      "The Duchess of Padua",
+      "The Model Millionaire",
+      "Vera; or, The Nihilists",
       [
-        "The Sandman: Dream Country",
-        "Dream Country",
-        "The Sandman"
+        "The Sphinx Without a Secret",
+        "A Sphinx Without a Secret"
       ],
+      "The Star-Child",
+      "The Birthday of the Infanta",
+      "Poems in Prose",
+      "The Remarkable Rocket",
+      "The Sphinx",
+      "A Florentine Tragedy",
+      "La Sainte Courtisane",
+      "The Fisherman and His Soul",
       [
-        "Batman: Whatever Happened to the Caped Crusader?",
-        "Whatever Happened to the Caped Crusader?"
+        "The Harlot's House",
+        "The Harlot’s House"
       ],
-      "Odd and the Frost Giants",
-      [
-        "The Sandman: Brief Lives",
-        "Brief Lives",
-        "The Sandman"
-      ],
-      [
-        "The Sandman: Worlds' End",
-        "Worlds' End",
-        "The Sandman"
-      ],
-      [
-        "The Sandman: The Wake",
-        "The Wake",
-        "The Sandman"
-      ],
-      "Trigger Warning",
-      [
-        "The Sandman: A Game of You",
-        "A Game of You",
-        "The Sandman"
-      ],
-      [
-        "The Sandman: Season of Mists",
-        "Season of Mists",
-        "The Sandman"
-      ],
-      [
-        "The Sandman: Fables & Reflections",
-        "Fables & Reflections",
-        "The Sandman"
-      ],
-      [
-        "The Sandman: The Kindly Ones",
-        "The Kindly Ones",
-        "The Sandman"
-      ],
-      [
-        "The Sandman: The Dream Hunters",
-        "The Sandman",
-        "The Dream Hunters"
-      ],
-      "Harlequin Valentine",
-      "The Day I Swapped My Dad for Two Goldfish",
-      "Signal to Noise",
-      "How to Talk to Girls at Parties",
-      [
-        "The Sandman: Overture",
-        "The Sandman"
-      ],
-      "I, Cthulhu",
-      "The Tragical Comedy or Comical Tragedy of Mr. Punch",
-      "Violent Cases",
-      "Legends II",
-      "M Is for Magic",
-      [
-        "Death: The Time of Your Life",
-        "The Time of Your Life"
-      ],
-      "Angels and Visitations",
-      "Crazy Hair",
-      "Black Orchid",
-      [
-        "The Last Temptation",
-        "Alice Cooper – The Last Temptation"
-      ],
-      "Neil Gaiman's Midnight Days",
-      [
-        "Green Lantern/Superman: Legend of the Green Flame",
-        "Green Lantern/Superman",
-        "Legend of the Green Flame"
-      ],
-      "Murder Mysteries",
-      "Snow, Glass, Apples",
-      "We Can Get Them for You Wholesale",
-      "Rogues",
-      "Information Doesn't Want to Be Free",
-      "The Matrix Comics",
-      "A Walking Tour of the Shambles",
-      [
-        "Books of Magick: Life During Wartime",
-        "Books of Magick",
-        "Life During Wartime"
-      ],
-      "Creatures of the Night",
-      "Neil Gaiman's Only the End of the World Again",
-      "Noisy Outlaws",
-      "Shadows Over Baker Street",
-      "Eternity's Wheel",
-      "Ghastly Beyond Belief"
+      "The Decay of Lying",
+      "Charmides"
     ],
-    "reject": [
-      "Legends",
-      "The Waves"
-    ],
-    "explanation": "62 answers, including Coraline, Good Omens, American Gods, The Sandman, Stardust, The Graveyard Book.",
-    "source": "https://en.wikipedia.org/wiki/Neil_Gaiman_bibliography",
-    "bankId": "author-neil-gaiman",
-    "ease": 23.3
+    "explanation": "32 answers, including The Picture of Dorian Gray, The Importance of Being Earnest, The Happy Prince and Other Tales, The Canterville Ghost, An Ideal Husband, Lady Windermere's Fan.",
+    "source": "https://en.wikipedia.org/wiki/Oscar_Wilde_bibliography",
+    "bankId": "author-oscar-wilde",
+    "ease": 26.7
   },
   {
     "id": "2026-12-23-r18",
@@ -1062,114 +1247,212 @@
     "round": 18,
     "difficulty": "brutal",
     "category": "history",
-    "question": "One of the Four Horsemen of the Apocalypse",
+    "question": "One of the seven Anglo-Saxon kingdoms of the Heptarchy",
     "answers": [
-      "War",
-      "Death",
-      "Famine",
-      [
-        "Conquest",
-        "Pestilence",
-        "Plague"
-      ]
+      "Kent",
+      "Essex",
+      "Wessex",
+      "Mercia",
+      "Northumbria",
+      "Sussex",
+      "East Anglia"
     ],
-    "explanation": "Conquest (or pestilence), war, famine and death.",
-    "source": "https://en.wikipedia.org/wiki/Four_Horsemen_of_the_Apocalypse",
-    "bankId": "hand-one-of-the-four-horsemen-of-the-apocalypse",
-    "ease": 21.7
+    "reject": [
+      "Cornwall"
+    ],
+    "explanation": "Northumbria, Mercia, East Anglia, Essex, Kent, Sussex and Wessex.",
+    "source": "https://en.wikipedia.org/wiki/Heptarchy",
+    "bankId": "hand-one-of-the-seven-anglo-saxon-kingdoms-of-the-heptarchy",
+    "ease": 18.3
   },
   {
     "id": "2026-12-23-r19",
     "date": "2026-12-23",
     "round": 19,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A Prime Minister of Italy since 1990",
+    "category": "music & film",
+    "question": "A film starring Sandra Bullock",
     "answers": [
+      "Gravity",
+      "Speed",
       [
-        "Silvio Berlusconi",
-        "Berlusconi"
+        "The Proposal",
+        "Proposal",
+        "The proposal"
       ],
       [
-        "Matteo Renzi",
-        "HE Matteo Renzi",
-        "Sen. Matteo Renzi",
-        "Senator Matteo Renzi",
-        "Renzi"
+        "The Blind Side",
+        "Blind Side"
+      ],
+      "Demolition Man",
+      [
+        "The Lake House",
+        "Lake House"
+      ],
+      "Bullet Train",
+      [
+        "Ocean's 8",
+        "Ocean's Eight",
+        "Oceans 8",
+        "Oceans Eight"
       ],
       [
-        "Romano Prodi",
-        "Romano Antonio Prodi",
-        "Prodi"
+        "Extremely Loud & Incredibly Close",
+        "Extremely Loud and Incredibly Close"
+      ],
+      "Miss Congeniality",
+      [
+        "Bird Box",
+        "Birdbox"
       ],
       [
-        "Giuseppe Conte",
-        "Conte"
+        "The Net",
+        "Net"
       ],
       [
-        "Mario Draghi",
-        "Draghi"
+        "A Time to Kill",
+        "Time to Kill"
+      ],
+      "Practical Magic",
+      "28 Days",
+      "While You Were Sleeping",
+      [
+        "Miss Congeniality 2: Armed and Fabulous",
+        "Miss Congeniality 2",
+        "Armed and Fabulous"
       ],
       [
-        "Giulio Andreotti",
-        "Andreotti"
+        "The Heat",
+        "Heat"
+      ],
+      "Two Weeks Notice",
+      "Murder by Numbers",
+      "All About Steve",
+      [
+        "Speed 2: Cruise Control",
+        "Speed 2",
+        "Cruise Control"
       ],
       [
-        "Paolo Gentiloni",
-        "Paolo Gentiloni Silveri",
-        "Gentiloni"
+        "The Lost City",
+        "Lost City Of D"
       ],
+      "Premonition",
+      "Infamous",
       [
-        "Mario Monti",
-        "Monti"
+        "The Vanishing",
+        "Vanishing"
       ],
+      "Our Brand Is Crisis",
+      "Forces of Nature",
       [
-        "Enrico Letta",
-        "Letta"
+        "In Love and War",
+        "In Love & War"
       ],
+      "Divine Secrets of the Ya-Ya Sisterhood",
+      "Practical Magic 2",
+      "The Unforgivable",
       [
-        "Carlo Azeglio Ciampi",
-        "Ciampi"
+        "The Thing Called Love",
+        "Thing Called Love"
       ],
+      "Hope Floats",
       [
-        "Giuliano Amato",
-        "Amato"
+        "Two If by Sea",
+        "Stolen Hearts"
       ],
+      "Love Potion No. 9",
+      "Wrestling Ernest Hemingway",
+      "Gun Shy",
+      "Fire on the Amazon",
+      "Loverboy",
+      "Who Do I Gotta Kill?",
       [
-        "Massimo D'Alema",
-        "D'Alema"
+        "A Fool and His Money",
+        "Religion, Inc"
       ],
+      "Hangmen",
+      "When the Party's Over",
       [
-        "Lamberto Dini",
-        "Dini"
+        "Who Shot Pat?",
+        "Who Shot Patakango?"
+      ],
+      "Making Sandwiches",
+      [
+        "Lisa Picard Is Famous",
+        "Lisa Picard is Famous",
+        "Famous"
+      ],
+      "Welcome to Hollywood",
+      [
+        "No Subtitles Necessary: Laszlo & Vilmos",
+        "No Subtitles Necessary",
+        "Laszlo & Vilmos"
       ]
     ],
-    "explanation": "13 answers, including Silvio Berlusconi, Matteo Renzi, Romano Prodi, Giuseppe Conte, Mario Draghi, Giulio Andreotti.",
-    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Italy",
-    "bankId": "office-a-prime-minister-of-italy-since-1990",
-    "ease": 15
+    "reject": [
+      "Hangman",
+      "All About Eve"
+    ],
+    "explanation": "49 answers, including Gravity, Speed, The Proposal, The Blind Side, Demolition Man, The Lake House.",
+    "source": "https://en.wikipedia.org/wiki/Sandra_Bullock_filmography",
+    "bankId": "actor-sandra-bullock",
+    "ease": 13.7
   },
   {
     "id": "2026-12-23-r20",
     "date": "2026-12-23",
     "round": 20,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "One of Christopher Columbus's three ships in 1492",
+    "category": "geography",
+    "question": "A country the Drava flows through",
     "answers": [
       [
-        "Santa María",
-        "Santa Maria"
+        "Italy",
+        "Italia",
+        "ITA",
+        "Italian Republic",
+        "Republic of Italy",
+        "IT"
       ],
       [
-        "Niña",
-        "Nina"
+        "Austria",
+        "Republic of Austria",
+        "AT",
+        "AUT"
       ],
-      "Pinta"
+      [
+        "Hungary",
+        "HU",
+        "HUN"
+      ],
+      [
+        "Croatia",
+        "RH",
+        "HR",
+        "Republic of Croatia",
+        "CRO",
+        "HRV"
+      ],
+      [
+        "Slovenia",
+        "SI",
+        "Slovenija",
+        "Republika Slovenija",
+        "Republic of Slovenia",
+        "SLO",
+        "SVN"
+      ]
     ],
-    "explanation": "The Santa María, the Niña and the Pinta.",
-    "source": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus",
-    "bankId": "hand-one-of-christopher-columbuss-three-ships-in-1492",
+    "reject": [
+      "Slovakia",
+      "Australia",
+      "Austin",
+      "Asturias"
+    ],
+    "explanation": "Italy, Austria, Hungary, Croatia and Slovenia.",
+    "source": "https://en.wikipedia.org/wiki/Drava",
+    "bankId": "river-drava",
     "ease": 9.3
   }
 ]

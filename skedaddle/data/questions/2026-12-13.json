@@ -4,355 +4,233 @@
     "date": "2026-12-13",
     "round": 1,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A symbol on a PlayStation controller button",
+    "category": "science",
+    "question": "A chemical element in water",
     "answers": [
-      "Triangle",
-      "Circle",
-      "Square",
-      [
-        "Cross",
-        "X"
-      ]
+      "Hydrogen",
+      "Oxygen"
     ],
     "reject": [
-      "Star",
-      "Diamond"
+      "Helium",
+      "Nitrogen"
     ],
-    "explanation": "Triangle, circle, cross and square.",
-    "source": "https://en.wikipedia.org/wiki/DualShock",
-    "bankId": "hand-symbol-on-a-playstation-controller-button",
-    "ease": 96.3
+    "explanation": "Hydrogen and oxygen: H2O.",
+    "source": "https://en.wikipedia.org/wiki/Properties_of_water",
+    "bankId": "hand-chemical-element-in-water",
+    "ease": 96.7
   },
   {
     "id": "2026-12-13-r02",
     "date": "2026-12-13",
     "round": 2,
     "difficulty": "easy",
-    "category": "books",
-    "question": "A book by Roald Dahl",
+    "category": "science",
+    "question": "A vitamin, by its letter",
     "answers": [
-      "Charlie and the Chocolate Factory",
-      "Matilda",
-      "The Witches",
       [
-        "Fantastic Mr Fox",
-        "Fantastic Mr. Fox"
-      ],
-      "The BFG",
-      "Charlie and the Great Glass Elevator",
-      [
-        "The Twits",
-        "Twits"
-      ],
-      "James and the Giant Peach",
-      [
-        "Danny, the Champion of the World",
-        "Danny the Champion of the World"
-      ],
-      "George's Marvellous Medicine",
-      [
-        "Boy",
-        "Boy: Tales of Childhood"
+        "Vitamin C",
+        "C"
       ],
       [
-        "The Magic Finger",
-        "The Magic Fingers",
-        "The Almost Ducks"
-      ],
-      "The Wonderful Story of Henry Sugar and Six More",
-      "The Enormous Crocodile",
-      "Revolting Rhymes",
-      "My Uncle Oswald",
-      "Esio Trot",
-      "Going Solo",
-      "The Landlady",
-      "The Giraffe and the Pelly and Me",
-      "Tales of the Unexpected",
-      "The Great Automatic Grammatizator",
-      "Kiss Kiss",
-      "Lamb to the Slaughter",
-      [
-        "Man from the South",
-        "Collector's Item"
+        "Vitamin A",
+        "A"
       ],
       [
-        "The Minpins",
-        "Billy and the Minpins"
+        "Vitamin D",
+        "D"
       ],
       [
-        "Someone like You",
-        "Someone Like You"
+        "Vitamin K",
+        "K"
       ],
       [
-        "Genesis and Catastrophe: A True Story",
-        "A Fine Son",
-        "Genesis and Catastrophe",
-        "A True Story"
-      ],
-      "Skin",
-      "Dirty Beasts",
-      [
-        "Over to You: Ten Stories of Flyers and Flying",
-        "Over to You",
-        "Ten Stories of Flyers and Flying"
-      ],
-      "Dip in the Pool",
-      [
-        "Mrs. Bixby and the Colonel's Coat",
-        "Mrs Bixby and the Colonel's Coat"
+        "Vitamin E",
+        "E"
       ],
       [
-        "The Way Up to Heaven",
-        "Going Up"
-      ],
-      [
-        "The Hitch-Hiker",
-        "The Hitchhiker"
-      ],
-      "Two Fables",
-      [
-        "Some Time Never: A Fable for Supermen",
-        "Some Time Never",
-        "A Fable for Supermen"
-      ],
-      "More Tales of the Unexpected",
-      "Switch Bitch",
-      "Edward the Conqueror",
-      "Taste",
-      [
-        "Nunc Dimittis",
-        "The Devious Bachelor"
-      ],
-      "Skin and Other Stories",
-      "The Honeys",
-      "Galloping Foxley",
-      "Parson's Pleasure",
-      "Poison",
-      "The Great Switcheroo",
-      "The Last Act",
-      "The Wonderful Story of Henry Sugar",
-      "The Visitor",
-      "Georgy Porgy",
-      "The Bookseller",
-      "The Mildenhall Treasure",
-      "Beware of the Dog",
-      "Bitch",
-      "Mr. Botibol",
-      "Neck",
-      "Pig",
-      "Roald Dahl's Guide to Railway Safety",
-      "Royal Jelly",
-      "My Lady Love, My Dove",
-      [
-        "Vengeance Is Mine Inc.",
-        "Vengeance is Mine Inc."
-      ],
-      "William and Mary",
-      "Br-r-r-!"
+        "Vitamin B",
+        "B"
+      ]
     ],
-    "reject": [
-      "True Stories",
-      "Mathilda"
-    ],
-    "explanation": "65 answers, including Charlie and the Chocolate Factory, Matilda, The Witches, Fantastic Mr Fox, The BFG, Charlie and the Great Glass Elevator.",
-    "source": "https://en.wikipedia.org/wiki/Roald_Dahl_bibliography",
-    "bankId": "author-roald-dahl",
-    "ease": 93.3
+    "explanation": "A, the B group, C, D, E and K.",
+    "source": "https://en.wikipedia.org/wiki/Vitamin",
+    "bankId": "hand-vitamin-by-its-letter",
+    "ease": 92.3
   },
   {
     "id": "2026-12-13-r03",
     "date": "2026-12-13",
     "round": 3,
     "difficulty": "easy",
-    "category": "maths & logic",
-    "question": "A type of triangle",
+    "category": "history",
+    "question": "A President of Russia",
     "answers": [
-      "Equilateral",
-      "Isosceles",
-      "Scalene",
       [
-        "Right-angled",
-        "Right",
-        "Right angle",
-        "Right-angle"
+        "Vladimir Putin",
+        "Putin",
+        "Vladimir Vladimirovich Putin",
+        "President Putin"
       ],
-      "Acute",
-      "Obtuse"
+      [
+        "Dmitry Medvedev",
+        "Dmitri Medvedev",
+        "Medvedev",
+        "Medvediev",
+        "Dima Medvedev",
+        "Dimitri Medvedev",
+        "Dimitrij medvedev",
+        "Dimitry Medvedev",
+        "Dmitri A. Medvedev",
+        "Dmitri Anatolyevich Medvedev",
+        "Dmitrij Anatol'evic Medvedev",
+        "Dmitrij Anatol'evič Medvedev",
+        "Dmitrij Anatol′evič Medvedev",
+        "Dmitrij Anatolevic Medvedev",
+        "Dmitrij Anatolevič Medvedev",
+        "Dmitrij Anatoljevic Medvedev",
+        "Dmitrij Anatoljevič Medvedev",
+        "Dmitrij Medvedev",
+        "Dmitriy Anatolyevich Medvedev",
+        "Dmitriy Medvedev",
+        "Dmitry A. Medvedev",
+        "Dmitry Anatolyevich Medvedev",
+        "Medwedew",
+        "President Medvedev"
+      ],
+      [
+        "Boris Yeltsin",
+        "Yeltsin",
+        "Boris Nikolayevich Yeltsin",
+        "Eltsine Boris Nikolaevitch"
+      ],
+      [
+        "Viktor Chernomyrdin",
+        "Victor Chernomyrdin",
+        "Victor Stepanovich Chernomyrdin",
+        "Chernomyrdin"
+      ]
     ],
-    "reject": [
-      "Square",
-      "Isometric"
-    ],
-    "explanation": "Equilateral, Isosceles, Scalene, Right-angled, Acute and Obtuse.",
-    "source": "https://en.wikipedia.org/wiki/Triangle",
-    "bankId": "hand-type-of-triangle",
-    "ease": 92
+    "explanation": "Vladimir Putin, Dmitry Medvedev, Boris Yeltsin and Viktor Chernomyrdin.",
+    "source": "https://en.wikipedia.org/wiki/President_of_Russia",
+    "bankId": "office-a-president-of-russia",
+    "ease": 90
   },
   {
     "id": "2026-12-13-r04",
     "date": "2026-12-13",
     "round": 4,
     "difficulty": "easy",
-    "category": "words",
-    "question": "A country where Swedish is an official language",
+    "category": "science",
+    "question": "A precious gemstone",
     "answers": [
-      [
-        "Finland",
-        "Suomi",
-        "Finnia",
-        "Land of Thousand Lakes",
-        "Republic of Finland",
-        "Republiken Finland",
-        "Suomen tasavalta",
-        "FI",
-        "FIN"
-      ],
-      [
-        "Sweden",
-        "Kingdom of Sweden",
-        "SE",
-        "Swedish Kingdom",
-        "SWE"
-      ]
+      "Diamond",
+      "Emerald",
+      "Ruby",
+      "Sapphire"
     ],
-    "explanation": "Finland and Sweden.",
-    "source": "https://en.wikipedia.org/wiki/Swedish_language",
-    "bankId": "language-swedish",
-    "ease": 89.3
+    "reject": [
+      "Pearl",
+      "Opal",
+      "Amethyst"
+    ],
+    "explanation": "Diamond, ruby, sapphire and emerald.",
+    "source": "https://en.wikipedia.org/wiki/Gemstone",
+    "bankId": "hand-precious-gemstone",
+    "ease": 89
   },
   {
     "id": "2026-12-13-r05",
     "date": "2026-12-13",
     "round": 5,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "An actor who has played Batman in a live-action film",
+    "category": "words",
+    "question": "A country where Turkish is an official language",
     "answers": [
       [
-        "George Clooney",
-        "Clooney"
+        "Turkey",
+        "Türkiye",
+        "Turkiye",
+        "TR",
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "TUR"
       ],
       [
-        "Ben Affleck",
-        "Affleck"
-      ],
-      [
-        "Christian Bale",
-        "Bale"
-      ],
-      [
-        "Robert Pattinson",
-        "Pattinson"
-      ],
-      [
-        "Val Kilmer",
-        "Kilmer"
-      ],
-      [
-        "Michael Keaton",
-        "Keaton"
-      ],
-      [
-        "Adam West",
-        "West"
-      ],
-      "Lewis Wilson",
-      "Robert Lowery"
+        "Cyprus",
+        "Republic of Cyprus",
+        "Greek Administration of Southern Cyprus",
+        "Greek Cypriot State",
+        "CY",
+        "CYP"
+      ]
     ],
-    "reject": [
-      "Jack Nicholson",
-      "Heath Ledger"
-    ],
-    "explanation": "Keaton, Kilmer, Clooney, Bale, Affleck and Pattinson, plus Adam West and two 1940s serial actors.",
-    "source": "https://en.wikipedia.org/wiki/Batman_in_film",
-    "bankId": "hand-actor-who-has-played-batman-in-a-live-action-film",
-    "ease": 85.7
+    "explanation": "Turkey and Cyprus.",
+    "source": "https://en.wikipedia.org/wiki/Turkish_language",
+    "bankId": "language-turkish",
+    "ease": 85
   },
   {
     "id": "2026-12-13-r06",
     "date": "2026-12-13",
     "round": 6,
     "difficulty": "medium",
-    "category": "words",
-    "question": "A country where Romanian is an official language",
+    "category": "ideas & mind",
+    "question": "A classical element",
     "answers": [
-      [
-        "Romania",
-        "Roumania",
-        "Rumania",
-        "RO",
-        "ROU",
-        "Ro",
-        "România"
-      ],
-      [
-        "Moldova",
-        "MD",
-        "Republic of Moldova",
-        "MDA"
-      ]
+      "Earth",
+      "Water",
+      "Fire",
+      "Air"
     ],
-    "explanation": "Romania and Moldova.",
-    "source": "https://en.wikipedia.org/wiki/Romanian_language",
-    "bankId": "language-romanian",
-    "ease": 80
+    "reject": [
+      "Metal",
+      "Wood"
+    ],
+    "explanation": "Earth, water, air and fire (and sometimes aether).",
+    "source": "https://en.wikipedia.org/wiki/Classical_element",
+    "bankId": "hand-classical-element",
+    "ease": 83.3
   },
   {
     "id": "2026-12-13-r07",
     "date": "2026-12-13",
     "round": 7,
     "difficulty": "medium",
-    "category": "history",
-    "question": "A US president who was assassinated",
+    "category": "science",
+    "question": "A magnetic element",
     "answers": [
-      [
-        "Abraham Lincoln",
-        "Lincoln"
-      ],
-      [
-        "John F. Kennedy",
-        "Kennedy",
-        "JFK",
-        "John Kennedy"
-      ],
-      [
-        "William McKinley",
-        "McKinley"
-      ],
-      [
-        "James Garfield",
-        "Garfield",
-        "James A. Garfield"
-      ]
+      "Iron",
+      "Cobalt",
+      "Nickel"
     ],
     "reject": [
-      "Ronald Reagan",
-      "Donald Trump"
+      "Copper",
+      "Aluminium",
+      "Steel"
     ],
-    "explanation": "Lincoln, Garfield, McKinley and Kennedy.",
-    "source": "https://en.wikipedia.org/wiki/List_of_United_States_presidential_assassination_attempts_and_plots",
-    "bankId": "hand-us-president-who-was-assassinated",
-    "ease": 76.7
+    "explanation": "Iron, nickel and cobalt.",
+    "source": "https://en.wikipedia.org/wiki/Ferromagnetism",
+    "bankId": "hand-magnetic-element",
+    "ease": 75
   },
   {
     "id": "2026-12-13-r08",
     "date": "2026-12-13",
     "round": 8,
     "difficulty": "medium",
-    "category": "ideas & mind",
-    "question": "A gift the Magi brought to Jesus",
+    "category": "books",
+    "question": "A book by David Walliams",
     "answers": [
-      "Gold",
-      "Frankincense",
-      "Myrrh"
+      "The Boy in the Dress",
+      "Gangsta Granny",
+      "Mr Stink",
+      "Grandpa's Great Escape",
+      "Ratburger",
+      "Awful Auntie"
     ],
-    "reject": [
-      "Silver"
-    ],
-    "explanation": "Gold, frankincense and myrrh.",
-    "source": "https://en.wikipedia.org/wiki/Biblical_Magi",
-    "bankId": "hand-gift-the-magi-brought-to-jesus",
+    "explanation": "The Boy in the Dress, Gangsta Granny, Mr Stink, Grandpa's Great Escape, Ratburger and Awful Auntie.",
+    "source": "https://en.wikipedia.org/wiki/David_Walliams_bibliography",
+    "bankId": "author-david-walliams",
     "ease": 73.3
   },
   {
@@ -360,433 +238,152 @@
     "date": "2026-12-13",
     "round": 9,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A Six Nations winner between 2000 and 2025",
+    "category": "food & drink",
+    "question": "An ingredient of mayonnaise",
     "answers": [
-      "France",
-      "England",
-      "Wales",
-      "Ireland"
+      [
+        "Egg",
+        "Eggs",
+        "Egg yolk",
+        "Egg yolks"
+      ],
+      [
+        "Oil",
+        "Vegetable oil",
+        "Olive oil"
+      ],
+      "Vinegar",
+      [
+        "Lemon juice",
+        "Lemon"
+      ]
     ],
-    "reject": [
-      "Scotland",
-      "Italy"
-    ],
-    "explanation": "England, France, Ireland and Wales. Scotland and Italy have yet to win it.",
-    "source": "https://en.wikipedia.org/wiki/Six_Nations_Championship",
-    "bankId": "hand-six-nations-winner-between-2000-and-2025",
-    "ease": 67.3
+    "explanation": "Egg yolk, oil, and vinegar or lemon juice.",
+    "source": "https://en.wikipedia.org/wiki/Mayonnaise",
+    "bankId": "hand-ingredient-of-mayonnaise",
+    "ease": 65
   },
   {
     "id": "2026-12-13-r10",
     "date": "2026-12-13",
     "round": 10,
     "difficulty": "medium",
-    "category": "ideas & mind",
-    "question": "A pope since 1900",
+    "category": "geography",
+    "question": "A London Underground line",
     "answers": [
+      "Circle",
+      "District",
+      "Piccadilly",
+      "Jubilee",
+      "Bakerloo",
+      "Central",
       [
-        "Pope Francis",
-        "Jorge Bergoglio",
-        "Jorge Mario Bergoglio",
-        "Jorge Mario Bergoglio Sivori",
-        "papa Francesco",
-        "papë Franciscus",
-        "Francis",
-        "Francisco",
-        "Franciscus",
-        "Franciscus I",
-        "François Bergoglio",
-        "Pope Francesco",
-        "Pope Francis I",
-        "Pope Francisco",
-        "Pope Franciscus"
+        "Hammersmith & City",
+        "Hammersmith and City"
+      ],
+      "Metropolitan",
+      "Northern",
+      "Victoria",
+      [
+        "Waterloo & City",
+        "Waterloo and City"
       ],
       [
-        "Pope John Paul II",
-        "John Paul II",
-        "Jean Paul",
-        "João Paulo",
-        "Juan Pablo",
-        "Giovanni Paolo",
-        "Saint John Paul II",
-        "Jan Paweł",
-        "Johannes Paul",
-        "Ioan Paul",
-        "Janez Pavel",
-        "JPII",
-        "Ioannes Paulus",
-        "JP II",
-        "Pope Saint John Paul II the Great",
-        "Karol Józef Wojtyła",
-        "Karol Wojtyła",
-        "Karol Wojtyla",
-        "PP Ioannes Paulus II",
-        "Andrzej Jawień",
-        "Eoin Pól",
-        "Gioan Phaolô",
-        "Hovnannēs-Poghos",
-        "Ĭoan Pavel",
-        "Ioann Pavel",
-        "Ivan Pavao",
-        "Ivan Pavlo",
-        "Jānis Pāvils",
-        "János Pál",
-        "Joannes Paulus",
-        "Jōṇ Pōḷ",
-        "Jonas Paulius",
-        "Ḳarol Ṿoiṭilah",
-        "Karolis Voityla",
-        "Karols Vojtila",
-        "Lolek Wojtyla",
-        "Stanisław Gruda",
-        "Vojtyla",
-        "Yohan Paoro",
-        "Yoḥanan Paʼulus",
-        "Yohanes Paulus",
-        "Yūḥannā Būlus",
-        "Paul"
-      ],
-      [
-        "Pope Benedict XVI",
-        "Benedict XVI",
-        "Joseph Ratzinger",
-        "Benedictus XVI",
-        "Joseph Alois Ratzinger",
-        "Josef Ratzinger",
-        "Benedetto XVI",
-        "Pope Benedictus XVI",
-        "Pope Emeritus Benedict XVI",
-        "Joseph Aloisius Ratzinger",
-        "XVI"
-      ],
-      [
-        "Pope John XXIII",
-        "John XXIII",
-        "Angelo Giuseppe Roncalli",
-        "Angelo Roncalli",
-        "Andzhelo Dzhuzepe Ronkali",
-        "Saint John XXIII",
-        "Angelo Josef Roncalli",
-        "Pope Saint John XXIII",
-        "XXIII"
-      ],
-      [
-        "Pope John Paul I",
-        "John Paul I",
-        "Albino Luciani",
-        "John Paul",
-        "Johannes Paulus",
-        "JPI",
-        "Blessed John Paul I",
-        "Iohannes Paulus PP. I",
-        "JP I",
-        "papa Giovanni Paolo I",
-        "Pope Giovanni Paolo I"
-      ],
-      [
-        "Pope Paul VI",
-        "Paul VI",
-        "Saint Paul VI",
-        "Jan Baptist Montini",
-        "Paulus VI",
-        "Giovanni Battista Montini",
-        "Paulus PP. VI"
-      ],
-      [
-        "Pope Pius XII",
-        "Pius XII",
-        "Eugenio Marìa Giuseppe Giovanni Pacelli",
-        "Pius PP. XII",
-        "Pope Pio XII",
-        "Venerable Pius XII",
-        "Eugenio Maria Giuseppe Giovanni Pacelli",
-        "Eugenio Pacelli",
-        "XII"
-      ],
-      [
-        "Pope Pius XI",
-        "Pius XI",
-        "A. Ratti",
-        "Ambrogio Ratti",
-        "papa Pio XI",
-        "Papa Pío XI",
-        "pape Pie XI",
-        "paus Pius XI",
-        "Pius PP. XI",
-        "Pius XI. Papst",
-        "Pope Pio XI",
-        "Achille Ratti",
-        "Ambrogio Damiano Achille Ratti"
-      ],
-      [
-        "Pope Pius X",
-        "Pius X",
-        "Saint Pius X",
-        "Pius PP. X",
-        "Pope Saint Pius X",
-        "Giuseppe Melchiorre Sarto",
-        "Giuseppe Sarto"
-      ],
-      [
-        "Pope Leo XIII",
-        "Leo XIII",
-        "Gioacchino Vincenzo Pecci",
-        "Leo PP. XIII",
-        "Gioacchino Pecci",
-        "Vincenzo Gioacchino Raffaele Luigi Pecci",
-        "Vincenzo Pecci",
-        "XIII"
-      ],
-      [
-        "Pope Benedict XV",
-        "Benedict XV",
-        "Giacomo Giambattista della Chiesa",
-        "Giacomo Paolo Giovanni Battista della Chiesa"
+        "Elizabeth",
+        "Elizabeth line"
       ]
     ],
-    "explanation": "11 answers, including Pope Francis, Pope John Paul II, Pope Benedict XVI, Pope John XXIII, Pope John Paul I, Pope Paul VI.",
-    "source": "https://en.wikipedia.org/wiki/Pope",
-    "bankId": "office-a-pope-since-1900",
-    "ease": 60
+    "reject": [
+      "Overground",
+      "DLR"
+    ],
+    "explanation": "Eleven lines, from the Bakerloo to the Waterloo & City.",
+    "source": "https://en.wikipedia.org/wiki/London_Underground",
+    "bankId": "hand-london-underground-line",
+    "ease": 58.3
   },
   {
     "id": "2026-12-13-r11",
     "date": "2026-12-13",
     "round": 11,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A capital city in Africa",
+    "category": "music & film",
+    "question": "A film directed by George Lucas",
     "answers": [
       [
-        "Cairo",
-        "Qahira",
-        "al-Qāhira"
+        "Star Wars",
+        "Star Wars: Episode IV – A New Hope",
+        "Star Wars: A New Hope",
+        "A New Hope",
+        "Star Wars IV",
+        "Star Wars: Episode IV",
+        "Star Wars: Episode IV A New Hope",
+        "Star Wars: Episode IV: A New Hope"
       ],
       [
-        "Nairobi",
-        "Kenya capital",
-        "Kenya capital city",
-        "Kenya's capital",
-        "Kenyan capital"
+        "Star Wars: Episode I – The Phantom Menace",
+        "Star Wars: Episode I -- The Phantom Menace",
+        "Star Wars Episode I",
+        "Star Wars Episode I - The Phantom Menace",
+        "Star Wars Episode I: The Phantom Menace",
+        "Star Wars: Episode I - The Phantom Menace",
+        "The Phantom Menace",
+        "Star Wars",
+        "Episode I – The Phantom Menace"
       ],
       [
-        "Cape Town",
-        "Kaapstad",
-        "Cape",
-        "Kaap",
-        "iKapa",
-        "Mother City",
-        "Tavern of the Seas",
-        "West side"
-      ],
-      "Algiers",
-      [
-        "Kinshasa",
-        "Leopoldville",
-        "Leopoldstad",
-        "Léopoldville"
+        "Star Wars: Episode III – Revenge of the Sith",
+        "Star Wars: Episode III -- Revenge of the Sith",
+        "Star Wars Episode III",
+        "Star Wars: Revenge of the Sith",
+        "Star Wars Episode III: Revenge of the Sith",
+        "Revenge of the Sith",
+        "Star Wars: Episode III - Revenge of the Sith",
+        "Star Wars",
+        "Episode III – Revenge of the Sith"
       ],
       [
-        "Accra",
-        "Akra"
+        "Star Wars: Episode II – Attack of the Clones",
+        "Star Wars: Episode II -- Attack of the Clones",
+        "Attack of the Clones",
+        "Star Wars Episode II: Attack of the Clones",
+        "Star Wars: Episode II - Attack of the Clones",
+        "Star Wars",
+        "Episode II – Attack of the Clones"
+      ],
+      "American Graffiti",
+      [
+        "THX 1138",
+        "THX-1138"
       ],
       [
-        "Abuja",
-        "ABJ",
-        "ABV",
-        "FCT",
-        "Federal Capital Territory"
+        "Electronic Labyrinth: THX 1138 4EB",
+        "Electronic Labyrinth",
+        "THX 1138 4EB"
+      ],
+      "6-18-67",
+      "Look at Life",
+      "1:42.08",
+      "Anyone Lived in a Pretty How Town",
+      "Filmmaker",
+      [
+        "Bald: The Making of THX 1138",
+        "The Making of THX 1138"
       ],
       [
-        "Addis Ababa",
-        "Addis Abeba",
-        "Addis Abäba",
-        "Finfinne"
+        "The Emperor",
+        "Emperor"
       ],
-      [
-        "Pretoria",
-        "ePitoli"
-      ],
-      [
-        "Rabat",
-        "Rabbat"
-      ],
-      [
-        "Tripoli, Libya",
-        "Tripoli",
-        "Tarabulus",
-        "Trablusgarp"
-      ],
-      [
-        "Luanda",
-        "Loanda",
-        "Saint Paul of Loanda",
-        "Saint Paul of Luanda",
-        "São Paulo da Assunção de Loanda",
-        "Sao Paulo de Loanda",
-        "São Paulo de Loanda",
-        "St Paul of Loanda",
-        "St Paul of Luanda",
-        "St. Paul of Loanda",
-        "St. Paul of Luanda"
-      ],
-      [
-        "Khartoum",
-        "Khartum"
-      ],
-      "Tunis",
-      "Kampala",
-      "Bamako",
-      "Dakar",
-      [
-        "Harare",
-        "Fort Salisbury"
-      ],
-      [
-        "Windhoek",
-        "Windhuk",
-        "Otjomuise",
-        "Windhök",
-        "ǀAi-ǁGams"
-      ],
-      "Brazzaville",
-      [
-        "Mogadishu",
-        "Hamar",
-        "Xamar",
-        "Maqadīshū",
-        "The Seat of the Shah"
-      ],
-      [
-        "Ouagadougou",
-        "Ouaga",
-        "Kumbee-Tenga",
-        "Wagadugu"
-      ],
-      "Bissau",
-      [
-        "Asmara",
-        "Asmera"
-      ],
-      [
-        "Yaoundé",
-        "Yaounde",
-        "Ongola"
-      ],
-      [
-        "Maputo",
-        "Lourenço Marques",
-        "Cam Phumo"
-      ],
-      [
-        "N'Djamena",
-        "N'Djaména",
-        "NDjamena"
-      ],
-      "Lusaka",
-      [
-        "Kigali",
-        "Kigali City",
-        "City of Kigali",
-        "CoK",
-        "KGL"
-      ],
-      [
-        "Antananarivo",
-        "Analamanga",
-        "Iarivo",
-        "Tananarive"
-      ],
-      [
-        "Banjul",
-        "Bathurst",
-        "City of Banjul"
-      ],
-      [
-        "Lomé",
-        "Lome"
-      ],
-      [
-        "Gaborone",
-        "Gabs",
-        "Gaberones",
-        "Motse-Mshate"
-      ],
-      [
-        "Niamey",
-        "Niamey Urban Community"
-      ],
-      "Conakry",
-      "Monrovia",
-      "Libreville",
-      [
-        "Porto-Novo",
-        "Ajashe",
-        "Hogbonu"
-      ],
-      [
-        "Dodoma",
-        "Dodoma City"
-      ],
-      "Bangui",
-      "Praia",
-      [
-        "Nouakchott",
-        "Capital of Mauritania",
-        "Nawakshut",
-        "Nawākshūṭ",
-        "Nouakchot",
-        "Noukchott",
-        "Nuwākshūṭ"
-      ],
-      "Freetown",
-      "Lilongwe",
-      "Yamoussoukro",
-      [
-        "Port Louis",
-        "Port-Louis",
-        "Polwi",
-        "Porlwi"
-      ],
-      "Maseru",
-      "Juba",
-      [
-        "Djibouti City",
-        "Djibouti"
-      ],
-      [
-        "Victoria, Seychelles",
-        "Victoria",
-        "Port Victoria"
-      ],
-      [
-        "Moroni, Comoros",
-        "Moroni"
-      ],
-      [
-        "Mbabane",
-        "Mbabané"
-      ],
-      "Bloemfontein",
-      "São Tomé",
-      "Lobamba",
-      [
-        "Gitega",
-        "Kitega"
-      ],
-      [
-        "Ciudad de la Paz",
-        "Oyala"
-      ]
+      "Freiheit",
+      "Herbie"
     ],
     "reject": [
-      "Mongolia"
+      "Starman"
     ],
-    "explanation": "57 answers, including Cairo, Nairobi, Cape Town, Algiers, Kinshasa, Accra.",
-    "source": "https://en.wikipedia.org/wiki/Africa",
-    "bankId": "continent-capital-africa",
-    "ease": 56.7
+    "explanation": "16 answers, including Star Wars, Star Wars: Episode I – The Phantom Menace, Star Wars: Episode III – Revenge of the Sith, Star Wars: Episode II – Attack of the Clones, American Graffiti, THX 1138.",
+    "source": "https://en.wikipedia.org/wiki/George_Lucas_filmography",
+    "bankId": "director-george-lucas",
+    "ease": 53.3
   },
   {
     "id": "2026-12-13-r12",
@@ -850,52 +447,225 @@
     "date": "2026-12-13",
     "round": 13,
     "difficulty": "hard",
-    "category": "history",
-    "question": "One of the Seven Wonders of the Ancient World",
+    "category": "music & film",
+    "question": "A film starring Harrison Ford",
     "answers": [
       [
-        "Great Pyramid of Giza",
-        "Great Pyramid",
-        "Pyramid of Giza",
-        "Pyramids",
-        "Pyramids of Giza",
-        "Pyramid"
+        "Star Wars",
+        "Star Wars: Episode IV – A New Hope",
+        "Star Wars: A New Hope",
+        "A New Hope",
+        "Star Wars IV",
+        "Star Wars: Episode IV",
+        "Star Wars: Episode IV A New Hope",
+        "Star Wars: Episode IV: A New Hope"
+      ],
+      "Apocalypse Now",
+      "Blade Runner",
+      [
+        "The Empire Strikes Back",
+        "Star Wars: Episode V – The Empire Strikes Back",
+        "Star Wars 5",
+        "Star Wars Episode V: The Empire Strikes Back",
+        "Star Wars V",
+        "Star Wars: Episode V The Empire Strikes Back"
       ],
       [
-        "Hanging Gardens of Babylon",
-        "Hanging Gardens"
+        "Return of the Jedi",
+        "Star Wars: Episode VI – Return of the Jedi",
+        "Star Wars: Episode VI Return of the Jedi",
+        "Star Wars Episode VI: Return of the Jedi",
+        "Star Wars: Episode VI - Return of the Jedi"
       ],
       [
-        "Lighthouse of Alexandria",
-        "Pharos of Alexandria",
-        "Pharos"
+        "Raiders of the Lost Ark",
+        "Indiana Jones and the Raiders of the Lost Ark"
       ],
       [
-        "Temple of Artemis",
-        "Temple of Artemis at Ephesus"
+        "Star Wars: The Force Awakens",
+        "Star Wars: Episode VII – The Force Awakens",
+        "TFA",
+        "Force Awakens",
+        "Star Wars 7",
+        "Star Wars VII",
+        "Star Wars: Episode 7",
+        "Star Wars: Episode VII",
+        "Star Wars: TFA",
+        "The Force Awakens",
+        "Star Wars Episode VII: The Force Awakens",
+        "Star Wars"
       ],
       [
-        "Colossus of Rhodes",
-        "Colossus"
+        "Indiana Jones and the Temple of Doom",
+        "Temple of Doom"
       ],
       [
-        "Statue of Zeus at Olympia",
-        "Statue of Zeus"
+        "Indiana Jones and the Last Crusade",
+        "The Last Crusade",
+        "Last Crusade"
       ],
       [
-        "Mausoleum at Halicarnassus",
-        "Mausoleum of Halicarnassus",
-        "Mausoleum"
+        "Indiana Jones and the Kingdom of the Crystal Skull",
+        "Indiana Jones IV",
+        "Kingdom of the Crystal Skull"
+      ],
+      [
+        "Blade Runner 2049",
+        "Blade Runner 2"
+      ],
+      [
+        "Indiana Jones and the Dial of Destiny",
+        "Dial of Destiny",
+        "Indiana Jones 5",
+        "Indiana Jones V"
+      ],
+      [
+        "The Secret Life of Pets 2",
+        "The Secret Life of Pets II",
+        "The Secret Life of Pets Part 2",
+        "The Secret Life of Pets Part II"
+      ],
+      [
+        "Captain America: Brave New World",
+        "Captain America 4",
+        "Captain America: New World Order",
+        "Captain America",
+        "Brave New World"
+      ],
+      [
+        "The Fugitive",
+        "Fugitive"
+      ],
+      [
+        "The Conversation",
+        "Conversation"
+      ],
+      "American Graffiti",
+      "Witness",
+      "Air Force One",
+      [
+        "The Age of Adaline",
+        "Age of Adaline"
+      ],
+      [
+        "The Expendables 3",
+        "Expendables 3"
+      ],
+      "Working Girl",
+      [
+        "K-19: The Widowmaker",
+        "The Widowmaker"
+      ],
+      "Cowboys & Aliens",
+      "Ender's Game",
+      "Brüno",
+      [
+        "The Devil's Own",
+        "Devil's Own"
+      ],
+      "Frantic",
+      "The Call of the Wild",
+      "Zabriskie Point",
+      "Patriot Games",
+      "Clear and Present Danger",
+      [
+        "Six Days, Seven Nights",
+        "Six Days Seven Nights"
+      ],
+      "What Lies Beneath",
+      [
+        "42",
+        "42: The True Story of an American Legend"
+      ],
+      [
+        "Anchorman 2: The Legend Continues",
+        "Anchorman 2",
+        "Anchorman 2: The Legend of Continues",
+        "The Legend Continues"
+      ],
+      [
+        "The Mosquito Coast",
+        "Mosquito Coast"
+      ],
+      "Firewall",
+      "Presumed Innocent",
+      "Random Hearts",
+      "Sabrina",
+      "Regarding Henry",
+      "Morning Glory",
+      "Paranoia",
+      [
+        "Star Wars Holiday Special",
+        "The Star Wars Holiday Special",
+        "Star Wars: Holiday Special"
+      ],
+      "Hollywood Homicide",
+      "Force 10 from Navarone",
+      [
+        "One Hundred and One Nights",
+        "A Hundred and One Nights",
+        "Les Cent et Une Nuits de Simon Cinema",
+        "Les Cent et Une Nuits de Simon Cinéma"
+      ],
+      [
+        "The Frisco Kid",
+        "Frisco Kid"
+      ],
+      "Crossing Over",
+      "Hanover Street",
+      "Extraordinary Measures",
+      "Jimmy Hollywood",
+      [
+        "A Time for Killing",
+        "Long Ride Home",
+        "The Long Ride Home",
+        "Time for Killing"
+      ],
+      [
+        "More American Graffiti",
+        "American Graffiti 2"
+      ],
+      "Luv",
+      "Getting Straight",
+      [
+        "Roman Polanski: Wanted and Desired",
+        "Roman Polanski",
+        "Wanted and Desired"
+      ],
+      "Heroes",
+      "Journey to Shiloh",
+      [
+        "Hearts of Darkness: A Filmmaker's Apocalypse",
+        "Hearts of Darkness",
+        "A Filmmaker's Apocalypse"
+      ],
+      "Dead Heat on a Merry-Go-Round",
+      "Dalai Lama Renaissance",
+      [
+        "Roman Polanski: A Film Memoir",
+        "Roman Polanski",
+        "A Film Memoir"
+      ],
+      "Dynasty",
+      "Apocalypse Now Redux",
+      "Milius",
+      [
+        "Drew: The Man Behind the Poster",
+        "The Man Behind the Poster"
       ]
     ],
     "reject": [
-      "Great Wall of China",
-      "Taj Mahal",
-      "Colosseum"
+      "Here",
+      "The Expendables",
+      "The Expendables 2",
+      "Expend4bles",
+      "Hero",
+      "The Fireball",
+      "Getting It Right"
     ],
-    "explanation": "Only the Great Pyramid of Giza still stands.",
-    "source": "https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World",
-    "bankId": "hand-one-of-the-seven-wonders-of-the-ancient-world",
+    "explanation": "68 answers, including Star Wars, Apocalypse Now, Blade Runner, The Empire Strikes Back, Return of the Jedi, Raiders of the Lost Ark.",
+    "source": "https://en.wikipedia.org/wiki/Harrison_Ford_filmography",
+    "bankId": "actor-harrison-ford",
     "ease": 41.7
   },
   {
@@ -903,247 +673,104 @@
     "date": "2026-12-13",
     "round": 14,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Thailand",
+    "category": "ideas & mind",
+    "question": "One of Jesus's twelve apostles",
     "answers": [
       [
-        "Malaysia",
-        "MY",
-        "Federation of Malaysia",
-        "Malaysia Federation",
-        "MAS",
-        "MYS"
+        "Judas Iscariot",
+        "Judas"
+      ],
+      "Andrew",
+      "Philip",
+      "Matthias",
+      [
+        "Thaddeus",
+        "Jude",
+        "Judas Thaddaeus",
+        "Thaddaeus"
       ],
       [
-        "Cambodia",
-        "Kamboja",
-        "Kingdom of Cambodia",
-        "Camboya",
-        "Campuchia",
-        "Kambodzha",
-        "Kampuchea",
-        "KH",
-        "KHM",
-        "KKH"
+        "Peter",
+        "Simon Peter"
+      ],
+      "James",
+      "John",
+      [
+        "Bartholomew",
+        "Nathanael"
       ],
       [
-        "Laos",
-        "Lao",
-        "LA",
-        "Lao PDR",
-        "Lao People's Democratic Republic",
-        "LAO"
+        "Thomas",
+        "Doubting Thomas"
       ],
       [
-        "Myanmar",
-        "Burma",
-        "MMR",
-        "MM",
-        "Union of Burma",
-        "Birma",
-        "Birmania",
-        "BUR",
-        "Republic of the Union of Myanmar",
-        "MYA"
+        "Matthew",
+        "Levi"
+      ],
+      [
+        "Simon",
+        "Simon the Zealot"
       ]
     ],
-    "explanation": "4 neighbours: Malaysia, Cambodia, Laos and Myanmar.",
-    "source": "https://en.wikipedia.org/wiki/Thailand",
-    "bankId": "borders-thailand",
-    "ease": 36.7
+    "reject": [
+      "Paul",
+      "Mark",
+      "Luke"
+    ],
+    "explanation": "Peter, Andrew, James, John, Philip, Bartholomew, Thomas, Matthew, James, Thaddeus, Simon and Judas, later replaced by Matthias.",
+    "source": "https://en.wikipedia.org/wiki/Apostles_in_the_New_Testament",
+    "bankId": "hand-one-of-jesuss-twelve-apostles",
+    "ease": 40
   },
   {
     "id": "2026-12-13-r15",
     "date": "2026-12-13",
     "round": 15,
     "difficulty": "hard",
-    "category": "history",
-    "question": "A Chancellor of the Exchequer since 1945",
+    "category": "geography",
+    "question": "A US state that borders Alabama",
     "answers": [
       [
-        "Rishi Sunak",
-        "Sunak"
+        "Florida",
+        "Fla.",
+        "Peninsular State",
+        "State of Florida",
+        "The Gator State",
+        "US-FL",
+        "Sunshine State",
+        "The Sunshine State",
+        "FL"
       ],
       [
-        "Gordon Brown",
-        "James Gordon Brown",
-        "Brown"
+        "Georgia",
+        "State of Georgia",
+        "The Empire State of the South",
+        "The Goober State",
+        "The Peach State",
+        "GA",
+        "US-GA"
       ],
       [
-        "John Major",
-        "John Roy Major",
-        "Rt. Hon. Sir John Major",
-        "Sir John Major",
-        "Major"
+        "Tennessee",
+        "TN",
+        "State of Tennessee",
+        "Tenn.",
+        "The Volunteer State",
+        "US-TN",
+        "Volunteer State"
       ],
       [
-        "Harold Macmillan",
-        "Earl of Stockton",
-        "Lord Stockton",
-        "Maurice Harold Macmillan",
-        "Supermac",
-        "1st Earl of Stockton",
-        "Macmillan"
-      ],
-      [
-        "James Callaghan",
-        "Jim Callaghan",
-        "Leonard James Callaghan",
-        "Lord Callaghan",
-        "Lord Callaghan of Cardiff",
-        "Callaghan"
-      ],
-      [
-        "Philip Hammond",
-        "Mr Hammond",
-        "Philip Anthony Hammond",
-        "The Lord Hammond of Runnymede",
-        "Hammond"
-      ],
-      [
-        "Jeremy Hunt",
-        "Jeremy Richard Streynsham Hunt",
-        "Hunt"
-      ],
-      [
-        "George Osborne",
-        "George Gideon Oliver Osborne",
-        "Gideon Oliver Osborne",
-        "Osborne"
-      ],
-      [
-        "Sajid Javid",
-        "Javid"
-      ],
-      [
-        "Roy Jenkins",
-        "Baron Jenkins of Hillhead",
-        "Lord Jenkins of Hillhead",
-        "Roy Harris Jenkins",
-        "Jenkins"
-      ],
-      [
-        "Stafford Cripps",
-        "Richard Stafford Cripps",
-        "Sir Richard Stafford Cripps",
-        "Cripps"
-      ],
-      [
-        "Kwasi Kwarteng",
-        "Alfred Kwasi Addo Kwarteng",
-        "Dr Kwasi Alfred Addo Kwarteng",
-        "Kwasi Alfred Addo Kwarteng",
-        "Kwarteng"
-      ],
-      [
-        "Rachel Reeves",
-        "Rachel Jane Reeves",
-        "Reeves"
-      ],
-      [
-        "Geoffrey Howe",
-        "Baron Howe of Aberavon",
-        "Sir Geoffrey Howe",
-        "The Lord Howe",
-        "Howe"
-      ],
-      [
-        "Nadhim Zahawi",
-        "Nadim Zehawi",
-        "Nadim Zehawî",
-        "Zahawi"
-      ],
-      [
-        "Alistair Darling",
-        "Alistair Maclean Darling",
-        "Lord Darling of Roulanish",
-        "Darling"
-      ],
-      [
-        "Kenneth Clarke",
-        "Ken Clarke",
-        "Kenneth Harry Clarke",
-        "Clarke"
-      ],
-      [
-        "Nigel Lawson",
-        "Lord Lawson",
-        "Lawson"
-      ],
-      [
-        "Denis Healey",
-        "Denis Winston Healey",
-        "Healey"
-      ],
-      [
-        "Rab Butler",
-        "Richard Austen Butler",
-        "R. A. Butler",
-        "Butler"
-      ],
-      [
-        "Hugh Gaitskell",
-        "Hugh Todd Naylor Gaitskell",
-        "Rt. Hon. Hugh Todd Naylor Gaitskell",
-        "Gaitskell"
-      ],
-      [
-        "Norman Lamont",
-        "Lamont"
-      ],
-      [
-        "Selwyn Lloyd",
-        "John Selwyn Brooke Lloyd",
-        "Lloyd"
-      ],
-      [
-        "Iain Macleod",
-        "Iain Norman Macleod",
-        "Rt. Hon. Iain Norman Macleod",
-        "Macleod"
-      ],
-      [
-        "Hugh Dalton",
-        "Dalton"
-      ],
-      [
-        "Reginald Maudling",
-        "Maudling"
-      ],
-      [
-        "John Anderson, 1st Viscount Waverley",
-        "John Anderson",
-        "Viscount Waverley",
-        "Lord Waverley",
-        "Waverley",
-        "Anderson"
-      ],
-      [
-        "Peter Thorneycroft",
-        "Peter Thorneycroft, Baron Thorneycroft",
-        "George Edward Peter Thorneycroft",
-        "Thorneycroft"
-      ],
-      [
-        "Anthony Barber",
-        "Anthony Perrinott Lysberg Barber",
-        "Barber"
-      ],
-      [
-        "Derick Heathcoat-Amory, 1st Viscount Amory",
-        "Viscount Amory",
-        "Derick Heathcoat-Amory",
-        "Lord Amory",
-        "Amory",
-        "Heathcoat-Amory"
+        "Mississippi",
+        "MS",
+        "Magnolia State",
+        "Miss.",
+        "State of Mississippi",
+        "US-MS"
       ]
     ],
-    "reject": [
-      "George Barnes"
-    ],
-    "explanation": "30 answers, including Rishi Sunak, Gordon Brown, John Major, Harold Macmillan, James Callaghan, Philip Hammond.",
-    "source": "https://en.wikipedia.org/wiki/Chancellor_of_the_Exchequer",
-    "bankId": "office-a-chancellor-of-the-exchequer-since-1945",
+    "explanation": "Florida, Georgia, Tennessee and Mississippi.",
+    "source": "https://en.wikipedia.org/wiki/Alabama",
+    "bankId": "us-border-alabama",
     "ease": 33.3
   },
   {
@@ -1152,87 +779,170 @@
     "round": 16,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A member of Black Sabbath",
+    "question": "A film starring Robin Williams",
     "answers": [
+      "Dead Poets Society",
+      "Good Will Hunting",
+      "Jumanji",
       [
-        "Ozzy Osbourne",
-        "John Michael Osbourne",
-        "Prince of Darkness",
-        "John Osbourne",
-        "Ozzy",
-        "John Michael \"Ozzy\" Osbourne",
-        "The Prince of Darkness",
-        "Osbourne"
+        "A.I. Artificial Intelligence",
+        "A.I.",
+        "AI",
+        "Artificial Intelligence",
+        "A.I.: Artificial Intelligence",
+        "Artificial Intelligence: A.I."
+      ],
+      "Night at the Museum",
+      "Mrs. Doubtfire",
+      "Good Morning, Vietnam",
+      [
+        "Night at the Museum: Battle of the Smithsonian",
+        "Night at the Museum 2",
+        "Night at the Museum",
+        "Battle of the Smithsonian"
+      ],
+      "Insomnia",
+      "Hook",
+      [
+        "Night at the Museum: Secret of the Tomb",
+        "Night at the Museum",
+        "Secret of the Tomb"
+      ],
+      "What Dreams May Come",
+      "Awakenings",
+      [
+        "The Fisher King",
+        "Fisher King"
+      ],
+      "August Rush",
+      "One Hour Photo",
+      "Bicentennial Man",
+      [
+        "The Birdcage",
+        "Birdcage"
       ],
       [
-        "Ronnie James Dio",
-        "Dio",
-        "Ronald James Padavona",
-        "Ronald Padavona"
+        "The Adventures of Baron Munchausen",
+        "Adventures of Baron Munchausen"
       ],
       [
-        "Tony Iommi",
-        "Anthony Frank Iommi",
-        "Anthony Frank Iommi Jr.",
-        "Frank Iommi",
-        "Iommi"
+        "The Butler",
+        "Butler",
+        "Lee Daniels' The Butler"
+      ],
+      "Deconstructing Harry",
+      [
+        "The Big Wedding",
+        "The Wedding",
+        "Big Wedding",
+        "Gently Down the Stream"
+      ],
+      "Popeye",
+      "Patch Adams",
+      "RV",
+      "Flubber",
+      "Jack",
+      "To Wong Foo, Thanks for Everything! Julie Newmar",
+      "World's Greatest Dad",
+      "Nine Months",
+      [
+        "The World According to Garp",
+        "World According to Garp"
+      ],
+      "License to Wed",
+      "Dead Again",
+      "Moscow on the Hudson",
+      "Hamlet",
+      "Cadillac Man",
+      "Old Dogs",
+      "Noel",
+      "Man of the Year",
+      [
+        "The Final Cut",
+        "Final Cut"
       ],
       [
-        "Ian Gillan",
-        "Gillan"
+        "The Angriest Man in Brooklyn",
+        "92 Minutes",
+        "Angriest Man in Brooklyn"
+      ],
+      "Jakob the Liar",
+      "Fathers' Day",
+      "Toys",
+      "Death to Smoochy",
+      [
+        "The Big White",
+        "Big White"
       ],
       [
-        "Geezer Butler",
-        "Terence Michael Butler",
-        "Terence Michael Joseph Butler",
-        "Butler"
+        "The Secret Agent",
+        "Secret Agent",
+        "Joseph Conrad's The Secret Agent"
+      ],
+      "Club Paradise",
+      [
+        "A Merry Friggin' Christmas",
+        "A Merry Christmas Miracle",
+        "Merry Friggin' Christmas"
       ],
       [
-        "Bill Ward",
-        "William Thomas Ward",
-        "W. T. Ward",
-        "Ward"
+        "The Aristocrats",
+        "Aristocrats"
+      ],
+      "House of D",
+      "Being Human",
+      "Boulevard",
+      [
+        "The Night Listener",
+        "Night Listener"
       ],
       [
-        "Glenn Hughes",
-        "Glenn William Hughes",
-        "Hughes"
+        "The Prince and the Pauper",
+        "Crossed Swords",
+        "Prince and the Pauper"
+      ],
+      "Shrink",
+      [
+        "The Face of Love",
+        "Face of Love"
       ],
       [
-        "Cozy Powell",
-        "Colin Trevor Powell",
-        "Powell"
+        "The Best of Times",
+        "Best of Times"
       ],
       [
-        "Vinny Appice",
-        "Vincent Appice",
-        "Vincent Samson Appice",
-        "Appice"
+        "The Survivors",
+        "Survivors"
       ],
+      "Shakes the Clown",
       [
-        "Tony Martin",
-        "Anthony Martin Harford",
-        "Martin"
+        "Dear America: Letters Home from Vietnam",
+        "Dear America",
+        "Letters Home from Vietnam"
       ],
+      "Waking Sleeping Beauty",
+      "Seize the Day",
+      "Junket Whore",
       [
-        "Neil Murray",
-        "Philip Neil Murray",
-        "Murray"
+        "Can I Do It... 'Til I Need Glasses?",
+        "Can I Do It 'Till I Need Glasses?"
       ],
+      "Certifiably Jonathan",
+      "Dreams with Sharp Teeth",
+      "Stage Left",
+      "Who Is Harry Nilsson (And Why Is Everybody Talkin' About Him)?",
+      "I'm from Hollywood",
       [
-        "Geoff Nicholls",
-        "Geoffrey James Nicholls",
-        "Nicholls"
+        "Richard Pryor: Omit the Logic",
+        "Richard Pryor",
+        "Omit the Logic"
       ],
-      [
-        "Adam Wakeman",
-        "Wakeman"
-      ]
+      "Altman"
     ],
-    "explanation": "13 answers, including Ozzy Osbourne, Ronnie James Dio, Tony Iommi, Ian Gillan, Geezer Butler, Bill Ward.",
-    "source": "https://en.wikipedia.org/wiki/Black_Sabbath",
-    "bankId": "band-black-sabbath",
-    "ease": 30
+    "explanation": "72 answers, including Dead Poets Society, Good Will Hunting, Jumanji, A.I. Artificial Intelligence, Night at the Museum, Mrs. Doubtfire.",
+    "source": "https://en.wikipedia.org/wiki/Robin_Williams",
+    "bankId": "actor-robin-williams",
+    "ease": 31.7
   },
   {
     "id": "2026-12-13-r17",
@@ -1240,274 +950,71 @@
     "round": 17,
     "difficulty": "brutal",
     "category": "geography",
-    "question": "A US state that borders Utah",
+    "question": "A country the Meuse flows through",
     "answers": [
       [
-        "Arizona",
-        "AZ",
-        "Ariz.",
-        "Grand Canyon State",
-        "State of Arizona",
-        "The Grand Canyon State",
-        "US-AZ"
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
       ],
       [
-        "Nevada",
-        "The Silver State",
-        "Silver State",
-        "State of Nevada",
-        "US-NV",
-        "NV",
-        "Nev."
+        "Belgium",
+        "BEL",
+        "BE",
+        "Kingdom of Belgium"
       ],
       [
-        "Colorado",
-        "CO",
-        "Centennial State",
-        "Colo.",
-        "State of Colorado",
-        "US-CO"
-      ],
-      [
-        "Idaho",
-        "ID",
-        "Gem State",
-        "Potato State",
-        "State of Idaho",
-        "US-ID"
-      ],
-      [
-        "New Mexico",
-        "Land of Enchantment",
-        "N.M.",
-        "N. Mex.",
-        "State of New Mexico",
-        "NM",
-        "US-NM"
-      ],
-      [
-        "Wyoming",
-        "Big Wyoming",
-        "State of Wyoming",
-        "The Cowboy State",
-        "The Equality State",
-        "US-WY",
-        "WY",
-        "Wyo",
-        "Wyo."
+        "Netherlands",
+        "Kingdom of the Netherlands",
+        "Holland",
+        "The Netherlands",
+        "Koninkrijk der Nederlanden",
+        "Reino Hulandes",
+        "the Netherlands",
+        "NL",
+        "Nederlanden",
+        "NED",
+        "Kingdom of Netherlands"
       ]
     ],
-    "explanation": "Arizona, Nevada, Colorado, Idaho, New Mexico and Wyoming.",
-    "source": "https://en.wikipedia.org/wiki/Utah",
-    "bankId": "us-border-utah",
-    "ease": 23.3
+    "explanation": "France, Belgium and Netherlands.",
+    "source": "https://en.wikipedia.org/wiki/Meuse",
+    "bankId": "river-meuse",
+    "ease": 28.3
   },
   {
     "id": "2026-12-13-r18",
     "date": "2026-12-13",
     "round": 18,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film starring Al Pacino",
+    "category": "food & drink",
+    "question": "An ingredient in a Cosmopolitan cocktail",
     "answers": [
+      "Vodka",
       [
-        "The Godfather",
-        "Godfather",
-        "Godfather Part 1",
-        "Godfather Part I",
-        "The Godfather Part I"
+        "Triple sec",
+        "Cointreau"
       ],
       [
-        "The Godfather Part II",
-        "Godfather Part II"
+        "Cranberry juice",
+        "Cranberry"
       ],
       [
-        "The Godfather Part III",
-        "Godfather Part III",
-        "The Godfather: Part III"
-      ],
-      "Scarface",
-      [
-        "Once Upon a Time in Hollywood",
-        "Once In Hollywood",
-        "Once Upon a Time in ... Hollywood",
-        "Once Upon a Time... In Hollywood",
-        "OUATIH"
-      ],
-      "Scent of a Woman",
-      "Heat",
-      [
-        "The Devil's Advocate",
-        "Devil's Advocate"
-      ],
-      "Dog Day Afternoon",
-      [
-        "The Irishman",
-        "I Heard You Paint Houses",
-        "Irishman"
-      ],
-      "Insomnia",
-      "Ocean's Thirteen",
-      [
-        "The Insider",
-        "Insider"
-      ],
-      "Donnie Brasco",
-      "Serpico",
-      "Carlito's Way",
-      "Any Given Sunday",
-      "House of Gucci",
-      "Righteous Kill",
-      [
-        "88 Minutes",
-        "88 Minute",
-        "88 minutes",
-        "88 minutes to live"
-      ],
-      "Glengarry Glen Ross",
-      "Dick Tracy",
-      [
-        "...And Justice for All",
-        "And Justice for All",
-        "...and justice for all.",
-        "...And Justice for All."
-      ],
-      "Scarecrow",
-      "Jack and Jill",
-      [
-        "The Recruit",
-        "Recruit"
-      ],
-      "Sea of Love",
-      [
-        "The Merchant of Venice",
-        "Merchant of Venice"
-      ],
-      [
-        "Simone",
-        "S1m0ne"
-      ],
-      "Gigli",
-      [
-        "Frankie & Johnny",
-        "Frankie and Johnny"
-      ],
-      [
-        "The Panic in Needle Park",
-        "Panic in Needle Park"
-      ],
-      "Cruising",
-      "Two for the Money",
-      "City Hall",
-      [
-        "Madonna: Truth or Dare",
-        "Truth or Dare",
-        "IBWM",
-        "In Bed with Madonna",
-        "Madonna - Truth or Dare"
-      ],
-      "Revolution",
-      "Stand Up Guys",
-      "Danny Collins",
-      "Bobby Deerfield",
-      "Author! Author!",
-      [
-        "In the Hand of Dante",
-        "Hand of Dante"
-      ],
-      [
-        "Misconduct",
-        "Beyond Deceit"
-      ],
-      [
-        "The Son of No One",
-        "Son of No One"
-      ],
-      "Looking for Richard",
-      "People I Know",
-      "The Ritual",
-      "Dead Man's Wire",
-      [
-        "Knox Goes Away",
-        "A Killer's Memory",
-        "Assassin's Plan"
-      ],
-      "Two Bits",
-      "Me, Natalie",
-      "Manglehorn",
-      "Hangman",
-      [
-        "American Traitor: The Trial of Axis Sally",
-        "American Traitor",
-        "The Trial of Axis Sally"
-      ],
-      [
-        "Wilde Salomé",
-        "Wilde Salome"
-      ],
-      [
-        "Modì, Three Days on the Wing of Madness",
-        "Modigliani",
-        "Modi"
-      ],
-      [
-        "The Pirates of Somalia",
-        "Into the Fire",
-        "Dabka",
-        "Pirates of Somalia"
-      ],
-      [
-        "The Humbling",
-        "Humbling"
-      ],
-      [
-        "The Local Stigmatic",
-        "Local Stigmatic"
-      ],
-      "Chinese Coffee",
-      "Phil Spector",
-      [
-        "The Godfather Saga",
-        "Godfather Saga",
-        "The Godfather Epic",
-        "The Godfather Novella",
-        "The Godfather: A Novel for Television"
-      ],
-      [
-        "Paterno",
-        "Paterno The Movie"
-      ],
-      "Killing Castro",
-      "Father Joe",
-      [
-        "Maserati: The Brothers",
-        "The Brothers"
-      ],
-      [
-        "I Knew It Was You",
-        "I Knew It Was You: Rediscovering John Cazale",
-        "Rediscovering John Cazale"
-      ],
-      "Salomé",
-      "Easy's Waltz",
-      "Lear Rex",
-      "Pitch",
-      "Casting By",
-      "Billy Knight",
-      [
-        "The Irishman: In Conversation",
-        "The Irishman",
-        "In Conversation"
+        "Lime juice",
+        "Lime"
       ]
     ],
     "reject": [
-      "Hangmen",
-      "The Good Father"
+      "Gin",
+      "Rum"
     ],
-    "explanation": "74 answers, including The Godfather, The Godfather Part II, The Godfather Part III, Scarface, Once Upon a Time in Hollywood, Scent of a Woman.",
-    "source": "https://en.wikipedia.org/wiki/Al_Pacino",
-    "bankId": "actor-al-pacino",
-    "ease": 20
+    "explanation": "Vodka, triple sec, cranberry juice and lime juice.",
+    "source": "https://en.wikipedia.org/wiki/Cosmopolitan_(cocktail)",
+    "bankId": "hand-ingredient-in-a-cosmopolitan-cocktail",
+    "ease": 21.7
   },
   {
     "id": "2026-12-13-r19",
@@ -1515,237 +1022,99 @@
     "round": 19,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A film starring Colin Firth",
+    "question": "An album by Lana Del Rey",
     "answers": [
+      "Born to Die",
+      "Ultraviolence",
       [
-        "The King's Speech",
-        "King's Speech"
+        "Norman Fucking Rockwell!",
+        "NFR!",
+        "Norman F**King Rockwell"
       ],
       [
-        "The English Patient",
-        "English Patient"
+        "Lana Del Ray",
+        "Lana Del Ray a.k.a. Lizzy Grant"
       ],
-      "Shakespeare in Love",
-      "Love Actually",
-      "1917",
+      "Lust for Life",
+      "Did You Know That There's a Tunnel Under Ocean Blvd",
       [
-        "Kingsman: The Secret Service",
-        "Kingsman 1",
-        "Kingsman 1: The Secret Service",
-        "Kingsman I",
-        "Kingsman I: The Secret Service",
-        "Kingsman the secret service",
-        "Kingsmen: The Secret Service",
-        "The Secret Service"
+        "Chemtrails over the Country Club",
+        "COCC",
+        "White Hot Forever"
       ],
+      "Honeymoon",
+      "Blue Banisters",
+      "Stove",
       [
-        "Mamma Mia!",
-        "¡Mamá Mia! La película"
+        "Violet Bent Backwards over the Grass",
+        "Violet Bent Backwards Over the Grass"
       ],
       [
-        "Mary Poppins Returns",
-        "Mary Poppins 2",
-        "Mary Poppins II"
-      ],
-      [
-        "Kingsman: The Golden Circle",
-        "Kingsman 2",
-        "Kingsman 2: The Golden Circle",
-        "Kingsman II",
-        "Kingsman II: The Golden Circle",
-        "Kingsman: Golden Circle",
-        "Kingsman: The Secret Service 2",
-        "Kingsmen 2",
-        "Kingsmen: The Golden Circle",
-        "The Golden Circle"
-      ],
-      "Girl with a Pearl Earring",
-      [
-        "Mamma Mia! Here We Go Again",
-        "Mamma Mia 2",
-        "Mamma Mia Here We Go Again",
-        "mamma mia ii",
-        "Mamma Mia II",
-        "Mamma Mia! 2"
-      ],
-      "Tinker Tailor Soldier Spy",
-      "Bridget Jones's Diary",
-      [
-        "Bridget Jones: The Edge of Reason",
-        "Bridget Jones",
-        "The Edge of Reason"
-      ],
-      [
-        "Disclosure Day",
-        "The Dish"
-      ],
-      "Magic in the Moonlight",
-      [
-        "A Single Man",
-        "Single Man"
-      ],
-      [
-        "The Last Legion",
-        "Last Legion"
-      ],
-      "Nanny McPhee",
-      "Bridget Jones's Baby",
-      "What a Girl Wants",
-      "Dorian Gray",
-      "Before I Go to Sleep",
-      [
-        "Bridget Jones: Mad About the Boy",
-        "Bridget Jones 4",
-        "Bridget Jones",
-        "Mad About the Boy"
-      ],
-      [
-        "The Railway Man",
-        "Railway Man"
-      ],
-      [
-        "The Accidental Husband",
-        "Accidental Husband"
-      ],
-      "Genius",
-      "Valmont",
-      [
-        "Kursk",
-        "The Command"
-      ],
-      [
-        "The Importance of Being Earnest",
-        "Importance of Being Earnest"
-      ],
-      "Where the Truth Lies",
-      "Gambit",
-      "Operation Mincemeat",
-      [
-        "St Trinian's",
-        "St. Trinian's",
-        "ST.Trinians"
-      ],
-      [
-        "The Happy Prince",
-        "Happy Prince"
-      ],
-      "Supernova",
-      [
-        "A Thousand Acres",
-        "1000 Acres",
-        "Thousand Acres"
-      ],
-      [
-        "Another Country",
-        "'' Another Country ''"
-      ],
-      "Empire of Light",
-      "Conspiracy",
-      [
-        "The Secret Garden",
-        "Secret Garden"
-      ],
-      "Easy Virtue",
-      "Devil's Knot",
-      [
-        "The Mercy",
-        "Mercy"
-      ],
-      "Circle of Friends",
-      "Then She Found Me",
-      "Genova",
-      "Hope Springs",
-      [
-        "St Trinian's 2: The Legend of Fritton's Gold",
-        "ST.Trinians 2",
-        "St Trinian's 2",
-        "The Legend of Fritton's Gold"
-      ],
-      "Mothering Sunday",
-      "Main Street",
-      "Trauma",
-      [
-        "Arthur Newman",
-        "Arthur & Mike"
-      ],
-      "Fever Pitch",
-      [
-        "Apartment Zero",
-        "Apartment 0"
-      ],
-      "And When Did You Last See Your Father?",
-      "Cry to Heaven",
-      "My Life So Far",
-      "Wings of Fame",
-      [
-        "Fourplay",
-        "Londinium"
-      ],
-      [
-        "A Month in the Country",
-        "Month in the Country"
-      ],
-      [
-        "Blackadder: Back & Forth",
-        "Blackadder Back & Forth",
-        "Back & Forth"
-      ],
-      [
-        "The Hour of the Pig",
-        "The Advocate",
-        "Hour of the Pig"
-      ],
-      "Relative Values",
-      "Rye Lane",
-      "Femme Fatale",
-      "Camille",
-      "Red Nose Day Actually",
-      "Playmaker",
-      "Steve",
-      "Tumbledown",
-      "Stars in Shorts",
-      "Born Equal",
-      "Lost Empires",
-      "Bare",
-      "Dutch Girls"
+        "Born to Die: The Paradise Edition",
+        "Born to Die – The Paradise Edition",
+        "Born to Die",
+        "The Paradise Edition"
+      ]
     ],
-    "reject": [
-      "Mean Streets",
-      "Cop Land",
-      "Commando",
-      "A Thousand Words"
-    ],
-    "explanation": "77 answers, including The King's Speech, The English Patient, Shakespeare in Love, Love Actually, 1917, Kingsman: The Secret Service.",
-    "source": "https://en.wikipedia.org/wiki/Colin_Firth",
-    "bankId": "actor-colin-firth",
-    "ease": 15
+    "explanation": "12 answers, including Born to Die, Ultraviolence, Norman Fucking Rockwell!, Lana Del Ray, Lust for Life, Did You Know That There's a Tunnel Under Ocean Blvd.",
+    "source": "https://en.wikipedia.org/wiki/Lana_Del_Rey_discography",
+    "bankId": "album-lana-del-rey",
+    "ease": 13.3
   },
   {
     "id": "2026-12-13-r20",
     "date": "2026-12-13",
     "round": 20,
     "difficulty": "brutal",
-    "category": "food & drink",
-    "question": "A red grape of Bordeaux wine",
+    "category": "music & film",
+    "question": "A film directed by David Fincher",
     "answers": [
-      "Cabernet Sauvignon",
-      "Merlot",
-      "Cabernet Franc",
-      "Malbec",
-      "Petit Verdot",
+      "Fight Club",
       [
-        "Carmenère",
-        "Carmenere"
+        "The Social Network",
+        "Social Network"
+      ],
+      [
+        "Seven",
+        "Se7en"
+      ],
+      [
+        "The Curious Case of Benjamin Button",
+        "Curious Case of Benjamin Button"
+      ],
+      "Gone Girl",
+      [
+        "Alien 3",
+        "Alien III",
+        "Alien3",
+        "Alien³",
+        "ALIEN³"
+      ],
+      "Zodiac",
+      [
+        "The Girl with the Dragon Tattoo",
+        "Girl with the Dragon Tattoo"
+      ],
+      "Panic Room",
+      [
+        "The Game",
+        "Game"
+      ],
+      "Mank",
+      "The Killer",
+      [
+        "The Further Mis-Adventures of Cliff Booth",
+        "Further Mis-Adventures of Cliff Booth",
+        "The Further Misadventures of Cliff Booth"
       ]
     ],
     "reject": [
-      "Pinot Noir",
-      "Syrah",
-      "Shiraz"
+      "Aliens",
+      "Alien"
     ],
-    "explanation": "Cabernet Sauvignon, Merlot, Cabernet Franc, Malbec, Petit Verdot and Carmenère.",
-    "source": "https://en.wikipedia.org/wiki/Bordeaux_wine",
-    "bankId": "hand-red-grape-of-bordeaux-wine",
-    "ease": 9.3
+    "explanation": "13 answers, including Fight Club, The Social Network, Seven, The Curious Case of Benjamin Button, Gone Girl, Alien 3.",
+    "source": "https://en.wikipedia.org/wiki/David_Fincher_filmography",
+    "bankId": "director-david-fincher",
+    "ease": 11.7
   }
 ]

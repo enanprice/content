@@ -4,480 +4,181 @@
     "date": "2026-12-22",
     "round": 1,
     "difficulty": "easy",
-    "category": "music & film",
-    "question": "An official Disney Princess",
+    "category": "sport & games",
+    "question": "A symbol on a PlayStation controller button",
     "answers": [
+      "Triangle",
+      "Circle",
+      "Square",
       [
-        "Aurora",
-        "Sleeping Beauty"
-      ],
-      "Jasmine",
-      "Cinderella",
-      "Snow White",
-      "Rapunzel",
-      "Pocahontas",
-      "Ariel",
-      "Belle",
-      "Mulan",
-      "Tiana",
-      "Merida",
-      "Moana",
-      "Raya"
+        "Cross",
+        "X"
+      ]
     ],
     "reject": [
-      "Elsa",
-      "Anna"
+      "Star",
+      "Diamond"
     ],
-    "explanation": "Thirteen, from Snow White to Raya. Elsa and Anna aren't in the line-up.",
-    "source": "https://en.wikipedia.org/wiki/Disney_Princess",
-    "bankId": "hand-official-disney-princess",
-    "ease": 95.3
+    "explanation": "Triangle, circle, cross and square.",
+    "source": "https://en.wikipedia.org/wiki/DualShock",
+    "bankId": "hand-symbol-on-a-playstation-controller-button",
+    "ease": 96.3
   },
   {
     "id": "2026-12-22-r02",
     "date": "2026-12-22",
     "round": 2,
     "difficulty": "easy",
-    "category": "books",
-    "question": "A book by J. K. Rowling",
+    "category": "sport & games",
+    "question": "A Premier League club in the 2024–25 season",
     "answers": [
+      "Liverpool",
+      "Southampton",
       [
-        "Harry Potter and the Philosopher's Stone",
-        "Sorcerer's Stone",
-        "first Harry Potter book",
-        "Harry Potter and the Sorcerer's Stone",
-        "Harry Potter 1",
-        "HP1"
+        "Bournemouth",
+        "AFC Bournemouth"
       ],
-      "Harry Potter and the Chamber of Secrets",
+      "Arsenal",
+      "Fulham",
+      "Brentford",
       [
-        "Harry Potter and the Order of the Phoenix",
-        "Order of the Phoenix",
-        "Harry Potter 5",
-        "Harry Potter V"
+        "Aston Villa",
+        "Villa"
       ],
-      "Harry Potter and the Prisoner of Azkaban",
-      "Harry Potter and the Goblet of Fire",
-      "Harry Potter and the Half-Blood Prince",
       [
-        "Harry Potter and the Deathly Hallows",
-        "last Harry Potter book"
+        "Brighton & Hove Albion",
+        "Brighton"
       ],
-      "Fantastic Beasts and Where to Find Them",
-      "The Tales of Beedle the Bard",
-      "Quidditch Through the Ages",
-      "Harry Potter and the Cursed Child",
-      "The Casual Vacancy",
-      "The Cuckoo's Calling",
-      "Harry Potter prequel",
-      "The Silkworm",
-      "Career of Evil",
-      "Lethal White",
+      "Chelsea",
       [
-        "Hogwarts: An Incomplete and Unreliable Guide",
-        "Hogwarts: an incomplete and unreliable guide",
-        "An Incomplete and Unreliable Guide"
+        "Crystal Palace",
+        "Palace"
       ],
-      "The Ickabog",
-      "Troubled Blood",
-      "The Christmas Pig",
-      "The Running Grave",
-      "The Hallmarked Man"
+      "Everton",
+      [
+        "Ipswich Town",
+        "Ipswich"
+      ],
+      [
+        "Leicester City",
+        "Leicester"
+      ],
+      [
+        "Manchester City",
+        "Man City"
+      ],
+      [
+        "Manchester United",
+        "Man United",
+        "Man Utd"
+      ],
+      [
+        "Newcastle United",
+        "Newcastle"
+      ],
+      [
+        "Nottingham Forest",
+        "Forest"
+      ],
+      [
+        "Tottenham Hotspur",
+        "Tottenham",
+        "Spurs"
+      ],
+      [
+        "West Ham United",
+        "West Ham"
+      ],
+      [
+        "Wolverhampton Wanderers",
+        "Wolves"
+      ]
     ],
-    "explanation": "24 answers, including Harry Potter and the Philosopher's Stone, Harry Potter and the Chamber of Secrets, Harry Potter and the Order of the Phoenix, Harry Potter and the Prisoner of Azkaban, Harry Potter and the Goblet of Fire, Harry Potter and the Half-Blood Prince.",
-    "source": "https://en.wikipedia.org/wiki/J._K._Rowling",
-    "bankId": "author-j-k-rowling",
-    "ease": 94.3
+    "reject": [
+      "Leeds United",
+      "Burnley",
+      "Sunderland",
+      "Sheffield United",
+      "Luton Town"
+    ],
+    "explanation": "20 answers, including Liverpool, Southampton, Bournemouth, Arsenal, Fulham, Brentford.",
+    "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Premier_League",
+    "bankId": "hand-premier-league-club-in-the-2024-25-season",
+    "ease": 92
   },
   {
     "id": "2026-12-22-r03",
     "date": "2026-12-22",
     "round": 3,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A team in the Six Nations rugby championship",
-    "answers": [
-      "France",
-      "Italy",
-      "England",
-      "Scotland",
-      "Wales",
-      "Ireland"
-    ],
-    "reject": [
-      "Argentina",
-      "South Africa"
-    ],
-    "explanation": "England, France, Ireland, Italy, Scotland and Wales.",
-    "source": "https://en.wikipedia.org/wiki/Six_Nations_Championship",
-    "bankId": "hand-team-in-the-six-nations-rugby-championship",
-    "ease": 90
-  },
-  {
-    "id": "2026-12-22-r04",
-    "date": "2026-12-22",
-    "round": 4,
-    "difficulty": "easy",
-    "category": "history",
-    "question": "A Labour prime minister",
-    "answers": [
-      [
-        "Tony Blair",
-        "Blair"
-      ],
-      [
-        "Gordon Brown",
-        "Brown"
-      ],
-      [
-        "Keir Starmer",
-        "Starmer"
-      ],
-      [
-        "Clement Attlee",
-        "Attlee"
-      ],
-      [
-        "Harold Wilson",
-        "Wilson"
-      ],
-      [
-        "James Callaghan",
-        "Callaghan"
-      ],
-      [
-        "Ramsay MacDonald",
-        "MacDonald"
-      ]
-    ],
-    "reject": [
-      "Neil Kinnock",
-      "Jeremy Corbyn",
-      "Michael Foot"
-    ],
-    "explanation": "Tony Blair, Gordon Brown, Keir Starmer, Clement Attlee, Harold Wilson, James Callaghan and Ramsay MacDonald.",
-    "source": "https://en.wikipedia.org/wiki/Labour_Party_(UK)",
-    "bankId": "hand-labour-prime-minister",
-    "ease": 87
-  },
-  {
-    "id": "2026-12-22-r05",
-    "date": "2026-12-22",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "words",
-    "question": "A country where Turkish is an official language",
-    "answers": [
-      [
-        "Turkey",
-        "Türkiye",
-        "Turkiye",
-        "TR",
-        "Republic of Turkey",
-        "Republic of Türkiye",
-        "TUR"
-      ],
-      [
-        "Cyprus",
-        "Republic of Cyprus",
-        "Greek Administration of Southern Cyprus",
-        "Greek Cypriot State",
-        "CY",
-        "CYP"
-      ]
-    ],
-    "explanation": "Turkey and Cyprus.",
-    "source": "https://en.wikipedia.org/wiki/Turkish_language",
-    "bankId": "language-turkish",
-    "ease": 85
-  },
-  {
-    "id": "2026-12-22-r06",
-    "date": "2026-12-22",
-    "round": 6,
-    "difficulty": "medium",
     "category": "geography",
-    "question": "A US state beginning with A",
+    "question": "A country that uses the euro",
     "answers": [
       [
-        "Alaska",
-        "The Last Frontier",
-        "AK",
-        "Russian America",
-        "State of Alaska",
-        "US-AK"
+        "France",
+        "FR",
+        "FRA",
+        "French Republic",
+        "Francia",
+        "République française"
       ],
       [
-        "Arizona",
-        "AZ",
-        "Ariz.",
-        "Grand Canyon State",
-        "State of Arizona",
-        "The Grand Canyon State",
-        "US-AZ"
+        "Italy",
+        "Italia",
+        "ITA",
+        "Italian Republic",
+        "Republic of Italy",
+        "IT"
       ],
       [
-        "Alabama",
-        "Ala",
-        "Bama",
-        "AL",
-        "Ala.",
-        "Heart of Dixie",
-        "State of Alabama",
-        "The Yellowhammer State",
-        "US-AL",
-        "Yellowhammer State"
+        "Germany",
+        "Federal Republic of Germany",
+        "FRG",
+        "BRD",
+        "DE",
+        "DEU",
+        "GER"
       ],
       [
-        "Arkansas",
-        "AR",
-        "AR-kən-saw",
-        "Ark.",
-        "Arkansaw",
-        "Arkensaw",
-        "ARkənsaw",
-        "State of Arkansas",
-        "The Natural State",
-        "US-AR"
-      ]
-    ],
-    "explanation": "Alaska, Arizona, Alabama and Arkansas.",
-    "source": "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States",
-    "bankId": "us-letter-a",
-    "ease": 81
-  },
-  {
-    "id": "2026-12-22-r07",
-    "date": "2026-12-22",
-    "round": 7,
-    "difficulty": "medium",
-    "category": "ideas & mind",
-    "question": "A co-founder of Apple",
-    "answers": [
-      [
-        "Steve Jobs",
-        "Jobs"
+        "Finland",
+        "Suomi",
+        "Finnia",
+        "Land of Thousand Lakes",
+        "Republic of Finland",
+        "Republiken Finland",
+        "Suomen tasavalta",
+        "FI",
+        "FIN"
       ],
       [
-        "Steve Wozniak",
-        "Wozniak",
-        "Woz"
+        "Spain",
+        "ES",
+        "Kingdom of Spain",
+        "ESP"
       ],
       [
-        "Ronald Wayne",
-        "Wayne"
-      ]
-    ],
-    "reject": [
-      "Tim Cook",
-      "Bill Gates"
-    ],
-    "explanation": "Steve Jobs, Steve Wozniak and Ronald Wayne.",
-    "source": "https://en.wikipedia.org/wiki/Apple_Inc.",
-    "bankId": "hand-co-founder-of-apple",
-    "ease": 78.3
-  },
-  {
-    "id": "2026-12-22-r08",
-    "date": "2026-12-22",
-    "round": 8,
-    "difficulty": "medium",
-    "category": "food & drink",
-    "question": "A type of tea from the tea plant",
-    "answers": [
-      [
-        "Green tea",
-        "Green"
+        "Belgium",
+        "BEL",
+        "BE",
+        "Kingdom of Belgium"
       ],
       [
-        "Black tea",
-        "Black"
-      ],
-      "Oolong",
-      [
-        "White tea",
-        "White"
-      ],
-      [
-        "Yellow tea",
-        "Yellow"
+        "Greece",
+        "GR",
+        "Hellas",
+        "Hellenic Republic",
+        "Greek Republic",
+        "GRC",
+        "GRE",
+        "Ellada"
       ],
       [
-        "Dark tea",
-        "Pu-erh",
-        "Pu'er"
-      ]
-    ],
-    "reject": [
-      "Rooibos",
-      "Chamomile",
-      "Peppermint"
-    ],
-    "explanation": "Green tea, Black tea, Oolong, White tea, Yellow tea and Dark tea.",
-    "source": "https://en.wikipedia.org/wiki/Tea",
-    "bankId": "hand-type-of-tea-from-the-tea-plant",
-    "ease": 73.3
-  },
-  {
-    "id": "2026-12-22-r09",
-    "date": "2026-12-22",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "music & film",
-    "question": "A judge on The Great British Bake Off",
-    "answers": [
-      [
-        "Mary Berry",
-        "Berry"
-      ],
-      [
-        "Paul Hollywood",
-        "Hollywood"
-      ],
-      [
-        "Prue Leith",
-        "Leith"
-      ]
-    ],
-    "reject": [
-      "Noel Fielding",
-      "Mel Giedroyc"
-    ],
-    "explanation": "Paul Hollywood, with Mary Berry until 2016 and Prue Leith since.",
-    "source": "https://en.wikipedia.org/wiki/The_Great_British_Bake_Off",
-    "bankId": "hand-judge-on-the-great-british-bake-off",
-    "ease": 65
-  },
-  {
-    "id": "2026-12-22-r10",
-    "date": "2026-12-22",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "science",
-    "question": "A halogen",
-    "answers": [
-      "Fluorine",
-      "Chlorine",
-      "Iodine",
-      "Bromine",
-      "Astatine",
-      "Tennessine"
-    ],
-    "reject": [
-      "Helium",
-      "Hydrogen"
-    ],
-    "explanation": "Fluorine, chlorine, bromine, iodine and astatine, plus synthetic tennessine.",
-    "source": "https://en.wikipedia.org/wiki/Halogen",
-    "bankId": "hand-halogen",
-    "ease": 61.7
-  },
-  {
-    "id": "2026-12-22-r11",
-    "date": "2026-12-22",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film directed by George Lucas",
-    "answers": [
-      [
-        "Star Wars",
-        "Star Wars: Episode IV – A New Hope",
-        "Star Wars: A New Hope",
-        "A New Hope",
-        "Star Wars IV",
-        "Star Wars: Episode IV",
-        "Star Wars: Episode IV A New Hope",
-        "Star Wars: Episode IV: A New Hope"
-      ],
-      [
-        "Star Wars: Episode I – The Phantom Menace",
-        "Star Wars: Episode I -- The Phantom Menace",
-        "Star Wars Episode I",
-        "Star Wars Episode I - The Phantom Menace",
-        "Star Wars Episode I: The Phantom Menace",
-        "Star Wars: Episode I - The Phantom Menace",
-        "The Phantom Menace",
-        "Star Wars",
-        "Episode I – The Phantom Menace"
-      ],
-      [
-        "Star Wars: Episode III – Revenge of the Sith",
-        "Star Wars: Episode III -- Revenge of the Sith",
-        "Star Wars Episode III",
-        "Star Wars: Revenge of the Sith",
-        "Star Wars Episode III: Revenge of the Sith",
-        "Revenge of the Sith",
-        "Star Wars: Episode III - Revenge of the Sith",
-        "Star Wars",
-        "Episode III – Revenge of the Sith"
-      ],
-      [
-        "Star Wars: Episode II – Attack of the Clones",
-        "Star Wars: Episode II -- Attack of the Clones",
-        "Attack of the Clones",
-        "Star Wars Episode II: Attack of the Clones",
-        "Star Wars: Episode II - Attack of the Clones",
-        "Star Wars",
-        "Episode II – Attack of the Clones"
-      ],
-      "American Graffiti",
-      [
-        "THX 1138",
-        "THX-1138"
-      ],
-      [
-        "Electronic Labyrinth: THX 1138 4EB",
-        "Electronic Labyrinth",
-        "THX 1138 4EB"
-      ],
-      "6-18-67",
-      "Look at Life",
-      "1:42.08",
-      "Anyone Lived in a Pretty How Town",
-      "Filmmaker",
-      [
-        "Bald: The Making of THX 1138",
-        "The Making of THX 1138"
-      ],
-      [
-        "The Emperor",
-        "Emperor"
-      ],
-      "Freiheit",
-      "Herbie"
-    ],
-    "reject": [
-      "Starman"
-    ],
-    "explanation": "16 answers, including Star Wars, Star Wars: Episode I – The Phantom Menace, Star Wars: Episode III – Revenge of the Sith, Star Wars: Episode II – Attack of the Clones, American Graffiti, THX 1138.",
-    "source": "https://en.wikipedia.org/wiki/George_Lucas_filmography",
-    "bankId": "director-george-lucas",
-    "ease": 53.3
-  },
-  {
-    "id": "2026-12-22-r12",
-    "date": "2026-12-22",
-    "round": 12,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Slovakia",
-    "answers": [
-      [
-        "Poland",
-        "POL",
-        "Polonia",
-        "Republic of Poland",
-        "PL"
-      ],
-      [
-        "Ukraine",
-        "Ukrainia",
-        "Ukraina",
-        "Ukr.",
-        "Ukraïna",
-        "UA",
-        "UKR"
+        "Portugal",
+        "República Portuguesa",
+        "POR",
+        "Portuguese Republic",
+        "PT",
+        "PRT"
       ],
       [
         "Austria",
@@ -486,78 +187,339 @@
         "AUT"
       ],
       [
-        "Hungary",
-        "HU",
-        "HUN"
+        "Bulgaria",
+        "Republic of Bulgaria",
+        "BG",
+        "BGR",
+        "BUL",
+        "Bulgarian Republic"
       ],
       [
-        "Czech Republic",
-        "Czechia",
-        "Česká republika",
-        "CZ",
-        "CZE",
-        "CZR",
-        "the Czech Republic"
+        "Croatia",
+        "RH",
+        "HR",
+        "Republic of Croatia",
+        "CRO",
+        "HRV"
+      ],
+      [
+        "Estonia",
+        "Estland",
+        "Eesti Vabariik",
+        "Republic of Estonia",
+        "EE",
+        "EST",
+        "Eesti"
+      ],
+      [
+        "Lithuania",
+        "LT",
+        "LTU",
+        "Lietuvos Respublika",
+        "LR",
+        "Republic of Lithuania"
+      ],
+      [
+        "Vatican City",
+        "Vatican",
+        "Holy See",
+        "VA",
+        "VAT",
+        "Civitas Vaticana",
+        "The Vatican",
+        "Papal State",
+        "Città del Vaticano",
+        "State of Vatican City",
+        "Stato della Città del Vaticano",
+        "Status Civitatis Vaticanae",
+        "Vatican City State"
+      ],
+      [
+        "Ireland",
+        "Republic of Ireland",
+        "IR",
+        "Southern Ireland",
+        "IRL",
+        "Irish Republic",
+        "IE",
+        "Hibernia",
+        "Irlandia",
+        "Irlanda",
+        "Éire"
+      ],
+      [
+        "Slovakia",
+        "SVK",
+        "SK",
+        "SR",
+        "Slovak Republic"
+      ],
+      [
+        "Latvia",
+        "LAT",
+        "LV",
+        "Latveja",
+        "Latvejas Republika",
+        "Latvian Republic",
+        "Latvija",
+        "Latvijas Republika",
+        "Leţmо̄",
+        "Leţmо̄ Vabāmо̄",
+        "Republic of Latvia",
+        "LVA"
+      ],
+      [
+        "Luxembourg",
+        "LU",
+        "LUX",
+        "Grand Duchy of Luxembourg",
+        "Luxemburg"
+      ],
+      [
+        "Andorra",
+        "AND",
+        "AD",
+        "Principality of Andorra",
+        "Principality of the Valleys of Andorra"
+      ],
+      [
+        "Slovenia",
+        "SI",
+        "Slovenija",
+        "Republika Slovenija",
+        "Republic of Slovenia",
+        "SLO",
+        "SVN"
+      ],
+      [
+        "Cyprus",
+        "Republic of Cyprus",
+        "Greek Administration of Southern Cyprus",
+        "Greek Cypriot State",
+        "CY",
+        "CYP"
+      ],
+      [
+        "Malta",
+        "Republic of Malta",
+        "MLT",
+        "MT"
+      ],
+      [
+        "Montenegro",
+        "Republic of Montenegro",
+        "ME",
+        "MNE",
+        "Cernogoria"
+      ],
+      [
+        "Monaco",
+        "MC",
+        "MCO",
+        "Fort-Hercule",
+        "Mùnegu",
+        "Principality and Diocese of Monaco",
+        "Principality of Monaco",
+        "Principato di Monaco",
+        "Principatu de Mu̍negu",
+        "Prinçipatu de Mùnegu",
+        "Principauté de Monaco",
+        "MON"
+      ],
+      [
+        "San Marino",
+        "SM",
+        "Most Serene Republic of San Marino",
+        "SMR"
+      ],
+      [
+        "Kosovo",
+        "Republic of Kosovo",
+        "RKS",
+        "Kosova",
+        "KOS",
+        "KV",
+        "XK",
+        "XKX"
+      ],
+      [
+        "Netherlands",
+        "Kingdom of the Netherlands",
+        "Holland",
+        "The Netherlands",
+        "Koninkrijk der Nederlanden",
+        "Reino Hulandes",
+        "the Netherlands",
+        "NL",
+        "Nederlanden",
+        "NED",
+        "Kingdom of Netherlands"
       ]
     ],
     "reject": [
       "Australia",
+      "Iceland",
+      "Erie",
+      "England",
       "Austin",
       "Asturias"
     ],
-    "explanation": "5 neighbours: Poland, Ukraine, Austria, Hungary and Czech Republic.",
-    "source": "https://en.wikipedia.org/wiki/Slovakia",
-    "bankId": "borders-slovakia",
-    "ease": 50
+    "explanation": "27 answers, including France, Italy, Germany, Finland, Spain, Belgium.",
+    "source": "https://en.wikipedia.org/wiki/Euro",
+    "bankId": "org-a-country-that-uses-the-euro",
+    "ease": 90.7
   },
   {
-    "id": "2026-12-22-r13",
+    "id": "2026-12-22-r04",
     "date": "2026-12-22",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "history",
-    "question": "A leader at the Yalta Conference",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "words",
+    "question": "A character in Winnie-the-Pooh",
+    "answers": [
+      "Owl",
+      "Rabbit",
+      [
+        "Winnie-the-Pooh",
+        "Pooh",
+        "Winnie the Pooh"
+      ],
+      "Eeyore",
+      "Tigger",
+      "Christopher Robin",
+      "Roo",
+      "Heffalump",
+      "Piglet",
+      "Kanga",
+      "Woozle"
+    ],
+    "explanation": "Pooh, Piglet, Eeyore, Tigger, Rabbit, Owl, Kanga, Roo and Christopher Robin.",
+    "source": "https://en.wikipedia.org/wiki/Winnie-the-Pooh",
+    "bankId": "hand-character-in-winnie-the-pooh",
+    "ease": 89.3
+  },
+  {
+    "id": "2026-12-22-r05",
+    "date": "2026-12-22",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "books",
+    "question": "A book by Charles Dickens",
     "answers": [
       [
-        "Joseph Stalin",
-        "Stalin"
+        "Oliver Twist",
+        "The Adventures of Oliver Twist",
+        "The Parish Boy's Progress"
       ],
       [
-        "Winston Churchill",
-        "Churchill"
+        "A Christmas Carol",
+        "A Christmas Carol in Prose"
+      ],
+      "Great Expectations",
+      "David Copperfield",
+      [
+        "A Tale of Two Cities",
+        "Tale of Two Cities"
       ],
       [
-        "Franklin D. Roosevelt",
-        "Roosevelt",
-        "FDR",
-        "Franklin Roosevelt"
+        "The Pickwick Papers",
+        "The Posthumous Papers of the Pickwick Club"
+      ],
+      "Bleak House",
+      [
+        "Nicholas Nickleby",
+        "The Life and Adventures of Nicholas Nickleby",
+        "The life & adventures of Nicholas Nickleby"
+      ],
+      [
+        "Hard Times",
+        "Hard Times: For These Times",
+        "Hard Times - For These Times"
+      ],
+      "Little Dorrit",
+      "The Old Curiosity Shop",
+      [
+        "Barnaby Rudge",
+        "Barnaby Rudge: A Tale of the Riots of Eighty"
+      ],
+      "The Mystery of Edwin Drood",
+      "Our Mutual Friend",
+      [
+        "Martin Chuzzlewit",
+        "The Life and Adventures of Martin Chuzzlewit"
+      ],
+      [
+        "Dombey and Son",
+        "Dealings with the firm of Dombey and son"
+      ],
+      "The Chimes",
+      "The Cricket on the Hearth",
+      [
+        "The Battle of Life",
+        "The Battle of Life: A Love Story"
+      ],
+      "Sketches by Boz",
+      [
+        "The Signal-Man",
+        "The Signal Man",
+        "The Signalman"
+      ],
+      [
+        "The Haunted Man and the Ghost's Bargain",
+        "The Haunted Man"
+      ],
+      "The Life of Our Lord",
+      "The Haunted House",
+      "No Thoroughfare",
+      "Mugby Junction",
+      "The Life and Adventures of Nicholas Nickleby",
+      "The Uncommercial Traveller",
+      [
+        "The Trial for Murder",
+        "To Be Taken with a Grain of Salt"
+      ],
+      "The Long Voyage",
+      "A House to Let",
+      "A Message from the Sea",
+      "The Mudfog Papers",
+      "Folklore, legends and myths in Dombey and Son",
+      "To Be Read at Dusk",
+      "The Frozen Deep",
+      "Characters in Dombey and Son",
+      [
+        "Depiction of contemporary England in Dickens's Dombey and Son",
+        "Vision of Contemporary England in Dombey and Son"
+      ],
+      [
+        "Memoirs of Joseph Grimaldi",
+        "Memoirs of Grimaldi"
       ]
     ],
     "reject": [
-      "Truman",
-      "Hitler",
-      "Attlee"
+      "Black House"
     ],
-    "explanation": "Churchill, Roosevelt and Stalin, in February 1945.",
-    "source": "https://en.wikipedia.org/wiki/Yalta_Conference",
-    "bankId": "hand-leader-at-the-yalta-conference",
-    "ease": 41.7
+    "explanation": "40 answers, including Oliver Twist, A Christmas Carol, Great Expectations, David Copperfield, A Tale of Two Cities, The Pickwick Papers.",
+    "source": "https://en.wikipedia.org/wiki/Charles_Dickens_bibliography",
+    "bankId": "author-charles-dickens",
+    "ease": 84.3
   },
   {
-    "id": "2026-12-22-r14",
+    "id": "2026-12-22-r06",
     "date": "2026-12-22",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A member country of OPEC",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "words",
+    "question": "A country where Arabic is an official language",
     "answers": [
       [
-        "Iran",
-        "IRI",
-        "IR",
-        "IRN",
-        "Islamic Rep. Iran",
-        "Islamic Republic of Iran"
+        "Egypt",
+        "Misr",
+        "Republic of Egypt",
+        "Arab Rep. Egypt",
+        "Arab Republic of Egypt",
+        "Rep. Egypt",
+        "EG",
+        "EGY"
       ],
       [
         "Algeria",
@@ -567,6 +529,18 @@
         "ALG",
         "DZ",
         "DZA"
+      ],
+      [
+        "Afghanistan",
+        "Affghanistan",
+        "Affghanisthan",
+        "Affghaunistan",
+        "Afghania",
+        "Afghanisthan",
+        "Afghaunistan",
+        "Afghaunistaun",
+        "AF",
+        "AFG"
       ],
       [
         "Saudi Arabia",
@@ -583,23 +557,33 @@
         "IRQ"
       ],
       [
-        "Nigeria",
-        "NGA",
-        "Federal Republic of Nigeria",
-        "Naija",
-        "FRN",
-        "NG",
-        "NGR",
-        "RFN"
+        "Syria",
+        "SYR",
+        "Sūriyā",
+        "Syrian Arab Republic",
+        "SY"
       ],
       [
-        "Venezuela",
-        "Republic of Venezuela",
-        "Bolivarian Republic of Venezuela",
-        "BR Venezuela",
-        "VE",
-        "VEN",
-        "Vzla"
+        "Sudan",
+        "al-Sudan",
+        "as-Sudan",
+        "as-Sūdān",
+        "North Sudan",
+        "Republic of Sudan",
+        "Republic of the Sudan",
+        "Soudan",
+        "SUD",
+        "the Sudan"
+      ],
+      [
+        "Morocco",
+        "al-Maġrib",
+        "Kingdom of Morocco",
+        "Lmaġrib",
+        "Maroc",
+        "Marocco",
+        "MA",
+        "MAR"
       ],
       [
         "Libya",
@@ -607,6 +591,26 @@
         "State of Libya",
         "LBY",
         "LY"
+      ],
+      [
+        "Lebanon",
+        "Lebanese Republic",
+        "Lubnan",
+        "Republic of Lebanon",
+        "State of Lebanon",
+        "LB",
+        "LBN"
+      ],
+      [
+        "Tunisia",
+        "TUN",
+        "TN",
+        "Republic of Tunisia",
+        "Tunisian Republic"
+      ],
+      [
+        "Somalia",
+        "Federal Republic of Somalia"
       ],
       [
         "United Arab Emirates",
@@ -621,69 +625,73 @@
         "AE"
       ],
       [
+        "Chad",
+        "GUM",
+        "CHA",
+        "TD",
+        "Republic of Chad",
+        "TCD"
+      ],
+      [
+        "Yemen",
+        "Rep. Yemen",
+        "Republic of Yemen",
+        "YE",
+        "YEM"
+      ],
+      [
+        "Jordan",
+        "HKJ",
+        "Yarden",
+        "Giordania",
+        "Hashemite Kingdom of Jordan",
+        "ISO 3166-1:JO",
+        "Kingdom of Jordan",
+        "State of Jordan",
+        "JO",
+        "JOR"
+      ],
+      [
+        "Eritrea",
+        "ERI",
+        "Ertrā",
+        "Iritriyā",
+        "State of Eritrea",
+        "ER",
+        "IRI"
+      ],
+      [
+        "Bahrain",
+        "BH",
+        "BAH",
+        "Bahrein Islands",
+        "Dawlat al-Bahrain",
+        "ISO 3166-1:BH",
+        "Kingdom of Bahrain",
+        "Mamlakat al-Baḥrayn",
+        "BHR",
+        "Bahrein"
+      ],
+      [
+        "Mauritania",
+        "Agawej",
+        "Gannaar",
+        "Gànnaar",
+        "Islamic Republic of Mauritania",
+        "Mauretania",
+        "Moritani",
+        "Muritanya",
+        "Murutaane",
+        "MR",
+        "MRT",
+        "MTN"
+      ],
+      [
         "Kuwait",
         "State of Kuwait",
         "KUW",
         "KW",
         "KWT"
-      ],
-      [
-        "Republic of the Congo",
-        "Congo",
-        "Congo-Brazzaville",
-        "CGO",
-        "CG",
-        "Congo Republic",
-        "Rep. Congo",
-        "Republic of Congo",
-        "Republique du Congo",
-        "République du Congo",
-        "COG"
-      ],
-      [
-        "Gabon",
-        "GAB",
-        "Gabonese Republic",
-        "Republique Gabonaise",
-        "République Gabonaise"
-      ],
-      [
-        "Equatorial Guinea",
-        "Eq. Guinea",
-        "GQ",
-        "GEQ",
-        "Republic of Equatorial Guinea",
-        "GNQ"
-      ]
-    ],
-    "reject": [
-      "Niger",
-      "Alberta"
-    ],
-    "explanation": "12 answers, including Iran, Algeria, Saudi Arabia, Iraq, Nigeria, Venezuela.",
-    "source": "https://en.wikipedia.org/wiki/OPEC",
-    "bankId": "org-a-member-country-of-opec",
-    "ease": 41.7
-  },
-  {
-    "id": "2026-12-22-r15",
-    "date": "2026-12-22",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Somalia",
-    "answers": [
-      [
-        "Ethiopia",
-        "ET",
-        "Federal Democratic Republic of Ethiopia",
-        "ETH"
-      ],
-      [
-        "Kenya",
-        "Republic of Kenya",
-        "KE",
-        "KEN"
       ],
       [
         "Djibouti",
@@ -693,434 +701,741 @@
         "Gabuuti",
         "Jībūtī",
         "Republic of Djibouti"
+      ],
+      [
+        "Oman",
+        "Uman",
+        "Sultanate of Oman",
+        "OM",
+        "OMN"
+      ],
+      [
+        "Qatar",
+        "State of Qatar",
+        "QA",
+        "QAT"
+      ],
+      [
+        "Comoros",
+        "the Comoros",
+        "KM",
+        "al-Ittiḥād al-Qumurī",
+        "Juzur al-Qamar",
+        "Juzur al-Qumur",
+        "Massiwa ya komori",
+        "ouvoimoja wakomori",
+        "Udzima wa Komori",
+        "Union des Comores",
+        "Union of the Comoros",
+        "COM"
+      ],
+      [
+        "Palestine",
+        "State of Palestine",
+        "PSE"
       ]
     ],
-    "explanation": "3 neighbours: Ethiopia, Kenya and Djibouti.",
-    "source": "https://en.wikipedia.org/wiki/Somalia",
-    "bankId": "borders-somalia",
-    "ease": 33.3
+    "reject": [
+      "Iran",
+      "Alberta"
+    ],
+    "explanation": "25 answers, including Egypt, Algeria, Afghanistan, Saudi Arabia, Iraq, Syria.",
+    "source": "https://en.wikipedia.org/wiki/Arabic",
+    "bankId": "language-arabic",
+    "ease": 80
+  },
+  {
+    "id": "2026-12-22-r07",
+    "date": "2026-12-22",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "A type of electromagnetic radiation",
+    "answers": [
+      [
+        "Ultraviolet",
+        "UV"
+      ],
+      "Infrared",
+      [
+        "Radio waves",
+        "Radio"
+      ],
+      [
+        "Microwaves",
+        "Microwave"
+      ],
+      [
+        "Visible light",
+        "Light"
+      ],
+      [
+        "X-rays",
+        "X-ray"
+      ],
+      [
+        "Gamma rays",
+        "Gamma"
+      ]
+    ],
+    "reject": [
+      "Sound"
+    ],
+    "explanation": "Ultraviolet, Infrared, Radio waves, Microwaves, Visible light, X-rays and Gamma rays.",
+    "source": "https://en.wikipedia.org/wiki/Electromagnetic_spectrum",
+    "bankId": "hand-type-of-electromagnetic-radiation",
+    "ease": 78.3
+  },
+  {
+    "id": "2026-12-22-r08",
+    "date": "2026-12-22",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "food & drink",
+    "question": "An ingredient in a piña colada",
+    "answers": [
+      "Rum",
+      [
+        "Pineapple juice",
+        "Pineapple"
+      ],
+      [
+        "Coconut cream",
+        "Coconut",
+        "Coconut milk",
+        "Cream of coconut"
+      ]
+    ],
+    "explanation": "Rum, coconut cream and pineapple juice.",
+    "source": "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada",
+    "bankId": "hand-ingredient-in-a-pina-colada",
+    "ease": 73.3
+  },
+  {
+    "id": "2026-12-22-r09",
+    "date": "2026-12-22",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "science",
+    "question": "A type of cloud",
+    "answers": [
+      "Cirrus",
+      "Cirrocumulus",
+      "Cirrostratus",
+      "Altocumulus",
+      "Altostratus",
+      "Nimbostratus",
+      "Stratocumulus",
+      "Stratus",
+      "Cumulus",
+      "Cumulonimbus"
+    ],
+    "reject": [
+      "Nimbus"
+    ],
+    "explanation": "10 answers, including Cirrus, Cirrocumulus, Cirrostratus, Altocumulus, Altostratus, Nimbostratus.",
+    "source": "https://en.wikipedia.org/wiki/List_of_cloud_types",
+    "bankId": "hand-type-of-cloud",
+    "ease": 65
+  },
+  {
+    "id": "2026-12-22-r10",
+    "date": "2026-12-22",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A film starring Brad Pitt",
+    "answers": [
+      "Fight Club",
+      [
+        "Inglourious Basterds",
+        "Inglorious Basterds"
+      ],
+      [
+        "12 Years a Slave",
+        "Twelve Years a Slave"
+      ],
+      "Troy",
+      [
+        "Seven",
+        "Se7en"
+      ],
+      [
+        "Once Upon a Time in Hollywood",
+        "Once In Hollywood",
+        "Once Upon a Time in ... Hollywood",
+        "Once Upon a Time... In Hollywood",
+        "OUATIH"
+      ],
+      [
+        "12 Monkeys",
+        "Twelve Monkeys"
+      ],
+      [
+        "Mr. & Mrs. Smith",
+        "Mr. and Mrs. Smith"
+      ],
+      [
+        "The Curious Case of Benjamin Button",
+        "Curious Case of Benjamin Button"
+      ],
+      "Babel",
+      [
+        "Ocean's Eleven",
+        "Ocean's 11"
+      ],
+      [
+        "Snatch",
+        "Pigs and Diamonds",
+        "Snatch - Pigs and Diamonds"
+      ],
+      "World War Z",
+      [
+        "Deadpool 2",
+        "DP2",
+        "Deadpool II",
+        "Deadpool Two"
+      ],
+      "Interview with the Vampire",
+      "Fury",
+      "Moneyball",
+      [
+        "Thelma & Louise",
+        "Thelma and Louise"
+      ],
+      "Being John Malkovich",
+      [
+        "The Tree of Life",
+        "Tree of Life"
+      ],
+      "Meet Joe Black",
+      [
+        "The Big Short",
+        "Big Short"
+      ],
+      "Ocean's Twelve",
+      "Seven Years in Tibet",
+      "Ocean's Thirteen",
+      "Legends of the Fall",
+      "Burn After Reading",
+      "Bullet Train",
+      [
+        "F1",
+        "F1: The Movie",
+        "F1 the Movie",
+        "F1® The Movie"
+      ],
+      "True Romance",
+      "Ad Astra",
+      "Sleepers",
+      "The Assassination of Jesse James by the Coward Robert Ford",
+      "Babylon",
+      "Spy Game",
+      [
+        "The Devil's Own",
+        "Devil's Own"
+      ],
+      [
+        "The Counselor",
+        "Counselor"
+      ],
+      [
+        "Allied",
+        "Five Seconds of Silence"
+      ],
+      "Confessions of a Dangerous Mind",
+      "Killing Them Softly",
+      [
+        "The Mexican",
+        "Mexican"
+      ],
+      [
+        "A River Runs Through It",
+        "River Runs Through It"
+      ],
+      [
+        "The Lost City",
+        "Lost City Of D"
+      ],
+      "Kalifornia",
+      "Heart of the Beast",
+      "By the Sea",
+      "Cool World",
+      "War Machine",
+      [
+        "Wolfs",
+        "Wolves"
+      ],
+      [
+        "The Further Mis-Adventures of Cliff Booth",
+        "Further Mis-Adventures of Cliff Booth",
+        "The Further Misadventures of Cliff Booth"
+      ],
+      [
+        "The Dark Side of the Sun",
+        "Dark Side of the Sun"
+      ],
+      [
+        "Less than Zero",
+        "Less Than Zero"
+      ],
+      [
+        "The Favor",
+        "Favor"
+      ],
+      "Exit Through the Gift Shop",
+      "Full Frontal",
+      "No Man's Land",
+      "Cutting Class",
+      "Across the Tracks",
+      [
+        "Voyage of Time",
+        "Voyage of Time: Life's Journey"
+      ],
+      "Johnny Suede",
+      "Too Young to Die?",
+      "Happy Together",
+      [
+        "The Audition",
+        "Audition"
+      ],
+      "The Riders",
+      "Two-Fisted Tales",
+      "Abby Singer",
+      "Contact",
+      "Hunk",
+      [
+        "A Stoning in Fulham County",
+        "Stoning in Fulham County"
+      ],
+      [
+        "If God Is Willing and da Creek Don't Rise",
+        "If God Is Willing and Da Creek Don't Rise"
+      ]
+    ],
+    "reject": [
+      "The Contract",
+      "Fur",
+      "Ocean's 8",
+      "The Dead Pool",
+      "Toys",
+      "The Big Shot",
+      "Snitch"
+    ],
+    "explanation": "70 answers, including Fight Club, Inglourious Basterds, 12 Years a Slave, Troy, Seven, Once Upon a Time in Hollywood.",
+    "source": "https://en.wikipedia.org/wiki/Brad_Pitt_filmography",
+    "bankId": "actor-brad-pitt",
+    "ease": 58.3
+  },
+  {
+    "id": "2026-12-22-r11",
+    "date": "2026-12-22",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "sport & games",
+    "question": "A weapon in the board game Cluedo",
+    "answers": [
+      "Rope",
+      [
+        "Dagger",
+        "Knife"
+      ],
+      [
+        "Revolver",
+        "Gun",
+        "Pistol"
+      ],
+      "Candlestick",
+      [
+        "Lead pipe",
+        "Lead piping",
+        "Pipe"
+      ],
+      [
+        "Spanner",
+        "Wrench"
+      ]
+    ],
+    "reject": [
+      "Poison"
+    ],
+    "explanation": "Candlestick, dagger, lead pipe, revolver, rope and spanner.",
+    "source": "https://en.wikipedia.org/wiki/Cluedo",
+    "bankId": "hand-weapon-in-the-board-game-cluedo",
+    "ease": 53.3
+  },
+  {
+    "id": "2026-12-22-r12",
+    "date": "2026-12-22",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "sport & games",
+    "question": "An apparatus in men's artistic gymnastics",
+    "answers": [
+      [
+        "Floor",
+        "Floor exercise"
+      ],
+      [
+        "Horizontal bar",
+        "High bar"
+      ],
+      "Parallel bars",
+      "Pommel horse",
+      [
+        "Rings",
+        "Still rings"
+      ],
+      "Vault"
+    ],
+    "reject": [
+      "Balance beam",
+      "Beam",
+      "Uneven bars"
+    ],
+    "explanation": "Floor, Horizontal bar, Parallel bars, Pommel horse, Rings and Vault.",
+    "source": "https://en.wikipedia.org/wiki/Artistic_gymnastics",
+    "bankId": "hand-apparatus-in-mens-artistic-gymnastics",
+    "ease": 53.3
+  },
+  {
+    "id": "2026-12-22-r13",
+    "date": "2026-12-22",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "words",
+    "question": "A Romance language",
+    "answers": [
+      "Spanish",
+      "Portuguese",
+      "French",
+      "Italian",
+      "Romanian",
+      "Catalan",
+      "Galician",
+      "Occitan",
+      "Romansh",
+      "Sardinian",
+      "Corsican",
+      "Walloon",
+      "Friulian",
+      "Aromanian"
+    ],
+    "reject": [
+      "Latin",
+      "English",
+      "Greek"
+    ],
+    "explanation": "14 answers, including Spanish, Portuguese, French, Italian, Romanian, Catalan.",
+    "source": "https://en.wikipedia.org/wiki/Romance_languages",
+    "bankId": "hand-romance-language",
+    "ease": 46.7
+  },
+  {
+    "id": "2026-12-22-r14",
+    "date": "2026-12-22",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country the Dnieper flows through",
+    "answers": [
+      [
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
+      ],
+      [
+        "Ukraine",
+        "Ukrainia",
+        "Ukraina",
+        "Ukr.",
+        "Ukraïna",
+        "UA",
+        "UKR"
+      ],
+      [
+        "Belarus",
+        "White Russia",
+        "Belorussia",
+        "Bielaruś",
+        "Bielorussia",
+        "Byeloruss",
+        "Byelorussia",
+        "Republic of Belarus",
+        "Respublika Belarus'",
+        "Respublika Bielaruś",
+        "White Ruthenia",
+        "BLR",
+        "BY"
+      ]
+    ],
+    "explanation": "Russia, Ukraine and Belarus.",
+    "source": "https://en.wikipedia.org/wiki/Dnieper",
+    "bankId": "river-dnieper",
+    "ease": 41.7
+  },
+  {
+    "id": "2026-12-22-r15",
+    "date": "2026-12-22",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "music & film",
+    "question": "A film that won the Best Picture Oscar in the 2020s",
+    "answers": [
+      [
+        "Parasite",
+        "Gisaengchung"
+      ],
+      "Oppenheimer",
+      "Green Book",
+      [
+        "Everything Everywhere All at Once",
+        "EEAAO"
+      ],
+      [
+        "One Battle After Another",
+        "BC Project",
+        "The Battle of Baktan Cross",
+        "Desert Highway",
+        "Baktan Cross"
+      ],
+      "Nomadland",
+      "Anora",
+      "CODA"
+    ],
+    "explanation": "Parasite, Oppenheimer, Green Book, Everything Everywhere All at Once, One Battle After Another, Nomadland, Anora and CODA.",
+    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture",
+    "bankId": "oscar-academy-award-for-best-picture-2020",
+    "ease": 38.3
   },
   {
     "id": "2026-12-22-r16",
     "date": "2026-12-22",
     "round": 16,
     "difficulty": "brutal",
-    "category": "sport & games",
-    "question": "A men's golf major",
+    "category": "ideas & mind",
+    "question": "A herb in 'Scarborough Fair'",
     "answers": [
-      [
-        "The Open Championship",
-        "The Open",
-        "Open Championship",
-        "British Open"
-      ],
-      [
-        "PGA Championship",
-        "PGA"
-      ],
-      [
-        "The Masters",
-        "Masters",
-        "Masters Tournament"
-      ],
-      [
-        "US Open",
-        "U.S. Open"
-      ]
+      "Parsley",
+      "Rosemary",
+      "Thyme",
+      "Sage"
     ],
     "reject": [
-      "Ryder Cup"
+      "Basil",
+      "Mint"
     ],
-    "explanation": "The Masters, the US Open, the Open Championship and the PGA Championship.",
-    "source": "https://en.wikipedia.org/wiki/Men's_major_golf_championships",
-    "bankId": "hand-mens-golf-major",
-    "ease": 31.7
+    "explanation": "Parsley, sage, rosemary and thyme.",
+    "source": "https://en.wikipedia.org/wiki/Scarborough_Fair_(ballad)",
+    "bankId": "hand-herb-in-scarborough-fair",
+    "ease": 30
   },
   {
     "id": "2026-12-22-r17",
     "date": "2026-12-22",
     "round": 17,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A chemical element named after a scientist",
+    "category": "geography",
+    "question": "A US state that borders Colorado",
     "answers": [
-      "Rutherfordium",
-      "Seaborgium",
-      "Samarium",
-      "Einsteinium",
-      "Bohrium",
-      "Meitnerium",
-      "Gadolinium",
-      "Fermium",
-      "Curium",
-      "Nobelium",
-      "Oganesson",
-      "Mendelevium",
-      "Lawrencium",
-      "Roentgenium",
-      "Copernicium",
-      "Flerovium"
+      [
+        "Arizona",
+        "AZ",
+        "Ariz.",
+        "Grand Canyon State",
+        "State of Arizona",
+        "The Grand Canyon State",
+        "US-AZ"
+      ],
+      [
+        "Utah",
+        "UT",
+        "Beehive State",
+        "State of Utah",
+        "US-UT",
+        "Mormon State"
+      ],
+      [
+        "Kansas",
+        "KS",
+        "Kan.",
+        "Kans.",
+        "State of Kansas",
+        "Sunflower State",
+        "US-KS"
+      ],
+      [
+        "Oklahoma",
+        "Oklahoma Territory",
+        "OK",
+        "Okla.",
+        "Sooner State",
+        "State of Oklahoma",
+        "The Sooner State",
+        "Territory of Oklahoma",
+        "Ekelahema",
+        "Ogalahoma",
+        "Oklahumma",
+        "Uukaalaasuumaa",
+        "US-OK"
+      ],
+      [
+        "New Mexico",
+        "Land of Enchantment",
+        "N.M.",
+        "N. Mex.",
+        "State of New Mexico",
+        "NM",
+        "US-NM"
+      ],
+      [
+        "Nebraska",
+        "Cornhusker State",
+        "Neb.",
+        "Nebr.",
+        "State of Nebraska",
+        "US-NE",
+        "NE"
+      ],
+      [
+        "Wyoming",
+        "Big Wyoming",
+        "State of Wyoming",
+        "The Cowboy State",
+        "The Equality State",
+        "US-WY",
+        "WY",
+        "Wyo",
+        "Wyo."
+      ]
     ],
-    "reject": [
-      "Newtonium",
-      "Darwinium"
-    ],
-    "explanation": "Einsteinium, curium, nobelium, mendelevium and a dozen more.",
-    "source": "https://en.wikipedia.org/wiki/List_of_chemical_elements_named_after_people",
-    "bankId": "hand-chemical-element-named-after-a-scientist",
-    "ease": 23.3
+    "explanation": "Arizona, Utah, Kansas, Oklahoma, New Mexico, Nebraska and Wyoming.",
+    "source": "https://en.wikipedia.org/wiki/Colorado",
+    "bankId": "us-border-colorado",
+    "ease": 26.7
   },
   {
     "id": "2026-12-22-r18",
     "date": "2026-12-22",
     "round": 18,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A Best Actress Oscar winner in the 2010s",
+    "category": "history",
+    "question": "One of the Four Horsemen of the Apocalypse",
     "answers": [
+      "War",
+      "Death",
+      "Famine",
       [
-        "Natalie Portman",
-        "Nat",
-        "Natalie Herschlag",
-        "Natalie Hershlag",
-        "Neta-Lee Herschlag",
-        "Portman"
-      ],
-      [
-        "Meryl Streep",
-        "Mary Louise Streep",
-        "Meryl Louise Streep",
-        "Streep"
-      ],
-      [
-        "Cate Blanchett",
-        "Catherine Blanchett",
-        "Catherine Élise Blanchett",
-        "Blanchett"
-      ],
-      [
-        "Kate Winslet",
-        "Kate Elizabeth Winslet",
-        "Winslet"
-      ],
-      [
-        "Sandra Bullock",
-        "Sandra Annette Bullock",
-        "Bullock"
-      ],
-      [
-        "Jennifer Lawrence",
-        "JLaw",
-        "Jennifer Shrader Lawrence",
-        "Jennifer Lawrence Maroney",
-        "Lawrence"
-      ],
-      [
-        "Emma Stone",
-        "Emily Jean Stone",
-        "Emily Stone",
-        "Emily Jean",
-        "Stone"
-      ],
-      [
-        "Julianne Moore",
-        "Julianne Anne Smith",
-        "Julie Anne Moore Smith",
-        "Julie Anne Smith",
-        "Moore"
-      ],
-      [
-        "Renée Zellweger",
-        "Renée Kathleen Zellweger",
-        "Renee Zellweger",
-        "Renee Kathleen Zellweger",
-        "Renée Kathleen Zellweiger",
-        "Zellweger"
-      ],
-      [
-        "Brie Larson",
-        "Brianne Desaulniers",
-        "Brianne Larson",
-        "Brianne Sidonie Desaulniers",
-        "Larson"
-      ],
-      [
-        "Frances McDormand",
-        "Cynthia Ann Smith",
-        "Frances Louise McDormand",
-        "McDormand"
-      ],
-      [
-        "Olivia Colman",
-        "Sarah Caroline Olivia Sinclair-Colman",
-        "Sarah Caroline Olivia Colman",
-        "Colman"
+        "Conquest",
+        "Pestilence",
+        "Plague"
       ]
     ],
-    "explanation": "12 answers, including Natalie Portman, Meryl Streep, Cate Blanchett, Kate Winslet, Sandra Bullock, Jennifer Lawrence.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actress",
-    "bankId": "oscar-academy-award-for-best-actress-2010",
-    "ease": 20
+    "explanation": "Conquest (or pestilence), war, famine and death.",
+    "source": "https://en.wikipedia.org/wiki/Four_Horsemen_of_the_Apocalypse",
+    "bankId": "hand-one-of-the-four-horsemen-of-the-apocalypse",
+    "ease": 21.7
   },
   {
     "id": "2026-12-22-r19",
     "date": "2026-12-22",
     "round": 19,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A UK prime minister of the 19th century",
+    "category": "geography",
+    "question": "A member of the European Free Trade Association (EFTA)",
     "answers": [
       [
-        "Benjamin Disraeli",
-        "Dizzy",
-        "Lord Beaconsfield",
-        "1st Earl of Beaconsfield Benjamin Disraeli",
-        "Disraeli"
+        "Norway",
+        "NOR",
+        "NO",
+        "Kingdom of Norway"
       ],
       [
-        "Arthur Wellesley, 1st Duke of Wellington",
-        "Wellington",
-        "Iron Duke",
-        "The Duke of Wellington",
-        "Duke of Wellington",
-        "Great Duke",
-        "1st Duke of Wellington",
-        "1st Duke of Wellington Arthur Wellesley",
-        "Arthur Wellesley Wellington 1st Duke of",
-        "Duke of Wellington Arthur Wellesley",
-        "His Grace the Duker of Wellington",
-        "Nosey",
-        "Lord Wellington",
-        "Wellesley"
+        "Switzerland",
+        "Swiss",
+        "CH",
+        "Confoederatio Helvetica",
+        "SUI",
+        "Swiss Confederation",
+        "CHE",
+        "Schweizerische Eidgenossenschaft"
       ],
       [
-        "William Ewart Gladstone",
-        "Gladstone",
-        "The Rt Hon William Ewart Gladstone",
-        "W. E. Gladstone",
-        "William Gladstone"
+        "Iceland",
+        "Ysland",
+        "Icelandic republic",
+        "Isl.",
+        "Republic of Iceland",
+        "IS",
+        "ISL"
       ],
       [
-        "William Pitt the Younger",
-        "William Pitt",
-        "Pitt the Younger",
-        "Younger"
-      ],
-      [
-        "Robert Peel",
-        "2nd Baronet Peel",
-        "Sir Robert Peel",
-        "2nd Bart. Sir Robert Peel",
-        "Peel Collection [2nd Bart.]",
-        "Peel"
-      ],
-      [
-        "Henry John Temple, 3rd Viscount Palmerston",
-        "Henry Temple, 3rd Viscount Palmerston",
-        "Henry John Temple",
-        "Lord Palmerston",
-        "Viscount Palmerston",
-        "Palmerston",
-        "Temple"
-      ],
-      [
-        "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
-        "Robert Arthur Talbot Gascoyne-Cecil",
-        "Robert Gascoyne-Cecil",
-        "Marquess of Salisbury",
-        "Lord Salisbury",
-        "Salisbury",
-        "Gascoyne-Cecil"
-      ],
-      [
-        "George Canning",
-        "Canning"
-      ],
-      [
-        "John Russell, 1st Earl Russell",
-        "Finality John",
-        "Lord John Russell",
-        "Earl of Russell",
-        "Lord Russell",
-        "Russell"
-      ],
-      [
-        "George Hamilton-Gordon, 4th Earl of Aberdeen",
-        "George Gordon",
-        "Earl of Aberdeen",
-        "4th Earl of Aberdeen",
-        "George Aberdeen",
-        "George Hamilton Gordon",
-        "George Hamilton Gordon Aberdeen",
-        "Lord Aberdeen",
-        "Aberdeen",
-        "Hamilton-Gordon"
-      ],
-      [
-        "Spencer Perceval",
-        "Perceval"
-      ],
-      [
-        "Edward Smith-Stanley, 14th Earl of Derby",
-        "Edward George Geoffrey Smith Stanley",
-        "Earl of Derby",
-        "Lord Derby",
-        "Derby",
-        "Smith-Stanley"
-      ],
-      [
-        "Robert Jenkinson, 2nd Earl of Liverpool",
-        "Lord Liverpool",
-        "Earl of Liverpool",
-        "Liverpool",
-        "Jenkinson"
-      ],
-      [
-        "Charles Grey, 2nd Earl Grey",
-        "Viscount Howick",
-        "The Earl Grey",
-        "Earl of Grey",
-        "Lord Grey",
-        "Grey"
-      ],
-      [
-        "Archibald Primrose, 5th Earl of Rosebery",
-        "Archibald",
-        "Lord Dalmeny",
-        "5th Earl of Rosebery",
-        "Archibald Philip Primrose",
-        "Earl Midlothian",
-        "fifth earl of Rosebery",
-        "first earl of Midlothian",
-        "Earl of Rosebery",
-        "Lord Rosebery",
-        "Rosebery",
-        "Primrose"
-      ],
-      [
-        "William Lamb, 2nd Viscount Melbourne",
-        "Lord Melbourne",
-        "Viscount Melbourne",
-        "Melbourne",
-        "Lamb"
-      ],
-      [
-        "Henry Addington",
-        "Henry Addington, 1st Viscount Sidmouth",
-        "Addington"
-      ],
-      [
-        "William Cavendish-Bentinck, 3rd Duke of Portland",
-        "William Portland",
-        "William Titchfield",
-        "Duke of Portland",
-        "Lord Portland",
-        "Portland",
-        "Cavendish-Bentinck"
-      ],
-      [
-        "William Grenville, 1st Baron Grenville",
-        "William Wyndham Grenville, 1st Baron Grenville",
-        "Lord Grenville",
-        "William Grenville",
-        "William Wyndham Grenville",
-        "Baron Grenville",
-        "Grenville"
-      ],
-      [
-        "F. J. Robinson, 1st Viscount Goderich",
-        "Lord Goderich",
-        "Viscount Goderich",
-        "Goderich",
-        "Robinson"
+        "Liechtenstein",
+        "FL",
+        "Principality of Liechtenstein",
+        "LI",
+        "LIE"
       ]
     ],
-    "explanation": "20 answers, including Benjamin Disraeli, Arthur Wellesley, 1st Duke of Wellington, William Ewart Gladstone, William Pitt the Younger, Robert Peel, Henry John Temple, 3rd Viscount Palmerston.",
-    "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom",
-    "bankId": "office-a-uk-prime-minister-of-the-19th-century",
-    "ease": 12.3
+    "reject": [
+      "Ireland"
+    ],
+    "explanation": "Norway, Switzerland, Iceland and Liechtenstein.",
+    "source": "https://en.wikipedia.org/wiki/European_Free_Trade_Association",
+    "bankId": "org-a-member-of-the-european-free-trade-association-efta",
+    "ease": 17.7
   },
   {
     "id": "2026-12-22-r20",
     "date": "2026-12-22",
     "round": 20,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A Secretary-General of the United Nations",
+    "category": "music & film",
+    "question": "A film directed by Stanley Kubrick",
     "answers": [
       [
-        "Kofi Annan",
-        "Annan",
-        "Kofi A. Annan",
-        "Kofi Atta Annan",
-        "Busumuru Kofi Atta Annan"
+        "2001: A Space Odyssey",
+        "2001 A Space Odyssey",
+        "2001 Space Odyssey",
+        "2001: Space Odyssey",
+        "A Space Odyssey"
       ],
       [
-        "Ban Ki-moon",
-        "Ban Ki Moon",
-        "Ban Kimoon",
-        "H.E. Ban Ki-moon",
-        "HE Ban Ki Moon",
-        "Ki-moon Ban",
-        "Ki-moon"
+        "The Shining",
+        "Shining"
+      ],
+      "Dr. Strangelove",
+      [
+        "A Clockwork Orange",
+        "Clockwork Orange"
+      ],
+      "Spartacus",
+      "Eyes Wide Shut",
+      "Full Metal Jacket",
+      "Barry Lyndon",
+      "Lolita",
+      "Paths of Glory",
+      [
+        "The Killing",
+        "Killing"
       ],
       [
-        "António Guterres",
-        "António Manuel de Oliveira Guterres",
-        "Antonio Guterres",
-        "Antonio Manuel de Oliveira Guterres",
-        "Mr. António Guterres",
-        "Guterres"
+        "Fear and Desire",
+        "Shape of Fear"
       ],
+      "Killer's Kiss",
+      "Day of the Fight",
       [
-        "Dag Hammarskjöld",
-        "Dag Hjalmar Agne Carl Hammarskjöld",
-        "tenia cancer en el seno",
-        "Hammarskjöld"
+        "The Seafarers",
+        "Seafarers"
       ],
-      [
-        "Boutros Boutros-Ghali",
-        "Ghali",
-        "Boutros-Ghali"
-      ],
-      [
-        "Kurt Waldheim",
-        "Kurt Josef Waldheim",
-        "Kurt Waclawik",
-        "Waldheim"
-      ],
-      [
-        "U Thant",
-        "Pantanaw U Thant",
-        "SitPantanawu U Thant",
-        "Thant",
-        "Thiripyanchi U Thant",
-        "Maha Thray Sithu U Thant"
-      ],
-      [
-        "Javier Pérez de Cuéllar",
-        "Javier Perez de Cuellar",
-        "Cuéllar",
-        "de Cuéllar"
-      ],
-      [
-        "Trygve Lie",
-        "Rodney Witherspoon",
-        "Trygve Halvdan Lie",
-        "Lie"
-      ],
-      [
-        "Gladwyn Jebb",
-        "1st Baron Gladwyn",
-        "Hubert M. Gladwyn",
-        "The Lord Gladwyn",
-        "Hubert Miles Gladwyn Jebb",
-        "Jebb"
-      ]
+      "Flying Padre"
     ],
-    "explanation": "10 answers, including Kofi Annan, Ban Ki-moon, António Guterres, Dag Hammarskjöld, Boutros Boutros-Ghali, Kurt Waldheim.",
-    "source": "https://en.wikipedia.org/wiki/Secretary-General_of_the_United_Nations",
-    "bankId": "office-a-secretary-general-of-the-united-nations",
-    "ease": 8.3
+    "explanation": "16 answers, including 2001: A Space Odyssey, The Shining, Dr. Strangelove, A Clockwork Orange, Spartacus, Eyes Wide Shut.",
+    "source": "https://en.wikipedia.org/wiki/Stanley_Kubrick_filmography",
+    "bankId": "director-stanley-kubrick",
+    "ease": 11
   }
 ]

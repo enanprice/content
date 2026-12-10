@@ -24,37 +24,25 @@
     "date": "2026-12-16",
     "round": 2,
     "difficulty": "easy",
-    "category": "science",
-    "question": "A vitamin, by its letter",
+    "category": "geography",
+    "question": "A country whose name ends in '-stan'",
     "answers": [
-      [
-        "Vitamin C",
-        "C"
-      ],
-      [
-        "Vitamin A",
-        "A"
-      ],
-      [
-        "Vitamin D",
-        "D"
-      ],
-      [
-        "Vitamin K",
-        "K"
-      ],
-      [
-        "Vitamin E",
-        "E"
-      ],
-      [
-        "Vitamin B",
-        "B"
-      ]
+      "Afghanistan",
+      "Pakistan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Uzbekistan",
+      "Tajikistan",
+      "Turkmenistan"
     ],
-    "explanation": "A, the B group, C, D, E and K.",
-    "source": "https://en.wikipedia.org/wiki/Vitamin",
-    "bankId": "hand-vitamin-by-its-letter",
+    "reject": [
+      "Kurdistan",
+      "Balochistan",
+      "Tatarstan"
+    ],
+    "explanation": "Seven: Afghanistan, Kazakhstan, Kyrgyzstan, Pakistan, Tajikistan, Turkmenistan and Uzbekistan.",
+    "source": "https://en.wikipedia.org/wiki/-stan",
+    "bankId": "hand-country-whose-name-ends-in-stan",
     "ease": 92.3
   },
   {
@@ -62,111 +50,37 @@
     "date": "2026-12-16",
     "round": 3,
     "difficulty": "easy",
-    "category": "nature",
-    "question": "A phase of the Moon",
+    "category": "maths & logic",
+    "question": "A type of triangle",
     "answers": [
+      "Equilateral",
+      "Isosceles",
+      "Scalene",
       [
-        "Full moon",
-        "Full"
+        "Right-angled",
+        "Right",
+        "Right angle",
+        "Right-angle"
       ],
-      "New moon",
-      [
-        "Crescent",
-        "Waxing crescent",
-        "Waning crescent"
-      ],
-      [
-        "First quarter",
-        "Half moon",
-        "Quarter"
-      ],
-      [
-        "Gibbous",
-        "Waxing gibbous",
-        "Waning gibbous"
-      ],
-      [
-        "Last quarter",
-        "Third quarter"
-      ]
+      "Acute",
+      "Obtuse"
     ],
     "reject": [
-      "Blue moon",
-      "Harvest moon"
+      "Square",
+      "Isometric"
     ],
-    "explanation": "Full moon, New moon, Crescent, First quarter, Gibbous and Last quarter.",
-    "source": "https://en.wikipedia.org/wiki/Lunar_phase",
-    "bankId": "hand-phase-of-the-moon",
-    "ease": 90.7
+    "explanation": "Equilateral, Isosceles, Scalene, Right-angled, Acute and Obtuse.",
+    "source": "https://en.wikipedia.org/wiki/Triangle",
+    "bankId": "hand-type-of-triangle",
+    "ease": 92
   },
   {
     "id": "2026-12-16-r04",
     "date": "2026-12-16",
     "round": 4,
     "difficulty": "easy",
-    "category": "science",
-    "question": "A country that has soft-landed a spacecraft on the Moon",
-    "answers": [
-      [
-        "United States",
-        "USA",
-        "US",
-        "America"
-      ],
-      "Japan",
-      "India",
-      "China",
-      [
-        "Soviet Union",
-        "USSR",
-        "Russia"
-      ]
-    ],
-    "reject": [
-      "Israel"
-    ],
-    "explanation": "The Soviet Union, the US, China, India (2023) and Japan (2024).",
-    "source": "https://en.wikipedia.org/wiki/Moon_landing",
-    "bankId": "hand-country-that-has-soft-landed-a-spacecraft-on-the-moon",
-    "ease": 86.7
-  },
-  {
-    "id": "2026-12-16-r05",
-    "date": "2026-12-16",
-    "round": 5,
-    "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A tennis Grand Slam tournament",
-    "answers": [
-      [
-        "French Open",
-        "Roland Garros",
-        "Roland-Garros",
-        "French"
-      ],
-      [
-        "Australian Open",
-        "Australian"
-      ],
-      "Wimbledon",
-      [
-        "US Open",
-        "U.S. Open",
-        "American Open"
-      ]
-    ],
-    "explanation": "The Australian Open, French Open, Wimbledon and US Open.",
-    "source": "https://en.wikipedia.org/wiki/Grand_Slam_(tennis)",
-    "bankId": "hand-tennis-grand-slam-tournament",
-    "ease": 86.7
-  },
-  {
-    "id": "2026-12-16-r06",
-    "date": "2026-12-16",
-    "round": 6,
-    "difficulty": "medium",
-    "category": "words",
-    "question": "A country where Arabic is an official language",
+    "category": "geography",
+    "question": "A country the Nile flows through",
     "answers": [
       [
         "Egypt",
@@ -179,25 +93,734 @@
         "EGY"
       ],
       [
-        "Algeria",
-        "Djazaïr",
-        "Dzayer",
-        "People's Democratic Republic of Algeria",
-        "ALG",
-        "DZ",
-        "DZA"
+        "Ethiopia",
+        "ET",
+        "Federal Democratic Republic of Ethiopia",
+        "ETH"
       ],
       [
-        "Afghanistan",
-        "Affghanistan",
-        "Affghanisthan",
-        "Affghaunistan",
-        "Afghania",
-        "Afghanisthan",
-        "Afghaunistan",
-        "Afghaunistaun",
-        "AF",
-        "AFG"
+        "Kenya",
+        "Republic of Kenya",
+        "KE",
+        "KEN"
+      ],
+      [
+        "Sudan",
+        "al-Sudan",
+        "as-Sudan",
+        "as-Sūdān",
+        "North Sudan",
+        "Republic of Sudan",
+        "Republic of the Sudan",
+        "Soudan",
+        "SUD",
+        "the Sudan"
+      ],
+      [
+        "DR Congo",
+        "Democratic Republic of the Congo",
+        "Congo",
+        "Congo-Kinshasa",
+        "Zaire",
+        "DRC",
+        "D.R.C.",
+        "COD",
+        "CD",
+        "Dem. Rep. Congo",
+        "Dem. Republic of Congo",
+        "Dem. Republic of the Congo",
+        "Democratic Republic of Congo",
+        "DR Kongo",
+        "Kongo-Kinshasa"
+      ],
+      [
+        "Tanzania",
+        "United Republic of Tanzania",
+        "United Republic of Tanganyika and Zanzibar",
+        "TZ",
+        "TZA"
+      ],
+      [
+        "Uganda",
+        "+256",
+        "Ouganda",
+        "Pearl of Africa",
+        "Republic of Uganda",
+        "The Republic of Uganda",
+        "Ugandah",
+        "UG",
+        "UGA"
+      ],
+      [
+        "Eritrea",
+        "ERI",
+        "Ertrā",
+        "Iritriyā",
+        "State of Eritrea",
+        "ER",
+        "IRI"
+      ],
+      [
+        "Burundi",
+        "Gouvernement du Burundi",
+        "Republic of Burundi",
+        "Republika y'Uburundi",
+        "BDI",
+        "BI"
+      ],
+      [
+        "Rwanda",
+        "Republic of Rwanda",
+        "The Land of a Thousand Hills",
+        "RW",
+        "RWA"
+      ],
+      [
+        "South Sudan",
+        "SS",
+        "Southern Sudan",
+        "SSD",
+        "Republic of South Sudan"
+      ]
+    ],
+    "reject": [
+      "Brunei",
+      "Tasmania"
+    ],
+    "explanation": "11 answers, including Egypt, Ethiopia, Kenya, Sudan, DR Congo, Tanzania.",
+    "source": "https://en.wikipedia.org/wiki/Nile",
+    "bankId": "river-nile",
+    "ease": 87.3
+  },
+  {
+    "id": "2026-12-16-r05",
+    "date": "2026-12-16",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "sport & games",
+    "question": "A club that won the European Cup or Champions League before 2026",
+    "answers": [
+      [
+        "Barcelona",
+        "Barca",
+        "FC Barcelona"
+      ],
+      [
+        "Marseille",
+        "Olympique de Marseille"
+      ],
+      "Liverpool",
+      [
+        "Porto",
+        "FC Porto"
+      ],
+      [
+        "AC Milan",
+        "Milan"
+      ],
+      [
+        "Inter Milan",
+        "Inter",
+        "Internazionale"
+      ],
+      [
+        "Borussia Dortmund",
+        "Dortmund"
+      ],
+      "Feyenoord",
+      [
+        "PSV Eindhoven",
+        "PSV"
+      ],
+      [
+        "Hamburger SV",
+        "Hamburg"
+      ],
+      [
+        "Red Star Belgrade",
+        "Red Star"
+      ],
+      "Real Madrid",
+      [
+        "Bayern Munich",
+        "Bayern"
+      ],
+      "Ajax",
+      [
+        "Manchester United",
+        "Man United",
+        "Man Utd"
+      ],
+      [
+        "Juventus",
+        "Juve"
+      ],
+      "Benfica",
+      "Chelsea",
+      [
+        "Nottingham Forest",
+        "Forest"
+      ],
+      "Celtic",
+      [
+        "Steaua București",
+        "Steaua Bucharest",
+        "Steaua"
+      ],
+      "Aston Villa",
+      [
+        "Manchester City",
+        "Man City"
+      ],
+      [
+        "Paris Saint-Germain",
+        "PSG"
+      ]
+    ],
+    "reject": [
+      "Tottenham",
+      "Atletico Madrid"
+    ],
+    "explanation": "Real Madrid have won it most often; Celtic, Aston Villa and Nottingham Forest are among the British winners.",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "bankId": "hand-club-that-won-the-european-cup-or-champions-league-before-20",
+    "ease": 83.3
+  },
+  {
+    "id": "2026-12-16-r06",
+    "date": "2026-12-16",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "words",
+    "question": "A country where Romanian is an official language",
+    "answers": [
+      [
+        "Romania",
+        "Roumania",
+        "Rumania",
+        "RO",
+        "ROU",
+        "Ro",
+        "România"
+      ],
+      [
+        "Moldova",
+        "MD",
+        "Republic of Moldova",
+        "MDA"
+      ]
+    ],
+    "explanation": "Romania and Moldova.",
+    "source": "https://en.wikipedia.org/wiki/Romanian_language",
+    "bankId": "language-romanian",
+    "ease": 80
+  },
+  {
+    "id": "2026-12-16-r07",
+    "date": "2026-12-16",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A film starring Margot Robbie",
+    "answers": [
+      [
+        "The Wolf of Wall Street",
+        "Wolf of Wall Street"
+      ],
+      [
+        "Barbie",
+        "Barbie The Movie",
+        "Barbie: The Movie"
+      ],
+      [
+        "Once Upon a Time in Hollywood",
+        "Once In Hollywood",
+        "Once Upon a Time in ... Hollywood",
+        "Once Upon a Time... In Hollywood",
+        "OUATIH"
+      ],
+      "Suicide Squad",
+      [
+        "The Suicide Squad",
+        "Suicide Squad 2"
+      ],
+      [
+        "The Big Short",
+        "Big Short"
+      ],
+      [
+        "Birds of Prey",
+        "Harley Quinn: Birds of Prey"
+      ],
+      [
+        "I, Tonya",
+        "I Tonya"
+      ],
+      [
+        "The Legend of Tarzan",
+        "Legend of Tarzan"
+      ],
+      "About Time",
+      "Asteroid City",
+      "Babylon",
+      "Focus",
+      "Bombshell",
+      [
+        "Wuthering Heights",
+        "“Wuthering Heights”"
+      ],
+      "Amsterdam",
+      "Mary Queen of Scots",
+      [
+        "Suite Française",
+        "Suite française"
+      ],
+      "A Big Bold Beautiful Journey",
+      [
+        "Whiskey Tango Foxtrot",
+        "Fun House",
+        "The Taliban Shuffle"
+      ],
+      "Goodbye Christopher Robin",
+      "Z for Zachariah",
+      "Terminal",
+      "Dreamland",
+      [
+        "Untitled Ocean's Eleven prequel",
+        "untitled Ocean's Eleven prequel",
+        "Oceans"
+      ],
+      "I.C.U."
+    ],
+    "reject": [
+      "Ocean's 8",
+      "The Big Shot"
+    ],
+    "explanation": "26 answers, including The Wolf of Wall Street, Barbie, Once Upon a Time in Hollywood, Suicide Squad, The Suicide Squad, The Big Short.",
+    "source": "https://en.wikipedia.org/wiki/Margot_Robbie_filmography",
+    "bankId": "actor-margot-robbie",
+    "ease": 75
+  },
+  {
+    "id": "2026-12-16-r08",
+    "date": "2026-12-16",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A film starring Will Smith",
+    "answers": [
+      [
+        "Independence Day",
+        "ID4"
+      ],
+      "Suicide Squad",
+      [
+        "Men in Black",
+        "MIB"
+      ],
+      [
+        "Aladdin",
+        "Aladdin 2019",
+        "Aladdin remake",
+        "Disney's Aladdin remake"
+      ],
+      "I Am Legend",
+      [
+        "The Pursuit of Happyness",
+        "Pursuit of Happyness"
+      ],
+      "I, Robot",
+      [
+        "Men in Black II",
+        "Men in Black 2",
+        "MIB 2"
+      ],
+      [
+        "Men in Black 3",
+        "Men in Black III",
+        "MIB3",
+        "MIB³"
+      ],
+      "Hancock",
+      "Hitch",
+      "Bad Boys",
+      "Wild Wild West",
+      "After Earth",
+      "Seven Pounds",
+      "Enemy of the State",
+      [
+        "Bad Boys for Life",
+        "Bad Boys 3",
+        "Bad Boys III"
+      ],
+      "Ali",
+      "Focus",
+      "Bad Boys II",
+      "Collateral Beauty",
+      [
+        "Bad Boys: Ride or Die",
+        "Bad Boys 4",
+        "Bad Boys IV",
+        "Bad Boys",
+        "Ride or Die"
+      ],
+      "King Richard",
+      "Gemini Man",
+      "Jersey Girl",
+      [
+        "Anchorman 2: The Legend Continues",
+        "Anchorman 2",
+        "Anchorman 2: The Legend of Continues",
+        "The Legend Continues"
+      ],
+      [
+        "The Legend of Bagger Vance",
+        "Legend of Bagger Vance"
+      ],
+      "Concussion",
+      "Winter's Tale",
+      "Made in America",
+      "Bright",
+      "Six Degrees of Separation",
+      "Emancipation",
+      "Where the Day Takes You",
+      "Welcome to Hollywood",
+      "Rockin' Through the Decades"
+    ],
+    "reject": [
+      "Aftermath"
+    ],
+    "explanation": "36 answers, including Independence Day, Suicide Squad, Men in Black, Aladdin, I Am Legend, The Pursuit of Happyness.",
+    "source": "https://en.wikipedia.org/wiki/Will_Smith_filmography",
+    "bankId": "actor-will-smith",
+    "ease": 71.7
+  },
+  {
+    "id": "2026-12-16-r09",
+    "date": "2026-12-16",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "music & film",
+    "question": "A member of One Direction",
+    "answers": [
+      [
+        "Harry Styles",
+        "Harry Edward Styles",
+        "Styles",
+        "Harry"
+      ],
+      [
+        "Zayn Malik",
+        "Zayn",
+        "Zayn Javadd Malik",
+        "Zain Javadd Malik",
+        "ZAYN",
+        "Malik"
+      ],
+      [
+        "Liam Payne",
+        "Liam James Payne",
+        "Payne",
+        "Liam"
+      ],
+      [
+        "Louis Tomlinson",
+        "Louis William Tomlinson.",
+        "Louis Troy Austin",
+        "Tomlinson",
+        "Louis"
+      ],
+      [
+        "Niall Horan",
+        "Niall James Horan",
+        "Horan",
+        "Niall"
+      ]
+    ],
+    "explanation": "Harry Styles, Zayn Malik, Liam Payne, Louis Tomlinson and Niall Horan.",
+    "source": "https://en.wikipedia.org/wiki/One_Direction",
+    "bankId": "band-one-direction",
+    "ease": 65
+  },
+  {
+    "id": "2026-12-16-r10",
+    "date": "2026-12-16",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "history",
+    "question": "An Apollo mission that landed on the Moon",
+    "answers": [
+      [
+        "Apollo 11",
+        "11"
+      ],
+      [
+        "Apollo 17",
+        "17"
+      ],
+      [
+        "Apollo 12",
+        "12"
+      ],
+      [
+        "Apollo 14",
+        "14"
+      ],
+      [
+        "Apollo 15",
+        "15"
+      ],
+      [
+        "Apollo 16",
+        "16"
+      ]
+    ],
+    "reject": [
+      "Apollo 13",
+      "13",
+      "Apollo 10"
+    ],
+    "explanation": "Six: 11, 12, 14, 15, 16 and 17. Apollo 13 never landed.",
+    "source": "https://en.wikipedia.org/wiki/Apollo_program",
+    "bankId": "hand-apollo-mission-that-landed-on-the-moon",
+    "ease": 60
+  },
+  {
+    "id": "2026-12-16-r11",
+    "date": "2026-12-16",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country with an Adriatic coastline",
+    "answers": [
+      "Italy",
+      "Albania",
+      "Croatia",
+      [
+        "Bosnia and Herzegovina",
+        "Bosnia"
+      ],
+      "Slovenia",
+      "Montenegro"
+    ],
+    "reject": [
+      "Greece",
+      "Serbia",
+      "Slovakia",
+      "Albany"
+    ],
+    "explanation": "Italy, Slovenia, Croatia, Bosnia and Herzegovina, Montenegro and Albania.",
+    "source": "https://en.wikipedia.org/wiki/Adriatic_Sea",
+    "bankId": "hand-country-with-an-adriatic-coastline",
+    "ease": 53.3
+  },
+  {
+    "id": "2026-12-16-r12",
+    "date": "2026-12-16",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "geography",
+    "question": "A country that borders Paraguay",
+    "answers": [
+      [
+        "Brazil",
+        "BR",
+        "Federative Republic of Brazil",
+        "Brasil",
+        "BRA"
+      ],
+      [
+        "Argentina",
+        "ARG",
+        "Argentine Republic",
+        "AR",
+        "Republic of Argentina",
+        "Republica Argentina"
+      ],
+      [
+        "Bolivia",
+        "Plurinational State of Bolivia",
+        "Republic of Bolivia",
+        "BO",
+        "BOL"
+      ]
+    ],
+    "explanation": "3 neighbours: Brazil, Argentina and Bolivia.",
+    "source": "https://en.wikipedia.org/wiki/Paraguay",
+    "bankId": "borders-paraguay",
+    "ease": 50
+  },
+  {
+    "id": "2026-12-16-r13",
+    "date": "2026-12-16",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "words",
+    "question": "A Shakespeare comedy",
+    "answers": [
+      [
+        "A Midsummer Night's Dream",
+        "Midsummer Night's Dream"
+      ],
+      "The Tempest",
+      [
+        "The Merchant of Venice",
+        "Merchant of Venice"
+      ],
+      "Twelfth Night",
+      "As You Like It",
+      [
+        "The Two Gentlemen of Verona",
+        "Two Gentlemen of Verona"
+      ],
+      [
+        "The Taming of the Shrew",
+        "Taming of the Shrew"
+      ],
+      [
+        "The Comedy of Errors",
+        "Comedy of Errors"
+      ],
+      "Much Ado About Nothing",
+      "Measure for Measure",
+      [
+        "The Winter's Tale",
+        "Winter's Tale"
+      ],
+      [
+        "The Merry Wives of Windsor",
+        "Merry Wives of Windsor"
+      ],
+      "All's Well That Ends Well",
+      "Love's Labour's Lost",
+      "Cymbeline",
+      [
+        "Pericles, Prince of Tyre",
+        "Pericles"
+      ],
+      "The Two Noble Kinsmen"
+    ],
+    "reject": [
+      "Hamlet"
+    ],
+    "explanation": "A Midsummer Night's Dream, Twelfth Night, Much Ado About Nothing and a dozen more.",
+    "source": "https://en.wikipedia.org/wiki/Shakespearean_comedy",
+    "bankId": "hand-shakespeare-comedy",
+    "ease": 48.3
+  },
+  {
+    "id": "2026-12-16-r14",
+    "date": "2026-12-16",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "history",
+    "question": "One of the Seven Wonders of the Ancient World",
+    "answers": [
+      [
+        "Great Pyramid of Giza",
+        "Great Pyramid",
+        "Pyramid of Giza",
+        "Pyramids",
+        "Pyramids of Giza",
+        "Pyramid"
+      ],
+      [
+        "Hanging Gardens of Babylon",
+        "Hanging Gardens"
+      ],
+      [
+        "Lighthouse of Alexandria",
+        "Pharos of Alexandria",
+        "Pharos"
+      ],
+      [
+        "Temple of Artemis",
+        "Temple of Artemis at Ephesus"
+      ],
+      [
+        "Colossus of Rhodes",
+        "Colossus"
+      ],
+      [
+        "Statue of Zeus at Olympia",
+        "Statue of Zeus"
+      ],
+      [
+        "Mausoleum at Halicarnassus",
+        "Mausoleum of Halicarnassus",
+        "Mausoleum"
+      ]
+    ],
+    "reject": [
+      "Great Wall of China",
+      "Taj Mahal",
+      "Colosseum"
+    ],
+    "explanation": "Only the Great Pyramid of Giza still stands.",
+    "source": "https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World",
+    "bankId": "hand-one-of-the-seven-wonders-of-the-ancient-world",
+    "ease": 41.7
+  },
+  {
+    "id": "2026-12-16-r15",
+    "date": "2026-12-16",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "music & film",
+    "question": "An album by Drake",
+    "answers": [
+      "Scorpion",
+      "Take Care",
+      "Views",
+      "Thank Me Later",
+      "Certified Lover Boy",
+      "Nothing Was the Same",
+      "If You're Reading This It's Too Late",
+      "For All the Dogs",
+      "Honestly, Nevermind",
+      "Her Loss",
+      [
+        "More Life",
+        "More Life: A Playlist by October Firm"
+      ],
+      "What a Time to Be Alive",
+      "Dark Lane Demo Tapes",
+      [
+        "Some Sexy Songs 4 U",
+        "$ome $exy $ongs 4 U"
+      ],
+      "So Far Gone",
+      "Iceman",
+      "Comeback Season",
+      "Room for Improvement",
+      "Care Package",
+      "Habibti",
+      "Maid of Honour",
+      [
+        "For All the Dogs Scary Hours Edition",
+        "Scary Hours 3"
+      ],
+      "100 Gigs"
+    ],
+    "explanation": "23 answers, including Scorpion, Take Care, Views, Thank Me Later, Certified Lover Boy, Nothing Was the Same.",
+    "source": "https://en.wikipedia.org/wiki/Drake_(musician)",
+    "bankId": "album-drake-musician",
+    "ease": 36.7
+  },
+  {
+    "id": "2026-12-16-r16",
+    "date": "2026-12-16",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A country that borders Jordan",
+    "answers": [
+      [
+        "Israel",
+        "State of Israel",
+        "IL",
+        "Yisrael",
+        "ISR"
       ],
       [
         "Saudi Arabia",
@@ -221,870 +844,121 @@
         "SY"
       ],
       [
-        "Sudan",
-        "al-Sudan",
-        "as-Sudan",
-        "as-Sūdān",
-        "North Sudan",
-        "Republic of Sudan",
-        "Republic of the Sudan",
-        "Soudan",
-        "SUD",
-        "the Sudan"
-      ],
-      [
-        "Morocco",
-        "al-Maġrib",
-        "Kingdom of Morocco",
-        "Lmaġrib",
-        "Maroc",
-        "Marocco",
-        "MA",
-        "MAR"
-      ],
-      [
-        "Libya",
-        "LBA",
-        "State of Libya",
-        "LBY",
-        "LY"
-      ],
-      [
-        "Lebanon",
-        "Lebanese Republic",
-        "Lubnan",
-        "Republic of Lebanon",
-        "State of Lebanon",
-        "LB",
-        "LBN"
-      ],
-      [
-        "Tunisia",
-        "TUN",
-        "TN",
-        "Republic of Tunisia",
-        "Tunisian Republic"
-      ],
-      [
-        "Somalia",
-        "Federal Republic of Somalia"
-      ],
-      [
-        "United Arab Emirates",
-        "UAE",
-        "ARE",
-        "the Emirates",
-        "the U.A.E.",
-        "the UAE",
-        "U.A.E.",
-        "Emirates",
-        "the United Arab Emirates",
-        "AE"
-      ],
-      [
-        "Chad",
-        "GUM",
-        "CHA",
-        "TD",
-        "Republic of Chad",
-        "TCD"
-      ],
-      [
-        "Yemen",
-        "Rep. Yemen",
-        "Republic of Yemen",
-        "YE",
-        "YEM"
-      ],
-      [
-        "Jordan",
-        "HKJ",
-        "Yarden",
-        "Giordania",
-        "Hashemite Kingdom of Jordan",
-        "ISO 3166-1:JO",
-        "Kingdom of Jordan",
-        "State of Jordan",
-        "JO",
-        "JOR"
-      ],
-      [
-        "Eritrea",
-        "ERI",
-        "Ertrā",
-        "Iritriyā",
-        "State of Eritrea",
-        "ER",
-        "IRI"
-      ],
-      [
-        "Bahrain",
-        "BH",
-        "BAH",
-        "Bahrein Islands",
-        "Dawlat al-Bahrain",
-        "ISO 3166-1:BH",
-        "Kingdom of Bahrain",
-        "Mamlakat al-Baḥrayn",
-        "BHR",
-        "Bahrein"
-      ],
-      [
-        "Mauritania",
-        "Agawej",
-        "Gannaar",
-        "Gànnaar",
-        "Islamic Republic of Mauritania",
-        "Mauretania",
-        "Moritani",
-        "Muritanya",
-        "Murutaane",
-        "MR",
-        "MRT",
-        "MTN"
-      ],
-      [
-        "Kuwait",
-        "State of Kuwait",
-        "KUW",
-        "KW",
-        "KWT"
-      ],
-      [
-        "Djibouti",
-        "DJ",
-        "DJI",
-        "Jabuuti",
-        "Gabuuti",
-        "Jībūtī",
-        "Republic of Djibouti"
-      ],
-      [
-        "Oman",
-        "Uman",
-        "Sultanate of Oman",
-        "OM",
-        "OMN"
-      ],
-      [
-        "Qatar",
-        "State of Qatar",
-        "QA",
-        "QAT"
-      ],
-      [
-        "Comoros",
-        "the Comoros",
-        "KM",
-        "al-Ittiḥād al-Qumurī",
-        "Juzur al-Qamar",
-        "Juzur al-Qumur",
-        "Massiwa ya komori",
-        "ouvoimoja wakomori",
-        "Udzima wa Komori",
-        "Union des Comores",
-        "Union of the Comoros",
-        "COM"
-      ],
-      [
         "Palestine",
         "State of Palestine",
         "PSE"
       ]
     ],
     "reject": [
-      "Iran",
-      "Alberta"
+      "Iran"
     ],
-    "explanation": "25 answers, including Egypt, Algeria, Afghanistan, Saudi Arabia, Iraq, Syria.",
-    "source": "https://en.wikipedia.org/wiki/Arabic",
-    "bankId": "language-arabic",
-    "ease": 80
-  },
-  {
-    "id": "2026-12-16-r07",
-    "date": "2026-12-16",
-    "round": 7,
-    "difficulty": "medium",
-    "category": "geography",
-    "question": "A country on the Scandinavian Peninsula",
-    "answers": [
-      "Finland",
-      "Norway",
-      "Sweden"
-    ],
-    "reject": [
-      "Denmark",
-      "Iceland"
-    ],
-    "explanation": "Norway and Sweden, plus a sliver of Finland.",
-    "source": "https://en.wikipedia.org/wiki/Scandinavian_Peninsula",
-    "bankId": "hand-country-on-the-scandinavian-peninsula",
-    "ease": 76
-  },
-  {
-    "id": "2026-12-16-r08",
-    "date": "2026-12-16",
-    "round": 8,
-    "difficulty": "medium",
-    "category": "sport & games",
-    "question": "An event in the decathlon",
-    "answers": [
-      "Long jump",
-      "High jump",
-      "Pole vault",
-      "Shot put",
-      [
-        "Javelin throw",
-        "Javelin"
-      ],
-      [
-        "Discus throw",
-        "Discus"
-      ],
-      [
-        "100 metres",
-        "100m",
-        "100 m"
-      ],
-      [
-        "400 metres",
-        "400m",
-        "400 m"
-      ],
-      [
-        "1500 metres",
-        "1500m",
-        "1500 m"
-      ],
-      [
-        "110 metres hurdles",
-        "110m hurdles",
-        "Hurdles"
-      ]
-    ],
-    "reject": [
-      "Triple jump",
-      "Hammer"
-    ],
-    "explanation": "Ten events over two days, from the 100 metres to the 1500 metres.",
-    "source": "https://en.wikipedia.org/wiki/Decathlon",
-    "bankId": "hand-event-in-the-decathlon",
-    "ease": 71.7
-  },
-  {
-    "id": "2026-12-16-r09",
-    "date": "2026-12-16",
-    "round": 9,
-    "difficulty": "medium",
-    "category": "sport & games",
-    "question": "A Formula One team in the 2025 season",
-    "answers": [
-      "Ferrari",
-      "Aston Martin",
-      "McLaren",
-      [
-        "Red Bull",
-        "Red Bull Racing"
-      ],
-      [
-        "Racing Bulls",
-        "RB",
-        "VCARB"
-      ],
-      "Mercedes",
-      "Alpine",
-      "Williams",
-      "Haas",
-      [
-        "Sauber",
-        "Kick Sauber",
-        "Stake"
-      ]
-    ],
-    "reject": [
-      "Renault",
-      "Toyota",
-      "Lotus",
-      "Audi"
-    ],
-    "explanation": "10 answers, including Ferrari, Aston Martin, McLaren, Red Bull, Racing Bulls, Mercedes.",
-    "source": "https://en.wikipedia.org/wiki/2025_Formula_One_World_Championship",
-    "bankId": "hand-formula-one-team-in-the-2025-season",
-    "ease": 66.7
-  },
-  {
-    "id": "2026-12-16-r10",
-    "date": "2026-12-16",
-    "round": 10,
-    "difficulty": "medium",
-    "category": "books",
-    "question": "A book by George Orwell",
-    "answers": [
-      [
-        "Nineteen Eighty-Four",
-        "1984"
-      ],
-      [
-        "Animal Farm",
-        "Animal Farm: A Fairy Story",
-        "The Animal Farm"
-      ],
-      "Homage to Catalonia",
-      "Down and Out in Paris and London",
-      "Burmese Days",
-      "Coming Up for Air",
-      "Keep the Aspidistra Flying",
-      "A Clergyman's Daughter",
-      [
-        "Politics and the English Language",
-        "\"Politics and the English Language\""
-      ],
-      "Shooting an Elephant",
-      "A Nice Cup of Tea",
-      "Why I Write",
-      "Notes on Nationalism",
-      "Critical Essays",
-      "Decline of the English Murder",
-      "Inside the Whale and Other Essays"
-    ],
-    "explanation": "16 answers, including Nineteen Eighty-Four, Animal Farm, Homage to Catalonia, Down and Out in Paris and London, Burmese Days, Coming Up for Air.",
-    "source": "https://en.wikipedia.org/wiki/George_Orwell_bibliography",
-    "bankId": "author-george-orwell",
-    "ease": 60
-  },
-  {
-    "id": "2026-12-16-r11",
-    "date": "2026-12-16",
-    "round": 11,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country whose name begins with H",
-    "answers": [
-      [
-        "Hungary",
-        "HU",
-        "HUN"
-      ],
-      [
-        "Vatican City",
-        "Vatican",
-        "Holy See",
-        "VA",
-        "VAT",
-        "Civitas Vaticana",
-        "The Vatican",
-        "Papal State",
-        "Città del Vaticano",
-        "State of Vatican City",
-        "Stato della Città del Vaticano",
-        "Status Civitatis Vaticanae",
-        "Vatican City State"
-      ],
-      [
-        "Honduras",
-        "HN",
-        "HND",
-        "HON",
-        "Honduran Republic",
-        "Republic of Honduras"
-      ],
-      [
-        "Haiti",
-        "Hayti",
-        "HAI",
-        "Ayiti",
-        "Haitian Republic",
-        "Republic of Haiti",
-        "HT",
-        "HTI"
-      ],
-      [
-        "Netherlands",
-        "Kingdom of the Netherlands",
-        "Holland",
-        "The Netherlands",
-        "Koninkrijk der Nederlanden",
-        "Reino Hulandes",
-        "the Netherlands",
-        "NL",
-        "Nederlanden",
-        "NED",
-        "Kingdom of Netherlands"
-      ]
-    ],
-    "reject": [
-      "Honiara"
-    ],
-    "explanation": "Hungary, Vatican City, Honduras, Haiti and Netherlands.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-h",
-    "ease": 55
-  },
-  {
-    "id": "2026-12-16-r12",
-    "date": "2026-12-16",
-    "round": 12,
-    "difficulty": "hard",
-    "category": "ideas & mind",
-    "question": "A month named after a number",
-    "answers": [
-      "October",
-      "November",
-      "December",
-      "September"
-    ],
-    "reject": [
-      "August"
-    ],
-    "explanation": "September to December: seven to ten in Latin, from when the year began in March.",
-    "source": "https://en.wikipedia.org/wiki/Month",
-    "bankId": "hand-month-named-after-a-number",
-    "ease": 48.3
-  },
-  {
-    "id": "2026-12-16-r13",
-    "date": "2026-12-16",
-    "round": 13,
-    "difficulty": "hard",
-    "category": "sport & games",
-    "question": "A Grand Tour in cycling",
-    "answers": [
-      "Tour de France",
-      [
-        "Giro d'Italia",
-        "Giro"
-      ],
-      [
-        "Vuelta a España",
-        "Vuelta",
-        "Tour of Spain"
-      ]
-    ],
-    "explanation": "The Tour de France, the Giro d'Italia and the Vuelta a España.",
-    "source": "https://en.wikipedia.org/wiki/Grand_Tour_(cycling)",
-    "bankId": "hand-grand-tour-in-cycling",
-    "ease": 46.7
-  },
-  {
-    "id": "2026-12-16-r14",
-    "date": "2026-12-16",
-    "round": 14,
-    "difficulty": "hard",
-    "category": "science",
-    "question": "A lobe of the brain",
-    "answers": [
-      [
-        "Occipital lobe",
-        "Occipital"
-      ],
-      [
-        "Frontal lobe",
-        "Frontal"
-      ],
-      [
-        "Parietal lobe",
-        "Parietal"
-      ],
-      [
-        "Temporal lobe",
-        "Temporal"
-      ],
-      [
-        "Insular cortex",
-        "Insula",
-        "Insular lobe"
-      ],
-      [
-        "Limbic lobe",
-        "Limbic"
-      ]
-    ],
-    "reject": [
-      "Cerebellum"
-    ],
-    "explanation": "Frontal, parietal, temporal and occipital, plus the insula and limbic lobe in some schemes.",
-    "source": "https://en.wikipedia.org/wiki/Lobes_of_the_brain",
-    "bankId": "hand-lobe-of-the-brain",
-    "ease": 40
-  },
-  {
-    "id": "2026-12-16-r15",
-    "date": "2026-12-16",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "geography",
-    "question": "A country the Moselle flows through",
-    "answers": [
-      [
-        "France",
-        "FR",
-        "FRA",
-        "French Republic",
-        "Francia",
-        "République française"
-      ],
-      [
-        "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
-      ],
-      [
-        "Luxembourg",
-        "LU",
-        "LUX",
-        "Grand Duchy of Luxembourg",
-        "Luxemburg"
-      ]
-    ],
-    "explanation": "France, Germany and Luxembourg.",
-    "source": "https://en.wikipedia.org/wiki/Moselle",
-    "bankId": "river-moselle",
-    "ease": 36.7
-  },
-  {
-    "id": "2026-12-16-r16",
-    "date": "2026-12-16",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Kendrick Lamar",
-    "answers": [
-      [
-        "To Pimp a Butterfly",
-        "TPAB"
-      ],
-      [
-        "Good Kid, M.A.A.D City",
-        "GKMC"
-      ],
-      [
-        "Damn",
-        "DAMN."
-      ],
-      "Mr. Morale & the Big Steppers",
-      [
-        "Section.80",
-        "Section 80"
-      ],
-      [
-        "GNX",
-        "GN"
-      ],
-      "Untitled Unmastered",
-      [
-        "Black Panther",
-        "Black Panther: The Album"
-      ],
-      "Overly Dedicated",
-      "C4"
-    ],
-    "explanation": "10 answers, including To Pimp a Butterfly, Good Kid, M.A.A.D City, Damn, Mr. Morale & the Big Steppers, Section.80, GNX.",
-    "source": "https://en.wikipedia.org/wiki/Kendrick_Lamar_discography",
-    "bankId": "album-kendrick-lamar",
-    "ease": 31
+    "explanation": "5 neighbours: Israel, Saudi Arabia, Iraq, Syria and Palestine.",
+    "source": "https://en.wikipedia.org/wiki/Jordan",
+    "bankId": "borders-jordan",
+    "ease": 31.7
   },
   {
     "id": "2026-12-16-r17",
     "date": "2026-12-16",
     "round": 17,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders Colorado",
+    "category": "maths & logic",
+    "question": "A Platonic solid",
     "answers": [
       [
-        "Arizona",
-        "AZ",
-        "Ariz.",
-        "Grand Canyon State",
-        "State of Arizona",
-        "The Grand Canyon State",
-        "US-AZ"
+        "Cube",
+        "Hexahedron"
       ],
-      [
-        "Utah",
-        "UT",
-        "Beehive State",
-        "State of Utah",
-        "US-UT",
-        "Mormon State"
-      ],
-      [
-        "Kansas",
-        "KS",
-        "Kan.",
-        "Kans.",
-        "State of Kansas",
-        "Sunflower State",
-        "US-KS"
-      ],
-      [
-        "Oklahoma",
-        "Oklahoma Territory",
-        "OK",
-        "Okla.",
-        "Sooner State",
-        "State of Oklahoma",
-        "The Sooner State",
-        "Territory of Oklahoma",
-        "Ekelahema",
-        "Ogalahoma",
-        "Oklahumma",
-        "Uukaalaasuumaa",
-        "US-OK"
-      ],
-      [
-        "New Mexico",
-        "Land of Enchantment",
-        "N.M.",
-        "N. Mex.",
-        "State of New Mexico",
-        "NM",
-        "US-NM"
-      ],
-      [
-        "Nebraska",
-        "Cornhusker State",
-        "Neb.",
-        "Nebr.",
-        "State of Nebraska",
-        "US-NE",
-        "NE"
-      ],
-      [
-        "Wyoming",
-        "Big Wyoming",
-        "State of Wyoming",
-        "The Cowboy State",
-        "The Equality State",
-        "US-WY",
-        "WY",
-        "Wyo",
-        "Wyo."
-      ]
+      "Tetrahedron",
+      "Dodecahedron",
+      "Octahedron",
+      "Icosahedron"
     ],
-    "explanation": "Arizona, Utah, Kansas, Oklahoma, New Mexico, Nebraska and Wyoming.",
-    "source": "https://en.wikipedia.org/wiki/Colorado",
-    "bankId": "us-border-colorado",
-    "ease": 26.7
+    "reject": [
+      "Sphere",
+      "Pyramid"
+    ],
+    "explanation": "Tetrahedron, cube, octahedron, dodecahedron and icosahedron.",
+    "source": "https://en.wikipedia.org/wiki/Platonic_solid",
+    "bankId": "hand-platonic-solid",
+    "ease": 25
   },
   {
     "id": "2026-12-16-r18",
     "date": "2026-12-16",
     "round": 18,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film starring Eddie Murphy",
+    "category": "food & drink",
+    "question": "An ingredient in a Negroni",
     "answers": [
+      "Gin",
+      "Campari",
       [
-        "Beverly Hills Cop",
-        "Beverly Hills Cop: the Pilot"
-      ],
-      "Coming to America",
-      "Trading Places",
-      "Dreamgirls",
-      "48 Hrs.",
-      [
-        "Beverly Hills Cop II",
-        "Beverly Hills Cop 2"
-      ],
-      "Another 48 Hrs.",
-      "Norbit",
-      [
-        "Beverly Hills Cop III",
-        "Beverly Hills Cop 3"
-      ],
-      [
-        "The Haunted Mansion",
-        "Haunted Mansion"
-      ],
-      [
-        "The Nutty Professor",
-        "Nutty Professor"
-      ],
-      "Tower Heist",
-      "Meet Dave",
-      "Vampire in Brooklyn",
-      "Dr. Dolittle",
-      "I Spy",
-      [
-        "A Thousand Words",
-        "Thousand Words"
-      ],
-      "Lorenzo's Oil",
-      [
-        "The Adventures of Pluto Nash",
-        "Adventures of Pluto Nash"
-      ],
-      "Daddy Day Care",
-      "Dr. Dolittle 2",
-      "Coming 2 America",
-      [
-        "Beverly Hills Cop: Axel F",
-        "Beverly Hills Cop 4",
-        "Beverly Hills Cop",
-        "Axel F"
-      ],
-      "Showtime",
-      "Bowfinger",
-      [
-        "Nutty Professor II: The Klumps",
-        "Nutty Professor 2",
-        "Nutty Professor 2: The Klumps",
-        "Nutty Professor II",
-        "The Klumps"
-      ],
-      "Boomerang",
-      [
-        "The Distinguished Gentleman",
-        "Distinguished Gentleman"
-      ],
-      [
-        "The Golden Child",
-        "Golden Child"
-      ],
-      "Imagine That",
-      "Harlem Nights",
-      "Holy Man",
-      "Metro",
-      "Best Defense",
-      "Dolemite Is My Name",
-      "Life",
-      "You People",
-      "Mr. Church",
-      [
-        "The Pickup",
-        "The Pick Up"
-      ],
-      "Candy Cane Lane",
-      "Far Far Away Idol",
-      [
-        "Saturday Night Live 50th Anniversary Special",
-        "SNL 50",
-        "SNL 50th Anniversary Special",
-        "SNL50"
+        "Sweet vermouth",
+        "Vermouth",
+        "Vermouth rosso"
       ]
     ],
     "reject": [
-      "The Young People",
-      "Dolittle",
-      "A Thousand Acres"
+      "Vodka",
+      "Aperol"
     ],
-    "explanation": "43 answers, including Beverly Hills Cop, Coming to America, Trading Places, Dreamgirls, 48 Hrs., Beverly Hills Cop II.",
-    "source": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
-    "bankId": "actor-eddie-murphy",
-    "ease": 21.7
+    "explanation": "Equal parts gin, Campari and sweet vermouth.",
+    "source": "https://en.wikipedia.org/wiki/Negroni",
+    "bankId": "hand-ingredient-in-a-negroni",
+    "ease": 20
   },
   {
     "id": "2026-12-16-r19",
     "date": "2026-12-16",
     "round": 19,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Lana Del Rey",
+    "category": "science",
+    "question": "A type of quark",
     "answers": [
-      "Born to Die",
-      "Ultraviolence",
+      "Up",
+      "Down",
+      "Charm",
+      "Strange",
       [
-        "Norman Fucking Rockwell!",
-        "NFR!",
-        "Norman F**King Rockwell"
+        "Top",
+        "Truth"
       ],
       [
-        "Lana Del Ray",
-        "Lana Del Ray a.k.a. Lizzy Grant"
-      ],
-      "Lust for Life",
-      "Did You Know That There's a Tunnel Under Ocean Blvd",
-      [
-        "Chemtrails over the Country Club",
-        "COCC",
-        "White Hot Forever"
-      ],
-      "Honeymoon",
-      "Blue Banisters",
-      "Stove",
-      [
-        "Violet Bent Backwards over the Grass",
-        "Violet Bent Backwards Over the Grass"
-      ],
-      [
-        "Born to Die: The Paradise Edition",
-        "Born to Die – The Paradise Edition",
-        "Born to Die",
-        "The Paradise Edition"
+        "Bottom",
+        "Beauty"
       ]
     ],
-    "explanation": "12 answers, including Born to Die, Ultraviolence, Norman Fucking Rockwell!, Lana Del Ray, Lust for Life, Did You Know That There's a Tunnel Under Ocean Blvd.",
-    "source": "https://en.wikipedia.org/wiki/Lana_Del_Rey_discography",
-    "bankId": "album-lana-del-rey",
-    "ease": 13.3
+    "reject": [
+      "Electron",
+      "Neutrino"
+    ],
+    "explanation": "Six flavours: up, down, charm, strange, top and bottom.",
+    "source": "https://en.wikipedia.org/wiki/Quark",
+    "bankId": "hand-type-of-quark",
+    "ease": 16
   },
   {
     "id": "2026-12-16-r20",
     "date": "2026-12-16",
     "round": 20,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film directed by Sam Raimi",
+    "category": "history",
+    "question": "One of Christopher Columbus's three ships in 1492",
     "answers": [
-      "Spider-Man",
-      "Spider-Man 2",
-      "Spider-Man 3",
       [
-        "Doctor Strange in the Multiverse of Madness",
-        "Doctor Strange 2"
+        "Santa María",
+        "Santa Maria"
       ],
       [
-        "The Evil Dead",
-        "Evil Dead"
+        "Niña",
+        "Nina"
       ],
-      "Oz the Great and Powerful",
-      [
-        "The Quick and the Dead",
-        "Quick and the Dead"
-      ],
-      [
-        "Army of Darkness",
-        "Bruce Campbell vs Army of Darkness"
-      ],
-      [
-        "Drag Me to Hell",
-        "Spell"
-      ],
-      [
-        "Evil Dead II",
-        "Evil Dead 2",
-        "Evil Dead 2: Dead by Dawn"
-      ],
-      [
-        "Spider-Man in film",
-        "film adaptations of Spider-Man"
-      ],
-      "Send Help",
-      [
-        "The Gift",
-        "Gift"
-      ],
-      "Darkman",
-      [
-        "A Simple Plan",
-        "Simple Plan"
-      ],
-      "For Love of the Game",
-      "Crimewave",
-      "Within the Woods",
-      "It's Murder!",
-      "The Black Ghiandola",
-      "Clockwork"
+      "Pinta"
     ],
-    "explanation": "21 answers, including Spider-Man, Spider-Man 2, Spider-Man 3, Doctor Strange in the Multiverse of Madness, The Evil Dead, Oz the Great and Powerful.",
-    "source": "https://en.wikipedia.org/wiki/Sam_Raimi",
-    "bankId": "director-sam-raimi",
-    "ease": 11
+    "explanation": "The Santa María, the Niña and the Pinta.",
+    "source": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus",
+    "bankId": "hand-one-of-christopher-columbuss-three-ships-in-1492",
+    "ease": 9.3
   }
 ]

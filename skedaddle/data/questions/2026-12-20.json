@@ -4,492 +4,160 @@
     "date": "2026-12-20",
     "round": 1,
     "difficulty": "easy",
-    "category": "science",
-    "question": "One of the five senses",
+    "category": "ideas & mind",
+    "question": "An app owned by Meta",
     "answers": [
+      "Facebook",
+      "Instagram",
+      "WhatsApp",
       [
-        "Taste",
-        "Gustation"
+        "Messenger",
+        "Facebook Messenger"
       ],
-      [
-        "Hearing",
-        "Sound"
-      ],
-      [
-        "Touch",
-        "Feeling"
-      ],
-      [
-        "Sight",
-        "Vision",
-        "Seeing"
-      ],
-      [
-        "Smell",
-        "Olfaction"
-      ]
+      "Threads"
     ],
-    "explanation": "Sight, hearing, smell, taste and touch, the traditional five.",
-    "source": "https://en.wikipedia.org/wiki/Sense",
-    "bankId": "hand-one-of-the-five-senses",
-    "ease": 99
+    "reject": [
+      "TikTok",
+      "Snapchat",
+      "Twitter",
+      "X"
+    ],
+    "explanation": "Facebook, Instagram, WhatsApp, Messenger and Threads.",
+    "source": "https://en.wikipedia.org/wiki/Meta_Platforms",
+    "bankId": "hand-app-owned-by-meta",
+    "ease": 94.3
   },
   {
     "id": "2026-12-20-r02",
     "date": "2026-12-20",
     "round": 2,
     "difficulty": "easy",
-    "category": "history",
-    "question": "A British monarch since 1900",
+    "category": "sport & games",
+    "question": "A country that plays Test cricket",
     "answers": [
-      "Elizabeth II",
-      [
-        "Charles III",
-        "King Charles"
-      ],
-      "George VI",
-      "George V",
-      "Edward VIII",
-      "Edward VII",
-      [
-        "Victoria",
-        "Queen Victoria"
-      ]
+      "India",
+      "Australia",
+      "South Africa",
+      "Afghanistan",
+      "Pakistan",
+      "New Zealand",
+      "Bangladesh",
+      "England",
+      "Zimbabwe",
+      "Sri Lanka",
+      "Ireland",
+      "West Indies"
     ],
     "reject": [
-      "Elizabeth I",
-      "George III"
+      "Scotland",
+      "Netherlands",
+      "Kenya"
     ],
-    "explanation": "Victoria (until 1901), Edward VII, George V, Edward VIII, George VI, Elizabeth II and Charles III.",
-    "source": "https://en.wikipedia.org/wiki/List_of_British_monarchs",
-    "bankId": "hand-british-monarch-since-1900",
-    "ease": 94.7
+    "explanation": "12 answers, including India, Australia, South Africa, Afghanistan, Pakistan, New Zealand.",
+    "source": "https://en.wikipedia.org/wiki/Test_cricket",
+    "bankId": "hand-country-that-plays-test-cricket",
+    "ease": 93
   },
   {
     "id": "2026-12-20-r03",
     "date": "2026-12-20",
     "round": 3,
     "difficulty": "easy",
-    "category": "history",
-    "question": "A Conservative prime minister since 1979",
+    "category": "words",
+    "question": "A country where Russian is an official language",
     "answers": [
       [
-        "Margaret Thatcher",
-        "Thatcher"
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
       ],
       [
-        "David Cameron",
-        "Cameron"
+        "Belarus",
+        "White Russia",
+        "Belorussia",
+        "Bielaruś",
+        "Bielorussia",
+        "Byeloruss",
+        "Byelorussia",
+        "Republic of Belarus",
+        "Respublika Belarus'",
+        "Respublika Bielaruś",
+        "White Ruthenia",
+        "BLR",
+        "BY"
       ],
       [
-        "Boris Johnson",
-        "Johnson"
+        "Kazakhstan",
+        "KZ",
+        "Republic of Kazakhstan",
+        "Republic of Qazaqstan",
+        "KAZ",
+        "Qazaqstan"
       ],
       [
-        "Theresa May",
-        "May"
-      ],
-      [
-        "Rishi Sunak",
-        "Sunak"
-      ],
-      [
-        "Liz Truss",
-        "Truss"
-      ],
-      [
-        "John Major",
-        "Major"
+        "Kyrgyzstan",
+        "KG",
+        "Kyrgyz Republic",
+        "KGZ"
       ]
     ],
-    "reject": [
-      "Tony Blair",
-      "Gordon Brown",
-      "Kemi Badenoch"
-    ],
-    "explanation": "Margaret Thatcher, David Cameron, Boris Johnson, Theresa May, Rishi Sunak, Liz Truss and John Major.",
-    "source": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_the_United_Kingdom",
-    "bankId": "hand-conservative-prime-minister-since-1979",
-    "ease": 90.7
+    "explanation": "Russia, Belarus, Kazakhstan and Kyrgyzstan.",
+    "source": "https://en.wikipedia.org/wiki/Russian_language",
+    "bankId": "language-russian",
+    "ease": 91.7
   },
   {
     "id": "2026-12-20-r04",
     "date": "2026-12-20",
     "round": 4,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A country that has hosted the men's FIFA World Cup",
+    "category": "maths & logic",
+    "question": "An average in statistics",
     "answers": [
-      "France",
-      [
-        "United States",
-        "USA",
-        "US",
-        "America"
-      ],
-      "Russia",
-      "Japan",
-      "Italy",
-      [
-        "Germany",
-        "West Germany"
-      ],
-      "Mexico",
-      "Canada",
-      "Spain",
-      "Brazil",
-      "Switzerland",
-      "Chile",
-      "Argentina",
-      "Sweden",
-      "South Africa",
-      [
-        "South Korea",
-        "Korea"
-      ],
-      [
-        "England",
-        "United Kingdom",
-        "UK"
-      ],
-      "Uruguay",
-      "Qatar"
+      "Median",
+      "Mean",
+      "Mode"
     ],
     "reject": [
-      "Australia"
+      "Range"
     ],
-    "explanation": "From Uruguay in 1930 to Canada, Mexico and the US in 2026.",
-    "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup_hosts",
-    "bankId": "hand-country-that-has-hosted-the-mens-fifa-world-cup",
-    "ease": 89
+    "explanation": "Mean, median and mode.",
+    "source": "https://en.wikipedia.org/wiki/Central_tendency",
+    "bankId": "hand-average-in-statistics",
+    "ease": 90
   },
   {
     "id": "2026-12-20-r05",
     "date": "2026-12-20",
     "round": 5,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A member country of NATO",
+    "category": "history",
+    "question": "One of the Axis powers in the Second World War",
     "answers": [
-      [
-        "Turkey",
-        "Türkiye",
-        "Turkiye",
-        "TR",
-        "Republic of Turkey",
-        "Republic of Türkiye",
-        "TUR"
-      ],
-      [
-        "France",
-        "FR",
-        "FRA",
-        "French Republic",
-        "Francia",
-        "République française"
-      ],
-      [
-        "United States",
-        "USA",
-        "US",
-        "America",
-        "United States of America",
-        "the United States",
-        "the USA",
-        "the States",
-        "the U.S.",
-        "the U.S. of A",
-        "the U.S. of America",
-        "Murica",
-        "Merica",
-        "U.S.A.",
-        "the U.S.A.",
-        "the United States of America",
-        "the US",
-        "the US of A",
-        "the US of America",
-        "U. S.",
-        "U. S. A.",
-        "U.S. of America",
-        "US of A",
-        "US of America",
-        "U.S.",
-        "EUA",
-        "'Murica"
-      ],
-      [
-        "Italy",
-        "Italia",
-        "ITA",
-        "Italian Republic",
-        "Republic of Italy",
-        "IT"
-      ],
+      "Japan",
+      "Italy",
       [
         "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
+        "Nazi Germany"
       ],
-      [
-        "Finland",
-        "Suomi",
-        "Finnia",
-        "Land of Thousand Lakes",
-        "Republic of Finland",
-        "Republiken Finland",
-        "Suomen tasavalta",
-        "FI",
-        "FIN"
-      ],
-      [
-        "Canada",
-        "CA",
-        "CAN"
-      ],
-      [
-        "Spain",
-        "ES",
-        "Kingdom of Spain",
-        "ESP"
-      ],
-      [
-        "United Kingdom",
-        "UK",
-        "Britain",
-        "Great Britain",
-        "Northern Ireland",
-        "GB",
-        "GBR",
-        "G. B.",
-        "G. B. R.",
-        "G.B.",
-        "G.B.R.",
-        "U. K.",
-        "U.K.",
-        "the UK",
-        "the United Kingdom",
-        "G B",
-        "Great Britain and Northern Ireland",
-        "U K"
-      ],
-      [
-        "Norway",
-        "NOR",
-        "NO",
-        "Kingdom of Norway"
-      ],
-      [
-        "Poland",
-        "POL",
-        "Polonia",
-        "Republic of Poland",
-        "PL"
-      ],
-      [
-        "Albania",
-        "AL",
-        "Republic of Albania",
-        "People's Republic of Albania",
-        "People's Socialist Republic of Albania",
-        "Republika Popullore e Shqiperise",
-        "Republika Popullore Socialiste e Shqiperise",
-        "Shqipërisë",
-        "ALB",
-        "Republika e Shqipërisë"
-      ],
-      [
-        "Belgium",
-        "BEL",
-        "BE",
-        "Kingdom of Belgium"
-      ],
-      [
-        "Greece",
-        "GR",
-        "Hellas",
-        "Hellenic Republic",
-        "Greek Republic",
-        "GRC",
-        "GRE",
-        "Ellada"
-      ],
-      [
-        "Portugal",
-        "República Portuguesa",
-        "POR",
-        "Portuguese Republic",
-        "PT",
-        "PRT"
-      ],
-      [
-        "Sweden",
-        "Kingdom of Sweden",
-        "SE",
-        "Swedish Kingdom",
-        "SWE"
-      ],
-      [
-        "Denmark",
-        "DEK",
-        "DK",
-        "DNK",
-        "Danmark",
-        "Dania",
-        "TAN",
-        "DEN",
-        "Danemark",
-        "Denmark proper",
-        "metropolitan Denmark"
-      ],
-      [
-        "Bulgaria",
-        "Republic of Bulgaria",
-        "BG",
-        "BGR",
-        "BUL",
-        "Bulgarian Republic"
-      ],
-      [
-        "Hungary",
-        "HU",
-        "HUN"
-      ],
-      [
-        "Croatia",
-        "RH",
-        "HR",
-        "Republic of Croatia",
-        "CRO",
-        "HRV"
-      ],
-      [
-        "Iceland",
-        "Ysland",
-        "Icelandic republic",
-        "Isl.",
-        "Republic of Iceland",
-        "IS",
-        "ISL"
-      ],
-      [
-        "Czech Republic",
-        "Czechia",
-        "Česká republika",
-        "CZ",
-        "CZE",
-        "CZR",
-        "the Czech Republic"
-      ],
-      [
-        "Estonia",
-        "Estland",
-        "Eesti Vabariik",
-        "Republic of Estonia",
-        "EE",
-        "EST",
-        "Eesti"
-      ],
-      [
-        "Lithuania",
-        "LT",
-        "LTU",
-        "Lietuvos Respublika",
-        "LR",
-        "Republic of Lithuania"
-      ],
-      [
-        "Romania",
-        "Roumania",
-        "Rumania",
-        "RO",
-        "ROU",
-        "Ro",
-        "România"
-      ],
-      [
-        "Slovakia",
-        "SVK",
-        "SK",
-        "SR",
-        "Slovak Republic"
-      ],
-      [
-        "Latvia",
-        "LAT",
-        "LV",
-        "Latveja",
-        "Latvejas Republika",
-        "Latvian Republic",
-        "Latvija",
-        "Latvijas Republika",
-        "Leţmо̄",
-        "Leţmо̄ Vabāmо̄",
-        "Republic of Latvia",
-        "LVA"
-      ],
-      [
-        "Luxembourg",
-        "LU",
-        "LUX",
-        "Grand Duchy of Luxembourg",
-        "Luxemburg"
-      ],
-      [
-        "Slovenia",
-        "SI",
-        "Slovenija",
-        "Republika Slovenija",
-        "Republic of Slovenia",
-        "SLO",
-        "SVN"
-      ],
-      [
-        "North Macedonia",
-        "Macedonia",
-        "NM",
-        "MK",
-        "Makedonia",
-        "MKD",
-        "Former Yugoslav Republic of Macedonia",
-        "FYR Macedonia",
-        "Republic of Macedonia",
-        "Republic of North Macedonia"
-      ],
-      [
-        "Montenegro",
-        "Republic of Montenegro",
-        "ME",
-        "MNE",
-        "Cernogoria"
-      ],
-      [
-        "Netherlands",
-        "Kingdom of the Netherlands",
-        "Holland",
-        "The Netherlands",
-        "Koninkrijk der Nederlanden",
-        "Reino Hulandes",
-        "the Netherlands",
-        "NL",
-        "Nederlanden",
-        "NED",
-        "Kingdom of Netherlands"
-      ]
+      "Finland",
+      "Bulgaria",
+      "Hungary",
+      "Croatia",
+      "Thailand",
+      "Romania",
+      "Slovakia"
     ],
     "reject": [
-      "Ireland",
-      "Africa",
-      "England",
-      "Albany"
+      "Austria",
+      "Spain"
     ],
-    "explanation": "32 answers, including Turkey, France, United States, Italy, Germany, Finland.",
-    "source": "https://en.wikipedia.org/wiki/NATO",
-    "bankId": "org-a-member-country-of-nato",
-    "ease": 84
+    "explanation": "Germany, Italy and Japan, plus Hungary, Romania, Bulgaria and others.",
+    "source": "https://en.wikipedia.org/wiki/Axis_powers",
+    "bankId": "hand-one-of-the-axis-powers-in-the-second-world-war",
+    "ease": 83.3
   },
   {
     "id": "2026-12-20-r06",
@@ -531,22 +199,81 @@
     "date": "2026-12-20",
     "round": 7,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A magnetic element",
+    "category": "geography",
+    "question": "A country that borders Poland",
     "answers": [
-      "Iron",
-      "Cobalt",
-      "Nickel"
+      [
+        "Russia",
+        "Russian Federation",
+        "RU",
+        "RF",
+        "RUS"
+      ],
+      [
+        "Germany",
+        "Federal Republic of Germany",
+        "FRG",
+        "BRD",
+        "DE",
+        "DEU",
+        "GER"
+      ],
+      [
+        "Ukraine",
+        "Ukrainia",
+        "Ukraina",
+        "Ukr.",
+        "Ukraïna",
+        "UA",
+        "UKR"
+      ],
+      [
+        "Belarus",
+        "White Russia",
+        "Belorussia",
+        "Bielaruś",
+        "Bielorussia",
+        "Byeloruss",
+        "Byelorussia",
+        "Republic of Belarus",
+        "Respublika Belarus'",
+        "Respublika Bielaruś",
+        "White Ruthenia",
+        "BLR",
+        "BY"
+      ],
+      [
+        "Czech Republic",
+        "Czechia",
+        "Česká republika",
+        "CZ",
+        "CZE",
+        "CZR",
+        "the Czech Republic"
+      ],
+      [
+        "Lithuania",
+        "LT",
+        "LTU",
+        "Lietuvos Respublika",
+        "LR",
+        "Republic of Lithuania"
+      ],
+      [
+        "Slovakia",
+        "SVK",
+        "SK",
+        "SR",
+        "Slovak Republic"
+      ]
     ],
     "reject": [
-      "Copper",
-      "Aluminium",
-      "Steel"
+      "Slovenia"
     ],
-    "explanation": "Iron, nickel and cobalt.",
-    "source": "https://en.wikipedia.org/wiki/Ferromagnetism",
-    "bankId": "hand-magnetic-element",
-    "ease": 75
+    "explanation": "7 neighbours: Russia, Germany, Ukraine, Belarus, Czech Republic, Lithuania and Slovakia.",
+    "source": "https://en.wikipedia.org/wiki/Poland",
+    "bankId": "borders-poland",
+    "ease": 77.3
   },
   {
     "id": "2026-12-20-r08",
@@ -574,245 +301,121 @@
     "date": "2026-12-20",
     "round": 9,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A member of the Beatles",
+    "category": "science",
+    "question": "A form of pure carbon",
     "answers": [
+      "Diamond",
+      "Graphite",
+      "Graphene",
       [
-        "John Lennon",
-        "John Winston Lennon",
-        "John Winston Ono Lennon",
-        "John Ono Lennon",
-        "Lennon"
+        "Fullerene",
+        "Buckminsterfullerene",
+        "Buckyball",
+        "Buckyballs"
       ],
       [
-        "Paul McCartney",
-        "James McCartney",
-        "Macca",
-        "James Paul McCartney",
-        "Paul Ramon",
-        "Sir James Paul McCartney",
-        "Ian Iachimoe",
-        "Sir Paul McCartney",
-        "Apollo C. Vermouth",
-        "McCartney"
+        "Carbon nanotube",
+        "Nanotube",
+        "Nanotubes"
       ],
-      [
-        "George Harrison",
-        "George O'Hara",
-        "Carl Harrison",
-        "Nelson Wilbury",
-        "Spike Wilbury",
-        "George O'Hara Smith",
-        "George O'Hara-Smith",
-        "George Harold Harrison",
-        "Harrison"
-      ],
-      [
-        "Ringo Starr",
-        "Richard Starkey",
-        "Richard Henry Parkin Starkey",
-        "Starr"
-      ],
-      [
-        "Pete Best",
-        "Peter Best",
-        "Randolph Peter Best",
-        "Randolph Peter Scanland",
-        "Best"
-      ],
-      [
-        "Stuart Sutcliffe",
-        "S. Sutcliffe",
-        "Stuart Fergusson Victor Sutcliffe",
-        "Sutcliffe"
-      ],
-      [
-        "Chas Newby",
-        "Charles Newby",
-        "Newby"
-      ],
-      [
-        "Tommy Moore",
-        "Thomas Henry Moore",
-        "Moore"
-      ]
+      "Lonsdaleite",
+      "Amorphous carbon"
     ],
     "reject": [
-      "Tony Moore",
-      "Paul Simon"
+      "Coal",
+      "Steel"
     ],
-    "explanation": "John Lennon, Paul McCartney, George Harrison, Ringo Starr, Pete Best, Stuart Sutcliffe, Chas Newby and Tommy Moore.",
-    "source": "https://en.wikipedia.org/wiki/The_Beatles",
-    "bankId": "band-the-beatles",
-    "ease": 63.3
+    "explanation": "Diamond, Graphite, Graphene, Fullerene, Carbon nanotube, Lonsdaleite and Amorphous carbon.",
+    "source": "https://en.wikipedia.org/wiki/Allotropes_of_carbon",
+    "bankId": "hand-form-of-pure-carbon",
+    "ease": 68.3
   },
   {
     "id": "2026-12-20-r10",
     "date": "2026-12-20",
     "round": 10,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "A film starring Jennifer Lawrence",
+    "category": "words",
+    "question": "A Celtic language",
     "answers": [
+      "Scottish Gaelic",
       [
-        "The Hunger Games",
-        "Hunger Games"
+        "Irish",
+        "Irish Gaelic",
+        "Gaelic"
       ],
-      [
-        "X-Men: Days of Future Past",
-        "Days of Future Past"
-      ],
-      "Silver Linings Playbook",
-      "American Hustle",
-      "X-Men: Apocalypse",
-      [
-        "X-Men: First Class",
-        "First Class"
-      ],
-      [
-        "The Hunger Games: Catching Fire",
-        "Hunger Games: Catching Fire",
-        "The Hunger Games",
-        "Catching Fire"
-      ],
-      "Passengers",
-      "Don't Look Up",
-      [
-        "Dark Phoenix",
-        "X-Men Dark Phoenix",
-        "X-Men: Dark Phoenix"
-      ],
-      [
-        "The Hunger Games: Mockingjay – Part 1",
-        "Hunger Games: Mockingjay – Part 1",
-        "Mockingjay Part 1",
-        "The Hunger Games",
-        "Mockingjay – Part 1"
-      ],
-      [
-        "The Hunger Games: Mockingjay – Part 2",
-        "Hunger Games: Mockingjay – Part 2",
-        "Mockingjay Part 2",
-        "The Hunger Games",
-        "Mockingjay – Part 2"
-      ],
-      "Joy",
-      [
-        "Mother!",
-        "Mother"
-      ],
-      "Winter's Bone",
-      "Red Sparrow",
-      "No Hard Feelings",
-      "Serena",
-      "Die My Love",
-      "House at the End of the Street",
-      "Like Crazy",
-      [
-        "The Beaver",
-        "Beaver"
-      ],
-      "Causeway",
-      [
-        "The Burning Plain",
-        "Burning Plain"
-      ],
-      [
-        "The Poker House",
-        "Poker House"
-      ],
-      "Garden Party",
-      "What Happens at Night",
-      [
-        "The Devil You Know",
-        "Devil You Know"
-      ],
-      [
-        "Dior and I",
-        "Dior et moi"
-      ]
+      "Welsh",
+      "Breton",
+      "Cornish",
+      "Manx"
     ],
     "reject": [
-      "Catchfire"
+      "Basque",
+      "Scots"
     ],
-    "explanation": "29 answers, including The Hunger Games, X-Men: Days of Future Past, Silver Linings Playbook, American Hustle, X-Men: Apocalypse, X-Men: First Class.",
-    "source": "https://en.wikipedia.org/wiki/Jennifer_Lawrence",
-    "bankId": "actor-jennifer-lawrence",
-    "ease": 58.3
+    "explanation": "Scottish Gaelic, Irish, Welsh, Breton, Cornish and Manx.",
+    "source": "https://en.wikipedia.org/wiki/Celtic_languages",
+    "bankId": "hand-celtic-language",
+    "ease": 60.7
   },
   {
     "id": "2026-12-20-r11",
     "date": "2026-12-20",
     "round": 11,
     "difficulty": "hard",
-    "category": "science",
-    "question": "A layer of Earth's atmosphere",
+    "category": "geography",
+    "question": "A sea that borders Greece",
     "answers": [
-      "Troposphere",
-      "Stratosphere",
-      "Mesosphere",
-      "Ionosphere",
-      "Thermosphere",
-      "Exosphere"
+      [
+        "Mediterranean Sea",
+        "Mediterranean"
+      ],
+      [
+        "Aegean Sea",
+        "Aegean"
+      ],
+      [
+        "Ionian Sea",
+        "Ionian"
+      ],
+      [
+        "Sea of Crete",
+        "Cretan Sea"
+      ],
+      "Libyan Sea",
+      "Myrtoan Sea"
     ],
     "reject": [
-      "Biosphere",
-      "Lithosphere"
+      "Adriatic",
+      "Black Sea"
     ],
-    "explanation": "Troposphere, stratosphere, mesosphere, thermosphere and exosphere.",
-    "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
-    "bankId": "hand-layer-of-earths-atmosphere",
-    "ease": 56.7
+    "explanation": "Mediterranean Sea, Aegean Sea, Ionian Sea, Sea of Crete, Libyan Sea and Myrtoan Sea.",
+    "source": "https://en.wikipedia.org/wiki/Geography_of_Greece",
+    "bankId": "hand-sea-that-borders-greece",
+    "ease": 53.3
   },
   {
     "id": "2026-12-20-r12",
     "date": "2026-12-20",
     "round": 12,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "An actor who has played Superman",
+    "category": "ideas & mind",
+    "question": "One of the five books of the Torah",
     "answers": [
-      [
-        "Henry Cavill",
-        "Cavill"
-      ],
-      [
-        "Christopher Reeve",
-        "Reeve"
-      ],
-      [
-        "Tom Welling",
-        "Welling"
-      ],
-      [
-        "Brandon Routh",
-        "Routh"
-      ],
-      [
-        "Tyler Hoechlin",
-        "Hoechlin"
-      ],
-      [
-        "Dean Cain",
-        "Cain"
-      ],
-      [
-        "David Corenswet",
-        "Corenswet"
-      ],
-      [
-        "George Reeves",
-        "Reeves"
-      ],
-      "Kirk Alyn"
+      "Genesis",
+      "Exodus",
+      "Leviticus",
+      "Numbers",
+      "Deuteronomy"
     ],
     "reject": [
-      "Ben Affleck"
+      "Joshua",
+      "Psalms"
     ],
-    "explanation": "Reeve, Routh, Cavill and Corenswet in film; Reeves, Cain, Welling and Hoechlin on TV.",
-    "source": "https://en.wikipedia.org/wiki/Superman_(franchise)",
-    "bankId": "hand-actor-who-has-played-superman",
-    "ease": 48.3
+    "explanation": "Genesis, Exodus, Leviticus, Numbers and Deuteronomy.",
+    "source": "https://en.wikipedia.org/wiki/Torah",
+    "bankId": "hand-one-of-the-five-books-of-the-torah",
+    "ease": 50
   },
   {
     "id": "2026-12-20-r13",
@@ -820,153 +423,266 @@
     "round": 13,
     "difficulty": "hard",
     "category": "sport & games",
-    "question": "A place that has hosted the Winter Olympics",
+    "question": "A Wimbledon women's singles champion of the 2000s",
     "answers": [
-      "Beijing",
-      "Oslo",
       [
-        "Milan",
-        "Milano"
-      ],
-      "Sarajevo",
-      "Vancouver",
-      "Sochi",
-      [
-        "Turin",
-        "Torino"
-      ],
-      "Sapporo",
-      "Salt Lake City",
-      "Innsbruck",
-      "Calgary",
-      "Grenoble",
-      "Chamonix",
-      [
-        "Cortina d'Ampezzo",
-        "Cortina"
-      ],
-      "Albertville",
-      "Lillehammer",
-      [
-        "St. Moritz",
-        "St Moritz",
-        "Saint Moritz"
+        "Serena Williams",
+        "Serena"
       ],
       [
-        "Garmisch-Partenkirchen",
-        "Garmisch"
+        "Maria Sharapova",
+        "Sharapova"
       ],
-      "Lake Placid",
       [
-        "Squaw Valley",
-        "Palisades Tahoe"
+        "Venus Williams",
+        "Venus"
       ],
-      "Nagano",
-      "Pyeongchang"
+      [
+        "Amélie Mauresmo",
+        "Mauresmo",
+        "Amelie Mauresmo"
+      ]
     ],
     "reject": [
-      "Davos",
-      "Zermatt"
+      "Williams"
     ],
-    "explanation": "From Chamonix in 1924 to Milan and Cortina in 2026.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities",
-    "bankId": "hand-place-that-has-hosted-the-winter-olympics",
-    "ease": 41.7
+    "explanation": "Venus Williams (five), Serena Williams (three), Sharapova and Mauresmo.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wimbledon_ladies'_singles_champions",
+    "bankId": "hand-wimbledon-womens-singles-champion-of-the-2000s",
+    "ease": 43.3
   },
   {
     "id": "2026-12-20-r14",
     "date": "2026-12-20",
     "round": 14,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Emma Stone",
+    "category": "books",
+    "question": "A book by Agatha Christie",
     "answers": [
       [
-        "La La Land",
-        "LaLa Land",
-        "LaLaLand"
-      ],
-      "Birdman",
-      [
-        "The Amazing Spider-Man",
-        "Amazing Spider-Man"
+        "And Then There Were None",
+        "Ten Little Niggers",
+        "Ten Little Indians"
       ],
       [
-        "The Amazing Spider-Man 2",
-        "Amazing Spider-Man 2",
-        "The Amazing Spider-Man 2: Rise of Electro"
+        "Murder on the Orient Express",
+        "Murder in the Calais Coach"
       ],
       [
-        "The Help",
-        "Help"
-      ],
-      "Zombieland",
-      "Cruella",
-      "Poor Things",
-      "The Favourite",
-      "Superbad",
-      [
-        "Crazy, Stupid, Love",
-        "Crazy, Stupid, Love."
-      ],
-      "Friends with Benefits",
-      "Gangster Squad",
-      "Easy A",
-      [
-        "Zombieland: Double Tap",
-        "Zombieland 2",
-        "Zombieland 2: Double Tap",
-        "Zombieland Too",
-        "Double Tap"
-      ],
-      "Bugonia",
-      "Ghosts of Girlfriends Past",
-      "Magic in the Moonlight",
-      "Movie 43",
-      [
-        "The House Bunny",
-        "House Bunny"
-      ],
-      "Aloha",
-      "Irrational Man",
-      "Battle of the Sexes",
-      [
-        "Kinds of Kindness",
-        "And"
+        "The Murder of Roger Ackroyd",
+        "Who Killed Ackroyd?",
+        "Murder of Roger Ackroyd"
       ],
       [
-        "Spider-Man in film",
-        "film adaptations of Spider-Man"
+        "The Mysterious Affair at Styles",
+        "Mysterious Affair at Styles"
       ],
-      "Marmaduke",
+      "Death on the Nile",
       [
-        "The Rocker",
-        "Rocker"
+        "The Mousetrap",
+        "Mousetrap"
       ],
-      "Eddington",
-      "Paper Man",
       [
-        "Popstar: Never Stop Never Stopping",
-        "Popstar",
-        "Conner4real",
-        "Never Stop Never Stopping",
-        "Popstar Never Stop Never Stopping"
+        "The A.B.C. Murders",
+        "ABC Murders",
+        "The ABC Murders",
+        "A.B.C. Murders"
       ],
-      "The Catch",
+      "The Murder at the Vicarage",
+      "A Murder Is Announced",
+      "The Mystery of the Blue Train",
+      "Elephants Can Remember",
+      "The Body in the Library",
       [
-        "Saturday Night Live 50th Anniversary Special",
-        "SNL 50",
-        "SNL 50th Anniversary Special",
-        "SNL50"
-      ]
+        "Curtain: Poirot's Last Case",
+        "Curtain",
+        "Poirot's Last Case"
+      ],
+      [
+        "Lord Edgware Dies",
+        "Thirteen At Dinner"
+      ],
+      [
+        "Dumb Witness",
+        "Murder At Littlegreen House",
+        "Mystery At Littlegreen House",
+        "Poirot Loses a Client"
+      ],
+      [
+        "Death in the Clouds",
+        "Death in the Air"
+      ],
+      "Murder in Mesopotamia",
+      [
+        "After the Funeral",
+        "Murder at the Gallop",
+        "Funerals are Fatal"
+      ],
+      [
+        "Five Little Pigs",
+        "Murder in Retrospect"
+      ],
+      "Cards on the Table",
+      "The Big Four",
+      "Evil Under the Sun",
+      "Appointment with Death",
+      "Cat Among the Pigeons",
+      "Sad Cypress",
+      [
+        "Hercule Poirot's Christmas",
+        "Murder for Christmas"
+      ],
+      [
+        "The Murder on the Links",
+        "Murder on the Links",
+        "The Girl with the Anxious Eyes"
+      ],
+      [
+        "4:50 from Paddington",
+        "4.50 from Paddington",
+        "What Mrs. McGillicuddy Saw!"
+      ],
+      "Crooked House",
+      "Sleeping Murder",
+      [
+        "Three Act Tragedy",
+        "Murder in Three Acts"
+      ],
+      [
+        "The Mirror Crack'd from Side to Side",
+        "The Mirror Crack'd"
+      ],
+      "The Clocks",
+      "The Hollow",
+      "The Man in the Brown Suit",
+      "A Pocket Full of Rye",
+      [
+        "They Do It with Mirrors",
+        "Murder with Mirrors",
+        "They Do It with Mirrors/Murder with Mirrors"
+      ],
+      [
+        "The Sittaford Mystery",
+        "The Murder At Hazelmoor"
+      ],
+      "One, Two, Buckle My Shoe",
+      "At Bertram's Hotel",
+      "A Caribbean Mystery",
+      "Sparkling Cyanide",
+      "Peril at End House",
+      "Dead Man's Folly",
+      "The Moving Finger",
+      [
+        "Taken at the Flood",
+        "There is a Tide"
+      ],
+      [
+        "Why Didn't They Ask Evans?",
+        "The Boomerang Clue"
+      ],
+      "The Seven Dials Mystery",
+      "The Secret Adversary",
+      "Third Girl",
+      "Murder Is Easy",
+      [
+        "The Thirteen Problems",
+        "The Thursday Club Murders"
+      ],
+      [
+        "Murder in the Mews",
+        "Dead Man's Mirror"
+      ],
+      "N or M?",
+      "The Secret of Chimneys",
+      "Hallowe'en Party",
+      [
+        "The Labours of Hercules",
+        "The Labors of Hercules"
+      ],
+      "Mrs McGinty's Dead",
+      "Towards Zero",
+      "Hickory Dickory Dock",
+      "The Pale Horse",
+      "Nemesis",
+      "Endless Night",
+      "Ordeal by Innocence",
+      "Destination Unknown",
+      "Poirot Investigates",
+      "By the Pricking of My Thumbs",
+      "The Adventure of the Christmas Pudding",
+      "Postern of Fate",
+      "Poirot's Early Cases",
+      [
+        "The Hound of Death",
+        "The Hound of Death and Other Stories"
+      ],
+      "The Mysterious Mr Quin",
+      "They Came to Baghdad",
+      "Passenger to Frankfurt",
+      "The Listerdale Mystery",
+      "Partners in Crime",
+      "Parker Pyne Investigates",
+      [
+        "While the Light Lasts and Other Stories",
+        "While the Lights Last and Other Stories"
+      ],
+      "Miss Marple's Final Cases and Two Other Stories",
+      "Three Blind Mice and Other Stories",
+      "The Regatta Mystery",
+      "The Unexpected Guest",
+      "The Floating Admiral",
+      "Problem at Pollensa Bay and Other Stories",
+      "Black Coffee",
+      "Double Sin and Other Stories",
+      "Witness for the Prosecution",
+      [
+        "The Witness for the Prosecution and Other Stories",
+        "Witness for the Prosecution and Other Stories"
+      ],
+      "Absent in the Spring",
+      "A Daughter's a Daughter",
+      "The Under Dog and Other Stories",
+      "Spider's Web",
+      "Akhnaton",
+      "Unfinished Portrait",
+      "Fiddlers Three",
+      [
+        "The Harlequin Tea Set",
+        "The Harlequin Tea Set and Other Stories"
+      ],
+      "Verdict",
+      [
+        "The Witness for the Prosecution",
+        "Witness for the Prosecution"
+      ],
+      "The Golden Ball and Other Stories",
+      [
+        "Murder on the Nile",
+        "Hidden Horizon"
+      ],
+      "Come, Tell Me How You Live",
+      "The Burden",
+      "Star Over Bethlehem",
+      "The Road of Dreams",
+      "Three Blind Mice",
+      "Chimneys",
+      "Agatha Christie's Secret Notebooks",
+      "Go Back for Murder",
+      "Surprise! Surprise!",
+      [
+        "The Adventure of the Clapham Cook",
+        "The Adventures of the Clapham Cook"
+      ],
+      "The Scoop and Behind the Screen",
+      "The Mousetrap and Other Plays"
     ],
     "reject": [
-      "Alpha",
-      "The Big Man"
+      "The Chimes",
+      "A Drama in the Air"
     ],
-    "explanation": "32 answers, including La La Land, Birdman, The Amazing Spider-Man, The Amazing Spider-Man 2, The Help, Zombieland.",
-    "source": "https://en.wikipedia.org/wiki/Emma_Stone",
-    "bankId": "actor-emma-stone",
+    "explanation": "116 answers, including And Then There Were None, Murder on the Orient Express, The Murder of Roger Ackroyd, The Mysterious Affair at Styles, Death on the Nile, The Mousetrap.",
+    "source": "https://en.wikipedia.org/wiki/Agatha_Christie_bibliography",
+    "bankId": "author-agatha-christie",
     "ease": 38.3
   },
   {
@@ -975,18 +691,296 @@
     "round": 15,
     "difficulty": "hard",
     "category": "geography",
-    "question": "A US state that borders Alabama",
+    "question": "A country that borders Albania",
     "answers": [
       [
-        "Florida",
-        "Fla.",
-        "Peninsular State",
-        "State of Florida",
-        "The Gator State",
-        "US-FL",
-        "Sunshine State",
-        "The Sunshine State",
-        "FL"
+        "Greece",
+        "GR",
+        "Hellas",
+        "Hellenic Republic",
+        "Greek Republic",
+        "GRC",
+        "GRE",
+        "Ellada"
+      ],
+      [
+        "Serbia",
+        "Republika Srbija",
+        "RS",
+        "Republic of Serbia"
+      ],
+      [
+        "North Macedonia",
+        "Macedonia",
+        "NM",
+        "MK",
+        "Makedonia",
+        "MKD",
+        "Former Yugoslav Republic of Macedonia",
+        "FYR Macedonia",
+        "Republic of Macedonia",
+        "Republic of North Macedonia"
+      ],
+      [
+        "Montenegro",
+        "Republic of Montenegro",
+        "ME",
+        "MNE",
+        "Cernogoria"
+      ],
+      [
+        "Kosovo",
+        "Republic of Kosovo",
+        "RKS",
+        "Kosova",
+        "KOS",
+        "KV",
+        "XK",
+        "XKX"
+      ]
+    ],
+    "explanation": "5 neighbours: Greece, Serbia, North Macedonia, Montenegro and Kosovo.",
+    "source": "https://en.wikipedia.org/wiki/Albania",
+    "bankId": "borders-albania",
+    "ease": 35
+  },
+  {
+    "id": "2026-12-20-r16",
+    "date": "2026-12-20",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "music & film",
+    "question": "A film directed by Alfred Hitchcock",
+    "answers": [
+      [
+        "Psycho",
+        "Alfred Hitchcock's Psycho",
+        "Psycho 1960"
+      ],
+      "Vertigo",
+      "Rebecca",
+      "Rear Window",
+      [
+        "The Birds",
+        "Birds"
+      ],
+      "North by Northwest",
+      [
+        "The 39 Steps",
+        "39 Steps",
+        "The Thirty Nine Steps",
+        "The Thirty-nine Steps",
+        "Thirty-nine Steps"
+      ],
+      "Topaz",
+      "Rope",
+      "Shadow of a Doubt",
+      "Dial M for Murder",
+      "Notorious",
+      [
+        "The Man Who Knew Too Much",
+        "Man Who Knew Too Much"
+      ],
+      "Spellbound",
+      [
+        "The Lady Vanishes",
+        "Lady Vanishes"
+      ],
+      "To Catch a Thief",
+      "Strangers on a Train",
+      "Marnie",
+      "Suspicion",
+      "Frenzy",
+      "Foreign Correspondent",
+      "Torn Curtain",
+      "Family Plot",
+      [
+        "The Trouble with Harry",
+        "Trouble with Harry"
+      ],
+      [
+        "The Lodger: A Story of the London Fog",
+        "The Lodger",
+        "Lodger",
+        "Lodger: A Story of the London Fog",
+        "The Case of Jonathan Drew",
+        "A Story of the London Fog"
+      ],
+      [
+        "The Paradine Case",
+        "Paradine Case"
+      ],
+      [
+        "The Wrong Man",
+        "Wrong Man"
+      ],
+      "Lifeboat",
+      "Stage Fright",
+      "I Confess",
+      "Jamaica Inn",
+      "Blackmail",
+      "Under Capricorn",
+      [
+        "Saboteur",
+        "Sabotör"
+      ],
+      [
+        "Mr. & Mrs. Smith",
+        "Mr. and Mrs. Smith"
+      ],
+      [
+        "Young and Innocent",
+        "The Girl Was Young"
+      ],
+      "Murder!",
+      [
+        "Sabotage",
+        "The Woman Alone"
+      ],
+      [
+        "Secret Agent",
+        "The Secret Agent",
+        "Laugh Track: Secret Agent"
+      ],
+      [
+        "The Pleasure Garden",
+        "Pleasure Garden"
+      ],
+      [
+        "The Mountain Eagle",
+        "Mountain Eagle"
+      ],
+      [
+        "The Manxman",
+        "Manxman"
+      ],
+      [
+        "Rich and Strange",
+        "East of Shanghai"
+      ],
+      [
+        "The Ring",
+        "Ring"
+      ],
+      "Juno and the Paycock",
+      [
+        "Number Seventeen",
+        "Number 17"
+      ],
+      "Downhill",
+      [
+        "The Farmer's Wife",
+        "Farmer's Wife"
+      ],
+      "Champagne",
+      "Easy Virtue",
+      [
+        "The Skin Game",
+        "Skin Game"
+      ],
+      [
+        "Waltzes from Vienna",
+        "Strauss' Great Waltz"
+      ],
+      "Elstree Calling",
+      [
+        "Aventure Malgache",
+        "Aventure malgache"
+      ],
+      "Mary",
+      "Woman to Woman",
+      "Bon Voyage",
+      [
+        "The White Shadow",
+        "White Shadow"
+      ],
+      "Always Tell Your Wife",
+      [
+        "The Passionate Adventure",
+        "Passionate Adventure"
+      ],
+      [
+        "The Fighting Generation",
+        "Fighting Generation"
+      ],
+      [
+        "An Elastic Affair",
+        "Elastic Affair"
+      ],
+      "German Concentration Camps Factual Survey",
+      "Incident at a Corner"
+    ],
+    "reject": [
+      "Black Rain",
+      "Black Magic",
+      "Roped"
+    ],
+    "explanation": "65 answers, including Psycho, Vertigo, Rebecca, Rear Window, The Birds, North by Northwest.",
+    "source": "https://en.wikipedia.org/wiki/Alfred_Hitchcock_filmography",
+    "bankId": "director-alfred-hitchcock",
+    "ease": 28.3
+  },
+  {
+    "id": "2026-12-20-r17",
+    "date": "2026-12-20",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "music & film",
+    "question": "An album by Beyoncé",
+    "answers": [
+      [
+        "I Am... Sasha Fierce",
+        "I Am… Sasha Fierce"
+      ],
+      "B'Day",
+      "Dangerously in Love",
+      "4",
+      "Lemonade",
+      "Beyoncé",
+      "Renaissance",
+      [
+        "Cowboy Carter",
+        "Act II: Cowboy Carter"
+      ],
+      [
+        "The Lion King: The Gift",
+        "The Gift",
+        "The Lion King"
+      ],
+      [
+        "Homecoming: The Live Album",
+        "The Live Album"
+      ],
+      [
+        "Beyoncé: Platinum Edition",
+        "Beyoncé – Platinum Edition",
+        "Platinum Edition"
+      ]
+    ],
+    "explanation": "11 answers, including I Am... Sasha Fierce, B'Day, Dangerously in Love, 4, Lemonade, Beyoncé.",
+    "source": "https://en.wikipedia.org/wiki/Beyonc%C3%A9_discography",
+    "bankId": "album-beyonce",
+    "ease": 25
+  },
+  {
+    "id": "2026-12-20-r18",
+    "date": "2026-12-20",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "geography",
+    "question": "A US state that borders Florida",
+    "answers": [
+      [
+        "Alabama",
+        "Ala",
+        "Bama",
+        "AL",
+        "Ala.",
+        "Heart of Dixie",
+        "State of Alabama",
+        "The Yellowhammer State",
+        "US-AL",
+        "Yellowhammer State"
       ],
       [
         "Georgia",
@@ -996,159 +990,223 @@
         "The Peach State",
         "GA",
         "US-GA"
-      ],
-      [
-        "Tennessee",
-        "TN",
-        "State of Tennessee",
-        "Tenn.",
-        "The Volunteer State",
-        "US-TN",
-        "Volunteer State"
-      ],
-      [
-        "Mississippi",
-        "MS",
-        "Magnolia State",
-        "Miss.",
-        "State of Mississippi",
-        "US-MS"
       ]
     ],
-    "explanation": "Florida, Georgia, Tennessee and Mississippi.",
-    "source": "https://en.wikipedia.org/wiki/Alabama",
-    "bankId": "us-border-alabama",
-    "ease": 33.3
-  },
-  {
-    "id": "2026-12-20-r16",
-    "date": "2026-12-20",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "ideas & mind",
-    "question": "A herb in 'Scarborough Fair'",
-    "answers": [
-      "Parsley",
-      "Rosemary",
-      "Thyme",
-      "Sage"
-    ],
-    "reject": [
-      "Basil",
-      "Mint"
-    ],
-    "explanation": "Parsley, sage, rosemary and thyme.",
-    "source": "https://en.wikipedia.org/wiki/Scarborough_Fair_(ballad)",
-    "bankId": "hand-herb-in-scarborough-fair",
-    "ease": 30
-  },
-  {
-    "id": "2026-12-20-r17",
-    "date": "2026-12-20",
-    "round": 17,
-    "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders Michigan",
-    "answers": [
-      [
-        "Illinois",
-        "Prairie State",
-        "Land of Lincoln",
-        "IL",
-        "Ill.",
-        "Ills.",
-        "Lincoln State",
-        "State of Illinois",
-        "The Land of Lincoln",
-        "The Prairie State",
-        "US-IL"
-      ],
-      [
-        "Ohio",
-        "OH",
-        "Buckeye State",
-        "State of Ohio",
-        "US-OH"
-      ],
-      [
-        "Indiana",
-        "Hoosier State",
-        "Ind.",
-        "State of Indiana",
-        "US-IN",
-        "IN"
-      ],
-      [
-        "Wisconsin",
-        "WI",
-        "Badger State",
-        "State of Wisconsin",
-        "US-WI",
-        "Wis."
-      ],
-      [
-        "Minnesota",
-        "Minn.",
-        "North Star State",
-        "State of Minnesota",
-        "US-MN",
-        "MN"
-      ]
-    ],
-    "reject": [
-      "India",
-      "Indian",
-      "Lincolnshire"
-    ],
-    "explanation": "Illinois, Ohio, Indiana, Wisconsin and Minnesota.",
-    "source": "https://en.wikipedia.org/wiki/Michigan",
-    "bankId": "us-border-michigan",
-    "ease": 22.7
-  },
-  {
-    "id": "2026-12-20-r18",
-    "date": "2026-12-20",
-    "round": 18,
-    "difficulty": "brutal",
-    "category": "history",
-    "question": "One of the seven Anglo-Saxon kingdoms of the Heptarchy",
-    "answers": [
-      "Kent",
-      "Essex",
-      "Wessex",
-      "Mercia",
-      "Northumbria",
-      "Sussex",
-      "East Anglia"
-    ],
-    "reject": [
-      "Cornwall"
-    ],
-    "explanation": "Northumbria, Mercia, East Anglia, Essex, Kent, Sussex and Wessex.",
-    "source": "https://en.wikipedia.org/wiki/Heptarchy",
-    "bankId": "hand-one-of-the-seven-anglo-saxon-kingdoms-of-the-heptarchy",
-    "ease": 18.3
+    "explanation": "Alabama and Georgia.",
+    "source": "https://en.wikipedia.org/wiki/Florida",
+    "bankId": "us-border-florida",
+    "ease": 21.3
   },
   {
     "id": "2026-12-20-r19",
     "date": "2026-12-20",
     "round": 19,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A country on the island of Borneo",
+    "category": "music & film",
+    "question": "A film starring Colin Firth",
     "answers": [
-      "Indonesia",
-      "Malaysia",
-      "Brunei"
+      [
+        "The King's Speech",
+        "King's Speech"
+      ],
+      [
+        "The English Patient",
+        "English Patient"
+      ],
+      "Shakespeare in Love",
+      "Love Actually",
+      "1917",
+      [
+        "Kingsman: The Secret Service",
+        "Kingsman 1",
+        "Kingsman 1: The Secret Service",
+        "Kingsman I",
+        "Kingsman I: The Secret Service",
+        "Kingsman the secret service",
+        "Kingsmen: The Secret Service",
+        "The Secret Service"
+      ],
+      [
+        "Mamma Mia!",
+        "¡Mamá Mia! La película"
+      ],
+      [
+        "Mary Poppins Returns",
+        "Mary Poppins 2",
+        "Mary Poppins II"
+      ],
+      [
+        "Kingsman: The Golden Circle",
+        "Kingsman 2",
+        "Kingsman 2: The Golden Circle",
+        "Kingsman II",
+        "Kingsman II: The Golden Circle",
+        "Kingsman: Golden Circle",
+        "Kingsman: The Secret Service 2",
+        "Kingsmen 2",
+        "Kingsmen: The Golden Circle",
+        "The Golden Circle"
+      ],
+      "Girl with a Pearl Earring",
+      [
+        "Mamma Mia! Here We Go Again",
+        "Mamma Mia 2",
+        "Mamma Mia Here We Go Again",
+        "mamma mia ii",
+        "Mamma Mia II",
+        "Mamma Mia! 2"
+      ],
+      "Tinker Tailor Soldier Spy",
+      "Bridget Jones's Diary",
+      [
+        "Bridget Jones: The Edge of Reason",
+        "Bridget Jones",
+        "The Edge of Reason"
+      ],
+      [
+        "Disclosure Day",
+        "The Dish"
+      ],
+      "Magic in the Moonlight",
+      [
+        "A Single Man",
+        "Single Man"
+      ],
+      [
+        "The Last Legion",
+        "Last Legion"
+      ],
+      "Nanny McPhee",
+      "Bridget Jones's Baby",
+      "What a Girl Wants",
+      "Dorian Gray",
+      "Before I Go to Sleep",
+      [
+        "Bridget Jones: Mad About the Boy",
+        "Bridget Jones 4",
+        "Bridget Jones",
+        "Mad About the Boy"
+      ],
+      [
+        "The Railway Man",
+        "Railway Man"
+      ],
+      [
+        "The Accidental Husband",
+        "Accidental Husband"
+      ],
+      "Genius",
+      "Valmont",
+      [
+        "Kursk",
+        "The Command"
+      ],
+      [
+        "The Importance of Being Earnest",
+        "Importance of Being Earnest"
+      ],
+      "Where the Truth Lies",
+      "Gambit",
+      "Operation Mincemeat",
+      [
+        "St Trinian's",
+        "St. Trinian's",
+        "ST.Trinians"
+      ],
+      [
+        "The Happy Prince",
+        "Happy Prince"
+      ],
+      "Supernova",
+      [
+        "A Thousand Acres",
+        "1000 Acres",
+        "Thousand Acres"
+      ],
+      [
+        "Another Country",
+        "'' Another Country ''"
+      ],
+      "Empire of Light",
+      "Conspiracy",
+      [
+        "The Secret Garden",
+        "Secret Garden"
+      ],
+      "Easy Virtue",
+      "Devil's Knot",
+      [
+        "The Mercy",
+        "Mercy"
+      ],
+      "Circle of Friends",
+      "Then She Found Me",
+      "Genova",
+      "Hope Springs",
+      [
+        "St Trinian's 2: The Legend of Fritton's Gold",
+        "ST.Trinians 2",
+        "St Trinian's 2",
+        "The Legend of Fritton's Gold"
+      ],
+      "Mothering Sunday",
+      "Main Street",
+      "Trauma",
+      [
+        "Arthur Newman",
+        "Arthur & Mike"
+      ],
+      "Fever Pitch",
+      [
+        "Apartment Zero",
+        "Apartment 0"
+      ],
+      "And When Did You Last See Your Father?",
+      "Cry to Heaven",
+      "My Life So Far",
+      "Wings of Fame",
+      [
+        "Fourplay",
+        "Londinium"
+      ],
+      [
+        "A Month in the Country",
+        "Month in the Country"
+      ],
+      [
+        "Blackadder: Back & Forth",
+        "Blackadder Back & Forth",
+        "Back & Forth"
+      ],
+      [
+        "The Hour of the Pig",
+        "The Advocate",
+        "Hour of the Pig"
+      ],
+      "Relative Values",
+      "Rye Lane",
+      "Femme Fatale",
+      "Camille",
+      "Red Nose Day Actually",
+      "Playmaker",
+      "Steve",
+      "Tumbledown",
+      "Stars in Shorts",
+      "Born Equal",
+      "Lost Empires",
+      "Bare",
+      "Dutch Girls"
     ],
     "reject": [
-      "Philippines",
-      "Singapore"
+      "Mean Streets",
+      "Cop Land",
+      "Commando",
+      "A Thousand Words"
     ],
-    "explanation": "Indonesia, Malaysia and Brunei.",
-    "source": "https://en.wikipedia.org/wiki/Borneo",
-    "bankId": "hand-country-on-the-island-of-borneo",
-    "ease": 15.7
+    "explanation": "77 answers, including The King's Speech, The English Patient, Shakespeare in Love, Love Actually, 1917, Kingsman: The Secret Service.",
+    "source": "https://en.wikipedia.org/wiki/Colin_Firth",
+    "bankId": "actor-colin-firth",
+    "ease": 15
   },
   {
     "id": "2026-12-20-r20",
@@ -1156,91 +1214,67 @@
     "round": 20,
     "difficulty": "brutal",
     "category": "music & film",
-    "question": "A Best Supporting Actor Oscar winner in the 2000s",
+    "question": "A film starring Audrey Hepburn",
     "answers": [
+      "Roman Holiday",
+      "Breakfast at Tiffany's",
+      "My Fair Lady",
+      "Sabrina",
+      "Charade",
       [
-        "Morgan Freeman",
-        "Morgan Porterfield Freeman",
-        "Freeman"
+        "The Nun's Story",
+        "Nun's Story"
+      ],
+      "Funny Face",
+      "Wait Until Dark",
+      [
+        "War and Peace",
+        "Guerra e pace"
       ],
       [
-        "George Clooney",
-        "George Timothy Clooney",
-        "Clooney"
+        "How to Steal a Million",
+        "Venus Rising"
+      ],
+      "Love in the Afternoon",
+      "Trumbo",
+      [
+        "The Children's Hour",
+        "Children's Hour"
+      ],
+      "Two for the Road",
+      "Always",
+      "Robin and Marian",
+      [
+        "The Unforgiven",
+        "Unforgiven"
       ],
       [
-        "Michael Caine",
-        "Maurice Joseph Micklewhite",
-        "Sir Michael Caine",
-        "Maurice Joseph Micklewhite Jr.",
-        "Maurice Micklewhite",
-        "Maurice Micklewhite Jr.",
-        "Sir Maurice Joseph Micklewhite",
-        "Sir Maurice Joseph Micklewhite Jr.",
-        "Sir Maurice Micklewhite",
-        "Sir Maurice Micklewhite Jr.",
-        "Caine"
+        "The Lavender Hill Mob",
+        "Lavender Hill Mob"
       ],
+      "Paris When It Sizzles",
       [
-        "Heath Ledger",
-        "Heath Andrew Ledger",
-        "Heathcliff Andrew Ledger",
-        "Ledger"
+        "I Am Not Your Negro",
+        "I'm Not Your Negro"
       ],
+      "Bloodline",
+      "They All Laughed",
+      "Green Mansions",
+      "Dutch in Seven Lessons",
+      "Monte Carlo Baby",
+      "Laughter in Paradise",
+      "One Wild Oat",
       [
-        "Javier Bardem",
-        "Javier Ángel Encinas Bardem",
-        "Bardem"
+        "Secret People",
+        "The Secret People"
       ],
-      [
-        "Christoph Waltz",
-        "Waltz"
-      ],
-      [
-        "Alan Arkin",
-        "Alan Wolf Arkin",
-        "Arkin"
-      ],
-      [
-        "Benicio del Toro",
-        "Benicio Del Toro",
-        "Benicio Monserrate Rafael del Toro Sánchez",
-        "Toro",
-        "del Toro"
-      ],
-      [
-        "Tim Robbins",
-        "Timothy Francis Robbins",
-        "Robbins"
-      ],
-      [
-        "James Coburn",
-        "James Harrison Coburn III",
-        "Coburn"
-      ],
-      [
-        "Jim Broadbent",
-        "James \"Jim\" Broadbent",
-        "James Broadbent",
-        "Broadbent"
-      ],
-      [
-        "Chris Cooper",
-        "Coop",
-        "Christopher Cooper",
-        "Christopher W. \"Chris\" Cooper",
-        "Christopher W. Cooper",
-        "Christopher Walton \"Chris\" Cooper",
-        "Christopher Walton Cooper",
-        "Cooper"
-      ]
+      "Young Wives' Tale",
+      "Love Among Thieves",
+      "Mayerling"
     ],
-    "reject": [
-      "Michael Cimino"
-    ],
-    "explanation": "12 answers, including Morgan Freeman, George Clooney, Michael Caine, Heath Ledger, Javier Bardem, Christoph Waltz.",
-    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Supporting_Actor",
-    "bankId": "oscar-academy-award-for-best-supporting-actor-2000",
-    "ease": 8.7
+    "explanation": "31 answers, including Roman Holiday, Breakfast at Tiffany's, My Fair Lady, Sabrina, Charade, The Nun's Story.",
+    "source": "https://en.wikipedia.org/wiki/Audrey_Hepburn",
+    "bankId": "actor-audrey-hepburn",
+    "ease": 11
   }
 ]

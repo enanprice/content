@@ -106,7 +106,7 @@ Read `data/WRITING.md` before writing questions. In short:
 
 ## Adding tomorrow's maze
 
-The bank fills the days to 2 January 2027. To add more, add subjects to `scripts/bank/subjects.js` or rows to `data/bank/hand.js`, then run `npm run build-bank` and `npm run schedule-bank`: it writes the days after the last existing file. To write a day by hand instead:
+The bank fills the days to 23 December 2026. No subject or theme is ever used twice, so new days need new subjects. To add more, add subjects to `scripts/bank/subjects.js` or rows to `data/bank/hand.js`, then run `npm run build-bank` and `npm run schedule-bank`: it writes the days after the last existing file. To write a day by hand instead:
 
 1. Copy `data/TEMPLATE.json` to `data/questions/YYYY-MM-DD.json`, using the UK date it should run.
 2. Fill in exactly 20 questions, one per round, in this shape:

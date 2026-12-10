@@ -81,7 +81,8 @@ function demo({ DAYS, PRACTICE }) {
   const KEY = "skedaddle-demo-runs", RESETS = [
     ["2026-12-08 new bank", "2026-12-06"],
     ["2026-12-08 uk bands", "2026-12-08"],  // Metallica and Kiss swapped for Coldplay and Take That
-    ["2026-12-09 ai rated", "2026-12-09"]   // every day from 9 December re-dealt on the averaged AI ratings
+    ["2026-12-09 ai rated", "2026-12-09"],  // every day from 9 December re-dealt on the averaged AI ratings
+    ["2026-12-10 no repeats", "2026-12-10"] // re-dealt for teenagers, with no subject ever repeated
   ];
   let runs = {};
   try { runs = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch { runs = {}; }
