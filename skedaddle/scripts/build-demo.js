@@ -24,15 +24,16 @@ for (const dir of ["client", "shared"]) {
 }
 copyFileSync(join(ROOT, "favicon.svg"), join(OUT, "favicon.svg"));
 const apiTag = API ? `<meta name="skedaddle-api" content="${API}">\n` : "";
-for (const page of ["index.html", "answers.html"]) {
-  const html = brand(readFileSync(join(ROOT, page), "utf8")).replace("<!--SITE-->", siteTags());
+for (const page of ["index.html", "answers.html", "about.html"]) {
+  const html = brand(readFileSync(join(ROOT, page), "utf8")).replace("<!--SITE-->", siteTags()).replaceAll("%SITE%", SITE);
   writeFileSync(join(OUT, page), html.replace(/(<meta charset="utf-8">\n)/, `$1${apiTag}`));
 }
 copyFileSync(join(ROOT, "og.png"), join(OUT, "og.png"));
-// Search engines: a sitemap with the one page worth listing (answers.html is noindex).
+// Search engines: the game and its how-to-play page (answers.html is noindex).
 writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${SITE}</loc><lastmod>${londonDate(Date.now())}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>${SITE}about.html</loc><lastmod>${londonDate(Date.now())}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
 `);
 function siteTags() {
