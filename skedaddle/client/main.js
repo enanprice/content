@@ -10,6 +10,7 @@ import { GAME_NAME, GAME_TAGLINE, CONFIG } from "../shared/config.js";
 import { normalize } from "../shared/match.js";
 import { londonDate, addDays } from "../shared/date.js";
 import { connect, practice as makePractice } from "./api.js";
+import { setupOwner } from "./owner.js";
 import { createScene } from "./scene.js";
 import { createAudio } from "./audio.js";
 
@@ -738,7 +739,10 @@ async function boot() {
   measureStage();
   if (!api) return fatal("Can't reach the game server. Check your connection and refresh.");
   game.daily = game.api = api;
-  if (api.mode === "demo" || api.answersPage) for (const a of document.querySelectorAll(".answers-link")) a.hidden = false;
+  if (api.mode === "demo" || api.answersPage) {
+    for (const a of document.querySelectorAll(".answers-link")) a.hidden = false;
+    setupOwner(api.mode);
+  }
   if (api.mode === "demo") {
     // The demo ribbon is fixed to the bottom; keep the start and results screens clear of it.
     const ribbon = $("demo-ribbon"), fit = () => document.body.style.setProperty("--ribbon-h", `${ribbon.offsetHeight}px`);

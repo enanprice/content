@@ -215,11 +215,18 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 - **No giveaways.** Two questions on the same day can no longer share an answer when either has twelve answers or fewer. On 9 December "A book in The Chronicles of Narnia" (round 7) hands you "A book by C. S. Lewis" (round 12). That can't happen on later days.
 - **Leaderboard ready.** The game, a Cloudflare server and a site build for a daily top 10 with a percentile chart are written and tested. They are not live yet: they're waiting on a Cloudflare account.
 
-## 15. Removed
+## 15. Player stats for the owner, inside the game (11 December)
+
+- "Player stats (owner)" sits under the answers-page link on the start and results screens. It opens a panel behind the same password as the answers page; unlocking one unlocks the other for that browser session.
+- It shows players today, playing now and the last 7 days; players per day for 14 days; a by-day table (played, finished, escaped, average score); and today's rounds, with how many players got through each one.
+- The numbers come from the Cloudflare game server (`POST /api/owner/stats`, which takes the stretched password and is rate-limited like the answers page). The static site sends nothing anywhere, so until the server is deployed the panel only explains that.
+- A "player" is one browser that started that day's run. One person on a phone and a laptop counts twice; a class sharing one computer counts once.
+
+## 16. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 16. Known limits
+## 17. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.

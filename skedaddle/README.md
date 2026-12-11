@@ -79,7 +79,7 @@ test/       node:test suites; fixtures/ holds a fixed question set so content ed
 
 The server is the only thing that knows the answers. It stamps the time it serves each question, judges each answer against that stamp, and works out the score itself. The client sends what you typed and draws whatever the server says happened. The countdown on screen is only a display.
 
-API (all JSON, identity via the `sk_pid` cookie): `GET /api/session`, `POST /api/run/start`, `POST /api/run/serve`, `POST /api/run/answer {round, text}`, `GET /api/run/state`, `GET /api/leaderboard`, `GET /api/stats`, `GET /api/practice`, `GET /api/health`.
+API (all JSON, identity via the `sk_pid` cookie): `GET /api/session`, `POST /api/run/start`, `POST /api/run/serve`, `POST /api/run/answer {round, text}`, `GET /api/run/state`, `GET /api/leaderboard`, `GET /api/stats`, `GET /api/practice`, `GET /api/health`. The Cloudflare worker adds `POST /api/owner/stats {key}` for the in-game owner panel.
 
 ## How answers are judged
 

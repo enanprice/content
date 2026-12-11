@@ -250,3 +250,35 @@ body.tight .answer-note { font-size: 13px; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .timer.urgent { animation: none; outline: 3px solid var(--late); outline-offset: 2px; }
 }
+
+/* The owner's stats panel: a modal sheet over the game. */
+.owner { width: min(560px, calc(100% - 24px)); max-height: calc(100% - 24px); padding: 16px 18px 20px; border: 1px solid #4b4138; border-radius: 10px;
+  background: #1a1714; color: var(--text); font: 16px/1.4 var(--font-body); overflow: auto; }
+.owner::backdrop { background: rgba(8,7,6,.8); }
+.owner-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.owner-head h2 { margin: 0; font: 900 22px var(--font-display); letter-spacing: .04em; }
+.owner-x { width: 36px; height: 36px; border: 0; border-radius: 50%; background: #2a2521; color: var(--text); font-size: 16px; cursor: pointer; }
+.owner-lock { display: grid; gap: 8px; }
+.owner-lock label { color: var(--muted); font-size: 14px; }
+.owner-lock input { padding: 10px 12px; border: 1px solid #4b4138; border-radius: 6px; background: #221e1b; color: var(--text); font: 16px var(--font-body); }
+.owner-err { margin: 0; min-height: 1.3em; color: #ffb3a1; font-size: 14px; }
+.owner-big { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 14px; }
+.owner-big div { padding: 10px 6px; border-radius: 8px; background: #2a2521; text-align: center; min-width: 0; }
+.owner-big strong { display: block; font: 900 30px/1.1 var(--font-display); color: var(--ember); font-variant-numeric: tabular-nums; }
+.owner-big small { color: var(--muted); font-size: 13px; }
+.owner h3 { margin: 16px 0 6px; font: 800 13px var(--font-display); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.owner-days { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); align-items: end; gap: 3px; height: 110px; }
+.owner-days i { display: block; min-height: 2px; border-radius: 2px 2px 0 0; background: #5b4e42; position: relative; }
+.owner-days i.today { background: var(--ember); }
+.owner-days i b { position: absolute; bottom: 100%; left: 50%; transform: translate(-50%, -2px); font: 700 11px var(--font-body); color: var(--muted); }
+.owner-days-axis { display: flex; justify-content: space-between; margin-top: 4px; font-size: 12px; color: var(--muted); }
+.owner-table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.owner-table th, .owner-table td { padding: 5px 4px; text-align: right; border-bottom: 1px solid #2e2824; }
+.owner-table th:first-child, .owner-table td:first-child { text-align: left; }
+.owner-table th { color: var(--muted); font-weight: 700; }
+.owner-rounds { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
+.owner-rounds li { display: grid; grid-template-columns: 1.8em minmax(0, 1fr) 3.2em; gap: 8px; align-items: center; font-size: 13px; }
+.owner-rounds .bar { height: 14px; border-radius: 3px; background: #2e2824; overflow: hidden; }
+.owner-rounds .bar span { display: block; height: 100%; background: #7d9b5c; }
+.owner-rounds .q { grid-column: 2 / 4; margin-top: -2px; color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.owner-note { margin: 12px 0 0; color: var(--muted); font-size: 13px; }

@@ -7,7 +7,8 @@
 // site and browsers block third-party cookies.
 import { DurableObject } from "cloudflare:workers";
 import { CONFIG, GAME_NAME } from "../../shared/config.js";
-import { londonDate } from "../../shared/date.js";
+import { londonDate, addDays } from "../../shared/date.js";
+import { ownerStats } from "../../shared/owner-stats.js";
 import { makeService } from "../../shared/service.js";
 import { questionsForDate, publicPool } from "../../shared/questions.js";
 import { isOver } from "../../shared/engine.js";
@@ -157,6 +158,18 @@ export class Game extends DurableObject {
       return send(200, { salt: ANSWERS_SALT, days: DAYS });
     }
     if (path === "/api/answers") return send(200, { salt: ANSWERS_SALT });
+    // The owner's player numbers, for the stats panel in the game. Same password as the answers page.
+    if (path === "/api/owner/stats" && method === "POST") {
+      const { key } = readBody();
+      if (!same(await sha256(String(key || "")), ANSWERS_CHECK)) {
+        if (!this.answersLimit(ip)) return send(429, { error: "slow-down" });
+        return send(401, { error: "wrong-password" });
+      }
+      const from = addDays(today, -13);
+      const runs = this.sql.exec(`SELECT data FROM runs WHERE date >= ?`, from).toArray().map(r => JSON.parse(r.data));
+      const allTime = this.sql.exec(`SELECT COUNT(*) AS n FROM runs`).toArray()[0].n;
+      return send(200, { ...ownerStats(runs, today, 14, questionsForDate(today, DAYS, PRACTICE)), allTime });
+    }
 
     let player = await this.verify(request.headers.get(TOKEN));
     const headers = {};
