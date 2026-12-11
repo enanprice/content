@@ -18,10 +18,26 @@ test("plurals and listed alternatives count", () => {
 
 test("typos are forgiven in proportion to length, and must start with the right letter", () => {
   ok({ answer: "Tokyo" }, "Tokio", "Tokoy");
-  no({ answer: "Tokyo" }, "Tky", "Okyo");             // 2 edits on a 5-letter word; wrong first letter
+  no({ answer: "Tokyo" }, "Tky", "Kyoto", "Pokyo");   // 2 slips in 5 letters; a different word; a wrong first letter
   ok({ answer: "Canberra" }, "Canbera", "Camberra");
   no({ answer: "Na" }, "Ne", "N");                    // 3 letters or fewer: exact only
   ok({ answer: "Ulaanbaatar", accept: ["Ulan Bator"] }, "Ulan-Bator", "ulaanbatar");
+});
+
+test("one missed letter is forgiven, even at the start; a wrong word never is", () => {
+  ok({ answer: "Argentina" }, "Agentina", "Argentin", "rgentina", "rAgentina", "Argetnina");
+  ok({ answer: "Beyoncé" }, "Beyonc", "beyonce");
+  ok({ answer: "Ant" }, "an", "ants");                  // 3 letters: a missing or extra letter...
+  no({ answer: "Ant" }, "ana", "art", "nt");            // ...but never a different letter, or a missing first one
+  ok({ answer: "Ed Sheeran" }, "ed sheran", "edsheeran", "Ed Shearan");
+  ok({ answer: "Bob Dylan" }, "Rob Dylan", "Bob Dylna", "bobdylan");   // one slip, everything else exact
+  no({ answer: "Bob Dylan" }, "Bob Dyson", "Rob Dylna", "Bob");        // a different surname; two slips; half the name
+  ok({ answer: "Toy Story 3" }, "ToyStory 3", "Toy Stroy 3");
+  no({ answer: "Toy Story 3" }, "Toy Story 4", "Toy Story");
+  ok({ answer: "Leonardo da Vinci" }, "leonardo de vinci", "Leonard da Vinci", "leonardo da vinchi");
+  no({ answer: "Henry VIII" }, "Henry VII", "Henry IX");
+  ok({ answer: "McDonald's" }, "mc donalds", "mcdonals");
+  no({ answer: "Lake Victoria" }, "Lake Geneva", "Lake Victoria Nile");
 });
 
 test("a near miss that is as close to a known wrong answer is wrong", () => {

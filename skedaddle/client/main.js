@@ -11,6 +11,7 @@ import { normalize } from "../shared/match.js";
 import { londonDate, addDays } from "../shared/date.js";
 import { connect, practice as makePractice } from "./api.js";
 import { setupOwner } from "./owner.js";
+import { drawRoute, hangVines } from "./map.js";
 import { createScene } from "./scene.js";
 import { createAudio } from "./audio.js";
 
@@ -134,6 +135,9 @@ function toIntro(kind, round = 1) {
   scene.intro({ slam: kind === "new" });
   $("intro").classList.toggle("slam", kind === "new");
   setChamber(round, round - 1);
+  drawRoute($("route-map"), { reached: kind === "new" ? 0 : round });
+  hangVines($("chart"), [170, 0, 120]);
+  $("chart-kicker").textContent = game.mode === "practice" ? "Practice route" : `Expedition map · ${CONFIG.ROUNDS} stages`;
   const start = $("start");
   start.disabled = false;
   if (kind === "new") {
@@ -302,15 +306,18 @@ async function onCrushed(res) {
   setState(S.CRUSHED);
   $("timer").classList.remove("show");
   audio.grindStop();
+  lockAnswer();
   const last = res.run.last;
   const answer = res.answer || (last && last.answer) || "";
   const many = last && last.answers && last.answers.length > 1;
   const timedOut = res.outcome === "late" || (last && (last.reason === "timeout" || last.reason === "late"));
   const reveal = many ? `${answer} would have done` : `It was ${answer}`;
-  verdict("wrong", timedOut ? `✗ Out of time. ${reveal}` : `✗ ${reveal}`);
-  say(`Out of time. The boulder caught you. ${many ? `One answer was ${answer}` : `The answer was ${answer}`}.`, true);
-  await sleep(REDUCED ? 300 : 650);
-  await scene.crush();
+  note.textContent = "";
+  // The verdict lands with the boulder, not before it: nobody should read "out of time" while it's still rolling.
+  await scene.crush(() => {
+    verdict("wrong", timedOut ? `✗ Caught. ${reveal}` : `✗ ${reveal}`);
+    say(`The boulder caught you. ${many ? `One answer was ${answer}` : `The answer was ${answer}`}.`, true);
+  });
   showResults(res.run);
 }
 
@@ -425,6 +432,9 @@ async function showResults(run) {
     : reason === "abandoned" ? `You stopped running in stage ${run.round}`
     : `Caught in stage ${run.last ? run.last.round : run.round}`;
   $("r-score").textContent = run.score;
+  const endedAt = run.status === "escaped" ? CONFIG.ROUNDS : run.last ? run.last.round : run.round;
+  drawRoute($("log-map"), { reached: endedAt, ended: run.status === "escaped" ? "escaped" : "crushed" });
+  hangVines(box.querySelector(".sheet"), [120, 60, 90]);
   $("r-avg").textContent = run.averageMs ? secs(run.averageMs) : "–";
   const fatalBox = $("fatal");
   if (run.last) {
@@ -669,6 +679,7 @@ function frame(now) {
     const rem = Math.max(0, game.deadline - now);
     const frac = rem / game.limit;
     scene.setTimer(frac, rem);
+    $("timer").style.setProperty("--f", frac.toFixed(3));
     const shown = Math.ceil(rem / 1000);
     const num = $("timer-num");
     if (num.textContent !== String(shown)) {

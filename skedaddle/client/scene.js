@@ -214,7 +214,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   /** The x of the explorer's (or vehicle's) back edge: the boulder's target. */
   const rearX = () => Math.max(R() * 0.7, Math.min(W * 0.42, W - (rearU() + frontU()) * au() - 14));
   const hipX = () => rearX() + rearU() * au();
-  const gMin = () => 3 * u;
+  const gMin = () => 0;   // at zero time the boulder is touching: the clock and the picture agree
   const gMax = () => Math.max(gMin() + 30 * u, Math.min(rearX() - R() * 0.45, rh * 4.4));
   const gapFor = frac => gMin() + (gMax() - gMin()) * clamp(frac, 0, 1);
   const gapOff = () => rearX() + R() * 2.3;
@@ -740,14 +740,16 @@ export function createScene(canvas, { reduced = false } = {}) {
     },
 
     /** Out of time: the boulder rolls over the explorer (who becomes a silhouette first); the hat flutters down. */
-    async crush() {
+    async crush(onHit = () => {}) {
       const b = st.b, hx = hipX();
       st.vT = 0; st.vEase = 5;
       runner.setState("ready");
-      moveBoulder(-(rearU() + frontU()) * au() - R() * 2.6 - W * 0.5, reduced ? 0.4 : 1.3, "in", "away");
+      // It is already touching, so it goes straight over: no pause, no wind-up.
+      moveBoulder(-(rearU() + frontU()) * au() - R() * 2.6 - W * 0.5, reduced ? 0.4 : 0.9, "in", "away");
       await new Promise(r => {
         b.onPass = () => {
           onEvent("slam");
+          onHit();
           st.impulse = reduced ? 0 : 16;
           st.silhouette = 1;
           runner.setState("crushed");

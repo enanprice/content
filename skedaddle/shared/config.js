@@ -8,7 +8,7 @@ export const CONFIG = Object.freeze({
   TIMER_LATE: 10,          // seconds per question from LATE_ROUND_START on
   LATE_ROUND_START: 11,
   NETWORK_GRACE_MS: 300,  // an answer may arrive this late and still count
-  GUESS_GAP_MS: 400,      // wrong guesses are free, but no faster than this (stops scripts cycling through numbers)
+  GUESS_GAP_MS: 250,      // wrong guesses are free, but no faster than this (stops scripts cycling through numbers); under NETWORK_GRACE_MS so the wait never makes an in-time answer late
   MAX_TRIES_KEPT: 30,     // wrong guesses remembered per chamber (for the results screen)
   TIME_ZONE: "Europe/London",
   // Rounds per difficulty tier, in order.
@@ -18,7 +18,7 @@ export const CONFIG = Object.freeze({
     { name: "hard", from: 11, to: 15 },
     { name: "brutal", from: 16, to: 20 }
   ],
-  ANSWER_RATE: { capacity: 6, perSecond: 3 },   // answer endpoint: a short burst, then 3 a second (GUESS_GAP_MS is the real limit)
+  ANSWER_RATE: { capacity: 6, perSecond: 4 },   // answer endpoint: a short burst, then 4 a second (GUESS_GAP_MS is the real limit)
   API_RATE: { capacity: 40, perSecond: 10 }      // everything else, per IP
 });
 

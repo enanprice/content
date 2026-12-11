@@ -5,8 +5,14 @@
 //   - A trailing plural "s" never matters ("Incas" = "Inca").
 //   - Numbers can be digits or words, with or without units: "8", "eight", "8 legs",
 //     "300,000", "300 thousand", "fourteen ninety-two". Numbers must be exact (no typo slack).
-//   - Typos are forgiven in proportion to length: none up to 3 letters, 1 up to 6, 2 up to 11,
-//     3 beyond. A fuzzy match must start with the right letter. Swapped neighbours count as one.
+//   - Typos are forgiven word by word, in proportion to each word's length: 1 slip in a word of 4-5
+//     letters, 2 in 6-10, 3 beyond; a 3-letter word may only be missing (or have an extra) letter.
+//     Swapped neighbours count as one slip, and so does a missing or swapped FIRST letter in a
+//     word of 5+ letters ("rgentina", "rAgentina"). Otherwise a word must start with the right letter.
+//   - A whole word that isn't recognised is never forgiven: "Bob Dyson" is not "Bob Dylan", even
+//     though only two letters differ. Roman numerals and numbers inside names must be exact.
+//   - In a name of several words, any single slip is forgiven if everything else is exact.
+//   - Spaces in the wrong place are fine ("mc donald"), with at most one slip on top.
 //   - Each question can list `accept` (other right answers) and `reject` (near misses that are
 //     wrong). If what you typed is at least as close to a rejected answer as to a right one, it's wrong.
 
@@ -92,6 +98,50 @@ export function distance(a, b) {
 }
 
 export const tolerance = len => (len <= 3 ? 0 : len <= 6 ? 1 : len <= 11 ? 2 : 3);
+const wordTolerance = n => (n <= 2 ? 0 : n <= 5 ? 1 : n <= 10 ? 2 : 3);
+const words = s => normalize(s).split(" ").filter(Boolean).map(stem);
+
+/** The one slip was at the very start: a missing first letter, or the first two swapped. */
+const slipAtStart = (t, g) => t === g.slice(1) || (t.length === g.length && t[0] === g[1] && t[1] === g[0] && t.slice(2) === g.slice(2));
+
+/** Slips needed to turn the typed word into the right one, or null if it's a different word. */
+function wordSlips(t, g, alone) {
+  if (t === g) return 0;
+  if (/\d/.test(g) || /^[ivxlc]+$/.test(g) && g.length <= 4 && !alone) return null;   // "Henry VII" is not "Henry VIII"
+  const d = distance(t, g);
+  if (g.length <= 2) return !alone && d === 1 && t.length === g.length ? 1 : null;       // "de Vinci": a small joining word in a longer name
+  if (g.length === 3) return d === 1 && t.length !== 3 && t[0] === g[0] ? 1 : null;      // a missing or extra letter only
+  if (d > wordTolerance(g.length)) return null;
+  if (t[0] === g[0]) return d;
+  return g.length >= 5 && d === 1 && slipAtStart(t, g) ? 1 : null;
+}
+
+/** How many slips separate what was typed from a right answer, or null if it isn't that answer. */
+export function slips(input, answer) {
+  const tw = words(input), gw = words(answer);
+  if (!tw.length || !gw.length) return null;
+  const t = tw.join(""), g = gw.join("");
+  if (t === g) return 0;
+  if (tw.length === gw.length) {
+    let sum = 0, loose = 0, anchored = false;
+    for (let i = 0; i < gw.length; i++) {
+      const d = wordSlips(tw[i], gw[i], gw.length === 1);
+      if (d === 0 && gw[i].length >= 3) anchored = true;
+      if (d != null) { sum += d; continue; }
+      // In a longer name, one slip the word rules wouldn't allow on their own ("John Xyler",
+      // "Com Lxg") still counts, as long as it's the only slip and the rest is typed exactly.
+      if (gw.length > 1 && !/\d|^[ivxlc]+$/.test(gw[i]) && distance(tw[i], gw[i]) === 1) { loose++; continue; }
+      return null;
+    }
+    if (loose) return loose === 1 && sum === 0 && anchored ? 1 : null;
+    return sum <= Math.max(1, tolerance(g.length)) ? sum : null;
+  }
+  // The spaces are somewhere else ("mc donald", "ulaanbatar"): allow one slip on top, no more.
+  if (g.length < 4 || t.replace(/\D/g, "") !== g.replace(/\D/g, "")) return null;   // numbers in it must still be exact
+  const plain = x => normalize(x).replace(/ /g, "");
+  const d = Math.min(distance(t, g), distance(plain(input), plain(answer)));
+  return d <= 1 && (t[0] === g[0] || slipAtStart(t, g)) ? d : null;
+}
 
 /** Is this question's answer a number? (Its main answer reads as nothing but a number.) */
 export const numericAnswer = q => parseNumber(q.answer, { strict: true });
@@ -119,15 +169,14 @@ export function judge(input, q) {
   if (badForms.includes(t)) return { correct: false, exact: true, matched: null };
   let best = null;
   for (const x of goodForms) {
-    if (x.s[0] !== t[0]) continue;
-    const d = distance(t, x.s);
-    if (d <= tolerance(x.s.length) && (!best || d < best.d)) best = { d, g: x.g };
+    const d = slips(raw, x.g);
+    if (d != null && (!best || d < best.d)) best = { d, g: x.g };
   }
   if (!best) return { correct: false, exact: false, matched: null };
   // A near miss that is just as close to a known wrong answer doesn't get the benefit of the doubt.
   // Only wrong answers sharing the first letter compete, by the same rule as typos: "panagram" is
   // a misspelt "pangram", not a misspelt "anagram".
-  if (badForms.some(b => b[0] === t[0] && distance(t, b) <= best.d)) return { correct: false, exact: false, matched: null };
+  if (bads.some(b => { const d = slips(raw, b); return d != null && d <= best.d; })) return { correct: false, exact: false, matched: null };
   return { correct: true, exact: false, matched: q.answer };
 }
 
