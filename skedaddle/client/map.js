@@ -13,12 +13,13 @@ const el = (name, attrs = {}, parent) => {
 // A fixed wobble, so the map is hand-drawn but the same every time.
 const rng = seed => () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
 
-const W = 340, H = 132;
+const W = 340, H = 152;
 /** Where stage n (1-20) sits on the route: a winding line from the temple (left) to the airstrip (right). */
 function stop(n) {
   const t = (n - 1) / (CONFIG.ROUNDS - 1);
   const x = 22 + t * (W - 44);
-  const y = H * 0.55 + Math.sin(t * Math.PI * 2.6 + 0.4) * H * 0.2 + Math.sin(t * 17) * 3;
+  // Kept inside the middle of the box, so the pictures and names above and below always fit.
+  const y = H * 0.5 + Math.sin(t * Math.PI * 2.6 + 0.4) * H * 0.15 + Math.sin(t * 17) * 2.5;
   return { x, y };
 }
 

@@ -389,7 +389,7 @@ body.late .q-meta { color: var(--red-ink); }
 .btn.primary { min-height: 60px; font-size: 26px; }
 
 /* The map itself (start and results). */
-.route-map { display: block; width: 100%; height: auto; max-height: 150px; margin: 8px 0 4px; overflow: visible; }
+.route-map { display: block; width: 100%; height: auto; max-height: 160px; margin: 8px 0 4px; overflow: hidden; }
 .map-grid path { stroke: rgba(42,26,11,.09); stroke-width: 1; }
 .map-route { fill: none; stroke: var(--ink-soft); stroke-width: 1.4; stroke-dasharray: 3 3; stroke-linecap: round; }
 .map-route.done { stroke: var(--red-ink); stroke-width: 2.2; stroke-dasharray: none; }
@@ -456,10 +456,14 @@ body.late .q-meta { color: var(--red-ink); }
 
 /* Short phones and an open keyboard: the map folds smaller. */
 @media (max-height: 760px) {
-  .chart .route-map { max-height: 104px; margin: 4px 0 0; }
+  .chart .route-map { max-height: 118px; margin: 4px 0 0; }
   .intro-sub { display: none; }
 }
-@media (max-height: 640px) {
+@media (max-height: 700px) {
+  .chart .rules { display: none; }
+  .chart { padding-bottom: 10px; }
+}
+@media (max-height: 600px) {
   .chart .route-map { display: none; }
 }
 body.tight .plaque { padding: 8px 14px 10px; }

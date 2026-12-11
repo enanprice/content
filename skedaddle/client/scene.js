@@ -16,6 +16,7 @@ import { createRunner, drawHat, HIP_H } from "./runner.js";
 import { ZONES, zoneIndex, paintZoneSteps, WIPES } from "./zones.js";
 import { VEHICLES, drawVehicle } from "./vehicles.js";
 import { TAU, clamp, lerp, layer, grain, blob, texture } from "./paint.js";
+import { createHazards } from "./hazards.js";
 
 const easeInOut = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 const easeIn = t => t * t * t;
@@ -45,7 +46,8 @@ export function createScene(canvas, { reduced = false } = {}) {
     t: 0, x: 0, v: 0, vT: 0, vEase: 3,
     round: 1, zi: 0,
     frac: 1, remaining: 10000, urgent: 0, press: 0,
-    b: { mode: "rest", gap: 0, from: 0, to: 0, tt: 0, dur: 1, ease: "out", then: "rest", ang: 0, y: 0, vy: 0, landed: true, lastX: null, passed: false, onPass: null },
+    b: { mode: "rest", gap: 0, from: 0, to: 0, tt: 0, dur: 1, ease: "out", then: "rest", ang: 0, y: 0, vy: 0, hy: 0, hvy: 0, landed: true, lastX: null, passed: false, onPass: null },
+    jy: 0, jvy: 0, jv0: 0, air: false, tilt: 0, jumpFrom: "run",
     shake: 0, impulse: 0, fade: 0, fadeTo: 0, fadeSpeed: 1, fadeColor: [0, 0, 0],
     silhouette: 0, escapeLight: 0, wipe: null, lift: 0, pitch: 0, wrecked: false, glowExit: 0
   };
@@ -221,7 +223,9 @@ export function createScene(canvas, { reduced = false } = {}) {
   const waterLine = () => floorY - 42 * u;
   const speed = () => zone().speed * u * (reduced ? 0.5 : 1);
   const boulderX = () => rearX() - st.b.gap - R();
-  const boulderY = () => (mode() === "swim" ? waterLine() + R() * 0.12 : floorY - R()) - st.b.y;
+  // The boulder isn't perfectly round: it bobs a little as it turns, and hops over what it hits.
+  const boulderY = () => (mode() === "swim" ? waterLine() + R() * 0.12 : floorY - R()) - st.b.y - st.b.hy
+    - (mode() !== "swim" && (st.b.mode === "chase" || st.b.mode === "move") && !reduced ? Math.abs(Math.sin(st.b.ang * 1.5)) * 1.2 * u : 0);
   /** Bounce of the vehicle, in u. */
   const bump = () => {
     const k = clamp(st.v / Math.max(1, speed()), 0, 2), z = zone().vehicle;
@@ -239,6 +243,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   const wait = sec => new Promise(r => after(sec, r));
 
   function setZone(i) {
+    if (st.zi !== clamp(i, 0, ZONES.length - 1)) hazards.clear();
     st.zi = clamp(i, 0, ZONES.length - 1);
     runner.setMode(mode());
     getArt(st.zi);
@@ -262,6 +267,11 @@ export function createScene(canvas, { reduced = false } = {}) {
       else if (kind === "leaves") spray(x, y, 6, { angle: Math.PI, spread: 1.2, speed: 200, size: 4, color: ["70,120,40", "100,140,50", "60,100,30"][k % 3], g: 40, kind: "leaf", decay: 0.5, drag: 0.8 });
     }
   }
+  const hazards = createHazards({
+    st, runner, reduced, zone, mode, hipX, boulderX, R, puff, spray,
+    get W() { return W; }, get H() { return H; }, get u() { return u; }, get rh() { return rh; }, get floorY() { return floorY; },
+    grit: () => GRIT[zone().id] || GRIT.temple, onEvent: (...a) => onEvent(...a)
+  });
   for (let k = 0; k < (reduced ? 14 : 34); k++) motes.push({ x: Math.random(), y: Math.random(), s: 0.4 + Math.random(), p: Math.random() * TAU });
 
   // ---------- update ----------
@@ -303,6 +313,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     st.urgent = lerp(st.urgent, b.mode === "chase" && st.remaining < 3000 ? 1 : 0, Math.min(1, dt * 5));
     runner.setPanic(st.press, bump() * 0.5);
 
+    hazards.update(dt, b.mode === "chase" && st.remaining > 3500 && !st.wipe && runner.state === "run");
     st.impulse = Math.max(0, st.impulse - dt * 18);
     st.shake = reduced ? 0 : st.press * st.press * 2.6 + st.urgent * 1.5 + st.impulse;
 
@@ -490,15 +501,17 @@ export function createScene(canvas, { reduced = false } = {}) {
   function drawExplorer() {
     const hx = hipX(), m = mode(), v = zone().vehicle, a = au(), by = bump() * a;
     if (m === "foot") {
-      if (runner.visible) { ctx.fillStyle = "rgba(0,0,0,0.3)"; ctx.beginPath(); ctx.ellipse(hx + 4 * u, floorY + 1 * u, 16 * u, 3 * u, 0, 0, TAU); ctx.fill(); }
-      runner.draw(ctx, hx, floorY, u, st.silhouette);
+      const k = clamp(1 - st.jy / (rh * 0.8), 0.4, 1);
+      if (runner.visible) { ctx.fillStyle = `rgba(0,0,0,${0.3 * k})`; ctx.beginPath(); ctx.ellipse(hx + 4 * u, floorY + 1 * u, 16 * u * (1.3 - k * 0.3), 3 * u, 0, 0, TAU); ctx.fill(); }
+      runner.draw(ctx, hx, floorY - st.jy, u, st.silhouette);
       return;
     }
     if (m === "swim") { runner.draw(ctx, hx, waterLine() + 3 * a + HIP_H * a, a, st.silhouette); return; }
     if (st.wrecked) return;
     const spin = st.x / ((v === "cart" ? 9 : v === "plane" ? 12 : 17) * a);
-    const gy = floorY - by;
+    const gy = floorY - by - st.jy;
     ctx.save();
+    if (st.tilt) { const px = hx + 10 * a; ctx.translate(px, gy); ctx.rotate(-st.tilt); ctx.translate(-px, -gy); }
     if (v === "plane" && (st.lift > 0 || st.pitch)) {
       const px = hx + 32 * a;
       ctx.translate(px, floorY - st.lift); ctx.rotate(-st.pitch); ctx.translate(-px, -floorY);
@@ -602,14 +615,19 @@ export function createScene(canvas, { reduced = false } = {}) {
     const sy = st.shake ? (Math.sin(st.t * 53 + 1) + Math.sin(st.t * 29) * 0.6) * st.shake * 0.6 : 0;
     ctx.save(); ctx.translate(sx, sy);
 
+    // Push in a little as the boulder closes: the camera leans towards the explorer.
+    const zoom = reduced ? 1 : 1 + 0.035 * st.urgent + 0.012 * st.press;
+    if (zoom > 1.0005) { const cx = hipX(), cy = floorY - rh * 0.7; ctx.translate(cx, cy); ctx.scale(zoom, zoom); ctx.translate(-cx, -cy); }
     A.layers.forEach((l, i) => {
       tiled(l.L, l.f);
       if (i === 1) drawWaterfall(A);
       for (const t of A.lights) if (t.layer === i && t.kind === "torch") for (const x of repeats(t.x, l.f)) flame(x, t.y, t.x * 0.01, 1);
+      if (i === A.layers.length - 2) hazards.drawSky(ctx);
     });
     if (A.water) drawWater(A);
     if (A.post) for (const l of A.post) tiled(l.L, l.f);
     drawSunRays(A);
+    hazards.drawGround(ctx);
 
     drawExplorer();
     drawBoulder();
@@ -636,13 +654,14 @@ export function createScene(canvas, { reduced = false } = {}) {
   }
   function restBoulder() { const b = st.b; b.mode = "rest"; b.gap = gapFor(1); b.y = 0; b.vy = 0; b.landed = true; b.onPass = null; b.lastX = null; }
   function resetLook() {
-    timers.length = 0; parts.length = 0; debris.length = 0;
+    timers.length = 0; parts.length = 0; debris.length = 0; hazards.clear(); st.b.hy = st.b.hvy = 0;
     st.fade = st.fadeTo = 0; st.silhouette = 0; st.escapeLight = 0; st.lift = 0; st.pitch = 0; st.wrecked = false; st.wipe = null;
     runner.reset();
   }
 
   return {
-    runner,
+    runner, hazards,
+    get air() { return st.air; },
     set onEvent(fn) { onEvent = fn; runner.onStep = s => fn("step", s); },
     resize, setStage,
     get ready() { return ready; },

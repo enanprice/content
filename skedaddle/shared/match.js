@@ -6,7 +6,7 @@
 //   - Numbers can be digits or words, with or without units: "8", "eight", "8 legs",
 //     "300,000", "300 thousand", "fourteen ninety-two". Numbers must be exact (no typo slack).
 //   - Typos are forgiven word by word, in proportion to each word's length: 1 slip in a word of 4-5
-//     letters, 2 in 6-10, 3 beyond; a 3-letter word may only be missing (or have an extra) letter.
+//     letters, 2 in 6-10, 3 beyond; a 3-letter word may only be missing a letter.
 //     Swapped neighbours count as one slip, and so does a missing or swapped FIRST letter in a
 //     word of 5+ letters ("rgentina", "rAgentina"). Otherwise a word must start with the right letter.
 //   - A whole word that isn't recognised is never forgiven: "Bob Dyson" is not "Bob Dylan", even
@@ -110,7 +110,7 @@ function wordSlips(t, g, alone) {
   if (/\d/.test(g) || /^[ivxlc]+$/.test(g) && g.length <= 4 && !alone) return null;   // "Henry VII" is not "Henry VIII"
   const d = distance(t, g);
   if (g.length <= 2) return !alone && d === 1 && t.length === g.length ? 1 : null;       // "de Vinci": a small joining word in a longer name
-  if (g.length === 3) return d === 1 && t.length !== 3 && t[0] === g[0] ? 1 : null;      // a missing or extra letter only
+  if (g.length === 3) return d === 1 && t.length === 2 && t[0] === g[0] ? 1 : null;      // a missing letter only ("dink" isn't "DNK")
   if (d > wordTolerance(g.length)) return null;
   if (t[0] === g[0]) return d;
   return g.length >= 5 && d === 1 && slipAtStart(t, g) ? 1 : null;

@@ -37,9 +37,90 @@ export const WIPES = {
  * Paint a zone a layer at a time: each next() paints one layer, and the last returns the art.
  * Lets the scene spread the work over several frames instead of freezing for one long one.
  */
-export function paintZoneSteps(id, o) {
+export function* paintZoneSteps(id, o) {
   const rnd = mulberry32(hashString("zone:" + id + ":" + Math.round(o.rh)));
-  return PAINTERS[id]({ ...o, rnd, G: grain(rnd) });
+  const art = yield* PAINTERS[id]({ ...o, rnd, G: grain(rnd) });
+  yield;
+  detail(id, art, { ...o, rnd: mulberry32(hashString("detail:" + id)) });
+  return art;
+}
+
+// Ground clutter laid over each zone's walking surface: pebbles with highlights, cracks, grass and
+// ferns outdoors, bones and cobwebs underground. Same seed every time, so it never flickers.
+const CLUTTER = {
+  temple: { stone: "#8a7252", bones: true, webs: true, cracks: true },
+  cavern: { stone: "#6d6a68", bones: true, webs: true, cracks: true, puddles: true },
+  jungle: { stone: "#6a5a40", grass: ["#3f5e22", "#567a2c", "#2c4416", "#6d8f35"], ferns: true },
+  jeep: { stone: "#9c8460", grass: ["#7d7a3a", "#5d6a2a", "#9a8a4a"], ruts: true },
+  mine: { stone: "#5d5650", bones: true, cracks: true },
+  airstrip: { stone: "#a88a5c", grass: ["#8a8a4a", "#6f7a34", "#a99a58"], ruts: true },
+};
+function detail(id, art, o) {
+  const c = CLUTTER[id]; if (!c) return;
+  const near = [...art.layers, ...(art.post || [])].find(l => l.f === 1); if (!near) return;
+  const g = near.L.g, { TW, floorY, u, rnd } = o, stone = rgb(c.stone);
+  // Cracks running across the floor.
+  if (c.cracks) for (let k = 0; k < 14; k++) {
+    let x = rnd() * TW, y = floorY + (2 + rnd() * 14) * u;
+    g.strokeStyle = "rgba(0,0,0,0.35)"; g.lineWidth = 0.9 * u; g.beginPath(); g.moveTo(x, y);
+    for (let s = 0; s < 5; s++) { x += (6 + rnd() * 10) * u; y += (rnd() - 0.5) * 5 * u; g.lineTo(x, y); }
+    g.stroke();
+  }
+  // Wheel ruts for the jeep track and the airstrip.
+  if (c.ruts) for (const dy of [5, 13]) {
+    g.strokeStyle = "rgba(40,28,14,0.22)"; g.lineWidth = 2.2 * u; g.beginPath();
+    for (let x = 0; x <= TW; x += 20 * u) { const y = floorY + dy * u + Math.sin(x * 0.01 + dy) * 1.2 * u; x ? g.lineTo(x, y) : g.moveTo(x, y); }
+    g.stroke();
+  }
+  if (c.puddles) for (let k = 0; k < 4; k++) {
+    const x = rnd() * TW, y = floorY + (8 + rnd() * 10) * u;
+    g.fillStyle = "rgba(20,30,40,0.55)"; g.beginPath(); g.ellipse(x, y, (14 + rnd() * 18) * u, 2.2 * u, 0, 0, TAU); g.fill();
+    g.fillStyle = "rgba(150,200,230,0.18)"; g.fillRect(x - 6 * u, y - 0.8 * u, 9 * u, 0.8 * u);
+  }
+  // Pebbles, small at the back of the path, bigger at the front.
+  for (let k = 0; k < 70; k++) {
+    const d = rnd(), x = rnd() * TW, y = floorY + (1 + d * 22) * u, r = (0.8 + d * 2.6 + rnd()) * u;
+    wrap(TW, x, r, xx => { rock(g, xx, y, r, r * 0.62, stone, rnd, 0.75 + d * 0.3); });
+  }
+  if (c.grass) {
+    for (let x = rnd() * 40 * u; x < TW; x += (30 + rnd() * 90) * u) grass(g, x, x + (8 + rnd() * 26) * u, floorY + 1 * u, (5 + rnd() * 9) * u, c.grass, rnd, 0.9, 0.25);
+    if (c.ferns) for (let k = 0; k < 7; k++) {
+      const x = rnd() * TW;
+      wrap(TW, x, 30 * u, xx => frond(g, xx, floorY + 2 * u, (16 + rnd() * 14) * u, -Math.PI * (0.62 + rnd() * 0.2), 0.5, ["#2f4a18", "#3f6122"], rnd, 10, u * 0.8));
+    }
+  }
+  // A skull or a scatter of bones now and then: earlier explorers who were slower.
+  if (c.bones) for (let k = 0; k < 3; k++) {
+    const x = TW * (0.15 + k * 0.31 + rnd() * 0.1), y = floorY + (4 + rnd() * 6) * u;
+    g.fillStyle = "rgba(225,215,190,0.85)"; g.strokeStyle = "rgba(60,50,35,0.7)"; g.lineWidth = 0.8 * u;
+    if (k === 1) {
+      g.beginPath(); g.ellipse(x, y - 3 * u, 4.2 * u, 3.6 * u, 0, 0, TAU); g.fill(); g.stroke();
+      g.fillRect(x - 2.4 * u, y - 0.4 * u, 4.8 * u, 2.2 * u);
+      g.fillStyle = "rgba(30,22,14,0.85)"; g.beginPath(); g.arc(x - 1.6 * u, y - 3 * u, 1.1 * u, 0, TAU); g.arc(x + 1.6 * u, y - 3 * u, 1.1 * u, 0, TAU); g.fill();
+    } else {
+      for (let b = 0; b < 3; b++) {
+        const a = (rnd() - 0.5) * 1.4, len = (6 + rnd() * 5) * u, bx = x + b * 4 * u, by = y + (rnd() - 0.5) * 3 * u;
+        g.save(); g.translate(bx, by); g.rotate(a);
+        g.fillStyle = "rgba(220,208,182,0.8)"; g.fillRect(-len / 2, -0.7 * u, len, 1.4 * u);
+        g.beginPath(); g.arc(-len / 2, 0, 1.2 * u, 0, TAU); g.arc(len / 2, 0, 1.2 * u, 0, TAU); g.fill();
+        g.restore();
+      }
+    }
+  }
+  // Cobwebs in the top corners of doorways and beams, on the wall behind.
+  if (c.webs) {
+    const wall = art.layers[Math.min(1, art.layers.length - 1)], w = wall.L.g, top = Math.max(8 * u, floorY - o.rh * 3);
+    for (let k = 0; k < 4; k++) {
+      const x = rnd() * TW, y = top + rnd() * o.rh * 0.6, r = (14 + rnd() * 16) * u, dir = rnd() < 0.5 ? 1 : -1;
+      w.strokeStyle = "rgba(230,225,215,0.18)"; w.lineWidth = 0.6 * u;
+      for (let s = 0; s < 5; s++) { const a = (s / 4) * Math.PI / 2; w.beginPath(); w.moveTo(x, y); w.lineTo(x + Math.cos(a) * r * dir, y + Math.sin(a) * r); w.stroke(); }
+      for (let ring = 1; ring <= 3; ring++) {
+        w.beginPath();
+        for (let s = 0; s <= 4; s++) { const a = (s / 4) * Math.PI / 2, rr = r * ring / 3.4; const px = x + Math.cos(a) * rr * dir, py = y + Math.sin(a) * rr; s ? w.quadraticCurveTo(x + Math.cos(a - 0.2) * rr * 0.8 * dir, y + Math.sin(a - 0.2) * rr * 0.8, px, py) : w.moveTo(px, py); }
+        w.stroke();
+      }
+    }
+  }
 }
 /** Paint a zone in one go (when it's needed on screen right now). */
 export function paintZone(id, o) {

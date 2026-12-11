@@ -63,6 +63,11 @@ const POSES = {
     return { lean: 0.55, bob: 16, dx: 0, tF: 0.9, kF: 1.9, tB: 0.3, kB: 1.7,
              aF: 2.5, eF: 1.9, aB: 2.2, eB: 2.0, head: 0.6, look: 0 };
   },
+  // Leaping an obstacle: knees tucked, arms thrown forward and back.
+  jump() {
+    return { lean: 0.32, bob: -3, dx: 0, tF: 1.3, kF: 1.75, tB: 0.3, kB: 1.55,
+             aF: -1.35, eF: 0.8, aB: 1.25, eB: 1.0, head: 0.1, look: 0 };
+  },
   escape(t) {
     const hop = t < 1.4 ? Math.abs(Math.sin(t * 6.5)) * 5 : 0;
     return { lean: -0.1, bob: -hop, dx: 0, tF: 0.08, kF: 0.12, tB: -0.08, kB: 0.12,
@@ -139,14 +144,14 @@ export function createRunner() {
 
   function target() {
     if (mode === "swim") {
-      if (state === "run" || state === "sprint") return POSES.swim(t, phase, state === "sprint" ? 1 : opts.panic);
+      if (state === "run" || state === "sprint" || state === "jump") return POSES.swim(t, phase, state === "sprint" ? 1 : opts.panic);
       if (state === "crushed") return POSES.swimCaught();
       return POSES.tread(t);
     }
     if (mode === "seat") {
       switch (state) {
         case "run": return POSES.seat(t, opts.panic, opts.bump);
-        case "sprint": return POSES.seat(t, 1, opts.bump);
+        case "sprint": case "jump": return POSES.seat(t, 1, opts.bump);
         case "ready": return POSES.seatReady();
         case "crushed": return POSES.seatCaught();
         case "escape": return POSES.seatEscape(stateT);
@@ -157,6 +162,7 @@ export function createRunner() {
       case "ready": return POSES.ready();
       case "run": return POSES.run(t, phase, opts.panic);
       case "sprint": return POSES.sprint(t, phase);
+      case "jump": return POSES.jump();
       case "crushed": return POSES.crushed();
       case "escape": return POSES.escape(stateT);
       default: return POSES.idle(t);

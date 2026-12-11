@@ -27,8 +27,9 @@ test("typos are forgiven in proportion to length, and must start with the right 
 test("one missed letter is forgiven, even at the start; a wrong word never is", () => {
   ok({ answer: "Argentina" }, "Agentina", "Argentin", "rgentina", "rAgentina", "Argetnina");
   ok({ answer: "Beyoncé" }, "Beyonc", "beyonce");
-  ok({ answer: "Ant" }, "an", "ants");                  // 3 letters: a missing or extra letter...
-  no({ answer: "Ant" }, "ana", "art", "nt");            // ...but never a different letter, or a missing first one
+  ok({ answer: "Ant" }, "an", "ants");                  // 3 letters: a missing letter (or a plural)...
+  no({ answer: "Ant" }, "ana", "art", "nt", "aint");    // ...but never a different, extra or missing first letter
+  no({ answer: "Denmark", accept: ["DNK"] }, "The Dink");
   ok({ answer: "Ed Sheeran" }, "ed sheran", "edsheeran", "Ed Shearan");
   ok({ answer: "Bob Dylan" }, "Rob Dylan", "Bob Dylna", "bobdylan");   // one slip, everything else exact
   no({ answer: "Bob Dylan" }, "Bob Dyson", "Rob Dylna", "Bob");        // a different surname; two slips; half the name
