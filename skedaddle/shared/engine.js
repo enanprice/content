@@ -3,6 +3,7 @@
 // A wrong guess costs nothing but time: you keep guessing until you're right or the walls meet.
 // Everything takes `now` as an argument so it can be tested without waiting.
 import { CONFIG, timeLimitMs, tierFor } from "./config.js";
+import { clueFor } from "./clues.js";
 import { judgeAny, normalize, displayAnswer, answerOptions, MAX_ANSWER_LENGTH } from "./match.js";
 import { addDays } from "./date.js";
 
@@ -135,6 +136,8 @@ export function publicView(run, questions, now) {
   if (run.status === STATUS.PLAYING && run.servedAt != null) {
     const q = questions[run.round - 1];
     view.question = { round: run.round, category: q.category, difficulty: tierFor(run.round), text: q.question, many: Array.isArray(q.answers) && q.answers.length > 1 };
+    const clue = clueFor(run.date, questions, run.round);
+    if (clue) view.question.clue = clue;
     view.remainingMs = remainingMs(run, now);
     view.tries = (run.tries || []).slice();     // your own wrong guesses, so a refresh can show them
   }

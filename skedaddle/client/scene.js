@@ -17,6 +17,7 @@ import { ZONES, zoneIndex, paintZoneSteps, WIPES } from "./zones.js";
 import { VEHICLES, drawVehicle } from "./vehicles.js";
 import { TAU, clamp, lerp, layer, grain, blob, texture } from "./paint.js";
 import { createHazards } from "./hazards.js";
+import { createClue } from "./clue.js";
 
 const easeInOut = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 const easeIn = t => t * t * t;
@@ -243,7 +244,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   const wait = sec => new Promise(r => after(sec, r));
 
   function setZone(i) {
-    if (st.zi !== clamp(i, 0, ZONES.length - 1)) hazards.clear();
+    if (st.zi !== clamp(i, 0, ZONES.length - 1)) { hazards.clear(); clue.clear(); }
     st.zi = clamp(i, 0, ZONES.length - 1);
     runner.setMode(mode());
     getArt(st.zi);
@@ -271,6 +272,10 @@ export function createScene(canvas, { reduced = false } = {}) {
     st, runner, reduced, zone, mode, hipX, boulderX, R, puff, spray,
     get W() { return W; }, get H() { return H; }, get u() { return u; }, get rh() { return rh; }, get floorY() { return floorY; },
     grit: () => GRIT[zone().id] || GRIT.temple, onEvent: (...a) => onEvent(...a)
+  });
+  const clue = createClue({
+    st, zone, get ctx() { return ctx; },
+    get W() { return W; }, get H() { return H; }, get u() { return u; }, get rh() { return rh; }, get floorY() { return floorY; }
   });
   for (let k = 0; k < (reduced ? 14 : 34); k++) motes.push({ x: Math.random(), y: Math.random(), s: 0.4 + Math.random(), p: Math.random() * TAU });
 
@@ -313,6 +318,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     st.urgent = lerp(st.urgent, b.mode === "chase" && st.remaining < 3000 ? 1 : 0, Math.min(1, dt * 5));
     runner.setPanic(st.press, bump() * 0.5);
 
+    clue.update(dt);
     hazards.update(dt, b.mode === "chase" && st.remaining > 3500 && !st.wipe && runner.state === "run");
     st.impulse = Math.max(0, st.impulse - dt * 18);
     st.shake = reduced ? 0 : st.press * st.press * 2.6 + st.urgent * 1.5 + st.impulse;
@@ -377,7 +383,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     }
 
     st.fade = lerp(st.fade, st.fadeTo, Math.min(1, dt * st.fadeSpeed));
-    runner.update(dt, st.v / u * 0.9);
+    runner.update(dt, st.v / u);
   }
 
   // ---------- draw ----------
@@ -622,11 +628,12 @@ export function createScene(canvas, { reduced = false } = {}) {
       tiled(l.L, l.f);
       if (i === 1) drawWaterfall(A);
       for (const t of A.lights) if (t.layer === i && t.kind === "torch") for (const x of repeats(t.x, l.f)) flame(x, t.y, t.x * 0.01, 1);
-      if (i === A.layers.length - 2) hazards.drawSky(ctx);
+      if (i === A.layers.length - 2) { clue.drawSky(ctx); hazards.drawSky(ctx); }
     });
     if (A.water) drawWater(A);
     if (A.post) for (const l of A.post) tiled(l.L, l.f);
     drawSunRays(A);
+    clue.drawWorld(ctx);
     hazards.drawGround(ctx);
 
     drawExplorer();
@@ -654,7 +661,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   }
   function restBoulder() { const b = st.b; b.mode = "rest"; b.gap = gapFor(1); b.y = 0; b.vy = 0; b.landed = true; b.onPass = null; b.lastX = null; }
   function resetLook() {
-    timers.length = 0; parts.length = 0; debris.length = 0; hazards.clear(); st.b.hy = st.b.hvy = 0;
+    timers.length = 0; parts.length = 0; debris.length = 0; clue.clear(); hazards.clear(); st.b.hy = st.b.hvy = 0;
     st.fade = st.fadeTo = 0; st.silhouette = 0; st.escapeLight = 0; st.lift = 0; st.pitch = 0; st.wrecked = false; st.wipe = null;
     runner.reset();
   }
@@ -662,6 +669,9 @@ export function createScene(canvas, { reduced = false } = {}) {
   return {
     runner, hazards,
     get air() { return st.air; },
+    /** The easter egg: show this answer somewhere in the scenery, once, a moment into the question. */
+    clue(text) { if (text) clue.arm(text); else clue.cancel(); },
+    get clueText() { return clue.text; },
     set onEvent(fn) { onEvent = fn; runner.onStep = s => fn("step", s); },
     resize, setStage,
     get ready() { return ready; },
@@ -731,6 +741,7 @@ export function createScene(canvas, { reduced = false } = {}) {
 
     /** Right answer: a burst of speed, the boulder drops back, and on into the next stretch. */
     async correct(nextRound) {
+      clue.cancel();
       onEvent("retreat");
       runner.setState("sprint");
       st.vT = speed() * 1.9; st.vEase = 4;
@@ -760,6 +771,7 @@ export function createScene(canvas, { reduced = false } = {}) {
 
     /** Out of time: the boulder rolls over the explorer (who becomes a silhouette first); the hat flutters down. */
     async crush(onHit = () => {}) {
+      clue.cancel();
       const b = st.b, hx = hipX();
       st.vT = 0; st.vEase = 5;
       runner.setState("ready");

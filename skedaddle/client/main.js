@@ -210,6 +210,7 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   scene.setRound(q.round);
   const rem = Math.max(0, game.deadline - performance.now());
   scene.question(rem / game.limit, rem);
+  scene.clue(q.clue || null);
   audio.grindStart();
   const seconds = Math.round(rem / 1000);
   say(`Stage ${q.round} of ${CONFIG.ROUNDS}. ${seconds} seconds. ${q.text}`);

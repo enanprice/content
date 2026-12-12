@@ -74,7 +74,7 @@ export function createHazards(S) {
         const dist = x - S.hipX();
         if (dist <= st.v * T * 0.5 + o.w * 0.1 && dist > -o.w) {
           o.jumped = true; jumps++; st.air = true; st.jvy = v0; st.jv0 = v0; st.jumpFrom = S.runner.state;
-          S.runner.setState("jump");
+          S.runner.setAir(1); S.runner.setState("jump");
           if (S.mode() === "foot") S.puff(S.hipX(), S.floorY - 2 * u, 4, S.grit(), 6);
         }
       }
@@ -97,9 +97,11 @@ export function createHazards(S) {
     // The explorer in the air.
     if (st.air) {
       st.jvy -= JUMP_G * u * dt; st.jy += st.jvy * dt;
+      S.runner.setAir(clamp(st.jvy / (st.jv0 || 1), -1, 1));
       st.tilt = S.mode() === "seat" ? clamp(-st.jvy / (st.jv0 || 1), -1, 1) * 0.16 : 0;
       if (st.jy <= 0) {
         st.jy = 0; st.air = false; st.tilt = 0;
+        S.runner.landed(S.mode() === "foot" ? 5 : 2.5);
         if (S.runner.state === "jump") S.runner.setState(st.jumpFrom === "sprint" ? "sprint" : "run");
         st.impulse = Math.max(st.impulse, S.mode() === "seat" ? 5 : 2.5);
         if (S.zone().id === "mine") S.spray(S.hipX(), S.floorY - 1 * u, 10, { angle: -Math.PI * 0.8, spread: 0.9, speed: 180, size: 1, color: "255,205,110", g: 300, kind: "spark", decay: 2 });
