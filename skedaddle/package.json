@@ -18,6 +18,7 @@
     "schedule-bank": "node scripts/schedule-bank.js",
     "build-worker": "node scripts/build-worker.js",
     "deploy-worker": "node scripts/build-worker.js && cd worker && npx wrangler deploy",
-    "build-site": "SKEDADDLE_API=${SKEDADDLE_API:-https://skedaddle.skedaddle-game.workers.dev/} node scripts/build-demo.js"
+    "build-site": "SKEDADDLE_API=${SKEDADDLE_API:-https://skedaddle.skedaddle-game.workers.dev/} node scripts/build-demo.js",
+    "tiktok": "cd marketing/tiktok && npm ci --no-audit --no-fund && node render.cjs"
   }
 }
