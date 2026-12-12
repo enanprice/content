@@ -222,11 +222,18 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 - The numbers come from the Cloudflare game server (`POST /api/owner/stats`, which takes the stretched password and is rate-limited like the answers page). The static site sends nothing anywhere, so until the server is deployed the panel only explains that.
 - A "player" is one browser that started that day's run. One person on a phone and a laptop counts twice; a class sharing one computer counts once.
 
-## 16. Removed
+## 16. Expedition redesign (from 13 December)
+
+- Look: the start screen is an expedition map of the 20 stages; the results screen is an expedition log with the route run in red and an X where the boulder caught you (a star if you escaped). Panels are framed game windows (dark wood, a brass line, brass corner brackets) with their labels as tabs on the frame; buttons are bronze or wood plates that press down. Fonts: IM Fell English SC for titles, Special Elite for labels, Alegreya for reading. Vines hang over the map and the log. It's a generic pulp-adventure style, not any film's logo or character.
+- The chase: more ground detail (cracks, pebbles, ferns, bones, cobwebs), birds or bats overhead, and obstacles the explorer jumps on their own: falling blocks in the temple, stalactites in the caves, falling trees in the jungle, ramps for the jeep, rocks in the mine. The boulder smashes through or bounces off them. The camera pushes in slightly as time runs out.
+- Timing fix: the boulder now reaches the runner exactly when the clock hits zero, and "Caught" appears on impact, not before. The gap between guesses dropped from 0.4s to 0.25s so a last-second guess isn't swallowed.
+- Fairer typos: a missing or wrong first letter now counts on longer words ("rgentina", "Okyo"), and one slip is allowed in one word of a longer name ("Rob Dylan") as long as the rest is right. Short words, numbers and Roman numerals still have to be exact, and a wrong word still doesn't count ("Bob Dyson"). On 8,000 sampled typos per kind: dropped letter 86% to 94% accepted, missing first letter 1% to 81%, swapped letters 84% to 93%; wrong answers let through stayed at about 11 in 8,000.
+
+## 17. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 17. Known limits
+## 18. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.
