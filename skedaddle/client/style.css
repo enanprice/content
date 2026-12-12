@@ -468,3 +468,95 @@ body.late .q-meta { color: var(--red-ink); }
 }
 body.tight .plaque { padding: 8px 14px 10px; }
 body.tight .plaque::before, body.tight .plaque::after { display: block; }
+
+/* ======================================================================================
+   Game frames (second pass): every panel is a framed game window, not a loose flyer.
+   Dark wood edge, a brass line, brass corner brackets, a chunky lip; labels are tabs on the frame.
+   Buttons are bronze or wood plates that press down; nothing tilts or tears.
+   ====================================================================================== */
+:root {
+  --c-tl: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f6dc9a'/%3E%3Cstop offset='.55' stop-color='%23c8913c'/%3E%3Cstop offset='1' stop-color='%238a5a1f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform=''%3E%3Cpath d='M1.5 1.5H26.5V8H8V26.5H1.5Z' fill='url(%23g)' stroke='%231a0f06' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ccircle cx='4.9' cy='4.9' r='2' fill='%23fff1c8' stroke='%234a2e10' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
+  --c-tr: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f6dc9a'/%3E%3Cstop offset='.55' stop-color='%23c8913c'/%3E%3Cstop offset='1' stop-color='%238a5a1f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform='translate(28 0) scale(-1 1)'%3E%3Cpath d='M1.5 1.5H26.5V8H8V26.5H1.5Z' fill='url(%23g)' stroke='%231a0f06' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ccircle cx='4.9' cy='4.9' r='2' fill='%23fff1c8' stroke='%234a2e10' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
+  --c-bl: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f6dc9a'/%3E%3Cstop offset='.55' stop-color='%23c8913c'/%3E%3Cstop offset='1' stop-color='%238a5a1f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform='translate(0 28) scale(1 -1)'%3E%3Cpath d='M1.5 1.5H26.5V8H8V26.5H1.5Z' fill='url(%23g)' stroke='%231a0f06' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ccircle cx='4.9' cy='4.9' r='2' fill='%23fff1c8' stroke='%234a2e10' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
+  --c-br: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f6dc9a'/%3E%3Cstop offset='.55' stop-color='%23c8913c'/%3E%3Cstop offset='1' stop-color='%238a5a1f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform='translate(28 28) scale(-1 -1)'%3E%3Cpath d='M1.5 1.5H26.5V8H8V26.5H1.5Z' fill='url(%23g)' stroke='%231a0f06' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ccircle cx='4.9' cy='4.9' r='2' fill='%23fff1c8' stroke='%234a2e10' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
+  --wood: repeating-linear-gradient(178deg, rgba(0,0,0,.1) 0 2px, transparent 2px 7px), linear-gradient(180deg, #6a4522, #432913);
+  --frame: 0 0 0 2px #1a0f06, 0 0 0 4px #b8873c, 0 0 0 7px #2b1a0b, 0 5px 0 7px #120a04, 0 14px 22px 6px rgba(0,0,0,.45),
+           inset 0 0 0 1px rgba(255,245,215,.55), inset 0 0 24px rgba(110,62,18,.32);
+  --corners: var(--c-tl) top left / 28px 28px no-repeat, var(--c-tr) top right / 28px 28px no-repeat,
+             var(--c-bl) bottom left / 28px 28px no-repeat, var(--c-br) bottom right / 28px 28px no-repeat;
+  --bronze: linear-gradient(180deg, #f6dc9a 0%, #dcad55 42%, #b98236 58%, #8f5f22 100%);
+}
+.plaque, .chart, .sheet { filter: none; transform: none; }
+.plaque::before, .chart::before, .sheet::before { clip-path: none; border-radius: 4px; box-shadow: var(--frame); }
+.plaque::after, .chart::after, .sheet::after { clip-path: none; inset: -9px; z-index: 2; border-radius: 0; box-shadow: none; background: var(--corners); }
+
+/* A label set into the top of the frame, like a game window's title tab. */
+.plaque .q-meta, .chart-kicker, .r-kicker { display: table; margin: -30px auto 8px; padding: 4px 14px 3px; position: relative; z-index: 3;
+  font: 400 11.5px/1.2 var(--font-label); letter-spacing: .12em; text-transform: uppercase; color: #f3e6c4;
+  background: var(--wood); border: 1.5px solid #1a0f06; border-radius: 3px;
+  box-shadow: inset 0 0 0 1px rgba(232,190,110,.55), 0 2px 0 #120a04; }
+.plaque .q-meta #q-tier { color: var(--brass-hi); }
+body.late .plaque .q-meta { color: #ffb8a3; }
+.plaque { padding: 22px 20px 16px; text-align: center; }
+.play.away .plaque { transform: translateY(-10px); }
+body.late .plaque::before { box-shadow: 0 0 0 2px #1a0f06, 0 0 0 4px #c4452a, 0 0 0 7px #2b1a0b, 0 5px 0 7px #120a04, 0 14px 22px 6px rgba(0,0,0,.45),
+  inset 0 0 0 1px rgba(255,245,215,.55), inset 0 0 30px rgba(140,39,20,.45); }
+body.late .plaque::after { box-shadow: none; }
+.chart { padding: 24px 22px 16px; margin-top: 14px; }
+.sheet { padding: 28px 22px 24px; margin-top: 12px; }
+.r-kicker { margin-top: -36px; }
+@keyframes unroll { from { clip-path: inset(-60px -60px 100% -60px); } to { clip-path: inset(-60px); } }
+@keyframes sheet-in { from { transform: translateY(24px) scale(.97); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Stage counter in the corner: a small framed plate, not a torn scrap. */
+.map { clip-path: none; transform: none; filter: none; border-radius: 3px; margin: 4px 0 0 4px;
+  background: var(--grain), linear-gradient(170deg, var(--paper-hi), var(--paper-lo));
+  box-shadow: 0 0 0 2px #1a0f06, 0 0 0 4px #b8873c, 0 0 0 6px #2b1a0b, 0 4px 0 6px #120a04, 0 8px 14px 4px rgba(0,0,0,.4); }
+@keyframes tear { 0% { transform: none; } 30% { transform: translateY(-3px) scale(1.06); } 100% { transform: none; } }
+
+/* The answer bar: a wooden tray holding a sunken slot and a bronze Go plate. */
+.answer-row { padding: 8px; gap: 8px; border-radius: 6px; background: var(--wood);
+  box-shadow: 0 0 0 2px #1a0f06, inset 0 1px 0 rgba(255,220,160,.3), inset 0 0 0 3px rgba(0,0,0,.18), 0 5px 0 2px #120a04, 0 12px 20px rgba(0,0,0,.5); }
+.answer-input { border: 2px solid #1a0f06; border-radius: 4px; background: var(--grain), linear-gradient(180deg, #e9d8ae, #f5ead0 30%);
+  box-shadow: inset 0 3px 6px rgba(60,35,5,.4); }
+.answer-input:focus { border-color: #1a0f06; box-shadow: inset 0 3px 6px rgba(60,35,5,.4), 0 0 0 2px var(--brass-hi); }
+.answer.right .answer-input { border-color: var(--leaf); box-shadow: inset 0 3px 6px rgba(60,35,5,.3), 0 0 0 3px #8fd18a; }
+.answer.wrong .answer-input { border-color: var(--red-ink); box-shadow: inset 0 3px 6px rgba(60,35,5,.3), 0 0 0 3px #ff8a73; }
+
+/* Bronze plates: the main action. */
+.answer-go, .btn.primary { color: var(--ink); border: 2px solid #1a0f06; border-radius: 6px; letter-spacing: .05em;
+  background: var(--grain), var(--bronze); text-shadow: 0 1px 0 rgba(255,244,210,.75);
+  box-shadow: inset 0 2px 0 rgba(255,250,225,.85), inset 0 -3px 0 rgba(80,45,10,.45), 0 5px 0 #1a0f06, 0 9px 14px rgba(0,0,0,.4);
+  transition: transform .06s, box-shadow .06s, filter .15s; }
+.answer-go:hover, .btn.primary:hover:not(:disabled) { filter: brightness(1.06); }
+.answer-go:active, .btn.primary:active:not(:disabled) { transform: translateY(4px);
+  box-shadow: inset 0 2px 0 rgba(255,250,225,.85), inset 0 -2px 0 rgba(80,45,10,.45), 0 1px 0 #1a0f06, 0 3px 6px rgba(0,0,0,.4); }
+.btn.primary:disabled { filter: grayscale(.6) brightness(.8); }
+.answer-go { min-width: 64px; min-height: 54px; font-size: 20px; }
+.answer-input { min-height: 54px; }
+.btn.primary { min-height: 58px; font-size: 25px; }
+#start::before { content: ""; display: inline-block; width: 0; height: 0; margin-right: 12px; vertical-align: 2px;
+  border-left: 14px solid var(--ink); border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+
+/* Wood plates: everything else. */
+.btn:not(.primary) { color: #f3e6c4; border: 2px solid #1a0f06; border-radius: 6px; background: var(--wood); text-shadow: 0 1px 0 #000;
+  box-shadow: inset 0 1px 0 rgba(255,220,160,.35), inset 0 0 0 2px rgba(232,190,110,.25), 0 4px 0 #120a04; }
+.btn:not(.primary):active:not(:disabled) { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,220,160,.35), 0 1px 0 #120a04; }
+
+/* The little links under Start become a row of small wooden menu plates. */
+.intro-bottom { row-gap: 8px; column-gap: 8px; }
+.intro-bottom .linkish, .results .linkish { padding: 7px 12px 6px; font: 400 13px var(--font-label); letter-spacing: .03em; text-decoration: none;
+  color: #f3e6c4; text-shadow: 0 1px 0 #000; background: var(--wood); border: 1.5px solid #1a0f06; border-radius: 4px;
+  box-shadow: inset 0 1px 0 rgba(255,220,160,.3), 0 3px 0 #120a04; }
+.intro-bottom .linkish:active, .results .linkish:active { transform: translateY(2px); box-shadow: 0 1px 0 #120a04; }
+.intro-bottom > #start { margin-top: 4px; margin-bottom: 4px; }
+
+/* A tidy focus ring that belongs to the frame, not a highlighter. */
+.btn:focus-visible, .answer-go:focus-visible, .linkish:focus-visible, .icon-btn:focus-visible { outline: 2px solid var(--brass-hi); outline-offset: 4px; border-radius: 8px; }
+
+body.tight .plaque { padding: 16px 14px 10px; }
+body.tight .plaque .q-meta { margin-top: -24px; margin-bottom: 4px; }
+.intro-bottom { margin-top: 14px; }
+.intro-bottom .linkish { flex: 0 1 calc(50% - 8px); max-width: 210px; min-height: 40px; display: inline-flex; align-items: center; justify-content: center;
+  text-align: center; font: 600 14px/1.15 var(--font-read); letter-spacing: 0; }
+#start:focus-visible { outline: 2px solid rgba(244,217,150,.4); outline-offset: 3px; }
