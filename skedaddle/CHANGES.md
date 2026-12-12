@@ -234,11 +234,19 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 - Running: each foot is planted and moves back with the ground exactly until it pushes off, and the leg is solved to reach it, so nothing skates or flicks. Heel strike, roll onto the toe, heel kick, knee drive; stride length and cadence follow the real speed. Hips dip on each landing, the torso leans in, arms swing a beat behind the legs, the head stays level. Run and sprint are one stride at different efforts, so a right answer no longer cuts between poses. Jumps go through take-off, tuck and reach, with a squash on landing. The satchel and hat ride on springs; glances back ease in and out.
 - Easter egg: on one or two questions a day (never the first two; the same for everyone, fixed by the date in `shared/clues.js`), one right answer drifts past in the scenery about 2.5 seconds in: a carved temple tablet, red ochre in the caves, a hanging jungle sign, a chalked plank in the mine, or a biplane banner wherever there's open sky. It's never announced, it doesn't appear in practice, and an unshown clue is dropped when the question ends. The game server sends it with the question, so it works the same once the leaderboard is live.
 
-## 18. Removed
+## 18. The game server goes live (from 13 December)
+
+- The live site now talks to the Cloudflare game server at https://skedaddle.skedaddle-game.workers.dev (one Worker and one Durable Object, free plan). The server holds the answers and the clock, so the site no longer ships them: the answers can't be dug out of the page any more.
+- With it come the daily leaderboard (top 10, your row, the spread of how far everyone got), the owner's player stats behind the answers password, and your standing right under the result headline ("Ahead of 64% of today's runners · 12th of 48"), which is also added to the shared result.
+- Streaks start again from the switch: until now they lived in each player's own browser.
+- The questions are bundled into the server, so adding questions means redeploying it: `npm run deploy-worker` (needs the Cloudflare token), then `npm run build-site` for the pages.
+- Free plan limit: 100,000 requests a day, about 2,000 full runs.
+
+## 19. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 19. Known limits
+## 20. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.
