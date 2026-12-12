@@ -412,6 +412,7 @@ function shareText(run) {
   }).join("");
   const lines = [`${GAME_NAME} ${run.date}`, `${run.score}/${CONFIG.ROUNDS} ${squares}`];
   lines.push(run.status === "escaped" ? `Escaped. ${secs(run.totalMs)} total` : run.averageMs ? `${secs(run.averageMs)} average answer` : "Caught in the first stage");
+  if (game.rank && game.rank.date === run.date && game.rank.beat != null) lines.push(`Ahead of ${game.rank.beat}% of today's runners`);
   lines.push(playLink());
   return lines.join("\n");
 }
@@ -433,6 +434,7 @@ async function showResults(run) {
     : reason === "abandoned" ? `You stopped running in stage ${run.round}`
     : `Caught in stage ${run.last ? run.last.round : run.round}`;
   $("r-score").textContent = run.score;
+  game.rank = null; $("r-rank").hidden = true;
   const endedAt = run.status === "escaped" ? CONFIG.ROUNDS : run.last ? run.last.round : run.round;
   drawRoute($("log-map"), { reached: endedAt, ended: run.status === "escaped" ? "escaped" : "crushed" });
   hangVines(box.querySelector(".sheet"), [120, 60, 90]);
@@ -532,6 +534,14 @@ function renderBoard(b) {
     else if (b.you) beat.innerHTML = yday ? "<strong>1st</strong>You were the only runner yesterday." : "<strong>1st</strong>You're the first runner home today. Check back later to see where you land.";
     else beat.textContent = yday ? "You didn't run yesterday." : "";
     beat.hidden = !beat.textContent;
+    // Today's standing also goes right under the headline, where every player sees it.
+    if (!yday && b.you && game.mode === "daily" && game.run && game.run.date === b.date) {
+      game.rank = { date: b.date, beat: b.beat };
+      const r = $("r-rank");
+      r.innerHTML = b.beat == null ? "First runner home today"
+        : `Ahead of <b>${b.beat}%</b> of today's runners <span>· ${ordinal(b.you.rank)} of ${b.total}</span>`;
+      r.hidden = false;
+    }
     $("spread-cap").textContent = "Stages survived by every runner, 0 to 20.";
   }
   $("board-note").textContent = game.daily.mode === "demo"

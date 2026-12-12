@@ -560,3 +560,9 @@ body.tight .plaque .q-meta { margin-top: -24px; margin-bottom: 4px; }
 .intro-bottom .linkish { flex: 0 1 calc(50% - 8px); max-width: 210px; min-height: 40px; display: inline-flex; align-items: center; justify-content: center;
   text-align: center; font: 600 14px/1.15 var(--font-read); letter-spacing: 0; }
 #start:focus-visible { outline: 2px solid rgba(244,217,150,.4); outline-offset: 3px; }
+
+/* Today's standing, right under the result headline. */
+.r-rank { display: table; margin: 6px auto 2px; padding: 4px 12px 3px; font: 400 13px var(--font-label); letter-spacing: .04em; color: var(--ink);
+  background: rgba(110,70,20,.1); border: 1.5px solid rgba(42,26,11,.45); border-radius: 3px; text-align: center; }
+.r-rank span { white-space: nowrap; }
+.r-rank b { font: 400 15px var(--font-display); color: var(--red-ink); }
