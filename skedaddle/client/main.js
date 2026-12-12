@@ -619,7 +619,10 @@ async function tour() {
   for (let i = 0; i < TOUR_STOPS.length; i++) {
     const [r, text] = TOUR_STOPS[i];
     show(r, text);
-    await chase(r, 2800, 0.4);
+    // Two stops show what a daily clue looks like: carved in the temple, towed over the river.
+    const egg = i === 0 || i === 3;
+    if (egg) scene.clue("Easter egg");
+    await chase(r, egg ? 6000 : 2800, 0.4);
     if (state !== S.TOUR) return;
     audio.play("chime");
     $("play").classList.add("away");
