@@ -4,7 +4,7 @@ Paste everything below the line into a fresh Claude Code session that has the `e
 
 ---
 
-You're making a 30-second vertical TikTok advert for SKEDADDLE, a daily browser trivia game I run. Live at https://enanprice.github.io/skedaddle/. The game is in this repo under `skedaddle/`. Read `skedaddle/index.html`, `skedaddle/client/style.css`, `skedaddle/client/runner.js`, `skedaddle/client/audio.js`, `skedaddle/client/zones.js`, `skedaddle/shared/config.js` and `skedaddle/data/questions/2026-12-08.json` before you write any code. All the facts below come from that code, so if something here disagrees with the repo, the repo wins and you tell me what was different.
+Work in the `enanprice/content` repo on branch `claude/modest-franklin-5tgvh2`. You're making a 30-second vertical TikTok advert for SKEDADDLE, a daily browser trivia game I run. Live at https://enanprice.github.io/skedaddle/. The game is in this repo under `skedaddle/`. Read `skedaddle/index.html`, `skedaddle/client/style.css`, `skedaddle/client/runner.js`, `skedaddle/client/audio.js`, `skedaddle/client/zones.js`, `skedaddle/shared/config.js` and `skedaddle/data/questions/2026-12-08.json` before you write any code. All the facts below come from that code, so if something here disagrees with the repo, the repo wins and you tell me what was different.
 
 ## The video in one sentence
 
@@ -95,7 +95,7 @@ Port the gait from `client/runner.js` into 3D: `cadenceFor`, `stride`, `reach` (
 - Hip bob follows `POSES.run` (bob lerps 2.1 → 2.6 with effort, a dip at mid-stance, a rise in flight). Forward lean lerps from 0.2 to 0.38 rad with effort. The arms counter-swing, lagging 0.3 rad, with elbows at about 1.45 ± 0.38 rad. The head stays level, which a real runner does.
 - Effort: 0.3 in Temple, building to 0.6 with panic, and 1.0 (full sprint) in the last 5 seconds of stage 7.
 - He glances back at the boulder over his shoulder twice in the video (eased with `sstep(0.7, 0.93, …)`, as in the game), with his eyes widening.
-- The jump (Shot 4): take-off, tuck and land keyframes from `POSES.jump`, a 0.1 s blend in and 0.16 s out, and the landing squash spring.
+- The jump (Shot 5): take-off, tuck and land keyframes from `POSES.jump`, a 0.1 s blend in and 0.16 s out, and the landing squash spring.
 
 ### The boulder
 
