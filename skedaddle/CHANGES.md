@@ -229,11 +229,16 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 - Timing fix: the boulder now reaches the runner exactly when the clock hits zero, and "Caught" appears on impact, not before. The gap between guesses dropped from 0.4s to 0.25s so a last-second guess isn't swallowed.
 - Fairer typos: a missing or wrong first letter now counts on longer words ("rgentina", "Okyo"), and one slip is allowed in one word of a longer name ("Rob Dylan") as long as the rest is right. Short words, numbers and Roman numerals still have to be exact, and a wrong word still doesn't count ("Bob Dyson"). On 8,000 sampled typos per kind: dropped letter 86% to 94% accepted, missing first letter 1% to 81%, swapped letters 84% to 93%; wrong answers let through stayed at about 11 in 8,000.
 
-## 17. Removed
+## 17. Lifelike running and a daily easter egg (from 13 December)
+
+- Running: each foot is planted and moves back with the ground exactly until it pushes off, and the leg is solved to reach it, so nothing skates or flicks. Heel strike, roll onto the toe, heel kick, knee drive; stride length and cadence follow the real speed. Hips dip on each landing, the torso leans in, arms swing a beat behind the legs, the head stays level. Run and sprint are one stride at different efforts, so a right answer no longer cuts between poses. Jumps go through take-off, tuck and reach, with a squash on landing. The satchel and hat ride on springs; glances back ease in and out.
+- Easter egg: on one or two questions a day (never the first two; the same for everyone, fixed by the date in `shared/clues.js`), one right answer drifts past in the scenery about 2.5 seconds in: a carved temple tablet, red ochre in the caves, a hanging jungle sign, a chalked plank in the mine, or a biplane banner wherever there's open sky. It's never announced, it doesn't appear in practice, and an unshown clue is dropped when the question ends. The game server sends it with the question, so it works the same once the leaderboard is live.
+
+## 18. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
 
-## 18. Known limits
+## 19. Known limits
 
 - No real accounts, so the one-run-a-day rule is per browser, not per person.
 - Performance was measured in headless Chromium, which draws canvas in software: about 14 ms per frame at 1.5× density (16 ms in the red late rounds). With the CPU throttled 4×, it runs at about 30 fps. Phones composite canvas on the GPU, so they should do better, but I haven't tested on a physical mid-range phone. If frames run long anyway, the game drops itself to 1× rendering.
