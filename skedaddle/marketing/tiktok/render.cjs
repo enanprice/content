@@ -1,4 +1,5 @@
-// Renders the advert end to end: node render.cjs [--record]
+// Renders the advert end to end: node render.cjs [--record | --post]
+//   --post redoes only steps 3 and 4 from the picture and raw soundtrack already in out/work
 //   1. records the browser segment from the demo build if it is missing (or with --record)
 //   2. renders all 930 frames in order through window.__render and pipes them to ffmpeg (H.264, CRF 18)
 //   3. renders the soundtrack offline, measures it, normalises it to -14 LUFS / -1 dBTP and muxes it (AAC 192k)
@@ -13,6 +14,13 @@ const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 
 (async () => {
   fs.mkdirSync(WORK, { recursive: true });
+  const POST = process.argv.includes("--post");
+  const silent = path.join(WORK, "picture.mp4"), raw = path.join(WORK, "soundtrack-raw.wav"), norm = path.join(WORK, "soundtrack.wav");
+  let slip, peakRaw;
+  if (POST) {
+    slip = JSON.parse(fs.readFileSync(path.join(WORK, "foot-slip.json"), "utf8"));
+    peakRaw = JSON.parse(fs.readFileSync(path.join(WORK, "render-result.json"), "utf8")).peakRaw;
+  } else {
   if (process.argv.includes("--record") || !fs.existsSync(path.join(WORK, "browser-log.json"))) {
     log("recording the browser segment");
     sh("node", [path.join(HERE, "record-browser.cjs")], { stdio: "inherit" });
@@ -20,7 +28,6 @@ const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 
   // ---- picture
   const s = await openScene();
-  const silent = path.join(WORK, "picture.mp4");
   const ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-framerate", String(FPS), "-c:v", "png", "-i", "-",
     "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", String(FPS), "-movflags", "+faststart", silent],
     { stdio: ["pipe", "inherit", "inherit"] });
@@ -37,26 +44,28 @@ const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
     if (f % 60 === 0) log(`frame ${f}/${FRAMES} (${r.shot}) ${((Date.now() - t0) / (f + 1) / 1000).toFixed(2)} s/frame`);
   }
   ff.stdin.end(); await ffDone;
-  const slip = await s.page.evaluate(() => window.__slip());
+  slip = await s.page.evaluate(() => window.__slip());
   log("picture done; rendering the soundtrack");
   const snd = await s.page.evaluate(() => window.__soundtrack());
   if (s.errors.length) log("page errors:", s.errors);
   await s.close();
   fs.writeFileSync(path.join(WORK, "frames.json"), JSON.stringify(frames));
   fs.writeFileSync(path.join(WORK, "foot-slip.json"), JSON.stringify(slip, null, 1));
-
-  // ---- sound: measure, normalise (two-pass loudnorm, linear), measure again
-  const raw = path.join(WORK, "soundtrack-raw.wav"), norm = path.join(WORK, "soundtrack.wav");
   fs.writeFileSync(raw, Buffer.from(snd.wav, "base64"));
+  peakRaw = snd.peak;
+  }
+
+  // ---- sound: measure, normalise, measure again
   const loud = file => {
     const r = require("child_process").spawnSync("ffmpeg", ["-hide_banner", "-nostats", "-i", file, "-af", "loudnorm=I=-14:TP=-1:LRA=11:print_format=json", "-f", "null", "-"], { encoding: "utf8" });
     return JSON.parse(r.stderr.slice(r.stderr.lastIndexOf("{"), r.stderr.lastIndexOf("}") + 1));
   };
   // Gain to -14 LUFS, then a brickwall limiter run at 4x the sample rate (so it catches inter-sample peaks)
-  // a little under -1 dBFS; measure, correct the gain once, measure again.
+  // at -3 dBFS: AAC encoding overshoots by up to two decibels, and the -1 dBTP limit is checked on the mp4.
+  // Measure, correct the gain once, measure again.
   const m1 = loud(raw);
   const master = gain => sh("ffmpeg", ["-v", "error", "-y", "-i", raw, "-af",
-    `volume=${gain.toFixed(2)}dB,aresample=192000,alimiter=limit=0.85:attack=2:release=60:level=false,aresample=48000`, "-c:a", "pcm_f32le", norm]);
+    `volume=${gain.toFixed(2)}dB,aresample=192000,alimiter=limit=0.708:attack=2:release=60:level=false,aresample=48000`, "-c:a", "pcm_f32le", norm]);
   let gain = -14 - Number(m1.input_i);
   master(gain);
   let m2 = loud(norm);
@@ -78,7 +87,7 @@ const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
                 "drawbox=x=940:y=150:w=140:h=1390:color=red@0.35:t=fill,drawbox=x=40:y=150:w=900:h=1390:color=yellow@0.9:t=4";
   for (const t of SAFE_T) sh("ffmpeg", ["-v", "error", "-y", "-i", path.join(WORK, `safe-${t}s.png`), "-vf", boxes, "-q:v", "3", path.join(SAFE, `safe-${t}s.jpg`)]);
 
-  fs.writeFileSync(path.join(WORK, "render-result.json"), JSON.stringify({ probe, loudness: { raw: m1, normalised: m2, final: m3, gainDb: gain }, peakRaw: snd.peak, slipMax: slip.maxCmPerFrame, slipSamples: slip.samples }, null, 1));
+  fs.writeFileSync(path.join(WORK, "render-result.json"), JSON.stringify({ probe, loudness: { raw: m1, normalised: m2, final: m3, gainDb: gain }, peakRaw, slipMax: slip.maxCmPerFrame, slipSamples: slip.samples }, null, 1));
   log("done:", mp4);
   sh("node", [path.join(HERE, "tools", "checks.cjs")], { stdio: "inherit" });
 })().catch(e => { console.error(e); process.exit(1); });

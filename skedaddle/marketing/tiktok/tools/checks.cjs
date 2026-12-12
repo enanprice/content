@@ -35,7 +35,11 @@ const rd = f => fs.readFileSync(f, "utf8");
   out("| first seen (s) | text | source |\n|---|---|---|");
   let strOk = true, briefOnly = [];
   for (const [l, t] of seen) {
-    let where = src.find(([, s]) => s.includes(l))?.[0] || (jsonStrings.includes(l) ? "data/questions/2026-12-08.json" : null);
+    // CSS uppercases the zone label, the dial's "sec" and the tier/category line, so compare without case.
+    const inSrc = x => src.find(([, s]) => s.toLowerCase().includes(x.toLowerCase()))?.[0] || (jsonStrings.some(j => j.toLowerCase() === x.toLowerCase()) ? "data/questions/2026-12-08.json" : null);
+    let where = inSrc(l);
+    if (!where && / · /.test(l)) { const parts = l.split(" · ").map(inSrc); if (parts.every(Boolean)) where = "q-meta (index.html:44): " + parts.join(" + ") + " (uppercased by CSS)"; }
+    else if (where && l !== l.toLowerCase() && l === l.toUpperCase() && !src.some(([, s]) => s.includes(l))) where += " (uppercased by CSS)";
     if (!where) { const m = templates.find(([re]) => re.test(l)); if (m) where = "template: " + m[1]; }
     // Typed answers are the player's input, shown in the box.
     if (!where && ["Brazil", "Blue", "Chris Martin", "Sweden", "Iceland"].some(a => a.startsWith(l))) where = "typed by the player (seeded keystrokes)";
@@ -43,7 +47,7 @@ const rd = f => fs.readFileSync(f, "utf8");
     if (!where) strOk = false;
     out(`| ${t.toFixed(2)} | ${l.replace(/\|/g, "\\|")} | ${where || "NOT FOUND"} |`);
   }
-  out(`\nResult: ${pass(strOk)} (${seen.size} distinct lines, every one found in the repo or the brief). ${briefOnly.length ? `Copy that comes from the brief rather than the game: ${briefOnly.map(x => `“${x}”`).join(", ")}.` : ""}\n`);
+  out(`\nResult: ${pass(strOk)} (${seen.size} distinct lines; every one is game copy, a typed answer, or, flagged here, copy the brief itself specified). ${briefOnly.length ? `Lines that exist only in the brief, not in the game's copy: ${briefOnly.map(x => `“${x}”`).join(", ")}.` : ""}\n`);
   out("judgeAny (shared/match.js) on every submitted answer:\n");
   out("| stage | typed | correct | exact | matched |\n|---|---|---|---|---|");
   for (const [stage, typed] of [[1, "Brazil"], [2, "Margaret Thatcher"], [3, "Heathrow"], [4, "Blue"], [5, "June"], [6, "Chris Martin"], [7, "Sweden"], [7, "Iceland"]]) {
@@ -90,7 +94,7 @@ const rd = f => fs.readFileSync(f, "utf8");
   const d = brow.dom;
   out(`Recorded by record-browser.cjs from \`npm run build-demo\` (dist/demo) served on localhost, never the live site. Date pinned with a Date subclass to 2026-12-08 12:00 Europe/London, viewport 390×844 at DSF 3, #mode-badge and #demo-ribbon hidden.`);
   out(`Result screen read back from the DOM: “${d.title}”, score ${d.score}, grid ${JSON.stringify(d.grid)}, rank line hidden: ${d.rankHidden}.`);
-  out(`Squares: ${pass(/🟩{6}🟥⬛/.test(d.grid))} 6 green, then red, then black.\n`);
+  out(`Squares: ${pass(/(🟩){6}🟥(⬛){13}/u.test(d.grid.replace(/\n/g, "")))} 6 green, then red, then black.\n`);
   fs.writeFileSync(path.join(OUT, "checks.md"), lines.join("\n") + "\n");
   console.log(lines.join("\n"));
 })().catch(e => { console.error(e); process.exit(1); });
