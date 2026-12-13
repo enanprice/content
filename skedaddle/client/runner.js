@@ -8,6 +8,9 @@
 // Modes: "foot" (running), "swim" (front crawl at the waterline) and "seat" (driving the jeep,
 // riding the mine cart, flying the plane). The scene picks the mode for the zone.
 
+import { drawFigure, LIGHT_DEFAULT } from "./figure.js";
+export { drawHat } from "./figure.js";
+
 const TAU = Math.PI * 2;
 export const LEN = { thigh: 23, shin: 23, torso: 30, neck: 4, head: 7.5, upper: 16, fore: 15 };
 export const HIP_H = LEN.thigh + LEN.shin + 2;      // hip height when standing straight
@@ -175,22 +178,6 @@ const POSES = {
   }
 };
 
-/** The sun helmet, drawn centred on the head at (x, y), tilted by `a`. Also used for the dropped hat. */
-export function drawHat(g, x, y, a, u, col = c => c) {
-  g.save(); g.translate(x, y); g.rotate(a);
-  const r = LEN.head * u;
-  g.fillStyle = col(COLORS.hatShade);
-  g.beginPath(); g.ellipse(0, -r * 0.15, r * 1.75, r * 0.32, 0, 0, TAU); g.fill();            // brim
-  const dome = g.createLinearGradient(-r, -r * 1.4, r, 0);
-  dome.addColorStop(0, col(COLORS.hat)); dome.addColorStop(1, col(COLORS.hatShade));
-  g.fillStyle = dome;
-  g.beginPath(); g.ellipse(0, -r * 0.35, r * 1.18, r * 1.12, 0, Math.PI, TAU); g.fill();        // crown
-  g.fillStyle = col(COLORS.band); g.fillRect(-r * 1.17, -r * 0.62, r * 2.34, r * 0.3);
-  g.fillStyle = "rgba(255,255,240,0.25)";
-  g.beginPath(); g.ellipse(-r * 0.4, -r * 1.05, r * 0.35, r * 0.18, -0.4, 0, TAU); g.fill();
-  g.restore();
-}
-
 export function createRunner() {
   let state = "idle", mode = "foot", t = 0, stateT = 0, phase = 0, blend = 1, blendDur = 0.22;
   const withFeet = P => { if (P.fF === undefined) { P.fF = P.tF - P.kF + Math.PI / 2; P.fB = P.tB - P.kB + Math.PI / 2; } return P; };
@@ -202,6 +189,9 @@ export function createRunner() {
   // Secondary motion: the satchel and the hat ride on springs; a landing squashes the legs.
   const bag = { y: 0, v: 0 }, hatS = { a: 0, v: 0 }, land = { y: 0, v: 0 };
   let prevBob = 0, prevBobV = 0;
+  // The satchel is a pendulum hanging from the hip: gravity, the hip's own motion and the air.
+  const bagP = { a: 0.2, v: 0 }, piv = { x: 0, y: 0, vx: 0, vy: 0, init: false };
+  let light = LIGHT_DEFAULT, breath = 0, lift = 0;
 
   // Scarf: nodes in u-units relative to the neck. Node 0 is pinned.
   const N = 10, SEG = 3.3;
@@ -263,7 +253,7 @@ export function createRunner() {
     }
   }
 
-  let headPos = { x: 0, y: 0, a: 0 };
+  let headPos = { x: 0, y: 0, a: 0 }, feetPos = null, handsPos = null;
 
   return {
     get state() { return state; },
@@ -271,6 +261,9 @@ export function createRunner() {
     get hat() { return hat; },
     /** Where the head was last drawn (screen px), for dropping the hat. */
     get head() { return headPos; },
+    /** Ankles and hands where they were last drawn (screen px): [near, far]. */
+    get feet() { return feetPos; },
+    get hands() { return handsPos; },
     set visible(v) { visible = v; },
     get visible() { return visible; },
     set onStep(fn) { onStep = fn; },
@@ -293,8 +286,10 @@ export function createRunner() {
     /** k: how close the boulder is, 0-1. bump: the vehicle's jolt in u. */
     setPanic(k, bump = 0) { opts.panic = k; opts.bump = bump; },
     /** speed: how fast the world is moving past, in u per second (drives the cycle and the scarf). */
-    update(dt, speed = 0) {
-      t += dt; stateT += dt;
+    /** The zone's key light (see figure.js LIGHT_DEFAULT). */
+    setLight(L) { light = L; },
+    update(dt, speed = 0, liftU = 0) {
+      t += dt; stateT += dt; lift = liftU;
       dt = Math.min(dt, 0.05);
       const moving = state === "run" || state === "sprint";
       // Pace follows the ground: the stride is solved from the real speed, so the feet stay put.
@@ -329,6 +324,20 @@ export function createRunner() {
       bag.v += (-260 * bag.y - 14 * bag.v - Math.max(-3000, Math.min(3000, bobA)) * 0.02) * dt; bag.y += bag.v * dt;
       hatS.v += (-320 * hatS.a - 16 * hatS.v + Math.max(-3000, Math.min(3000, bobA)) * 0.00012) * dt; hatS.a += hatS.v * dt;
       bag.y = Math.max(-3, Math.min(3, bag.y)); hatS.a = Math.max(-0.12, Math.min(0.12, hatS.a));
+      // Pendulum: phi'' = (-ax cos phi - (g - ay) sin phi) / L - c phi', with the pivot's acceleration
+      // taken from the hip (bob, surge, jumps) and a drag that trails it behind at speed. u/s^2, g = 544.
+      const px = pose.dx, py = -(HIP_H - pose.bob - land.y) - lift;
+      if (!piv.init) { piv.x = px; piv.y = py; piv.init = true; }
+      const dd = Math.max(dt, 1e-3), nvx = (px - piv.x) / dd, nvy = (py - piv.y) / dd;
+      const ax = Math.max(-4000, Math.min(4000, (nvx - piv.vx) / dd)), ay = Math.max(-4000, Math.min(4000, (nvy - piv.vy) / dd));
+      piv.x = px; piv.y = py; piv.vx = nvx; piv.vy = nvy;
+      const Lb = 4.5, g0 = mode === "swim" ? 120 : 544, drag = mode === "foot" ? speed * speed * 0.004 : 0;
+      for (let k = 0; k < 2; k++) {
+        const h = dt / 2;
+        bagP.v += ((-(ax + drag) * Math.cos(bagP.a) - (g0 - ay) * Math.sin(bagP.a)) / Lb - 5 * bagP.v) * h;
+        bagP.a = Math.max(-1.3, Math.min(1.3, bagP.a + bagP.v * h));
+      }
+      breath += dt * (1.3 + effort * 2.4 + opts.panic * 1.2);
       stepScarf(dt, state === "crushed" ? 0 : speed * 0.9);
     },
     /** Tear the end of the scarf off: returns its points (u-units, neck-relative) for the scene to drop. */
@@ -346,95 +355,22 @@ export function createRunner() {
      */
     draw(g, x, floorY, u, silhouette = 0) {
       if (!visible) return;
-      const P = pose, squash = Math.max(0, land.y);
-      const hip = { x: x + P.dx * u, y: floorY - (HIP_H - P.bob - squash) * u };
-      const dir = a => ({ x: Math.sin(a), y: Math.cos(a) });
-      const at = (o, a, len) => { const d = dir(a); return { x: o.x + d.x * len * u, y: o.y + d.y * len * u }; };
-      const shoulder = { x: hip.x + Math.sin(P.lean) * LEN.torso * u, y: hip.y - Math.cos(P.lean) * LEN.torso * u };
-      const neck = { x: shoulder.x + Math.sin(P.lean) * LEN.neck * u, y: shoulder.y - Math.cos(P.lean) * LEN.neck * u };
-      const ha = P.lean + P.head;
-      const headC = { x: neck.x + Math.sin(ha) * LEN.head * u, y: neck.y - Math.cos(ha) * LEN.head * u };
-      const sil = silhouette > 0.98;
-      const col = (c, dark = 1) => sil ? "#0a0807" : shade(c, dark * (1 - silhouette * 0.85));
-
-      g.lineCap = "round"; g.lineJoin = "round";
-      const limb = (a, b, w, c) => { g.strokeStyle = c; g.lineWidth = w * u; g.beginPath(); g.moveTo(a.x, a.y); g.lineTo(b.x, b.y); g.stroke(); };
-      const drawLeg = (thigh0, bend0, sole, dark) => {
-        // A landing squash bends the knees rather than sinking the feet into the ground.
-        let thigh = thigh0, bend = bend0;
-        if (squash > 0.05 && mode === "foot") {
-          const kx = Math.sin(thigh0) * LEN.thigh, ky = Math.cos(thigh0) * LEN.thigh;
-          const ax = kx + Math.sin(thigh0 - bend0) * LEN.shin, ay = ky + Math.cos(thigh0 - bend0) * LEN.shin;
-          [thigh, bend] = reach(ax, ay - squash);
+      const squash = Math.max(0, land.y);
+      let P = pose;
+      // A landing squash bends the knees rather than sinking the feet into the ground.
+      if (squash > 0.05 && mode === "foot") {
+        P = { ...pose };
+        for (const [tk, kk] of [["tF", "kF"], ["tB", "kB"]]) {
+          const th = pose[tk], bd = pose[kk];
+          const ax = Math.sin(th) * LEN.thigh + Math.sin(th - bd) * LEN.shin, ay = Math.cos(th) * LEN.thigh + Math.cos(th - bd) * LEN.shin;
+          [P[tk], P[kk]] = reach(ax, ay - squash);
         }
-        const knee = at(hip, thigh, LEN.thigh), foot = at(knee, thigh - bend, LEN.shin);
-        limb(hip, knee, 7.5, col(COLORS.trousers, dark));
-        limb(knee, foot, 6.5, col(COLORS.trousers, dark * 0.92));
-        // Boot: heel just behind the ankle, toe along the sole's direction.
-        const s = sole;
-        const toe = { x: foot.x + Math.sin(s) * 5 * u, y: foot.y + Math.cos(s) * 5 * u + 0.6 * u };
-        limb({ x: foot.x - Math.sin(s) * 1.2 * u, y: foot.y - Math.cos(s) * 1.2 * u + 0.4 * u }, toe, 5.5, col(COLORS.boot, dark));
-      };
-      const drawArm = (upper, bend, dark) => {
-        const elbow = at(shoulder, upper + P.lean * 0.5, LEN.upper), hand = at(elbow, upper + P.lean * 0.5 + bend, LEN.fore);
-        limb(shoulder, elbow, 5.6, col(COLORS.shirt, dark));
-        limb(elbow, hand, 4.8, col(COLORS.skin, dark));
-        g.fillStyle = col(COLORS.skin, dark); g.beginPath(); g.arc(hand.x, hand.y, 2.7 * u, 0, TAU); g.fill();
-      };
-
-      // Back limbs first, a shade darker.
-      drawArm(P.aB, P.eB, 0.68);
-      drawLeg(P.tB, P.kB, P.fB, 0.7);
-
-      // Scarf tail streams behind.
-      const sx = neck.x - 1 * u, sy = neck.y + 2 * u;
-      g.strokeStyle = col(COLORS.scarfDark); g.lineWidth = 4.2 * u;
-      g.beginPath(); g.moveTo(sx, sy);
-      for (let i = 1; i < scarfLen; i++) g.lineTo(sx + scarf[i].x * u, sy + scarf[i].y * u);
-      g.stroke();
-      g.strokeStyle = col(COLORS.scarf); g.lineWidth = 2.6 * u;
-      g.beginPath(); g.moveTo(sx, sy);
-      for (let i = 1; i < scarfLen; i++) g.lineTo(sx + scarf[i].x * u, sy + scarf[i].y * u - 0.6 * u);
-      g.stroke();
-
-      // Torso with a lit front edge, belt, satchel.
-      limb(hip, shoulder, 12, col(COLORS.shirt));
-      if (!sil) {
-        const ox = Math.cos(P.lean) * 3.2 * u, oy = Math.sin(P.lean) * 3.2 * u;
-        limb({ x: hip.x + ox, y: hip.y + oy }, { x: shoulder.x + ox, y: shoulder.y + oy }, 3, col(COLORS.shirt, 1.12));
-        limb({ x: hip.x - ox, y: hip.y - oy }, { x: shoulder.x - ox, y: shoulder.y - oy }, 3, col(COLORS.shirtDark, 0.9));
       }
-      const beltA = at(hip, Math.PI + P.lean, 3), beltB = at(hip, Math.PI + P.lean, 5.5);
-      limb(beltA, beltB, 12.4, col(COLORS.belt));
-      g.strokeStyle = col(COLORS.strap); g.lineWidth = 1.8 * u;
-      g.beginPath(); g.moveTo(shoulder.x + 3 * u, shoulder.y); g.lineTo(hip.x - 4 * u, hip.y - 2 * u); g.stroke();
-      g.fillStyle = col(COLORS.bag);
-      g.beginPath(); g.ellipse(hip.x - 6 * u, hip.y + (1 + bag.y) * u, 4.5 * u, 3.8 * u, P.lean + bag.y * 0.06, 0, TAU); g.fill();
-
-      drawLeg(P.tF, P.kF, P.fF, 1);
-
-      // Head: skin, hair at the nape, an eye (looking ahead, or back over the shoulder).
-      g.fillStyle = col(COLORS.skin);
-      g.beginPath(); g.arc(headC.x, headC.y, LEN.head * u, 0, TAU); g.fill();
-      g.fillStyle = col(COLORS.hair);
-      g.beginPath(); g.arc(headC.x - 1 * u, headC.y - 0.5 * u, LEN.head * 1.0 * u, Math.PI * 0.55 + ha, Math.PI * 1.2 + ha); g.fill();
-      if (!sil && silhouette < 0.5) {
-        const side = 1 - 2 * P.look;            // 1 = facing forward, -1 = looking back
-        const fx = Math.cos(ha) * side, fy = Math.sin(ha) * side;
-        const ex = headC.x + fx * 4 * u - Math.sin(ha) * 1.2 * u, ey = headC.y + fy * 4 * u + Math.cos(ha) * 0.4 * u;
-        const wide = state === "run" ? 1 + opts.panic * 0.6 : state === "ready" ? 1.5 : 1;
-        g.fillStyle = "#f4ecdf"; g.beginPath(); g.arc(ex, ey, 1.5 * wide * u, 0, TAU); g.fill();
-        g.fillStyle = "#1b120c"; g.beginPath(); g.arc(ex + 0.5 * side * u, ey, 0.85 * u, 0, TAU); g.fill();
-        // Brow, which tightens as the boulder closes.
-        g.strokeStyle = "rgba(60,35,20,0.8)"; g.lineWidth = 0.9 * u;
-        g.beginPath(); g.moveTo(ex - 1.8 * u, ey - 2.4 * u - opts.panic * 0.6 * u); g.lineTo(ex + 1.8 * u, ey - 2.0 * u); g.stroke();
-      }
-      if (hat) drawHat(g, headC.x, headC.y - 1.5 * u, ha * 0.9 + hatS.a, u, c => col(c));
-      headPos = { x: headC.x, y: headC.y - 1.5 * u, a: ha * 0.9 + hatS.a };
-      g.fillStyle = col(COLORS.scarf);
-      g.beginPath(); g.ellipse(neck.x, neck.y + 1.5 * u, 5 * u, 3 * u, P.lean, 0, TAU); g.fill();
-
-      drawArm(P.aF, P.eF, 1);
+      const out = drawFigure(g, {
+        P, x, floorY, u, sil: silhouette, L: light, squash, mode, scarf, scarfLen, bagA: bagP.a, hat, hatA: hatS.a,
+        panic: opts.panic, effort, state, t, breath, flutter: Math.min(1, speedU / 260 + 0.15), C: COLORS, LEN, HIP_H
+      });
+      headPos = out.head; feetPos = out.feet; handsPos = out.hands;
     }
   };
 }

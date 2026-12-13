@@ -242,6 +242,16 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 - The questions are bundled into the server, so adding questions means redeploying it: `npm run deploy-worker` (needs the Cloudflare token), then `npm run build-site` for the pages.
 - Free plan limit: 100,000 requests a day, about 2,000 full runs.
 
+## 18a. A solid explorer and a physical world (demo, not live yet)
+
+- The explorer is no longer drawn as round-ended sticks. `client/figure.js` builds each limb as a tapered, shaded form over the same skeleton: thighs, calves and forearms with real profiles, a torso with chest and back curves that breathes and turns with the arms, boots with soles and toe caps, fists, a rolled-sleeve shirt with pocket, placket and folds, cargo trousers, belt and buckle.
+- His face turns: a profile with brow, nose, lips and chin, which swings through three-quarter and front views when he glances back at the boulder. The eyes widen and the brows pinch as it closes; he gasps when flat out.
+- Lighting per zone: each place has its own key light, tint and rim light (torchlight in the temple, cold crystal light in the caves, dappled sun that changes as he passes under the canopy, sunset on the airstrip). Torches and lanterns flicker on him.
+- Secondary physics: the satchel is a true pendulum driven by the hips' motion and the air; the scarf is a twisting ribbon.
+- `client/world.js` adds live props with physics at true scale: stones he kicks back as each foot pushes off, which the boulder flings ahead or crushes, and which bounce and roll to rest; grass on damped springs that bends under feet, wheels and the boulder; vines, roots and mine lanterns on verlet ropes that he shoves through and the boulder's wind swings; splashes where the swimmer's hands hit the water; splinters falling off the rope bridge.
+- A camera lens over every zone: far layers are blurred and hazed by distance (depth of field and air), the near foreground is slightly soft, the boulder has spin blur, and heavy landings rock the camera on a spring.
+- Measured: 61 fps through a full 20-round run in headless Chromium, no errors, all 62 tests pass. Reduced-motion players get fewer props and no lens or roll.
+
 ## 19. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.

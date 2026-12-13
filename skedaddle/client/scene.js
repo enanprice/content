@@ -13,6 +13,7 @@
 // next zone only, so a frame is a handful of drawImage calls plus the live parts.
 import { mulberry32, hashString } from "../shared/rng.js";
 import { createRunner, drawHat, HIP_H } from "./runner.js";
+import { createWorld } from "./world.js";
 import { ZONES, zoneIndex, paintZoneSteps, WIPES } from "./zones.js";
 import { VEHICLES, drawVehicle } from "./vehicles.js";
 import { TAU, clamp, lerp, layer, grain, blob, texture } from "./paint.js";
@@ -26,6 +27,17 @@ const EASES = { in: easeIn, out: easeOut, inOut: easeInOut, linear: t => t };
 
 /** Particle colours kicked up under the boulder, per zone. */
 const GRIT = { temple: "170,145,110", cavern: "140,140,150", jungle: "110,85,55", river: "235,245,250", jeep: "190,160,115", gorge: "120,90,60", mine: "120,110,100", airstrip: "200,170,110" };
+// Key light on the explorer per zone: direction towards the light, colour tint, rim light, brightness.
+const LIGHTS = {
+  temple:   { dx: 0.55, dy: -0.83, tint: [255, 168, 100], tk: 0.32, rim: [255, 190, 120], ra: 0.42, amb: 0.92 },
+  cavern:   { dx: -0.35, dy: -0.94, tint: [170, 205, 255], tk: 0.22, rim: [150, 210, 255], ra: 0.3, amb: 0.9 },
+  jungle:   { dx: 0.35, dy: -0.94, tint: [225, 255, 190], tk: 0.14, rim: [255, 250, 205], ra: 0.34, amb: 1.04 },
+  river:    { dx: 0.4, dy: -0.92, tint: [215, 238, 255], tk: 0.14, rim: [235, 248, 255], ra: 0.32, amb: 1.05 },
+  jeep:     { dx: 0.5, dy: -0.87, tint: [255, 228, 175], tk: 0.16, rim: [255, 232, 185], ra: 0.32, amb: 1.08 },
+  gorge:    { dx: 0.3, dy: -0.95, tint: [228, 230, 242], tk: 0.12, rim: [255, 240, 222], ra: 0.32, amb: 1.0 },
+  mine:     { dx: 0.6, dy: -0.8, tint: [255, 178, 108], tk: 0.32, rim: [255, 192, 125], ra: 0.42, amb: 0.9 },
+  airstrip: { dx: 0.72, dy: -0.69, tint: [255, 196, 145], tk: 0.24, rim: [255, 186, 135], ra: 0.5, amb: 1.04 }
+};
 const MOTES = { temple: "255,210,150", cavern: "170,220,255", jungle: "255,250,200", river: "255,255,255", jeep: "255,245,220", gorge: "255,240,220", mine: "255,200,130", airstrip: "255,220,160" };
 
 export { ZONES, zoneIndex };
@@ -50,7 +62,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     b: { mode: "rest", gap: 0, from: 0, to: 0, tt: 0, dur: 1, ease: "out", then: "rest", ang: 0, y: 0, vy: 0, hy: 0, hvy: 0, landed: true, lastX: null, passed: false, onPass: null },
     jy: 0, jvy: 0, jv0: 0, air: false, tilt: 0, jumpFrom: "run",
     shake: 0, impulse: 0, fade: 0, fadeTo: 0, fadeSpeed: 1, fadeColor: [0, 0, 0],
-    silhouette: 0, escapeLight: 0, wipe: null, lift: 0, pitch: 0, wrecked: false, glowExit: 0
+    silhouette: 0, escapeLight: 0, roll: 0, rollV: 0, lastImpulse: 0, spin: 0, light: null, wipe: null, lift: 0, pitch: 0, wrecked: false, glowExit: 0
   };
   const parts = [], debris = [], motes = [], timers = [];
   let onEvent = () => {};
@@ -101,8 +113,36 @@ export function createScene(canvas, { reduced = false } = {}) {
   }
 
   const zoneOpts = () => ({ W, H, TW, floorY, rh, u, scale: tileScale });
+  // Haze that far layers fade into: the air in each place.
+  const HAZE = { temple: "52,38,26", cavern: "16,20,30", jungle: "196,222,186", river: "196,218,214", jeep: "236,214,172", gorge: "236,206,190", mine: "22,17,13", airstrip: "255,206,162" };
+  /**
+   * A camera lens, applied once when a zone is painted: the further a layer, the softer and hazier it
+   * gets (depth of field and air), and the near foreground is a touch out of focus too. Tiles wrap,
+   * so each layer is blurred with copies of itself either side to keep the seams invisible.
+   */
+  function lens(l, id) {
+    if (reduced) return;
+    const L = l.L, f = l.f, cw = L.c.width, ch = L.c.height, px = cw / L.w;
+    const blur = f < 0.98 ? (1 - f) * 3.4 * px : f > 1.02 ? Math.min(4, (f - 1) * 5) * px : 0;
+    const haze = f < 0.98 ? (1 - f) * 0.26 : 0;
+    if (blur < 0.4 && haze < 0.01) return;
+    const g = L.c.getContext("2d");
+    if (blur >= 0.4 && "filter" in g) {
+      const pad = Math.ceil(blur * 3), tmp = document.createElement("canvas");
+      tmp.width = cw + pad * 2; tmp.height = ch;
+      const t = tmp.getContext("2d");
+      t.filter = `blur(${blur.toFixed(1)}px)`;
+      for (const dx of [-cw, 0, cw]) t.drawImage(L.c, pad + dx, 0);
+      g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cw, ch); g.drawImage(tmp, pad, 0, cw, ch, 0, 0, cw, ch); g.restore();
+    }
+    if (haze >= 0.01) {
+      g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = "source-atop";
+      g.fillStyle = `rgba(${HAZE[id] || "128,128,128"},${haze})`; g.fillRect(0, 0, cw, ch); g.restore();
+    }
+  }
   function store(i, a) {
     painting.delete(i);
+    for (const l of [...a.layers, ...(a.post || []), ...a.fore]) lens(l, ZONES[i].id);
     for (const k of [...art.keys()]) if (k !== st.zi && k !== i && art.size >= 2) art.delete(k);
     art.set(i, a);
     settle(a);
@@ -277,6 +317,11 @@ export function createScene(canvas, { reduced = false } = {}) {
     st, zone, get ctx() { return ctx; },
     get W() { return W; }, get H() { return H; }, get u() { return u; }, get rh() { return rh; }, get floorY() { return floorY; }
   });
+  const world = createWorld({
+    st, zone, mode, runner, puff, spray, reduced, boulderX, boulderY, R, hipX, au, veh, waterLine,
+    light: () => st.light || LIGHTS.temple,
+    get u() { return u; }, get W() { return W; }, get H() { return H; }, get floorY() { return floorY; }, get rh() { return rh; }
+  });
   for (let k = 0; k < (reduced ? 14 : 34); k++) motes.push({ x: Math.random(), y: Math.random(), s: 0.4 + Math.random(), p: Math.random() * TAU });
 
   // ---------- update ----------
@@ -383,7 +428,19 @@ export function createScene(canvas, { reduced = false } = {}) {
     }
 
     st.fade = lerp(st.fade, st.fadeTo, Math.min(1, dt * st.fadeSpeed));
-    runner.update(dt, st.v / u);
+    // The explorer's light: torches and lanterns flicker; jungle sun is dappled by the canopy overhead.
+    const L0 = LIGHTS[id] || LIGHTS.temple, Lt = { ...L0 };
+    if (id === "temple" || id === "mine") Lt.amb = L0.amb * (0.93 + 0.05 * Math.sin(st.t * 9.3) + 0.03 * Math.sin(st.t * 23.1));
+    else if (id === "jungle") { const d = Math.sin(st.x * 0.013) * 0.6 + Math.sin(st.x * 0.031 + 1.7) * 0.4; Lt.amb = L0.amb * (0.88 + 0.16 * Math.max(0, d)); Lt.ra = L0.ra * (0.6 + 0.8 * Math.max(0, d)); }
+    st.light = Lt;
+    runner.setLight(Lt);
+    runner.update(dt, st.v / u, st.jy / u);
+    world.update(dt);
+    // Camera roll: heavy landings and jolts rock the view on a damped spring.
+    if (st.impulse > st.lastImpulse + 1 && !reduced) st.rollV += (Math.random() < 0.5 ? -1 : 1) * st.impulse * 0.006;
+    st.lastImpulse = st.impulse;
+    st.rollV += (-70 * st.roll - 9 * st.rollV) * dt; st.roll += st.rollV * dt;
+    st.spin = (b.mode !== "drop" ? (cv + st.v) / R() : 0);
   }
 
   // ---------- draw ----------
@@ -498,7 +555,13 @@ export function createScene(canvas, { reduced = false } = {}) {
       ctx.beginPath(); ctx.ellipse(x, floorY + 1 * u, r * (0.9 + 0.2 * (1 - s)), 5 * u, 0, 0, TAU); ctx.fill();
     }
     const size = boulderTex.w;
-    ctx.save(); ctx.translate(x, y); ctx.rotate(b.ang);
+    ctx.save(); ctx.translate(x, y);
+    // Spin blur: the texture smeared back along its own rotation, a frame's worth at speed.
+    const smear = reduced ? 0 : clamp(Math.abs(st.spin) / 70, 0, 0.055), dirn = Math.sign(st.spin);
+    if (smear > 0.008) {
+      for (let k = 3; k >= 1; k--) { ctx.save(); ctx.globalAlpha = 0.28; ctx.rotate(b.ang - smear * dirn * k / 3); ctx.drawImage(boulderTex.c, -size / 2, -size / 2, size, size); ctx.restore(); }
+    }
+    ctx.rotate(b.ang);
     ctx.drawImage(boulderTex.c, -size / 2, -size / 2, size, size);
     ctx.restore();
     ctx.drawImage(boulderShade.c, x - size / 2, y - size / 2, size, size);
@@ -620,6 +683,9 @@ export function createScene(canvas, { reduced = false } = {}) {
     const sx = st.shake ? (Math.sin(st.t * 61) + Math.sin(st.t * 37) * 0.6) * st.shake * 0.6 : 0;
     const sy = st.shake ? (Math.sin(st.t * 53 + 1) + Math.sin(st.t * 29) * 0.6) * st.shake * 0.6 : 0;
     ctx.save(); ctx.translate(sx, sy);
+    // Roll: the ground shudders as it closes, and rocks after a heavy hit; scaled to keep the edges covered.
+    const roll = reduced ? 0 : st.roll + 0.0035 * st.press * st.press * Math.sin(st.t * 17);
+    if (Math.abs(roll) > 0.0002) { const k = 1 + Math.abs(roll) * 2.6; ctx.translate(W / 2, H / 2); ctx.rotate(roll); ctx.scale(k, k); ctx.translate(-W / 2, -H / 2); }
 
     // Push in a little as the boulder closes: the camera leans towards the explorer.
     const zoom = reduced ? 1 : 1 + 0.035 * st.urgent + 0.012 * st.press;
@@ -635,9 +701,11 @@ export function createScene(canvas, { reduced = false } = {}) {
     drawSunRays(A);
     clue.drawWorld(ctx);
     hazards.drawGround(ctx);
+    world.drawBack(ctx);
 
     drawExplorer();
     drawBoulder();
+    world.drawFront(ctx);
     if (A.water) drawWaterFront();
     drawParticles();
     drawLights(A);
@@ -672,7 +740,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     /** The easter egg: show this answer somewhere in the scenery, once, a moment into the question. */
     clue(text) { if (text) clue.arm(text); else clue.cancel(); },
     get clueText() { return clue.text; },
-    set onEvent(fn) { onEvent = fn; runner.onStep = s => fn("step", s); },
+    set onEvent(fn) { onEvent = fn; runner.onStep = s => { world.step(s); fn("step", s); }; },
     resize, setStage,
     get ready() { return ready; },
     /** The zone a round is in (for the HUD). */
