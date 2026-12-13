@@ -67,7 +67,7 @@ function niceDate(iso) {
 function applyBranding() {
   // The HTML ships with %GAME_NAME% placeholders the server fills in; this covers any it missed.
   document.title = GAME_NAME;
-  for (const el of document.querySelectorAll(".logo, .fatal-screen h2")) el.textContent = GAME_NAME;
+  for (const el of document.querySelectorAll(".logo-word, .fatal-screen h2")) el.textContent = GAME_NAME;
   document.querySelector(".tagline").textContent = GAME_TAGLINE;
   $("rules").textContent = `Stages 1–${CONFIG.LATE_ROUND_START - 1}: ${CONFIG.TIMER_EARLY} seconds each. ` +
     `${CONFIG.LATE_ROUND_START}–${CONFIG.ROUNDS}: ${CONFIG.TIMER_LATE}. Every prompt has lots of right answers ("A country that borders Germany"): type any one. Wrong guesses are free, so keep guessing; only the clock kills you.`;

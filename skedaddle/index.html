@@ -63,7 +63,29 @@
     <section class="intro" id="intro" hidden aria-labelledby="logo">
       <div class="intro-top chart" id="chart">
         <p class="chart-kicker" id="chart-kicker">Expedition map</p>
-        <h1 class="logo" id="logo">%GAME_NAME%</h1>
+        <h1 class="logo" id="logo"><span class="logo-word">%GAME_NAME%</span><svg class="logo-chase" viewBox="0 0 320 46" aria-hidden="true" focusable="false">
+          <defs>
+           <pattern id="lc-hatch" width="2.6" height="2.6" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V2.6" stroke="#2a1a0b" stroke-width="1"/></pattern>
+           <mask id="lc-shade"><rect width="60" height="46" fill="#fff"/><circle cx="25.4" cy="21" r="13.2" fill="#000"/></mask>
+          </defs>
+          <path class="lc-ground" d="M4 40.6H316"/><path class="lc-ground thin" d="M4 44H316"/>
+          <g class="lc-dust"><circle cx="11" cy="36.4" r="3.1"/><circle cx="5.6" cy="33.2" r="2"/><circle cx="14.8" cy="31.4" r="1.6"/><path d="M9 18.5q3.5-6 10-8.4M5.5 26q1.6-5 6-7.4"/></g>
+          <g class="lc-steps"><ellipse cx="70" cy="38.6" rx="1.7" ry=".8"/><ellipse cx="84" cy="37.4" rx="1.7" ry=".8"/><ellipse cx="98" cy="38.6" rx="1.7" ry=".8"/><ellipse cx="112" cy="37.4" rx="1.7" ry=".8"/><ellipse cx="126" cy="38.6" rx="1.7" ry=".8"/><ellipse cx="140" cy="37.4" rx="1.7" ry=".8"/><ellipse cx="154" cy="38.6" rx="1.7" ry=".8"/><ellipse cx="168" cy="37.4" rx="1.7" ry=".8"/><ellipse cx="182" cy="38.6" rx="1.7" ry=".8"/><ellipse cx="196" cy="37.4" rx="1.7" ry=".8"/><ellipse cx="210" cy="38.6" rx="1.7" ry=".8"/><ellipse cx="224" cy="37.4" rx="1.7" ry=".8"/><ellipse cx="238" cy="38.6" rx="1.7" ry=".8"/><ellipse cx="252" cy="37.4" rx="1.7" ry=".8"/></g>
+          <g class="lc-boulder">
+          <circle class="lc-stone" cx="30" cy="25.6" r="14.6"/>
+          <circle cx="30" cy="25.6" r="14.6" fill="url(#lc-hatch)" mask="url(#lc-shade)"/>
+          <path class="lc-rune" d="M21.5 24.5l3-4.2 3 4.2 3-4.2 3 4.2M33.5 12.6l-2 4.6 2.8 2.6-1 4.2M23 33.4l4.4-1.2 1.8 2.4"/>
+          <circle class="lc-outline" cx="30" cy="25.6" r="14.6"/>
+        </g>
+          <g class="lc-runner" transform="translate(274 4)">
+          <path class="lc-scarf" d="M19 10.2C14.5 8 10.5 10.6 4.5 8.4"/><path class="lc-scarf thin" d="M18.6 10.8C14.4 11.2 11 13.6 6.5 12.6"/>
+          <path class="lc-limb back" d="M18 12.2L13.4 16.4L9.4 13.6M15 21L10 26.6L4.2 25.4"/>
+          <path class="lc-body" d="M15 21L19.2 11.2"/>
+          <path class="lc-limb" d="M15 21L21.6 26.2L23.6 34.4L27.4 35.2M19.4 12L24.6 15.4L27.8 10.8"/>
+          <circle class="lc-ink" cx="21.6" cy="7.6" r="3.2"/>
+          <path class="lc-ink" d="M17.4 6.4a4.3 4 0 0 1 8.6 0z"/><path class="lc-brim" d="M15.8 6.6H28"/>
+        </g>
+        </svg></h1>
         <p class="tagline">%GAME_TAGLINE%</p>
         <svg class="route-map" id="route-map" role="img" aria-label="The route: temple, caves, jungle, river, jeep, rope bridge, mine and airstrip, twenty stages in all."></svg>
         <p class="intro-sub" id="intro-sub">Answer to stay ahead of the boulder. Guess as often as you like. Wrong guesses are free; the clock isn't.</p>

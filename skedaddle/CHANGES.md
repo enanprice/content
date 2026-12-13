@@ -252,6 +252,8 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 - A camera lens over every zone: far layers are blurred and hazed by distance (depth of field and air), the near foreground is slightly soft, the boulder has spin blur, and heavy landings rock the camera on a spring.
 - Measured: 61 fps through a full 20-round run in headless Chromium, no errors, all 62 tests pass. Reduced-motion players get fewer props and no lens or roll.
 
+- New logo: the wordmark now sits over the game itself, a hatched sandstone boulder with a carved rune chasing a running explorer in a red scarf along a red ground line, with a trail of footprints between them. On load the boulder rolls in and the runner dashes off (skipped for reduced motion). The favicon is the same boulder and runner on a dark tile, readable at 16 px, and `og.png` (the link preview) is regenerated with the new logo.
+
 ## 19. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.
