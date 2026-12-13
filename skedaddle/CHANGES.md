@@ -252,7 +252,7 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 - A camera lens over every zone: far layers are blurred and hazed by distance (depth of field and air), the near foreground is slightly soft, the boulder has spin blur, and heavy landings rock the camera on a spring.
 - Measured: 61 fps through a full 20-round run in headless Chromium, no errors, all 62 tests pass. Reduced-motion players get fewer props and no lens or roll.
 
-- New logo: the wordmark now sits over the game itself, a hatched sandstone boulder with a carved rune chasing a running explorer in a red scarf along a red ground line, with a trail of footprints between them. On load the boulder rolls in and the runner dashes off (skipped for reduced motion). The favicon is the same boulder and runner on a dark tile, readable at 16 px, and `og.png` (the link preview) is regenerated with the new logo.
+- New logo: the wordmark now sits over the game itself, a hatched sandstone boulder carved with a squared temple key, right on the heels of a running explorer in a red scarf, on a red ground line that fades out at both ends. (The first version had a zig-zag rune that read as an "M" and a long gap between the two; the owner asked for both to go.) On load the boulder rolls in and the runner dashes off (skipped for reduced motion). The favicon is the same boulder and runner on a dark tile, readable at 16 px, and `og.png` (the link preview) is regenerated with the new logo.
 
 ## 19. Removed
 

@@ -570,12 +570,13 @@ body.tight .plaque .q-meta { margin-top: -24px; margin-bottom: 4px; }
 /* ---- the logo: the word leans into the run; under it, the chase along the ground line ---- */
 .logo::after { content: none; }
 .logo-word { display: inline-block; transform: skewX(-7deg); }
-.logo-chase { display: block; width: min(88%, 380px); height: auto; margin: 2px auto 0; overflow: visible; }
-.lc-ground { fill: none; stroke: var(--red-ink); stroke-width: 2; }
+.logo-chase { display: block; width: min(72%, 280px); height: auto; margin: 2px auto 0; overflow: visible; }
+.lc-ground { fill: none; stroke: url(#lc-fadeline); stroke-width: 2; }
+.lc-sweat { fill: none; stroke: var(--ink); stroke-width: 1; stroke-linecap: round; opacity: .6; }
 .lc-ground.thin { stroke-width: 1; }
 .lc-stone { fill: #d8c08a; }
 .lc-outline { fill: none; stroke: var(--ink); stroke-width: 1.7; }
-.lc-rune { fill: none; stroke: var(--ink); stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
+.lc-rune { fill: none; stroke: var(--ink); stroke-width: 1.2; stroke-linecap: square; stroke-linejoin: miter; opacity: .85; }
 .lc-dust circle { fill: none; stroke: var(--ink); stroke-width: .9; opacity: .55; }
 .lc-dust path { fill: none; stroke: var(--ink); stroke-width: 1; stroke-linecap: round; opacity: .45; }
 .lc-steps ellipse { fill: var(--ink); opacity: .35; }
@@ -592,6 +593,6 @@ body.tight .plaque .q-meta { margin-top: -24px; margin-bottom: 4px; }
   .intro.slam .lc-runner { animation: lc-dash 1s cubic-bezier(.2,.8,.3,1) 1.05s both; }
   .intro.slam .lc-steps, .intro.slam .lc-dust { animation: lc-fade .6s ease-out 1.5s both; }
 }
-@keyframes lc-roll { from { transform: translateX(-46px) rotate(-200deg); opacity: 0; } 20% { opacity: 1; } to { transform: none; } }
-@keyframes lc-dash { from { transform: translate(64px, 4px); opacity: 0; } to { transform: translate(274px, 4px); opacity: 1; } }
+@keyframes lc-roll { from { transform: translateX(-40px) rotate(-200deg); opacity: 0; } 20% { opacity: 1; } to { transform: none; } }
+@keyframes lc-dash { from { transform: translate(84px, 4px); opacity: 0; } to { transform: translate(104px, 4px); opacity: 1; } }
 @keyframes lc-fade { from { opacity: 0; } to { opacity: 1; } }
