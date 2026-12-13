@@ -134,7 +134,13 @@ export function questionsForDate(date, days, practice = []) {
   return pickRun(pool, date, date).map(q => Object.assign(q, { fallback: true }));
 }
 
-/** Questions anyone may see with their answers: the practice set plus every day before `today`. */
+/**
+ * Questions practice runs may use: only ones from days that have already been played (every day
+ * before `today`). The separate practice set is only a fallback, for the first days after launch
+ * when there aren't yet enough finished days to fill a run in every tier.
+ */
 export function publicPool(today, days, practice = []) {
-  return practice.concat(Object.keys(days).filter(d => d < today).flatMap(d => days[d]));
+  const past = Object.keys(days).filter(d => d < today).flatMap(d => days[d]);
+  const enough = CONFIG.TIERS.every(t => past.filter(q => q.difficulty === t.name).length >= t.to - t.from + 1);
+  return enough ? past : practice.concat(past);
 }

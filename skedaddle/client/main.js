@@ -148,6 +148,7 @@ function toIntro(kind, round = 1) {
     $("intro-note").textContent = "Your run is still going. The clock starts when the next stage begins.";
   }
   $("practice-start").hidden = game.mode !== "daily";
+  practiceLabels();
   start.focus({ preventScroll: true });
 }
 
@@ -463,6 +464,7 @@ async function showResults(run) {
   // A leaderboard needs the game server: the demo only knows this device's runs, so it shows none.
   $("board-block").hidden = practice || game.daily.mode === "demo";
   $("practice").hidden = practice;
+  practiceLabels();
   $("back-daily").hidden = !practice;
   $("next").hidden = practice;
   $("new-day").hidden = true;
@@ -651,11 +653,30 @@ async function tour() {
   await loadSession();
 }
 
+// Practice is capped at PRACTICE_PER_DAY runs per browser per UK day. It's a nudge, not security:
+// practice never touches the leaderboard, so clearing site data to get more is harmless.
+const PRACTICE_PER_DAY = 5, PRACTICE_KEY = "skedaddle-practice-runs";
+function practiceUsed() {
+  try {
+    const v = JSON.parse(localStorage.getItem(PRACTICE_KEY) || "{}");
+    return v.date === londonDate(Date.now()) ? v.n | 0 : 0;
+  } catch { return 0; }
+}
+function practiceLabels() {
+  const left = Math.max(0, PRACTICE_PER_DAY - practiceUsed());
+  const text = left ? `Practice run (doesn't count) · ${left} left today` : "No practice runs left today";
+  for (const id of ["practice-start", "practice"]) { $(id).textContent = text; $(id).disabled = !left; }
+}
+
 async function startPractice() {
   audio.unlock(); setMute();
+  const used = practiceUsed();
+  if (used >= PRACTICE_PER_DAY) { practiceLabels(); return toast("That's your 5 practice runs for today. More tomorrow."); }
   let pool;
   try { pool = await game.daily.practicePool(); } catch { return toast("Couldn't load practice questions."); }
   game.api = makePractice(pool);
+  try { localStorage.setItem(PRACTICE_KEY, JSON.stringify({ date: londonDate(Date.now()), n: used + 1 })); } catch { /* private mode */ }
+  practiceLabels();
   game.mode = "practice";
   $("intro-yday").hidden = true;
   $("mode-badge").hidden = false; $("mode-badge").textContent = "Practice";

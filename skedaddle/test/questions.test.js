@@ -68,6 +68,13 @@ test("practice only ever exposes finished days and the practice set", () => {
   assert.ok(!pool.some(q => q.id.startsWith("2026-12-04") || q.id.startsWith("2026-12-05")));
 });
 
+test("once enough days are finished, practice uses only questions that have already been played", () => {
+  const after = "2026-12-31";
+  const pool = publicPool(after, DAYS, PRACTICE);
+  assert.equal(pool.length, Object.values(DAYS).flat().length);
+  assert.ok(pool.every(q => q.date < after && q.date !== "practice"));
+});
+
 test("which day's file is used rolls over at UK midnight, across the BST switch", () => {
   assert.equal(questionsForDate(londonDate(Date.parse("2026-12-03T23:59:59Z")), DAYS)[0].date, "2026-12-03");
   assert.equal(questionsForDate(londonDate(Date.parse("2026-12-04T00:00:01Z")), DAYS)[0].date, "2026-12-04");
