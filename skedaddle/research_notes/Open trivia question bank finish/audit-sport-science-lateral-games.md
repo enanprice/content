@@ -1,0 +1,442 @@
+# Answer-list audit: sport, science, lateral and games sets
+
+## Were the answer lists complete, correct and generous enough (as of December 2026)?
+
+### Takeaway
+All 181 records were checked, and every time-sensitive list (2026–27 league line-ups, the 2026 World Cup, the FA Cup, the Commonwealth Games, Apple, macOS, Android, Pokémon, Pixar, Disney Princesses, Minecraft mobs) agreed with the current sources. No record needed a "drop". The audit added about 1,000 answers and aliases. It also took near-misses that are really correct out of reject, and removed some leftover text in games.json that had been copied in from Wikipedia by mistake (for example "macOS", "Lego" and "The Verge" listed as Google apps, and "Debian" and "Lua" listed as web browsers). All four files are valid JSON, and no answer also appears in its reject list.
+
+### Cited findings
+- 2026 men's World Cup: the 48 qualified teams match the record exactly, including the 16 UEFA teams (with Bosnia and Herzegovina, Czechia, Sweden and Turkey) and Iraq and DR Congo from the intercontinental play-offs. — [2026 FIFA World Cup (Wikipedia)](https://en.wikipedia.org/wiki/2026_FIFA_World_Cup)
+- La Liga 2026–27: Oviedo, Girona and Mallorca went down, and Racing Santander, Deportivo A Coruña and Málaga came up. This matches the record. — [2026–27 La Liga](https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga)
+- Premier League 2026–27: Coventry, Ipswich and Hull came up, and West Ham, Burnley and Wolves went down. The stadium list (with the Hill Dickinson Stadium and the MKM Stadium) matches. — [2026–27 Premier League](https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League)
+- Championship 2026–27: Lincoln, Cardiff and Bolton came up from League One, and Oxford, Leicester and Sheffield Wednesday went down. The 24 clubs match. — [2026–27 EFL Championship](https://en.wikipedia.org/wiki/2026%E2%80%9327_EFL_Championship)
+- WSL 2026–27 has 14 clubs, with Charlton beating Leicester in the play-off. This matches the record, whose "recent" flag has now been cleared. — [2026–27 Women's Super League](https://en.wikipedia.org/wiki/2026%E2%80%9327_Women%27s_Super_League)
+- Serie A 2026–27: Venezia, Frosinone and Monza came up, replacing Cremonese, Hellas Verona and Pisa. This matches. — [2026–27 Serie A](https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A)
+- The 2026 FA Cup final was Chelsea 0–1 Manchester City (Semenyo), so the list of winners since 2000 is complete. — [2026 FA Cup final](https://en.wikipedia.org/wiki/2026_FA_Cup_final)
+- Glasgow 2026 Commonwealth Games: 10 sports, as listed in the record. — [2026 Commonwealth Games](https://en.wikipedia.org/wiki/2026_Commonwealth_Games)
+- Apple: the foldable launched as **iPhone Duo** (9 Sept 2026, alongside the iPhone 18 Pro and Pro Max), the iPhone 17e is out, and the standard iPhone 18 is not out yet. — [List of iPhone models](https://en.wikipedia.org/wiki/List_of_iPhone_models). The low-cost laptop is the **MacBook Neo** (released 11 March 2026), not "Mac Neo". — [MacBook Neo](https://en.wikipedia.org/wiki/MacBook_Neo)
+- macOS 27 is called Golden Gate (released 14 Sept 2026). — [macOS version history](https://en.wikipedia.org/wiki/MacOS_version_history). Android 17 (Cinnamon Bun) is the current version; Android 18 has been in beta since 4 Dec 2026, with no confirmed codename. — [Android version history](https://en.wikipedia.org/wiki/Android_version_history)
+- Pokémon Winds/Waves: only the starters Browt, Pombon and Gecqua have been revealed, and the region is unnamed. — [Pokémon Winds and Waves](https://en.wikipedia.org/wiki/Pok%C3%A9mon_Winds_and_Waves)
+- Pixar: Hoppers (March 2026) is the latest film with a one-word title. Toy Story 5 (June 2026) has a two-word title. — [List of Pixar films](https://en.wikipedia.org/wiki/List_of_Pixar_films). Moana (2019) and Raya (2022) are official Disney Princesses. — [Disney Princess](https://en.wikipedia.org/wiki/Disney_Princess)
+- Minecraft: every mob on the wiki's Mob page is already listed (including Sulfur Cube, Camel Husk and Zombie Nautilus). — [Minecraft Wiki: Mob](https://minecraft.wiki/w/Mob)
+- Nintendo Switch Sports basketball arrived in July **2024** (version 1.5.0), not 2025, so the record's text was corrected. — [Nintendo Life](https://www.nintendolife.com/news/2024/07/nintendo-switch-sports-free-basketball-update-now-live-heres-whats-included); [Gematsu](https://gematsu.com/2024/07/nintendo-switch-sports-basketball-update-launches-july-9)
+
+### Inferences
+- **Leniency decisions (judgement calls):**
+  - Answers in the Pokémon trading card game's type names (Lightning, Metal, Darkness, Colorless) are now accepted, as is Shadow (a type in Pokémon XD).
+  - FC 24 positions LF and RF are accepted.
+  - Angry Birds colour names are accepted.
+  - PDF is accepted as an image format.
+  - "Spurs" for the NBA and "C" for netball Centre are accepted.
+  - iMessage is accepted as a social media app, consistent with WhatsApp and Signal.
+  - In the lateral set:
+    - Greenland, the Faroe Islands, the Cook Islands, Niue and Somaliland are accepted as countries.
+    - 100 counts as "between 100 and 200".
+    - Mirror-flip letters (B C D E K) count for "upside down".
+    - Athletics "-ing" disciplines count, matching how equestrian and cycling disciplines were already treated.
+  - In science:
+    - Arsenic, tellurium and astatine count as metals, as germanium and antimony already did.
+    - Red dwarf counts as a star life-cycle stage.
+    - Vitamin D counts as a hormone (as calcitriol).
+    - Fang counts as a kind of tooth (canine).
+    - Tachyon and axion count as subatomic particles, as graviton already did.
+  - In the board games record, the tile and dice games that its own completeness note asked for (Rummikub, Mahjong, Boggle, Yahtzee, Qwirkle) are now accepted.
+- **Number words:** Players often type numbers as words, so word aliases ("One", "Seventeen", "One hundred and twenty-one", etc.) were added to the numeric lateral prompts and to PEGI ratings.
+- **Trailing hyphens:** Following the matcher quirk, the prefix aliases with trailing hyphens ("Kilo-", "Mega-" and so on) were removed from the metric prefix record. No other answer in the four files ends in a hyphen, except the language name "C--".
+- **Duplicate removal reversed:** Space and no-space variants that already existed (for example "Thigh bone" and "Thighbone") were briefly removed by duplicate cleaning, then all restored. Nothing the owner had listed was lost.
+
+### Gaps
+- Mega Evolution names (for example "Mega Charizard") are still not listed for "A Pokémon".
+- New Gen 10 species should be added once they are revealed.
+- The Android 18 codename and the Gen 10 Pokémon region name were not public as of December 2026.
+- I did not search for whether Windows 12 or a new Valve game came out in 2026. The records' own notes say neither had by December 2026.
+- Spaced variants of compound words (for example "Paddle boarding" and "Wall nut") were not added. They rely on the matcher forgiving a single space.
+
+## Changes per set (generated by diffing the files before and after the audit)
+No record was marked "drop" in any of the four sets. The prompt, ease, knowable and topShare fields are unchanged, and no records were removed.
+
+### sport.json
+- **A sport played with a racket or bat**
+  - New answers: Racketlon; Short tennis / Mini tennis; Touchtennis; Swingball; Bat and trap; Trap-ball; Oina; Tamburello; Jokari; Pop tennis
+  - New aliases: Padel (+Paddle); Racquetball (+Squash 57); Matkot (+Beach bats, Frescobol); Teeball (+T-ball)
+- **A sport with 'ball' in its name**
+  - New answers: Teqball; Slamball; Gateball; Wallball; Walking football; Bubble football / Bubble soccer; Quadball / Quidditch; Touch football; Powerchair football; Blind football / Football 5-a-side; Amputee football; Beach football; Wheelchair football
+  - New aliases: Australian rules football (+AFL, Aussie rules); Teeball (+T-ball)
+- **A sport at the Paris 2024 Olympics**
+  - New aliases: Athletics (+Hurdling, Sprints, Pole vaulting, Athletics track, Walking, Shot, Throwing); Canoeing (+Kayak cross); Cycling (+Mountain bike, MTB, Road race, Sprint cycling, Cycle racing, Bike racing); Diving (+Springboard diving, Platform diving, High diving); Equestrian (+Jumping, Equestrianism); Fencing (+Epee, Foil, Sabre, Saber); Modern pentathlon (+Pentathlon); Rowing (+Sculling); Sailing (+Kite foiling, Formula Kite, iQFoil, Dinghy sailing); Shooting (+Clay pigeon shooting, Trap, Skeet, Rifle shooting, Pistol shooting, Sport shooting); Volleyball (+Indoor volleyball); Wrestling (+Greco-Roman wrestling, Freestyle wrestling)
+- **A country that played at the 2026 men's World Cup**
+  - New aliases: Switzerland (+Swiss); Czechia (+Czech); Bosnia and Herzegovina (+Bosnia-Herzegovina); South Korea (+Republic of Korea); Iran (+IR Iran); Saudi Arabia (+Saudi, KSA); Cape Verde (+Cape Verde Islands); DR Congo (+DRC, Congo-Kinshasa)
+- **A board game**
+  - New answers: Rummikub; Mahjong / Mahjongg; Boggle; Yahtzee; Qwirkle; Carrom / Carrom board; Sequence; Crokinole; Escape from Atlantis / Survive!; Space Crusade; Coppit; Game of the Goose / Goose; Gomoku / Five in a row; Pente; Hare and Tortoise; Tsuro; Machi Koro
+  - New aliases: Ludo (+Uckers); Catan (+Settlers); Battleship (+Sea Battle); Mancala (+Kalah); Fox and Geese (+Fox and Hounds)
+- **A card game**
+  - New answers: Higher or Lower / Play Your Cards Right / Higher Lower; Napoleon / Nap; Flip 7; Skyjo; Unstable Unicorns; Taco Cat Goat Cheese Pizza; Lost Cities; Dutch Blitz
+  - New aliases: Snap (+Irish snap); Old Maid (+Scabby Queen); Whist (+Nomination whist, Solo whist, Oh Heck, Up and down the river); Cribbage (+Crib); Racing Demon (+Demon)
+- **A gym exercise**
+  - New answers: Inchworm; Bear crawl; Hollow hold; V-up / V-sit; Flutter kicks; High knees; Butt kicks; Skaters; Turkish get-up / Get-up; Overhead squat; Nordic curl; Glute ham raise; Landmine press; Assault bike / Air bike; SkiErg; Cable crunch; Plank jacks; Wall walk; Reverse lunge; Side lunge; Rack pull; Trap bar deadlift; Kettlebell clean; Tyre flip; Rope climb
+  - New aliases: Chest fly (+Reverse fly, Rear delt fly); Sled push (+Prowler); Rowing (+Erg); Stair climber (+Stairmaster); Cross trainer (+Elliptical)
+- **A water sport**
+  - New answers: Surfski; Hydrospeed / Riverboarding; Bog snorkelling; Water jousting; Synchronised diving; Canoe marathon
+  - New aliases: Rowing (+Sculling); Kayaking (+Sea kayaking); Sailing (+Yacht racing); Paddleboarding (+Paddleboard); Open water swimming (+Ice swimming, Cold water swimming, Sea swimming, Outdoor swimming); Cliff diving (+Cliff jumping, Tombstoning); Lifesaving (+Surf lifesaving); Fishing (+Fly fishing, Sea fishing)
+- **A martial art**
+  - New answers: Taekkyon; Silambam; Gatka; Luta livre; Shootfighting
+  - New aliases: Kickboxing (+K-1); Muay Thai (+Muay boran); Mixed martial arts (+Vale tudo, UFC); Kalaripayattu (+Kalari)
+- **A type of puzzle**
+  - New answers: Hitori; Nurikabe; Masyu; Star Battle; Binairo / Takuzu / Binary puzzle; Fillomino; Acrostic; Waffle; Octordle; Sokoban; Peg solitaire; Tango; Pips; Crossword puzzle
+  - New aliases: Sliding puzzle (+Tile puzzle); KenKen (+Calcudoku); Rebus (+Dingbats); Kriss kross (+Word fit, Fit-in)
+- **A game played at children's parties**
+  - New answers: British bulldog; Pass the slipper; Oranges and lemons; London Bridge is falling down / London Bridge; Head, shoulders, knees and toes; Traffic lights; Pictionary; Sleeping bunnies; Hoopla / Ring toss; Wheelbarrow race; Parachute games; Heads up / Who am I?; Truth or dare
+  - New aliases: Musical islands (+Musical mats); Fishing game (+Hook a duck, Fishing for ducks)
+- **A gardening tool**
+  - New answers: Shredder / Garden shredder; Hori hori / Soil knife; Propagator; Twine / Garden twine; Cloche; Hand rake
+  - New aliases: Spade (+Border spade); Fork (+Border fork, Digging fork); Rake (+Lawn rake, Spring-tine rake, Wire rake); Trowel (+Hand trowel); Shears (+Hedge clippers, Edging shears, Clippers); Wheelbarrow (+Barrow); Hose (+Garden hose, Hose reel); Lawnmower (+Flymo, Ride-on mower, Robot mower, Hover mower, Cylinder mower, Rotary mower)
+- **A gymnastics move**
+  - New answers: Butterfly; Thomas salto; Hecht; Stalder; Pak salto
+  - New aliases: Handspring (+Flip-flop); Bridge (+Bridge kickover); Layout (+Back layout, Front layout); Double back (+Triple-double); Flair (+Scissors)
+- **A sport at the 2026 Winter Olympics**
+  - New aliases: Bobsleigh (+Monobob, Bob); Cross-country skiing (+Nordic skiing); Ski jumping (+Ski jump)
+- **A driver you can pick in Mario Kart 8 Deluxe**
+  - New aliases: Tanooki Mario (+Tanuki Mario); Pink Gold Peach (+Rose Gold Peach); Lemmy (+Lemmy Koopa); Larry (+Larry Koopa); Wendy (+Wendy O. Koopa, Wendy Koopa); Ludwig (+Ludwig von Koopa); Iggy (+Iggy Koopa); Roy (+Roy Koopa); Morton (+Morton Koopa Jr., Morton Koopa); Villager (+Female Villager, Male Villager); Link (+Champion's Tunic Link)
+- **A Pokémon type**
+  - New answers: Shadow
+  - New aliases: Normal (+Colorless, Colourless); Electric (+Lightning); Dark (+Darkness); Steel (+Metal)
+  - Taken out of reject (now accepted): Metal; Lightning; Shadow
+- **A La Liga club in 2026–27**
+  - New aliases: Athletic Club (+Athletic); Sevilla (+Sevilla FC); Valencia (+Valencia CF); Real Sociedad (+La Real); Celta Vigo (+Celta de Vigo, RC Celta); Espanyol (+RCD Espanyol); Racing Santander (+Racing de Santander); Deportivo La Coruña (+Deportivo de La Coruña)
+- **A Premier League stadium in 2026–27**
+  - New aliases: Vitality Stadium (+Vitality); Stamford Bridge (+The Bridge); Selhurst Park (+Selhurst); MKM Stadium (+Hull City Stadium); Tottenham Hotspur Stadium (+New White Hart Lane)
+- **A type of motor racing**
+  - New answers: Formula 4 / F4 / Formula Four; Supercars / V8 Supercars; Autocross; Ice racing; Historic racing / Classic car racing; Formula racing
+  - New aliases: Formula One (+Grand Prix racing); NASCAR (+Oval racing); MotoGP (+Moto2, Moto3); Motocross (+Freestyle motocross, FMX); Speedway (+Grasstrack); Endurance racing (+IMSA); Hill climb (+Pikes Peak); Off-road racing (+Extreme E)
+- **A type of bicycle**
+  - New aliases: Road bike (+Endurance bike, Racing bicycle); Penny-farthing (+Ordinary); Electric bike (+Pedelec); Fixie (+Fixed wheel); Cargo bike (+Butcher's bike, Delivery bike, Longtail); Dutch bike (+Sit-up-and-beg, Shopper, Utility bike); Chopper (+Grifter, Raleigh Grifter); Downhill bike (+XC bike, Cross-country bike)
+- **A shot in tennis**
+  - New answers: Angle / Short angle
+  - New aliases: Forehand (+Forehand drive); Slice (+Backhand slice, Sliced backhand)
+- **A craft that uses yarn or thread**
+  - New answers: Tablet weaving / Card weaving / Inkle weaving; Goldwork; Stumpwork; Nalbinding / Nålebinding; Yarn bombing; Lucet
+  - New aliases: Knitting (+Machine knitting); Embroidery (+Needlework, Hand embroidery); Sewing (+Dressmaking, Tailoring, Machine sewing); Needlepoint (+Canvaswork, Bargello); Rug hooking (+Rag rugging, Proggy); Patchwork (+English paper piecing); Darning (+Mending)
+- **A nickname of a Premier League club in 2026–27**
+  - New aliases: Gunners (+Gooners); Magpies (+Mags)
+- **A football skill move**
+  - New answers: Bergkamp turn / Bergkamp flick; Heel to heel; Stop and go; Tornado spin; Bolasie flick; No-look pass; Akka; Sole drag
+  - New aliases: Body feint (+Matthews feint, Stanley Matthews); Finesse shot (+Curler, Bender)
+- **An F1 race driver at the start of the 2026 season**
+  - New aliases: Oscar Piastri (+Oscar); Charles Leclerc (+Charles); Lewis Hamilton (+Lewis); George Russell (+George); Kimi Antonelli (+Kimi); Fernando Alonso (+Fernando); Carlos Sainz (+Carlos); Valtteri Bottas (+Valtteri)
+- **A property on the classic UK Monopoly board**
+  - New aliases: Electric Company (+Electricity Company)
+- **A club in the EFL Championship in 2026–27**
+  - New aliases: Preston North End (+PNE); Sheffield United (+Sheffield Utd); Wrexham (+Wrexham AFC)
+- **A club in the 2026–27 Women's Super League**
+  - completeness text updated: complete: the 14 clubs confirmed by the 2026–27 Women's Super League article (Birmingham, Crystal Palace and Charlton up via expansion and play-off; Leicester down)
+- **A club in Italy's Serie A in 2026–27**
+  - New aliases: Fiorentina (+Viola); Napoli (+SSC Napoli); Torino (+Toro)
+- **A team in the NBA**
+  - New aliases: Golden State Warriors (+Dubs); Minnesota Timberwolves (+T-Wolves); San Antonio Spurs (+Spurs)
+  - completeness text updated: complete: all 30 franchises, with nicknames and home cities; "Spurs" alone now counts (it is the team's everyday name). Defunct names (SuperSonics, Bobcats, New Jersey Nets) are rejected
+- **A position in netball**
+  - New aliases: Centre (+C)
+  - completeness text updated: complete: the seven positions and their bib letters (bare "C" accepted as the Centre bib)
+- **A type of golf club**
+  - New aliases: Driver (+1-wood, One wood); Putter (+Mallet putter, Blade putter); Iron (+Driving iron, Cavity back, Muscle back); Sand wedge (+Sand iron); Hybrid (+Rescue club)
+- **A yoga pose**
+  - New answers: Monkey / Hanumanasana / Splits / Front splits; Wild thing; Side lunge / Skandasana; Bridge pose / Setu bandhasana
+  - New aliases: Pigeon (+Half pigeon); Garland (+Squat, Squat pose); Chaturanga (+Low plank)
+  - Taken out of reject (now accepted): Splits; Squat
+- **A skateboard trick**
+  - New answers: Carve / Carving; Firecracker; Fingerflip
+  - New aliases: Primo (+Rail stand)
+- **A cue sport**
+  - New answers: Five-pin billiards / Italian billiards / Goriziana / Pin billiards
+  - New aliases: Pool (+Pocket billiards, Killer pool, Chinese eight-ball, Heyball, Pool billiards, Bumper pool)
+- **An equestrian sport**
+  - New answers: Mounted archery; Skijoring; Charreada / Charreria; Pato; Steer wrestling; Pole bending
+  - New aliases: Eventing (+Hunter trials); Showing (+Working hunter); Buzkashi (+Kokpar, Kok-boru); Calf roping (+Team roping, Roping, Tie-down roping)
+- **A position in rugby union**
+  - New answers: Back three
+- **A way a batter can be out in cricket**
+  - New aliases: Bowled (+Bowled out); Caught (+Caught out); Stumped (+Stumping); Obstructing the field (+Obstruction); Handled the ball (+Handled ball)
+- **A knot you can tie in a rope**
+  - New answers: Scaffold knot; Dropper loop; Perfection loop; Albright knot; Nail knot; Arbor knot; Bimini twist; Snell knot; Cat's paw; Crown knot; Wall knot; Tom fool's knot; Handcuff knot; Lanyard knot
+  - New aliases: Figure of eight (+Figure 8, Figure 8 knot); Sheet bend (+Weaver's knot); Fisherman's knot (+Englishman's knot); Hangman's knot (+Hangman's noose); Clinch knot (+Trilene knot); Bow (+Double bow)
+- **An event at a Scottish Highland Games**
+  - New answers: Heavy events / Heavies
+  - New aliases: Hammer throw (+Heavy hammer, Light hammer); Stone put (+Clachneart); Weight for distance (+Throwing the weight); Sheaf toss (+Sheaf); Highland dancing (+Seann triubhas); Wrestling (+Cumberland wrestling); Stone of strength (+Atlas stones, Dinnie Stones, Stones)
+- **A chess opening**
+  - New answers: King's Pawn Game / King's Pawn Opening / King's pawn / e4 / 1.e4; Queen's Pawn Game / Queen's Pawn Opening / Queen's pawn / d4 / 1.d4; Marshall Attack / Marshall Gambit; Berlin Defence / Berlin / Berlin Wall; Grand Prix Attack; Alapin / Alapin Sicilian; Rossolimo; Sveshnikov; Taimanov; Accelerated Dragon; From's Gambit; St. George Defence / St George; Closed Sicilian
+  - New aliases: Italian Game (+Giuoco Pianissimo); Dutch Defence (+Leningrad Dutch); Benoni (+Modern Benoni); Polish Opening (+Orangutan)
+  - Taken out of reject (now accepted): King's pawn; e4
+- **A fielding position in cricket**
+  - New aliases: Point (+Deep backward point); Square leg (+Deep backward square); Fine leg (+Short fine); Third man (+Deep third)
+
+### science.json
+- **An organ in the human body**
+  - New answers: Mesentery; Interstitium; Fallopian tube / Fallopian tubes / Oviduct; Cervix; Clitoris; Seminal vesicle; Scrotum; Adenoids
+- **A bone in the human body**
+  - New answers: Ossicles / Ear bone / Ear bones; Fabella
+- **A metal on the periodic table**
+  - New answers: Arsenic; Tellurium; Astatine
+  - Taken out of reject (now accepted): Arsenic; Tellurium
+  - completeness text updated: complete: every metallic element, plus germanium and antimony (metalloids often called metals); arsenic, tellurium and astatine (metalloids sometimes counted as metals; arsenic is often called a heavy metal) now accepted too; boron and silicon still rejected
+- **A unit of length**
+  - New answers: Light-second; Light-minute; Pace
+  - New aliases: Mile (+Statute mile)
+- **A piece of school science lab equipment**
+  - New answers: Spirit burner; Gas jar; Trough / Pneumatic trough; Retort; Pipeclay triangle / Clay triangle; Calorimeter; Cuvette; Scalpel; Forceps / Tweezers; Mounted needle; Dissecting kit / Dissection kit; Cork borer; Dropping bottle / Reagent bottle; Safety screen; Plotting compass / Compass; Pendulum; Spring; Nichrome wire; Pipette filler; Measuring tape
+  - New aliases: Measuring cylinder (+Measuring jug); Funnel (+Thistle funnel, Dropping funnel); Inoculating loop (+Wire loop)
+- **A kind of object in space (not a planet)**
+  - New answers: Planetary nebula; Nova; Binary star / Double star; Variable star; Interstellar object; Oort cloud; Kuiper belt; Trojan / Trojan asteroid; Near-Earth object / NEO; Kilonova; Yellow dwarf; Moonlet
+  - New aliases: Comet (+Halley's Comet); Meteor (+Fireball, Bolide); Galaxy (+Milky Way, Andromeda Galaxy, Spiral galaxy, Elliptical galaxy); Dwarf planet (+Pluto, Ceres, Eris); Space telescope (+Hubble, Hubble Space Telescope, James Webb, James Webb Space Telescope, JWST); Star cluster (+Globular cluster, Open cluster, Galaxy cluster); Supergiant (+Hypergiant)
+- **A unit of mass or weight**
+  - New answers: Scruple; Quintal; Planck mass; Earth mass
+  - New aliases: Gram (+Gramme); Kilogram (+Kilogramme)
+- **A body part with a three-letter name**
+  - New answers: Ass; Mug
+- **A renewable energy source**
+  - New aliases: Solar (+Solar thermal); Wind (+Wind farm, Offshore wind); Geothermal (+Air source heat pump); Biogas (+Anaerobic digestion)
+- **A joint in the human body**
+  - New answers: Gomphosis; Syndesmosis; Carpometacarpal joint
+  - New aliases: Shoulder (+Glenohumeral joint); Ankle (+Talocrural joint); Fixed joint (+Fibrous joint); Pubic symphysis (+Symphysis)
+- **A kind of storm**
+  - New answers: Microburst; Downburst; Simoom; Tropical depression; Thundersnow; Winter storm; Electric storm
+  - New aliases: Typhoon (+Super typhoon); Squall (+Squall line); Solar storm (+Space storm, Magnetic storm)
+- **A force in physics**
+  - New answers: Shear force; Torsion; Rolling resistance; Tidal force
+  - New aliases: Upthrust (+Buoyant force); Strong nuclear force (+Nuclear force)
+- **A part of a flower**
+  - New answers: Pollen tube; Spur; Corona; Floret / Disc floret / Ray floret; Hypanthium
+  - New aliases: Anther (+Pollen sac); Receptacle (+Torus)
+- **A part of the eye**
+  - New answers: Posterior chamber; Limbus; Uvea; Meibomian gland; Caruncle; Photoreceptors; Optic chiasm
+  - New aliases: Suspensory ligament (+Zonules); Tear gland (+Lacrimal)
+- **A muscle in the human body**
+  - New answers: Popliteus; Pelvic floor / Pelvic floor muscles; Quadratus lumborum / QL
+  - New aliases: Hamstring (+Hams, Biceps femoris, Semitendinosus, Semimembranosus); Sphincter (+Anal sphincter)
+- **A component in an electric circuit**
+  - New answers: Solenoid; Electromagnet; Thermocouple; Op-amp / Operational amplifier; Microcontroller
+  - New aliases: Switch (+Push button, Toggle switch); Variable resistor (+Dimmer); Buzzer (+Piezo); Heater (+Heating element); Power supply (+AC supply, DC supply, Voltage source); Earth (+Ground)
+- **A part of a cell**
+  - New answers: Endosome; Microvilli; Middle lamella; Eyespot; Proteasome
+  - New aliases: Vacuole (+Cell sap, Contractile vacuole, Food vacuole); Cytoskeleton (+Microfilament)
+- **A part of the respiratory system**
+  - New answers: Turbinates / Nasal conchae; Glottis
+  - New aliases: Pleura (+Pleural cavity, Pleural fluid); Vocal cords (+Vocal folds)
+- **A kind of tooth in the human mouth**
+  - New aliases: Canine (+Fang)
+  - Taken out of reject (now accepted): Fang
+- **A disease caused by a virus**
+  - New answers: Hendra; Crimean-Congo haemorrhagic fever / CCHF; Rift Valley fever; Oropouche; Cytomegalovirus / CMV; Parvovirus / Parvo; Adenovirus; Enterovirus; Human metapneumovirus / HMPV / Metapneumovirus; Coxsackie; Feline leukaemia
+  - New aliases: COVID-19 (+Long Covid, SARS-CoV-2); Shingles (+Herpes zoster); Hepatitis (+Hep A, Hep B, Hep C, Hepatitis D, Hepatitis E, Viral hepatitis); Glandular fever (+Epstein-Barr, Kissing disease); Warts (+Genital warts)
+- **A blood vessel**
+  - New answers: Umbilical artery / Umbilical vein; Dorsalis pedis
+  - New aliases: Pulmonary artery (+Pulmonary trunk)
+- **A layer inside the Earth**
+  - New answers: Sial; Sima; Low-velocity zone
+- **A kind of precipitation**
+  - New aliases: Rain (+Rain shower); Drizzle (+Mizzle); Snow (+Snow showers)
+- **A type of electromagnetic wave**
+  - New aliases: Visible light (+Light waves); Ultraviolet (+UV light, UVA, UVB)
+- **An instrument that measures the weather**
+  - New answers: Nephoscope; Soil thermometer / Ground thermometer / Grass minimum thermometer; Storm glass / Fitzroy barometer
+  - New aliases: Anemometer (+Wind gauge); Psychrometer (+Sling psychrometer, Whirling hygrometer); Weather radar (+Rain radar); Evaporation pan (+Evaporimeter)
+- **A kind of rock (not igneous, sedimentary etc.)**
+  - New answers: Gritstone / Millstone grit; Greensand; Ragstone / Kentish ragstone; Lapis lazuli; Anorthosite; Diatomite; Alabaster; Granulite; Blueschist / Greenschist; Flagstone; Pitchstone; Norite; Dunite; Carbonatite; Tillite
+  - New aliases: Dolerite (+Whinstone); Serpentinite (+Serpentine)
+- **A unit named after a scientist**
+  - New answers: Dobson unit / Dobson; Langmuir; Rydberg; Bohr; Hartree; Biot; Franklin; Clausius; Brinell / Brinell scale; Rockwell / Rockwell scale; Shore / Shore scale; Fujita / Fujita scale / Enhanced Fujita scale; Saffir-Simpson / Saffir-Simpson scale; Mercalli / Mercalli scale
+- **A method of separating a mixture**
+  - New answers: Solvent extraction / Liquid-liquid extraction / Extraction; Electrophoresis; Leaching; Ion exchange; Skimming
+  - New aliases: Filtration (+Straining); Distillation (+Distilling, Steam distillation, Vacuum distillation); Crystallisation (+Recrystallisation, Crystallising); Separating funnel (+Using a separating funnel); Hand picking (+Sorting); Sedimentation (+Gravity separation)
+- **A hormone**
+  - New answers: Calcitriol / Vitamin D; Insulin-like growth factor / IGF-1; Thymosin; Atrial natriuretic peptide / ANP; GnRH / Gonadotropin-releasing hormone; TRH / Thyrotropin-releasing hormone; CRH / Corticotropin-releasing hormone; Somatostatin; Angiotensin; Prostaglandin; Florigen
+  - New aliases: Oestrogen (+Oestradiol, Estradiol); Thyroxine (+Thyroid hormone)
+  - Taken out of reject (now accepted): Vitamin D
+- **A prefix used with metric units**
+  - Removed: Kilo-; Mega-; Giga-; Tera-; Centi-; Milli-; Micro-; Nano-
+  - Taken out of reject (now accepted): Mili
+- **An alloy**
+  - New answers: Pinchbeck; Field's metal; Tumbaga; Ferrosilicon; Cobalt-chrome / Cobalt-chromium; Yellow gold
+  - New aliases: Carbon steel (+Mild steel); Nickel silver (+German silver, Alpaca); Zamak (+Mazak); Chromoly (+Chrome-moly); Hadfield steel (+Manganese steel)
+- **A constellation**
+  - New answers: Argo Navis
+  - New aliases: Cygnus (+Northern Cross, Swan); Serpens (+Serpens Caput, Serpens Cauda)
+- **A kind of cloud**
+  - New answers: Banner cloud; Cap cloud / Orographic cloud; Fallstreak hole / Hole punch cloud; Undulatus; Radiatus
+  - New aliases: Cirrus (+Mares' tails); Cumulonimbus (+Anvil cloud, Storm cloud, Incus); Roll cloud (+Morning Glory); Wall cloud (+Murus); Funnel cloud (+Tuba)
+- **A gemstone that isn't diamond, ruby, sapphire or emerald**
+  - New answers: Hiddenite; Spodumene; Sardonyx; Blue John; Moissanite; Selenite
+  - New aliases: Agate (+Moss agate); Tourmaline (+Rubellite, Paraiba, Watermelon tourmaline); Quartz (+Cairngorm, Rutilated quartz, Clear quartz); Bloodstone (+Heliotrope); Iolite (+Cordierite); Jet (+Whitby jet); Marcasite (+Fool's gold)
+- **A simple machine**
+  - New aliases: Pulley (+Pulleys); Wheel and axle (+Axle and wheel)
+- **A part of the brain**
+  - New answers: Reticular formation; Nucleus accumbens; Mammillary body / Mammillary bodies; Gyrus / Gyri; Sulcus / Sulci; Diencephalon; Forebrain; Hindbrain; Auditory cortex; Globus pallidus
+  - New aliases: Cerebral cortex (+Neocortex); Pituitary gland (+Hypophysis); Ventricles (+Third ventricle, Fourth ventricle, Lateral ventricle); Motor cortex (+Primary motor cortex); Meninges (+Dura mater, Arachnoid, Pia mater)
+- **A kind of plastic**
+  - New answers: Cellulose acetate; Parkesine
+  - New aliases: Polythene (+Polyethene); Polypropylene (+Polypropene); PVC (+uPVC, Polychloroethene); Polystyrene (+EPS); PET (+PETG); Polycarbonate (+Lexan); ABS (+Acrylonitrile butadiene styrene); Kapton (+Polyimide)
+- **A stage in a star's life cycle**
+  - New answers: Blue dwarf; Pre-main sequence star / Pre-main sequence
+  - New aliases: Main sequence star (+Red dwarf, Orange dwarf); Red supergiant (+Hypergiant)
+  - Taken out of reject (now accepted): Red dwarf
+  - completeness text updated: complete: red dwarf accepted as a low-mass main-sequence star (yellow dwarf already was)
+- **A layer of the atmosphere**
+  - New answers: Turbopause
+  - New aliases: Ozone layer (+Ozonosphere)
+- **A strong acid**
+  - New answers: Aqua regia; Fluoroboric acid / Tetrafluoroboric acid
+  - New aliases: Hydrochloric acid (+Hydrogen chloride, Muriatic acid, Spirits of salts); Sulfuric acid (+H2SO4, Oil of vitriol, Vitriol); Nitric acid (+HNO3, Aqua fortis); Hydrobromic acid (+HBr); Hydroiodic acid (+HI, Hydriodic acid); Perchloric acid (+HClO4); Chloric acid (+HClO3)
+- **A pH indicator**
+  - New answers: Blackberry
+- **A vector quantity**
+  - New answers: Position / Position vector; Magnetic force; Electric force / Electrostatic force; Magnetic moment
+  - New aliases: Momentum (+Linear momentum); Electric field (+Electric field strength); Torque (+Moment of force)
+- **A subatomic particle (not proton, neutron, electron)**
+  - New answers: Pentaquark; Tetraquark; Omega baryon / Omega minus; Delta baryon / Delta particle; J/psi / J/psi meson; Axion; Tachyon; Sterile neutrino
+  - New aliases: Boson (+Gauge boson); Hyperon (+Xi baryon, Cascade particle)
+  - Taken out of reject (now accepted): Tachyon
+  - completeness text updated: near-complete: all Standard Model particles, main composite families and named antiparticles; the hypothetical graviton, axion, tachyon and sterile neutrino are accepted
+
+### lateral.json
+- **A country with 'land' in its name**
+  - New answers: Greenland / Kalaallit Nunaat; Faroe Islands / Faroes; Cook Islands; Somaliland
+  - New aliases: Swaziland (+Kingdom of Swaziland)
+  - Taken out of reject (now accepted): Greenland; Somaliland
+  - completeness text updated: complete: UN members plus the UK home nations; Greenland and the Faroe Islands (constituent countries of the Danish Realm, like England in the UK), the Cook Islands (self-governing state in free association with NZ) and Somaliland (de facto state, recognised by Israel in December 2025) accepted as defensible
+- **A country with a Z in its name**
+  - New aliases: Bosnia and Herzegovina (+Herzegovina); Congo-Brazzaville (+Brazzaville)
+- **A country whose name has just four letters**
+  - New answers: Niue
+  - Taken out of reject (now accepted): Niue
+  - completeness text updated: complete: plus Niue (self-governing state in free association with NZ, with UN-recognised treaty-making capacity)
+- **A country that starts and ends with the same letter**
+  - New aliases: St Kitts and Nevis (+St Kitts, Saint Kitts)
+- **A country with a double letter in its name**
+  - New answers: Greenland; Cook Islands
+- **A country whose name contains another country's**
+  - New aliases: Papua New Guinea (+PNG)
+- **A square number between 100 and 200**
+  - New answers: 100 / One hundred
+  - New aliases: 121 (+One hundred and twenty-one); 144 (+One hundred and forty-four, A gross, Gross); 169 (+One hundred and sixty-nine); 196 (+One hundred and ninety-six)
+  - Taken out of reject (now accepted): 100
+  - completeness text updated: complete: 100 accepted because "between" can be read inclusively
+- **A two-digit prime that's still prime reversed**
+  - New aliases: 11 (+Eleven); 13 (+Thirteen); 17 (+Seventeen); 31 (+Thirty-one); 37 (+Thirty-seven); 71 (+Seventy-one); 73 (+Seventy-three); 79 (+Seventy-nine); 97 (+Ninety-seven)
+- **A number under 100 with exactly three factors**
+  - New aliases: 4 (+Four); 9 (+Nine); 25 (+Twenty-five); 49 (+Forty-nine)
+- **A three-digit square that's a palindrome**
+  - New aliases: 121 (+One hundred and twenty-one); 484 (+Four hundred and eighty-four); 676 (+Six hundred and seventy-six)
+- **A number whose English name has three letters**
+  - New answers: Nil
+  - New aliases: 1 (+One); 2 (+Two); 6 (+Six); 10 (+Ten)
+- **A capital letter that looks the same upside down**
+  - New answers: B; C; D; E; K
+  - Taken out of reject (now accepted): E
+  - completeness text updated: complete for both readings: rotated 180° (H I N O S X Z) and flipped top-to-bottom (B C D E H I K O X)
+- **A Chinese zodiac animal with a three-letter name**
+  - New aliases: Pig (+Hog)
+- **A 2025–26 Premier League club with an animal nickname**
+  - New aliases: Brighton & Hove Albion (+Gulls)
+- **An English county ending in '-shire'**
+  - New answers: Devonshire; Dorsetshire; Somersetshire
+  - completeness text updated: complete: ceremonial and historic counties, plus Devonshire, Dorsetshire and Somersetshire (historic alternative names of Devon, Dorset and Somerset)
+- **A Paris 2024 Olympic sport ending in '-ing'**
+  - New answers: Running; Sprinting; Hurdling; Race walking / Walking; Windsurfing; Kitesurfing; Pole vaulting
+  - New aliases: Sport climbing (+Bouldering, Rock climbing); Marathon swimming (+Open water swimming)
+  - Taken out of reject (now accepted): Running; Sprinting; Hurdling
+  - completeness text updated: complete: athletics disciplines ending in -ing (running, sprinting, hurdling, race walking, pole vaulting) now accepted, matching how equestrian and cycling disciplines were already treated; windsurfing and kitesurfing (the 2024 sailing classes) added
+- **A number from 1 to 20 with a V in its English name**
+  - New aliases: 5 (+Five); 7 (+Seven); 11 (+Eleven); 12 (+Twelve); 17 (+Seventeen)
+- **A two-digit prime whose digits add up to 10**
+  - New aliases: 19 (+Nineteen); 37 (+Thirty-seven); 73 (+Seventy-three)
+- **A three-digit cube number**
+  - New aliases: 125 (+One hundred and twenty-five); 216 (+Two hundred and sixteen); 343 (+Three hundred and forty-three); 512 (+Five hundred and twelve); 729 (+Seven hundred and twenty-nine)
+
+### games.json
+- **A device made by Apple**
+  - New answers: MacBook Neo
+  - New aliases: iPhone (+iPhone 17e, iPhone Duo, iPhone Pro, iPhone Pro Max, iPhone Plus, iPhone mini, Apple iPhone); iPad (+Apple iPad); AirPods (+AirPods 4); Apple Pencil (+Apple Pencil Pro); Newton (+Apple Newton)
+  - completeness text updated: near-complete: product lines and numbered iPhones are listed (iPhone 3G to iPhone 18 Pro Max); typed sub-models with other suffixes (e.g. 'iPad 10th generation', 'MacBook Pro M4') would need adding as variants. Checked Dec 2026: the foldable launched as iPhone Duo (Sept 2026, 'iPhone Fold' kept as alias) and the low-cost laptop as MacBook Neo (March 2026); iPhone 17e (2026) added. The standard iPhone 18 is not out until 2027 but 'iPhone 18' is kept as the 18 Pro family name.
+- **A brand of smartphone**
+  - New aliases: Google (+Nexus); Motorola (+Razr)
+- **A social media app**
+  - New answers: iMessage; Sora; Xiaohongshu / RedNote; Kick; Rumble; OnlyFans; Friends Reunited; Formspring; Sarahah; Whisper; VSCO; Behance; Weverse
+  - Removed: Google+
+  - Taken out of reject (now accepted): iMessage
+- **A Google app or service**
+  - New answers: Nano Banana; Veo; Google Antigravity / Antigravity; Google AI Studio; Google Play Books
+  - New aliases: Gemini (+Google Gemini); Google Fi Wireless (+Google Fi); Google Pay (+GPay)
+  - Removed: tag management system; contact management; Development Platform; design language; Ninja build configurations; Test; HLSL; macOS; certificate authority; 9to5Google; The Verge; The Register; Internet of Things; SDK; REST; Nintendo 3DS; Lego; Firefox; Mac OS X Dashboard; screensaver; .gov; TechCrunch; Atom; short message service; Outlook; China; bookmarklet; optical character recognition; Outline of Google; History of Google; Google's hoaxes
+- **A mob in Minecraft**
+  - New aliases: Creeper (+Charged Creeper); Enderman (+Endermen); Rabbit (+Bunny)
+- **A web browser (not a search engine)**
+  - New answers: Orion
+  - Removed: Lua; Debian
+- **A key on a computer keyboard, besides letters and numbers**
+  - New answers: Dollar / Dollar sign; Percent / Percent sign / Percentage; Caret; Ampersand / And sign; Round bracket / Parenthesis / Brackets; Curly bracket / Brace; Angle bracket / Less than / Greater than; Quotation mark / Speech marks / Double quote / Quotes; Pound sign / Pound key; Not sign; Euro / Euro sign
+- **A games console made by Nintendo**
+  - New answers: Famicom Disk System
+  - New aliases: Wii (+Nintendo Wii); Wii U (+Nintendo Wii U); Super Nintendo (+Super NES)
+- **An app in Microsoft Office or Microsoft 365**
+  - New answers: Microsoft Editor / Editor
+- **A fighter in Super Smash Bros. Ultimate**
+  - New aliases: Pokémon Trainer (+Red, Leaf)
+- **An input device for a computer**
+  - New answers: Braille keyboard; Concept keyboard; Sip-and-puff switch / Puff-suck switch / Sip and puff; 3D scanner; Balance board; Guitar controller
+  - New aliases: Sensor (+Temperature sensor, Accelerometer, Gyroscope); Card reader (+Smart card reader); VR controller (+Motion controller, VR headset); Pedals (+Foot pedal, Foot mouse)
+- **A Sonic the Hedgehog character, besides Sonic**
+  - New answers: Froggy; Gemerl; Chip / Light Gaia; Bunnie Rabbot / Bunnie; Antoine; Rotor; Snively; Scourge; Elise / Princess Elise; Mimic; Surge / Surge the Tenrec; Omochao; Longclaw
+- **An item in Mario Kart**
+  - New aliases: Spiny Shell (+Spiny); Item Box (+Double Item Box)
+- **A brand of laptop**
+  - New aliases: HP (+Pavilion, Omen, Envy, Spectre, EliteBook); Dell (+XPS, Inspiron, Latitude); Lenovo (+Legion, Yoga); Acer (+Aspire, Predator, Nitro, Swift); Asus (+TUF)
+- **A member of the Sidemen**
+  - New aliases: Miniminter (+Mini); Vikkstar123 (+Vikk)
+- **A part inside a computer**
+  - New aliases: GPU (+Graphics chip); RAM (+DIMM, SODIMM, RAM stick); Expansion card (+RAM slot, DIMM slot)
+- **A version of Microsoft Windows**
+  - New answers: Windows Embedded; Windows IoT / Windows 10 IoT
+  - New aliases: Windows 2.0 (+Windows 386); Windows 3.1 (+Windows 3.11, Windows for Workgroups); Windows NT (+Windows NT 4.0, NT 4); Windows XP (+Windows XP Media Center Edition); Windows 11 (+Windows 11 SE); Windows Server (+Windows Server 2003, Windows Server 2008)
+- **A PEGI age rating for video games**
+  - New aliases: 3 (+Three); 7 (+Seven); 12 (+Twelve); 16 (+Sixteen); 18 (+Eighteen); 4 (+Four); 6 (+Six)
+- **A sport in Nintendo Switch Sports**
+  - completeness text updated: complete: six launch sports, golf added November 2022, basketball added July 2024 (Ver. 1.5.0, 9–10 July 2024). Baseball and boxing were in the original Wii Sports only, so they are rejected.
+  - explanation text updated: Tennis, bowling, badminton, volleyball, chambara, football, golf (2022) and basketball (2024).
+- **A programming language (HTML doesn't count)**
+  - New aliases: Lua (+Roblox Lua); BASIC (+BBC BASIC, QBasic)
+  - Taken out of reject (now accepted): Java Script
+- **An image file format**
+  - New answers: PDF
+  - New aliases: GIF (+Animated GIF)
+  - Taken out of reject (now accepted): PDF
+  - completeness text updated: near-complete: every raster and vector format on Wikipedia's image file format article plus camera RAW extensions. PDF is now accepted: it is a vector graphics format used by Illustrator and Preview, on a par with EPS and AI.
+- **A position abbreviation in EA Sports FC**
+  - New answers: LF; RF
+  - Taken out of reject (now accepted): RF; LF
+  - completeness text updated: complete: the 15 positions used in EA Sports FC 24–26 (and FIFA before). LF and RF were removed in FC 25 but were positions in EA Sports FC 24, so they are accepted.
+- **A Japanese video game company**
+  - New answers: Banpresto; ASCII Corporation / ASCII; Kadokawa; D3 Publisher; Kemco; Sammy; Nichibutsu; Seta; Psikyo; French-Bread; Type-Moon; Nd Cube
+  - New aliases: Sony (+Sony Computer Entertainment, SCE); Sega (+Sega AM2); SNK (+SNK Playmore); Nintendo EPD (+Nintendo EAD)
+- **A video game series owned by Microsoft**
+  - New answers: Pentiment; Blinx; MechWarrior
+  - New aliases: Overwatch (+Overwatch 2); Crash Bandicoot (+Crash Team Racing)
+  - Removed: Pinball FX; Everwild
+  - completeness text updated: near-complete: franchises of Xbox Game Studios (incl. Mojang, Rare, Double Fine, inXile, Obsidian, Ninja Theory), Bethesda/ZeniMax, Activision, Blizzard and King. Pinball FX (Zen Studios-owned) and Everwild (cancelled 2025) removed. Hi-Fi Rush was sold to Krafton in 2025 and Indiana Jones is licensed from Lucasfilm, so both are rejected.
+- **An Angry Birds character**
+  - New aliases: Red (+Red bird); Chuck (+Yellow bird); Bomb (+Black bird); Matilda (+White bird); Terence (+Big red bird, Big brother bird); Hal (+Green bird, Boomerang bird); Bubbles (+Orange bird); Stella (+Pink bird)
+  - Taken out of reject (now accepted): Yellow Bird; Black Bird; White Bird
+  - completeness text updated: near-complete: the main flock, Stella's gang, Angry Birds Space birds, the major pigs and film characters (Zeta, Courtney, Peckinpah). Colour names ('yellow bird' = Chuck, 'black bird' = Bomb, 'white bird' = Matilda, etc.) are accepted.
+- **A type of malware, other than a virus**
+  - New aliases: Botnet (+Spambot); Scareware (+Rogueware); RAT (+Remote access tool); Infostealer (+Credential stealer); Rabbit (+Wabbit)
+- **An animatronic in FNAF 1, besides Freddy**
+  - New aliases: Bonnie (+Bonnie the Bunny); Chica (+Chica the Chicken); Foxy (+Foxy the Pirate, Foxy the Pirate Fox)
+- **A logic gate**
+  - New aliases: AND (+AND gate); OR (+OR gate); NOT (+NOT gate); NAND (+NAND gate); NOR (+NOR gate); XOR (+XOR gate); XNOR (+XNOR gate)
+- **A Minecraft enchantment**
+  - New aliases: Bane of Arthropods (+Bane); Feather Falling (+Feather Fall)
+- **A region in the Pokémon games**
+  - New aliases: Blueberry Academy (+Terarium); Orange Islands (+Orange Archipelago)
+- **A company that makes PC graphics cards**
+  - New answers: Hercules; Creative / Creative Labs; Number Nine; Tseng Labs; Rendition; Trident; Cirrus Logic
+  - New aliases: Imagination (+Videologic)
+- **A game series made by Valve**
+  - New aliases: Counter-Strike (+Counter-Strike: Source, CS:S); Team Fortress (+Team Fortress Classic, TFC); Left 4 Dead (+Left 4 Dead 2)
