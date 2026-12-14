@@ -35,7 +35,16 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const BANK = join(ROOT, "data", "bank", "open");
 const RATERS = join(ROOT, "data", "bank", "open-raters.json");
 const DAYS_DIR = join(ROOT, "data", "questions");
-const MAX_PER_AREA = 3;
+// Questions whose answers come from a set so small (letters, the numbers to 20, the 7 colours of the
+// rainbow, the 12 star signs) that free wrong guesses can brute-force them: they test typing speed, not knowledge.
+const GUESSABLE = new Set([
+  "A capital letter that looks the same upside down", "A letter that's in no month's name",
+  "A number from 1 to 20 with a V in its English name", "A number whose English name has three letters",
+  "A planet whose name ends in S", "A colour of the rainbow with six letters",
+  "A star sign with a five-letter name", "A Chinese zodiac animal with a three-letter name",
+  // Not guessable, but dropped: England is banning energy drink sales to under-16s.
+  "A brand of energy drink"
+].map(s => s.toLowerCase()));
 
 const first = process.argv[2];
 if (!/^\d{4}-\d{2}-\d{2}$/.test(first || "")) { console.error("usage: node scripts/deal-open.js <first day YYYY-MM-DD> [days]"); process.exit(1); }
@@ -106,6 +115,7 @@ let usable = [];
 for (const q of bank) {
   if (seenIds.has(q.id)) { drop(q, "duplicate prompt"); continue; }
   seenIds.add(q.id);
+  if (GUESSABLE.has(q.question.toLowerCase())) { drop(q, "small enough to brute-force with free guesses"); continue; }
   if (!q.explanation) { drop(q, "no explanation"); continue; }
   if (!Array.isArray(q.answers) || q.answers.length < 3) { drop(q, "fewer than 3 answers"); continue; }
   if (q.knowable < 3) { drop(q, `only ${q.knowable} knowable answers`); continue; }
@@ -127,7 +137,9 @@ for (const q of usable) {
 usable = kept;
 
 // ---------- strata ----------
-const maxDays = Math.floor(usable.length / CONFIG.ROUNDS);
+// Rounds 1-10 can only use questions with 6+ knowable answers, so those limit the days too.
+// Keep a margin (10%) so the variety rules have room to work.
+const maxDays = Math.floor(Math.min(usable.length / CONFIG.ROUNDS, usable.filter(q => q.knowable >= 6).length / 10) * 0.9);
 const nDays = Math.min(Number(process.argv[3]) || maxDays, maxDays);
 usable.sort((a, b) => b.ease - a.ease);
 // Rounds 1-10 need several knowable answers; questions that can't sit there move later.
@@ -141,14 +153,18 @@ for (let r = 0; r < CONFIG.ROUNDS; r++) {
 }
 
 // ---------- assign to days ----------
+// At most this many from one research area per day: 3 normally, more only if there are too few areas to fill 20.
+const MAX_PER_AREA = Math.max(3, Math.ceil(CONFIG.ROUNDS / new Set(usable.map(q => q.area)).size) + 1);
 const days = Array.from({ length: nDays }, (_, i) => ({ date: addDays(first, i), qs: [] }));
 const spare = [];
+let capSlack = 0;   // raised only if a day can't be filled otherwise
 const fits = (day, q, r) => {
-  if (day.qs.filter(x => x.area === q.area).length >= MAX_PER_AREA) return false;
+  if (day.qs.filter(x => x.area === q.area).length >= MAX_PER_AREA + capSlack) return false;
   const prev = day.qs[r - 1];
   if (prev && prev.area === q.area) return false;
+  // A shared answer only gives the game away when one of the two lists is short.
   for (const x of day.qs) {
-    if (!x) continue;
+    if (!x || (q.keys.size > 12 && x.keys.size > 12)) continue;
     for (const k of q.keys) if (x.keys.has(k)) return false;
   }
   return true;
@@ -165,11 +181,17 @@ for (let r = 0; r < CONFIG.ROUNDS; r++) {
   }
   // Any day still missing this round borrows the closest-ease spare that fits.
   for (const d of days.filter(d => d.qs.length === r)) {
-    const lo = strata[r + 1]?.[0]?.ease ?? 0, hi = strata[r - 1]?.at(-1)?.ease ?? 100;
-    const pool = spare.concat(usable.filter(q => !taken.has(q.id)))
-      .filter(q => q.ease <= hi && q.ease >= lo && (r >= 10 || q.knowable >= 6) && fits(d, q, r))
-      .sort((a, b) => Math.abs(a.ease - strata[r][0].ease) - Math.abs(b.ease - strata[r][0].ease));
-    if (!pool.length) throw new Error(`${d.date} round ${r + 1}: nothing fits. Deal fewer days.`);
+    // Nearest in ease to this round's stratum; the final sort by ease keeps the day climbing.
+    const target = strata[r].length ? strata[r][Math.floor(strata[r].length / 2)].ease : 50;
+    const below = Math.min(...d.qs.map(x => x.ease), 101);
+    let pool = [];
+    for (capSlack = 0; capSlack <= 2 && !pool.length; capSlack++) {
+      pool = spare.concat(usable.filter(q => !taken.has(q.id)))
+        .filter(q => q.ease < below && (r >= 10 || q.knowable >= 6) && fits(d, q, r))
+        .sort((a, b) => Math.abs(a.ease - target) - Math.abs(b.ease - target));
+    }
+    capSlack = 0;
+    if (!pool.length) throw new Error(`${d.date} round ${r + 1}: nothing fits (${spare.length} spare). Deal fewer days.`);
     const q = pool[0];
     d.qs.push(q); taken.add(q.id);
     const i = spare.indexOf(q); if (i >= 0) spare.splice(i, 1);
