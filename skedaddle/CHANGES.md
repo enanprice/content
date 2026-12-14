@@ -267,6 +267,14 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 - "Delete my data" on the privacy page (two taps): `POST /api/forget` deletes every run for that player ID from the server, then the page wipes every `skedaddle-` key from the browser. If the server can't be reached, nothing is wiped locally, so the ID is never lost while the runs survive.
 - Contact is currently a GitHub issues link. Replace it with an email address when one exists.
 
+## 18d. Fonts self-hosted (14 December)
+
+- Every page used to load its lettering from Google Fonts, which handed every visitor's IP address to Google. The fonts now live in `fonts/` (15 woff2 files, 472 KB; a page downloads only the faces it uses, 3–6 files) with `fonts/fonts.css`, and each family's licence sits beside them (SIL OFL; Apache 2.0 for Special Elite), as the licences require.
+- Only Latin and Latin Extended are kept: the game is in English, and that covers accented names like Zoë.
+- To change fonts, edit `FAMILIES` in `scripts/self-host-fonts.py` and run it from `skedaddle/`, then update the pages' `font-family` rules.
+- Checked in a browser: index, about, privacy and answers contact no host but the site itself and the game server.
+- The privacy policy no longer lists Google, and says so.
+
 ## 19. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.

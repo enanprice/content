@@ -20,8 +20,8 @@ import { adminStats } from "../shared/admin-stats.js";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const COOKIE = "sk_pid";
 // Only these folders are public. data/ (with the answers) is never served.
-const PUBLIC = ["index.html", "admin.html", "client/", "shared/", "favicon.svg"];
-const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".json": "application/json" };
+const PUBLIC = ["index.html", "admin.html", "client/", "shared/", "fonts/", "favicon.svg"];
+const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".json": "application/json", ".woff2": "font/woff2", ".txt": "text/plain; charset=utf-8" };
 
 export const brand = html => html.replaceAll("%GAME_NAME%", GAME_NAME).replaceAll("%GAME_TAGLINE%", GAME_TAGLINE);
 

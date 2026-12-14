@@ -23,6 +23,9 @@ for (const dir of ["client", "shared"]) {
   for (const f of readdirSync(join(ROOT, dir))) if (/\.(js|css)$/.test(f)) copyFileSync(join(ROOT, dir, f), join(OUT, dir, f));
 }
 copyFileSync(join(ROOT, "favicon.svg"), join(OUT, "favicon.svg"));
+// Fonts are self-hosted (scripts/self-host-fonts.py) so players' browsers never contact Google.
+mkdirSync(join(OUT, "fonts"), { recursive: true });
+for (const f of readdirSync(join(ROOT, "fonts"))) copyFileSync(join(ROOT, "fonts", f), join(OUT, "fonts", f));
 const apiTag = API ? `<meta name="skedaddle-api" content="${API}">\n` : "";
 for (const page of ["index.html", "answers.html", "about.html", "privacy.html"]) {
   const html = brand(readFileSync(join(ROOT, page), "utf8")).replace("<!--SITE-->", siteTags()).replaceAll("%SITE%", SITE);
