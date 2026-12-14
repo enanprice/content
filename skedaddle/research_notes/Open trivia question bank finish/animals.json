@@ -18,7 +18,8 @@
     "Dachshund",
     "Sausage dog",
     "Wiener dog",
-    "Miniature Dachshund"
+    "Miniature Dachshund",
+    "Doxie"
    ],
    [
     "West Highland White Terrier",
@@ -35,7 +36,8 @@
    ],
    [
     "Jack Russell Terrier",
-    "Jack Russell"
+    "Jack Russell",
+    "JRT"
    ],
    [
     "French Bulldog",
@@ -95,7 +97,8 @@
    [
     "Pointer",
     "English Pointer",
-    "German Shorthaired Pointer"
+    "German Shorthaired Pointer",
+    "GSP"
    ],
    [
     "Mastiff",
@@ -110,7 +113,8 @@
    ],
    [
     "Greyhound",
-    "Italian Greyhound"
+    "Italian Greyhound",
+    "Iggy"
    ],
    "Hound",
    "Lurcher",
@@ -193,7 +197,10 @@
     "Pekingese",
     "Peke"
    ],
-   "Old English Sheepdog",
+   [
+    "Old English Sheepdog",
+    "Dulux dog"
+   ],
    [
     "Shetland Sheepdog",
     "Sheltie"
@@ -306,7 +313,10 @@
    "Artois Hound",
    "Askal",
    "Australian Cattle Dog",
-   "Australian Kelpie",
+   [
+    "Australian Kelpie",
+    "Kelpie"
+   ],
    "Australian Silky Terrier",
    "Australian Stumpy Tail Cattle Dog",
    "Australian Terrier",
@@ -328,7 +338,10 @@
    "Beagle-Harrier",
    "Bearded Collie",
    "Beauceron",
-   "Bedlington Terrier",
+   [
+    "Bedlington Terrier",
+    "Bedlington"
+   ],
    "Belgian Shepherd",
    "Bergamasco Shepherd Dog",
    "Berger Picard",
@@ -396,7 +409,10 @@
    "Chien Français Blanc et Orange",
    "Chien Français Tricolore",
    "Chilean Terrier",
-   "Chinese Crested Dog",
+   [
+    "Chinese Crested Dog",
+    "Chinese Crested"
+   ],
    "Chinook",
    "Chippiparai",
    "Chongqing",
@@ -567,7 +583,10 @@
    "Miniature American Shepherd",
    "Miniature Bull Terrier",
    "Miniature Fox Terrier",
-   "Miniature Pinscher",
+   [
+    "Miniature Pinscher",
+    "Min Pin"
+   ],
    "Mojee",
    "Molossus of Epirus",
    "Montenegrin Mountain Hound",
@@ -587,7 +606,10 @@
    "Norwegian Elkhound",
    "Norwegian Lundehund",
    "Norwich Terrier",
-   "Nova Scotia Duck Tolling Retriever",
+   [
+    "Nova Scotia Duck Tolling Retriever",
+    "Toller"
+   ],
    "Nureongi",
    "Old Danish Pointer",
    "Olde English Bulldogge",
@@ -630,7 +652,10 @@
    "Pumi",
    "Pungsan",
    "Pyrenean Mastiff",
-   "Pyrenean Mountain Dog",
+   [
+    "Pyrenean Mountain Dog",
+    "Great Pyrenees"
+   ],
    "Pyrenean Sheepdog",
    "Rafeiro do Alentejo",
    "Rajapalayam",
@@ -660,7 +685,10 @@
    "Schipperke",
    "Schweizer Laufhund",
    "Schweizerischer Niederlaufhund",
-   "Scottish Deerhound",
+   [
+    "Scottish Deerhound",
+    "Deerhound"
+   ],
    "Sealyham Terrier",
    "Segugio dell'Appennino",
    "Segugio Italiano a Pelo Forte",
@@ -814,7 +842,16 @@
    "Turnspit",
    "Tweed Water Spaniel",
    "Welsh Hillman",
-   "Dog type"
+   "Dog type",
+   "Chug",
+   [
+    "Xoloitzcuintli",
+    "Xolo",
+    "Mexican Hairless"
+   ],
+   "Jackahuahua",
+   "Gun dog",
+   "Sighthound"
   ],
   "reject": [
    "Wolf",
@@ -907,7 +944,11 @@
    ],
    "Heifer",
    "Bullock",
-   "Hogget",
+   [
+    "Hogget",
+    "Hogg",
+    "Teg"
+   ],
    "Pullet",
    "Cockerel",
    "Gilt",
@@ -925,7 +966,18 @@
    "Infant",
    "Neonate",
    "Kitling",
-   "Pupa"
+   "Pupa",
+   "Puffling",
+   "Peachick",
+   "Eft",
+   "Grilse",
+   "Shearling",
+   "Stirk",
+   "Cosset",
+   "Wriggler",
+   "Naiad",
+   "Cheeper",
+   "Flapper"
   ],
   "reject": [
    "Baby",
@@ -2586,7 +2638,10 @@
    "Zuolong",
    "Zuoyunlong",
    "Zupaysaurus",
-   "Zuul"
+   "Zuul",
+   "Ankylosaur",
+   "Dromaeosaur",
+   "Stegosaur"
   ],
   "reject": [
    "Pterodactyl",
@@ -2686,7 +2741,10 @@
     "Mamba"
    ],
    "Green mamba",
-   "Grass snake",
+   [
+    "Grass snake",
+    "Ringed snake"
+   ],
    "Smooth snake",
    "Corn snake",
    "Milk snake",
@@ -3287,7 +3345,8 @@
    "Barred wolf snake",
    "Common worm snake",
    "Longnosed worm snake",
-   "Zebra snake"
+   "Zebra snake",
+   "Constrictor"
   ],
   "reject": [
    "Slow worm",
@@ -3381,7 +3440,8 @@
    "Mouse",
    [
     "Wood mouse",
-    "Field mouse"
+    "Field mouse",
+    "Long-tailed field mouse"
    ],
    "House mouse",
    "Harvest mouse",
@@ -3432,7 +3492,8 @@
    [
     "Pipistrelle",
     "Common pipistrelle",
-    "Soprano pipistrelle"
+    "Soprano pipistrelle",
+    "Nathusius' pipistrelle"
    ],
    "Noctule",
    [
@@ -3442,7 +3503,8 @@
    ],
    [
     "Long-eared bat",
-    "Brown long-eared bat"
+    "Brown long-eared bat",
+    "Grey long-eared bat"
    ],
    "Daubenton's bat",
    "Natterer's bat",
@@ -3515,7 +3577,8 @@
    ],
    "Sei whale",
    "Bottlenose whale",
-   "Beaked whale"
+   "Beaked whale",
+   "Alcathoe bat"
   ],
   "reject": [
    "Wolf",
@@ -3564,7 +3627,8 @@
    [
     "Dormouse",
     "Hazel dormouse",
-    "Edible dormouse"
+    "Edible dormouse",
+    "Garden dormouse"
    ],
    [
     "Bat",
@@ -3647,7 +3711,11 @@
     "Garden snail"
    ],
    "Mosquito",
-   "Wood frog"
+   "Wood frog",
+   [
+    "Pygmy possum",
+    "Mountain pygmy possum"
+   ]
   ],
   "reject": [
    "Badger",
@@ -3688,7 +3756,8 @@
    [
     "Beluga",
     "White whale",
-    "Beluga whale"
+    "Beluga whale",
+    "Sea canary"
    ],
    "Narwhal",
    "Blue whale",
@@ -3738,9 +3807,15 @@
    ],
    "Pygmy sperm whale",
    "Dwarf sperm whale",
-   "Bottlenose dolphin",
+   [
+    "Bottlenose dolphin",
+    "Bottlenose"
+   ],
    "Common dolphin",
-   "Risso's dolphin",
+   [
+    "Risso's dolphin",
+    "Grampus"
+   ],
    "Spinner dolphin",
    "Spotted dolphin",
    "Striped dolphin",
@@ -3753,7 +3828,8 @@
    [
     "Amazon river dolphin",
     "Boto",
-    "Pink river dolphin"
+    "Pink river dolphin",
+    "Pink dolphin"
    ],
    [
     "Ganges river dolphin",
@@ -3894,7 +3970,9 @@
     "Hamster",
     "Syrian hamster",
     "Dwarf hamster",
-    "Roborovski hamster"
+    "Roborovski hamster",
+    "Chinese hamster",
+    "Russian dwarf hamster"
    ],
    [
     "Guinea pig",
@@ -3902,7 +3980,8 @@
    ],
    [
     "Gerbil",
-    "Jird"
+    "Jird",
+    "Mongolian gerbil"
    ],
    "Beaver",
    "Porcupine",
@@ -3979,7 +4058,15 @@
    "Jumping mouse",
    "Birch mouse",
    "Mole-vole",
-   "Rock cavy"
+   "Rock cavy",
+   "Acouchi",
+   [
+    "Anomalure",
+    "Scaly-tailed squirrel"
+   ],
+   "Spiny rat",
+   "Chinchilla rat",
+   "Grasshopper mouse"
   ],
   "reject": [
    "Rabbit",
@@ -4107,7 +4194,13 @@
     "Alyssa",
     "Alyssum"
    ],
-   "Snowdrop"
+   "Snowdrop",
+   "Angelica",
+   "Tansy",
+   "Maple",
+   "Cassia",
+   "Rue",
+   "Liana"
   ],
   "reject": [
    "Rosie",
@@ -4150,7 +4243,8 @@
     "Giant squid",
     "Colossal squid",
     "Vampire squid",
-    "Humboldt squid"
+    "Humboldt squid",
+    "Bobtail squid"
    ],
    "Cuttlefish",
    "Nautilus",
@@ -4218,7 +4312,11 @@
     "Blue dragon",
     "Glaucus"
    ],
-   "Sea angel"
+   "Sea angel",
+   [
+    "Tube worm",
+    "Christmas tree worm"
+   ]
   ],
   "reject": [
    "Kraken",
@@ -4281,7 +4379,8 @@
     "Grey willow",
     "Bay willow",
     "Osier",
-    "Weeping willow"
+    "Weeping willow",
+    "Sallow"
    ],
    [
     "Pine",
@@ -4407,7 +4506,10 @@
     "Noble fir"
    ],
    "Box",
-   "Strawberry tree",
+   [
+    "Strawberry tree",
+    "Arbutus"
+   ],
    "Spindle",
    [
     "Buckthorn",
@@ -4470,7 +4572,8 @@
    "Guelder rose",
    "Dogwood",
    "Cotoneaster",
-   "Sorbus"
+   "Sorbus",
+   "Tree of heaven"
   ],
   "reject": [
    "Palm tree",
@@ -4674,12 +4777,107 @@
    "Party",
    "Prowl",
    "Pounce",
-   "Glaring"
+   "Glaring",
+   "Cauldron",
+   "Gulp",
+   "Scold",
+   "Nuisance",
+   "Rafter",
+   "Peep",
+   "Quiver",
+   "Clattering",
+   "Deceit",
+   "Desert",
+   "Pitying",
+   "Piteousness",
+   "Badling",
+   "Plump",
+   "Confusion",
+   "Cowardice",
+   "Kit",
+   "Horde",
+   "Flutter",
+   "Grist",
+   "Cluster",
+   "Pit",
+   "Slither",
+   "Fling",
+   "Squadron",
+   "Clutch",
+   "Bunch",
+   "Crowd",
+   "Family",
+   "Armoury",
+   "Bike",
+   "Bivouac",
+   "Protection",
+   "Coffle",
+   "Flange",
+   "Camp",
+   "Erst",
+   "Radiance",
+   "Conclave",
+   "College",
+   "Pillow",
+   "Menace",
+   "Rangale",
+   "Comedy",
+   "Arc",
+   "Cote",
+   "Waddling",
+   "Safe",
+   "Sore",
+   "Embarrassment",
+   "Corps",
+   "Chevron",
+   "Whoop",
+   "Rasp",
+   "Flick",
+   "Aerie",
+   "Boil",
+   "Staff",
+   "Field",
+   "Stable",
+   "Shadow",
+   "Fluther",
+   "Smuth",
+   "Court",
+   "Tyranny",
+   "Coronation",
+   "Convergence",
+   "Lepe",
+   "Sawt",
+   "Suit",
+   "Delegation",
+   "Eclipse",
+   "Busyness",
+   "Passel",
+   "Roost",
+   "Scoop",
+   "Tuxedo",
+   "Aurora",
+   "Celebration",
+   "Town",
+   "Grumble",
+   "Wrack",
+   "Nursery",
+   "Escargatoire",
+   "Rout",
+   "Ball",
+   "Asteroid",
+   "Galaxy",
+   "Volt",
+   "Sneak",
+   "Improbability",
+   "Wisdom",
+   "Cohort",
+   "Lamentation",
+   "Dam",
+   "Fluffle",
+   "Harem"
   ],
   "reject": [
    "Group",
-   "Crowd",
-   "Bunch",
    "Lot",
    "Load",
    "Lots"
@@ -4692,7 +4890,7 @@
    "https://en.wikipedia.org/wiki/List_of_animal_names",
    "https://www.nhm.ac.uk/discover/collective-nouns-for-animals.html"
   ],
-  "completeness": "near-complete: all collective terms in Wikipedia's 'List of animal names' plus common terms of venery; a few rare historical terms may be missing"
+  "completeness": "near-complete: all collective terms in Wikipedia's 'List of animal names' plus common terms of venery; a few rare historical terms may be missing Audit Dec 2026: every term on Wikipedia's 'List of English terms of venery, by animal' added; Bunch and Crowd moved out of reject (both are listed there)."
  },
  {
   "prompt": "A kind of shark",
@@ -4745,7 +4943,8 @@
    [
     "Whitetip shark",
     "Oceanic whitetip",
-    "Whitetip reef shark"
+    "Whitetip reef shark",
+    "Whitetip"
    ],
    [
     "Reef shark",
@@ -4756,7 +4955,8 @@
     "Sand tiger shark",
     "Sand tiger",
     "Ragged-tooth shark",
-    "Grey nurse shark"
+    "Grey nurse shark",
+    "Grey nurse"
    ],
    "Wobbegong",
    [
@@ -4771,17 +4971,27 @@
     "Lesser spotted dogfish",
     "Nursehound",
     "Catshark",
-    "Small-spotted catshark"
+    "Small-spotted catshark",
+    "Rough hound",
+    "Huss",
+    "Rock salmon"
    ],
-   "Cookiecutter shark",
+   [
+    "Cookiecutter shark",
+    "Cookiecutter"
+   ],
    "Frilled shark",
    [
     "Sixgill shark",
-    "Bluntnose sixgill"
+    "Bluntnose sixgill",
+    "Bluntnose sixgill shark",
+    "Sixgill"
    ],
    [
     "Sevengill shark",
-    "Broadnose sevengill"
+    "Broadnose sevengill",
+    "Sevengill",
+    "Broadnose sevengill shark"
    ],
    "Leopard shark",
    "Zebra shark",
@@ -4798,7 +5008,10 @@
    "Dusky shark",
    "Sandbar shark",
    "Tope",
-   "Smoothhound",
+   [
+    "Smoothhound",
+    "Smooth-hound"
+   ],
    "Galapagos shark",
    "Lantern shark",
    "Sleeper shark",
@@ -5361,7 +5574,8 @@
     "White-tailed eagle",
     "Sea eagle",
     "White-tailed sea eagle",
-    "Erne"
+    "Erne",
+    "Ern"
    ],
    [
     "Harpy eagle",
@@ -5418,7 +5632,8 @@
    [
     "Kestrel",
     "American kestrel",
-    "Lesser kestrel"
+    "Lesser kestrel",
+    "Windhover"
    ],
    "Merlin",
    "Hobby",
@@ -6009,7 +6224,10 @@
     "African penguin",
     "Jackass penguin"
    ],
-   "Yellow-eyed penguin",
+   [
+    "Yellow-eyed penguin",
+    "Hoiho"
+   ],
    "Rockhopper penguin",
    "Macaroni penguin",
    "Royal penguin",
@@ -6023,7 +6241,10 @@
    "Rhea",
    "Dodo",
    "Moa",
-   "Kakapo",
+   [
+    "Kakapo",
+    "Owl parrot"
+   ],
    "Takahe",
    "Weka",
    "Elephant bird",
@@ -6109,7 +6330,9 @@
     "Chacma baboon",
     "Yellow baboon",
     "Hamadryas baboon",
-    "Guinea baboon"
+    "Guinea baboon",
+    "Hamadryas",
+    "Chacma"
    ],
    "Mandrill",
    "Drill",
@@ -6137,12 +6360,14 @@
    [
     "Crested macaque",
     "Celebes crested macaque",
-    "Black macaque"
+    "Black macaque",
+    "Crested black macaque"
    ],
    "Toque macaque",
    [
     "Howler monkey",
-    "Howler"
+    "Howler",
+    "Red howler"
    ],
    "Spider monkey",
    "Squirrel monkey",
@@ -6178,7 +6403,10 @@
     "Lutung",
     "Surili"
    ],
-   "Proboscis monkey",
+   [
+    "Proboscis monkey",
+    "Proboscis"
+   ],
    [
     "Snub-nosed monkey",
     "Golden snub-nosed monkey"
@@ -6205,7 +6433,8 @@
    "Red-tailed monkey",
    [
     "Patas monkey",
-    "Hussar monkey"
+    "Hussar monkey",
+    "Patas"
    ],
    "Talapoin",
    "Mangabey",
@@ -6353,7 +6582,10 @@
    "East Javan langur",
    "Tenasserim lutung",
    "Indochinese grey langur",
-   "Silvery lutung",
+   [
+    "Silvery lutung",
+    "Silvered leaf monkey"
+   ],
    "Delacour's langur",
    "Indochinese black langur",
    "François' langur",
@@ -6525,7 +6757,9 @@
    "Miller's saki",
    "Monk saki",
    "Napo saki",
-   "Vanzolini's bald-faced saki"
+   "Vanzolini's bald-faced saki",
+   "Golden monkey",
+   "Organ grinder monkey"
   ],
   "reject": [
    "Gorilla",
@@ -6583,7 +6817,8 @@
    ],
    [
     "False widow",
-    "Noble false widow"
+    "Noble false widow",
+    "Cupboard spider"
    ],
    "Wolf spider",
    [
@@ -6648,7 +6883,9 @@
    ],
    [
     "Daddy long-legs spider",
-    "Cellar spider"
+    "Cellar spider",
+    "Daddy long legs",
+    "Daddy longlegs"
    ],
    [
     "Lynx spider",
@@ -6708,14 +6945,26 @@
    "Labyrinth spider",
    "Missing sector orb weaver",
    "Walnut orb weaver",
-   "Four-spot orb weaver"
+   "Four-spot orb weaver",
+   "St Andrew's cross spider",
+   [
+    "Long-jawed orb weaver",
+    "Stretch spider"
+   ],
+   "Happy face spider",
+   [
+    "Assassin spider",
+    "Pelican spider"
+   ],
+   "Funnel weaver",
+   "Arrowhead spider",
+   "Spiny-backed orb weaver"
   ],
   "reject": [
    "Camel spider",
    "Sun spider",
    "Solifuge",
    "Harvestman",
-   "Daddy long legs",
    "Crane fly",
    "Scorpion",
    "Tick",
@@ -6739,7 +6988,7 @@
    "https://www.nhm.ac.uk/discover/uk-spiders-in-your-home.html",
    "https://britishspiders.org.uk/"
   ],
-  "completeness": "near-complete: well-known spider families and species common names; with ~50,000 species, obscure regional common names may be missing"
+  "completeness": "near-complete: well-known spider families and species common names; with ~50,000 species, obscure regional common names may be missing Audit Dec 2026: 'Daddy long legs' accepted for the cellar spider (Wikipedia's Pholcidae: 'commonly known as cellar spiders, daddy long-legs spiders')."
  },
  {
   "prompt": "A breed of cat",
@@ -6747,7 +6996,9 @@
   "answers": [
    [
     "Persian",
-    "Persian cat"
+    "Persian cat",
+    "Chinchilla",
+    "Chinchilla Persian"
    ],
    "Siamese",
    [
@@ -6763,7 +7014,10 @@
     "British Blue"
    ],
    "British Longhair",
-   "Scottish Fold",
+   [
+    "Scottish Fold",
+    "Highland Fold"
+   ],
    "Russian Blue",
    "Abyssinian",
    "Birman",
@@ -6893,7 +7147,9 @@
    "Ukrainian Levkoy",
    "York Chocolate",
    "Cheetoh",
-   "Van cat"
+   "Van cat",
+   "Scottish Straight",
+   "Seychellois"
   ],
   "reject": [
    "Tabby",
@@ -6939,7 +7195,8 @@
    "Red deer",
    [
     "Roe deer",
-    "Roe"
+    "Roe",
+    "Roebuck"
    ],
    [
     "Fallow deer",
@@ -7113,12 +7370,14 @@
    "European fallow deer",
    "Persian fallow deer",
    "Formosan sambar",
-   "Sri Lankan sambar"
+   "Sri Lankan sambar",
+   "Musk deer",
+   [
+    "Mouse deer",
+    "Chevrotain"
+   ]
   ],
   "reject": [
-   "Musk deer",
-   "Mouse deer",
-   "Chevrotain",
    "Antelope",
    "Gazelle",
    "Impala",
@@ -7142,7 +7401,7 @@
    "https://en.wikipedia.org/wiki/List_of_cervids",
    "https://bds.org.uk/information-advice/about-deer/deer-species/"
   ],
-  "completeness": "complete: every species on Wikipedia's 'List of cervids' (plus well-known subspecies and the extinct Irish elk); musk deer and mouse deer belong to other families"
+  "completeness": "complete: every species on Wikipedia's 'List of cervids' (plus well-known subspecies and the extinct Irish elk); musk deer and mouse deer belong to other families Audit Dec 2026: musk deer and mouse deer moved from reject to accepted for leniency: both are called 'deer' in everyday English, though zoologists place them outside the true deer family."
  },
  {
   "prompt": "A kind of lizard",
@@ -7192,7 +7451,9 @@
     "Blue-tongued skink",
     "Blue-tongue",
     "Fire skink",
-    "Shingleback"
+    "Shingleback",
+    "Blue-tongued lizard",
+    "Sleepy lizard"
    ],
    [
     "Slow worm",
@@ -7213,7 +7474,10 @@
     "Frilled lizard",
     "Frill-necked lizard"
    ],
-   "Thorny devil",
+   [
+    "Thorny devil",
+    "Moloch"
+   ],
    [
     "Basilisk",
     "Jesus Christ lizard"
@@ -7275,7 +7539,16 @@
    "Lacertid",
    "Mosasaur",
    "Megalania",
-   "Dragon lizard"
+   "Dragon lizard",
+   "Sungazer",
+   "Perentie",
+   "Crocodile skink",
+   "Galliwasp",
+   [
+    "Spiny-tailed iguana",
+    "Ctenosaur"
+   ],
+   "Leopard lizard"
   ],
   "reject": [
    "Crocodile",
@@ -7316,13 +7589,19 @@
     "Durum"
    ],
    "Spelt",
-   "Emmer",
+   [
+    "Emmer",
+    "Farro"
+   ],
    "Einkorn",
    [
     "Khorasan wheat",
     "Kamut"
    ],
-   "Barley",
+   [
+    "Barley",
+    "Pearl barley"
+   ],
    [
     "Oats",
     "Oat"
@@ -7332,12 +7611,17 @@
     "Maize",
     "Corn",
     "Sweetcorn",
-    "Sweet corn"
+    "Sweet corn",
+    "Popcorn"
    ],
    [
     "Rice",
     "Paddy rice",
-    "Basmati"
+    "Basmati",
+    "Brown rice",
+    "Jasmine rice",
+    "Arborio",
+    "Black rice"
    ],
    "Wild rice",
    [
@@ -7422,7 +7706,8 @@
     "Rock wallaby",
     "Hare-wallaby",
     "Nail-tail wallaby",
-    "Red-necked wallaby"
+    "Red-necked wallaby",
+    "Mala"
    ],
    [
     "Wallaroo",
@@ -7431,7 +7716,11 @@
    "Quokka",
    "Pademelon",
    "Potoroo",
-   "Bettong",
+   [
+    "Bettong",
+    "Woylie",
+    "Boodie"
+   ],
    [
     "Rat-kangaroo",
     "Musky rat-kangaroo"
@@ -7469,7 +7758,10 @@
     "Tasmanian tiger",
     "Tasmanian wolf"
    ],
-   "Dunnart",
+   [
+    "Dunnart",
+    "Marsupial mouse"
+   ],
    "Antechinus",
    "Phascogale",
    "Planigale",
@@ -7602,7 +7894,10 @@
    "Superb parrot",
    "Princess parrot",
    "Red-rumped parrot",
-   "Bourke's parrot",
+   [
+    "Bourke's parrot",
+    "Bourke's parakeet"
+   ],
    "Mulga parrot",
    "Turquoise parrot",
    "Vasa parrot",
@@ -7626,12 +7921,21 @@
    "Baudin's black cockatoo",
    "Yellow-tailed black cockatoo",
    "Carnaby's black cockatoo",
-   "White cockatoo",
+   [
+    "White cockatoo",
+    "Umbrella cockatoo"
+   ],
    "Solomons cockatoo",
    "Tanimbar corella",
    "Red-vented cockatoo",
-   "Pink cockatoo",
-   "Salmon-crested cockatoo",
+   [
+    "Pink cockatoo",
+    "Major Mitchell"
+   ],
+   [
+    "Salmon-crested cockatoo",
+    "Moluccan cockatoo"
+   ],
    "Blue-eyed cockatoo",
    "Western corella",
    "Little corella",
@@ -7695,7 +7999,10 @@
    "Blue-headed macaw",
    "Blue-winged macaw",
    "Golden-capped parakeet",
-   "Jandaya parakeet",
+   [
+    "Jandaya parakeet",
+    "Jenday conure"
+   ],
    "Sulphur-breasted parakeet",
    "Nanday parakeet",
    "Sun parakeet",
@@ -7995,7 +8302,8 @@
    "Flamingo",
    "Polly",
    "Woodpecker",
-   "Jay"
+   "Jay",
+   "Norwegian Blue"
   ],
   "knowable": 5,
   "topShare": 0.35,
@@ -8034,7 +8342,10 @@
     "Oyster mushroom",
     "Oyster"
    ],
-   "King oyster",
+   [
+    "King oyster",
+    "King trumpet"
+   ],
    [
     "Enoki",
     "Enokitake"
@@ -8206,7 +8517,24 @@
    "Jelly fungus",
    "Polypore",
    "Agaric",
-   "Psilocybe"
+   "Psilocybe",
+   [
+    "Snow fungus",
+    "Tremella"
+   ],
+   [
+    "Webcap",
+    "Deadly webcap"
+   ],
+   "Dry rot",
+   "Wet rot",
+   [
+    "Cramp balls",
+    "King Alfred's cakes"
+   ],
+   "False morel",
+   "Blusher",
+   "Cloud ear"
   ],
   "reject": [
    "Mushroom",
@@ -8366,7 +8694,13 @@
    [
     "Freshwater shrimp",
     "Gammarus"
-   ]
+   ],
+   [
+    "Water louse",
+    "Hoglouse"
+   ],
+   "Sea slater",
+   "Cyclops"
   ],
   "reject": [
    "Horseshoe crab",
@@ -8408,7 +8742,9 @@
   "answers": [
    [
     "Shetland pony",
-    "Shetland"
+    "Shetland",
+    "Mini Shetland",
+    "Miniature Shetland"
    ],
    [
     "Shire",
@@ -8436,7 +8772,8 @@
     "Welsh pony",
     "Welsh cob",
     "Welsh Mountain pony",
-    "Welsh"
+    "Welsh",
+    "Section A"
    ],
    [
     "Exmoor pony",
@@ -8510,7 +8847,8 @@
     "Cob",
     "Traditional cob",
     "Vanner",
-    "Coloured cob"
+    "Coloured cob",
+    "Tinker"
    ],
    "Standardbred",
    "Shagya",
@@ -8554,7 +8892,10 @@
    "Balikun horse",
    "Baluchi horse",
    "Banker horse",
-   "Barb horse",
+   [
+    "Barb horse",
+    "Barb"
+   ],
    "Bardigiano",
    "Bashkir horse",
    "Basque Mountain Horse",
@@ -8578,7 +8919,10 @@
    "Burmese Horse",
    "Byelorussian Harness Horse",
    "Calabrese horse",
-   "Camargue horse",
+   [
+    "Camargue horse",
+    "Camargue"
+   ],
    "Camarillo White Horse",
    "Campeiro",
    "Campolina",
@@ -8605,7 +8949,10 @@
    "Corsican horse",
    "Costa Rican Saddle Horse",
    "Messara",
-   "Criollo horse",
+   [
+    "Criollo horse",
+    "Criollo"
+   ],
    "Croatian Coldblood",
    "Cuban Criollo",
    "Cumberland Island horse",
@@ -8706,7 +9053,10 @@
    "Misaki horse",
    "Missouri Fox Trotter",
    "Monchino",
-   "Mongolian Horse",
+   [
+    "Mongolian Horse",
+    "Mongolian"
+   ],
    "Monterufolino",
    "Morab",
    "Morgan horse",
@@ -8722,7 +9072,10 @@
    "Noma horse",
    "Nonius horse",
    "Nooitgedachter",
-   "Noriker horse",
+   [
+    "Noriker horse",
+    "Noriker"
+   ],
    "Norman Cob",
    "North American Single-footing Horse",
    "North Swedish horse",
@@ -8950,7 +9303,14 @@
    "Strelets Arab",
    "Trait du Maine",
    "Turkoman Horse",
-   "Yorkshire Coach Horse"
+   "Yorkshire Coach Horse",
+   "Oldenburg",
+   "KWPN",
+   "Belgian",
+   "Brabant",
+   "Ardennes",
+   "Drum horse",
+   "Spotted pony"
   ],
   "reject": [
    "Piebald",
@@ -8973,7 +9333,9 @@
    "Colt",
    "Filly",
    "Seahorse",
-   "Shetland sheepdog"
+   "Shetland sheepdog",
+   "Racehorse",
+   "Hunter"
   ],
   "knowable": 5,
   "topShare": 0.35,
@@ -9020,7 +9382,10 @@
     "Common snapping turtle",
     "Snapper"
    ],
-   "Alligator snapping turtle",
+   [
+    "Alligator snapping turtle",
+    "Alligator snapper"
+   ],
    [
     "Box turtle",
     "Eastern box turtle"
@@ -9112,7 +9477,14 @@
    "Elongated tortoise",
    "Archelon",
    "Freshwater turtle",
-   "Pond slider"
+   "Pond slider",
+   [
+    "Padloper",
+    "Speckled padloper"
+   ],
+   "Reeves' turtle",
+   "Chicken turtle",
+   "Spider tortoise"
   ],
   "reject": [
    "Turtle",
@@ -9152,7 +9524,8 @@
    ],
    [
     "Cane toad",
-    "Marine toad"
+    "Marine toad",
+    "Giant toad"
    ],
    [
     "Bullfrog",
@@ -9174,7 +9547,8 @@
     "Dart frog",
     "Golden poison frog",
     "Strawberry poison frog",
-    "Blue poison dart frog"
+    "Blue poison dart frog",
+    "Poison frog"
    ],
    "Glass frog",
    [
@@ -9258,7 +9632,10 @@
    "Sedge frog",
    "Banana frog",
    "Crucifix toad",
-   "Fire-bellied frog"
+   "Fire-bellied frog",
+   "Yellow-bellied toad",
+   "Fowler's toad",
+   "Asian toad"
   ],
   "reject": [
    "Frog",
@@ -9528,7 +9905,10 @@
     "Blister beetle",
     "Spanish fly"
    ],
-   "Soldier beetle",
+   [
+    "Soldier beetle",
+    "Sailor beetle"
+   ],
    "Jewel beetle",
    "Christmas beetle",
    "Asparagus beetle",
@@ -9554,7 +9934,17 @@
    "Giraffe weevil",
    "Ironclad beetle",
    "Emerald ash borer",
-   "Woodboring beetle"
+   "Woodboring beetle",
+   [
+    "Mountain pine beetle",
+    "Pine beetle"
+   ],
+   [
+    "Drugstore beetle",
+    "Biscuit beetle"
+   ],
+   "Thick-legged flower beetle",
+   "Green tiger beetle"
   ],
   "reject": [
    "Cockroach",
@@ -9596,7 +9986,10 @@
     "Red imported fire ant"
    ],
    "Bullet ant",
-   "Army ant",
+   [
+    "Army ant",
+    "Soldier ant"
+   ],
    [
     "Driver ant",
     "Safari ant",
@@ -9670,7 +10063,11 @@
    ],
    "Desert ant",
    "Velvet tree ant",
-   "Ponerine ant"
+   "Ponerine ant",
+   "Meat ant",
+   "Green-head ant",
+   "Amazon ant",
+   "Cornfield ant"
   ],
   "reject": [
    "Termite",
@@ -9704,16 +10101,24 @@
    [
     "Daffodil",
     "Narcissus",
-    "Jonquil"
+    "Jonquil",
+    "Paperwhite"
    ],
    "Snowdrop",
-   "Crocus",
+   [
+    "Crocus",
+    "Saffron crocus"
+   ],
    "Hyacinth",
    [
     "Grape hyacinth",
     "Muscari"
    ],
-   "Bluebell",
+   [
+    "Bluebell",
+    "Spanish bluebell",
+    "English bluebell"
+   ],
    [
     "Lily",
     "Easter lily",
@@ -9742,19 +10147,26 @@
    "Crown imperial",
    [
     "Scilla",
-    "Squill"
+    "Squill",
+    "Siberian squill"
    ],
    [
     "Snowflake",
     "Leucojum"
    ],
-   "Star of Bethlehem",
+   [
+    "Star of Bethlehem",
+    "Ornithogalum"
+   ],
    "Camassia",
    [
     "Chionodoxa",
     "Glory of the snow"
    ],
-   "Nerine",
+   [
+    "Nerine",
+    "Guernsey lily"
+   ],
    [
     "Gladiolus",
     "Gladioli"
@@ -9772,7 +10184,10 @@
     "Ranunculus",
     "Persian buttercup"
    ],
-   "Agapanthus",
+   [
+    "Agapanthus",
+    "Lily of the Nile"
+   ],
    [
     "Canna",
     "Canna lily"
@@ -9797,7 +10212,10 @@
    "Ixia",
    "Sparaxis",
    "Tritonia",
-   "Triteleia",
+   [
+    "Triteleia",
+    "Brodiaea"
+   ],
    [
     "Dog's tooth violet",
     "Erythronium"
@@ -9832,6 +10250,22 @@
    [
     "Dierama",
     "Angel's fishing rod"
+   ],
+   [
+    "Tigridia",
+    "Tiger flower"
+   ],
+   [
+    "Eremurus",
+    "Foxtail lily"
+   ],
+   [
+    "Lachenalia",
+    "Cape cowslip"
+   ],
+   [
+    "Haemanthus",
+    "Blood lily"
    ]
   ],
   "reject": [
@@ -9874,7 +10308,8 @@
    [
     "Wild boar",
     "Boar",
-    "Eurasian wild boar"
+    "Eurasian wild boar",
+    "Wild pig"
    ],
    [
     "Warthog",
@@ -9952,7 +10387,11 @@
     "British Lop",
     "Lop"
    ],
-   "Oxford Sandy and Black",
+   [
+    "Oxford Sandy and Black",
+    "Plum pudding pig",
+    "OSB"
+   ],
    "Meishan",
    [
     "Micro pig",
@@ -10000,7 +10439,10 @@
    "Cantonese",
    "Celtic",
    "Chato Murciano",
-   "Chiangmai Blackpig a.k.a. MooDum Chiangmai",
+   [
+    "Chiangmai Blackpig",
+    "MooDum Chiangmai"
+   ],
    "Choctaw hog",
    "Cinta Senese",
    "Creole pig",
@@ -10024,7 +10466,10 @@
    "Hereford",
    "Hezuo",
    "Hogan",
-   "Husumer or Danish Protest pig",
+   [
+    "Husumer",
+    "Danish Protest pig"
+   ],
    "Huntingdon Black",
    "Iberian",
    "Iron Age pig",
@@ -10142,7 +10587,11 @@
    ],
    "Sea hare",
    "Octopus",
-   "Squid",
+   [
+    "Squid",
+    "Vampire squid",
+    "Giant squid"
+   ],
    "Cuttlefish",
    "Nautilus",
    "Argonaut",
@@ -10199,7 +10648,8 @@
    "Pen shell",
    [
     "Sea butterfly",
-    "Pteropod"
+    "Pteropod",
+    "Sea angel"
    ],
    "Bivalve",
    "Gastropod",
@@ -10207,7 +10657,8 @@
    "Razor shell",
    "Dog whelk",
    "Slipper limpet",
-   "Cuttle"
+   "Cuttle",
+   "Moon snail"
   ],
   "reject": [
    "Crab",
@@ -10398,7 +10849,9 @@
     "Highland cow",
     "Hairy coo",
     "Heilan coo",
-    "Kyloe"
+    "Kyloe",
+    "Highland cattle",
+    "Hairy cow"
    ],
    [
     "Aberdeen Angus",
@@ -10884,7 +11337,8 @@
    "Dwarf Lulu",
    "Madura",
    "Selembu",
-   "Żubroń"
+   "Żubroń",
+   "North Devon"
   ],
   "reject": [
    "Bison",
@@ -10931,7 +11385,8 @@
     "Common eider",
     "King eider",
     "Steller's eider",
-    "Spectacled eider"
+    "Spectacled eider",
+    "Eider duck"
    ],
    [
     "Teal",
@@ -11235,7 +11690,8 @@
     "Magpie-jay",
     "Ground jay",
     "Plush-crested jay",
-    "Mexican jay"
+    "Mexican jay",
+    "Whisky jack"
    ],
    [
     "Chough",
@@ -11293,7 +11749,10 @@
    "Relict raven",
    "Western raven",
    "Chihuahuan raven",
-   "Somali crow (dwarf raven)",
+   [
+    "Dwarf raven",
+    "Somali crow"
+   ],
    "Sichuan jay",
    "California scrub jay",
    "Island scrub jay",
@@ -11383,7 +11842,8 @@
     "White stork",
     "Black stork",
     "Marabou stork",
-    "Wood stork"
+    "Wood stork",
+    "Adjutant stork"
    ],
    [
     "Crane",
@@ -11424,7 +11884,8 @@
    [
     "Lapwing",
     "Peewit",
-    "Green plover"
+    "Green plover",
+    "Pewit"
    ],
    "Redshank",
    "Greenshank",
@@ -11475,7 +11936,10 @@
    "Crab-plover",
    "Painted snipe",
    "Wader",
-   "Shorebird"
+   "Shorebird",
+   "Spotted redshank",
+   "Curlew sandpiper",
+   "Wood sandpiper"
   ],
   "reject": [
    "Duck",
@@ -11520,11 +11984,18 @@
    [
     "Elephant seal",
     "Northern elephant seal",
-    "Southern elephant seal"
+    "Southern elephant seal",
+    "Sea elephant"
    ],
-   "Leopard seal",
+   [
+    "Leopard seal",
+    "Sea leopard"
+   ],
    "Harp seal",
-   "Hooded seal",
+   [
+    "Hooded seal",
+    "Bladdernose"
+   ],
    [
     "Monk seal",
     "Mediterranean monk seal",
@@ -11606,12 +12077,16 @@
    [
     "Trout",
     "Brown trout",
-    "Sea trout"
+    "Sea trout",
+    "Sewin",
+    "Peal",
+    "Ferox trout"
    ],
    "Rainbow trout",
    [
     "Salmon",
-    "Atlantic salmon"
+    "Atlantic salmon",
+    "Grilse"
    ],
    "Pike",
    "Perch",
@@ -11929,7 +12404,11 @@
     "New Zealand",
     "New Zealand White"
    ],
-   "Chinchilla",
+   [
+    "Chinchilla",
+    "Giant Chinchilla",
+    "American Chinchilla"
+   ],
    "Belgian Hare",
    "English Spot",
    "Polish",
@@ -12059,7 +12538,14 @@
    "Zemmouri",
    "Zika",
    "Blue Imperial",
-   "New Zealand red"
+   "New Zealand red",
+   "Checkered Giant",
+   "Britannia Petite",
+   "Lilac",
+   "Crème d'Argent",
+   "Mini Satin",
+   "Plush Lop",
+   "Sallander"
   ],
   "reject": [
    "Hare",
@@ -12099,9 +12585,13 @@
     "Common sole",
     "Sand sole",
     "Thickback sole",
-    "Solenette"
+    "Solenette",
+    "Slip sole"
    ],
-   "Lemon sole",
+   [
+    "Lemon sole",
+    "Lemon dab"
+   ],
    [
     "Flounder",
     "Fluke",
@@ -12124,10 +12614,14 @@
     "Dab",
     "Long rough dab"
    ],
-   "Megrim",
+   [
+    "Megrim",
+    "Whiff"
+   ],
    [
     "Witch",
-    "Torbay sole"
+    "Torbay sole",
+    "Grey sole"
    ],
    "Topknot",
    [
@@ -12145,7 +12639,11 @@
    ],
    "Hogchoker",
    "Righteye flounder",
-   "Lefteye flounder"
+   "Lefteye flounder",
+   [
+    "Sanddab",
+    "Pacific sanddab"
+   ]
   ],
   "reject": [
    "Skate",
@@ -12191,7 +12689,8 @@
    [
     "Scottish Blackface",
     "Blackface",
-    "Blackie"
+    "Blackie",
+    "Black-faced sheep"
    ],
    [
     "Welsh Mountain",
@@ -12330,7 +12829,10 @@
    "Australian White",
    "Balkhi",
    "Baluchi",
-   "Barbados Blackbelly sheep",
+   [
+    "Barbados Blackbelly sheep",
+    "Barbados Blackbelly"
+   ],
    "Bardoka",
    "Basco-Béarnais",
    "Bellary",
@@ -12491,7 +12993,10 @@
    "Najdi",
    "Namaqua Afrikaner",
    "Nali",
-   "Navajo-Churro sheep",
+   [
+    "Navajo-Churro sheep",
+    "Navajo-Churro"
+   ],
    "Nederlandse Bonte Schaap",
    "Nellore",
    "Newfoundland",
@@ -12623,7 +13128,11 @@
    "Zeta Yellow",
    "Zlatusha",
    "Zoulay",
-   "Zulu sheep"
+   "Zulu sheep",
+   [
+    "Devon and Cornwall Longwool",
+    "Devon & Cornwall Longwool"
+   ]
   ],
   "reject": [
    "Lamb",
