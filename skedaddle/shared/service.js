@@ -102,6 +102,10 @@ export function makeService({ store, questions, clock = Date.now }) {
       store.put(run);
       return { ok: true, name: v.name };
     },
+    /** Delete every run this player has made. Their browser drops its ID afterwards, so nothing links back. */
+    forget(playerId) {
+      return { ok: true, removed: store.removePlayer ? store.removePlayer(playerId) : 0 };
+    },
     stats(playerId) {
       return playerStats(store.forPlayer(playerId), today());
     }

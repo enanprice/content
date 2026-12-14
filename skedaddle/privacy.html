@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy and Cookies – %GAME_NAME%</title>
+<meta name="description" content="What %GAME_NAME% stores, why, who else handles it, and how to delete it. No ads, no tracking, no cookies.">
+<link rel="canonical" href="%SITE%privacy.html">
+<meta name="theme-color" content="#0b0908">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Alegreya+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0b0908; --ink:#efe6d8; --dim:#b9ab97; --gold:#f2b24c; --line:#2e2620; --red:#ff9b8a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 "Alegreya Sans", system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px max(5vw,16px) 64px; }
+  h1, h2 { font-family: Cinzel, Georgia, serif; line-height: 1.15; letter-spacing: .01em; }
+  h1 { font-size: clamp(30px, 6vw, 44px); margin: 0 0 12px; color: var(--gold); }
+  h2 { font-size: 22px; margin: 40px 0 8px; }
+  .lede { font-size: 20px; color: var(--dim); margin: 0 0 28px; }
+  ul { padding-left: 1.2em; }
+  li { margin: 6px 0; }
+  a { color: var(--gold); }
+  .short { margin: 0 0 8px; padding: 16px 20px; border: 1px solid var(--line); border-left: 4px solid var(--gold); background: #15110e; }
+  .short ul { margin: 0; }
+  .tbl { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); }
+  th { color: var(--dim); font-weight: 700; }
+  code { font-size: 14px; color: var(--gold); word-break: break-all; }
+  .danger { margin-top: 12px; padding: 16px 20px; border: 1px solid #5a2a22; background: #1a0f0c; }
+  .danger button { min-height: 44px; padding: 0 18px; border: 0; border-radius: 4px; background: #c2412b; color: #fff; font: 700 16px "Alegreya Sans", system-ui, sans-serif; cursor: pointer; }
+  .danger button:disabled { opacity: .6; cursor: default; }
+  #forget-status { margin: 10px 0 0; color: var(--dim); }
+  #forget-status.bad { color: var(--red); }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--dim); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy and cookies</h1>
+  <p class="lede">What %GAME_NAME% keeps about you, why, and how to delete it. Last updated 14 December 2026.</p>
+
+  <div class="short">
+    <ul>
+      <li>No ads, no analytics, no tracking, and no cookies.</li>
+      <li>No account and no email. The game knows you only by a random ID stored in your browser.</li>
+      <li>Your runs are kept so you get your stats, streak and leaderboard place.</li>
+      <li>You can delete all of it with the button at the bottom of this page.</li>
+    </ul>
+  </div>
+
+  <h2>Who runs this</h2>
+  <p>%GAME_NAME% is a free game run by one person in the UK, who is the data controller under UK GDPR. It isn't a company and makes no money from your data.</p>
+
+  <h2>What's stored in your browser</h2>
+  <p>%GAME_NAME% uses your browser's local storage, not cookies. Nothing here is read by anyone but the game.</p>
+  <div class="tbl"><table>
+    <tr><th>Key</th><th>What it's for</th></tr>
+    <tr><td><code>skedaddle-token</code></td><td>Your random player ID, signed so it can't be faked. This is how the server knows which runs are yours.</td></tr>
+    <tr><td><code>skedaddle-name</code></td><td>The leaderboard name you last used, so it's filled in for you next time. Only there if you saved one.</td></tr>
+    <tr><td><code>skedaddle-practice-runs</code></td><td>How many practice runs you've used today (the limit is 5).</td></tr>
+    <tr><td><code>skedaddle-practice-seen</code></td><td>Which practice questions you've already had, so you don't get them twice.</td></tr>
+    <tr><td><code>skedaddle-muted</code></td><td>Whether you turned the sound off.</td></tr>
+  </table></div>
+
+  <h2>What the game server keeps</h2>
+  <p>For each daily run, the server stores:</p>
+  <ul>
+    <li>the date and your random player ID</li>
+    <li>what you typed, wrong guesses included, and how long each answer took</li>
+    <li>your score and how the run ended</li>
+    <li>the leaderboard name you chose, if any</li>
+  </ul>
+  <p>It doesn't ask for or store your real name, email, location or device details. Your IP address is used for a moment to stop anyone flooding the server with requests, and the game doesn't save it.</p>
+  <p>We use this data because running the game needs it (legitimate interests): to keep the daily run fair, rank the leaderboard, show your stats and streak, and see which questions are too easy or too hard. The question tuning only ever looks at answers in bulk.</p>
+
+  <h2>Leaderboard names</h2>
+  <p>If you name your run, that name is public on that day's leaderboard. Don't use your full real name. You can change or clear it from the results screen on the same day, and the delete button below removes it for good.</p>
+
+  <h2>Who else handles data</h2>
+  <p>Like any website, %GAME_NAME% runs on other companies' services, and each of them sees your IP address when your browser connects:</p>
+  <ul>
+    <li><strong>GitHub Pages</strong> hosts the web page. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li>
+    <li><strong>Cloudflare</strong> runs the game server and stores the runs. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</li>
+    <li><strong>Google Fonts</strong> supplies the lettering, which your browser downloads from Google. <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts privacy FAQ</a>.</li>
+  </ul>
+  <p>Some of these services may process data outside the UK, under their own safeguards. Nothing is sold or shared with anyone else.</p>
+
+  <h2>Cookies</h2>
+  <p>%GAME_NAME% sets no cookies, which is why you never see a cookie banner. The local storage listed above is only what the game needs to work for you, so UK law (PECR) doesn't require consent for it. If ads or analytics are ever added, this page will change first, and you'll be asked before anything optional is stored.</p>
+
+  <h2>How long it's kept</h2>
+  <p>Runs are kept while the game is running, so your stats and streak stay accurate. Delete them whenever you like. Browser data stays until you delete it here or clear your browser's site data.</p>
+
+  <h2>Children</h2>
+  <p>Anyone can play. The game has no ads or profiling and never asks for contact details. If you're under 13, don't put your real name on the leaderboard.</p>
+
+  <h2>Your rights</h2>
+  <p>Under UK GDPR you can ask to see, correct or delete your data, or object to how it's used. The game only knows you by the random ID in your browser, so deleting your data has to start from that browser, which is what the button below does. To complain, contact the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a>.</p>
+
+  <h2 id="delete">Delete my data</h2>
+  <div class="danger">
+    <p style="margin-top:0">This deletes every run this browser has played, including your stats, streak and leaderboard places, from the server. It also wipes %GAME_NAME%'s storage from this browser. It can't be undone. Next time you play, you'll start as a new player.</p>
+    <button type="button" id="forget">Delete my data</button>
+    <p id="forget-status" role="status"></p>
+  </div>
+
+  <h2>Questions</h2>
+  <p>For anything about this policy or your data, <a href="https://github.com/enanprice/skedaddle/issues">open an issue on GitHub</a>. Don't post personal details there.</p>
+
+  <footer><a href="./">Play %GAME_NAME%</a> · <a href="about.html">How to play</a></footer>
+</main>
+<script>
+(() => {
+  const btn = document.getElementById("forget"), status = document.getElementById("forget-status");
+  const say = (text, bad) => { status.textContent = text; status.className = bad ? "bad" : ""; };
+  let armed = false;
+  btn.addEventListener("click", async () => {
+    if (!armed) { armed = true; btn.textContent = "Tap again to delete everything"; return; }
+    btn.disabled = true;
+    say("Deleting…");
+    let token = null;
+    try { token = localStorage.getItem("skedaddle-token"); } catch { /* storage blocked */ }
+    const meta = document.querySelector('meta[name="skedaddle-api"]');
+    try {
+      if (meta && token) {
+        const res = await fetch(meta.content + "api/forget", {
+          method: "POST", cache: "no-store", credentials: "omit",
+          headers: { "content-type": "application/json", "x-skedaddle-token": token }, body: "{}"
+        });
+        if (!res.ok) throw new Error(String(res.status));
+      }
+    } catch {
+      btn.disabled = false; armed = false; btn.textContent = "Delete my data";
+      return say("Couldn't reach the game server, so nothing was deleted. Check your connection and try again.", true);
+    }
+    try { for (const k of Object.keys(localStorage)) if (k.startsWith("skedaddle-")) localStorage.removeItem(k); } catch { /* storage blocked */ }
+    btn.textContent = "Deleted";
+    say(token ? "Done. Your runs are gone from the server and this browser has forgotten you." : "This browser had no player ID, so nothing was stored about it. Its game storage has been cleared.");
+  });
+})();
+</script>
+</body>
+</html>

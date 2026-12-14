@@ -28,6 +28,12 @@ export function makeStore(file) {
     forDate(date) { return Object.values(data.runs).filter(r => r.date === date); },
     forPlayer(playerId) { return Object.values(data.runs).filter(r => r.playerId === playerId); },
     allRuns() { return Object.values(data.runs); },
+    removePlayer(playerId) {
+      let n = 0;
+      for (const table of [data.runs, data.visits]) for (const [k, v] of Object.entries(table)) if (v.playerId === playerId) { delete table[k]; n++; }
+      save();
+      return n;
+    },
     /** Note that this player made a request today. */
     touch(date, playerId, now) {
       const k = this.key(date, playerId), v = data.visits[k];

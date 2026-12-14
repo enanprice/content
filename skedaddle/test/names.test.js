@@ -43,3 +43,13 @@ test("a name can only go on a finished run, and then shows on the leaderboard", 
   assert.equal(you.named, false);
   assert.notEqual(you.name, "Enan");
 });
+
+test("forgetting a player deletes every one of their runs and only theirs", () => {
+  const { service, clock } = testService();
+  for (const P of ["a", "b"]) { service.start(P); service.serve(P); }
+  clock.t += CONFIG.TIMER_EARLY * 1000 + 5000;
+  for (const P of ["a", "b"]) service.serve(P);
+  assert.deepEqual(service.forget("a"), { ok: true, removed: 1 });
+  assert.equal(service.state("a").run, null);
+  assert.equal(service.leaderboard(null, "b").total, 1);
+});

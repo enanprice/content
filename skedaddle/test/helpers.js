@@ -17,7 +17,8 @@ export function memoryStore() {
     get: (d, p) => runs[`${d}|${p}`] || null,
     put: r => (runs[`${r.date}|${r.playerId}`] = r),
     forDate: d => Object.values(runs).filter(r => r.date === d),
-    forPlayer: p => Object.values(runs).filter(r => r.playerId === p)
+    forPlayer: p => Object.values(runs).filter(r => r.playerId === p),
+    removePlayer: p => { let n = 0; for (const k of Object.keys(runs)) if (runs[k].playerId === p) { delete runs[k]; n++; } return n; }
   };
 }
 

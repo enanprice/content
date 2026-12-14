@@ -260,6 +260,13 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 - Names are 3–16 characters, must contain a letter, and are unique per day (ignoring case and punctuation), so nobody can pose as the leader. `shared/names.js` refuses slurs and swears, including leetspeak, spacing and repeated letters ("f.u.c.k", "fuuuck", "N1gga"), plus phone numbers, links and the game's own name. Place names like Scunthorpe, Essex and Middlesex pass. One known false positive: "cumbersome".
 - The last name used is remembered on the device and prefilled the next day, but never saved without a tap.
 
+## 18c. Privacy policy and data deletion (14 December)
+
+- New `privacy.html`, linked from the start screen and the How to play page and listed in the sitemap. It describes what the game actually does: no cookies, no ads, no analytics; a random signed player ID and four settings in local storage; runs (typed guesses, times, score, chosen name) kept on Cloudflare; IP used only for rate limiting; GitHub Pages, Cloudflare and Google Fonts named as third parties.
+- No cookie banner, on purpose: the game sets no cookies, and its local storage is strictly necessary, so UK PECR doesn't require consent. A banner would cost every player a tap and protect nobody. If ads or analytics are ever added, a real consent prompt has to come first.
+- "Delete my data" on the privacy page (two taps): `POST /api/forget` deletes every run for that player ID from the server, then the page wipes every `skedaddle-` key from the browser. If the server can't be reached, nothing is wiped locally, so the ID is never lost while the runs survive.
+- Contact is currently a GitHub issues link. Replace it with an email address when one exists.
+
 ## 19. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.

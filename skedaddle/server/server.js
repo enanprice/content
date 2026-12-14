@@ -117,6 +117,7 @@ export function createApp({ dataDir = process.env.SKEDADDLE_DATA || join(ROOT, "
     if (req.method === "GET" && url.pathname === "/api/run/state") return reply(service.state(playerId));
     if (req.method === "GET" && url.pathname === "/api/leaderboard") return reply(service.leaderboard(url.searchParams.get("date"), playerId));
     if (req.method === "GET" && url.pathname === "/api/stats") return reply(service.stats(playerId));
+    if (req.method === "POST" && url.pathname === "/api/forget") return reply(service.forget(playerId));
     if (req.method === "POST" && url.pathname === "/api/name") return reply(service.setName(playerId, ((await readBody(req)) || {}).name));
     if (req.method === "POST" && url.pathname === "/api/run/start") return reply(service.start(playerId));
     if (req.method === "POST" && url.pathname === "/api/run/serve") return reply(service.serve(playerId));

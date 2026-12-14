@@ -24,7 +24,7 @@ for (const dir of ["client", "shared"]) {
 }
 copyFileSync(join(ROOT, "favicon.svg"), join(OUT, "favicon.svg"));
 const apiTag = API ? `<meta name="skedaddle-api" content="${API}">\n` : "";
-for (const page of ["index.html", "answers.html", "about.html"]) {
+for (const page of ["index.html", "answers.html", "about.html", "privacy.html"]) {
   const html = brand(readFileSync(join(ROOT, page), "utf8")).replace("<!--SITE-->", siteTags()).replaceAll("%SITE%", SITE);
   writeFileSync(join(OUT, page), html.replace(/(<meta charset="utf-8">\n)/, `$1${apiTag}`));
 }
@@ -34,6 +34,7 @@ writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${SITE}</loc><lastmod>${londonDate(Date.now())}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>${SITE}about.html</loc><lastmod>${londonDate(Date.now())}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>${SITE}privacy.html</loc><lastmod>${londonDate(Date.now())}</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
 </urlset>
 `);
 function siteTags() {
