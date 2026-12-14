@@ -281,6 +281,18 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 - Set `TIP_URL` in `shared/config.js` to the Ko-fi page (`https://ko-fi.com/<name>`). While it's empty, or anything other than a ko-fi.com page, the button stays hidden.
 - The privacy policy mentions the link and Ko-fi's own policy.
 
+## 18f. Kinder answer checking (14 December)
+
+What now counts that didn't before:
+- Spelt the way it sounds: "Filipines", "Phillipines", "rotweiler", "Austrailia" (ph/f, c/k, z/s, y/i and doubled letters are treated as the same sound).
+- Words of 6+ letters forgive one wrong letter anywhere, including the first; 3-letter words forgive two swapped letters ("dgo").
+- Plurals beyond a trailing s: "strawberries", "tomatoes", "boxes".
+- A generic word tacked on or left off: "pug dog", "Thames river", "Everest" for Mount Everest, "Tottenham" for Tottenham Hotspur, "Leicester" for Leicester City, as long as the short form can only mean one answer ("Manchester" still doesn't count when both Manchester clubs are answers).
+- Common abbreviations: Utd, Mt, St, Ft, Pt; and "n" for "and" ("rock n roll").
+- Long names forgive one more slip (15+ letters: 4).
+
+Checked against wrong answers: every day file's questions were fed 70,415 answers belonging to other questions. Before, 81 were wrongly accepted (0.115%); now 88 (0.125%). A first attempt that also gave 6–8 letter words a second slip let "Seven" count as Sweden and "Vienna" as Vietnam, so that part was dropped. Roman numerals and digits are never fuzzy: "Henry VII" is still not "Henry VIII". Three old reject entries ("The Remixes", "The Remix", "True Stories") were removed because the kinder rules rightly count them.
+
 ## 19. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.

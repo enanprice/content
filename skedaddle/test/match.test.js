@@ -75,3 +75,23 @@ test("a decoy only competes with typos that share its first letter", () => {
   const n = { answer: "Nigeria", reject: ["Niger"] };
   assert.equal(judge("Nigre", n).correct, false);       // still as close to Niger: wrong
 });
+
+test("kinder autocorrect: sound-alike spellings, swaps, extra words and short forms count", async () => {
+  const { judgeAny } = await import("../shared/match.js");
+  const yes = (q, ...ins) => ins.forEach(i => assert.equal(judgeAny(i, q).correct, true, `"${i}" should count`));
+  const nah = (q, ...ins) => ins.forEach(i => assert.equal(judgeAny(i, q).correct, false, `"${i}" should not count`));
+  const dogs = { question: "A breed of dog", answers: ["Pug", "Labrador", "Dachshund", "Chihuahua", "Rottweiler", "Dog"] };
+  yes(dogs, "dgo", "pug dog", "Labradors", "dashund", "Chiuahua", "rotweiler", "rottwieler");
+  nah(dogs, "cat", "pig", "lab rat", "poodle");
+  const places = { question: "A mountain or river", answers: ["Mount Everest", "River Thames", "Ben Nevis", ["Mount Kilimanjaro", "Kilimanjaro"]] };
+  yes(places, "Everest", "Thames", "thames river", "Mt Everest", "Kilimanjaro");
+  nah(places, "Nevis Ben", "Mount", "River");
+  const clubs = { question: "A Premier League club", answers: ["Tottenham Hotspur", "Manchester United", "Manchester City", "Leicester City"] };
+  yes(clubs, "Tottenham", "Tottenham Hotspurs", "Leicester", "Manchester Utd");
+  nah(clubs, "Manchester", "Chelsea");
+  const misc = { question: "A country", answers: ["Philippines", "Iran", "Iraq", "Austria", "Australia"] };
+  yes(misc, "Filipines", "Phillipines", "Austrailia", "Iraq");
+  nah(misc, "Peru", "Germany");
+  yes({ question: "A fruit", answers: ["Strawberry", "Blueberry", "Tomato"] }, "strawberries", "blueberries", "tomatoes");
+  nah({ question: "A monarch", answers: ["Henry VIII"] }, "Henry VII", "Henry IX");
+});
