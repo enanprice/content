@@ -293,6 +293,13 @@ What now counts that didn't before:
 
 Checked against wrong answers: every day file's questions were fed 70,415 answers belonging to other questions. Before, 81 were wrongly accepted (0.115%); now 88 (0.125%). A first attempt that also gave 6–8 letter words a second slip let "Seven" count as Sweden and "Vienna" as Vietnam, so that part was dropped. Roman numerals and digits are never fuzzy: "Henry VII" is still not "Henry VIII". Three old reject entries ("The Remixes", "The Remix", "True Stories") were removed because the kinder rules rightly count them.
 
+## 18g. The open bank goes live from 15 December
+
+- 15–24 December are dealt from the open bank (10 research sets, 452 prompts, 385 usable) by `scripts/deal-open.js`, replacing the old banked days from that date. Each question's ease is the mean of the researcher's estimate and three independent ratings (pupils aged 14, 16 and 17, not quiz fans; `data/bank/open-raters.json`, which agree closely with each other at r ≈ 0.96).
+- Fixed a dealer bug: each round took the easiest questions still left, so a 10-day deal only ever used the easiest half of the bank and round 20 sat at about 60% ease. Each round now aims at its own point on the whole bank's difficulty curve. Typical day: round 1 ≈ 95%, round 10 ≈ 62%, round 20 ≈ 13–21%.
+- The sport and science answer lists had been part-audited (widened) when the research hit the usage limit; those edits are in. Places, a set of fresh broad prompts and the remaining audits are still to come and will be dealt from the next unplayed day.
+- The question-file test now checks open-bank days by their own evidence: a source link, an ease rating, and ease falling round by round with a real climb (round 1 to 20 at least 40 points apart). The Wikipedia single-article fact check still applies to the old single-answer days.
+
 ## 19. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.

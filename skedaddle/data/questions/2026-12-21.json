@@ -4,281 +4,1105 @@
     "date": "2026-12-21",
     "round": 1,
     "difficulty": "easy",
-    "category": "science",
-    "question": "A state of matter",
+    "category": "brands & products",
+    "question": "A brand of trainers",
     "answers": [
-      "Gas",
-      "Liquid",
-      "Solid",
       [
-        "Bose–Einstein condensate",
-        "Bose-Einstein condensate"
+        "Nike",
+        "Air Max",
+        "Air Force 1",
+        "Air Force",
+        "Dunk",
+        "Nike Air"
       ],
-      "Plasma"
+      [
+        "Adidas",
+        "Samba",
+        "Gazelle",
+        "Stan Smith",
+        "Superstar",
+        "Ultraboost",
+        "Campus",
+        "Spezial"
+      ],
+      "Puma",
+      [
+        "New Balance",
+        "NB"
+      ],
+      "Reebok",
+      "Vans",
+      [
+        "Converse",
+        "Chuck Taylor",
+        "All Star"
+      ],
+      [
+        "Asics",
+        "Onitsuka Tiger"
+      ],
+      "Skechers",
+      "Fila",
+      [
+        "On",
+        "On Running",
+        "On Cloud",
+        "Cloudmonster"
+      ],
+      [
+        "Hoka",
+        "Hoka One One"
+      ],
+      "Under Armour",
+      [
+        "Jordan",
+        "Air Jordan",
+        "Jordans"
+      ],
+      "Salomon",
+      "Saucony",
+      "Brooks",
+      "Mizuno",
+      "Le Coq Sportif",
+      "Diadora",
+      "K-Swiss",
+      "Lacoste",
+      "Veja",
+      "Hi-Tec",
+      "Kappa",
+      "Umbro",
+      "Gola",
+      "Golden Goose",
+      "Axel Arigato",
+      "Ellesse",
+      "Lonsdale",
+      "Slazenger",
+      "Karrimor",
+      "Hummel",
+      "Etnies",
+      [
+        "DC",
+        "DC Shoes"
+      ],
+      "Supra",
+      "Heelys",
+      "Kickers",
+      "Merrell",
+      "Joma",
+      "Kelme",
+      "Lotto",
+      "Sergio Tacchini",
+      "Admiral",
+      "Pony",
+      "Champion",
+      [
+        "Ralph Lauren",
+        "Polo",
+        "Polo Ralph Lauren"
+      ],
+      "Tommy Hilfiger",
+      "Calvin Klein",
+      [
+        "Hugo Boss",
+        "Boss",
+        "Hugo"
+      ],
+      [
+        "EA7",
+        "Emporio Armani",
+        "Armani"
+      ],
+      "Balenciaga",
+      "Gucci",
+      "Prada",
+      "Dior",
+      "Louis Vuitton",
+      "Alexander McQueen",
+      "McQueen",
+      "Off-White",
+      "Valentino",
+      "Versace",
+      "Givenchy",
+      "Common Projects",
+      "Autry",
+      "Allbirds",
+      "Ecco",
+      "Geox",
+      "Steve Madden",
+      "Superga",
+      "Keds",
+      "Spring Court",
+      "Novesta",
+      "Feiyue",
+      "Li-Ning",
+      "Anta",
+      "361",
+      "Altra",
+      "Inov-8",
+      "Karhu",
+      "Norda",
+      "Salewa",
+      "La Sportiva",
+      "The North Face",
+      "Y-3",
+      "Yeezy",
+      "Rick Owens",
+      "Maison Margiela",
+      "Kenzo",
+      "Represent",
+      "Clarks",
+      "Timberland",
+      "Ugg",
+      "Dr. Martens",
+      "Moncler",
+      "Stone Island",
+      "Starter",
+      "British Knights",
+      "LA Gear",
+      "Ewing",
+      "Asics Tiger",
+      "Brooks Running",
+      "Topo",
+      "Craft",
+      "Scarpa",
+      "Columbia",
+      "Hey Dude",
+      "Fear of God",
+      "Amiri",
+      "Loewe",
+      "Miu Miu",
+      "Bape",
+      "Palm Angels"
     ],
-    "explanation": "Solid, liquid and gas, plus plasma.",
-    "source": "https://en.wikipedia.org/wiki/State_of_matter",
-    "bankId": "hand-state-of-matter",
-    "ease": 97.3
+    "reject": [
+      "Crocs",
+      "Birkenstock",
+      "Havaianas",
+      "JD",
+      "JD Sports",
+      "Foot Locker",
+      "Sports Direct",
+      "Schuh",
+      "Office",
+      "Footasylum",
+      "Size?"
+    ],
+    "explanation": "Nike and Adidas lead, with Puma, New Balance, Vans, Converse, Asics, Reebok, Skechers, On and Hoka close behind.",
+    "source": "https://en.wikipedia.org/wiki/List_of_sportswear_brands",
+    "bankId": "open-brand-of-trainers",
+    "ease": 95.3
   },
   {
     "id": "2026-12-21-r02",
     "date": "2026-12-21",
     "round": 2,
     "difficulty": "easy",
-    "category": "words",
-    "question": "A country where German is an official language",
+    "category": "science & body",
+    "question": "A unit of length",
     "answers": [
       [
-        "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
+        "Metre",
+        "Meter",
+        "m"
       ],
       [
-        "Switzerland",
-        "Swiss",
-        "CH",
-        "Confoederatio Helvetica",
-        "SUI",
-        "Swiss Confederation",
-        "CHE",
-        "Schweizerische Eidgenossenschaft"
+        "Centimetre",
+        "Centimeter",
+        "cm"
       ],
       [
-        "Belgium",
-        "BEL",
-        "BE",
-        "Kingdom of Belgium"
+        "Millimetre",
+        "Millimeter",
+        "mm"
       ],
       [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
+        "Kilometre",
+        "Kilometer",
+        "km"
       ],
       [
-        "Luxembourg",
-        "LU",
-        "LUX",
-        "Grand Duchy of Luxembourg",
-        "Luxemburg"
+        "Micrometre",
+        "Micrometer",
+        "Micron"
       ],
       [
-        "Liechtenstein",
-        "FL",
-        "Principality of Liechtenstein",
-        "LI",
-        "LIE"
-      ]
+        "Nanometre",
+        "Nanometer",
+        "nm"
+      ],
+      [
+        "Picometre",
+        "Picometer"
+      ],
+      [
+        "Femtometre",
+        "Femtometer",
+        "Fermi"
+      ],
+      [
+        "Decimetre",
+        "Decimeter"
+      ],
+      [
+        "Decametre",
+        "Decameter",
+        "Dekametre"
+      ],
+      [
+        "Hectometre",
+        "Hectometer"
+      ],
+      [
+        "Megametre",
+        "Megameter"
+      ],
+      [
+        "Gigametre",
+        "Gigameter"
+      ],
+      [
+        "Inch",
+        "in"
+      ],
+      [
+        "Foot",
+        "Feet",
+        "ft"
+      ],
+      [
+        "Yard",
+        "yd"
+      ],
+      [
+        "Mile",
+        "Statute mile"
+      ],
+      "Nautical mile",
+      "Furlong",
+      "Chain",
+      [
+        "Rod",
+        "Pole",
+        "Perch"
+      ],
+      "Link",
+      "League",
+      "Fathom",
+      "Hand",
+      [
+        "Thou",
+        "Mil"
+      ],
+      "Cubit",
+      "Span",
+      "Ell",
+      "Light year",
+      [
+        "Parsec",
+        "Kiloparsec",
+        "Megaparsec"
+      ],
+      [
+        "Astronomical unit",
+        "AU"
+      ],
+      "Angstrom",
+      [
+        "Cable",
+        "Cable length"
+      ],
+      "Planck length",
+      "Barleycorn",
+      [
+        "Point",
+        "Pica"
+      ],
+      "Light-second",
+      "Light-minute",
+      "Pace"
     ],
     "reject": [
-      "Australia",
-      "Austin",
-      "Asturias"
+      "Litre",
+      "Hectare",
+      "Acre",
+      "Gram",
+      "Square metre",
+      "Knot",
+      "Mach",
+      "Kilogram"
     ],
-    "explanation": "Germany, Switzerland, Belgium, Austria, Luxembourg and Liechtenstein.",
-    "source": "https://en.wikipedia.org/wiki/German_language",
-    "bankId": "language-german",
-    "ease": 92
+    "explanation": "Metre, centimetre, inch, foot, mile, light year and fathom are all units of length.",
+    "source": "https://en.wikipedia.org/wiki/Unit_of_length",
+    "bankId": "open-unit-of-length",
+    "ease": 92.3
   },
   {
     "id": "2026-12-21-r03",
     "date": "2026-12-21",
     "round": 3,
     "difficulty": "easy",
-    "category": "ideas & mind",
-    "question": "A child of King Charles III",
+    "category": "food & drink",
+    "question": "A Mexican dish",
     "answers": [
+      "Taco",
       [
-        "Prince William",
-        "William"
+        "Burrito",
+        "Burrito bowl"
+      ],
+      "Nachos",
+      "Quesadilla",
+      "Enchilada",
+      "Fajita",
+      [
+        "Chilli con carne",
+        "Chili con carne",
+        "Chilli"
+      ],
+      "Guacamole",
+      [
+        "Salsa",
+        "Pico de gallo"
+      ],
+      "Tortilla chips",
+      "Tamale",
+      [
+        "Mole",
+        "Mole poblano"
+      ],
+      "Pozole",
+      "Chilaquiles",
+      "Churros",
+      "Tostada",
+      "Flautas",
+      "Taquitos",
+      "Chimichanga",
+      [
+        "Elote",
+        "Mexican street corn"
+      ],
+      "Esquites",
+      "Huevos rancheros",
+      "Carnitas",
+      [
+        "Tacos al pastor",
+        "Al pastor"
+      ],
+      "Barbacoa",
+      [
+        "Birria",
+        "Birria tacos"
+      ],
+      "Ceviche",
+      "Sopes",
+      "Gorditas",
+      "Tlayuda",
+      "Cochinita pibil",
+      "Chiles rellenos",
+      [
+        "Refried beans",
+        "Frijoles refritos",
+        "Frijoles"
+      ],
+      "Menudo",
+      [
+        "Tortilla soup",
+        "Sopa de tortilla"
       ],
       [
-        "Prince Harry",
-        "Harry"
-      ]
+        "Queso",
+        "Queso fundido",
+        "Chile con queso"
+      ],
+      [
+        "Tres leches",
+        "Tres leches cake"
+      ],
+      "Flan",
+      "Arroz con leche",
+      "Horchata",
+      [
+        "Pan dulce",
+        "Concha"
+      ],
+      "Empanada",
+      [
+        "Mexican rice",
+        "Arroz rojo"
+      ],
+      "Torta",
+      "Molletes",
+      "Sopa de lima",
+      "Aguachile",
+      "Carne asada",
+      "Pollo asado",
+      [
+        "Tinga",
+        "Chicken tinga"
+      ],
+      "Enfrijoladas",
+      "Entomatadas",
+      "Huaraches",
+      "Pambazo",
+      "Memelas",
+      "Panuchos",
+      "Salbutes",
+      "Papadzules",
+      "Chiles en nogada",
+      "Mixiote",
+      "Pescado a la talla",
+      "Camarones a la diabla",
+      "Sincronizadas",
+      "Tortilla",
+      "Taco salad",
+      "Picadillo",
+      "Albondigas",
+      "Caldo de res",
+      "Sopa de fideo",
+      "Atole",
+      "Champurrado",
+      "Capirotada",
+      "Cajeta",
+      "Alegría",
+      "Mazapán",
+      [
+        "Polvorones",
+        "Mexican wedding cookies"
+      ],
+      "Paletas",
+      "Tejuino",
+      "Agua fresca",
+      "Jamaica",
+      "Chapulines",
+      "Huitlacoche",
+      "Nopales",
+      "Salsa verde",
+      "Guac",
+      "Fish tacos",
+      "Crunchwrap",
+      "Mexican pizza",
+      "Quesabirria",
+      "Chalupa",
+      "Gringas",
+      "Volcanes",
+      "Molotes",
+      "Tacos dorados",
+      "Machaca",
+      "Chorizo con huevo",
+      "Huevos divorciados",
+      "Migas",
+      "Burrito de machaca",
+      "Bionico",
+      "Marquesitas",
+      "Pozole rojo",
+      "Caldo tlalpeño",
+      "Corn tortilla",
+      "Jalapeño poppers"
     ],
     "reject": [
-      "George",
-      "Andrew"
+      "Paella",
+      "Tapas",
+      "Gazpacho",
+      "Spanish omelette",
+      "Kebab",
+      "Peri-peri chicken"
     ],
-    "explanation": "William and Harry.",
-    "source": "https://en.wikipedia.org/wiki/Charles_III",
-    "bankId": "hand-child-of-king-charles-iii",
-    "ease": 91.7
+    "explanation": "Taco, burrito, nachos, quesadilla, enchilada and fajita; tamales, mole and pozole are more authentic still.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Mexican_dishes",
+    "bankId": "open-mexican-dish",
+    "ease": 89
   },
   {
     "id": "2026-12-21-r04",
     "date": "2026-12-21",
     "round": 4,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A tennis Grand Slam tournament",
+    "category": "brands & products",
+    "question": "A brand of laptop",
     "answers": [
       [
-        "French Open",
-        "Roland Garros",
-        "Roland-Garros",
-        "French"
+        "Apple",
+        "MacBook",
+        "Mac"
       ],
       [
-        "Australian Open",
-        "Australian"
+        "Dell",
+        "XPS",
+        "Inspiron",
+        "Latitude"
       ],
-      "Wimbledon",
       [
-        "US Open",
-        "U.S. Open",
-        "American Open"
-      ]
+        "HP",
+        "Hewlett-Packard",
+        "Omen",
+        "Pavilion",
+        "Envy",
+        "Spectre"
+      ],
+      [
+        "Lenovo",
+        "ThinkPad",
+        "IdeaPad",
+        "Yoga",
+        "Legion"
+      ],
+      [
+        "Asus",
+        "ROG",
+        "Republic of Gamers",
+        "Zenbook",
+        "Vivobook",
+        "TUF"
+      ],
+      [
+        "Acer",
+        "Predator",
+        "Nitro",
+        "Aspire",
+        "Swift"
+      ],
+      [
+        "Microsoft",
+        "Surface",
+        "Surface Laptop"
+      ],
+      [
+        "Samsung",
+        "Galaxy Book"
+      ],
+      "Razer",
+      "MSI",
+      "Toshiba",
+      [
+        "Sony",
+        "Vaio"
+      ],
+      "Huawei",
+      [
+        "LG",
+        "LG Gram"
+      ],
+      "Alienware",
+      [
+        "Google",
+        "Pixelbook",
+        "Chromebook Pixel"
+      ],
+      "Chromebook",
+      "Fujitsu",
+      "Medion",
+      [
+        "Gigabyte",
+        "Aorus"
+      ],
+      "Framework",
+      "Dynabook",
+      [
+        "Panasonic",
+        "Toughbook"
+      ],
+      "Xiaomi",
+      "Honor",
+      "Packard Bell",
+      "Compaq",
+      "IBM",
+      "Gateway",
+      "Chuwi",
+      "Teclast",
+      "Jumper",
+      "Avita",
+      "Geo",
+      "PC Specialist",
+      "Scan",
+      "Chillblast",
+      "Clevo",
+      "System76",
+      "Tuxedo",
+      "Purism",
+      "Schenker",
+      "Eurocom",
+      "Positivo",
+      "Sharp",
+      "Nokia",
+      "Asus ROG",
+      "Machenike",
+      "Infinix",
+      "Realme",
+      "Microsoft Surface",
+      "Olivetti",
+      "Sinclair",
+      "Amstrad",
+      "Psion",
+      "Elonex",
+      "Evesham",
+      "Tiny",
+      "Hasee",
+      "Thunderobot",
+      "Redmi",
+      "Ninkear",
+      "Blackview"
     ],
-    "explanation": "The Australian Open, French Open, Wimbledon and US Open.",
-    "source": "https://en.wikipedia.org/wiki/Grand_Slam_(tennis)",
-    "bankId": "hand-tennis-grand-slam-tournament",
-    "ease": 86.7
+    "reject": [
+      "Windows",
+      "Intel",
+      "AMD",
+      "Nvidia",
+      "Currys",
+      "Argos",
+      "PC World",
+      "Nintendo"
+    ],
+    "explanation": "Apple MacBooks, HP, Dell, Lenovo, Acer, Asus, Microsoft Surface, Samsung and gaming brands such as Razer, MSI and Alienware.",
+    "source": "https://en.wikipedia.org/wiki/List_of_laptop_brands_and_manufacturers",
+    "bankId": "open-brand-of-laptop",
+    "ease": 87.5
   },
   {
     "id": "2026-12-21-r05",
     "date": "2026-12-21",
     "round": 5,
     "difficulty": "easy",
-    "category": "science",
-    "question": "A type of human tooth",
+    "category": "animals & nature",
+    "question": "A kind of whale or dolphin",
     "answers": [
-      "Incisor",
       [
-        "Premolar",
-        "Bicuspid"
+        "Orca",
+        "Killer whale"
       ],
       [
-        "Canine",
-        "Eye tooth"
+        "Beluga",
+        "White whale",
+        "Beluga whale"
+      ],
+      "Narwhal",
+      "Blue whale",
+      [
+        "Humpback whale",
+        "Humpback"
       ],
       [
-        "Molar",
-        "Wisdom tooth"
-      ]
+        "Sperm whale",
+        "Cachalot"
+      ],
+      [
+        "Minke whale",
+        "Minke"
+      ],
+      [
+        "Fin whale",
+        "Finback"
+      ],
+      "Sei whale",
+      "Bryde's whale",
+      [
+        "Grey whale",
+        "Gray whale"
+      ],
+      [
+        "Bowhead whale",
+        "Bowhead"
+      ],
+      [
+        "Right whale",
+        "Southern right whale",
+        "North Atlantic right whale"
+      ],
+      [
+        "Pilot whale",
+        "Long-finned pilot whale",
+        "Short-finned pilot whale"
+      ],
+      "False killer whale",
+      "Pygmy killer whale",
+      "Melon-headed whale",
+      [
+        "Beaked whale",
+        "Cuvier's beaked whale",
+        "Bottlenose whale"
+      ],
+      "Pygmy sperm whale",
+      "Dwarf sperm whale",
+      "Bottlenose dolphin",
+      "Common dolphin",
+      "Risso's dolphin",
+      "Spinner dolphin",
+      "Spotted dolphin",
+      "Striped dolphin",
+      "Dusky dolphin",
+      "Hector's dolphin",
+      "Maui dolphin",
+      "White-beaked dolphin",
+      "White-sided dolphin",
+      "River dolphin",
+      [
+        "Amazon river dolphin",
+        "Boto",
+        "Pink river dolphin"
+      ],
+      [
+        "Ganges river dolphin",
+        "Susu"
+      ],
+      [
+        "Baiji",
+        "Yangtze river dolphin"
+      ],
+      "Irrawaddy dolphin",
+      "Tucuxi",
+      "Humpback dolphin",
+      "Rough-toothed dolphin",
+      "Commerson's dolphin",
+      "Fraser's dolphin",
+      [
+        "Porpoise",
+        "Harbour porpoise"
+      ],
+      "Vaquita",
+      "Dall's porpoise",
+      "Finless porpoise",
+      "Baleen whale",
+      "Toothed whale",
+      "North Pacific right whale",
+      "Eden's whale",
+      "Common minke whale",
+      "Rice's whale",
+      "Omura's whale",
+      "Antarctic minke whale",
+      "Pygmy right whale",
+      "Pacific white-sided dolphin",
+      "Peale's dolphin",
+      "Hourglass dolphin",
+      "Chilean dolphin",
+      "Heaviside's dolphin",
+      "Atlantic white-sided dolphin",
+      "Northern right whale dolphin",
+      "Southern right whale dolphin",
+      "Orcaella",
+      "Australian snubfin dolphin",
+      "Pseudorca",
+      "Atlantic humpback dolphin",
+      "Australian humpback dolphin",
+      "Indian Ocean humpback dolphin",
+      "Indo-Pacific humpback dolphin",
+      "Guiana dolphin",
+      "Atlantic spotted dolphin",
+      "Clymene dolphin",
+      "Pantropical spotted dolphin",
+      "Common bottlenose dolphin",
+      "Indo-Pacific bottlenose dolphin",
+      "Tamanend's bottlenose dolphin",
+      "Araguaian river dolphin",
+      "Indo-Pacific finless porpoise",
+      "Yangtze finless porpoise",
+      "Burmeister's porpoise",
+      "Spectacled porpoise",
+      "Indus river dolphin",
+      "La Plata dolphin",
+      "Arnoux's beaked whale",
+      "Baird's beaked whale",
+      "Sato's beaked whale",
+      "Shepherd's beaked whale",
+      "Northern bottlenose whale",
+      "Southern bottlenose whale",
+      "Tropical bottlenose whale",
+      "Andrews' beaked whale",
+      "Blainville's beaked whale",
+      "Deraniyagala's beaked whale",
+      "Gervais' beaked whale",
+      "Ginkgo-toothed beaked whale",
+      "Gray's beaked whale",
+      "Hector's beaked whale",
+      "Hubbs' beaked whale",
+      "Perrin's beaked whale",
+      "Pygmy beaked whale",
+      "Ramari's beaked whale",
+      "Sowerby's beaked whale",
+      "Spade-toothed whale",
+      "Stejneger's beaked whale",
+      "Strap-toothed whale",
+      "True's beaked whale"
     ],
-    "explanation": "Incisors, canines, premolars and molars.",
-    "source": "https://en.wikipedia.org/wiki/Human_tooth",
-    "bankId": "hand-type-of-human-tooth",
-    "ease": 86.3
+    "reject": [
+      "Whale",
+      "Whale shark",
+      "Basking shark",
+      "Shark",
+      "Manatee",
+      "Dugong",
+      "Sea cow",
+      "Seal",
+      "Sea lion",
+      "Walrus",
+      "Megalodon",
+      "Dolphinfish",
+      "Mahi-mahi",
+      "Killer shark"
+    ],
+    "explanation": "Blue whale, orca, humpback, sperm whale, narwhal, beluga and bottlenose dolphin all count; porpoises count too, but whale sharks are fish.",
+    "source": "https://en.wikipedia.org/wiki/List_of_cetaceans",
+    "bankId": "open-kind-of-whale-or-dolphin",
+    "ease": 84.5
   },
   {
     "id": "2026-12-21-r06",
     "date": "2026-12-21",
     "round": 6,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A Nordic country",
+    "category": "everyday life",
+    "question": "A UK bank holiday (any part of the UK)",
     "answers": [
       [
-        "Finland",
-        "Suomi",
-        "Finnia",
-        "Land of Thousand Lakes",
-        "Republic of Finland",
-        "Republiken Finland",
-        "Suomen tasavalta",
-        "FI",
-        "FIN"
+        "Christmas Day",
+        "Christmas"
+      ],
+      "Boxing Day",
+      [
+        "New Year's Day",
+        "New Year",
+        "New Years Day",
+        "1st January"
       ],
       [
-        "Norway",
-        "NOR",
-        "NO",
-        "Kingdom of Norway"
+        "2 January",
+        "2nd January",
+        "Second of January"
+      ],
+      "Good Friday",
+      [
+        "Easter Monday",
+        "Easter"
       ],
       [
-        "Sweden",
-        "Kingdom of Sweden",
-        "SE",
-        "Swedish Kingdom",
-        "SWE"
+        "Early May bank holiday",
+        "May Day",
+        "May Day bank holiday",
+        "Early May"
       ],
       [
-        "Denmark",
-        "DEK",
-        "DK",
-        "DNK",
-        "Danmark",
-        "Dania",
-        "TAN",
-        "DEN",
-        "Danemark",
-        "Denmark proper",
-        "metropolitan Denmark"
+        "Spring bank holiday",
+        "Late May bank holiday",
+        "Whit Monday",
+        "Whitsun"
       ],
       [
-        "Iceland",
-        "Ysland",
-        "Icelandic republic",
-        "Isl.",
-        "Republic of Iceland",
-        "IS",
-        "ISL"
+        "Summer bank holiday",
+        "August bank holiday",
+        "Late summer bank holiday"
+      ],
+      [
+        "St Patrick's Day",
+        "Saint Patrick's Day",
+        "Paddy's Day"
+      ],
+      [
+        "Battle of the Boyne",
+        "Orangemen's Day",
+        "The Twelfth",
+        "Twelfth of July",
+        "12th July"
+      ],
+      [
+        "St Andrew's Day",
+        "Saint Andrew's Day"
       ]
     ],
     "reject": [
-      "Ireland"
+      "Easter Sunday",
+      "Christmas Eve",
+      "New Year's Eve",
+      "St George's Day",
+      "St David's Day",
+      "Halloween",
+      "Bonfire Night",
+      "Valentine's Day",
+      "Mother's Day",
+      "Father's Day",
+      "Remembrance Sunday",
+      "Burns Night",
+      "Shrove Tuesday",
+      "Pancake Day"
     ],
-    "explanation": "Finland, Norway, Sweden, Denmark and Iceland.",
-    "source": "https://en.wikipedia.org/wiki/Nordic_countries",
-    "bankId": "org-a-nordic-country",
-    "ease": 81.7
+    "explanation": "England and Wales have eight; Scotland adds 2 January and St Andrew's Day, Northern Ireland St Patrick's Day and 12 July.",
+    "source": "https://www.gov.uk/bank-holidays",
+    "bankId": "open-uk-bank-holiday-any-part-of-the-uk",
+    "ease": 80
   },
   {
     "id": "2026-12-21-r07",
     "date": "2026-12-21",
     "round": 7,
     "difficulty": "medium",
-    "category": "words",
-    "question": "A language with official status in India's constitution",
+    "category": "animals & nature",
+    "question": "A kind of spider",
     "answers": [
-      "Hindi",
-      "Sanskrit",
-      "Urdu",
-      "Kannada",
-      "Malayalam",
-      "English",
-      "Assamese",
       [
-        "Bengali",
-        "Bangla"
+        "Tarantula",
+        "Mexican red-knee tarantula",
+        "Chilean rose tarantula",
+        "Cobalt blue tarantula",
+        "Pinktoe tarantula",
+        "Baboon spider"
       ],
-      "Bodo",
-      "Dogri",
-      "Gujarati",
-      "Kashmiri",
-      "Konkani",
-      "Maithili",
       [
-        "Manipuri",
-        "Meitei"
+        "Black widow",
+        "Widow spider",
+        "Brown widow"
       ],
-      "Marathi",
-      "Nepali",
       [
-        "Odia",
-        "Oriya"
+        "Redback",
+        "Redback spider"
       ],
-      "Punjabi",
-      "Santali",
-      "Sindhi",
-      "Tamil",
-      "Telugu"
+      [
+        "False widow",
+        "Noble false widow"
+      ],
+      "Wolf spider",
+      [
+        "Huntsman spider",
+        "Huntsman"
+      ],
+      [
+        "House spider",
+        "Giant house spider"
+      ],
+      "Money spider",
+      [
+        "Garden spider",
+        "Cross spider",
+        "European garden spider"
+      ],
+      [
+        "Orb weaver",
+        "Orb-weaver spider",
+        "Golden orb weaver",
+        "Golden silk orb-weaver",
+        "Banana spider"
+      ],
+      [
+        "Funnel-web spider",
+        "Funnel-web",
+        "Sydney funnel-web"
+      ],
+      [
+        "Brown recluse",
+        "Recluse spider",
+        "Violin spider",
+        "Fiddleback"
+      ],
+      "Jumping spider",
+      "Peacock spider",
+      "Zebra spider",
+      [
+        "Crab spider",
+        "Flower crab spider"
+      ],
+      "Trapdoor spider",
+      [
+        "Water spider",
+        "Diving bell spider"
+      ],
+      [
+        "Raft spider",
+        "Fen raft spider"
+      ],
+      "Nursery web spider",
+      "Fishing spider",
+      [
+        "Goliath birdeater",
+        "Bird-eating spider",
+        "Birdeater"
+      ],
+      [
+        "Brazilian wandering spider",
+        "Wandering spider",
+        "Armed spider"
+      ],
+      [
+        "Daddy long-legs spider",
+        "Cellar spider"
+      ],
+      [
+        "Lynx spider",
+        "Green lynx spider"
+      ],
+      "Spitting spider",
+      "Cave spider",
+      "Woodlouse spider",
+      "Ladybird spider",
+      "Mouse spider",
+      "White-tailed spider",
+      "Sac spider",
+      "Hobo spider",
+      "Cardinal spider",
+      "Wasp spider",
+      "Bolas spider",
+      [
+        "Ogre-faced spider",
+        "Net-casting spider"
+      ],
+      [
+        "Six-eyed sand spider",
+        "Sand spider"
+      ],
+      "Tube web spider",
+      [
+        "Lace-web spider",
+        "Lace weaver"
+      ],
+      "Purseweb spider",
+      [
+        "Cobweb spider",
+        "Comb-footed spider"
+      ],
+      [
+        "Sheet weaver",
+        "Sheet web spider"
+      ],
+      "Bird-dropping spider",
+      "Spiny orb-weaver",
+      "Mirror spider",
+      "Pirate spider",
+      [
+        "Bark spider",
+        "Darwin's bark spider"
+      ],
+      "Ant-mimic spider",
+      "Gooty sapphire",
+      "Black house spider",
+      "Window spider",
+      "Tent spider",
+      "Hammock spider",
+      "Golden orb spider",
+      "Writing spider",
+      "Barn spider",
+      "Marbled orb weaver",
+      "Labyrinth spider",
+      "Missing sector orb weaver",
+      "Walnut orb weaver",
+      "Four-spot orb weaver"
     ],
     "reject": [
-      "Indian",
-      "Sinhala"
+      "Camel spider",
+      "Sun spider",
+      "Solifuge",
+      "Harvestman",
+      "Daddy long legs",
+      "Crane fly",
+      "Scorpion",
+      "Tick",
+      "Mite",
+      "Spider crab",
+      "Spider monkey",
+      "Spiderman",
+      "Spider-Man",
+      "Aragog",
+      "Shelob",
+      "Charlotte",
+      "Centipede",
+      "Spider"
     ],
-    "explanation": "23 answers, including Hindi, Sanskrit, Urdu, Kannada, Malayalam, English.",
-    "source": "https://en.wikipedia.org/wiki/Languages_with_official_status_in_India",
-    "bankId": "hand-language-with-official-status-in-indias-constitution",
+    "explanation": "Tarantula, black widow, wolf spider, huntsman, money spider and false widow all count; harvestmen and camel spiders aren't true spiders.",
+    "source": "https://en.wikipedia.org/wiki/Spider",
+    "bankId": "open-kind-of-spider",
     "ease": 75
   },
   {
@@ -286,620 +1110,1870 @@
     "date": "2026-12-21",
     "round": 8,
     "difficulty": "medium",
-    "category": "nature",
-    "question": "A species of penguin",
+    "category": "food & drink",
+    "question": "A traditional British pudding",
     "answers": [
       [
-        "Emperor penguin",
-        "Emperor"
+        "Sticky toffee pudding",
+        "Sticky toffee"
       ],
       [
-        "King penguin",
-        "King"
+        "Spotted dick",
+        "Spotted dog"
+      ],
+      "Bread and butter pudding",
+      [
+        "Jam roly-poly",
+        "Roly-poly"
+      ],
+      "Eton mess",
+      [
+        "Trifle",
+        "Sherry trifle"
       ],
       [
-        "Adélie penguin",
-        "Adelie"
+        "Crumble",
+        "Apple crumble",
+        "Rhubarb crumble",
+        "Blackberry crumble"
+      ],
+      "Rice pudding",
+      "Treacle tart",
+      "Summer pudding",
+      [
+        "Christmas pudding",
+        "Plum pudding",
+        "Figgy pudding"
       ],
       [
-        "African penguin",
-        "Jackass penguin"
+        "Bakewell tart",
+        "Bakewell pudding",
+        "Bakewell"
+      ],
+      "Eve's pudding",
+      "Queen of puddings",
+      [
+        "Banoffee pie",
+        "Banoffee",
+        "Banoffi"
+      ],
+      "Arctic roll",
+      "Sussex pond pudding",
+      [
+        "Syrup sponge",
+        "Treacle sponge",
+        "Jam sponge",
+        "Steamed sponge",
+        "Sponge pudding",
+        "Chocolate sponge",
+        "Steamed pudding"
       ],
       [
-        "Gentoo penguin",
-        "Gentoo"
+        "Custard",
+        "Custard tart",
+        "Egg custard"
       ],
       [
-        "Little penguin",
-        "Little blue penguin",
-        "Fairy penguin",
-        "Blue penguin"
+        "Fool",
+        "Gooseberry fool",
+        "Rhubarb fool",
+        "Strawberry fool"
+      ],
+      "Manchester tart",
+      "Cranachan",
+      "Knickerbocker glory",
+      "Bread pudding",
+      "Semolina",
+      [
+        "Tapioca",
+        "Frogspawn"
       ],
       [
-        "Humboldt penguin",
-        "Humboldt"
+        "Apple pie",
+        "Apple tart"
+      ],
+      "Lemon meringue pie",
+      "Gypsy tart",
+      "Tottenham cake",
+      "Syllabub",
+      "Junket",
+      "Blancmange",
+      [
+        "Jelly",
+        "Jelly and ice cream"
+      ],
+      "Cabinet pudding",
+      "Chocolate pudding",
+      [
+        "Chocolate concrete",
+        "Concrete",
+        "Crunch",
+        "Cornflake tart"
+      ],
+      "Jam tart",
+      "Mince pie",
+      "Eccles cake",
+      [
+        "Bramble pie",
+        "Blackberry pie"
+      ],
+      "Rhubarb and custard",
+      [
+        "Apple charlotte",
+        "Charlotte"
       ],
       [
-        "Chinstrap penguin",
-        "Chinstrap"
+        "Brown Betty",
+        "Apple Betty"
       ],
+      "Steamed jam pudding",
+      "Clootie dumpling",
+      "Toffee pudding",
+      "Chocolate fudge cake",
+      "Paradise slice",
       [
-        "Magellanic penguin",
-        "Magellanic"
+        "Cobbler",
+        "Peach cobbler"
       ],
-      "Yellow-eyed penguin",
+      "Crumble and custard",
+      "Plum crumble",
+      "Lardy cake",
+      "Pancakes",
       [
-        "Macaroni penguin",
-        "Macaroni"
+        "Scones",
+        "Cream tea"
       ],
-      "Royal penguin",
-      "Fiordland penguin",
-      "Snares penguin",
-      "Erect-crested penguin",
+      "Victoria sponge",
+      "Battenberg",
+      "Treacle pudding",
+      "Golden syrup pudding",
+      "Snowdon pudding",
       [
-        "Rockhopper penguin",
-        "Rockhopper"
+        "Cumberland rum nicky",
+        "Rum nicky"
       ],
+      "Kentish pudding pie",
       [
-        "Galápagos penguin",
-        "Galapagos"
+        "Yorkshire curd tart",
+        "Curd tart"
+      ],
+      "Border tart",
+      "Hasty pudding",
+      "Whim-wham",
+      "Ecclefechan tart",
+      [
+        "Burnt cream",
+        "Trinity cream"
+      ],
+      "Eve's",
+      "Steamed syrup sponge",
+      "Butterscotch tart",
+      "Gooseberry crumble",
+      "Apple turnover",
+      [
+        "Lemon posset",
+        "Posset"
       ]
     ],
-    "explanation": "17 answers, including Emperor penguin, King penguin, Adélie penguin, African penguin, Gentoo penguin, Little penguin.",
-    "source": "https://en.wikipedia.org/wiki/Penguin",
-    "bankId": "hand-species-of-penguin",
-    "ease": 68.3
+    "reject": [
+      "Yorkshire pudding",
+      "Black pudding",
+      "White pudding",
+      "Pease pudding",
+      "Tiramisu",
+      "Crème brûlée",
+      "Panna cotta",
+      "Baklava"
+    ],
+    "explanation": "Sticky toffee pudding, crumble, trifle, spotted dick, Eton mess, jam roly-poly and bread and butter pudding.",
+    "source": "https://en.wikipedia.org/wiki/List_of_British_desserts",
+    "bankId": "open-traditional-british-pudding",
+    "ease": 69
   },
   {
     "id": "2026-12-21-r09",
     "date": "2026-12-21",
     "round": 9,
     "difficulty": "medium",
-    "category": "music & film",
-    "question": "One of the six main characters in Friends",
+    "category": "games & internet",
+    "question": "A part inside a computer",
     "answers": [
       [
-        "Rachel",
-        "Rachel Green"
+        "CPU",
+        "Processor",
+        "Central processing unit",
+        "Chip",
+        "Microprocessor"
       ],
       [
-        "Monica",
-        "Monica Geller"
+        "GPU",
+        "Graphics card",
+        "Graphics processing unit",
+        "Video card"
       ],
       [
-        "Phoebe",
-        "Phoebe Buffay"
+        "RAM",
+        "Memory",
+        "Random access memory",
+        "Main memory"
       ],
       [
-        "Joey",
-        "Joey Tribbiani"
+        "Motherboard",
+        "Mainboard",
+        "Logic board"
       ],
       [
-        "Chandler",
-        "Chandler Bing"
+        "Hard drive",
+        "Hard disk",
+        "HDD",
+        "Hard disk drive"
       ],
       [
-        "Ross",
-        "Ross Geller"
+        "SSD",
+        "Solid state drive",
+        "M.2",
+        "NVMe"
+      ],
+      [
+        "Power supply",
+        "PSU",
+        "Power supply unit"
+      ],
+      [
+        "Fan",
+        "Cooling fan",
+        "Case fan"
+      ],
+      [
+        "Heat sink",
+        "Heatsink"
+      ],
+      [
+        "CPU cooler",
+        "Cooler",
+        "Water cooling",
+        "AIO",
+        "Liquid cooler",
+        "Radiator",
+        "Pump"
+      ],
+      [
+        "ROM",
+        "Read-only memory"
+      ],
+      [
+        "BIOS",
+        "UEFI"
+      ],
+      "Cache",
+      [
+        "Network card",
+        "NIC",
+        "Network interface card",
+        "Ethernet card",
+        "Wi-Fi card",
+        "WiFi card",
+        "Wireless card"
+      ],
+      [
+        "Sound card",
+        "Audio card"
+      ],
+      [
+        "Optical drive",
+        "DVD drive",
+        "CD drive",
+        "Blu-ray drive",
+        "Disc drive",
+        "CD-ROM drive"
+      ],
+      [
+        "Floppy drive",
+        "Floppy disk drive"
+      ],
+      [
+        "CMOS battery",
+        "Battery",
+        "CMOS"
+      ],
+      [
+        "Cables",
+        "Cable",
+        "SATA cable",
+        "Ribbon cable",
+        "Wires"
+      ],
+      [
+        "Chipset",
+        "Northbridge",
+        "Southbridge"
+      ],
+      "Capacitor",
+      "Transistor",
+      [
+        "Registers",
+        "Register"
+      ],
+      [
+        "ALU",
+        "Arithmetic logic unit"
+      ],
+      [
+        "Control unit",
+        "CU"
+      ],
+      [
+        "Clock",
+        "System clock"
+      ],
+      [
+        "Bus",
+        "Data bus",
+        "Address bus"
+      ],
+      [
+        "Expansion card",
+        "PCIe card",
+        "Expansion slot",
+        "PCIe slot"
+      ],
+      "Thermal paste",
+      "Heat pipe",
+      "VRAM",
+      [
+        "Storage",
+        "Secondary storage"
+      ],
+      "Flash memory",
+      [
+        "Bluetooth card",
+        "Bluetooth module"
+      ],
+      "Capture card",
+      [
+        "TPM",
+        "Trusted Platform Module"
+      ],
+      "Card reader",
+      [
+        "Speaker",
+        "Internal speaker"
+      ],
+      [
+        "Case",
+        "Chassis",
+        "Tower"
+      ],
+      [
+        "Circuit board",
+        "PCB"
+      ],
+      [
+        "Socket",
+        "CPU socket"
+      ],
+      "Dongle",
+      [
+        "Silicon",
+        "Die"
       ]
     ],
     "reject": [
-      "Gunther",
-      "Janice"
+      "Monitor",
+      "Keyboard",
+      "Mouse",
+      "Printer",
+      "Webcam",
+      "Screen",
+      "Headphones",
+      "Router",
+      "Windows",
+      "USB stick"
     ],
-    "explanation": "Rachel, Monica, Phoebe, Joey, Chandler and Ross.",
-    "source": "https://en.wikipedia.org/wiki/Friends",
-    "bankId": "hand-one-of-the-six-main-characters-in-friends",
-    "ease": 63.3
+    "explanation": "CPU, graphics card, RAM, motherboard, hard drive or SSD, power supply and fans.",
+    "source": "https://en.wikipedia.org/wiki/Personal_computer_hardware",
+    "bankId": "open-part-inside-a-computer",
+    "ease": 65.8
   },
   {
     "id": "2026-12-21-r10",
     "date": "2026-12-21",
     "round": 10,
     "difficulty": "medium",
-    "category": "books",
-    "question": "A book by George Orwell",
+    "category": "film, tv & music",
+    "question": "A musical that has played in London's West End",
     "answers": [
       [
-        "Nineteen Eighty-Four",
-        "1984"
+        "Les Misérables",
+        "Les Mis",
+        "Les Miserables"
       ],
       [
-        "Animal Farm",
-        "Animal Farm: A Fairy Story",
-        "The Animal Farm"
+        "The Phantom of the Opera",
+        "Phantom of the Opera",
+        "Phantom"
       ],
-      "Homage to Catalonia",
-      "Down and Out in Paris and London",
-      "Burmese Days",
-      "Coming Up for Air",
-      "Keep the Aspidistra Flying",
-      "A Clergyman's Daughter",
+      "Wicked",
       [
-        "Politics and the English Language",
-        "\"Politics and the English Language\""
+        "The Lion King",
+        "Lion King"
       ],
-      "Shooting an Elephant",
-      "A Nice Cup of Tea",
-      "Why I Write",
-      "Notes on Nationalism",
-      "Critical Essays",
-      "Decline of the English Murder",
-      "Inside the Whale and Other Essays"
+      "Hamilton",
+      [
+        "Mamma Mia!",
+        "Mamma Mia"
+      ],
+      [
+        "Matilda",
+        "Matilda the Musical"
+      ],
+      [
+        "Six",
+        "SIX the Musical"
+      ],
+      [
+        "The Book of Mormon",
+        "Book of Mormon"
+      ],
+      [
+        "Back to the Future",
+        "Back to the Future: The Musical"
+      ],
+      "Frozen",
+      [
+        "Moulin Rouge!",
+        "Moulin Rouge"
+      ],
+      "Hairspray",
+      "Grease",
+      "Cats",
+      [
+        "Joseph and the Amazing Technicolor Dreamcoat",
+        "Joseph"
+      ],
+      "Mary Poppins",
+      "Chicago",
+      "Miss Saigon",
+      "Evita",
+      "Jesus Christ Superstar",
+      [
+        "Billy Elliot",
+        "Billy Elliot the Musical"
+      ],
+      "Charlie and the Chocolate Factory",
+      "Dear Evan Hansen",
+      "Mean Girls",
+      [
+        "Heathers",
+        "Heathers the Musical"
+      ],
+      [
+        "Everybody's Talking About Jamie",
+        "Jamie"
+      ],
+      [
+        "Tina",
+        "Tina: The Tina Turner Musical"
+      ],
+      [
+        "MJ",
+        "MJ the Musical"
+      ],
+      "Hadestown",
+      "Cabaret",
+      "Starlight Express",
+      [
+        "Paddington",
+        "Paddington the Musical"
+      ],
+      [
+        "Oliver!",
+        "Oliver"
+      ],
+      "The Producers",
+      "Guys and Dolls",
+      "Sunset Boulevard",
+      "Blood Brothers",
+      "We Will Rock You",
+      "Dirty Dancing",
+      "Legally Blonde",
+      "Kinky Boots",
+      "Annie",
+      "Rent",
+      "Mrs. Doubtfire",
+      "Aladdin",
+      "Beauty and the Beast",
+      "Hercules",
+      [
+        "Shrek the Musical",
+        "Shrek"
+      ],
+      "Sister Act",
+      "Spamalot",
+      "Avenue Q",
+      "Jersey Boys",
+      "Thriller Live",
+      "Motown the Musical",
+      [
+        "Beautiful",
+        "Beautiful: The Carole King Musical"
+      ],
+      [
+        "& Juliet",
+        "And Juliet"
+      ],
+      "Come From Away",
+      "Waitress",
+      "Pretty Woman",
+      "Bat Out of Hell",
+      "The Bodyguard",
+      [
+        "Ghost",
+        "Ghost the Musical"
+      ],
+      [
+        "Priscilla Queen of the Desert",
+        "Priscilla"
+      ],
+      "Saturday Night Fever",
+      "Fame",
+      "Footloose",
+      "Flashdance",
+      "Top Hat",
+      "Singin' in the Rain",
+      "42nd Street",
+      "Anything Goes",
+      "Kiss Me, Kate",
+      "My Fair Lady",
+      "The King and I",
+      "South Pacific",
+      [
+        "Oklahoma!",
+        "Oklahoma"
+      ],
+      "Carousel",
+      "The Sound of Music",
+      "West Side Story",
+      "Fiddler on the Roof",
+      [
+        "Hello, Dolly!",
+        "Hello Dolly"
+      ],
+      "Gypsy",
+      "Follies",
+      "Company",
+      "Into the Woods",
+      "Sweeney Todd",
+      "A Little Night Music",
+      "Sunday in the Park with George",
+      "Merrily We Roll Along",
+      "Assassins",
+      "Little Shop of Horrors",
+      [
+        "The Rocky Horror Show",
+        "Rocky Horror"
+      ],
+      "Hair",
+      "Godspell",
+      "Chess",
+      "Aspects of Love",
+      "The Woman in White",
+      "Love Never Dies",
+      "School of Rock",
+      "Cinderella",
+      "Bad Cinderella",
+      "Whistle Down the Wind",
+      "Bombay Dreams",
+      "The Beautiful Game",
+      "Stephen Ward",
+      "Tell Me on a Sunday",
+      "Song and Dance",
+      "Me and My Girl",
+      "Half a Sixpence",
+      "Chitty Chitty Bang Bang",
+      "The Wizard of Oz",
+      "Calamity Jane",
+      "Crazy for You",
+      "Gigi",
+      "Mack and Mabel",
+      "Funny Girl",
+      "Sweet Charity",
+      "Barnum",
+      "The Commitments",
+      "Our House",
+      [
+        "Buddy",
+        "Buddy – The Buddy Holly Story"
+      ],
+      "Dreamgirls",
+      "Memphis",
+      "The Color Purple",
+      "In the Heights",
+      "Standing at the Sky's Edge",
+      "Operation Mincemeat",
+      "Next to Normal",
+      "Spring Awakening",
+      "The Great Gatsby",
+      "Mrs Henderson Presents",
+      "Groundhog Day",
+      "The Devil Wears Prada",
+      [
+        "Elf",
+        "Elf the Musical"
+      ],
+      "Fiddler",
+      "Wicked the Musical",
+      "Tammy Faye",
+      "Sunny Afternoon",
+      "The Wiz",
+      "Billy",
+      "Rock of Ages",
+      "Oh! What a Lovely War",
+      "Starlight",
+      "Bugsy Malone",
+      "Brigadoon",
+      [
+        "Showboat",
+        "Show Boat"
+      ],
+      "Porgy and Bess"
     ],
-    "explanation": "16 answers, including Nineteen Eighty-Four, Animal Farm, Homage to Catalonia, Down and Out in Paris and London, Burmese Days, Coming Up for Air.",
-    "source": "https://en.wikipedia.org/wiki/George_Orwell_bibliography",
-    "bankId": "author-george-orwell",
-    "ease": 60
+    "reject": [
+      "Swan Lake",
+      "The Nutcracker",
+      "The Mousetrap",
+      "Romeo and Juliet",
+      "Macbeth",
+      "Hamlet",
+      "High School Musical",
+      "The Greatest Showman",
+      "La La Land",
+      "Encanto",
+      "Carmen",
+      "La Bohème"
+    ],
+    "explanation": "Les Misérables, The Phantom of the Opera, Wicked, The Lion King, Hamilton, Mamma Mia!, Matilda and Six have all played the West End.",
+    "source": "https://en.wikipedia.org/wiki/List_of_West_End_musicals",
+    "bankId": "open-musical-that-has-played-in-londons-west-end",
+    "ease": 61.5
   },
   {
     "id": "2026-12-21-r11",
     "date": "2026-12-21",
     "round": 11,
     "difficulty": "hard",
-    "category": "sport & games",
-    "question": "One of the sports in the modern pentathlon",
+    "category": "people & history",
+    "question": "A fairy tale collected by the Brothers Grimm",
     "answers": [
-      "Swimming",
-      "Fencing",
-      "Running",
       [
-        "Show jumping",
-        "Riding",
-        "Equestrian",
-        "Horse riding"
+        "Cinderella",
+        "Aschenputtel",
+        "Ashputtel"
       ],
       [
-        "Shooting",
-        "Pistol shooting"
+        "Snow White",
+        "Little Snow-White",
+        "Schneewittchen"
       ],
       [
-        "Obstacle racing",
-        "Obstacle"
-      ]
+        "Sleeping Beauty",
+        "Little Briar Rose",
+        "Briar Rose",
+        "Dornröschen"
+      ],
+      [
+        "Little Red Riding Hood",
+        "Little Red Cap",
+        "Red Riding Hood",
+        "Rotkäppchen"
+      ],
+      "Rumpelstiltskin",
+      "Rapunzel",
+      "Hansel and Gretel",
+      [
+        "The Frog Prince",
+        "Frog King",
+        "The Frog King, or Iron Henry"
+      ],
+      [
+        "Town Musicians of Bremen",
+        "Bremen Town Musicians"
+      ],
+      [
+        "The Elves and the Shoemaker",
+        "The Elves"
+      ],
+      "The Golden Goose",
+      [
+        "The Twelve Dancing Princesses",
+        "The Shoes that were Danced to Pieces"
+      ],
+      [
+        "The Brave Little Tailor",
+        "Valiant Little Tailor"
+      ],
+      [
+        "Tom Thumb",
+        "Thumbling"
+      ],
+      "Thumbling's Travels",
+      [
+        "The Wolf and the Seven Young Goats",
+        "The Wolf and the Seven Little Kids"
+      ],
+      "Snow-White and Rose-Red",
+      "The Goose Girl",
+      "The Fisherman and His Wife",
+      [
+        "Mother Holle",
+        "Frau Holle"
+      ],
+      "The Six Swans",
+      "The Twelve Brothers",
+      "The Seven Ravens",
+      "The Golden Bird",
+      "The Water of Life",
+      "The Juniper Tree",
+      "The Robber Bridegroom",
+      "Fitcher's Bird",
+      "The Girl Without Hands",
+      "The Devil with the Three Golden Hairs",
+      [
+        "Iron John",
+        "Iron Hans"
+      ],
+      "King Thrushbeard",
+      [
+        "Allerleirauh",
+        "All-Kinds-of-Fur"
+      ],
+      "Jorinde and Joringel",
+      "Hans in Luck",
+      "Hans My Hedgehog",
+      "Clever Hans",
+      "Clever Elsie",
+      "Clever Gretel",
+      "The Three Spinners",
+      "The Three Feathers",
+      "The Three Little Men in the Wood",
+      "The Three Languages",
+      "The Three Snake-Leaves",
+      "The Three Army Surgeons",
+      "The Three Brothers",
+      "The Queen Bee",
+      "The White Snake",
+      "The Singing Bone",
+      "The Singing, Springing Lark",
+      "The Story of the Youth Who Went Forth to Learn What Fear Was",
+      "Godfather Death",
+      "The Godfather",
+      "Brother and Sister",
+      "Brother Lustig",
+      "Bearskin",
+      "The Blue Light",
+      "The Master Thief",
+      "The Spirit in the Bottle",
+      "The Star Money",
+      "Sweet Porridge",
+      [
+        "The Wishing-Table, the Gold-Ass, and the Cudgel in the Sack",
+        "The Magic Table, the Gold-Donkey and the Club in the Sack"
+      ],
+      "The Knapsack, the Hat, and the Horn",
+      "How Six Made Their Way in the World",
+      "The Six Servants",
+      [
+        "The Four Skilful Brothers",
+        "The Four Skillful Brothers"
+      ],
+      "The Two Brothers",
+      "The Gold-Children",
+      "The Glass Coffin",
+      "The Iron Stove",
+      "The Nixie of the Mill-Pond",
+      "The Water Nixie",
+      "The Hare and the Hedgehog",
+      "The Mouse, the Bird, and the Sausage",
+      "The Straw, the Coal, and the Bean",
+      "Cat and Mouse in Partnership",
+      "Old Sultan",
+      "The Dog and the Sparrow",
+      "The Wolf and the Fox",
+      "The Fox and the Cat",
+      "The Fox and the Geese",
+      "The Wedding of Mrs. Fox",
+      "The Willow-Wren and the Bear",
+      "The Turnip",
+      "The Lazy Spinner",
+      "Lazy Harry",
+      "The Little Peasant",
+      "The Peasant's Wise Daughter",
+      "Doctor Know-all",
+      "The Gnome",
+      "The King of the Golden Mountain",
+      "The Crystal Ball",
+      "Maid Maleen",
+      "The Boots of Buffalo Leather",
+      "The Golden Key",
+      "The Raven",
+      "The True Bride",
+      "The White Bride and the Black Bride",
+      "The Two Kings' Children",
+      "The Drummer",
+      "The Sea-Hare",
+      "The Twelve Huntsmen",
+      [
+        "Trusty John",
+        "Faithful John"
+      ],
+      "The Old Woman in the Wood",
+      "The Hut in the Forest",
+      "The Goose-Girl at the Well",
+      "One-Eye, Two-Eyes, and Three-Eyes",
+      "Mary's Child",
+      "Death's Messengers",
+      "The Duration of Life",
+      "The Old Man and his Grandson",
+      "Spindle, Shuttle, and Needle",
+      "Lean Lisa",
+      "The Shepherd Boy",
+      "The Owl",
+      "The Moon",
+      "Simeli Mountain",
+      "Strong Hans",
+      "The Riddle",
+      "The Riddling Tale",
+      "Sweetheart Roland",
+      "Ferdinand the Faithful and Ferdinand the Unfaithful",
+      "Donkey Cabbages",
+      "The Donkey",
+      "The Pink",
+      "The Poor Man and the Rich Man",
+      "The Thief and His Master",
+      "The Wonderful Musician",
+      "The Willful Child",
+      "The Ear of Corn",
+      "The Grave Mound",
+      "The Sparrow and His Four Children",
+      "The Fox and the Horse",
+      "The Golden Egg",
+      "The Shroud",
+      "The Bright Sun Brings It to Light",
+      "The Peasant and the Devil",
+      "The Devil and His Grandmother",
+      "The Devil's Sooty Brother",
+      "Herr Korbes",
+      "Frederick and Catherine",
+      "Fair Katrinelje and Pif-Paf-Poltrie",
+      "Gambling Hansel",
+      "Old Rinkrank",
+      [
+        "Mother Trudy",
+        "Frau Trude"
+      ],
+      "Going a-Travelling",
+      "The Lambkin and the Little Fish",
+      "The Louse and the Flea",
+      "The Crumbs on the Table",
+      "The Tailor in Heaven",
+      "The Peasant in Heaven",
+      "The Three Little Birds",
+      "The Three Apprentices",
+      "The Three Black Princesses",
+      "The Three Sluggards",
+      "The Twelve Idle Servants",
+      "The Seven Swabians",
+      "The Skilful Huntsman",
+      "The Flail from Heaven",
+      "The Beam",
+      "The Old Beggar Woman",
+      "The Sole",
+      "The Bittern and the Hoopoe",
+      "The Nail",
+      "The Poor Boy in the Grave",
+      "The Rose",
+      "The Hazel Branch",
+      "The Heavenly Wedding",
+      "The Twelve Apostles",
+      "The Three Green Twigs",
+      "Knoist and his Three Sons",
+      "The Maid of Brakel",
+      "My Household",
+      "The Ungrateful Son",
+      "The Old Man Made Young Again",
+      "The Lord's Animals and the Devil's",
+      "The Story of Schlauraffen Land",
+      "The Ditmarsch Tale of Lies",
+      "The Wise Servant",
+      "Sharing Joy and Sorrow",
+      "The Willow Wren",
+      [
+        "Master Pfriem",
+        "Master Pfreim"
+      ],
+      "Eve's Various Children",
+      "The Gifts of the Little People",
+      "The Giant and the Tailor",
+      "Saint Joseph in the Forest",
+      "The Blessed Virgin's Little Glass",
+      "The Little Old Lady",
+      "The Nightingale and the Blindworm",
+      "The Hand with the Knife",
+      "The Robber and His Sons",
+      "The Lion and the Frog",
+      "The Long Nose",
+      "Puss in Boots",
+      "Bluebeard",
+      [
+        "The Pied Piper of Hamelin",
+        "Pied Piper"
+      ],
+      [
+        "The Princess and the Pea",
+        "The Pea Test"
+      ],
+      "Hansel",
+      "How Some Children Played at Slaughtering",
+      "The Starving Children",
+      "The Jew Among Thorns",
+      [
+        "The Grimm tale of the Hare's Bride",
+        "The Hare's Bride"
+      ],
+      "The Pack of Ragamuffins",
+      "The Hurds",
+      "The Good Bargain",
+      "The Bremen Town Musicians",
+      "Lazy Henry",
+      "The Three Little Men",
+      "The Wolf and the Man",
+      "The Poor Miller's Boy and the Cat",
+      "The Clever Little Tailor",
+      "The Two Travellers",
+      "The Shoes",
+      "The Smith and the Devil"
     ],
     "reject": [
-      "Cycling",
-      "Archery"
+      "Beauty and the Beast",
+      "Jack and the Beanstalk",
+      "Goldilocks",
+      "Goldilocks and the Three Bears",
+      "The Three Little Pigs",
+      "The Gingerbread Man",
+      "The Little Mermaid",
+      "Thumbelina",
+      "The Ugly Duckling",
+      "Aladdin",
+      "Pinocchio",
+      "Peter Pan",
+      "Mulan"
     ],
-    "explanation": "Fencing, swimming, riding, and a run with laser-pistol shooting; obstacle racing is replacing riding from 2028.",
-    "source": "https://en.wikipedia.org/wiki/Modern_pentathlon",
-    "bankId": "hand-one-of-the-sports-in-the-modern-pentathlon",
-    "ease": 56.7
+    "explanation": "Cinderella, Snow White, Rapunzel, Hansel and Gretel, Rumpelstiltskin and Little Red Riding Hood are all in the Grimms' collection.",
+    "source": "https://en.wikipedia.org/wiki/Grimms'_Fairy_Tales",
+    "bankId": "open-fairy-tale-collected-by-the-brothers-grimm",
+    "ease": 60.5
   },
   {
     "id": "2026-12-21-r12",
     "date": "2026-12-21",
     "round": 12,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A member of Blackpink",
+    "category": "places",
+    "question": "A country whose name has just four letters",
     "answers": [
-      [
-        "Rosé",
-        "Park Chae-young",
-        "Roseanne Park",
-        "ROSÉ"
-      ],
-      [
-        "Lisa",
-        "Lalisa Manobal",
-        "Lalisa Manoban",
-        "Lisa Manobal",
-        "Pranpriya Manobal"
-      ],
-      [
-        "Jennie",
-        "Jennie Kim",
-        "Jennie Ruby Jane",
-        "Kim Jennie"
-      ],
-      [
-        "Jisoo",
-        "Kim Ji-soo"
-      ]
+      "Chad",
+      "Cuba",
+      "Fiji",
+      "Iran",
+      "Iraq",
+      "Eire",
+      "Laos",
+      "Mali",
+      "Oman",
+      "Peru",
+      "Togo"
     ],
-    "explanation": "Rosé, Lisa, Jennie and Jisoo.",
-    "source": "https://en.wikipedia.org/wiki/Blackpink",
-    "bankId": "band-blackpink",
-    "ease": 51.7
+    "reject": [
+      "Guam",
+      "Niue",
+      "Wales"
+    ],
+    "explanation": "Chad, Cuba, Fiji, Iran, Iraq, Laos, Mali, Oman, Peru and Togo (and Eire, an old name for Ireland).",
+    "source": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+    "bankId": "open-country-whose-name-has-just-four-letters",
+    "ease": 53.8
   },
   {
     "id": "2026-12-21-r13",
     "date": "2026-12-21",
     "round": 13,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country with a coastline on the Persian Gulf",
+    "category": "brands & products",
+    "question": "A brand of hairdryer or hair straighteners",
     "answers": [
-      "Iran",
-      "Saudi Arabia",
-      "Iraq",
       [
-        "United Arab Emirates",
-        "UAE"
+        "GHD",
+        "ghd",
+        "Good Hair Day"
       ],
-      "Bahrain",
-      "Kuwait",
-      "Oman",
-      "Qatar"
+      [
+        "Dyson",
+        "Airwrap",
+        "Supersonic",
+        "Corrale"
+      ],
+      "Remington",
+      [
+        "BaByliss",
+        "Babyliss Pro"
+      ],
+      "Revamp",
+      [
+        "Cloud Nine",
+        "Cloud 9"
+      ],
+      [
+        "Shark",
+        "FlexStyle",
+        "SpeedStyle"
+      ],
+      "Philips",
+      "Braun",
+      "T3",
+      "Bellissima",
+      [
+        "TRESemmé",
+        "Tresemme"
+      ],
+      "Carmen",
+      "Hot Tools",
+      "Corioliss",
+      "Mermade",
+      "Lee Stafford",
+      "Beauty Works",
+      "Tyme",
+      "Revlon",
+      "Conair",
+      "Wahl",
+      "Panasonic",
+      "Rowenta",
+      "Parlux",
+      "Elchim",
+      "Laifen",
+      "Glamoriser",
+      "CHI",
+      "Paul Mitchell",
+      "Drybar",
+      "Amika",
+      [
+        "L'Oréal",
+        "Steampod"
+      ],
+      "Bio Ionic",
+      "Hershesons",
+      "Nicky Clarke",
+      "Vidal Sassoon",
+      "Toni & Guy",
+      "Instyler",
+      "Bondi Boost",
+      "Bauer",
+      "Lloytron",
+      "Daewoo",
+      "Morphy Richards",
+      "Russell Hobbs",
+      "Tefal",
+      "Calor",
+      "Kipozi",
+      "Ikonic",
+      "John Frieda",
+      "Bumble and Bumble",
+      "Moroccanoil",
+      "Harry Josh",
+      "Xiaomi",
+      "Dreame",
+      "Wavytalk",
+      "Mark Hill",
+      "Diva Pro Styling",
+      "Diva",
+      "Silver Bullet",
+      "Gamma+",
+      "Max Pro",
+      "Salter",
+      "Beurer",
+      "Sencor",
+      "Bosch",
+      "Rio Beauty"
     ],
     "reject": [
-      "Yemen",
-      "Jordan"
+      "Head & Shoulders",
+      "Pantene",
+      "Olaplex",
+      "Batiste",
+      "Boots",
+      "Superdrug",
+      "Lookfantastic",
+      "Sephora"
     ],
-    "explanation": "Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, the UAE and Oman.",
-    "source": "https://en.wikipedia.org/wiki/Persian_Gulf",
-    "bankId": "hand-country-with-a-coastline-on-the-persian-gulf",
-    "ease": 46.7
+    "explanation": "GHD, Dyson, Remington, BaByliss, Revamp, Cloud Nine, Shark and Philips make hairdryers or straighteners.",
+    "source": "https://en.wikipedia.org/wiki/Hair_iron",
+    "bankId": "open-brand-of-hairdryer-or-hair-straighteners",
+    "ease": 49.3
   },
   {
     "id": "2026-12-21-r14",
     "date": "2026-12-21",
     "round": 14,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A film starring Ben Stiller",
+    "category": "film, tv & music",
+    "question": "An engine in Thomas & Friends (not Thomas)",
     "answers": [
-      "Night at the Museum",
-      "Empire of the Sun",
-      "Tropic Thunder",
+      "Edward",
+      "Henry",
+      "Gordon",
+      "James",
+      "Percy",
+      "Toby",
+      "Duck",
+      "Donald",
+      "Douglas",
+      "Oliver",
+      "Bill",
+      "Ben",
+      "Bill and Ben",
+      "Big City Engine",
+      "Jinty",
+      "Pug",
+      "City of Truro",
+      "Stepney",
+      "Neil",
+      "Flying Scotsman",
+      "Bloomer",
+      "Wilbert",
+      "Albert",
+      "Walter",
+      "Diesel",
+      "Daisy",
+      "BoCo",
+      "Bear",
+      "Diesel 199",
+      "Mavis",
       [
-        "Night at the Museum: Battle of the Smithsonian",
-        "Night at the Museum 2",
-        "Night at the Museum",
-        "Battle of the Smithsonian"
+        "Pip and Emma",
+        "Pip",
+        "Emma"
       ],
-      "Meet the Parents",
-      "Meet the Fockers",
+      "Skarloey",
+      "Rheneas",
+      "Sir Handel",
+      "Peter Sam",
+      "Duncan",
+      "Ivo Hugh",
+      "Duke",
+      "Godred",
+      "Ernest",
+      "Wilfred",
+      "Culdee",
+      "Shane Dooiney",
       [
-        "The Cable Guy",
-        "Cable Guy"
+        "Lord Harry",
+        "Patrick"
       ],
-      "There's Something About Mary",
+      "Alaric",
+      "Eric",
+      "Rusty",
+      "Fred",
+      "Bert",
+      "Rex",
+      "Mike",
+      "Jock",
+      "Frank",
       [
-        "Night at the Museum: Secret of the Tomb",
-        "Night at the Museum",
-        "Secret of the Tomb"
+        "Blister I",
+        "Blister II"
       ],
-      "Zoolander",
+      "Sigrid of Arlesdale",
+      "Emily",
+      "Nia",
+      "Rebecca",
+      "Lady",
+      "Harvey",
+      "Fergus",
+      "Arthur",
+      "Murdoch",
+      "Spencer",
+      "Molly",
+      "Neville",
+      "Rosie",
+      "Whiff",
+      "Billy",
+      "Stanley",
+      "Hank",
+      "Flora",
+      "Hiro",
+      "Charlie",
+      "Bash",
+      "Dash",
+      "Bash and Dash",
+      "Ferdinand",
+      "Scruff",
+      "Belle",
+      "Stephen",
+      "Connor",
+      "Caitlin",
+      "Porter",
+      "Timothy",
+      "Marion",
+      "Gator",
+      "Samson",
+      "Glynn",
+      "Ryan",
+      "Ashima",
+      "Gina",
+      "Yong Bao",
+      "Shane",
+      "Rajiv",
+      "Hurricane",
+      "Theo",
+      "Lexi",
+      "Merlin",
+      "Hong-Mei",
+      "Tamika",
+      "Lorenzo",
+      "Marcia",
+      "Marcio",
+      "Sonny",
+      "Duchess",
+      "Derek",
+      "Class 40",
       [
-        "The Royal Tenenbaums",
-        "Royal Tenenbaums"
+        "'Arry",
+        "Arry"
       ],
-      "Little Fockers",
-      [
-        "The Secret Life of Walter Mitty",
-        "Secret Life of Walter Mitty"
-      ],
-      [
-        "Anchorman: The Legend of Ron Burgundy",
-        "Anchorman",
-        "The Legend of Ron Burgundy"
-      ],
-      "Happy Gilmore",
-      "Along Came Polly",
-      [
-        "Zoolander 2",
-        "Zoolander No. 2"
-      ],
-      [
-        "Dodgeball: A True Underdog Story",
-        "DodgeBall: A True Underdog Story",
-        "A True Underdog Story"
-      ],
-      "Duplex",
-      "Tower Heist",
-      [
-        "Starsky & Hutch",
-        "Starsky and Hutch"
-      ],
-      [
-        "The Watch",
-        "Watch",
-        "Neighborhood Watch"
-      ],
-      [
-        "The Heartbreak Kid",
-        "Heartbreak Kid"
-      ],
-      "Reality Bites",
-      "Submarine",
-      [
-        "Tenacious D in The Pick of Destiny",
-        "Tenacious D in: The Pick of Destiny"
-      ],
-      "Mystery Men",
-      "Keeping the Faith",
-      "Orange County",
-      "Greenberg",
-      [
-        "Focker In-Law",
-        "Focker-in-Law"
-      ],
-      "Heavyweights",
-      "Locked Down",
-      "Envy",
-      "Happy Gilmore 2",
-      "While We're Young",
-      [
-        "The Meyerowitz Stories",
-        "Meyerowitz Stories",
-        "The Meyerowitz Stories: New and Selected",
-        "Yeh Din Ka Kissa"
-      ],
-      "Flirting with Disaster",
-      "School for Scoundrels",
-      "Brad's Status",
-      "If Lucy Fell",
-      "Next of Kin",
-      "I'm Still Here",
-      "Stella",
-      "Your Friends & Neighbors",
-      [
-        "The Suburbans",
-        "Suburbans"
-      ],
-      "Permanent Midnight",
-      "Zero Effect",
-      "Hot Pursuit",
-      "Pauly Shore Is Dead",
-      "Confessions of an Action Star",
-      "Black and White",
-      "Dear Santa",
-      "Highway to Hell",
-      "Fresh Horses",
-      "Nutcrackers",
-      [
-        "Have a Good Trip: Adventures in Psychedelics",
-        "Have a Good Trip",
-        "Adventures in Psychedelics"
-      ],
-      [
-        "The Marc Pease Experience",
-        "Marc Pease Experience"
-      ],
-      [
-        "The Nutt House",
-        "Nutt House",
-        "Nutty Nut",
-        "The Nutty Nut"
-      ],
-      [
-        "The Complete Master Works",
-        "Complete Master Works"
-      ],
-      "The Dink",
-      "That's Adequate",
-      [
-        "Danny Roane: First Time Director",
-        "Danny Roane",
-        "First Time Director"
-      ],
-      "A Matter of Time",
-      [
-        "Run Ronnie Run!",
-        "Run Ronnie Run"
-      ],
-      [
-        "The Independent",
-        "Independent"
-      ],
-      [
-        "Zoolander: Super Model",
-        "Super Model"
-      ],
-      "Working Tra$h"
+      "'Arry and Bert",
+      "Diesel 10",
+      "Splatter",
+      "Dodge",
+      "Splatter and Dodge",
+      "Salty",
+      "Dennis",
+      "Paxton",
+      "Norman",
+      "Sidney",
+      "Den",
+      "Dart",
+      "Flynn",
+      "Philip",
+      "Ulli",
+      "Hugo",
+      "Frankie",
+      "Fernando",
+      "Natalie",
+      "Shankar",
+      "Noor Jehan",
+      "Stafford",
+      "Gustavo",
+      "Kenji",
+      "Freddie",
+      "Smudger",
+      "Bertram",
+      "Mighty Mac",
+      "Proteus",
+      "Victor",
+      "Luke",
+      "Millie",
+      "Kana"
     ],
     "reject": [
-      "Heartbreakers"
+      "Thomas",
+      "Thomas the Tank Engine",
+      "Annie",
+      "Clarabel",
+      "Annie and Clarabel",
+      "Henrietta",
+      "Bertie",
+      "Harold",
+      "Terence",
+      "Trevor",
+      "Cranky",
+      "Toad",
+      "Troublesome Trucks",
+      "Fat Controller",
+      "Sir Topham Hatt",
+      "Bulgy",
+      "Butch",
+      "Kevin",
+      "Jack",
+      "Alfie",
+      "Percy Pig",
+      "Chuggington",
+      "Wilson",
+      "Brewster",
+      "Ivor the Engine"
     ],
-    "explanation": "68 answers, including Night at the Museum, Empire of the Sun, Tropic Thunder, Night at the Museum: Battle of the Smithsonian, Meet the Parents, Meet the Fockers.",
-    "source": "https://en.wikipedia.org/wiki/Ben_Stiller_filmography",
-    "bankId": "actor-ben-stiller",
-    "ease": 38.3
+    "explanation": "Percy, Gordon, James, Henry, Edward, Toby, Emily, Diesel and Duck are all engines on Sodor.",
+    "source": "https://en.wikipedia.org/wiki/List_of_The_Railway_Series_and_Thomas_%26_Friends_characters",
+    "bankId": "open-engine-in-thomas-and-friends-not-thomas",
+    "ease": 46.3
   },
   {
     "id": "2026-12-21-r15",
     "date": "2026-12-21",
     "round": 15,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country the Douro flows through",
+    "category": "everyday life",
+    "question": "A university degree, by its letters",
     "answers": [
+      "BA",
       [
-        "Spain",
-        "ES",
-        "Kingdom of Spain",
-        "ESP"
+        "BSc",
+        "BS"
       ],
+      "MA",
+      "MSc",
       [
-        "Portugal",
-        "República Portuguesa",
-        "POR",
-        "Portuguese Republic",
-        "PT",
-        "PRT"
-      ]
+        "PhD",
+        "DPhil"
+      ],
+      "MBA",
+      "LLB",
+      "LLM",
+      "MEng",
+      "BEng",
+      "MPhil",
+      "MD",
+      [
+        "MBBS",
+        "MBChB",
+        "BMBS",
+        "BM BCh",
+        "MB ChB",
+        "MB BS"
+      ],
+      "BDS",
+      "BVSc",
+      "BMus",
+      "MMus",
+      "BEd",
+      "MEd",
+      "EdD",
+      "MRes",
+      "MMath",
+      "MChem",
+      "MPhys",
+      "MSci",
+      "MBiol",
+      "MPharm",
+      "BArch",
+      "MArch",
+      "BFA",
+      "MFA",
+      "DSc",
+      "DLitt",
+      "LLD",
+      "DD",
+      "BD",
+      "BTh",
+      [
+        "BN",
+        "BNurs"
+      ],
+      "BSW",
+      "MSW",
+      "MPA",
+      "MPP",
+      "MLitt",
+      "BPhil",
+      "FdA",
+      "FdSc",
+      "BBA",
+      "MPH",
+      "DClinPsy",
+      "DBA",
+      "BCL",
+      "MSt",
+      "MJur",
+      "EngD",
+      "BMedSci",
+      "MChiro",
+      "MSocSci",
+      "BSocSci",
+      "MTh",
+      "ThD",
+      "MDiv",
+      "BVM&S",
+      "BVetMed",
+      "MDes",
+      "BDes",
+      "MComp",
+      "MS",
+      "MCh",
+      "DM",
+      "DMus",
+      "AB",
+      "JD",
+      "DDS",
+      "DVM",
+      "PsyD",
+      "BSN",
+      "MSN",
+      "DNP",
+      "PharmD",
+      "MLA",
+      "MLIS"
     ],
-    "explanation": "Spain and Portugal.",
-    "source": "https://en.wikipedia.org/wiki/Douro",
-    "bankId": "river-douro",
-    "ease": 33.3
+    "reject": [
+      "GCSE",
+      "BTEC",
+      "PGCE",
+      "NVQ",
+      "HND",
+      "HNC",
+      "OBE",
+      "MBE",
+      "CBE",
+      "UCAS",
+      "IB",
+      "AS level",
+      "A level"
+    ],
+    "explanation": "BA, BSc, MA, MSc, PhD, MBA, LLB and MEng are all degrees.",
+    "source": "https://en.wikipedia.org/wiki/British_degree_abbreviations",
+    "bankId": "open-university-degree-by-its-letters",
+    "ease": 40.3
   },
   {
     "id": "2026-12-21-r16",
     "date": "2026-12-21",
     "round": 16,
     "difficulty": "brutal",
-    "category": "ideas & mind",
-    "question": "One of the four humours of ancient medicine",
+    "category": "maths & logic",
+    "question": "A two-digit prime that's still prime reversed",
     "answers": [
-      "Blood",
-      "Phlegm",
-      "Yellow bile",
-      "Black bile"
+      "11",
+      "13",
+      "17",
+      "31",
+      "37",
+      "71",
+      "73",
+      "79",
+      "97"
     ],
-    "explanation": "Blood, yellow bile, black bile and phlegm.",
-    "source": "https://en.wikipedia.org/wiki/Humorism",
-    "bankId": "hand-one-of-the-four-humours-of-ancient-medicine",
-    "ease": 31.7
+    "reject": [
+      "19",
+      "23",
+      "29",
+      "41",
+      "43",
+      "47",
+      "53",
+      "59",
+      "61",
+      "67",
+      "83",
+      "89"
+    ],
+    "explanation": "11, 13, 17, 31, 37, 71, 73, 79 and 97 (19 fails: 91 is 7 × 13).",
+    "source": "https://oeis.org/A007500",
+    "bankId": "open-two-digit-prime-thats-still-prime-reversed",
+    "ease": 38.8
   },
   {
     "id": "2026-12-21-r17",
     "date": "2026-12-21",
     "round": 17,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Eminem",
+    "category": "sport & games",
+    "question": "A position in rugby union",
     "answers": [
-      "The Eminem Show",
       [
-        "The Slim Shady LP",
-        "Sinister",
-        "Rockstar",
-        "Tony Moreno",
-        "Kountry Boi Charm"
+        "Prop",
+        "Loosehead prop",
+        "Tighthead prop",
+        "Loosehead",
+        "Tighthead"
       ],
-      "Relapse",
+      "Hooker",
       [
-        "The Marshall Mathers LP",
-        "Marshall Mathers LP"
-      ],
-      "Encore",
-      "Recovery",
-      "Infinite",
-      "The Marshall Mathers LP 2",
-      "Music to Be Murdered By",
-      "Revival",
-      "Kamikaze",
-      [
-        "Curtain Call: The Hits",
-        "Curtain Call",
-        "The Hits"
+        "Lock",
+        "Second row"
       ],
       [
-        "The Death of Slim Shady",
-        "The Death of Slim Shady (Coup de Grâce)"
+        "Flanker",
+        "Wing forward",
+        "Openside flanker",
+        "Blindside flanker",
+        "Openside",
+        "Blindside",
+        "Breakaway"
       ],
-      "Straight from the Lab",
-      "The Singles",
-      "Curtain Call 2",
-      "Anger Management Tour",
-      "All Access Europe",
-      "Fucking Yzarc",
       [
-        "Eminem Presents: The Anger Management Tour",
-        "Eminem Presents the Anger Management Tour",
-        "Eminem Presents",
-        "The Anger Management Tour"
-      ]
+        "Number eight",
+        "Number 8",
+        "No. 8",
+        "Eightman"
+      ],
+      [
+        "Scrum-half",
+        "Halfback"
+      ],
+      [
+        "Fly-half",
+        "Outside half",
+        "Stand-off",
+        "Out-half",
+        "First five-eighth",
+        "Five-eighth"
+      ],
+      [
+        "Centre",
+        "Inside centre",
+        "Outside centre",
+        "Second five-eighth",
+        "Center"
+      ],
+      [
+        "Wing",
+        "Winger",
+        "Wing three-quarter"
+      ],
+      "Full-back",
+      "Front row",
+      [
+        "Back row",
+        "Loose forward"
+      ],
+      "Three-quarter",
+      "Back three"
     ],
-    "explanation": "20 answers, including The Eminem Show, The Slim Shady LP, Relapse, The Marshall Mathers LP, Encore, Recovery.",
-    "source": "https://en.wikipedia.org/wiki/Eminem_discography",
-    "bankId": "album-eminem",
-    "ease": 25
+    "reject": [
+      "Striker",
+      "Goalkeeper",
+      "Quarterback",
+      "Scrum",
+      "Tackle",
+      "Sweeper",
+      "Midfielder",
+      "Defender",
+      "Forward",
+      "Back",
+      "Wicketkeeper"
+    ],
+    "explanation": "The 15 positions are prop, hooker, lock, flanker, number eight, scrum-half, fly-half, centre, wing and full-back.",
+    "source": "https://en.wikipedia.org/wiki/Rugby_union_positions",
+    "bankId": "open-position-in-rugby-union",
+    "ease": 34.3
   },
   {
     "id": "2026-12-21-r18",
     "date": "2026-12-21",
     "round": 18,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders Kansas",
+    "category": "science & body",
+    "question": "A layer of the atmosphere",
     "answers": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere",
+      "Exosphere",
+      "Ionosphere",
       [
-        "Colorado",
-        "CO",
-        "Centennial State",
-        "Colo.",
-        "State of Colorado",
-        "US-CO"
+        "Ozone layer",
+        "Ozonosphere"
       ],
+      "Homosphere",
+      "Heterosphere",
+      "Tropopause",
+      "Stratopause",
+      "Mesopause",
+      "Thermopause",
       [
-        "Missouri",
-        "MO",
-        "Mo.",
-        "State of Missouri",
-        "The Show Me State",
-        "US-MO"
+        "Boundary layer",
+        "Planetary boundary layer"
       ],
-      [
-        "Oklahoma",
-        "Oklahoma Territory",
-        "OK",
-        "Okla.",
-        "Sooner State",
-        "State of Oklahoma",
-        "The Sooner State",
-        "Territory of Oklahoma",
-        "Ekelahema",
-        "Ogalahoma",
-        "Oklahumma",
-        "Uukaalaasuumaa",
-        "US-OK"
-      ],
-      [
-        "Nebraska",
-        "Cornhusker State",
-        "Neb.",
-        "Nebr.",
-        "State of Nebraska",
-        "US-NE",
-        "NE"
-      ]
+      "Turbopause"
     ],
-    "explanation": "Colorado, Missouri, Oklahoma and Nebraska.",
-    "source": "https://en.wikipedia.org/wiki/Kansas",
-    "bankId": "us-border-kansas",
-    "ease": 18.3
+    "reject": [
+      "Magnetosphere",
+      "Kármán line",
+      "Van Allen belt",
+      "Biosphere",
+      "Lithosphere",
+      "Hydrosphere",
+      "Crust",
+      "Jet stream"
+    ],
+    "explanation": "From the ground up: troposphere, stratosphere (with the ozone layer), mesosphere, thermosphere, exosphere.",
+    "source": "https://scied.ucar.edu/learning-zone/atmosphere/layers-earths-atmosphere",
+    "bankId": "open-layer-of-the-atmosphere",
+    "ease": 30.8
   },
   {
     "id": "2026-12-21-r19",
     "date": "2026-12-21",
     "round": 19,
     "difficulty": "brutal",
-    "category": "science",
-    "question": "A Space Shuttle orbiter that flew in space",
+    "category": "people & history",
+    "question": "A war named after how long it lasted",
     "answers": [
-      "Atlantis",
-      "Columbia",
-      "Challenger",
-      "Discovery",
-      "Endeavour"
+      [
+        "Hundred Years' War",
+        "100 Years War"
+      ],
+      [
+        "Thirty Years' War",
+        "30 Years War"
+      ],
+      [
+        "Seven Years' War",
+        "7 Years War"
+      ],
+      [
+        "Eighty Years' War",
+        "80 Years War"
+      ],
+      [
+        "Six-Day War",
+        "6 Day War"
+      ],
+      "Nine Years' War",
+      "Thirteen Years' War",
+      "Thousand Days' War",
+      "Seven Weeks' War",
+      "Five-Day War",
+      "Twelve-Day War",
+      [
+        "Hundred Hours' War",
+        "Hundred Hour War",
+        "100 Hour War"
+      ],
+      [
+        "Fifteen Years' War",
+        "Long Turkish War"
+      ],
+      "Northern Seven Years' War",
+      "Ten Years' War",
+      "Eleven Years' War",
+      "Forty Years' War",
+      [
+        "Hundred Days",
+        "Hundred Days Offensive"
+      ],
+      "Six Days' Campaign",
+      "Long War",
+      "Three Days' War"
     ],
     "reject": [
-      "Enterprise",
-      "Apollo"
+      "World War",
+      "Cold War",
+      "Thirteen Days",
+      "Hundred Days War of 1066",
+      "Forty-Five"
     ],
-    "explanation": "Columbia, Challenger, Discovery, Atlantis and Endeavour. Enterprise never reached space.",
-    "source": "https://en.wikipedia.org/wiki/Space_Shuttle_orbiter",
-    "bankId": "hand-space-shuttle-orbiter-that-flew-in-space",
-    "ease": 13.3
+    "explanation": "The Hundred Years' War (which actually lasted 116 years), the Thirty Years' War, the Seven Years' War and the Six-Day War are all named for their length.",
+    "source": "https://en.wikipedia.org/wiki/Hundred_Years'_War",
+    "bankId": "open-war-named-after-how-long-it-lasted",
+    "ease": 24.3
   },
   {
     "id": "2026-12-21-r20",
     "date": "2026-12-21",
     "round": 20,
     "difficulty": "brutal",
-    "category": "words",
-    "question": "One of Enid Blyton's Famous Five",
+    "category": "animals & nature",
+    "question": "A breed of rabbit",
     "answers": [
-      "Julian",
-      "Anne",
-      "Dick",
       [
-        "George",
-        "Georgina"
+        "Lop",
+        "Lop-eared",
+        "Lop ear"
+      ],
+      "Mini Lop",
+      "Holland Lop",
+      "French Lop",
+      "English Lop",
+      "Dwarf Lop",
+      "Cashmere Lop",
+      [
+        "Lionhead",
+        "Lionhead lop"
       ],
       [
-        "Timmy",
-        "Timmy the dog"
-      ]
+        "Netherland Dwarf",
+        "Dwarf rabbit",
+        "Dwarf"
+      ],
+      [
+        "Rex",
+        "Mini Rex"
+      ],
+      [
+        "Angora",
+        "English Angora"
+      ],
+      "Dutch",
+      "Flemish Giant",
+      [
+        "Continental Giant",
+        "Giant rabbit"
+      ],
+      "Himalayan",
+      "Harlequin",
+      "Californian",
+      [
+        "New Zealand",
+        "New Zealand White"
+      ],
+      "Chinchilla",
+      "Belgian Hare",
+      "English Spot",
+      "Polish",
+      "Havana",
+      "Silver Fox",
+      [
+        "Hotot",
+        "Dwarf Hotot"
+      ],
+      "Jersey Wooly",
+      "Thrianta",
+      "Tan",
+      "Satin",
+      "Beveren",
+      "Champagne d'Argent",
+      "Lionlop",
+      "Alaska",
+      "Altex",
+      "American",
+      "American Fuzzy Lop",
+      "American Sable",
+      "Argente Bleu",
+      "Argente Clair",
+      "Argente Noir",
+      "Argente St Hubert",
+      "Armenian Marder",
+      "Astrex",
+      "Aurora Negro",
+      "Baladi Black",
+      "Baladi Red",
+      "Baladi White",
+      "Bauscat",
+      "Große Weißgrannen",
+      "Blanc de Bouscat",
+      "Blanc de Hotot",
+      "Blanc de Popielno",
+      "Blanc de Termonde",
+      "Blue of Ham",
+      "Blue of Sint-Niklaas",
+      "Bourbonnais Grey",
+      "Brazilian",
+      "British Giant",
+      "Brown Chestnut of Lorraine",
+      "Caldes",
+      "Carmagnola Grey",
+      "Chaudry",
+      "Cinnamon",
+      "Continental Giant Coloured",
+      "Continental Giant White",
+      "Cuban Brown",
+      "Czech Red",
+      "Czech Spot",
+      "Czech White",
+      "Dalmatian",
+      "Deilenaar",
+      "Enderby Island",
+      "Fauve de Bourgogne",
+      "Florida White",
+      "French Angora",
+      "Gabali",
+      "German Angora",
+      "German Lop",
+      "Giant Angora",
+      "Giant Havana",
+      "Giant Marburger",
+      "Giant Silver",
+      "Giant Smoke Pearl",
+      "Giza White",
+      "Golden Glavcot",
+      "Gotland",
+      "Gouwenaar",
+      "Grey Pearl of Halle",
+      "Güzelçamlı",
+      "Harlequin Rex",
+      "Hulstlander",
+      "Hungarian Giant",
+      "Isabella",
+      "Kabyle",
+      "Liptov Baldspotted Rabbit",
+      "Lynx",
+      "Mecklenburger Piebald",
+      "Meissner Lop",
+      "Mellerud rabbit",
+      "Miniature Cashmere Lop",
+      "Miniature Lion Lop",
+      "Miniature Papillon",
+      "Moshtohor",
+      "Nitransky",
+      "Opossum",
+      "Orange",
+      "Ørestad",
+      "Palomino",
+      "Pannon White",
+      "Perlfee",
+      "Pointed Beveren",
+      "Rhinelander",
+      "SA Phendula",
+      "San Juan",
+      "Satin Angora",
+      "Siamese Sable",
+      "Siberian",
+      "Silver Marten",
+      "Simenwar",
+      "Slovenian Rabbit",
+      "Smoke Pearl",
+      "Spanish Giant",
+      "Squirrel",
+      "Stone rabbit",
+      "Sussex",
+      "Swedish Fur",
+      "Swiss Fox",
+      "Tadla",
+      "Tax-Xiber",
+      "Teddy Dwarf",
+      "Teddy Lop",
+      "Thuringer",
+      "Tri-Colour Dutch",
+      "Tri-Colour English",
+      "Trønder",
+      "V-line",
+      "Velveteen Lop",
+      "Vienna Coloured",
+      "Vienna White",
+      "Wheaten",
+      "Wheaten Lynx",
+      "White Country",
+      "Zemmouri",
+      "Zika",
+      "Blue Imperial",
+      "New Zealand red"
     ],
-    "explanation": "Julian, Dick, Anne, George and Timmy the dog.",
-    "source": "https://en.wikipedia.org/wiki/The_Famous_Five_(novel_series)",
-    "bankId": "hand-one-of-enid-blytons-famous-five",
-    "ease": 11.7
+    "reject": [
+      "Hare",
+      "Jackrabbit",
+      "Bunny",
+      "Wild rabbit",
+      "Cottontail",
+      "Easter bunny",
+      "Pika",
+      "Bugs Bunny",
+      "Peter Rabbit",
+      "Doe",
+      "Buck",
+      "Kit"
+    ],
+    "explanation": "Lop, Lionhead, Netherland Dwarf, Rex, Angora, Dutch and Flemish Giant are all rabbit breeds.",
+    "source": "https://en.wikipedia.org/wiki/List_of_rabbit_breeds",
+    "bankId": "open-breed-of-rabbit",
+    "ease": 20
   }
 ]

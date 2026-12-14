@@ -5,750 +5,1361 @@
     "round": 1,
     "difficulty": "easy",
     "category": "food & drink",
-    "question": "An ingredient in a BLT",
+    "question": "A fruit whose name ends in 'berry'",
     "answers": [
-      "Tomato",
-      "Lettuce",
-      "Bacon"
+      "Strawberry",
+      "Raspberry",
+      "Blueberry",
+      "Blackberry",
+      "Cranberry",
+      "Gooseberry",
+      "Elderberry",
+      "Mulberry",
+      "Boysenberry",
+      "Loganberry",
+      "Cloudberry",
+      [
+        "Lingonberry",
+        "Cowberry"
+      ],
+      "Huckleberry",
+      "Bilberry",
+      "Whortleberry",
+      "Tayberry",
+      "Dewberry",
+      "Bearberry",
+      "Barberry",
+      "Juniper berry",
+      [
+        "Goji berry",
+        "Wolfberry",
+        "Goji"
+      ],
+      [
+        "Acai berry",
+        "Acai"
+      ],
+      "Salmonberry",
+      "Thimbleberry",
+      "Wineberry",
+      "Hackberry",
+      [
+        "Serviceberry",
+        "Juneberry",
+        "Saskatoon berry"
+      ],
+      [
+        "Chokeberry",
+        "Aronia berry"
+      ],
+      "Snowberry",
+      "Crowberry",
+      "Marionberry",
+      "Olallieberry",
+      "Youngberry",
+      "Jostaberry",
+      [
+        "Honeyberry",
+        "Haskap berry"
+      ],
+      "Sea buckthorn berry",
+      "Partridgeberry",
+      "Bayberry",
+      "Buffaloberry",
+      "Silverberry",
+      "Hawthorn berry",
+      [
+        "Rowanberry",
+        "Rowan berry"
+      ],
+      "Holly berry",
+      "Mistletoe berry",
+      [
+        "Goldenberry",
+        "Golden berry",
+        "Cape gooseberry"
+      ],
+      "Checkerberry",
+      "Teaberry",
+      "Dogberry",
+      "Nannyberry",
+      "Sugarberry",
+      "Bunchberry",
+      "Miracle berry",
+      "Inkberry",
+      "Baneberry",
+      "Coffeeberry",
+      "Dangleberry",
+      "Pokeberry",
+      "Bramble berry",
+      "Blue honeysuckle berry"
     ],
     "reject": [
-      "Ham",
-      "Cheese"
+      "Cherry",
+      "Blackcurrant",
+      "Redcurrant",
+      "Grape",
+      "Banana",
+      "Sloe",
+      "Kiwi"
     ],
-    "explanation": "Bacon, lettuce and tomato.",
-    "source": "https://en.wikipedia.org/wiki/BLT",
-    "bankId": "hand-ingredient-in-a-blt",
-    "ease": 97.3
+    "explanation": "Strawberry, raspberry, blueberry, blackberry, cranberry and gooseberry come first; elderberry, mulberry and loganberry are harder.",
+    "source": "https://en.wikipedia.org/wiki/Berry",
+    "bankId": "open-fruit-whose-name-ends-in-berry",
+    "ease": 95.5
   },
   {
     "id": "2026-12-19-r02",
     "date": "2026-12-19",
     "round": 2,
     "difficulty": "easy",
-    "category": "books",
-    "question": "A book by Roald Dahl",
+    "category": "animals & nature",
+    "question": "A kind of snake",
     "answers": [
-      "Charlie and the Chocolate Factory",
-      "Matilda",
-      "The Witches",
       [
-        "Fantastic Mr Fox",
-        "Fantastic Mr. Fox"
-      ],
-      "The BFG",
-      "Charlie and the Great Glass Elevator",
-      [
-        "The Twits",
-        "Twits"
-      ],
-      "James and the Giant Peach",
-      [
-        "Danny, the Champion of the World",
-        "Danny the Champion of the World"
-      ],
-      "George's Marvellous Medicine",
-      [
-        "Boy",
-        "Boy: Tales of Childhood"
+        "Cobra",
+        "Indian cobra",
+        "Spitting cobra",
+        "Egyptian cobra"
       ],
       [
-        "The Magic Finger",
-        "The Magic Fingers",
-        "The Almost Ducks"
-      ],
-      "The Wonderful Story of Henry Sugar and Six More",
-      "The Enormous Crocodile",
-      "Revolting Rhymes",
-      "My Uncle Oswald",
-      "Esio Trot",
-      "Going Solo",
-      "The Landlady",
-      "The Giraffe and the Pelly and Me",
-      "Tales of the Unexpected",
-      "The Great Automatic Grammatizator",
-      "Kiss Kiss",
-      "Lamb to the Slaughter",
-      [
-        "Man from the South",
-        "Collector's Item"
+        "King cobra",
+        "Hamadryad"
       ],
       [
-        "The Minpins",
-        "Billy and the Minpins"
+        "Python",
+        "Ball python",
+        "Royal python",
+        "Reticulated python",
+        "Burmese python",
+        "Rock python",
+        "Carpet python",
+        "Green tree python"
       ],
       [
-        "Someone like You",
-        "Someone Like You"
+        "Boa constrictor",
+        "Boa",
+        "Red-tailed boa",
+        "Emerald tree boa",
+        "Rainbow boa"
       ],
       [
-        "Genesis and Catastrophe: A True Story",
-        "A Fine Son",
-        "Genesis and Catastrophe",
-        "A True Story"
-      ],
-      "Skin",
-      "Dirty Beasts",
-      [
-        "Over to You: Ten Stories of Flyers and Flying",
-        "Over to You",
-        "Ten Stories of Flyers and Flying"
-      ],
-      "Dip in the Pool",
-      [
-        "Mrs. Bixby and the Colonel's Coat",
-        "Mrs Bixby and the Colonel's Coat"
+        "Anaconda",
+        "Green anaconda",
+        "Yellow anaconda"
       ],
       [
-        "The Way Up to Heaven",
-        "Going Up"
+        "Rattlesnake",
+        "Diamondback",
+        "Western diamondback",
+        "Eastern diamondback",
+        "Timber rattlesnake"
       ],
       [
-        "The Hitch-Hiker",
-        "The Hitchhiker"
+        "Viper",
+        "Pit viper",
+        "Gaboon viper",
+        "Russell's viper",
+        "Saw-scaled viper",
+        "Horned viper",
+        "Eyelash viper"
       ],
-      "Two Fables",
       [
-        "Some Time Never: A Fable for Supermen",
-        "Some Time Never",
-        "A Fable for Supermen"
+        "Adder",
+        "Common European adder"
       ],
-      "More Tales of the Unexpected",
-      "Switch Bitch",
-      "Edward the Conqueror",
-      "Taste",
       [
-        "Nunc Dimittis",
-        "The Devious Bachelor"
+        "Black mamba",
+        "Mamba"
       ],
-      "Skin and Other Stories",
-      "The Honeys",
-      "Galloping Foxley",
-      "Parson's Pleasure",
-      "Poison",
-      "The Great Switcheroo",
-      "The Last Act",
-      "The Wonderful Story of Henry Sugar",
-      "The Visitor",
-      "Georgy Porgy",
-      "The Bookseller",
-      "The Mildenhall Treasure",
-      "Beware of the Dog",
-      "Bitch",
-      "Mr. Botibol",
-      "Neck",
-      "Pig",
-      "Roald Dahl's Guide to Railway Safety",
-      "Royal Jelly",
-      "My Lady Love, My Dove",
+      "Green mamba",
+      "Grass snake",
+      "Smooth snake",
+      "Corn snake",
+      "Milk snake",
       [
-        "Vengeance Is Mine Inc.",
-        "Vengeance is Mine Inc."
+        "King snake",
+        "Kingsnake"
       ],
-      "William and Mary",
-      "Br-r-r-!"
+      "Garter snake",
+      [
+        "Sea snake",
+        "Yellow-bellied sea snake"
+      ],
+      [
+        "Taipan",
+        "Inland taipan",
+        "Coastal taipan",
+        "Fierce snake"
+      ],
+      [
+        "Krait",
+        "Banded krait"
+      ],
+      "Coral snake",
+      [
+        "Cottonmouth",
+        "Water moccasin"
+      ],
+      "Copperhead",
+      "Sidewinder",
+      "Boomslang",
+      "Bushmaster",
+      "Fer-de-lance",
+      "Tiger snake",
+      [
+        "Brown snake",
+        "Eastern brown snake"
+      ],
+      "Death adder",
+      "Puff adder",
+      [
+        "Rat snake",
+        "Black rat snake"
+      ],
+      [
+        "Hognose snake",
+        "Hognose"
+      ],
+      "Asp",
+      [
+        "Tree snake",
+        "Brown tree snake"
+      ],
+      "Vine snake",
+      "Flying snake",
+      "Water snake",
+      "Whip snake",
+      "Racer",
+      "Gopher snake",
+      "Bull snake",
+      "Egg-eating snake",
+      [
+        "Blind snake",
+        "Worm snake",
+        "Thread snake"
+      ],
+      "Wolf snake",
+      "Cat snake",
+      "Mangrove snake",
+      "Keelback",
+      [
+        "Ringneck snake",
+        "Ring-necked snake"
+      ],
+      "Rinkhals",
+      [
+        "Twig snake",
+        "Bird snake"
+      ],
+      "Sunbeam snake",
+      "File snake",
+      "Wart snake",
+      "Shieldtail",
+      "Sand boa",
+      "Rubber boa",
+      "Dice snake",
+      "Aesculapian snake",
+      "Habu",
+      "Lancehead",
+      "Jararaca",
+      "Mojave rattlesnake",
+      "Massasauga",
+      "Pygmy rattlesnake",
+      "Indigo snake",
+      "Red-bellied black snake",
+      [
+        "Mulga snake",
+        "King brown"
+      ],
+      "Dugite",
+      "Copperhead (Australian)",
+      "Bandy-bandy",
+      "Kukri snake",
+      "Cantil",
+      "Titanoboa",
+      "Common adder",
+      "Desert death adder",
+      "Horned adder",
+      "Long-nosed adder",
+      "Many-horned adder",
+      "Mountain adder",
+      "Mud adder",
+      "Namaqua dwarf adder",
+      "Peringuey's adder",
+      "African puff adder",
+      "Rhombic night adder",
+      "Sand adder",
+      "Dwarf sand adder",
+      "Namib dwarf sand adder",
+      "Water adder",
+      "Bolivian anaconda",
+      "De Schauensee's anaconda",
+      "Arafura file snake",
+      "European asp",
+      "Egyptian asp",
+      "African beaked snake",
+      "Black-headed snake",
+      "Mexican black kingsnake",
+      "Black snake",
+      "Brahminy blind snake",
+      "Texas blind snake",
+      "Western blind snake",
+      "Abaco Island boa",
+      "Amazon tree boa",
+      "Cuban boa",
+      "Dumeril's boa",
+      "Dwarf boa",
+      "Hogg Island boa",
+      "Jamaican boa",
+      "Madagascar ground boa",
+      "Madagascar tree boa",
+      "Puerto Rican boa",
+      "Rosy boa",
+      "Tree boa",
+      "Dwarf beaked snake",
+      "Rufous beaked snake",
+      "Cat-eyed snake",
+      "Banded cat-eyed snake",
+      "Green cat-eyed snake",
+      "Andaman cat snake",
+      "Beddome's cat snake",
+      "Dog-toothed cat snake",
+      "Forsten's cat snake",
+      "Gold-ringed cat snake",
+      "Gray cat snake",
+      "Many-spotted cat snake",
+      "Nicobar cat snake",
+      "Sri Lanka cat snake",
+      "Tawny cat snake",
+      "Chicken snake",
+      "Coachwhip snake",
+      "Andaman cobra",
+      "Arabian cobra",
+      "Asian cobra",
+      "Banded water cobra",
+      "Black-necked cobra",
+      "Black-necked spitting cobra",
+      "Black tree cobra",
+      "Burrowing cobra",
+      "Cape cobra",
+      "Caspian cobra",
+      "Chinese cobra",
+      "Cobra de capello",
+      "Congo water cobra",
+      "Common cobra",
+      "Eastern water cobra",
+      "Equatorial spitting cobra",
+      "False cobra",
+      "False water cobra",
+      "Forest cobra",
+      "Gold tree cobra",
+      "Indochinese spitting cobra",
+      "Javan spitting cobra",
+      "Mandalay cobra",
+      "Monocled cobra",
+      "Monoculate cobra",
+      "Mozambique spitting cobra",
+      "North Philippine cobra",
+      "Nubian spitting cobra",
+      "Philippine cobra",
+      "Red spitting cobra",
+      "Rinkhals cobra",
+      "Shield-nosed cobra",
+      "Sinai desert cobra",
+      "Southern Indonesian spitting cobra",
+      "Southern Philippine cobra",
+      "Southwestern black spitting cobra",
+      "Snouted cobra",
+      "Spectacled cobra",
+      "Storm water cobra",
+      "Thai cobra",
+      "Taiwan cobra",
+      "West African brown spitting cobra",
+      "White-lipped cobra",
+      "Yellow cobra",
+      "Zebra spitting cobra",
+      "Collett's snake",
+      "Congo snake",
+      "American copperhead",
+      "Australian copperhead",
+      "Arizona coral snake",
+      "Beddome's coral snake",
+      "Brazilian coral snake",
+      "Cape coral snake",
+      "Eastern coral snake",
+      "False coral snake",
+      "Harlequin coral snake",
+      "High Woods coral snake",
+      "Malayan long-glanded coral snake",
+      "Texas Coral Snake",
+      "Western coral snake",
+      "South eastern corn snake",
+      "Crowned snake",
+      "Cuban wood snake",
+      "Eastern hognose snake",
+      "Fishing snake",
+      "Golden tree snake",
+      "Indian flying snake",
+      "Moluccan flying snake",
+      "Ornate flying snake",
+      "Paradise flying snake",
+      "Twin-Barred tree snake",
+      "Banded Flying Snake",
+      "Fox snake",
+      "Forest flame snake",
+      "Checkered garter snake",
+      "Common garter snake",
+      "San Francisco garter snake",
+      "Texas garter snake",
+      "Glossy snake",
+      "Cape gopher snake",
+      "Green snake",
+      "Rough green snake",
+      "Smooth green snake",
+      "Ground snake",
+      "Common ground snake",
+      "Three-lined ground snake",
+      "Western ground snake",
+      "Himehabu",
+      "Okinawan habu",
+      "Sakishima habu",
+      "Tokara habu",
+      "Harlequin snake",
+      "Elaps harlequin snake",
+      "Herald snake",
+      "Blonde hognose snake",
+      "Dusty hognose snake",
+      "Jan's hognose snake",
+      "Giant Malagasy hognose snake",
+      "Mexican hognose snake",
+      "Plains hognose snake",
+      "Ringed hognose snake",
+      "South American hognose snake",
+      "Southern hognose snake",
+      "Speckled hognose snake",
+      "Tri-color hognose snake",
+      "Western hognose snake",
+      "Hoop snake",
+      "Ikaheka snake",
+      "Jamaican Tree Snake",
+      "Andrea's keelback",
+      "Asian keelback",
+      "Assam keelback",
+      "Black-striped keelback",
+      "Buff striped keelback",
+      "Burmese keelback",
+      "Checkered keelback",
+      "Common keelback",
+      "Hill keelback",
+      "Himalayan keelback",
+      "Khasi Hills keelback",
+      "Modest keelback",
+      "Nicobar Island keelback",
+      "Nilgiri keelback",
+      "Orange-collared keelback",
+      "Red-necked keelback",
+      "Sikkim keelback",
+      "Speckle-bellied keelback",
+      "Tiger keelback",
+      "Wall's keelback",
+      "White-lipped keelback",
+      "Wynaad keelback",
+      "Yunnan keelback",
+      "California kingsnake",
+      "Desert kingsnake",
+      "Grey-banded kingsnake",
+      "North eastern king snake",
+      "Prairie kingsnake",
+      "Scarlet kingsnake",
+      "Speckled kingsnake",
+      "Blue krait",
+      "Black krait",
+      "Burmese krait",
+      "Ceylon krait",
+      "Indian krait",
+      "Lesser black krait",
+      "Malayan krait",
+      "Many-banded krait",
+      "Northeastern hill krait",
+      "Red-headed krait",
+      "Sind krait",
+      "South Andaman krait",
+      "Suzhen's krait",
+      "Large shield snake",
+      "Common lancehead",
+      "Lyre snake",
+      "Baja California lyresnake",
+      "Central American lyre snake",
+      "Texas lyre snake",
+      "Eastern lyre snake",
+      "Eastern green mamba",
+      "Western green mamba",
+      "Moccasin snake",
+      "Montpellier snake",
+      "Mud snake",
+      "Eastern mud snake",
+      "Western mud snake",
+      "Night snake",
+      "Cat-eyed night snake",
+      "Texas night snake",
+      "Nichell snake",
+      "Narrowhead Garter Snake",
+      "Nose-horned viper",
+      "Rhinoceros viper",
+      "Vipera ammodytes",
+      "Parrot snake",
+      "Mexican parrot snake",
+      "Patchnose snake",
+      "Perrotet's shieldtail snake",
+      "Pine snake",
+      "Pipe snake",
+      "Asian pipe snake",
+      "Dwarf pipe snake",
+      "Red-tailed pipe snake",
+      "African rock python",
+      "Amethystine python",
+      "Angolan python",
+      "Australian scrub python",
+      "Bismarck ringed python",
+      "Black headed python",
+      "Blood python",
+      "Boelen python",
+      "Borneo short-tailed python",
+      "Bredl's python",
+      "Brown water python",
+      "Calabar python",
+      "Western carpet python",
+      "Centralian carpet python",
+      "Coastal carpet python",
+      "Inland carpet python",
+      "Jungle carpet python",
+      "New Guinea carpet python",
+      "Northwestern carpet python",
+      "Southwestern carpet python",
+      "Children's python",
+      "Dauan Island water python",
+      "Desert woma python",
+      "Diamond python",
+      "Flinders python",
+      "Halmahera python",
+      "Indian python",
+      "Indonesian water python",
+      "Macklot's python",
+      "Moluccan python",
+      "Oenpelli python",
+      "Olive python",
+      "Papuan python",
+      "Pygmy python",
+      "Red blood python",
+      "Kayaudi dwarf reticulated python",
+      "Selayer reticulated python",
+      "Rough-scaled python",
+      "Savu python",
+      "Spotted python",
+      "Stimson's python",
+      "Sumatran short-tailed python",
+      "Tanimbar python",
+      "Timor python",
+      "Wetar Island python",
+      "White-lipped python",
+      "Brown white-lipped python",
+      "Northern white-lipped python",
+      "Southern white-lipped python",
+      "Woma python",
+      "Western woma python",
+      "Queen snake",
+      "Bimini racer",
+      "Buttermilk racer",
+      "Eastern racer",
+      "Eastern yellowbelly sad racer",
+      "Mexican racer",
+      "Southern black racer",
+      "Tan racer",
+      "West Indian racer",
+      "Raddysnake",
+      "Southwestern blackhead snake",
+      "Baird's rat snake",
+      "Beauty rat snake",
+      "Great Plains rat snake",
+      "Green rat snake",
+      "Japanese forest rat snake",
+      "Japanese rat snake",
+      "King rat snake",
+      "Mandarin rat snake",
+      "Persian rat snake",
+      "Red-backed rat snake",
+      "Twin-spotted rat snake",
+      "Yellow-striped rat snake",
+      "Manchurian Black Water Snake",
+      "Arizona black rattlesnake",
+      "Aruba rattlesnake",
+      "Chihuahuan ridge-nosed rattlesnake",
+      "Coronado Island rattlesnake",
+      "Durango rock rattlesnake",
+      "Dusky pigmy rattlesnake",
+      "Eastern diamondback rattlesnake",
+      "Grand Canyon rattlesnake",
+      "Great Basin rattlesnake",
+      "Hopi rattlesnake",
+      "Lance-headed rattlesnake",
+      "Long-tailed rattlesnake",
+      "Massasauga rattlesnake",
+      "Mexican green rattlesnake",
+      "Mexican west coast rattlesnake",
+      "Midget faded rattlesnake",
+      "Northern black-tailed rattlesnake",
+      "Oaxacan small-headed rattlesnake",
+      "Rattler",
+      "Red diamond rattlesnake",
+      "Southern Pacific rattlesnake",
+      "Southwestern speckled rattlesnake",
+      "Tancitaran dusky rattlesnake",
+      "Tiger rattlesnake",
+      "Tropical rattlesnake",
+      "Twin-spotted rattlesnake",
+      "Uracoan rattlesnake",
+      "Western diamondback rattlesnake",
+      "Ribbon snake",
+      "Annulated sea snake",
+      "Beaked sea snake",
+      "Dubois's sea snake",
+      "Hardwicke's sea snake",
+      "Hook Nosed Sea Snake",
+      "Olive sea snake",
+      "Pelagic sea snake",
+      "Stoke's sea snake",
+      "Yellow-banded sea snake",
+      "Yellow-lipped sea snake",
+      "Shield-tailed snake",
+      "Colorado desert sidewinder",
+      "Mojave desert sidewinder",
+      "Sonoran sidewinder",
+      "Small-eyed snake",
+      "Brazilian smooth snake",
+      "European smooth snake",
+      "Stiletto snake",
+      "Striped snake",
+      "Japanese striped snake",
+      "Central ranges taipan",
+      "Paupan taipan",
+      "Tentacled snake",
+      "Chappell Island tiger snake",
+      "Common tiger snake",
+      "Down's tiger snake",
+      "Eastern tiger snake",
+      "King Island tiger snake",
+      "Krefft's tiger snake",
+      "Peninsula tiger snake",
+      "Tasmanian tiger snake",
+      "Western tiger snake",
+      "Tigre snake",
+      "Blanding's tree snake",
+      "Blunt-headed tree snake",
+      "Long-nosed tree snake",
+      "Many-banded tree snake",
+      "Northern tree snake",
+      "Trinket snake",
+      "Black-banded trinket snake",
+      "African twig snake",
+      "Twin Headed King Snake",
+      "Asian Vine Snake, Whip Snake",
+      "American Vine Snake",
+      "Mexican vine snake",
+      "Asp viper",
+      "Bamboo viper",
+      "Bluntnose viper",
+      "Brazilian mud Viper",
+      "Burrowing viper",
+      "Bush viper",
+      "Great Lakes bush viper",
+      "Hairy bush viper",
+      "Nitsche's bush viper",
+      "Rough-scaled bush viper",
+      "Spiny bush viper",
+      "Carpet viper",
+      "Crossed viper",
+      "Cyclades blunt-nosed viper",
+      "False horned viper",
+      "Fea's viper",
+      "Hognosed viper",
+      "Horned desert viper",
+      "Jumping viper",
+      "Kaznakov's viper",
+      "Leaf-nosed viper",
+      "Leaf viper",
+      "Levant viper",
+      "Long-nosed viper",
+      "McMahon's viper",
+      "Mole viper",
+      "Palestine viper",
+      "Pallas' viper",
+      "Palm viper",
+      "Amazonian palm viper",
+      "Black-speckled palm-pitviper",
+      "Eyelash palm-pitviper",
+      "Green palm viper",
+      "Mexican palm-pitviper",
+      "Guatemalan palm viper",
+      "Honduran palm viper",
+      "Siamese palm viper",
+      "Side-striped palm-pitviper",
+      "Yellow-lined palm viper",
+      "Banded pitviper",
+      "Bamboo pitviper",
+      "Barbour's pit viper",
+      "Black-tailed horned pit viper",
+      "Bornean pitviper",
+      "Brongersma's pitviper",
+      "Brown spotted pitviper",
+      "Cantor's pitviper",
+      "Elegant pitviper",
+      "Eyelash pit viper",
+      "Fan-Si-Pan horned pitviper",
+      "Flat-nosed pitviper",
+      "Godman's pit viper",
+      "Green tree pit viper",
+      "Habu pit viper",
+      "Hagen's pitviper",
+      "Horseshoe pitviper",
+      "Jerdon's pitviper",
+      "Kanburian pit viper",
+      "Kaulback's lance-headed pitviper",
+      "Kham Plateau pitviper",
+      "Large-eyed pitviper",
+      "Malabar rock pitviper",
+      "Malayan pit viper",
+      "Mangrove pit viper",
+      "Mangshan pitviper",
+      "Motuo bamboo pitviper",
+      "Nicobar bamboo pitviper",
+      "Philippine pitviper",
+      "Pointed-scaled pit viper",
+      "Red-tailed bamboo pitviper",
+      "Schultze's pitviper",
+      "Stejneger's bamboo pitviper",
+      "Sri Lankan pit viper",
+      "Temple pit viper",
+      "Tibetan bamboo pitviper",
+      "Tiger pit viper",
+      "Undulated pit viper",
+      "Wagler's pit viper",
+      "Wirot's pit viper",
+      "Portuguese viper",
+      "Sand viper",
+      "Schlegel's viper",
+      "Sedge viper",
+      "Sharp-nosed viper",
+      "Snorkel viper",
+      "Temple viper",
+      "Tree viper",
+      "Chinese tree viper",
+      "Guatemalan tree viper",
+      "Hutton's tree viper",
+      "Indian tree viper",
+      "Large-scaled tree viper",
+      "Malcolm's tree viper",
+      "Nitsche's tree viper",
+      "Pope's tree viper",
+      "Rough-scaled tree viper",
+      "Rungwe tree viper",
+      "Sumatran tree viper",
+      "White-lipped tree viper",
+      "Ursini's viper",
+      "Western hog-nosed viper",
+      "Bocourt's water snake",
+      "Northern water snake",
+      "Long-nosed whip snake",
+      "African wolf snake",
+      "Barred wolf snake",
+      "Common worm snake",
+      "Longnosed worm snake",
+      "Zebra snake"
     ],
     "reject": [
-      "Mathilda"
+      "Slow worm",
+      "Slowworm",
+      "Eel",
+      "Moray eel",
+      "Worm",
+      "Earthworm",
+      "Lizard",
+      "Glass lizard",
+      "Legless lizard",
+      "Caecilian",
+      "Basilisk",
+      "Nagini",
+      "Kaa",
+      "Snake",
+      "Lamprey"
     ],
-    "explanation": "65 answers, including Charlie and the Chocolate Factory, Matilda, The Witches, Fantastic Mr Fox, The BFG, Charlie and the Great Glass Elevator.",
-    "source": "https://en.wikipedia.org/wiki/Roald_Dahl_bibliography",
-    "bankId": "author-roald-dahl",
-    "ease": 93.3
+    "explanation": "Cobra, python, rattlesnake, anaconda, adder and black mamba all count; a slow worm is a legless lizard, not a snake.",
+    "source": "https://en.wikipedia.org/wiki/List_of_snakes_by_common_name",
+    "bankId": "open-kind-of-snake",
+    "ease": 91.8
   },
   {
     "id": "2026-12-19-r03",
     "date": "2026-12-19",
     "round": 3,
     "difficulty": "easy",
-    "category": "words",
-    "question": "A country where English is an official language",
+    "category": "sport & games",
+    "question": "A water sport",
     "answers": [
+      "Swimming",
+      "Diving",
+      "Surfing",
+      "Water polo",
       [
-        "India",
-        "Hindustan",
-        "Bharat",
-        "Bharata",
-        "Tianzhu",
-        "Hindoostan",
-        "Al Hind",
-        "IN",
-        "IND",
-        "Bharatvarsh",
-        "Tenjiku",
-        "Bharat Ganarajya",
-        "Indostan",
-        "Republic of India"
+        "Rowing",
+        "Sculling"
       ],
       [
-        "Australia",
-        "Aussieland",
-        "New Hollandia",
-        "Stralia",
-        "The Commonwealth of Australia",
-        "Down Under",
-        "Oz",
-        "Stria",
-        "Commonwealth of Australia",
-        "New Holland",
-        "Straya",
-        "Nova Hollandia",
-        "AU",
-        "AUS",
-        "'Straya"
+        "Canoeing",
+        "Canoe",
+        "Canoe slalom",
+        "Canoe sprint"
       ],
       [
-        "Canada",
-        "CA",
-        "CAN"
+        "Kayaking",
+        "Kayak",
+        "Sea kayaking"
       ],
       [
-        "United Kingdom",
-        "UK",
-        "Britain",
-        "Great Britain",
-        "Northern Ireland",
-        "GB",
-        "GBR",
-        "G. B.",
-        "G. B. R.",
-        "G.B.",
-        "G.B.R.",
-        "U. K.",
-        "U.K.",
-        "the UK",
-        "the United Kingdom",
-        "G B",
-        "Great Britain and Northern Ireland",
-        "U K"
+        "Sailing",
+        "Yachting",
+        "Dinghy sailing",
+        "Yacht racing"
       ],
       [
-        "South Africa",
-        "SA",
-        "RSA",
-        "R.S.A.",
-        "Republic of South Africa",
-        "ZA",
-        "ZAF"
+        "Windsurfing",
+        "Sailboarding"
       ],
       [
-        "Pakistan",
-        "PK",
-        "Islamic Republic of Pakistan",
-        "Republic of Pakistan",
-        "PAK",
-        "Hồi Quốc",
-        "Tây Hồi"
+        "Kitesurfing",
+        "Kiteboarding"
+      ],
+      "Water skiing",
+      "Wakeboarding",
+      [
+        "Jet skiing",
+        "Jet ski"
       ],
       [
-        "New Zealand",
-        "NZL",
-        "Aotearoa",
-        "NZ",
-        "Dominion of New Zealand",
-        "Aotearoa New Zealand",
-        "Niu Tīreni"
+        "Paddleboarding",
+        "Stand-up paddleboarding",
+        "SUP",
+        "Paddleboard"
       ],
       [
-        "Nigeria",
-        "NGA",
-        "Federal Republic of Nigeria",
-        "Naija",
-        "FRN",
-        "NG",
-        "NGR",
-        "RFN"
+        "Artistic swimming",
+        "Synchronised swimming"
       ],
       [
-        "Ireland",
-        "Republic of Ireland",
-        "IR",
-        "Southern Ireland",
-        "IRL",
-        "Irish Republic",
-        "IE",
-        "Hibernia",
-        "Irlandia",
-        "Irlanda",
-        "Éire"
+        "Bodyboarding",
+        "Boogie boarding"
       ],
       [
-        "Kenya",
-        "Republic of Kenya",
-        "KE",
-        "KEN"
+        "Snorkelling",
+        "Snorkeling"
       ],
       [
-        "Philippines",
-        "RP",
-        "Republic of the Philippines",
-        "Philippine Islands",
-        "The Philippines",
-        "PH",
-        "PHI",
-        "PHL"
+        "Scuba diving",
+        "Scuba"
+      ],
+      "Freediving",
+      [
+        "White-water rafting",
+        "Rafting"
+      ],
+      "Canoe polo",
+      [
+        "Open water swimming",
+        "Wild swimming",
+        "Marathon swimming",
+        "Channel swimming",
+        "Ice swimming",
+        "Cold water swimming",
+        "Sea swimming",
+        "Outdoor swimming"
       ],
       [
-        "Sudan",
-        "al-Sudan",
-        "as-Sudan",
-        "as-Sūdān",
-        "North Sudan",
-        "Republic of Sudan",
-        "Republic of the Sudan",
-        "Soudan",
-        "SUD",
-        "the Sudan"
+        "Dragon boat racing",
+        "Dragon boating"
       ],
       [
-        "Singapore",
-        "Garden City",
-        "SG",
-        "Lion City",
-        "Singapore City",
-        "Republic of Singapore",
-        "S'pore",
-        "SGP",
-        "SIN"
+        "Underwater hockey",
+        "Octopush"
+      ],
+      "Underwater rugby",
+      [
+        "Cliff diving",
+        "High diving",
+        "Cliff jumping",
+        "Tombstoning"
+      ],
+      "Coasteering",
+      [
+        "Powerboat racing",
+        "Powerboating",
+        "Speedboat racing"
+      ],
+      "Wakesurfing",
+      "Kneeboarding",
+      "Parasailing",
+      "Flyboarding",
+      [
+        "Foiling",
+        "Hydrofoiling",
+        "Wing foiling"
+      ],
+      "Skimboarding",
+      "Bodysurfing",
+      "Spearfishing",
+      "Tubing",
+      "Aquathlon",
+      [
+        "Lifesaving",
+        "Surf lifesaving"
+      ],
+      "Fin swimming",
+      [
+        "Aqua aerobics",
+        "Water aerobics"
       ],
       [
-        "Malta",
-        "Republic of Malta",
-        "MLT",
-        "MT"
+        "Fishing",
+        "Angling",
+        "Fly fishing",
+        "Sea fishing"
       ],
+      "Water volleyball",
+      "Canyoning",
+      "Gig rowing",
+      "Outrigger canoeing",
+      "Water basketball",
+      "Surfski",
       [
-        "Ghana",
-        "GH",
-        "GHA",
-        "Republic of Ghana"
+        "Hydrospeed",
+        "Riverboarding"
       ],
-      [
-        "Tanzania",
-        "United Republic of Tanzania",
-        "United Republic of Tanganyika and Zanzibar",
-        "TZ",
-        "TZA"
-      ],
-      [
-        "Zimbabwe",
-        "Rhodesia",
-        "ZWE",
-        "ZIM",
-        "Southern Rhodesia",
-        "Zimbabwe Rhodesia",
-        "Republic of Zimbabwe",
-        "ZW"
-      ],
-      [
-        "Namibia",
-        "Republic of Namibia",
-        "NA",
-        "NAM"
-      ],
-      [
-        "Botswana",
-        "Lefatshe la Botswana",
-        "Republic of Botswana",
-        "BOT",
-        "BW",
-        "BWA"
-      ],
-      [
-        "Cameroon",
-        "Republic of Cameroon",
-        "CM",
-        "CAM",
-        "CMR"
-      ],
-      [
-        "Uganda",
-        "+256",
-        "Ouganda",
-        "Pearl of Africa",
-        "Republic of Uganda",
-        "The Republic of Uganda",
-        "Ugandah",
-        "UG",
-        "UGA"
-      ],
-      [
-        "Zambia",
-        "Zed",
-        "ZED",
-        "ZAM",
-        "Republic of Zambia",
-        "ZM",
-        "ZMB"
-      ],
-      [
-        "Eritrea",
-        "ERI",
-        "Ertrā",
-        "Iritriyā",
-        "State of Eritrea",
-        "ER",
-        "IRI"
-      ],
-      [
-        "Burundi",
-        "Gouvernement du Burundi",
-        "Republic of Burundi",
-        "Republika y'Uburundi",
-        "BDI",
-        "BI"
-      ],
-      [
-        "Rwanda",
-        "Republic of Rwanda",
-        "The Land of a Thousand Hills",
-        "RW",
-        "RWA"
-      ],
-      [
-        "Gambia",
-        "The Gambia",
-        "Islamic Republic of the Gambia",
-        "Republic of the Gambia",
-        "GAM",
-        "GM",
-        "GMB"
-      ],
-      [
-        "Malawi",
-        "MAW",
-        "Republic of Malawi",
-        "MW",
-        "MWI"
-      ],
-      [
-        "Sierra Leone",
-        "Republic of Sierra Leone",
-        "SLE"
-      ],
-      [
-        "Liberia",
-        "Liber",
-        "Republic of Liberia",
-        "LBR",
-        "LR"
-      ],
-      [
-        "Papua New Guinea",
-        "PNG",
-        "Independent State of Papua New Guinea"
-      ],
-      [
-        "Guyana",
-        "Co-operative Republic of Guyana",
-        "Republic of Guyana",
-        "GUY",
-        "GY"
-      ],
-      [
-        "Eswatini",
-        "Swaziland",
-        "eSwatini",
-        "Kingdom of Swaziland",
-        "Umbuso weSwatini",
-        "SWZ",
-        "SZ",
-        "Kingdom of Eswatini"
-      ],
-      [
-        "Mauritius",
-        "Maurice",
-        "MRI",
-        "MU",
-        "Moris",
-        "Republic of Mauritius"
-      ],
-      [
-        "Jamaica",
-        "JA",
-        "Commonwealth of Jamaica",
-        "JAM",
-        "JM"
-      ],
-      [
-        "South Sudan",
-        "SS",
-        "Southern Sudan",
-        "SSD",
-        "Republic of South Sudan"
-      ],
-      [
-        "Lesotho",
-        "Kingdom of Lesotho",
-        "LES",
-        "The Mountain Kingdom"
-      ],
-      [
-        "Fiji",
-        "FIJ",
-        "Viti",
-        "FJ",
-        "Fijī",
-        "Fijī Gaṇarājya",
-        "Matanitu Tugalala o Viti",
-        "Republic of Fiji",
-        "Republic of the Fiji Islands"
-      ],
-      [
-        "Belize",
-        "BLZ",
-        "BZ"
-      ],
-      [
-        "Bahamas",
-        "The Bahamas",
-        "BAH",
-        "BS",
-        "Bahama Islands",
-        "Commonwealth of the Bahamas",
-        "Commonwealth of The Bahamas",
-        "BHS"
-      ],
-      [
-        "Barbados",
-        "BB",
-        "BAR",
-        "Barbadoes",
-        "BRB"
-      ],
-      [
-        "Seychelles",
-        "Republic of Seychelles",
-        "SEY",
-        "SC",
-        "SYC"
-      ],
-      [
-        "Dominica",
-        "DOM",
-        "Commonwealth of Dominica",
-        "Island of Dominica",
-        "The Commonwealth of Dominica",
-        "Wai'tu kubuli",
-        "Wai‘tu kubuli",
-        "DM",
-        "DMA"
-      ],
-      [
-        "Vanuatu",
-        "VAN",
-        "Republic of Vanuatu",
-        "VU"
-      ],
-      [
-        "Nauru",
-        "Pleasant Island",
-        "Naoero",
-        "Republic of Nauru",
-        "Republic of Naoero"
-      ],
-      [
-        "Antigua and Barbuda",
-        "AG",
-        "Antigua-Barbuda",
-        "ANT",
-        "ATG",
-        "A&B",
-        "Antigua & Barbuda",
-        "Antigua–Barbuda"
-      ],
-      [
-        "Samoa",
-        "Independent State of Samoa",
-        "SAM",
-        "Western Samoa"
-      ],
-      [
-        "Tonga",
-        "TO",
-        "Kingdom of Tonga",
-        "Tonga Islands",
-        "TON",
-        "Friendly Islands",
-        "TGA"
-      ],
-      [
-        "Palau",
-        "Belau",
-        "Pellew",
-        "Peeloo",
-        "Pelew",
-        "Pelew islands",
-        "Republic of Belau",
-        "Republic of Palau"
-      ],
-      [
-        "Tuvalu",
-        "TUV",
-        "Ellice Islands"
-      ],
-      [
-        "Grenada",
-        "GRN",
-        "GD",
-        "GRD"
-      ],
-      [
-        "Kiribati",
-        "KI",
-        "Republic of Kiribati",
-        "KIR"
-      ],
-      [
-        "Trinidad and Tobago",
-        "TT",
-        "Republic of Trinidad and Tobago",
-        "Trinidad & Tobago",
-        "TRI",
-        "TTO"
-      ],
-      [
-        "Solomon Islands",
-        "the Solomon Islands",
-        "SOL"
-      ],
-      [
-        "Saint Kitts and Nevis",
-        "St Kitts and Nevis",
-        "Saint Kitts",
-        "Federation of Saint Christopher and Nevis",
-        "Federation of Saint Kitts and Nevis",
-        "Kitts & Nevis",
-        "Kitts and Nevis",
-        "Saint Christopher and Nevis",
-        "St Kitts & Nevis",
-        "St. Kitts & Nevis",
-        "St. Kitts and Nevis",
-        "KN",
-        "KNA",
-        "SKN"
-      ],
-      [
-        "Marshall Islands",
-        "Republic of the Marshall Islands",
-        "MH",
-        "MHL"
-      ],
-      [
-        "Saint Vincent and the Grenadines",
-        "St Vincent and the Grenadines",
-        "Saint Vincent",
-        "St. Vincent and the Grenadines",
-        "VC",
-        "VCT",
-        "St. Vincent",
-        "St Vincent"
-      ],
-      [
-        "Saint Lucia",
-        "St Lucia",
-        "St. Lucia",
-        "Hewanorra",
-        "Iyonola",
-        "LC",
-        "LCA"
-      ],
-      [
-        "Micronesia",
-        "Federated States of Micronesia",
-        "FSM",
-        "Fed. Sts. Micronesia",
-        "Fed. Sts. of Micronesia"
-      ]
+      "Bog snorkelling",
+      "Water jousting",
+      "Synchronised diving",
+      "Canoe marathon"
     ],
     "reject": [
-      "Syria",
-      "Austria",
-      "Belarus",
-      "Niger",
-      "Brunei",
-      "Somalia",
-      "Western Sahara",
-      "Iceland",
-      "South America",
-      "Indian",
-      "Erie",
-      "Tasmania",
-      "Liguria"
+      "Ice hockey",
+      "Skiing",
+      "Ice skating",
+      "Curling",
+      "Snowboarding",
+      "Bobsleigh"
     ],
-    "explanation": "58 answers, including India, Australia, Canada, United Kingdom, South Africa, Pakistan.",
-    "source": "https://en.wikipedia.org/wiki/English_language",
-    "bankId": "language-english",
-    "ease": 90.3
+    "explanation": "Swimming, surfing, diving, water polo, rowing, canoeing, sailing and water skiing are all water sports.",
+    "source": "https://en.wikipedia.org/wiki/Water_sport",
+    "bankId": "open-water-sport",
+    "ease": 89.3
   },
   {
     "id": "2026-12-19-r04",
     "date": "2026-12-19",
     "round": 4,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A special card in Uno",
+    "category": "brands & products",
+    "question": "A car brand that started in Germany",
     "answers": [
-      "Skip",
-      "Reverse",
       [
-        "Draw Two",
-        "Draw 2",
-        "Plus two",
-        "+2"
+        "Volkswagen",
+        "VW"
       ],
-      "Wild",
       [
-        "Wild Draw Four",
-        "Draw Four",
-        "Draw 4",
-        "Plus four",
-        "+4"
-      ]
+        "Mercedes",
+        "Mercedes-Benz",
+        "Merc",
+        "Benz"
+      ],
+      "BMW",
+      "Audi",
+      "Porsche",
+      "Opel",
+      "Smart",
+      [
+        "Maybach",
+        "Mercedes-Maybach"
+      ],
+      [
+        "AMG",
+        "Mercedes-AMG"
+      ],
+      "Trabant",
+      "Wartburg",
+      "Borgward",
+      "Alpina",
+      "Ruf",
+      "Brabus",
+      "Wiesmann",
+      "Artega",
+      [
+        "Gumpert",
+        "Apollo"
+      ],
+      "Isdera",
+      "Horch",
+      "DKW",
+      "Auto Union",
+      "NSU",
+      "Glas",
+      "Lloyd",
+      "Goggomobil",
+      "Messerschmitt",
+      "Heinkel",
+      "Hanomag",
+      "Adler",
+      "Wanderer",
+      "Melkus",
+      "Sono Motors",
+      [
+        "e.GO",
+        "eGo"
+      ],
+      "Daimler",
+      "Magirus",
+      "MAN",
+      "Bugatti",
+      "Zündapp",
+      "Stoewer",
+      "Maico",
+      "Tempo",
+      "Barkas",
+      "Multicar",
+      "Lotec",
+      "Yes!",
+      "Gemballa",
+      "Techart",
+      "Hartge",
+      "AC Schnitzer",
+      "Irmscher",
+      "Lorinser"
     ],
-    "explanation": "Skip, Reverse, Draw Two, Wild and Wild Draw Four.",
-    "source": "https://en.wikipedia.org/wiki/Uno_(card_game)",
-    "bankId": "hand-special-card-in-uno",
-    "ease": 90
+    "reject": [
+      "Mini",
+      "Rolls-Royce",
+      "Bentley",
+      "Lamborghini",
+      "Skoda",
+      "Seat",
+      "Cupra",
+      "Volvo",
+      "Ford",
+      "Vauxhall",
+      "Fiat",
+      "Ferrari",
+      "Peugeot",
+      "Renault",
+      "Citroën",
+      "Toyota",
+      "Lexus",
+      "Tesla",
+      "Polestar",
+      "Scania",
+      "Ducati"
+    ],
+    "explanation": "Volkswagen, Mercedes-Benz, BMW, Audi, Porsche and Opel; Mini, Rolls-Royce, Bentley and Lamborghini are German-owned but did not start in Germany.",
+    "source": "https://en.wikipedia.org/wiki/List_of_car_brands",
+    "bankId": "open-car-brand-that-started-in-germany",
+    "ease": 87.3
   },
   {
     "id": "2026-12-19-r05",
     "date": "2026-12-19",
     "round": 5,
     "difficulty": "easy",
-    "category": "words",
-    "question": "A letter of the Greek alphabet",
+    "category": "film, tv & music",
+    "question": "A Disney or Pixar animated film villain",
     "answers": [
-      "Pi",
-      "Alpha",
-      "Beta",
-      "Gamma",
-      "Theta",
-      "Phi",
-      "Omega",
-      "Omicron",
-      "Tau",
-      "Epsilon",
-      "Zeta",
-      "Kappa",
-      "Lambda",
-      "Eta",
-      "Iota",
-      "Rho",
-      "Sigma",
-      "Upsilon",
-      "Delta",
-      "Mu",
-      "Nu",
-      "Xi",
-      "Chi",
-      "Psi"
+      "Scar",
+      "Ursula",
+      "Jafar",
+      "Maleficent",
+      [
+        "Cruella de Vil",
+        "Cruella"
+      ],
+      "Hades",
+      "Gaston",
+      [
+        "Captain Hook",
+        "Hook"
+      ],
+      [
+        "Mr. Smee",
+        "Smee"
+      ],
+      [
+        "Evil Queen",
+        "Queen Grimhilde",
+        "Wicked Queen",
+        "The Witch"
+      ],
+      [
+        "Mother Gothel",
+        "Gothel"
+      ],
+      [
+        "Hans",
+        "Prince Hans"
+      ],
+      "Shere Khan",
+      "Kaa",
+      [
+        "Frollo",
+        "Judge Claude Frollo"
+      ],
+      [
+        "Governor Ratcliffe",
+        "Ratcliffe"
+      ],
+      "Shan Yu",
+      "Yzma",
+      "Kronk",
+      [
+        "Dr. Facilier",
+        "Doctor Facilier",
+        "Shadow Man"
+      ],
+      [
+        "Lady Tremaine",
+        "Wicked Stepmother",
+        "Stepmother"
+      ],
+      "Anastasia",
+      "Drizella",
+      "Lucifer",
+      "Queen of Hearts",
+      [
+        "Madame Medusa",
+        "Medusa"
+      ],
+      "Prince John",
+      "Sir Hiss",
+      "Sheriff of Nottingham",
+      [
+        "Ratigan",
+        "Professor Ratigan"
+      ],
+      "Fidget",
+      "Sykes",
+      "Horned King",
+      "Clayton",
+      [
+        "Edgar",
+        "Edgar Balthazar"
+      ],
+      "Stromboli",
+      [
+        "Honest John",
+        "Foulfellow"
+      ],
+      "Gideon",
+      [
+        "The Coachman",
+        "Coachman"
+      ],
+      "Monstro",
+      "Chernabog",
+      [
+        "Pete",
+        "Peg-Leg Pete"
+      ],
+      "Madam Mim",
+      [
+        "Percival McLeach",
+        "McLeach"
+      ],
+      [
+        "Flotsam and Jetsam",
+        "Flotsam",
+        "Jetsam"
+      ],
+      "Iago",
+      [
+        "Shenzi",
+        "Banzai",
+        "Ed",
+        "Hyenas"
+      ],
+      [
+        "Pain and Panic",
+        "Pain",
+        "Panic"
+      ],
+      [
+        "Rourke",
+        "Commander Rourke"
+      ],
+      "Helga Sinclair",
+      [
+        "Captain Gantu",
+        "Gantu"
+      ],
+      [
+        "Dr. Hämsterviel",
+        "Hamsterviel"
+      ],
+      "Scroop",
+      "Alameda Slim",
+      [
+        "Bowler Hat Guy",
+        "Doris"
+      ],
+      "Dr. Calico",
+      [
+        "King Candy",
+        "Turbo"
+      ],
+      [
+        "Professor Callaghan",
+        "Yokai",
+        "Callaghan"
+      ],
+      [
+        "Bellwether",
+        "Dawn Bellwether"
+      ],
+      "Tamatoa",
+      [
+        "Te Kā",
+        "Te Ka"
+      ],
+      [
+        "Magnifico",
+        "King Magnifico"
+      ],
+      [
+        "Pawbert Lynxley",
+        "Pawbert"
+      ],
+      [
+        "Milton Lynxley",
+        "Milton"
+      ],
+      "Amos Slade",
+      [
+        "Si and Am",
+        "Si",
+        "Am"
+      ],
+      "Snoops",
+      "Mad Madam Mim",
+      "Aunt Sarah",
+      "Arthur virus",
+      "Druun",
+      "Namaari",
+      "Matangi",
+      [
+        "Sid",
+        "Sid Phillips"
+      ],
+      [
+        "Stinky Pete",
+        "The Prospector",
+        "Prospector"
+      ],
+      [
+        "Zurg",
+        "Emperor Zurg"
+      ],
+      [
+        "Al McWhiggin",
+        "Al"
+      ],
+      [
+        "Lotso",
+        "Lots-o'-Huggin' Bear"
+      ],
+      "Gabby Gabby",
+      "Hopper",
+      [
+        "Randall",
+        "Randall Boggs"
+      ],
+      [
+        "Henry J. Waternoose",
+        "Waternoose"
+      ],
+      [
+        "Syndrome",
+        "Buddy Pine"
+      ],
+      [
+        "The Underminer",
+        "Underminer"
+      ],
+      [
+        "Screenslaver",
+        "Evelyn Deavor",
+        "Evelyn"
+      ],
+      [
+        "Chef Skinner",
+        "Skinner"
+      ],
+      "Chick Hicks",
+      [
+        "Professor Z",
+        "Professor Zündapp"
+      ],
+      [
+        "Miles Axlerod",
+        "Axlerod"
+      ],
+      "Jackson Storm",
+      "AUTO",
+      [
+        "Charles Muntz",
+        "Muntz"
+      ],
+      "Mor'du",
+      [
+        "Ernesto de la Cruz",
+        "Ernesto"
+      ],
+      "Lilypad",
+      [
+        "Grigon",
+        "Lord Grigon"
+      ],
+      "Darla",
+      [
+        "Ego",
+        "Anton Ego"
+      ],
+      [
+        "Hopper's gang",
+        "Molt"
+      ],
+      "Lyle Tiberius Rourke",
+      "Mr. Waternoose"
     ],
     "reject": [
-      "Digamma"
+      "Lord Farquaad",
+      "Farquaad",
+      "Gru",
+      "Vector",
+      "Megamind",
+      "Voldemort",
+      "Darth Vader",
+      "Thanos",
+      "Joker",
+      "Bowser",
+      "Shredder",
+      "Rothbart",
+      "Grinch"
     ],
-    "explanation": "24 answers, including Pi, Alpha, Beta, Gamma, Theta, Phi.",
-    "source": "https://en.wikipedia.org/wiki/Greek_alphabet",
-    "bankId": "hand-letter-of-the-greek-alphabet",
+    "explanation": "Scar, Ursula, Jafar, Maleficent, Cruella de Vil, Hades, Gaston, Captain Hook and Pixar's Lotso all count.",
+    "source": "https://disney.fandom.com/wiki/Category:Villains",
+    "bankId": "open-disney-or-pixar-animated-film-villain",
     "ease": 84
   },
   {
@@ -756,979 +1367,2153 @@
     "date": "2026-12-19",
     "round": 6,
     "difficulty": "medium",
-    "category": "science",
-    "question": "An alkali metal",
+    "category": "everyday life",
+    "question": "A Japanese car brand",
     "answers": [
-      "Lithium",
-      "Sodium",
-      "Potassium",
-      "Francium",
-      "Rubidium",
+      "Toyota",
+      "Honda",
+      "Nissan",
+      "Mazda",
+      "Mitsubishi",
+      "Subaru",
+      "Suzuki",
+      "Lexus",
+      "Infiniti",
+      "Daihatsu",
+      "Isuzu",
+      "Acura",
+      "Datsun",
+      "Scion",
+      "Mitsuoka",
       [
-        "Caesium",
-        "Cesium"
-      ]
+        "Century",
+        "Toyota Century"
+      ],
+      "Hino",
+      "Prince",
+      "Eunos",
+      "Autozam",
+      "Efini",
+      [
+        "Afeela",
+        "Sony Honda Mobility"
+      ],
+      [
+        "GR",
+        "Gazoo Racing",
+        "Toyota Gazoo Racing"
+      ],
+      "Nismo",
+      [
+        "Fuso",
+        "Mitsubishi Fuso"
+      ],
+      [
+        "UD Trucks",
+        "UD"
+      ],
+      "Hinomaru",
+      "Ohta",
+      "Tommykaira",
+      "Aspark",
+      "Dome"
     ],
     "reject": [
-      "Calcium",
-      "Magnesium"
+      "Hyundai",
+      "Kia",
+      "Yamaha",
+      "Kawasaki",
+      "Sony",
+      "Proton",
+      "Daewoo",
+      "Tata",
+      "BYD",
+      "Nokia",
+      "Samsung",
+      "Panasonic"
     ],
-    "explanation": "Lithium, sodium, potassium, rubidium, caesium and francium.",
-    "source": "https://en.wikipedia.org/wiki/Alkali_metal",
-    "bankId": "hand-alkali-metal",
-    "ease": 79
+    "explanation": "Toyota, Honda, Nissan, Mazda, Mitsubishi, Subaru, Suzuki and Lexus are all Japanese.",
+    "source": "https://en.wikipedia.org/wiki/List_of_car_brands#Japan",
+    "bankId": "open-japanese-car-brand",
+    "ease": 80
   },
   {
     "id": "2026-12-19-r07",
     "date": "2026-12-19",
     "round": 7,
     "difficulty": "medium",
-    "category": "ideas & mind",
-    "question": "A gift the Magi brought to Jesus",
+    "category": "science & body",
+    "question": "A part of a cell",
     "answers": [
-      "Gold",
-      "Frankincense",
-      "Myrrh"
+      "Nucleus",
+      [
+        "Cell membrane",
+        "Plasma membrane",
+        "Membrane"
+      ],
+      "Cytoplasm",
+      [
+        "Mitochondria",
+        "Mitochondrion"
+      ],
+      "Ribosome",
+      "Cell wall",
+      "Chloroplast",
+      [
+        "Vacuole",
+        "Permanent vacuole",
+        "Sap vacuole",
+        "Cell sap",
+        "Contractile vacuole",
+        "Food vacuole"
+      ],
+      [
+        "Endoplasmic reticulum",
+        "Rough endoplasmic reticulum",
+        "Smooth endoplasmic reticulum",
+        "ER"
+      ],
+      [
+        "Golgi apparatus",
+        "Golgi body",
+        "Golgi"
+      ],
+      "Lysosome",
+      "Centriole",
+      "Centrosome",
+      [
+        "Cytoskeleton",
+        "Microfilament"
+      ],
+      "Microtubule",
+      "Vesicle",
+      "Peroxisome",
+      "Nucleolus",
+      [
+        "Nuclear membrane",
+        "Nuclear envelope"
+      ],
+      "Nuclear pore",
+      "Chromosome",
+      "DNA",
+      "Chromatin",
+      "Gene",
+      "Plasmid",
+      [
+        "Flagellum",
+        "Flagella",
+        "Tail"
+      ],
+      [
+        "Cilia",
+        "Cilium"
+      ],
+      [
+        "Pili",
+        "Pilus"
+      ],
+      [
+        "Capsule",
+        "Slime capsule"
+      ],
+      "Nucleoid",
+      "Cytosol",
+      "Tonoplast",
+      "Plasmodesmata",
+      "Thylakoid",
+      "Stroma",
+      [
+        "Grana",
+        "Granum"
+      ],
+      "Starch grain",
+      "Amyloplast",
+      "Plastid",
+      "Endosome",
+      "Microvilli",
+      "Middle lamella",
+      "Eyespot",
+      "Proteasome"
     ],
     "reject": [
-      "Silver"
+      "Atom",
+      "Molecule",
+      "Tissue",
+      "Organ",
+      "Electron",
+      "Proton",
+      "Neutron",
+      "Organelle",
+      "Cell"
     ],
-    "explanation": "Gold, frankincense and myrrh.",
-    "source": "https://en.wikipedia.org/wiki/Biblical_Magi",
-    "bankId": "hand-gift-the-magi-brought-to-jesus",
-    "ease": 73.3
+    "explanation": "The nucleus, cytoplasm, cell membrane, mitochondria, ribosomes and chloroplasts are all parts of cells.",
+    "source": "https://www.bbc.co.uk/bitesize/guides/zcrv6yc/revision/1",
+    "bankId": "open-part-of-a-cell",
+    "ease": 75
   },
   {
     "id": "2026-12-19-r08",
     "date": "2026-12-19",
     "round": 8,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "An event in the decathlon",
+    "category": "food & drink",
+    "question": "A kind of shellfish",
     "answers": [
-      "Long jump",
-      "High jump",
-      "Pole vault",
-      "Shot put",
       [
-        "Javelin throw",
-        "Javelin"
+        "Prawn",
+        "King prawn",
+        "Tiger prawn"
       ],
       [
-        "Discus throw",
-        "Discus"
+        "Shrimp",
+        "Brown shrimp"
+      ],
+      "Crab",
+      "Lobster",
+      "Mussel",
+      "Oyster",
+      [
+        "Scallop",
+        "Queen scallop",
+        "Queenie"
       ],
       [
-        "100 metres",
-        "100m",
-        "100 m"
+        "Clam",
+        "Razor clam"
       ],
       [
-        "400 metres",
-        "400m",
-        "400 m"
+        "Langoustine",
+        "Scampi",
+        "Dublin Bay prawn",
+        "Norway lobster"
       ],
       [
-        "1500 metres",
-        "1500m",
-        "1500 m"
+        "Crayfish",
+        "Crawfish",
+        "Crawdad"
+      ],
+      "Cockle",
+      "Whelk",
+      [
+        "Winkle",
+        "Periwinkle"
       ],
       [
-        "110 metres hurdles",
-        "110m hurdles",
-        "Hurdles"
-      ]
+        "Squid",
+        "Calamari"
+      ],
+      "Octopus",
+      "Cuttlefish",
+      [
+        "Abalone",
+        "Ormer"
+      ],
+      [
+        "Sea urchin",
+        "Uni"
+      ],
+      "Spider crab",
+      "Brown crab",
+      "Edible crab",
+      "King crab",
+      "Snow crab",
+      "Velvet crab",
+      "Soft-shell crab",
+      "Blue crab",
+      "Dungeness crab",
+      [
+        "Spiny lobster",
+        "Rock lobster"
+      ],
+      "Slipper lobster",
+      [
+        "Barnacle",
+        "Goose barnacle",
+        "Percebes"
+      ],
+      "Krill",
+      "Limpet",
+      "Conch",
+      "Quahog",
+      "Geoduck",
+      [
+        "Venus clam",
+        "Vongole"
+      ],
+      "Palourde",
+      "Carpet shell",
+      "Surf clam",
+      "Razor shell",
+      "Mud crab",
+      "Crevette",
+      "Gamba",
+      "Sea snail",
+      "Mantis shrimp",
+      "Yabby",
+      "Marron",
+      [
+        "Moreton Bay bug",
+        "Balmain bug"
+      ],
+      "Sea cucumber",
+      "Sea squirt",
+      "Horseshoe crab",
+      "Hermit crab"
     ],
     "reject": [
-      "Triple jump",
-      "Hammer"
+      "Cod",
+      "Salmon",
+      "Tuna",
+      "Jellyfish",
+      "Seaweed",
+      "Starfish",
+      "Turtle",
+      "Seal",
+      "Fish fingers"
     ],
-    "explanation": "Ten events over two days, from the 100 metres to the 1500 metres.",
-    "source": "https://en.wikipedia.org/wiki/Decathlon",
-    "bankId": "hand-event-in-the-decathlon",
-    "ease": 71.7
+    "explanation": "Prawn, crab, lobster, mussel, oyster, scallop, clam and langoustine; cockles, whelks and winkles too.",
+    "source": "https://en.wikipedia.org/wiki/Shellfish",
+    "bankId": "open-kind-of-shellfish",
+    "ease": 67.5
   },
   {
     "id": "2026-12-19-r09",
     "date": "2026-12-19",
     "round": 9,
     "difficulty": "medium",
-    "category": "sport & games",
-    "question": "One of tennis's 'Big Three'",
+    "category": "games & internet",
+    "question": "A Sonic the Hedgehog character, besides Sonic",
     "answers": [
       [
-        "Roger Federer",
-        "Federer"
+        "Tails",
+        "Miles Prower",
+        "Miles Tails Prower"
       ],
       [
-        "Rafael Nadal",
-        "Nadal",
-        "Rafa Nadal"
+        "Knuckles",
+        "Knuckles the Echidna"
       ],
       [
-        "Novak Djokovic",
-        "Djokovic"
-      ]
+        "Shadow",
+        "Shadow the Hedgehog"
+      ],
+      [
+        "Amy Rose",
+        "Amy"
+      ],
+      [
+        "Doctor Eggman",
+        "Eggman",
+        "Dr. Eggman",
+        "Robotnik",
+        "Dr. Robotnik",
+        "Ivo Robotnik"
+      ],
+      [
+        "Silver",
+        "Silver the Hedgehog"
+      ],
+      [
+        "Rouge",
+        "Rouge the Bat"
+      ],
+      [
+        "Cream",
+        "Cream the Rabbit"
+      ],
+      "Cheese",
+      [
+        "Big",
+        "Big the Cat"
+      ],
+      [
+        "Blaze",
+        "Blaze the Cat"
+      ],
+      "Metal Sonic",
+      "Chaos",
+      "Tikal",
+      [
+        "Vector",
+        "Vector the Crocodile"
+      ],
+      [
+        "Espio",
+        "Espio the Chameleon"
+      ],
+      [
+        "Charmy",
+        "Charmy Bee"
+      ],
+      [
+        "Mighty",
+        "Mighty the Armadillo"
+      ],
+      [
+        "Ray",
+        "Ray the Flying Squirrel"
+      ],
+      [
+        "E-123 Omega",
+        "Omega"
+      ],
+      [
+        "E-102 Gamma",
+        "Gamma"
+      ],
+      [
+        "Jet",
+        "Jet the Hawk"
+      ],
+      [
+        "Wave",
+        "Wave the Swallow"
+      ],
+      [
+        "Storm",
+        "Storm the Albatross"
+      ],
+      [
+        "Fang",
+        "Fang the Sniper",
+        "Nack"
+      ],
+      [
+        "Bean",
+        "Bean the Dynamite"
+      ],
+      [
+        "Bark",
+        "Bark the Polar Bear"
+      ],
+      [
+        "Marine",
+        "Marine the Raccoon"
+      ],
+      [
+        "Sticks",
+        "Sticks the Badger"
+      ],
+      [
+        "Tangle",
+        "Tangle the Lemur"
+      ],
+      [
+        "Whisper",
+        "Whisper the Wolf"
+      ],
+      "Sage",
+      "Infinite",
+      "Zavok",
+      [
+        "Deadly Six",
+        "Zazz",
+        "Zeena",
+        "Zomom",
+        "Master Zik",
+        "Zor"
+      ],
+      "Orbot",
+      "Cubot",
+      "Chao",
+      [
+        "Wisps",
+        "Wisp"
+      ],
+      [
+        "Gerald Robotnik",
+        "Professor Gerald",
+        "Gerald"
+      ],
+      [
+        "Maria",
+        "Maria Robotnik"
+      ],
+      "Black Doom",
+      "Eggman Nega",
+      "Mephiles",
+      "Iblis",
+      "Solaris",
+      "Super Sonic",
+      "Hyper Sonic",
+      "Classic Sonic",
+      [
+        "Shade",
+        "Shade the Echidna"
+      ],
+      [
+        "Honey",
+        "Honey the Cat"
+      ],
+      "Emerl",
+      "Cosmo",
+      [
+        "Chris Thorndyke",
+        "Chris"
+      ],
+      [
+        "Sally Acorn",
+        "Sally"
+      ],
+      "Scratch",
+      "Grounder",
+      "Coconuts",
+      [
+        "Tom Wachowski",
+        "Tom"
+      ],
+      [
+        "Maddie Wachowski",
+        "Maddie"
+      ],
+      [
+        "Agent Stone",
+        "Stone"
+      ],
+      "Lyric",
+      "Dark Gaia",
+      "Perfect Chaos",
+      "Mecha Sonic",
+      "Silver Sonic",
+      "Egg Robo",
+      "Pachacamac",
+      [
+        "Knuckles Chaotix",
+        "Team Chaotix",
+        "Chaotix"
+      ],
+      "Babylon Rogues",
+      "Metal Knuckles",
+      [
+        "Dr. Starline",
+        "Starline"
+      ],
+      "Rocket Metal"
     ],
     "reject": [
-      "Andy Murray",
-      "Murray"
+      "Sonic",
+      "Mario",
+      "Crash",
+      "Spyro",
+      "Bowser",
+      "Luigi",
+      "Rayman",
+      "Pac-Man"
     ],
-    "explanation": "Federer, Nadal and Djokovic.",
-    "source": "https://en.wikipedia.org/wiki/Big_Three_(tennis)",
-    "bankId": "hand-one-of-tenniss-big-three",
-    "ease": 65
+    "explanation": "Tails, Knuckles, Shadow, Amy, Dr Eggman, Silver, Rouge, Cream and Big the Cat.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Sonic_the_Hedgehog_characters",
+    "bankId": "open-sonic-the-hedgehog-character-besides-sonic",
+    "ease": 63.5
   },
   {
     "id": "2026-12-19-r10",
     "date": "2026-12-19",
     "round": 10,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A halogen",
+    "category": "people & history",
+    "question": "A piece of a medieval knight's armour",
     "answers": [
-      "Fluorine",
-      "Chlorine",
-      "Iodine",
-      "Bromine",
-      "Astatine",
-      "Tennessine"
+      [
+        "Helmet",
+        "Helm",
+        "Great helm",
+        "Bascinet",
+        "Sallet",
+        "Armet",
+        "Barbute",
+        "Close helmet",
+        "Kettle hat"
+      ],
+      "Visor",
+      "Breastplate",
+      "Backplate",
+      "Cuirass",
+      [
+        "Chainmail",
+        "Mail",
+        "Hauberk",
+        "Haubergeon",
+        "Mail shirt"
+      ],
+      [
+        "Coif",
+        "Mail coif"
+      ],
+      [
+        "Gauntlets",
+        "Gauntlet",
+        "Gloves"
+      ],
+      [
+        "Greaves",
+        "Greave",
+        "Shin guard"
+      ],
+      [
+        "Sabatons",
+        "Sabaton",
+        "Sollerets",
+        "Metal shoes",
+        "Boots"
+      ],
+      [
+        "Pauldrons",
+        "Pauldron",
+        "Shoulder plate"
+      ],
+      [
+        "Spaulders",
+        "Spaulder"
+      ],
+      [
+        "Vambraces",
+        "Vambrace",
+        "Bracers"
+      ],
+      [
+        "Rerebraces",
+        "Rerebrace"
+      ],
+      [
+        "Couters",
+        "Couter",
+        "Elbow cop"
+      ],
+      [
+        "Poleyns",
+        "Poleyn",
+        "Knee cop"
+      ],
+      [
+        "Cuisses",
+        "Cuisse",
+        "Thigh plate"
+      ],
+      "Gorget",
+      "Bevor",
+      [
+        "Faulds",
+        "Fauld"
+      ],
+      [
+        "Tassets",
+        "Tasset"
+      ],
+      "Plackart",
+      [
+        "Besagews",
+        "Besagew"
+      ],
+      [
+        "Gambeson",
+        "Aketon",
+        "Padded jacket",
+        "Arming doublet"
+      ],
+      "Brigandine",
+      [
+        "Plate armour",
+        "Plate",
+        "Full plate",
+        "Suit of armour"
+      ],
+      [
+        "Surcoat",
+        "Tabard"
+      ],
+      [
+        "Shield",
+        "Heater shield",
+        "Kite shield",
+        "Buckler"
+      ],
+      "Codpiece",
+      [
+        "Chausses",
+        "Mail chausses"
+      ],
+      "Arming cap",
+      "Lance rest",
+      [
+        "Aventail",
+        "Camail"
+      ],
+      "Mitten gauntlets",
+      "Neck guard"
     ],
     "reject": [
-      "Helium",
-      "Hydrogen"
+      "Sword",
+      "Lance",
+      "Spear",
+      "Horse",
+      "Axe",
+      "Mace",
+      "Crossbow"
     ],
-    "explanation": "Fluorine, chlorine, bromine, iodine and astatine, plus synthetic tennessine.",
-    "source": "https://en.wikipedia.org/wiki/Halogen",
-    "bankId": "hand-halogen",
-    "ease": 61.7
+    "explanation": "Helmet, visor, breastplate, chainmail, gauntlets and greaves are all parts of a knight's armour.",
+    "source": "https://en.wikipedia.org/wiki/Components_of_medieval_armour",
+    "bankId": "open-piece-of-a-medieval-knights-armour",
+    "ease": 61.8
   },
   {
     "id": "2026-12-19-r11",
     "date": "2026-12-19",
     "round": 11,
     "difficulty": "hard",
-    "category": "science",
-    "question": "A layer of Earth's atmosphere",
+    "category": "animals & nature",
+    "question": "A crustacean",
     "answers": [
-      "Troposphere",
-      "Stratosphere",
-      "Mesosphere",
-      "Ionosphere",
-      "Thermosphere",
-      "Exosphere"
+      [
+        "Crab",
+        "Hermit crab",
+        "Spider crab",
+        "Japanese spider crab",
+        "King crab",
+        "Snow crab",
+        "Edible crab",
+        "Brown crab",
+        "Shore crab",
+        "Green crab",
+        "Blue crab",
+        "Dungeness crab",
+        "Fiddler crab",
+        "Ghost crab",
+        "Pea crab",
+        "Porcelain crab",
+        "Swimming crab",
+        "Velvet crab",
+        "Mud crab",
+        "Land crab",
+        "Decorator crab",
+        "Yeti crab",
+        "Stone crab",
+        "Mitten crab",
+        "Christmas Island red crab"
+      ],
+      [
+        "Coconut crab",
+        "Robber crab"
+      ],
+      [
+        "Lobster",
+        "European lobster",
+        "American lobster"
+      ],
+      [
+        "Spiny lobster",
+        "Rock lobster",
+        "Crawfish"
+      ],
+      "Squat lobster",
+      "Slipper lobster",
+      [
+        "Langoustine",
+        "Scampi",
+        "Norway lobster",
+        "Dublin Bay prawn"
+      ],
+      [
+        "Prawn",
+        "Tiger prawn",
+        "King prawn"
+      ],
+      [
+        "Shrimp",
+        "Brown shrimp",
+        "Cleaner shrimp",
+        "Pistol shrimp",
+        "Snapping shrimp"
+      ],
+      [
+        "Brine shrimp",
+        "Sea monkey"
+      ],
+      "Mantis shrimp",
+      "Krill",
+      [
+        "Barnacle",
+        "Goose barnacle",
+        "Acorn barnacle"
+      ],
+      [
+        "Woodlouse",
+        "Pill bug",
+        "Slater",
+        "Roly-poly",
+        "Cheesy bug"
+      ],
+      [
+        "Isopod",
+        "Giant isopod"
+      ],
+      [
+        "Sea louse",
+        "Fish louse"
+      ],
+      "Copepod",
+      [
+        "Water flea",
+        "Daphnia"
+      ],
+      [
+        "Sandhopper",
+        "Sand flea",
+        "Beach hopper",
+        "Amphipod"
+      ],
+      [
+        "Crayfish",
+        "Signal crayfish",
+        "White-clawed crayfish",
+        "Crawdad",
+        "Yabby",
+        "Marron"
+      ],
+      [
+        "Tadpole shrimp",
+        "Triops"
+      ],
+      "Fairy shrimp",
+      [
+        "Seed shrimp",
+        "Ostracod"
+      ],
+      "Tongue-eating louse",
+      "Skeleton shrimp",
+      [
+        "Opossum shrimp",
+        "Mysid"
+      ],
+      "Gribble",
+      "Remipede",
+      [
+        "Freshwater shrimp",
+        "Gammarus"
+      ]
     ],
     "reject": [
-      "Biosphere",
-      "Lithosphere"
+      "Horseshoe crab",
+      "Spider",
+      "Scorpion",
+      "Centipede",
+      "Millipede",
+      "Octopus",
+      "Squid",
+      "Mussel",
+      "Oyster",
+      "Clam",
+      "Scallop",
+      "Snail",
+      "Insect",
+      "Sea urchin",
+      "Starfish",
+      "Jellyfish",
+      "Trilobite",
+      "Sea scorpion",
+      "Crabapple",
+      "Crab apple",
+      "Cockle",
+      "Whelk",
+      "Limpet"
     ],
-    "explanation": "Troposphere, stratosphere, mesosphere, thermosphere and exosphere.",
-    "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
-    "bankId": "hand-layer-of-earths-atmosphere",
-    "ease": 56.7
+    "explanation": "Crabs, lobsters, prawns, shrimps, crayfish, krill and barnacles are crustaceans, and so are woodlice.",
+    "source": "https://en.wikipedia.org/wiki/Crustacean",
+    "bankId": "open-crustacean",
+    "ease": 57.5
   },
   {
     "id": "2026-12-19-r12",
     "date": "2026-12-19",
     "round": 12,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country that borders Kazakhstan",
+    "category": "science & body",
+    "question": "An instrument that measures the weather",
     "answers": [
+      "Thermometer",
+      "Barometer",
       [
-        "Russia",
-        "Russian Federation",
-        "RU",
-        "RF",
-        "RUS"
+        "Rain gauge",
+        "Pluviometer",
+        "Ombrometer"
       ],
       [
-        "China",
-        "People's Republic of China",
-        "Red China",
-        "PRC",
-        "Communist China",
-        "China PR",
-        "P.R.C.",
-        "PR China",
-        "The PRC",
-        "the People's Republic of China",
-        "Zhongguo"
+        "Anemometer",
+        "Wind gauge"
       ],
       [
-        "Kyrgyzstan",
-        "KG",
-        "Kyrgyz Republic",
-        "KGZ"
+        "Wind vane",
+        "Weather vane",
+        "Weathercock"
+      ],
+      "Windsock",
+      "Hygrometer",
+      [
+        "Psychrometer",
+        "Wet and dry bulb thermometer",
+        "Sling psychrometer",
+        "Whirling hygrometer"
+      ],
+      "Stevenson screen",
+      "Weather balloon",
+      "Radiosonde",
+      "Dropsonde",
+      "Weather satellite",
+      [
+        "Weather radar",
+        "Doppler radar",
+        "Radar",
+        "Rain radar"
       ],
       [
-        "Uzbekistan",
-        "Republic of Uzbekistan",
-        "UZ",
-        "UZB"
+        "Sunshine recorder",
+        "Campbell-Stokes recorder"
+      ],
+      "Ceilometer",
+      "Pyranometer",
+      "Barograph",
+      "Thermograph",
+      "Hygrograph",
+      "Aneroid barometer",
+      [
+        "Max-min thermometer",
+        "Six's thermometer"
+      ],
+      "Snow gauge",
+      "Disdrometer",
+      "Lidar",
+      "Wind profiler",
+      [
+        "Weather station",
+        "Automatic weather station"
       ],
       [
-        "Turkmenistan",
-        "TM",
-        "Turkmenia",
-        "TKM"
+        "Evaporation pan",
+        "Atmometer",
+        "Evaporimeter"
+      ],
+      "Lightning detector",
+      [
+        "Transmissometer",
+        "Visibility meter"
+      ],
+      "Weather buoy",
+      "Nephoscope",
+      [
+        "Soil thermometer",
+        "Ground thermometer",
+        "Grass minimum thermometer"
+      ],
+      [
+        "Storm glass",
+        "Fitzroy barometer"
       ]
     ],
-    "explanation": "5 neighbours: Russia, China, Kyrgyzstan, Uzbekistan and Turkmenistan.",
-    "source": "https://en.wikipedia.org/wiki/Kazakhstan",
-    "bankId": "borders-kazakhstan",
-    "ease": 50
+    "reject": [
+      "Seismometer",
+      "Seismograph",
+      "Compass",
+      "Altimeter",
+      "Thermostat",
+      "Richter scale",
+      "Speedometer"
+    ],
+    "explanation": "Thermometers, barometers, rain gauges, anemometers and wind vanes all measure the weather.",
+    "source": "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works",
+    "bankId": "open-instrument-that-measures-the-weather",
+    "ease": 54.5
   },
   {
     "id": "2026-12-19-r13",
     "date": "2026-12-19",
     "round": 13,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country the Danube flows through",
+    "category": "film, tv & music",
+    "question": "A British sitcom",
     "answers": [
       [
-        "Germany",
-        "Federal Republic of Germany",
-        "FRG",
-        "BRD",
-        "DE",
-        "DEU",
-        "GER"
+        "'Allo 'Allo!",
+        "Allo Allo"
       ],
+      "2point4 Children",
       [
-        "Ukraine",
-        "Ukrainia",
-        "Ukraina",
-        "Ukr.",
-        "Ukraïna",
-        "UA",
-        "UKR"
+        "Absolutely Fabulous",
+        "Ab Fab"
       ],
+      "Are You Being Served?",
+      "As Time Goes By",
+      "Bad Education",
+      "Benidorm",
+      "Birds of a Feather",
+      "Black Books",
+      "Blackadder",
+      "Bless This House",
+      "Bottom",
+      "Brassic",
+      "Bread",
+      "Breeders",
+      "Butterflies",
+      "Chewing Gum",
+      "Dad's Army",
+      "Desmond's",
+      "Drop the Dead Donkey",
+      "Early Doors",
+      "Ever Decreasing Circles",
+      "Father Ted",
+      "Fawlty Towers",
+      "Fleabag",
+      "Friday Night Dinner",
+      "Game On",
       [
-        "Austria",
-        "Republic of Austria",
-        "AT",
-        "AUT"
+        "Gavin & Stacey",
+        "Gavin and Stacey"
       ],
+      "George and Mildred",
+      "Goodnight Sweetheart",
+      "Green Wing",
+      "Hi-de-Hi!",
+      "I'm Alan Partridge",
+      "It Ain't Half Hot Mum",
+      "Just Good Friends",
+      "Keeping Up Appearances",
+      "Last of the Summer Wine",
+      "Man About the House",
+      "Men Behaving Badly",
+      "Mind Your Language",
+      "Miranda",
       [
-        "Bulgaria",
-        "Republic of Bulgaria",
-        "BG",
-        "BGR",
-        "BUL",
-        "Bulgarian Republic"
+        "Mr. Bean",
+        "Mr Bean"
       ],
+      "Mrs Brown's Boys",
+      "My Family",
+      "Nathan Barley",
+      "Not Going Out",
+      "On the Buses",
+      "One Foot in the Grave",
+      "Only Fools and Horses",
+      "Open All Hours",
+      "Outnumbered",
+      "Peep Show",
       [
-        "Hungary",
-        "HU",
-        "HUN"
+        "Peter Kay's Car Share",
+        "Car Share"
       ],
+      "Phoenix Nights",
+      "PhoneShop",
+      "Porridge",
+      "Red Dwarf",
+      "Rev.",
+      "Rising Damp",
+      "Some Mothers Do 'Ave 'Em",
+      "Spaced",
+      "Steptoe and Son",
+      "Still Open All Hours",
+      "Terry and June",
+      "The Brittas Empire",
       [
-        "Croatia",
-        "RH",
-        "HR",
-        "Republic of Croatia",
-        "CRO",
-        "HRV"
+        "The Fall and Rise of Reginald Perrin",
+        "Reggie Perrin"
       ],
+      "The Good Life",
+      "The Green Green Grass",
+      "The IT Crowd",
+      "The Inbetweeners",
+      "The Likely Lads",
+      "Whatever Happened to the Likely Lads?",
+      "The Liver Birds",
+      "The New Statesman",
+      "The Office",
+      "The Royle Family",
+      "The Thick of It",
+      "The Thin Blue Line",
+      "The Vicar of Dibley",
+      "The Young Ones",
+      "Till Death Us Do Part",
+      "To the Manor Born",
       [
-        "Serbia",
-        "Republika Srbija",
-        "RS",
-        "Republic of Serbia"
+        "Two Pints of Lager and a Packet of Crisps",
+        "Two Pints"
       ],
+      "Waiting for God",
       [
-        "Romania",
-        "Roumania",
-        "Rumania",
-        "RO",
-        "ROU",
-        "Ro",
-        "România"
+        "Yes Minister",
+        "Yes, Prime Minister"
       ],
-      [
-        "Slovakia",
-        "SVK",
-        "SK",
-        "SR",
-        "Slovak Republic"
-      ],
-      [
-        "Moldova",
-        "MD",
-        "Republic of Moldova",
-        "MDA"
-      ]
+      "dinnerladies",
+      "Ghosts",
+      "Derry Girls",
+      "This Country",
+      "Detectorists",
+      "Motherland",
+      "Stath Lets Flats",
+      "People Just Do Nothing",
+      "Plebs",
+      "Fresh Meat",
+      "Him & Her",
+      "Big School",
+      "Man Like Mobeen",
+      "Count Arthur Strong",
+      "Toast of London",
+      "Raised by Wolves",
+      "The Windsors",
+      "Starstruck",
+      "Such Brave Girls",
+      "Smothered",
+      "Here We Go",
+      "The Cleaner",
+      "Am I Being Unreasonable?",
+      "Ladhood",
+      "Big Mood",
+      "Things You Should Have Done",
+      "Mandy",
+      "Cuckoo",
+      "Citizen Khan",
+      "Still Game",
+      "Two Doors Down",
+      "Rab C. Nesbitt",
+      "Extras",
+      "Life's Too Short",
+      "Derek",
+      "After Life",
+      "Catastrophe",
+      "Max and Paddy's Road to Nowhere",
+      "Ideal",
+      "The Mighty Boosh",
+      "Nighty Night",
+      "Gimme Gimme Gimme",
+      "Twenty Twelve",
+      "W1A",
+      "Boomers",
+      "Uncle",
+      "Drifters",
+      "Timewasters",
+      "Back",
+      "The Job Lot",
+      "Trollied",
+      "Hebburn",
+      "We Are Lady Parts",
+      "Lovesick",
+      "Hapless",
+      "Mum",
+      "Bluestone 42",
+      "Upstart Crow",
+      "Episodes",
+      "Coupling",
+      "Citizen Smith",
+      "Hancock's Half Hour",
+      "Sorry!",
+      "Duty Free",
+      "Never the Twain",
+      "Watching",
+      "Hounslow Diaries",
+      "Rosie Molloy Gives Up Everything",
+      "Juice",
+      "Daddy Issues",
+      "Hullraisers",
+      "Avoidance",
+      "Man Down",
+      "Vicious",
+      "Lead Balloon",
+      "The Old Guys",
+      "Alan Partridge",
+      "The Kumars at No. 42",
+      "The Office (UK)"
     ],
     "reject": [
-      "Slovenia",
-      "Australia",
-      "Austin",
-      "Asturias"
+      "Friends",
+      "The Office (US)",
+      "Brooklyn Nine-Nine",
+      "The Big Bang Theory",
+      "How I Met Your Mother",
+      "Modern Family",
+      "Seinfeld",
+      "Two and a Half Men",
+      "Malcolm in the Middle",
+      "Young Sheldon",
+      "Schitt's Creek",
+      "The Simpsons",
+      "Family Guy",
+      "Doctor Who",
+      "EastEnders",
+      "Sherlock",
+      "Top Gear"
     ],
-    "explanation": "10 answers, including Germany, Ukraine, Austria, Bulgaria, Hungary, Croatia.",
-    "source": "https://en.wikipedia.org/wiki/Danube",
-    "bankId": "river-danube",
-    "ease": 46.7
+    "explanation": "Only Fools and Horses, The Inbetweeners, Gavin & Stacey, Ghosts, Derry Girls, Friday Night Dinner, Mr Bean and The Office all count.",
+    "source": "https://en.wikipedia.org/wiki/British_sitcom",
+    "bankId": "open-british-sitcom",
+    "ease": 49.8
   },
   {
     "id": "2026-12-19-r14",
     "date": "2026-12-19",
     "round": 14,
     "difficulty": "hard",
-    "category": "history",
-    "question": "A leader at the Yalta Conference",
+    "category": "brands & products",
+    "question": "A restaurant chain that started in the UK",
     "answers": [
+      "Greggs",
       [
-        "Joseph Stalin",
-        "Stalin"
+        "Pret",
+        "Pret A Manger"
+      ],
+      "Wagamama",
+      "Pizza Express",
+      "Leon",
+      "Itsu",
+      "Wasabi",
+      "Tortilla",
+      "Chopstix",
+      [
+        "Costa",
+        "Costa Coffee"
       ],
       [
-        "Winston Churchill",
-        "Churchill"
+        "Caffè Nero",
+        "Cafe Nero"
       ],
       [
-        "Franklin D. Roosevelt",
-        "Roosevelt",
-        "FDR",
-        "Franklin Roosevelt"
-      ]
+        "Frankie & Benny's",
+        "Frankie and Benny's"
+      ],
+      "Harvester",
+      "Toby Carvery",
+      "Beefeater",
+      "Brewers Fayre",
+      "Bella Italia",
+      "Zizzi",
+      "Prezzo",
+      [
+        "ASK",
+        "ASK Italian"
+      ],
+      "Carluccio's",
+      "Franco Manca",
+      [
+        "Gourmet Burger Kitchen",
+        "GBK"
+      ],
+      "Byron",
+      "Honest Burgers",
+      [
+        "Yo! Sushi",
+        "Yo Sushi"
+      ],
+      [
+        "Café Rouge",
+        "Cafe Rouge"
+      ],
+      "Côte",
+      "Las Iguanas",
+      "Turtle Bay",
+      "Wildwood",
+      "Pizza Pilgrims",
+      "Rudy's",
+      "Tops Pizza",
+      "Pizza GoGo",
+      "Fireaway",
+      "Ping Pong",
+      "Busaba",
+      "Dishoom",
+      "Mowgli",
+      "Bundobust",
+      "Wahaca",
+      "Barburrito",
+      "Boojum",
+      "Chicken Cottage",
+      "Morley's",
+      [
+        "Dixy Chicken",
+        "Dixy"
+      ],
+      "Sam's Chicken",
+      [
+        "Favorite Chicken",
+        "Favourite Chicken"
+      ],
+      "Harry Ramsden's",
+      "Little Chef",
+      "Happy Eater",
+      "Wimpy",
+      "Spudulike",
+      "Patty & Bun",
+      [
+        "MEATliquor",
+        "Meat Liquor"
+      ],
+      "Bleecker",
+      "Burger & Lobster",
+      "Hawksmoor",
+      "Miller & Carter",
+      "Chiquito",
+      "Giraffe",
+      "Bills",
+      "Gail's",
+      "Black Sheep Coffee",
+      "Coffee#1",
+      "Pod",
+      "Tossed",
+      "Crussh",
+      "Abokado",
+      "EAT",
+      "Benugo",
+      "Patisserie Valerie",
+      "Paul Rhodes",
+      "Hotel Chocolat",
+      "Slug & Lettuce",
+      "Wetherspoon",
+      "Hungry Horse",
+      "Flaming Grill",
+      "Sizzling Pubs",
+      "Pizza Union",
+      "Bella Pasta",
+      "Pizzaland",
+      "Garfunkel's",
+      "Angus Steakhouse",
+      "Berni Inn",
+      "Deep Pan Pizza",
+      "Old Orleans",
+      "Cafe Giardino",
+      "Brgr.Co",
+      "Rosa's Thai",
+      "Rosa's",
+      "Banana Tree",
+      "Thaikhun",
+      "Zaap",
+      "Tampopo",
+      "Shoryu",
+      "Kanada-Ya",
+      "Bone Daddies",
+      "Flat Iron",
+      "Blacklock",
+      "Gaucho",
+      "Cau",
+      "Côte Brasserie",
+      "Brasserie Blanc",
+      "Browns",
+      "All Bar One",
+      "Pizza Express Jazz",
+      "Pret Express",
+      "Coffee Republic",
+      "AMT Coffee",
+      "Upper Crust",
+      "Caffè Ritazza",
+      "Burger Shack",
+      "Squid Ink",
+      "Chicken Shop",
+      "Butchies",
+      "Absurd Bird",
+      "Clucking Oinks",
+      "Chicken George",
+      "Roosters Piri Piri",
+      "Peri Peri Original",
+      "Pepe's",
+      "Lahore Kebab House",
+      "Wing Shack",
+      "Big Moe's",
+      "Smash Burger Club"
     ],
     "reject": [
-      "Truman",
-      "Hitler",
-      "Attlee"
+      "Nando's",
+      "McDonald's",
+      "KFC",
+      "Burger King",
+      "Pizza Hut",
+      "Domino's",
+      "Subway",
+      "Five Guys",
+      "Starbucks",
+      "TGI Fridays",
+      "Krispy Kreme",
+      "Taco Bell",
+      "Wingstop",
+      "Popeyes",
+      "Wendy's",
+      "Chipotle",
+      "Tim Hortons",
+      "Shake Shack",
+      "Papa John's",
+      "Hard Rock Cafe",
+      "Rainforest Cafe",
+      "Bubba Gump",
+      "Paul",
+      "Joe & the Juice",
+      "Le Pain Quotidien",
+      "Jollibee",
+      "German Doner Kebab"
     ],
-    "explanation": "Churchill, Roosevelt and Stalin, in February 1945.",
-    "source": "https://en.wikipedia.org/wiki/Yalta_Conference",
-    "bankId": "hand-leader-at-the-yalta-conference",
-    "ease": 41.7
+    "explanation": "Greggs, Pret, Wagamama, Pizza Express, Costa, Leon, Itsu, Frankie & Benny's and Wimpy's UK chain all started in Britain; Nando's started in South Africa.",
+    "source": "https://en.wikipedia.org/wiki/List_of_restaurant_chains_in_the_United_Kingdom",
+    "bankId": "open-restaurant-chain-that-started-in-the-uk",
+    "ease": 46.3
   },
   {
     "id": "2026-12-19-r15",
     "date": "2026-12-19",
     "round": 15,
     "difficulty": "hard",
-    "category": "food & drink",
-    "question": "An ingredient in a White Russian",
+    "category": "film, tv & music",
+    "question": "A Doctor Who monster or villain",
     "answers": [
-      "Vodka",
       [
-        "Cream",
-        "Milk"
+        "Daleks",
+        "Dalek"
       ],
       [
-        "Coffee liqueur",
-        "Kahlúa",
-        "Kahlua"
-      ]
+        "Cybermen",
+        "Cyberman"
+      ],
+      [
+        "The Master",
+        "Master"
+      ],
+      "Missy",
+      "Davros",
+      [
+        "Weeping Angels",
+        "Weeping Angel",
+        "Angels"
+      ],
+      [
+        "Sontarans",
+        "Sontaran"
+      ],
+      [
+        "Silurians",
+        "Silurian"
+      ],
+      "Sea Devils",
+      [
+        "Zygons",
+        "Zygon"
+      ],
+      "Ood",
+      "Slitheen",
+      "Judoon",
+      [
+        "The Silence",
+        "Silence"
+      ],
+      [
+        "Autons",
+        "Auton",
+        "Nestene Consciousness"
+      ],
+      "Great Intelligence",
+      "Yeti",
+      "Ice Warriors",
+      [
+        "The Rani",
+        "Rani",
+        "Mrs Flood"
+      ],
+      [
+        "The Toymaker",
+        "Celestial Toymaker"
+      ],
+      "Sutekh",
+      "Omega",
+      "Rassilon",
+      "Sil",
+      "Krillitanes",
+      "Vashta Nerada",
+      "Pyroviles",
+      [
+        "Racnoss",
+        "Empress of the Racnoss"
+      ],
+      "Carrionites",
+      "Family of Blood",
+      "Cult of Skaro",
+      "Abzorbaloff",
+      "Toclafane",
+      [
+        "Clockwork Droids",
+        "Clockwork men"
+      ],
+      "The Monks",
+      "Kandyman",
+      "Mara",
+      "Axons",
+      "Krynoids",
+      "Wirrn",
+      "Ogrons",
+      "Dominators",
+      "Quarks",
+      "Kraals",
+      "Zarbi",
+      "Voord",
+      "Mechonoids",
+      "Movellans",
+      "Sycorax",
+      "Gelth",
+      "Reapers",
+      "The Wire",
+      "The Beast",
+      "Midnight entity",
+      "Prisoner Zero",
+      "Smilers",
+      "Whisper Men",
+      "Boneless",
+      "The Mire",
+      "The Veil",
+      "Fisher King",
+      [
+        "Stenza",
+        "Tzim-Sha",
+        "Tim Shaw"
+      ],
+      "Kasaavin",
+      "Dregs",
+      "The Flux",
+      "Swarm",
+      "Azure",
+      "Grand Serpent",
+      "Ravagers",
+      "Maestro",
+      [
+        "The Valeyard",
+        "Valeyard"
+      ],
+      "Black Guardian",
+      "Borusa",
+      "Fendahl",
+      "Morbius",
+      "Vardans",
+      "Cybermats",
+      "Cybershades",
+      "Adipose",
+      "Saturnynes",
+      "Krafayis",
+      "Dream Lord",
+      "Rutans",
+      "Vervoids",
+      "Haemovores",
+      "Cheetah People",
+      "Gods of Ragnarok",
+      "Nimon",
+      "Mandrels",
+      "Kroll",
+      "Skarasen",
+      "Robots of Death",
+      [
+        "Daemons",
+        "Azal"
+      ],
+      "Keller Machine",
+      "Primords",
+      [
+        "War Lord",
+        "War Chief"
+      ],
+      "Meddling Monk",
+      "Chumblies",
+      "Slyther",
+      "Varga plants",
+      "Macra",
+      "Chameleons",
+      "Mondasian Cybermen",
+      "Heavenly Host",
+      "Cyber-Planner",
+      "Mr Sweet",
+      "Spoonheads",
+      "Half-Face Man",
+      "Skovox Blitzer",
+      "Foretold",
+      "Sandmen",
+      "Mummy on the Orient Express",
+      "Pting",
+      "Morax",
+      [
+        "Lone Cyberman",
+        "Ashad"
+      ],
+      "Swarm and Azure",
+      "Meep",
+      "Wrarth Warriors",
+      "Goblins",
+      "Mr Ring-a-Ding",
+      "The Boogeyman",
+      "Conrad Clark",
+      "Not-Things"
     ],
     "reject": [
-      "Gin",
-      "Rum"
+      "TARDIS",
+      "K9",
+      "Sonic screwdriver",
+      "Gallifrey",
+      "Time Lords",
+      "Vecna",
+      "Darth Vader",
+      "Voldemort",
+      "Thanos",
+      "Borg"
     ],
-    "explanation": "Vodka, coffee liqueur and cream.",
-    "source": "https://en.wikipedia.org/wiki/White_Russian_(cocktail)",
-    "bankId": "hand-ingredient-in-a-white-russian",
-    "ease": 35
+    "explanation": "The Daleks, Cybermen, the Master, Weeping Angels, Sontarans, Silurians, Zygons and the Ood all count.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Doctor_Who_universe_creatures_and_aliens",
+    "bankId": "open-doctor-who-monster-or-villain",
+    "ease": 40.8
   },
   {
     "id": "2026-12-19-r16",
     "date": "2026-12-19",
     "round": 16,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film starring Florence Pugh",
+    "category": "games & internet",
+    "question": "A type of malware, other than a virus",
     "answers": [
-      "Oppenheimer",
-      "Black Widow",
+      "Worm",
       [
-        "Dune: Part Two",
-        "Dune II",
-        "Dune 2",
-        "Dune Part 2",
-        "Dune Part Two",
-        "Part Two"
+        "Trojan",
+        "Trojan horse"
+      ],
+      "Ransomware",
+      "Spyware",
+      "Adware",
+      [
+        "Keylogger",
+        "Key logger"
+      ],
+      "Rootkit",
+      [
+        "Botnet",
+        "Bot",
+        "Zombie"
       ],
       [
-        "Spider-Man: Brand New Day",
-        "Spider-Man 4",
-        "Brand New Day"
+        "Scareware",
+        "Rogue security software",
+        "Fake antivirus"
       ],
       [
-        "Avengers: Doomsday",
-        "Avengers Doomsday",
-        "Marvel's Avengers 5",
-        "Marvel's Avengers: Doomsday"
+        "Backdoor",
+        "Back door"
       ],
-      "Little Women",
       [
-        "Thunderbolts*",
-        "*The New Avengers",
-        "The New Avengers",
-        "Thunderbolts",
-        "Thunderbolts*The New Avengers"
+        "Logic bomb",
+        "Time bomb"
       ],
-      "Midsommar",
       [
-        "Dune: Part Three",
-        "Dune 3",
-        "Dune: Part 3",
-        "Part Three"
+        "RAT",
+        "Remote access trojan"
       ],
-      "Don't Worry Darling",
       [
-        "The Commuter",
-        "Commuter"
+        "Cryptojacker",
+        "Cryptominer",
+        "Cryptojacking"
       ],
-      "Outlaw King",
+      "Wiper",
+      "Dropper",
+      "Fileless malware",
+      "Bootkit",
       [
-        "Lady Macbeth",
-        "Lady M"
+        "Grayware",
+        "Greyware",
+        "PUP",
+        "Potentially unwanted program"
       ],
-      "The Wonder",
-      "We Live in Time",
-      "Fighting with My Family",
-      "King Lear",
-      "A Good Person",
       [
-        "The Falling",
-        "Falling"
+        "Infostealer",
+        "Stealer",
+        "Password stealer"
       ],
-      "Father of the Bride Part 3"
+      "Banking trojan",
+      "Stalkerware",
+      "Polymorphic malware",
+      "Malvertising",
+      [
+        "Browser hijacker",
+        "Hijacker"
+      ],
+      "Dialer",
+      [
+        "Rabbit",
+        "Fork bomb"
+      ],
+      "Exploit kit",
+      "Loader",
+      "Keystroke logger"
     ],
     "reject": [
-      "Fallen",
-      "Flying",
-      "Dune"
+      "Virus",
+      "Phishing",
+      "Firewall",
+      "Antivirus",
+      "Hacking",
+      "Spam",
+      "DDoS",
+      "Brute force",
+      "Pharming",
+      "Bloatware",
+      "Cookie"
     ],
-    "explanation": "20 answers, including Oppenheimer, Black Widow, Dune: Part Two, Spider-Man: Brand New Day, Avengers: Doomsday, Little Women.",
-    "source": "https://en.wikipedia.org/wiki/Florence_Pugh",
-    "bankId": "actor-florence-pugh",
-    "ease": 31.7
+    "explanation": "Worms, trojans, ransomware, spyware, adware, keyloggers and rootkits.",
+    "source": "https://en.wikipedia.org/wiki/Malware",
+    "bankId": "open-type-of-malware-other-than-a-virus",
+    "ease": 38.3
   },
   {
     "id": "2026-12-19-r17",
     "date": "2026-12-19",
     "round": 17,
     "difficulty": "brutal",
-    "category": "history",
-    "question": "A Stuart monarch of England",
+    "category": "everyday life",
+    "question": "A note length in music (British or US name)",
     "answers": [
-      "Mary II",
       [
-        "James I",
-        "James VI"
+        "Crotchet",
+        "Quarter note"
       ],
       [
-        "William III",
-        "William of Orange"
+        "Quaver",
+        "Eighth note"
       ],
       [
-        "Anne",
-        "Queen Anne"
+        "Minim",
+        "Half note"
       ],
-      "Charles II",
-      "Charles I",
-      "James II"
+      [
+        "Semibreve",
+        "Whole note"
+      ],
+      [
+        "Semiquaver",
+        "Sixteenth note"
+      ],
+      [
+        "Breve",
+        "Double whole note"
+      ],
+      [
+        "Demisemiquaver",
+        "Thirty-second note",
+        "32nd note"
+      ],
+      [
+        "Hemidemisemiquaver",
+        "Sixty-fourth note",
+        "64th note"
+      ],
+      [
+        "Semihemidemisemiquaver",
+        "Quasihemidemisemiquaver",
+        "Hundred twenty-eighth note",
+        "128th note"
+      ],
+      [
+        "Longa",
+        "Long",
+        "Quadruple whole note"
+      ],
+      [
+        "Maxima",
+        "Large",
+        "Octuple whole note"
+      ],
+      [
+        "Dotted crotchet",
+        "Dotted quarter note"
+      ],
+      [
+        "Dotted minim",
+        "Dotted half note"
+      ],
+      [
+        "Dotted quaver",
+        "Dotted eighth note"
+      ],
+      "Dotted semibreve",
+      [
+        "Triplet",
+        "Crotchet triplet",
+        "Quaver triplet"
+      ]
     ],
     "reject": [
-      "George I",
-      "Elizabeth I",
-      "Mary I"
+      "Rest",
+      "Sharp",
+      "Flat",
+      "Natural",
+      "Clef",
+      "Treble clef",
+      "Bass clef",
+      "Bar",
+      "Stave",
+      "Do",
+      "Re",
+      "Mi",
+      "Crotchety",
+      "Semitone",
+      "Tone",
+      "Octave",
+      "Chord",
+      "Beat",
+      "Tempo"
     ],
-    "explanation": "Mary II, James I, William III, Anne, Charles II, Charles I and James II.",
-    "source": "https://en.wikipedia.org/wiki/House_of_Stuart",
-    "bankId": "hand-stuart-monarch-of-england",
-    "ease": 26.7
+    "explanation": "Semibreve, minim, crotchet, quaver and semiquaver (whole, half, quarter, eighth and sixteenth notes).",
+    "source": "https://en.wikipedia.org/wiki/Note_value",
+    "bankId": "open-note-length-in-music-british-or-us-name",
+    "ease": 34.3
   },
   {
     "id": "2026-12-19-r18",
     "date": "2026-12-19",
     "round": 18,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film starring Anthony Hopkins",
+    "category": "people & history",
+    "question": "A fairy tale by Hans Christian Andersen",
     "answers": [
+      "The Little Mermaid",
+      "The Ugly Duckling",
+      "The Snow Queen",
+      "The Emperor's New Clothes",
+      "The Princess and the Pea",
+      "Thumbelina",
+      "The Little Match Girl",
       [
-        "The Silence of the Lambs",
-        "Silence of the Lambs"
+        "The Steadfast Tin Soldier",
+        "The Brave Tin Soldier",
+        "The Tin Soldier"
       ],
-      "Thor",
+      "The Red Shoes",
+      "The Nightingale",
+      "The Tinderbox",
+      "The Wild Swans",
+      "The Fir Tree",
+      "The Shadow",
+      "The Snowman",
+      "The Storks",
+      "The Bell",
       [
-        "Thor: Ragnarok",
-        "Thor 3",
-        "Thor Ragnarok"
-      ],
-      [
-        "Thor: The Dark World",
-        "The Dark World",
-        "Thor 2"
-      ],
-      "Alexander",
-      "Noah",
-      "The Elephant Man",
-      [
-        "Bram Stoker's Dracula",
-        "Dracula"
-      ],
-      [
-        "Mission: Impossible 2",
-        "MI2",
-        "M:I2",
-        "Impossible 2"
+        "The Elf of the Rose",
+        "The Rose Elf"
       ],
       [
-        "How the Grinch Stole Christmas",
-        "Dr. Seuss' How the Grinch Stole Christmas"
+        "Little Claus and Big Claus",
+        "Little Claus and Great Claus"
       ],
-      "Meet Joe Black",
-      "Hannibal",
+      "The Flying Trunk",
+      "The Swineherd",
+      "The Darning Needle",
+      "The Shepherdess and the Chimney Sweep",
+      "The Old Street Lamp",
       [
-        "Transformers: The Last Knight",
-        "The Last Knight",
-        "Transformers 5"
+        "Ole Lukøje",
+        "The Sandman",
+        "Ole Shut-Eye"
       ],
-      "Beowulf",
+      "The Garden of Paradise",
+      "The Travelling Companion",
+      "The Daisy",
       [
-        "The Mask of Zorro",
-        "Mask of Zorro"
-      ],
-      "Legends of the Fall",
-      "Amistad",
-      "Red Dragon",
-      [
-        "The Lion in Winter",
-        "Lion in Winter"
-      ],
-      "The Father",
-      [
-        "The Remains of the Day",
-        "Remains of the Day"
-      ],
-      "The Two Popes",
-      [
-        "A Bridge Too Far",
-        "Bridge Too Far"
+        "The Jumpers",
+        "The Leaping Match"
       ],
       [
-        "The Edge",
-        "Edge"
+        "The Top and the Ball",
+        "The Sweethearts"
+      ],
+      "The Butterfly",
+      "The Snail and the Rosebush",
+      "Holger Danske",
+      [
+        "The Marsh King's Daughter",
+        "The Bog King's Daughter"
+      ],
+      "The Ice Maiden",
+      [
+        "Clod-Hans",
+        "Clumsy Hans",
+        "Jack the Dullard"
+      ],
+      "The Collar",
+      "The Flax",
+      "The Bottle Neck",
+      "The Money Pig",
+      "Five Peas from a Pod",
+      "The Old House",
+      "The Drop of Water",
+      "The Happy Family",
+      "The Story of a Mother",
+      "The Girl Who Trod on the Loaf",
+      [
+        "The Goblin and the Grocer",
+        "The Pixy and the Grocer",
+        "The Goblin and the Huckster"
+      ],
+      "The Old Oak Tree's Last Dream",
+      "Ib and Little Christina",
+      "The Elder-Tree Mother",
+      "The Angel",
+      "The Buckwheat",
+      "The Neighbouring Families",
+      "The Silver Shilling",
+      [
+        "The Beetle",
+        "The Dung Beetle"
       ],
       [
-        "Red 2",
-        "RED 2"
+        "What the Old Man Does is Always Right",
+        "What Father Does is Always Right"
+      ],
+      "In the Duck Yard",
+      "The Teapot",
+      "The Will-o'-the-Wisps Are in Town",
+      "The Wicked Prince",
+      "The Rags",
+      "The Gardener and the Noble Family",
+      [
+        "The Galoshes of Fortune",
+        "The Magic Galoshes"
       ],
       [
-        "The Wolfman",
-        "Wolfman"
+        "The Metal Pig",
+        "The Bronze Pig"
       ],
-      "Hitchcock",
-      "Chaplin",
-      [
-        "The Rite",
-        "Rite"
-      ],
-      "Nixon",
-      "Fracture",
-      "Howards End",
-      "You Will Meet a Tall Dark Stranger",
-      "Bobby",
-      [
-        "The World's Fastest Indian",
-        "World's Fastest Indian"
-      ],
-      [
-        "The Bounty",
-        "Bounty"
-      ],
-      [
-        "The Human Stain",
-        "Human Stain"
-      ],
-      "All the King's Men",
-      "Proof",
-      "One Life",
-      [
-        "Rebel Moon",
-        "Rebel Moon — Part One: A Child of Fire",
-        "Rebel Moon: A Child of Fire"
-      ],
-      "Hearts in Atlantis",
-      "Bad Company",
-      "Young Winston",
-      "Instinct",
-      [
-        "Collide",
-        "Autobahn"
-      ],
-      "360",
-      "The Son",
-      "Armageddon Time",
-      "Desperate Hours",
-      "Shadowlands",
-      "Titus",
-      "Solace",
-      [
-        "Juggernaut",
-        "Terror on the Britannic"
-      ],
-      "Audrey Rose",
-      "Freejack",
-      [
-        "Kidnapping Freddy Heineken",
-        "Kidnapping Mr. Heineken"
-      ],
-      "84 Charing Cross Road",
-      "Surviving Picasso",
-      [
-        "Misconduct",
-        "Beyond Deceit"
-      ],
-      [
-        "The Innocent",
-        "Innocent"
-      ],
-      "Magic",
-      [
-        "Shortcut to Happiness",
-        "The Devil and Daniel Webster"
-      ],
-      "Mary",
-      [
-        "Blackway",
-        "Go with Me"
-      ],
-      [
-        "The Road to Wellville",
-        "Road to Wellville"
-      ],
-      [
-        "The City of Your Final Destination",
-        "City of Your Final Destination"
-      ],
-      "Slipstream",
-      "King Lear",
-      "Freud's Last Session",
-      "When Eight Bells Toll",
-      "International Velvet",
-      "Locked",
-      [
-        "The Trial",
-        "Trial"
-      ],
-      [
-        "A Change of Seasons",
-        "Change of Seasons"
-      ],
-      [
-        "Wife & Dog",
-        "Wife and Dog"
-      ],
-      [
-        "The Bunker",
-        "Bunker"
-      ],
-      [
-        "The Hunchback of Notre Dame",
-        "The Hunchback of Notre-Dame",
-        "Hunchback of Notre-Dame"
-      ],
-      [
-        "Victory at Entebbe",
-        "Ordeal at Entebbe"
-      ],
-      "The Virtuoso",
-      [
-        "The Looking Glass War",
-        "Looking Glass War"
-      ],
-      [
-        "The Girl from Petrovka",
-        "Girl from Petrovka"
-      ],
-      [
-        "Spotswood",
-        "The Efficiency Expert"
-      ],
-      [
-        "The White Bus",
-        "White Bus"
-      ],
-      [
-        "The Dresser",
-        "Dresser"
-      ],
-      [
-        "A Doll's House",
-        "Doll's House"
-      ],
-      [
-        "The Dawning",
-        "Dawning"
-      ],
-      [
-        "The Good Father",
-        "Good Father"
-      ],
-      [
-        "A Chorus of Disapproval",
-        "Chorus of Disapproval"
-      ],
-      "Hamlet",
-      "August",
-      "One Man's War",
-      "All Creatures Great and Small",
-      [
-        "Maserati: The Brothers",
-        "The Brothers"
-      ],
-      "Junket Whore",
-      "Arch of Triumph",
-      "Mussolini and I",
-      "The Housekeeper",
-      [
-        "The Lindbergh Kidnapping Case",
-        "Lindbergh Kidnapping Case"
-      ],
-      [
-        "Mayflower: The Pilgrims' Adventure",
-        "The Pilgrims' Adventure"
-      ],
-      "Danton",
-      "Eyes in the Trees",
-      [
-        "The Three Sisters",
-        "Three Sisters"
-      ],
-      "Guilty Conscience"
+      "Under the Willow Tree",
+      "She Was Good for Nothing",
+      "The Last Pearl",
+      "Twelve by the Mail",
+      "The Philosopher's Stone",
+      "The Wind's Tale",
+      "The Shirt Collar",
+      "The Pen and the Inkstand",
+      "The Child in the Grave",
+      "The Thorny Road of Honour",
+      "The Toad",
+      "The Snail",
+      "Little Ida's Flowers",
+      "Little Tuk",
+      "The Little Elder-Tree Mother",
+      "The Naughty Boy",
+      "The Old Bachelor's Nightcap",
+      "The Last Dream of the Old Oak",
+      "Grandmother",
+      "The Story of the Year",
+      "The Bishop of Börglum",
+      "Aunty Toothache",
+      "The Old Church Bell",
+      "A Rose from Homer's Grave",
+      "The Little Green Ones",
+      "Something",
+      "The Bird Phoenix",
+      "Godfather's Picture Book"
     ],
     "reject": [
-      "The Magic 7",
-      "Mission: Impossible III",
-      "Mission: Impossible",
-      "Red",
-      "Late Night",
-      "Black Bag",
-      "The Good Mother",
-      "The Godfather",
-      "Reds",
-      "The Banker",
-      "Black Swan",
-      "Chappie"
+      "Cinderella",
+      "Snow White",
+      "Rapunzel",
+      "Hansel and Gretel",
+      "Rumpelstiltskin",
+      "Little Red Riding Hood",
+      "Sleeping Beauty",
+      "The Frog Prince",
+      "Pinocchio",
+      "Beauty and the Beast",
+      "Jack and the Beanstalk",
+      "Tom Thumb",
+      "Frozen",
+      "Goldilocks"
     ],
-    "explanation": "104 answers, including The Silence of the Lambs, Thor, Thor: Ragnarok, Thor: The Dark World, Alexander, Noah.",
-    "source": "https://en.wikipedia.org/wiki/Anthony_Hopkins",
-    "bankId": "actor-anthony-hopkins",
-    "ease": 21.7
+    "explanation": "Andersen wrote The Little Mermaid, The Ugly Duckling, The Snow Queen (which inspired Frozen), The Emperor's New Clothes and The Princess and the Pea.",
+    "source": "https://en.wikipedia.org/wiki/Hans_Christian_Andersen_bibliography",
+    "bankId": "open-fairy-tale-by-hans-christian-andersen",
+    "ease": 29.8
   },
   {
     "id": "2026-12-19-r19",
     "date": "2026-12-19",
     "round": 19,
     "difficulty": "brutal",
-    "category": "geography",
-    "question": "A US state that borders Nebraska",
+    "category": "animals & nature",
+    "question": "A bird in the crow family, other than a crow",
     "answers": [
       [
-        "Colorado",
-        "CO",
-        "Centennial State",
-        "Colo.",
-        "State of Colorado",
-        "US-CO"
+        "Raven",
+        "Common raven",
+        "White-necked raven",
+        "Brown-necked raven",
+        "Fan-tailed raven",
+        "Thick-billed raven",
+        "Australian raven",
+        "Little raven",
+        "Forest raven"
+      ],
+      "Rook",
+      [
+        "Jackdaw",
+        "Western jackdaw",
+        "Daurian jackdaw"
       ],
       [
-        "Kansas",
-        "KS",
-        "Kan.",
-        "Kans.",
-        "State of Kansas",
-        "Sunflower State",
-        "US-KS"
+        "Magpie",
+        "Eurasian magpie",
+        "Black-billed magpie",
+        "Yellow-billed magpie",
+        "Azure-winged magpie",
+        "Blue magpie",
+        "Green magpie",
+        "Oriental magpie"
       ],
       [
-        "Iowa",
-        "IA",
-        "Hawk-eye State",
-        "State of Iowa",
-        "The Land Between Two Rivers",
-        "US-IA"
+        "Jay",
+        "Eurasian jay",
+        "Blue jay",
+        "Steller's jay",
+        "Scrub jay",
+        "Grey jay",
+        "Canada jay",
+        "Siberian jay",
+        "Pinyon jay",
+        "Green jay",
+        "Brown jay",
+        "Inca jay",
+        "Magpie-jay",
+        "Ground jay",
+        "Plush-crested jay",
+        "Mexican jay"
       ],
       [
-        "Missouri",
-        "MO",
-        "Mo.",
-        "State of Missouri",
-        "The Show Me State",
-        "US-MO"
+        "Chough",
+        "Red-billed chough",
+        "Alpine chough",
+        "Cornish chough"
       ],
       [
-        "Wyoming",
-        "Big Wyoming",
-        "State of Wyoming",
-        "The Cowboy State",
-        "The Equality State",
-        "US-WY",
-        "WY",
-        "Wyo",
-        "Wyo."
+        "Nutcracker",
+        "Clark's nutcracker",
+        "Spotted nutcracker"
       ],
       [
-        "South Dakota",
-        "SD",
-        "S. Dak.",
-        "S. Dakota",
-        "S.D.",
-        "SoDak",
-        "State of South Dakota",
-        "The Coyote State",
-        "The Mount Rushmore State",
-        "US-SD"
-      ]
+        "Treepie",
+        "Rufous treepie"
+      ],
+      "Piapiac",
+      [
+        "Stresemann's bushcrow",
+        "Bushcrow"
+      ],
+      "Hooded treepie",
+      "Racket-tailed treepie",
+      "Andaman treepie",
+      "Bornean treepie",
+      "Grey treepie",
+      "Collared treepie",
+      "White-bellied treepie",
+      "Sumatran treepie",
+      "Malayan black magpie",
+      "Bornean black magpie",
+      "Ratchet-tailed treepie",
+      "Common green magpie",
+      "Indochinese green magpie",
+      "Javan green magpie",
+      "Bornean green magpie",
+      "Taiwan blue magpie",
+      "Red-billed blue magpie",
+      "Yellow-billed blue magpie",
+      "Sri Lanka blue magpie",
+      "White-winged magpie",
+      "Black-headed jay",
+      "Lidth's jay",
+      "Xinjiang ground jay",
+      "Mongolian ground jay",
+      "Turkestan ground jay",
+      "Iranian ground jay",
+      "Northern nutcracker",
+      "Southern nutcracker",
+      "Kashmir nutcracker",
+      "Maghreb magpie",
+      "Black-rumped magpie",
+      "Asir magpie",
+      "Iberian magpie",
+      "Relict raven",
+      "Western raven",
+      "Chihuahuan raven",
+      "Somali crow (dwarf raven)",
+      "Sichuan jay",
+      "California scrub jay",
+      "Island scrub jay",
+      "Woodhouse's scrub jay",
+      "Florida scrub jay",
+      "Transvolcanic jay",
+      "Unicolored jay",
+      "Black-throated magpie-jay",
+      "White-throated magpie-jay",
+      "Black-chested jay",
+      "Purplish-backed jay",
+      "Azure jay",
+      "Cayenne jay",
+      "Curl-crested jay",
+      "Purplish jay",
+      "White-naped jay",
+      "Tufted jay",
+      "Azure-naped jay",
+      "Bushy-crested jay",
+      "White-tailed jay",
+      "San Blas jay",
+      "Violaceous jay",
+      "Yucatan jay",
+      "Silvery-throated jay",
+      "Black-collared jay",
+      "Azure-hooded jay",
+      "White-throated jay",
+      "Dwarf jay",
+      "Beautiful jay",
+      "Black-throated jay",
+      "Turquoise jay",
+      "White-collared jay"
     ],
-    "explanation": "Colorado, Kansas, Iowa, Missouri, Wyoming and South Dakota.",
-    "source": "https://en.wikipedia.org/wiki/Nebraska",
-    "bankId": "us-border-nebraska",
-    "ease": 17.3
+    "reject": [
+      "Crow",
+      "Carrion crow",
+      "Hooded crow",
+      "American crow",
+      "House crow",
+      "Jungle crow",
+      "Pied crow",
+      "Blackbird",
+      "Starling",
+      "Myna",
+      "Mynah",
+      "Cuckoo",
+      "Grackle",
+      "Crane",
+      "Australian magpie",
+      "Magpie goose",
+      "Magpie lark",
+      "Rooster",
+      "Robin",
+      "Roadrunner"
+    ],
+    "explanation": "Ravens, rooks, jackdaws, magpies, jays and choughs are all in the crow family (corvids).",
+    "source": "https://en.wikipedia.org/wiki/Corvidae",
+    "bankId": "open-bird-in-the-crow-family-other-than-a-crow",
+    "ease": 25.5
   },
   {
     "id": "2026-12-19-r20",
     "date": "2026-12-19",
     "round": 20,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A member of Guns N' Roses",
+    "category": "maths & logic",
+    "question": "A number under 100 with exactly three factors",
     "answers": [
-      [
-        "Axl Rose",
-        "Bill Bailey",
-        "Billy Bailey",
-        "Bill Rose",
-        "William Rose",
-        "WAR",
-        "Billy Rose",
-        "W. Axl Rose",
-        "W. Rose",
-        "William \"Bill\" Bailey",
-        "William Axl Rose",
-        "William Bruce Bailey",
-        "William Bruce Rose",
-        "Rose"
-      ],
-      [
-        "Slash",
-        "Saul 'Slash' Hudson",
-        "Saul Hudson"
-      ],
-      [
-        "Duff McKagan",
-        "Duff \"Rose\" McKagan",
-        "Michael Andrew McKagan",
-        "McKagan"
-      ],
-      [
-        "Steven Adler",
-        "Michael Coletti",
-        "Adler"
-      ],
-      [
-        "Buckethead",
-        "Brian Carroll",
-        "Bucketheadland",
-        "Brian Patrick Carroll",
-        "Bucket head",
-        "Death Cube K"
-      ],
-      [
-        "Izzy Stradlin",
-        "Jeffrey Dean Isbell",
-        "Stradlin"
-      ],
-      [
-        "Dave Navarro",
-        "David Michael Navarro",
-        "Navarro"
-      ],
-      [
-        "Dizzy Reed",
-        "Darren Arthur Reed",
-        "Reed"
-      ],
-      [
-        "Matt Sorum",
-        "Matthew William Sorum",
-        "Sorum"
-      ],
-      [
-        "DJ Ashba",
-        "Ashba",
-        "Daren Jay Ashba",
-        "Darren Jay Ashba"
-      ],
-      [
-        "Tracii Guns",
-        "Tracy Richard Irving Ulrich",
-        "Guns"
-      ],
-      [
-        "Gilby Clarke",
-        "Clarke"
-      ],
-      [
-        "Richard Fortus",
-        "Fortus"
-      ],
-      [
-        "Josh Freese",
-        "Freese"
-      ],
-      [
-        "Ron \"Bumblefoot\" Thal",
-        "Bumblefoot",
-        "Ron Thal",
-        "Ronald Jay Blumenthal",
-        "Thal"
-      ],
-      [
-        "Frank Ferrer",
-        "Ferrer"
-      ],
-      [
-        "Tommy Stinson",
-        "Thomas Eugene Stinson",
-        "Stinson"
-      ],
-      [
-        "Chris Pitman",
-        "Pitman"
-      ],
-      [
-        "Brain",
-        "Bryan Mantia",
-        "Bryan Kei Mantia"
-      ],
-      [
-        "Rob Gardner",
-        "Robert Gardner",
-        "Gardner"
-      ],
-      [
-        "Melissa Reese",
-        "Reese"
-      ],
-      [
-        "Paul Tobias",
-        "Tobias"
-      ]
+      "4",
+      "9",
+      "25",
+      "49"
     ],
     "reject": [
-      "Steven Tyler"
+      "1",
+      "2",
+      "3",
+      "6",
+      "8",
+      "16",
+      "36"
     ],
-    "explanation": "22 answers, including Axl Rose, Slash, Duff McKagan, Steven Adler, Buckethead, Izzy Stradlin.",
-    "source": "https://en.wikipedia.org/wiki/Guns_N'_Roses",
-    "bankId": "band-guns-n-roses",
-    "ease": 10
+    "explanation": "4, 9, 25 and 49: squares of primes, whose only factors are 1, the prime and itself.",
+    "source": "https://oeis.org/A001248",
+    "bankId": "open-number-under-100-with-exactly-three-factors",
+    "ease": 18
   }
 ]

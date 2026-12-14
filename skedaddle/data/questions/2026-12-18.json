@@ -4,1375 +4,2778 @@
     "date": "2026-12-18",
     "round": 1,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A position in a football team",
+    "category": "food & drink",
+    "question": "Part of a full English breakfast",
     "answers": [
       [
-        "Midfielder",
-        "Midfield"
+        "Bacon",
+        "Rashers",
+        "Back bacon",
+        "Streaky bacon"
       ],
       [
-        "Goalkeeper",
-        "Keeper",
-        "Goalie"
+        "Sausage",
+        "Bangers"
       ],
       [
-        "Defender",
-        "Full-back",
-        "Centre-back",
-        "Centre back"
+        "Egg",
+        "Fried egg",
+        "Scrambled egg",
+        "Poached egg"
       ],
       [
-        "Forward",
-        "Striker",
-        "Winger",
-        "Attacker"
-      ]
+        "Baked beans",
+        "Beans",
+        "Heinz beans"
+      ],
+      [
+        "Toast",
+        "Buttered toast"
+      ],
+      "Fried bread",
+      "Black pudding",
+      "White pudding",
+      [
+        "Mushrooms",
+        "Fried mushrooms"
+      ],
+      [
+        "Tomato",
+        "Tomatoes",
+        "Grilled tomato",
+        "Fried tomato"
+      ],
+      "Hash brown",
+      "Bubble and squeak",
+      [
+        "Potato scone",
+        "Tattie scone"
+      ],
+      [
+        "Lorne sausage",
+        "Square sausage",
+        "Slice sausage"
+      ],
+      "Haggis",
+      "Laverbread",
+      "Cockles",
+      "Soda bread",
+      [
+        "Potato bread",
+        "Potato farl",
+        "Farl"
+      ],
+      [
+        "Fried potatoes",
+        "Sauté potatoes"
+      ],
+      [
+        "Bread",
+        "Bread and butter",
+        "Butter"
+      ],
+      [
+        "Tea",
+        "Cup of tea"
+      ],
+      "Coffee",
+      "Orange juice",
+      [
+        "Brown sauce",
+        "HP sauce",
+        "HP"
+      ],
+      [
+        "Ketchup",
+        "Tomato ketchup",
+        "Tomato sauce"
+      ],
+      "Kidneys",
+      [
+        "Fried onions",
+        "Onions"
+      ],
+      "Ham",
+      "Kippers",
+      [
+        "Oatcakes",
+        "Staffordshire oatcake"
+      ],
+      "Pork chop",
+      "Steak",
+      "Liver",
+      "Chips"
     ],
-    "explanation": "Midfielder, Goalkeeper, Defender and Forward.",
-    "source": "https://en.wikipedia.org/wiki/Association_football_positions",
-    "bankId": "hand-position-in-a-football-team",
-    "ease": 96.7
+    "reject": [
+      "Croissant",
+      "Cereal",
+      "Pancakes"
+    ],
+    "explanation": "Bacon, sausage, eggs, beans, toast, mushrooms, tomato, black pudding and hash browns.",
+    "source": "https://en.wikipedia.org/wiki/Full_breakfast",
+    "bankId": "open-part-of-a-full-english-breakfast",
+    "ease": 95.5
   },
   {
     "id": "2026-12-18-r02",
     "date": "2026-12-18",
     "round": 2,
     "difficulty": "easy",
-    "category": "geography",
-    "question": "A US state whose name begins with 'New'",
+    "category": "everyday life",
+    "question": "One of the six main world religions in RE",
     "answers": [
-      "New Jersey",
-      "New Mexico",
-      "New Hampshire",
-      "New York"
+      [
+        "Christianity",
+        "Christian",
+        "Catholicism",
+        "Catholic",
+        "Protestantism",
+        "Church of England",
+        "Anglican"
+      ],
+      [
+        "Islam",
+        "Muslim",
+        "Moslem"
+      ],
+      [
+        "Judaism",
+        "Jewish",
+        "Jew"
+      ],
+      [
+        "Hinduism",
+        "Hindu"
+      ],
+      [
+        "Buddhism",
+        "Buddhist"
+      ],
+      [
+        "Sikhism",
+        "Sikh",
+        "Sikhi"
+      ]
     ],
     "reject": [
-      "New England",
-      "New Orleans",
-      "Newport"
+      "Jainism",
+      "Shinto",
+      "Taoism",
+      "Atheism",
+      "Humanism",
+      "Rastafari",
+      "Bahai",
+      "Zoroastrianism",
+      "Paganism",
+      "Mormonism",
+      "Scientology",
+      "Confucianism",
+      "Jehovah's Witness"
     ],
-    "explanation": "New York, New Jersey, New Hampshire and New Mexico.",
-    "source": "https://en.wikipedia.org/wiki/List_of_U.S._state_name_etymologies",
-    "bankId": "hand-us-state-whose-name-begins-with-new",
-    "ease": 92.3
+    "explanation": "The six studied in UK RE: Christianity, Islam, Judaism, Hinduism, Buddhism and Sikhism.",
+    "source": "https://www.gov.uk/government/publications/religious-studies-gcse",
+    "bankId": "open-one-of-the-six-main-world-religions-in-re",
+    "ease": 91.5
   },
   {
     "id": "2026-12-18-r03",
     "date": "2026-12-18",
     "round": 3,
     "difficulty": "easy",
-    "category": "sport & games",
-    "question": "A Japanese car maker",
+    "category": "film, tv & music",
+    "question": "A musical instrument you pluck or bow",
     "answers": [
-      "Toyota",
-      "Honda",
+      "Guitar",
+      "Electric guitar",
+      "Acoustic guitar",
       [
-        "Nissan",
-        "Datsun"
+        "Classical guitar",
+        "Spanish guitar"
       ],
-      "Suzuki",
-      "Mazda",
-      "Mitsubishi",
-      "Subaru",
-      "Lexus",
-      "Isuzu",
-      "Acura",
-      "Daihatsu",
-      "Infiniti"
+      [
+        "Bass guitar",
+        "Bass",
+        "Electric bass"
+      ],
+      [
+        "Violin",
+        "Fiddle"
+      ],
+      "Viola",
+      [
+        "Cello",
+        "Violoncello"
+      ],
+      [
+        "Double bass",
+        "Upright bass",
+        "Contrabass",
+        "Bass violin"
+      ],
+      "Harp",
+      [
+        "Ukulele",
+        "Uke"
+      ],
+      "Banjo",
+      "Mandolin",
+      "Lute",
+      "Sitar",
+      "Sarod",
+      "Veena",
+      "Erhu",
+      "Koto",
+      "Shamisen",
+      "Balalaika",
+      "Bouzouki",
+      "Zither",
+      "Lyre",
+      "Harpsichord",
+      "Dulcimer",
+      [
+        "Viol",
+        "Viola da gamba"
+      ],
+      "Hurdy-gurdy",
+      "Oud",
+      "Pipa",
+      "Guzheng",
+      "Kora",
+      "Charango",
+      "Cavaquinho",
+      "Cittern",
+      "Theorbo",
+      "Autoharp",
+      "Psaltery",
+      "Rebec",
+      "Nyckelharpa",
+      "Kantele",
+      "Gusli",
+      [
+        "Tanpura",
+        "Tambura"
+      ],
+      "Sarangi",
+      "Morin khuur",
+      [
+        "Lap steel guitar",
+        "Pedal steel guitar",
+        "Steel guitar"
+      ],
+      [
+        "Resonator guitar",
+        "Dobro"
+      ],
+      [
+        "Twelve-string guitar",
+        "12-string guitar"
+      ],
+      "Bass viol",
+      "Spinet",
+      "Virginal",
+      "Gittern",
+      "Biwa",
+      "Gayageum",
+      "Sanxian",
+      "Ruan",
+      [
+        "Baglama",
+        "Saz"
+      ],
+      "Tres",
+      "Requinto",
+      "Bandurria",
+      "Vihuela",
+      "Guitarrón",
+      "Ektara",
+      "Valiha",
+      "Domra",
+      "Cuatro",
+      "Tiple",
+      "Ngoni",
+      "Kokyu",
+      "Haegeum",
+      [
+        "Rababa",
+        "Rebab"
+      ],
+      "Kamancheh",
+      "Gadulka",
+      "Ravanahatha",
+      "Esraj",
+      "Dilruba",
+      "Sarinda",
+      "Pochette",
+      "Kit violin",
+      "Octobass",
+      "Arpeggione",
+      "Baryton",
+      "Viola d'amore",
+      "Hardanger fiddle",
+      "Crwth",
+      "Washtub bass"
     ],
     "reject": [
-      "Hyundai",
-      "Kia"
+      "Piano",
+      "Keyboard",
+      "Drum",
+      "Clavichord",
+      "Xylophone",
+      "Trumpet",
+      "Flute",
+      "Synthesiser",
+      "Bow",
+      "Pick",
+      "Plectrum"
     ],
-    "explanation": "12 answers, including Toyota, Honda, Nissan, Suzuki, Mazda, Mitsubishi.",
-    "source": "https://en.wikipedia.org/wiki/Automotive_industry_in_Japan",
-    "bankId": "hand-japanese-car-maker",
-    "ease": 90.3
+    "explanation": "Guitar, violin, cello, harp, ukulele, banjo, viola, double bass and sitar all count.",
+    "source": "https://en.wikipedia.org/wiki/List_of_string_instruments",
+    "bankId": "open-musical-instrument-you-pluck-or-bow",
+    "ease": 89.5
   },
   {
     "id": "2026-12-18-r04",
     "date": "2026-12-18",
     "round": 4,
     "difficulty": "easy",
-    "category": "food & drink",
-    "question": "A topping on a pizza Margherita",
+    "category": "animals & nature",
+    "question": "An animal that hibernates",
     "answers": [
+      "Hedgehog",
       [
-        "Tomato",
-        "Tomatoes",
-        "Tomato sauce"
+        "Bear",
+        "Brown bear",
+        "Black bear",
+        "Grizzly bear",
+        "Grizzly"
       ],
-      "Basil",
-      "Olive oil",
+      "Polar bear",
       [
-        "Mozzarella",
-        "Cheese"
-      ]
+        "Dormouse",
+        "Hazel dormouse",
+        "Edible dormouse"
+      ],
+      [
+        "Bat",
+        "Pipistrelle",
+        "Horseshoe bat",
+        "Brown bat"
+      ],
+      [
+        "Groundhog",
+        "Woodchuck"
+      ],
+      [
+        "Marmot",
+        "Alpine marmot"
+      ],
+      [
+        "Ground squirrel",
+        "Arctic ground squirrel"
+      ],
+      "Squirrel",
+      "Chipmunk",
+      "Prairie dog",
+      [
+        "Hamster",
+        "European hamster"
+      ],
+      "Jumping mouse",
+      "Birch mouse",
+      "Echidna",
+      "Tenrec",
+      [
+        "Dwarf lemur",
+        "Fat-tailed dwarf lemur"
+      ],
+      [
+        "Poorwill",
+        "Common poorwill"
+      ],
+      "Tortoise",
+      "Box turtle",
+      "Turtle",
+      "Terrapin",
+      "Snake",
+      "Adder",
+      "Grass snake",
+      "Rattlesnake",
+      "Garter snake",
+      "Slow worm",
+      [
+        "Lizard",
+        "Common lizard"
+      ],
+      "Alligator",
+      "Frog",
+      "Toad",
+      "Newt",
+      "Salamander",
+      [
+        "Bumblebee",
+        "Queen bumblebee",
+        "Bee"
+      ],
+      [
+        "Wasp",
+        "Queen wasp"
+      ],
+      "Hornet",
+      [
+        "Ladybird",
+        "Ladybug"
+      ],
+      "Butterfly",
+      "Peacock butterfly",
+      "Small tortoiseshell",
+      "Brimstone",
+      "Comma",
+      "Moth",
+      [
+        "Snail",
+        "Garden snail"
+      ],
+      "Mosquito",
+      "Wood frog"
     ],
     "reject": [
-      "Pepperoni",
-      "Ham"
+      "Badger",
+      "Fox",
+      "Swallow",
+      "Raccoon",
+      "Skunk",
+      "Penguin",
+      "Owl",
+      "Robin",
+      "Sloth",
+      "Koala",
+      "Rabbit",
+      "Mouse",
+      "Rat",
+      "Cat",
+      "Dog",
+      "Squirrel monkey"
     ],
-    "explanation": "Tomato, mozzarella and basil: the colours of the Italian flag.",
-    "source": "https://en.wikipedia.org/wiki/Pizza_Margherita",
-    "bankId": "hand-topping-on-a-pizza-margherita",
-    "ease": 87.7
+    "explanation": "Hedgehogs, dormice, bats and bears are the classic hibernators; tortoises, frogs, adders and queen bumblebees sit out the winter too.",
+    "source": "https://en.wikipedia.org/wiki/Hibernation",
+    "bankId": "open-animal-that-hibernates",
+    "ease": 87.5
   },
   {
     "id": "2026-12-18-r05",
     "date": "2026-12-18",
     "round": 5,
     "difficulty": "easy",
-    "category": "nature",
-    "question": "A great ape",
+    "category": "science & body",
+    "question": "A kind of storm",
     "answers": [
       [
-        "Human",
-        "Humans",
-        "Homo sapiens"
+        "Thunderstorm",
+        "Electrical storm",
+        "Lightning storm"
       ],
-      "Gorilla",
+      "Hurricane",
       [
-        "Orangutan",
-        "Orang-utan"
+        "Tornado",
+        "Twister"
       ],
       [
-        "Chimpanzee",
-        "Chimp"
+        "Typhoon",
+        "Super typhoon"
       ],
-      "Bonobo"
+      [
+        "Cyclone",
+        "Tropical cyclone"
+      ],
+      "Tropical storm",
+      "Blizzard",
+      [
+        "Snowstorm",
+        "Snow squall"
+      ],
+      "Hailstorm",
+      "Sandstorm",
+      [
+        "Dust storm",
+        "Haboob"
+      ],
+      "Ice storm",
+      "Rainstorm",
+      [
+        "Windstorm",
+        "Gale"
+      ],
+      "Tempest",
+      "Supercell",
+      "Derecho",
+      [
+        "Squall",
+        "Squall line"
+      ],
+      "Firestorm",
+      [
+        "Solar storm",
+        "Geomagnetic storm",
+        "Space storm",
+        "Magnetic storm"
+      ],
+      "Nor'easter",
+      "Waterspout",
+      "Medicane",
+      "Superstorm",
+      "Bomb cyclone",
+      "Polar low",
+      "Extratropical cyclone",
+      "Microburst",
+      "Downburst",
+      "Simoom",
+      "Tropical depression",
+      "Thundersnow",
+      "Winter storm",
+      "Electric storm"
     ],
     "reject": [
-      "Gibbon",
-      "Baboon"
+      "Brainstorm",
+      "Storm surge",
+      "Monsoon",
+      "Dust devil",
+      "Whirlwind",
+      "Flood",
+      "Lightning",
+      "Rain"
     ],
-    "explanation": "Chimpanzees, bonobos, gorillas, orangutans and humans.",
-    "source": "https://en.wikipedia.org/wiki/Hominidae",
-    "bankId": "hand-great-ape",
-    "ease": 85
+    "explanation": "Thunderstorms, hurricanes, tornadoes, blizzards, typhoons and sandstorms are all kinds of storm.",
+    "source": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather",
+    "bankId": "open-kind-of-storm",
+    "ease": 83.5
   },
   {
     "id": "2026-12-18-r06",
     "date": "2026-12-18",
     "round": 6,
     "difficulty": "medium",
-    "category": "science",
-    "question": "A blood group in the ABO system",
+    "category": "people & history",
+    "question": "A part of a medieval castle",
     "answers": [
-      "A",
-      "B",
-      "O",
-      "AB"
+      "Moat",
+      "Drawbridge",
+      [
+        "Keep",
+        "Donjon",
+        "Great tower",
+        "Shell keep"
+      ],
+      "Portcullis",
+      [
+        "Battlements",
+        "Crenellations",
+        "Crenels",
+        "Embrasure"
+      ],
+      "Merlons",
+      "Tower",
+      "Turret",
+      [
+        "Gatehouse",
+        "Gate"
+      ],
+      [
+        "Bailey",
+        "Ward",
+        "Inner bailey",
+        "Outer bailey",
+        "Courtyard"
+      ],
+      [
+        "Motte",
+        "Mound"
+      ],
+      [
+        "Curtain wall",
+        "Wall",
+        "Walls",
+        "Inner wall"
+      ],
+      [
+        "Arrow slit",
+        "Arrow loop",
+        "Loophole"
+      ],
+      [
+        "Murder holes",
+        "Murder hole"
+      ],
+      [
+        "Machicolations",
+        "Machicolation"
+      ],
+      "Barbican",
+      [
+        "Dungeon",
+        "Oubliette"
+      ],
+      [
+        "Great hall",
+        "Hall"
+      ],
+      "Chapel",
+      [
+        "Ramparts",
+        "Rampart"
+      ],
+      "Parapet",
+      [
+        "Wall walk",
+        "Allure"
+      ],
+      [
+        "Postern",
+        "Postern gate",
+        "Sally port"
+      ],
+      [
+        "Garderobe",
+        "Toilet",
+        "Latrine"
+      ],
+      "Solar",
+      "Buttress",
+      "Kitchen",
+      "Well",
+      "Bastion",
+      [
+        "Hoarding",
+        "Brattice"
+      ],
+      "Palisade",
+      "Ditch",
+      "Glacis",
+      "Bartizan",
+      [
+        "Undercroft",
+        "Cellar"
+      ],
+      [
+        "Chamber",
+        "Great chamber",
+        "Bedchamber"
+      ],
+      "Stables",
+      [
+        "Armoury",
+        "Armory"
+      ],
+      [
+        "Storeroom",
+        "Store"
+      ],
+      [
+        "Spiral staircase",
+        "Staircase",
+        "Stairs"
+      ],
+      [
+        "Watchtower",
+        "Lookout tower"
+      ],
+      "Forebuilding",
+      [
+        "Buttery",
+        "Pantry"
+      ],
+      "Bakehouse",
+      "Brewhouse",
+      "Mews",
+      "Throne room",
+      "Chemise",
+      "Granary",
+      "Dovecote",
+      "Gate passage"
     ],
-    "explanation": "Four groups: A, B, AB and O.",
-    "source": "https://en.wikipedia.org/wiki/ABO_blood_group_system",
-    "bankId": "hand-blood-group-in-the-abo-system",
-    "ease": 81.7
+    "reject": [
+      "Castle",
+      "Mote"
+    ],
+    "explanation": "Moat, drawbridge, keep, portcullis, battlements and bailey are all parts of a medieval castle.",
+    "source": "https://en.wikipedia.org/wiki/Glossary_of_castles",
+    "bankId": "open-part-of-a-medieval-castle",
+    "ease": 80.5
   },
   {
     "id": "2026-12-18-r07",
     "date": "2026-12-18",
     "round": 7,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A country whose name begins with L",
+    "category": "animals & nature",
+    "question": "A collective noun for a group of animals",
     "answers": [
-      [
-        "Lithuania",
-        "LT",
-        "LTU",
-        "Lietuvos Respublika",
-        "LR",
-        "Republic of Lithuania"
-      ],
-      [
-        "Latvia",
-        "LAT",
-        "LV",
-        "Latveja",
-        "Latvejas Republika",
-        "Latvian Republic",
-        "Latvija",
-        "Latvijas Republika",
-        "Leţmо̄",
-        "Leţmо̄ Vabāmо̄",
-        "Republic of Latvia",
-        "LVA"
-      ],
-      [
-        "Luxembourg",
-        "LU",
-        "LUX",
-        "Grand Duchy of Luxembourg",
-        "Luxemburg"
-      ],
-      [
-        "Libya",
-        "LBA",
-        "State of Libya",
-        "LBY",
-        "LY"
-      ],
-      [
-        "Lebanon",
-        "Lebanese Republic",
-        "Lubnan",
-        "Republic of Lebanon",
-        "State of Lebanon",
-        "LB",
-        "LBN"
-      ],
-      [
-        "Laos",
-        "Lao",
-        "LA",
-        "Lao PDR",
-        "Lao People's Democratic Republic",
-        "LAO"
-      ],
-      [
-        "Liechtenstein",
-        "FL",
-        "Principality of Liechtenstein",
-        "LI",
-        "LIE"
-      ],
-      [
-        "Liberia",
-        "Liber",
-        "Republic of Liberia",
-        "LBR",
-        "LR"
-      ],
-      [
-        "Lesotho",
-        "Kingdom of Lesotho",
-        "LES",
-        "The Mountain Kingdom"
-      ]
+      "Herd",
+      "Flock",
+      "Pack",
+      "School",
+      "Shoal",
+      "Swarm",
+      "Pride",
+      "Colony",
+      "Pod",
+      "Gaggle",
+      "Skein",
+      "Murder",
+      "Parliament",
+      "Troop",
+      "Litter",
+      "Brood",
+      "Hive",
+      "Nest",
+      "Drove",
+      "Team",
+      "String",
+      "Mob",
+      "Band",
+      "Army",
+      "Business",
+      "Bloat",
+      "Crash",
+      "Tower",
+      "Journey",
+      "Sleuth",
+      "Sloth",
+      "Cete",
+      "Clowder",
+      "Clutter",
+      "Kindle",
+      "Leap",
+      "Ambush",
+      "Streak",
+      "Dazzle",
+      "Zeal",
+      "Obstinacy",
+      "Memory",
+      "Parade",
+      "Cackle",
+      "Prickle",
+      "Romp",
+      "Raft",
+      "Bevy",
+      "Covey",
+      "Murmuration",
+      "Exaltation",
+      "Charm",
+      "Tiding",
+      "Unkindness",
+      "Conspiracy",
+      "Mischief",
+      "Plague",
+      "Cloud",
+      "Rookery",
+      "Waddle",
+      "Huddle",
+      "Paddling",
+      "Wedge",
+      "Siege",
+      "Stand",
+      "Flamboyance",
+      "Convocation",
+      "Kettle",
+      "Cast",
+      "Wake",
+      "Committee",
+      "Venue",
+      "Building",
+      "Clamour",
+      "Host",
+      "Descent",
+      "Fall",
+      "Wisp",
+      "Walk",
+      "Chattering",
+      "Muster",
+      "Mustering",
+      "Ostentation",
+      "Pandemonium",
+      "Company",
+      "Flight",
+      "Dole",
+      "Sounder",
+      "Drift",
+      "Sord",
+      "Knot",
+      "Bale",
+      "Turn",
+      "Bed",
+      "Den",
+      "Rhumba",
+      "Lounge",
+      "Float",
+      "Bask",
+      "Congregation",
+      "Smack",
+      "Bloom",
+      "Fever",
+      "Shiver",
+      "Frenzy",
+      "Gam",
+      "Grind",
+      "Consortium",
+      "Barrel",
+      "Shrewdness",
+      "Congress",
+      "Labour",
+      "Richness",
+      "Surfeit",
+      "Gaze",
+      "Scurry",
+      "Dray",
+      "Warren",
+      "Down",
+      "Husk",
+      "Yoke",
+      "Span",
+      "Rake",
+      "Harras",
+      "Stud",
+      "Trip",
+      "Tribe",
+      "Caravan",
+      "Pace",
+      "Coalition",
+      "Destruction",
+      "Kennel",
+      "Cry",
+      "Mute",
+      "Skulk",
+      "Leash",
+      "Earth",
+      "Implausibility",
+      "Rabble",
+      "Kaleidoscope",
+      "Intrusion",
+      "Loveliness",
+      "Scourge",
+      "Run",
+      "Glean",
+      "Troubling",
+      "Gang",
+      "Fold",
+      "Bouquet",
+      "Nide",
+      "Nye",
+      "Brace",
+      "Clan",
+      "Cartload",
+      "Coterie",
+      "Crèche",
+      "Dule",
+      "Fesnyng",
+      "Bury",
+      "Wing",
+      "Squabble",
+      "Watch",
+      "Rag",
+      "Sedge",
+      "Chain",
+      "Volery",
+      "Bellowing",
+      "Party",
+      "Prowl",
+      "Pounce",
+      "Glaring"
     ],
     "reject": [
-      "Liguria"
+      "Group",
+      "Crowd",
+      "Bunch",
+      "Lot",
+      "Load",
+      "Lots"
     ],
-    "explanation": "9 answers, including Lithuania, Latvia, Luxembourg, Libya, Lebanon, Laos.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-l",
-    "ease": 78.3
+    "explanation": "Herd, flock, pack, shoal and swarm are the everyday ones; a murder of crows, a parliament of owls and a crash of rhinos count too.",
+    "source": "https://en.wikipedia.org/wiki/List_of_animal_names",
+    "bankId": "open-collective-noun-for-a-group-of-animals",
+    "ease": 71
   },
   {
     "id": "2026-12-18-r08",
     "date": "2026-12-18",
     "round": 8,
     "difficulty": "medium",
-    "category": "words",
-    "question": "A letter in the NATO phonetic alphabet",
+    "category": "games & internet",
+    "question": "A fighter in Super Smash Bros. Ultimate",
     "answers": [
-      "India",
-      "November",
-      "Lima",
-      "Quebec",
-      "Golf",
-      "Hotel",
-      "X-ray",
-      "Tango",
-      "Echo",
-      "Uniform",
-      "Foxtrot",
-      "Yankee",
-      "Romeo",
-      "Alfa",
-      "Bravo",
-      "Charlie",
-      "Delta",
-      "Juliett",
-      "Kilo",
-      "Mike",
-      "Oscar",
-      "Papa",
-      "Sierra",
-      "Victor",
-      "Whiskey",
-      "Zulu"
+      "Mario",
+      [
+        "Donkey Kong",
+        "DK"
+      ],
+      "Link",
+      "Samus",
+      "Dark Samus",
+      "Yoshi",
+      "Kirby",
+      "Fox",
+      "Pikachu",
+      "Luigi",
+      "Ness",
+      [
+        "Captain Falcon",
+        "Falcon"
+      ],
+      "Jigglypuff",
+      [
+        "Peach",
+        "Princess Peach"
+      ],
+      [
+        "Daisy",
+        "Princess Daisy"
+      ],
+      "Bowser",
+      [
+        "Ice Climbers",
+        "Popo",
+        "Nana",
+        "Ice Climber"
+      ],
+      "Sheik",
+      [
+        "Zelda",
+        "Princess Zelda"
+      ],
+      [
+        "Dr. Mario",
+        "Doctor Mario"
+      ],
+      "Pichu",
+      "Falco",
+      "Marth",
+      "Lucina",
+      "Young Link",
+      [
+        "Ganondorf",
+        "Ganon"
+      ],
+      "Mewtwo",
+      "Roy",
+      "Chrom",
+      [
+        "Mr. Game & Watch",
+        "Mr Game and Watch",
+        "Game & Watch"
+      ],
+      "Meta Knight",
+      "Pit",
+      "Dark Pit",
+      [
+        "Zero Suit Samus",
+        "ZSS"
+      ],
+      "Wario",
+      [
+        "Snake",
+        "Solid Snake"
+      ],
+      "Ike",
+      [
+        "Pokémon Trainer",
+        "Pokemon Trainer"
+      ],
+      "Squirtle",
+      "Ivysaur",
+      "Charizard",
+      "Diddy Kong",
+      "Lucas",
+      "Sonic",
+      [
+        "King Dedede",
+        "Dedede"
+      ],
+      [
+        "Olimar",
+        "Captain Olimar"
+      ],
+      "Alph",
+      "Lucario",
+      [
+        "R.O.B.",
+        "ROB",
+        "Robot"
+      ],
+      "Toon Link",
+      "Wolf",
+      "Villager",
+      [
+        "Mega Man",
+        "Megaman"
+      ],
+      "Wii Fit Trainer",
+      [
+        "Rosalina",
+        "Rosalina & Luma",
+        "Luma"
+      ],
+      "Little Mac",
+      "Greninja",
+      [
+        "Mii Brawler",
+        "Mii",
+        "Mii Fighter"
+      ],
+      "Mii Swordfighter",
+      "Mii Gunner",
+      "Palutena",
+      [
+        "Pac-Man",
+        "Pacman"
+      ],
+      "Robin",
+      "Shulk",
+      [
+        "Bowser Jr.",
+        "Bowser Junior"
+      ],
+      "Larry",
+      "Roy Koopa",
+      "Wendy",
+      "Iggy",
+      "Morton",
+      "Lemmy",
+      "Ludwig",
+      [
+        "Duck Hunt",
+        "Duck Hunt Duo",
+        "Duck Hunt Dog"
+      ],
+      "Ryu",
+      "Ken",
+      "Cloud",
+      "Corrin",
+      "Bayonetta",
+      "Inkling",
+      "Ridley",
+      [
+        "Simon",
+        "Simon Belmont"
+      ],
+      [
+        "Richter",
+        "Richter Belmont"
+      ],
+      [
+        "King K. Rool",
+        "K. Rool",
+        "King K Rool"
+      ],
+      "Isabelle",
+      "Incineroar",
+      "Piranha Plant",
+      "Joker",
+      [
+        "Hero",
+        "Luminary",
+        "Erdrick",
+        "Solo",
+        "Eight"
+      ],
+      [
+        "Banjo & Kazooie",
+        "Banjo",
+        "Kazooie",
+        "Banjo-Kazooie"
+      ],
+      [
+        "Terry",
+        "Terry Bogard"
+      ],
+      "Byleth",
+      "Min Min",
+      "Steve",
+      "Alex",
+      "Zombie",
+      "Enderman",
+      "Sephiroth",
+      "Pyra",
+      "Mythra",
+      [
+        "Pyra/Mythra",
+        "Pyra and Mythra"
+      ],
+      [
+        "Kazuya",
+        "Kazuya Mishima"
+      ],
+      "Sora"
     ],
-    "explanation": "Alfa, Bravo, Charlie… through to Zulu.",
-    "source": "https://en.wikipedia.org/wiki/NATO_phonetic_alphabet",
-    "bankId": "hand-letter-in-the-nato-phonetic-alphabet",
-    "ease": 68.3
+    "reject": [
+      "Waluigi",
+      "Shadow",
+      "Tails",
+      "Crash",
+      "Spyro",
+      "Master Chief",
+      "Goku",
+      "Geno",
+      "Rayman",
+      "Shovel Knight",
+      "Skull Kid",
+      "Funky Kong",
+      "Toad",
+      "Navi"
+    ],
+    "explanation": "89 fighters, from Mario, Link and Pikachu to guests like Sonic, Pac-Man, Steve and Sora.",
+    "source": "https://www.ssbwiki.com/Super_Smash_Bros._Ultimate",
+    "bankId": "open-fighter-in-super-smash-bros-ultimate",
+    "ease": 70
   },
   {
     "id": "2026-12-18-r09",
     "date": "2026-12-18",
     "round": 9,
     "difficulty": "medium",
-    "category": "history",
-    "question": "A battle in England in 1066",
+    "category": "brands & products",
+    "question": "A brand of skincare",
     "answers": [
-      [
-        "Battle of Hastings",
-        "Hastings"
-      ],
-      [
-        "Battle of Stamford Bridge",
-        "Stamford Bridge"
-      ],
-      [
-        "Battle of Fulford",
-        "Fulford"
-      ]
+      "CeraVe",
+      "The Ordinary",
+      "Nivea",
+      "Neutrogena",
+      "Garnier",
+      "Simple",
+      "La Roche-Posay",
+      "Clinique",
+      "Bubble",
+      "Drunk Elephant",
+      "Sol de Janeiro",
+      "Glow Recipe",
+      "Paula's Choice",
+      "Cetaphil",
+      "Eucerin",
+      "Olay",
+      "Clarins",
+      "Elemis",
+      "Kiehl's",
+      "Origins",
+      "Dermalogica",
+      "Glossier",
+      "The Inkey List",
+      "Byoma",
+      "Starface",
+      "Medik8",
+      "Murad",
+      "Estée Lauder",
+      "Fresh",
+      "Tatcha",
+      "Summer Fridays",
+      "Rhode",
+      "Laneige",
+      "Cosrx",
+      "Beauty of Joseon",
+      "Anua",
+      "Round Lab",
+      "Innisfree",
+      "Skin1004",
+      "Some By Mi",
+      "Aveeno",
+      "Dove",
+      "Vaseline",
+      "E45",
+      "Bioderma",
+      "Avène",
+      "Vichy",
+      "L'Oréal",
+      "Palmer's",
+      "Bio-Oil",
+      "Q+A",
+      "Pixi",
+      "Florence by Mills",
+      "Naturium",
+      "Good Molecules",
+      "Krave",
+      "Supergoop",
+      "Ultra Violette",
+      "Holika Holika",
+      "Purito",
+      "Torriden",
+      "Isntree",
+      "Axis-Y",
+      "Skin Proud",
+      "Bondi Sands",
+      "Ambre Solaire",
+      "Soltan",
+      "Hawaiian Tropic",
+      "Sukin",
+      "Burt's Bees",
+      "The Body Shop",
+      "Lush",
+      "Liz Earle",
+      "No7",
+      "Clearasil",
+      "Freederm",
+      "Acnecide",
+      "Mario Badescu",
+      "Clean & Clear",
+      "St. Ives",
+      "Bioré",
+      "Freeman",
+      "Sanctuary",
+      "Ren",
+      "Pai",
+      "Ole Henriksen",
+      "Peter Thomas Roth",
+      "SkinCeuticals",
+      "Obagi",
+      "Augustinus Bader",
+      "La Mer",
+      "SK-II",
+      "Shiseido",
+      "Sisley",
+      "Dr. Jart+",
+      "e.l.f.",
+      "Youth to the People",
+      "Sunday Riley",
+      "First Aid Beauty",
+      "Caudalie",
+      "Nuxe",
+      "Embryolisse",
+      "Weleda",
+      "Dr. Hauschka",
+      "Aesop",
+      "Nécessaire",
+      "Charlotte Tilbury",
+      "Benefit",
+      "Revolution Skincare",
+      "Superdrug",
+      "Boots",
+      "Facetheory",
+      "Typology",
+      "Allies of Skin",
+      "Herbivore",
+      "Kate Somerville",
+      "Philosophy",
+      "Elizabeth Arden",
+      "Lancôme",
+      "Dior",
+      "Chanel",
+      "Biotherm",
+      "Nip+Fab",
+      "Garnier Micellar",
+      "Mixa",
+      "Zo Skin Health",
+      "Skinfix",
+      "Vanicream",
+      "Aquaphor",
+      "Eau Thermale Avène",
+      "Uriage",
+      "Ducray",
+      "A-Derma",
+      "Medicube",
+      "Mixsoon",
+      "Haruharu",
+      "Numbuzin",
+      "Banila Co",
+      "Klairs",
+      "Missha",
+      "Etude",
+      "Sulwhasoo",
+      "Belif",
+      "Peach & Lily",
+      "Hero Cosmetics",
+      "Mighty Patch",
+      "Zitsticka",
+      "Tower 28",
+      "Kinship",
+      "Sol de Janiero",
+      "Tree Hut",
+      "Nivea Men",
+      "Bulldog",
+      "Lynx",
+      "Wild",
+      "Simple Kind to Skin",
+      "Johnson's",
+      "Carex"
     ],
     "reject": [
-      "Agincourt",
-      "Bosworth"
+      "Sephora",
+      "Space NK",
+      "Cult Beauty",
+      "Lookfantastic",
+      "Sephora Kids",
+      "Head & Shoulders",
+      "Colgate"
     ],
-    "explanation": "Fulford, Stamford Bridge and Hastings.",
-    "source": "https://en.wikipedia.org/wiki/1066",
-    "bankId": "hand-battle-in-england-in-1066",
-    "ease": 68.3
+    "explanation": "CeraVe, The Ordinary, Nivea, Neutrogena, Garnier, Simple, La Roche-Posay, Bubble, Drunk Elephant and K-beauty brands like Cosrx.",
+    "source": "https://en.wikipedia.org/wiki/Category:Skin_care_brands",
+    "bankId": "open-brand-of-skincare",
+    "ease": 64.8
   },
   {
     "id": "2026-12-18-r10",
     "date": "2026-12-18",
     "round": 10,
     "difficulty": "medium",
-    "category": "geography",
-    "question": "A sea around Italy",
+    "category": "film, tv & music",
+    "question": "A Muppet (incl. Sesame Street)",
     "answers": [
       [
-        "Mediterranean Sea",
-        "Mediterranean"
+        "Kermit",
+        "Kermit the Frog"
       ],
       [
-        "Adriatic Sea",
-        "Adriatic"
+        "Miss Piggy",
+        "Piggy"
       ],
       [
-        "Ionian Sea",
-        "Ionian"
+        "Fozzie",
+        "Fozzie Bear"
       ],
       [
-        "Ligurian Sea",
-        "Ligurian"
+        "Gonzo",
+        "The Great Gonzo"
+      ],
+      "Animal",
+      [
+        "Rowlf",
+        "Rowlf the Dog"
+      ],
+      "Swedish Chef",
+      "Beaker",
+      [
+        "Dr. Bunsen Honeydew",
+        "Bunsen Honeydew",
+        "Bunsen"
+      ],
+      "Statler",
+      "Waldorf",
+      [
+        "Sam Eagle",
+        "Sam the Eagle"
       ],
       [
-        "Tyrrhenian Sea",
-        "Tyrrhenian"
-      ]
+        "Rizzo",
+        "Rizzo the Rat"
+      ],
+      [
+        "Pepe",
+        "Pepe the King Prawn"
+      ],
+      "Scooter",
+      "Sweetums",
+      [
+        "Camilla",
+        "Camilla the Chicken"
+      ],
+      "Dr. Teeth",
+      [
+        "Floyd Pepper",
+        "Floyd"
+      ],
+      "Janice",
+      "Zoot",
+      "Lew Zealand",
+      "Crazy Harry",
+      "Walter",
+      "Constantine",
+      [
+        "Robin",
+        "Robin the Frog"
+      ],
+      "Clifford",
+      "Uncle Deadly",
+      [
+        "Bobo",
+        "Bobo the Bear"
+      ],
+      "Link Hogthrob",
+      "Mahna Mahna",
+      "Snowths",
+      "Beauregard",
+      "Marvin Suggs",
+      [
+        "Wayne and Wanda",
+        "Wayne",
+        "Wanda"
+      ],
+      "Pops",
+      "Thog",
+      "Behemoth",
+      "Big Mean Carl",
+      "Johnny Fiama",
+      "Sal Minella",
+      "Bean Bunny",
+      "Doglion",
+      "Electric Mayhem",
+      "Gorgon Heap",
+      "Elmo",
+      "Big Bird",
+      "Cookie Monster",
+      [
+        "Oscar the Grouch",
+        "Oscar"
+      ],
+      "Bert",
+      "Ernie",
+      "Grover",
+      [
+        "Count von Count",
+        "The Count",
+        "Count"
+      ],
+      [
+        "Mr. Snuffleupagus",
+        "Snuffleupagus",
+        "Snuffy"
+      ],
+      [
+        "Abby Cadabby",
+        "Abby"
+      ],
+      "Zoe",
+      "Rosita",
+      [
+        "Telly",
+        "Telly Monster"
+      ],
+      "Prairie Dawn",
+      "Herry Monster",
+      "Baby Bear",
+      "Two-Headed Monster",
+      [
+        "Murray",
+        "Murray Monster"
+      ],
+      "Julia",
+      "Hoots the Owl",
+      "Guy Smiley",
+      "Super Grover",
+      "Bert and Ernie",
+      "Slimey the Worm",
+      "Dorothy the Goldfish",
+      "Gabrielle",
+      "Lefty",
+      "Sherlock Hemlock",
+      "Forgetful Jones",
+      "Biff and Sully",
+      "Gladys the Cow",
+      "Fat Blue",
+      "Countess",
+      "Frazzle",
+      "Little Bird",
+      "Barkley",
+      "Benny Rabbit",
+      "Ovejita",
+      "Tango",
+      "Gonger",
+      "Clementine",
+      "Spamela Hamderson",
+      "Seymour",
+      "Mulch"
     ],
     "reject": [
-      "Aegean",
-      "Black Sea",
-      "Liguria"
+      "Yoda",
+      "Gremlins",
+      "Fraggle",
+      "Gobo",
+      "Ludo",
+      "Hoggle",
+      "ALF",
+      "Teletubbies",
+      "Sooty",
+      "Basil Brush",
+      "Orville",
+      "Elmo's World"
     ],
-    "explanation": "Mediterranean Sea, Adriatic Sea, Ionian Sea, Ligurian Sea and Tyrrhenian Sea.",
-    "source": "https://en.wikipedia.org/wiki/Italy",
-    "bankId": "hand-sea-around-italy",
-    "ease": 58.3
+    "explanation": "Kermit, Miss Piggy, Fozzie, Gonzo, Animal, the Swedish Chef, Elmo, Big Bird and Cookie Monster all count.",
+    "source": "https://muppet.fandom.com/wiki/List_of_Muppets",
+    "bankId": "open-muppet-incl-sesame-street",
+    "ease": 63
   },
   {
     "id": "2026-12-18-r11",
     "date": "2026-12-18",
     "round": 11,
     "difficulty": "hard",
-    "category": "geography",
-    "question": "A country whose name begins with H",
+    "category": "people & history",
+    "question": "A character in the King Arthur legends, apart from Arthur",
     "answers": [
       [
-        "Hungary",
-        "HU",
-        "HUN"
+        "Merlin",
+        "Myrddin",
+        "Merlyn"
       ],
       [
-        "Vatican City",
-        "Vatican",
-        "Holy See",
-        "VA",
-        "VAT",
-        "Civitas Vaticana",
-        "The Vatican",
-        "Papal State",
-        "Città del Vaticano",
-        "State of Vatican City",
-        "Stato della Città del Vaticano",
-        "Status Civitatis Vaticanae",
-        "Vatican City State"
+        "Guinevere",
+        "Gwenhwyfar",
+        "Guenevere",
+        "Gwen"
       ],
       [
-        "Honduras",
-        "HN",
-        "HND",
-        "HON",
-        "Honduran Republic",
-        "Republic of Honduras"
+        "Lancelot",
+        "Launcelot"
       ],
       [
-        "Haiti",
-        "Hayti",
-        "HAI",
-        "Ayiti",
-        "Haitian Republic",
-        "Republic of Haiti",
-        "HT",
-        "HTI"
+        "Morgan le Fay",
+        "Morgana",
+        "Morgan"
       ],
       [
-        "Netherlands",
-        "Kingdom of the Netherlands",
-        "Holland",
-        "The Netherlands",
-        "Koninkrijk der Nederlanden",
-        "Reino Hulandes",
-        "the Netherlands",
-        "NL",
-        "Nederlanden",
-        "NED",
-        "Kingdom of Netherlands"
+        "Mordred",
+        "Modred",
+        "Medraut"
+      ],
+      "Galahad",
+      [
+        "Gawain",
+        "Gawaine",
+        "Gwaine",
+        "Gwalchmai"
+      ],
+      [
+        "Percival",
+        "Perceval",
+        "Parsifal",
+        "Parzival",
+        "Peredur"
+      ],
+      [
+        "Lady of the Lake",
+        "Nimue",
+        "Viviane",
+        "Vivien",
+        "Niniane"
+      ],
+      [
+        "Uther Pendragon",
+        "Uther"
+      ],
+      [
+        "Igraine",
+        "Ygraine"
+      ],
+      [
+        "Tristan",
+        "Tristram"
+      ],
+      [
+        "Isolde",
+        "Iseult",
+        "Isolt"
+      ],
+      [
+        "Kay",
+        "Sir Kay",
+        "Cei"
+      ],
+      [
+        "Bedivere",
+        "Bedwyr"
+      ],
+      [
+        "Green Knight",
+        "Bertilak"
+      ],
+      [
+        "Elaine of Astolat",
+        "Lady of Shalott",
+        "Elaine"
+      ],
+      "Gareth",
+      "Gaheris",
+      "Agravain",
+      [
+        "King Lot",
+        "Lot"
+      ],
+      "Morgause",
+      "Bors",
+      "Lionel",
+      "Ector",
+      "Pellinore",
+      [
+        "Fisher King",
+        "Pelles"
+      ],
+      "Lamorak",
+      "Dagonet",
+      "Palamedes",
+      [
+        "Yvain",
+        "Owain",
+        "Ywain"
+      ],
+      "Geraint",
+      "Enid",
+      [
+        "King Mark",
+        "Mark"
+      ],
+      "Gorlois",
+      "Vortigern",
+      "Lucan",
+      "Galehaut",
+      "Balin",
+      "Balan",
+      "Black Knight",
+      "Leodegrance",
+      "Sagramore",
+      "Dinadan",
+      "Tor",
+      "Bagdemagus",
+      [
+        "Meliagant",
+        "Meleagant"
+      ],
+      "Accolon",
+      [
+        "Dame Ragnelle",
+        "Ragnelle"
+      ],
+      "Taliesin",
+      "Culhwch",
+      "Olwen",
+      "Gaius",
+      "Kilgharrah",
+      "Leon",
+      "Elyan",
+      "Archimedes",
+      "Madam Mim",
+      "Sir Ector",
+      "Loholt",
+      "Galeschin",
+      "Ector de Maris",
+      [
+        "Breunor",
+        "La Cote Male Taile"
+      ],
+      "Questing Beast",
+      [
+        "Ambrosius Aurelianus",
+        "Aurelius Ambrosius"
       ]
     ],
     "reject": [
-      "Honiara"
+      "King Arthur",
+      "Arthur",
+      "Wart",
+      "Excalibur",
+      "Camelot",
+      "Robin Hood",
+      "Maid Marian"
     ],
-    "explanation": "Hungary, Vatican City, Honduras, Haiti and Netherlands.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sovereign_states",
-    "bankId": "country-letter-h",
-    "ease": 55
+    "explanation": "Merlin, Guinevere, Lancelot, Morgan le Fay, Mordred and Galahad all appear in the legends of King Arthur.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Arthurian_characters",
+    "bankId": "open-character-in-the-king-arthur-legends-apart-from-arthur",
+    "ease": 57.5
   },
   {
     "id": "2026-12-18-r12",
     "date": "2026-12-18",
     "round": 12,
     "difficulty": "hard",
-    "category": "science",
-    "question": "A major tectonic plate",
+    "category": "everyday life",
+    "question": "A Russell Group university",
     "answers": [
       [
-        "Pacific Plate",
-        "Pacific"
+        "Oxford",
+        "University of Oxford",
+        "Oxford University"
       ],
       [
-        "North American Plate",
-        "North American"
+        "Cambridge",
+        "University of Cambridge",
+        "Cambridge University"
       ],
       [
-        "Eurasian Plate",
-        "Eurasian"
+        "Birmingham",
+        "University of Birmingham"
       ],
       [
-        "African Plate",
-        "African"
+        "Bristol",
+        "University of Bristol"
       ],
       [
-        "Antarctic Plate",
-        "Antarctic"
+        "Cardiff",
+        "Cardiff University"
       ],
       [
-        "Indo-Australian Plate",
-        "Indo-Australian",
-        "Australian Plate",
-        "Australian"
+        "Durham",
+        "Durham University"
       ],
       [
-        "South American Plate",
-        "South American"
+        "Edinburgh",
+        "University of Edinburgh"
       ],
       [
-        "Indian Plate",
-        "Indian"
+        "Exeter",
+        "University of Exeter"
+      ],
+      [
+        "Glasgow",
+        "University of Glasgow"
+      ],
+      [
+        "Imperial",
+        "Imperial College",
+        "Imperial College London"
+      ],
+      [
+        "King's College London",
+        "KCL",
+        "King's College",
+        "Kings"
+      ],
+      [
+        "Leeds",
+        "University of Leeds"
+      ],
+      [
+        "Liverpool",
+        "University of Liverpool"
+      ],
+      [
+        "LSE",
+        "London School of Economics"
+      ],
+      [
+        "Manchester",
+        "University of Manchester"
+      ],
+      [
+        "Newcastle",
+        "Newcastle University"
+      ],
+      [
+        "Nottingham",
+        "University of Nottingham"
+      ],
+      [
+        "Queen Mary",
+        "Queen Mary University of London",
+        "QMUL"
+      ],
+      [
+        "Queen's University Belfast",
+        "Queen's Belfast",
+        "QUB",
+        "Queen's"
+      ],
+      [
+        "Sheffield",
+        "University of Sheffield"
+      ],
+      [
+        "Southampton",
+        "University of Southampton"
+      ],
+      [
+        "UCL",
+        "University College London"
+      ],
+      [
+        "Warwick",
+        "University of Warwick"
+      ],
+      [
+        "York",
+        "University of York"
       ]
     ],
-    "explanation": "Pacific Plate, North American Plate, Eurasian Plate, African Plate, Antarctic Plate, Indo-Australian Plate, South American Plate and Indian Plate.",
-    "source": "https://en.wikipedia.org/wiki/List_of_tectonic_plates",
-    "bankId": "hand-major-tectonic-plate",
-    "ease": 50
+    "reject": [
+      "Oxford Brookes",
+      "Sheffield Hallam",
+      "Manchester Metropolitan",
+      "Leeds Beckett",
+      "Liverpool John Moores",
+      "Nottingham Trent",
+      "Glasgow Caledonian",
+      "Edinburgh Napier",
+      "Cardiff Metropolitan",
+      "Southampton Solent",
+      "York St John",
+      "UWE",
+      "Northumbria",
+      "St Andrews",
+      "Bath",
+      "Loughborough",
+      "Lancaster",
+      "Leicester",
+      "Sussex",
+      "Harvard",
+      "Yale",
+      "Stanford",
+      "MIT",
+      "Open University"
+    ],
+    "explanation": "The 24 include Oxford, Cambridge, UCL, Imperial, Manchester, Edinburgh, Bristol, Durham and Warwick.",
+    "source": "https://russellgroup.ac.uk/about/our-universities/",
+    "bankId": "open-russell-group-university",
+    "ease": 53.8
   },
   {
     "id": "2026-12-18-r13",
     "date": "2026-12-18",
     "round": 13,
     "difficulty": "hard",
-    "category": "music & film",
-    "question": "A Studio Ghibli film",
+    "category": "sport & games",
+    "question": "A club in Italy's Serie A in 2026–27",
     "answers": [
+      "Atalanta",
+      "Bologna",
+      "Cagliari",
+      "Como",
       [
-        "Spirited Away",
-        "Sen to Chihiro no Kamikakushi"
+        "Fiorentina",
+        "Viola"
+      ],
+      "Frosinone",
+      "Genoa",
+      [
+        "Inter Milan",
+        "Inter",
+        "Internazionale"
       ],
       [
-        "Princess Mononoke",
-        "Mononoke-hime"
+        "Juventus",
+        "Juve"
       ],
+      "Lazio",
+      "Lecce",
       [
-        "My Neighbor Totoro",
-        "Tonari no Totoro"
+        "AC Milan",
+        "Milan"
       ],
+      "Monza",
       [
-        "Howl's Moving Castle",
-        "Howl no Ugoku Shiro"
+        "Napoli",
+        "SSC Napoli"
       ],
+      "Parma",
       [
-        "Castle in the Sky",
-        "Laputa",
-        "Laputa: Castle in the Sky",
-        "Tenkū no Shiro Laputa",
-        "Tenkuu no Shiro Laputa"
+        "Roma",
+        "AS Roma"
       ],
+      "Sassuolo",
       [
-        "Grave of the Fireflies",
-        "Hotaru no Haka"
+        "Torino",
+        "Toro"
       ],
+      "Udinese",
       [
-        "Ponyo",
-        "Gake no ue no Ponyo",
-        "Ponyo on the Cliff by the Sea"
-      ],
-      [
-        "Porco Rosso",
-        "Kurenai no Buta"
-      ],
-      [
-        "Kiki's Delivery Service",
-        "Kiki the Little Witch",
-        "Majo no Takkyūbin",
-        "Majo no Takkyuubin",
-        "Witch Delivery Service"
-      ],
-      [
-        "The Wind Rises",
-        "Kaze Tachinu",
-        "Wind Rises"
-      ],
-      [
-        "The Cat Returns",
-        "Baron: The Cat Returns",
-        "Cat Returns",
-        "Neko no Ongaeshi"
-      ],
-      [
-        "Arrietty",
-        "The Secret World of Arrietty",
-        "Karigurashi no Arrietty",
-        "The Borrower Arrietty"
-      ],
-      [
-        "The Boy and the Heron",
-        "How Do You Live?",
-        "Kimitachi wa Do Ikiru ka"
-      ],
-      [
-        "Only Yesterday",
-        "Omohide Poro Poro",
-        "Omoide Poro Poro"
-      ],
-      [
-        "Whisper of the Heart",
-        "Mimi o Sumaseba",
-        "Mimi wo Sumaseba"
-      ],
-      [
-        "Tales from Earthsea",
-        "Gedo Senki"
-      ],
-      [
-        "The Tale of the Princess Kaguya",
-        "Kaguya-Hime no Monogatari",
-        "Tale of the Princess Kaguya"
-      ],
-      [
-        "When Marnie Was There",
-        "Marnie of [My] Memories",
-        "Omoide no Marnie"
-      ],
-      [
-        "Pom Poko",
-        "Heisei Tanuki Gassen Ponpoko",
-        "Pompoko"
-      ],
-      [
-        "From Up on Poppy Hill",
-        "Coquelicot-zaka kara",
-        "Kokuriko-zaka kara"
-      ],
-      [
-        "Ghost in the Shell 2: Innocence",
-        "Innocence",
-        "Ghost in the Shell 2"
-      ],
-      [
-        "My Neighbors the Yamadas",
-        "Hōhokekyo Tonari no Yamada-kun",
-        "My Neighbours the Yamadas"
-      ],
-      [
-        "The Red Turtle",
-        "Red Turtle"
-      ],
-      [
-        "Ocean Waves",
-        "I Can Hear the Sea",
-        "Umi ga Kikoeru"
-      ],
-      [
-        "Earwig and the Witch",
-        "Aya and the Witch",
-        "Aya to Majo",
-        "Āya to Majo"
-      ],
-      "On Your Mark",
-      [
-        "Boro the Caterpillar",
-        "Kemushi no Boro"
-      ],
-      "Mizugumo Monmon",
-      [
-        "Kūsō no Sora Tobu Kikaitachi",
-        "Kuusou no Sora Tobu Kikaitachi"
-      ],
-      [
-        "Looking for a Home",
-        "Yadosagashi"
-      ],
-      [
-        "The Whale Hunt",
-        "Kujiratori"
-      ],
-      [
-        "Koro's Big Day Out",
-        "Koro no Daisanpo"
-      ],
-      [
-        "The Night of Taneyamagahara",
-        "Night of Taneyamagahara",
-        "Taneyamagahara no Yoru"
-      ],
-      [
-        "The Story of Yanagawa's Canals",
-        "Yanagawa Horiwari Monogatari"
-      ],
-      "Iblard Jikan",
-      "Hoshi o Katta Hi",
-      [
-        "A Sumo Wrestler's Tail",
-        "Nezumi no Sumo",
-        "Nezumi no Sumō",
-        "Sumo Wrestler's Tail"
-      ],
-      [
-        "Nandarō",
-        "Nandarou"
+        "Venezia",
+        "Venice"
       ]
     ],
-    "explanation": "38 answers, including Spirited Away, Princess Mononoke, My Neighbor Totoro, Howl's Moving Castle, Castle in the Sky, Grave of the Fireflies.",
-    "source": "https://en.wikipedia.org/wiki/Studio_Ghibli",
-    "bankId": "studio-studio-ghibli",
-    "ease": 43.3
+    "reject": [
+      "Empoli",
+      "Cremonese",
+      "Pisa",
+      "Hellas Verona",
+      "Verona",
+      "Sampdoria",
+      "Palermo",
+      "Salernitana",
+      "Spezia",
+      "Bari",
+      "Brescia",
+      "Chievo",
+      "Real Madrid",
+      "Benevento"
+    ],
+    "explanation": "20 clubs, including Juventus, AC Milan, Inter, Napoli, Roma, Lazio and newly promoted Venezia, Frosinone and Monza.",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+    "bankId": "open-club-in-italys-serie-a-in-2026-27",
+    "ease": 48
   },
   {
     "id": "2026-12-18-r14",
     "date": "2026-12-18",
     "round": 14,
     "difficulty": "hard",
-    "category": "science",
-    "question": "A lobe of the brain",
+    "category": "food & drink",
+    "question": "A variety of chilli pepper",
     "answers": [
+      "Jalapeño",
+      "Habanero",
+      "Scotch bonnet",
       [
-        "Occipital lobe",
-        "Occipital"
+        "Bird's eye",
+        "Thai chilli",
+        "Thai bird's eye"
       ],
       [
-        "Frontal lobe",
-        "Frontal"
+        "Ghost pepper",
+        "Bhut jolokia",
+        "Ghost chilli"
       ],
       [
-        "Parietal lobe",
-        "Parietal"
+        "Carolina Reaper",
+        "Reaper"
+      ],
+      "Cayenne",
+      "Chipotle",
+      "Poblano",
+      "Ancho",
+      "Serrano",
+      "Kashmiri",
+      [
+        "Piri piri",
+        "Peri peri",
+        "African bird's eye"
       ],
       [
-        "Temporal lobe",
-        "Temporal"
+        "Naga",
+        "Naga Viper",
+        "Dorset Naga",
+        "Naga Morich"
       ],
       [
-        "Insular cortex",
-        "Insula",
-        "Insular lobe"
+        "Trinidad Moruga Scorpion",
+        "Trinidad Scorpion",
+        "Scorpion"
+      ],
+      "Pepper X",
+      "Padrón",
+      "Anaheim",
+      "Guajillo",
+      [
+        "Pasilla",
+        "Chilaca"
+      ],
+      "Cascabel",
+      [
+        "Chile de árbol",
+        "De arbol",
+        "Arbol"
+      ],
+      "Fresno",
+      "Hungarian wax",
+      "Banana pepper",
+      [
+        "Aleppo",
+        "Aleppo pepper",
+        "Pul biber"
+      ],
+      "Shishito",
+      [
+        "Pequin",
+        "Piquin"
+      ],
+      "Tabasco",
+      "Datil",
+      "Peppadew",
+      "Piquillo",
+      [
+        "Cherry pepper",
+        "Cherry bomb"
+      ],
+      "Ají amarillo",
+      [
+        "Rocoto",
+        "Manzano"
+      ],
+      "Espelette",
+      [
+        "Finger chilli",
+        "Finger chili",
+        "Long chilli",
+        "Green finger chilli",
+        "Red finger chilli"
       ],
       [
-        "Limbic lobe",
-        "Limbic"
-      ]
+        "7 Pot",
+        "Seven pot"
+      ],
+      "Mulato",
+      "Morita",
+      "Chiltepin",
+      "Thai dragon",
+      [
+        "Facing heaven",
+        "Tianjin"
+      ],
+      [
+        "Korean chilli",
+        "Cheongyang"
+      ],
+      "Kanthari",
+      "Byadgi",
+      "Guntur",
+      "Jwala",
+      "Bullet chilli",
+      "Sannam",
+      "Lombok",
+      "Cubanelle",
+      [
+        "Pimiento",
+        "Pimento"
+      ],
+      "Peperoncino",
+      "Calabrian chilli",
+      "Ají panca",
+      "Ají limo",
+      [
+        "Ají charapita",
+        "Charapita"
+      ],
+      "Malagueta",
+      "Pimenta de cheiro",
+      "Habanada",
+      "Fatalii",
+      "Red Savina",
+      "Chocolate habanero",
+      "Madame Jeanette",
+      "Wiri wiri",
+      "Goat pepper",
+      "Seasoning pepper",
+      "Apollo",
+      "Dragon's Breath",
+      "Komodo Dragon",
+      "Infinity",
+      "Butch T",
+      "Lemon drop",
+      "Prairie fire",
+      "Basket of Fire",
+      "Joker's Hat",
+      "Medusa",
+      "Numex",
+      [
+        "Hatch",
+        "Hatch chile",
+        "New Mexico chile"
+      ],
+      "Santa Fe Grande",
+      [
+        "Pepperoncini",
+        "Friggitello"
+      ],
+      "Paper lantern",
+      "Bishop's crown",
+      "Aji dulce",
+      "Tepin",
+      "Ancho Poblano",
+      "Mirasol",
+      "Puya",
+      "Costeño",
+      "Chile de agua",
+      "Chilhuacle",
+      "Onza",
+      "Tuxtla",
+      "Chipotle meco",
+      "Habanero red"
     ],
     "reject": [
-      "Cerebellum"
+      "Bell pepper",
+      "Sweet pepper",
+      "Red pepper",
+      "Green pepper",
+      "Paprika",
+      "Black pepper",
+      "Peppercorn",
+      "Sichuan pepper",
+      "Dr Pepper",
+      "Pepperoni",
+      "Chilli con carne",
+      "Chilli flakes"
     ],
-    "explanation": "Frontal, parietal, temporal and occipital, plus the insula and limbic lobe in some schemes.",
-    "source": "https://en.wikipedia.org/wiki/Lobes_of_the_brain",
-    "bankId": "hand-lobe-of-the-brain",
-    "ease": 40
+    "explanation": "Jalapeño, scotch bonnet, habanero, bird's eye, ghost pepper and Carolina Reaper; chipotle, cayenne and poblano too.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Capsicum_cultivars",
+    "bankId": "open-variety-of-chilli-pepper",
+    "ease": 46.5
   },
   {
     "id": "2026-12-18-r15",
     "date": "2026-12-18",
     "round": 15,
     "difficulty": "hard",
-    "category": "history",
-    "question": "A Chancellor of the Exchequer since 1945",
+    "category": "games & internet",
+    "question": "A plant in the original Plants vs. Zombies",
     "answers": [
+      "Peashooter",
+      "Sunflower",
       [
-        "Rishi Sunak",
-        "Sunak"
+        "Cherry Bomb"
       ],
       [
-        "Gordon Brown",
-        "James Gordon Brown",
-        "Brown"
+        "Wall-nut",
+        "Wallnut",
+        "Walnut"
       ],
       [
-        "John Major",
-        "John Roy Major",
-        "Rt. Hon. Sir John Major",
-        "Sir John Major",
-        "Major"
+        "Potato Mine"
       ],
       [
-        "Harold Macmillan",
-        "Earl of Stockton",
-        "Lord Stockton",
-        "Maurice Harold Macmillan",
-        "Supermac",
-        "1st Earl of Stockton",
-        "Macmillan"
+        "Snow Pea"
+      ],
+      "Chomper",
+      "Repeater",
+      [
+        "Puff-shroom",
+        "Puffshroom"
       ],
       [
-        "James Callaghan",
-        "Jim Callaghan",
-        "Leonard James Callaghan",
-        "Lord Callaghan",
-        "Lord Callaghan of Cardiff",
-        "Callaghan"
+        "Sun-shroom",
+        "Sunshroom"
       ],
       [
-        "Philip Hammond",
-        "Mr Hammond",
-        "Philip Anthony Hammond",
-        "The Lord Hammond of Runnymede",
-        "Hammond"
+        "Fume-shroom",
+        "Fumeshroom"
       ],
       [
-        "Jeremy Hunt",
-        "Jeremy Richard Streynsham Hunt",
-        "Hunt"
+        "Grave Buster"
       ],
       [
-        "George Osborne",
-        "George Gideon Oliver Osborne",
-        "Gideon Oliver Osborne",
-        "Osborne"
+        "Hypno-shroom",
+        "Hypnoshroom"
       ],
       [
-        "Sajid Javid",
-        "Javid"
+        "Scaredy-shroom",
+        "Scaredyshroom"
       ],
       [
-        "Roy Jenkins",
-        "Baron Jenkins of Hillhead",
-        "Lord Jenkins of Hillhead",
-        "Roy Harris Jenkins",
-        "Jenkins"
+        "Ice-shroom",
+        "Iceshroom"
       ],
       [
-        "Stafford Cripps",
-        "Richard Stafford Cripps",
-        "Sir Richard Stafford Cripps",
-        "Cripps"
+        "Doom-shroom",
+        "Doomshroom"
       ],
       [
-        "Kwasi Kwarteng",
-        "Alfred Kwasi Addo Kwarteng",
-        "Dr Kwasi Alfred Addo Kwarteng",
-        "Kwasi Alfred Addo Kwarteng",
-        "Kwarteng"
+        "Lily Pad",
+        "Lilypad"
+      ],
+      "Squash",
+      "Threepeater",
+      [
+        "Tangle Kelp"
       ],
       [
-        "Rachel Reeves",
-        "Rachel Jane Reeves",
-        "Reeves"
+        "Jalapeño",
+        "Jalapeno"
+      ],
+      "Spikeweed",
+      "Torchwood",
+      [
+        "Tall-nut",
+        "Tallnut"
       ],
       [
-        "Geoffrey Howe",
-        "Baron Howe of Aberavon",
-        "Sir Geoffrey Howe",
-        "The Lord Howe",
-        "Howe"
+        "Sea-shroom",
+        "Seashroom"
+      ],
+      "Plantern",
+      "Cactus",
+      "Blover",
+      [
+        "Split Pea"
+      ],
+      "Starfruit",
+      [
+        "Pumpkin"
       ],
       [
-        "Nadhim Zahawi",
-        "Nadim Zehawi",
-        "Nadim Zehawî",
-        "Zahawi"
+        "Magnet-shroom",
+        "Magnetshroom"
       ],
       [
-        "Alistair Darling",
-        "Alistair Maclean Darling",
-        "Lord Darling of Roulanish",
-        "Darling"
+        "Cabbage-pult",
+        "Cabbage pult",
+        "Cabbage"
       ],
       [
-        "Kenneth Clarke",
-        "Ken Clarke",
-        "Kenneth Harry Clarke",
-        "Clarke"
+        "Flower Pot"
       ],
       [
-        "Nigel Lawson",
-        "Lord Lawson",
-        "Lawson"
+        "Kernel-pult",
+        "Kernel pult",
+        "Corn"
       ],
       [
-        "Denis Healey",
-        "Denis Winston Healey",
-        "Healey"
+        "Coffee Bean"
+      ],
+      "Garlic",
+      [
+        "Umbrella Leaf"
+      ],
+      "Marigold",
+      [
+        "Melon-pult",
+        "Melon pult",
+        "Melon"
       ],
       [
-        "Rab Butler",
-        "Richard Austen Butler",
-        "R. A. Butler",
-        "Butler"
+        "Gatling Pea"
       ],
       [
-        "Hugh Gaitskell",
-        "Hugh Todd Naylor Gaitskell",
-        "Rt. Hon. Hugh Todd Naylor Gaitskell",
-        "Gaitskell"
+        "Twin Sunflower"
       ],
       [
-        "Norman Lamont",
-        "Lamont"
+        "Gloom-shroom",
+        "Gloomshroom"
+      ],
+      "Cattail",
+      [
+        "Winter Melon"
       ],
       [
-        "Selwyn Lloyd",
-        "John Selwyn Brooke Lloyd",
-        "Lloyd"
+        "Gold Magnet"
+      ],
+      "Spikerock",
+      [
+        "Cob Cannon"
       ],
       [
-        "Iain Macleod",
-        "Iain Norman Macleod",
-        "Rt. Hon. Iain Norman Macleod",
-        "Macleod"
+        "Imitater",
+        "Imitator"
       ],
       [
-        "Hugh Dalton",
-        "Dalton"
+        "Explode-o-nut",
+        "Explodonut"
       ],
       [
-        "Reginald Maudling",
-        "Maudling"
+        "Giant Wall-nut",
+        "Giant Wallnut"
       ],
       [
-        "John Anderson, 1st Viscount Waverley",
-        "John Anderson",
-        "Viscount Waverley",
-        "Lord Waverley",
-        "Waverley",
-        "Anderson"
-      ],
-      [
-        "Peter Thorneycroft",
-        "Peter Thorneycroft, Baron Thorneycroft",
-        "George Edward Peter Thorneycroft",
-        "Thorneycroft"
-      ],
-      [
-        "Anthony Barber",
-        "Anthony Perrinott Lysberg Barber",
-        "Barber"
-      ],
-      [
-        "Derick Heathcoat-Amory, 1st Viscount Amory",
-        "Viscount Amory",
-        "Derick Heathcoat-Amory",
-        "Lord Amory",
-        "Amory",
-        "Heathcoat-Amory"
+        "Sprout"
       ]
     ],
     "reject": [
-      "George Barnes"
+      "Bonk Choy",
+      "Snapdragon",
+      "Coconut Cannon",
+      "Lightning Reed",
+      "Kernel Corn",
+      "Iceberg Lettuce",
+      "Pea Pod",
+      "Citron",
+      "Rose",
+      "Cactus Jack",
+      "Crazy Dave",
+      "Zombie"
     ],
-    "explanation": "30 answers, including Rishi Sunak, Gordon Brown, John Major, Harold Macmillan, James Callaghan, Philip Hammond.",
-    "source": "https://en.wikipedia.org/wiki/Chancellor_of_the_Exchequer",
-    "bankId": "office-a-chancellor-of-the-exchequer-since-1945",
-    "ease": 33.3
+    "explanation": "49 plants, from Peashooter, Sunflower, Wall-nut and Cherry Bomb to Chomper, Snow Pea and the Cob Cannon.",
+    "source": "https://en.wikipedia.org/wiki/Plants_vs._Zombies_(video_game)",
+    "bankId": "open-plant-in-the-original-plants-vs-zombies",
+    "ease": 39.8
   },
   {
     "id": "2026-12-18-r16",
     "date": "2026-12-18",
     "round": 16,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "An album by Kendrick Lamar",
+    "category": "science & body",
+    "question": "An alloy",
     "answers": [
+      "Steel",
+      "Stainless steel",
+      "Brass",
+      "Bronze",
+      "Solder",
+      "Pewter",
+      "Cast iron",
+      "Wrought iron",
+      "Pig iron",
+      "Sterling silver",
+      "White gold",
+      "Rose gold",
+      "Electrum",
+      "Nichrome",
+      "Duralumin",
+      "Amalgam",
+      "Alnico",
+      "Cupronickel",
+      "Invar",
+      "Nitinol",
+      "Gunmetal",
+      "Bell metal",
       [
-        "To Pimp a Butterfly",
-        "TPAB"
+        "Babbitt",
+        "Babbitt metal"
+      ],
+      "Damascus steel",
+      [
+        "Carbon steel",
+        "Mild steel"
+      ],
+      "Tool steel",
+      "High-speed steel",
+      "Wootz steel",
+      "Constantan",
+      "Manganin",
+      "Monel",
+      "Inconel",
+      "Hastelloy",
+      [
+        "Nickel silver",
+        "German silver",
+        "Alpaca"
+      ],
+      "Nordic gold",
+      "Muntz metal",
+      "Phosphor bronze",
+      "Aluminium bronze",
+      "Magnalium",
+      "Galinstan",
+      "Wood's metal",
+      [
+        "Rose's metal",
+        "Rose metal"
+      ],
+      "Type metal",
+      [
+        "Zamak",
+        "Mazak"
       ],
       [
-        "Good Kid, M.A.A.D City",
-        "GKMC"
+        "Chromoly",
+        "Chrome-moly"
       ],
       [
-        "Damn",
-        "DAMN."
+        "Corten",
+        "Weathering steel"
       ],
-      "Mr. Morale & the Big Steppers",
+      "Kanthal",
+      "Kovar",
+      "Permalloy",
+      "Stellite",
       [
-        "Section.80",
-        "Section 80"
+        "Ferrocerium",
+        "Lighter flint"
+      ],
+      "Britannia silver",
+      "Coin silver",
+      "Galvanised steel",
+      [
+        "Ti-6Al-4V",
+        "Titanium alloy"
       ],
       [
-        "GNX",
-        "GN"
+        "Neodymium magnet",
+        "NdFeB"
       ],
-      "Untitled Unmastered",
+      "Samarium-cobalt",
+      "Shakudo",
+      "Shibuichi",
+      "Tombac",
+      "Gilding metal",
+      "Billon",
+      "Speculum metal",
+      "Mischmetal",
+      "Ferromanganese",
+      "Ferrochrome",
+      "Vitallium",
+      "Spring steel",
       [
-        "Black Panther",
-        "Black Panther: The Album"
+        "Hadfield steel",
+        "Manganese steel"
       ],
-      "Overly Dedicated",
-      "C4"
+      "Elektron",
+      "Pinchbeck",
+      "Field's metal",
+      "Tumbaga",
+      "Ferrosilicon",
+      [
+        "Cobalt-chrome",
+        "Cobalt-chromium"
+      ],
+      "Yellow gold"
     ],
-    "explanation": "10 answers, including To Pimp a Butterfly, Good Kid, M.A.A.D City, Damn, Mr. Morale & the Big Steppers, Section.80, GNX.",
-    "source": "https://en.wikipedia.org/wiki/Kendrick_Lamar_discography",
-    "bankId": "album-kendrick-lamar",
-    "ease": 31
+    "reject": [
+      "Iron",
+      "Copper",
+      "Tin",
+      "Zinc",
+      "Gold",
+      "Silver",
+      "Aluminium",
+      "Titanium",
+      "Mercury",
+      "Carbon fibre",
+      "Plastic",
+      "Chrome",
+      "Ally"
+    ],
+    "explanation": "Steel, brass, bronze, solder and pewter are alloys, which are mixtures of a metal with other elements.",
+    "source": "https://www.bbc.co.uk/bitesize/guides/zqd2mnb/revision/1",
+    "bankId": "open-alloy",
+    "ease": 37.5
   },
   {
     "id": "2026-12-18-r17",
     "date": "2026-12-18",
     "round": 17,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film starring Meryl Streep",
+    "category": "animals & nature",
+    "question": "A freshwater fish found wild in Britain",
     "answers": [
       [
-        "The Deer Hunter",
-        "Deer Hunter"
+        "Trout",
+        "Brown trout",
+        "Sea trout"
       ],
-      "Kramer vs. Kramer",
-      "Out of Africa",
+      "Rainbow trout",
       [
-        "A.I. Artificial Intelligence",
-        "A.I.",
-        "AI",
-        "Artificial Intelligence",
-        "A.I.: Artificial Intelligence",
-        "Artificial Intelligence: A.I."
+        "Salmon",
+        "Atlantic salmon"
       ],
-      "The Devil Wears Prada",
+      "Pike",
+      "Perch",
       [
-        "The Hours",
-        "Hours"
+        "Carp",
+        "Common carp",
+        "Mirror carp",
+        "Leather carp",
+        "Koi"
       ],
+      "Crucian carp",
+      "Grass carp",
+      "Roach",
+      "Rudd",
+      "Chub",
+      "Dace",
       [
-        "Mamma Mia!",
-        "¡Mamá Mia! La película"
+        "Bream",
+        "Common bream",
+        "Silver bream"
       ],
-      "Manhattan",
+      "Tench",
+      "Barbel",
+      "Gudgeon",
+      "Grayling",
+      "Minnow",
       [
-        "The Bridges of Madison County",
-        "Bridges of Madison County"
-      ],
-      "Don't Look Up",
-      "Death Becomes Her",
-      [
-        "The Iron Lady",
-        "Iron Lady"
-      ],
-      [
-        "Mary Poppins Returns",
-        "Mary Poppins 2",
-        "Mary Poppins II"
-      ],
-      "Little Women",
-      "Into the Woods",
-      "The Post",
-      [
-        "Adaptation",
-        "Adaptation.",
-        "The Orchid Thief",
-        "Orchid Thief"
-      ],
-      "Lemony Snicket's A Series of Unfortunate Events",
-      "Julie & Julia",
-      "Doubt",
-      [
-        "Mamma Mia! Here We Go Again",
-        "Mamma Mia 2",
-        "Mamma Mia Here We Go Again",
-        "mamma mia ii",
-        "Mamma Mia II",
-        "Mamma Mia! 2"
-      ],
-      "Sophie's Choice",
-      [
-        "Marvin's Room",
-        "Marvins Room"
-      ],
-      "Julia",
-      [
-        "August: Osage County",
-        "Osage County"
+        "Stickleback",
+        "Three-spined stickleback",
+        "Ten-spined stickleback"
       ],
       [
-        "The Manchurian Candidate",
-        "Manchurian Candidate"
-      ],
-      "Silkwood",
-      "The Devil Wears Prada 2",
-      "Postcards from the Edge",
-      [
-        "The French Lieutenant's Woman",
-        "French Lieutenant's Woman"
+        "Bullhead",
+        "Miller's thumb"
       ],
       [
-        "The River Wild",
-        "River Wild"
-      ],
-      "Lions for Lambs",
-      "It's Complicated",
-      [
-        "The Giver",
-        "Give",
-        "Giver"
+        "Loach",
+        "Stone loach",
+        "Spined loach"
       ],
       [
-        "Florence Foster Jenkins",
-        "Florence Foster Jenkins."
+        "Eel",
+        "European eel",
+        "Elver"
       ],
       [
-        "The House of the Spirits",
-        "The house of the Spirits"
-      ],
-      "Rendition",
-      [
-        "She-Devil",
-        "She Devil"
-      ],
-      "Heartburn",
-      "One True Thing",
-      [
-        "Evil Angels",
-        "A Cry in the Dark"
-      ],
-      "The Prom",
-      [
-        "The Laundromat",
-        "Laundromat"
-      ],
-      "Music of the Heart",
-      [
-        "The Homesman",
-        "Homesman"
+        "Lamprey",
+        "Brook lamprey",
+        "River lamprey",
+        "Sea lamprey"
       ],
       [
-        "A Prairie Home Companion",
-        "Prairie Home Companion"
-      ],
-      "Prime",
-      "Suffragette",
-      [
-        "Hope Springs",
-        "'' Hope Springs ''"
-      ],
-      "Falling in Love",
-      "Ironweed",
-      "Defending Your Life",
-      "Stuck on You",
-      "Evening",
-      "Before and After",
-      "Still of the Night",
-      "Ricki and the Flash",
-      "Let Them All Talk",
-      [
-        "Narnia: The Magician's Nephew",
-        "The Magician's Nephew"
-      ],
-      "Dancing at Lughnasa",
-      "Plenty",
-      [
-        "The Seduction of Joe Tynan",
-        "Seduction of Joe Tynan"
-      ],
-      "Dark Matter",
-      [
-        "Roman Polanski: Wanted and Desired",
-        "Roman Polanski",
-        "Wanted and Desired"
-      ],
-      "...First Do No Harm",
-      "Wings of Life",
-      [
-        "I Knew It Was You",
-        "I Knew It Was You: Rediscovering John Cazale",
-        "Rediscovering John Cazale"
+        "Zander",
+        "Pikeperch"
       ],
       [
-        "The Magic 7",
-        "Magic 7"
+        "Catfish",
+        "Wels catfish",
+        "Wels"
       ],
       [
-        "The Deadliest Season",
-        "Deadliest Season"
+        "Ruffe",
+        "Pope"
       ],
-      "Higglety Pigglety Pop! or There Must Be More to Life",
-      "Everybody Rides the Carousel",
-      "Uncommon Women and Others",
-      "Hurricane on the Bayou",
+      "Bleak",
       [
-        "Saturday Night Live 50th Anniversary Special",
-        "SNL 50",
-        "SNL 50th Anniversary Special",
-        "SNL50"
+        "Ide",
+        "Orfe",
+        "Golden orfe"
       ],
       [
-        "Imaginary Witness",
-        "Hollywood and the Holocaust"
-      ]
+        "Arctic char",
+        "Charr",
+        "Char"
+      ],
+      "Vendace",
+      [
+        "Whitefish",
+        "Powan",
+        "Schelly",
+        "Gwyniad"
+      ],
+      [
+        "Shad",
+        "Allis shad",
+        "Twaite shad"
+      ],
+      [
+        "Smelt",
+        "Sparling"
+      ],
+      "Goldfish",
+      "Flounder",
+      [
+        "Grey mullet",
+        "Mullet"
+      ],
+      [
+        "Sunbleak",
+        "Belica"
+      ],
+      "Pumpkinseed",
+      "Topmouth gudgeon",
+      "Bitterling"
     ],
     "reject": [
-      "Pride",
-      "Magic",
-      "Orange County",
-      "Dark Waters"
+      "Cod",
+      "Haddock",
+      "Plaice",
+      "Mackerel",
+      "Tuna",
+      "Herring",
+      "Sardine",
+      "Piranha",
+      "Clownfish",
+      "Shark",
+      "Sturgeon",
+      "Burbot",
+      "Sea bass",
+      "Bass",
+      "Tilapia",
+      "Guppy"
     ],
-    "explanation": "75 answers, including The Deer Hunter, Kramer vs. Kramer, Out of Africa, A.I. Artificial Intelligence, The Devil Wears Prada, The Hours.",
-    "source": "https://en.wikipedia.org/wiki/Meryl_Streep",
-    "bankId": "actor-meryl-streep",
-    "ease": 26.7
+    "explanation": "Trout, salmon, pike, perch, carp, roach, tench and eels all live wild in British rivers and lakes.",
+    "source": "https://en.wikipedia.org/wiki/List_of_freshwater_fishes_of_the_British_Isles",
+    "bankId": "open-freshwater-fish-found-wild-in-britain",
+    "ease": 33.8
   },
   {
     "id": "2026-12-18-r18",
     "date": "2026-12-18",
     "round": 18,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A film starring Eddie Murphy",
+    "category": "film, tv & music",
+    "question": "A brand of guitar",
     "answers": [
+      "Fender",
+      "Gibson",
+      "Yamaha",
+      "Epiphone",
+      "Ibanez",
+      "Gretsch",
       [
-        "Beverly Hills Cop",
-        "Beverly Hills Cop: the Pilot"
-      ],
-      "Coming to America",
-      "Trading Places",
-      "Dreamgirls",
-      "48 Hrs.",
-      [
-        "Beverly Hills Cop II",
-        "Beverly Hills Cop 2"
-      ],
-      "Another 48 Hrs.",
-      "Norbit",
-      [
-        "Beverly Hills Cop III",
-        "Beverly Hills Cop 3"
+        "PRS",
+        "Paul Reed Smith"
       ],
       [
-        "The Haunted Mansion",
-        "Haunted Mansion"
+        "Martin",
+        "C. F. Martin"
+      ],
+      "Taylor",
+      "Squier",
+      "Rickenbacker",
+      "ESP",
+      "Jackson",
+      "Schecter",
+      "Washburn",
+      "Takamine",
+      "Cort",
+      "Harley Benton",
+      "Ovation",
+      "Guild",
+      "Charvel",
+      "Dean",
+      [
+        "B.C. Rich",
+        "BC Rich"
       ],
       [
-        "The Nutty Professor",
-        "Nutty Professor"
+        "Music Man",
+        "Ernie Ball Music Man"
       ],
-      "Tower Heist",
-      "Meet Dave",
-      "Vampire in Brooklyn",
-      "Dr. Dolittle",
-      "I Spy",
+      "Godin",
+      "Eastman",
+      "Larrivée",
+      "Seagull",
+      "Alhambra",
+      "Admira",
+      "Vox",
+      "Danelectro",
       [
-        "A Thousand Words",
-        "Thousand Words"
+        "Hofner",
+        "Höfner"
       ],
-      "Lorenzo's Oil",
+      "Burns",
+      "Hagstrom",
+      "Kramer",
+      "Peavey",
+      "Sterling",
+      "Chapman",
+      "Strandberg",
+      "Suhr",
+      "Tom Anderson",
+      "Mayones",
+      "Aria",
+      "Fernandes",
+      "Tokai",
+      "Greco",
+      "Hohner",
+      "Lowden",
+      "Faith",
+      "Furch",
+      "Breedlove",
+      "Collings",
+      "Santa Cruz",
+      "Cordoba",
       [
-        "The Adventures of Pluto Nash",
-        "Adventures of Pluto Nash"
-      ],
-      "Daddy Day Care",
-      "Dr. Dolittle 2",
-      "Coming 2 America",
-      [
-        "Beverly Hills Cop: Axel F",
-        "Beverly Hills Cop 4",
-        "Beverly Hills Cop",
-        "Axel F"
-      ],
-      "Showtime",
-      "Bowfinger",
-      [
-        "Nutty Professor II: The Klumps",
-        "Nutty Professor 2",
-        "Nutty Professor 2: The Klumps",
-        "Nutty Professor II",
-        "The Klumps"
-      ],
-      "Boomerang",
-      [
-        "The Distinguished Gentleman",
-        "Distinguished Gentleman"
+        "Ramírez",
+        "Ramirez"
       ],
       [
-        "The Golden Child",
-        "Golden Child"
+        "Fender Stratocaster",
+        "Stratocaster",
+        "Strat"
       ],
-      "Imagine That",
-      "Harlem Nights",
-      "Holy Man",
-      "Metro",
-      "Best Defense",
-      "Dolemite Is My Name",
-      "Life",
-      "You People",
-      "Mr. Church",
-      [
-        "The Pickup",
-        "The Pick Up"
-      ],
-      "Candy Cane Lane",
-      "Far Far Away Idol",
-      [
-        "Saturday Night Live 50th Anniversary Special",
-        "SNL 50",
-        "SNL 50th Anniversary Special",
-        "SNL50"
-      ]
+      "Telecaster",
+      "Les Paul",
+      "SG",
+      "Flying V",
+      "Encore",
+      "Valencia",
+      "Stagg",
+      "Vintage",
+      "Tanglewood",
+      "Fender Squier",
+      "Line 6",
+      "Kay",
+      "Harmony",
+      "Silvertone",
+      "National",
+      "Dobro",
+      "Steinberger",
+      "Parker",
+      "Reverend",
+      "Duesenberg",
+      "Heritage",
+      "D'Angelico"
     ],
     "reject": [
-      "The Young People",
-      "Dolittle",
-      "A Thousand Acres"
+      "Marshall",
+      "Orange",
+      "Boss",
+      "Roland",
+      "Casio",
+      "Steinway",
+      "Pearl",
+      "Zildjian",
+      "Spotify",
+      "Sony",
+      "Beats",
+      "Bose"
     ],
-    "explanation": "43 answers, including Beverly Hills Cop, Coming to America, Trading Places, Dreamgirls, 48 Hrs., Beverly Hills Cop II.",
-    "source": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
-    "bankId": "actor-eddie-murphy",
-    "ease": 21.7
+    "explanation": "Fender, Gibson, Yamaha, Epiphone, Ibanez, Gretsch, Martin and Squier all make guitars.",
+    "source": "https://en.wikipedia.org/wiki/List_of_guitar_manufacturers",
+    "bankId": "open-brand-of-guitar",
+    "ease": 30.3
   },
   {
     "id": "2026-12-18-r19",
     "date": "2026-12-18",
     "round": 19,
     "difficulty": "brutal",
-    "category": "books",
-    "question": "A book by Mark Twain",
+    "category": "maths & logic",
+    "question": "A three-digit square that's a palindrome",
     "answers": [
-      [
-        "The Adventures of Tom Sawyer",
-        "Tom Sawyer"
-      ],
-      [
-        "Adventures of Huckleberry Finn",
-        "Huckleberry Finn",
-        "The Adventures of Huckleberry Finn"
-      ],
-      "The Prince and the Pauper",
-      "A Connecticut Yankee in King Arthur's Court",
-      "The Mysterious Stranger",
-      "Tom Sawyer, Detective",
-      [
-        "Pudd'nhead Wilson",
-        "The Tragedy of Pudd'nhead Wilson",
-        "Puddinhead Wilson"
-      ],
-      "Letters from the Earth",
-      "The Celebrated Jumping Frog of Calaveras County",
-      "Roughing It",
-      "The War Prayer",
-      [
-        "The Gilded Age: A Tale of Today",
-        "The Gilded Age",
-        "A Tale of Today"
-      ],
-      [
-        "Extracts from Adam's Diary",
-        "Extracts from Adam’s Diary"
-      ],
-      "Eve's Diary",
-      "A Tramp Abroad",
-      "A Murder, a Mystery, and a Marriage",
-      "Following the Equator",
-      "The Stolen White Elephant",
-      "The American Claimant",
-      "A Literary Nightmare",
-      "Is He Dead?",
-      "A Dog's Tale",
-      "The Man That Corrupted Hadleyburg",
-      "Concerning the Jews",
-      "1601",
-      "Sketches New and Old",
-      "Cannibalism in the Cars",
-      "Christian Science",
-      "What Is Man?",
-      "Mark Twain's (Burlesque) Autobiography and First Romance",
-      "Letters from Hawaii",
-      [
-        "Advice for Good Little Girls",
-        "Advice to Little Girls"
-      ],
-      "Luck",
-      "Merry Tales",
-      "My Platonic Sweetheart",
-      "The $30,000 Bequest and Other Stories",
-      "The Private History of a Campaign That Failed",
-      [
-        "A Double Barrelled Detective Story",
-        "A Double-Barrelled Detective Story"
-      ],
-      "Jap Herron",
-      "The Curious Republic of Gondour",
-      "Hellfire Hotchkiss",
-      "Mark Twain's Library of Humor",
-      "Old Times on the Mississippi"
+      "121",
+      "484",
+      "676"
     ],
-    "explanation": "43 answers, including The Adventures of Tom Sawyer, Adventures of Huckleberry Finn, The Prince and the Pauper, A Connecticut Yankee in King Arthur's Court, The Mysterious Stranger, Tom Sawyer, Detective.",
-    "source": "https://en.wikipedia.org/wiki/Mark_Twain_bibliography",
-    "bankId": "author-mark-twain",
-    "ease": 16.7
+    "reject": [
+      "101",
+      "111",
+      "131",
+      "144",
+      "169",
+      "202",
+      "441"
+    ],
+    "explanation": "121 (11²), 484 (22²) and 676 (26²).",
+    "source": "https://oeis.org/A002779",
+    "bankId": "open-three-digit-square-thats-a-palindrome",
+    "ease": 23.8
   },
   {
     "id": "2026-12-18-r20",
     "date": "2026-12-18",
     "round": 20,
     "difficulty": "brutal",
-    "category": "music & film",
-    "question": "A member of the Bee Gees",
+    "category": "people & history",
+    "question": "A person with a statue in Parliament Square",
     "answers": [
       [
-        "Robin Gibb",
-        "Robin Hugh Gibb",
-        "Gibb",
-        "Robin"
+        "Winston Churchill",
+        "Churchill"
       ],
       [
-        "Barry Gibb",
-        "Sir Barry Alan Crompton Gibb",
-        "Sir Barry Gibb",
-        "Gibb",
-        "Barry"
+        "David Lloyd George",
+        "Lloyd George"
       ],
       [
-        "Maurice Gibb",
-        "Maurice Ernest Gibb",
-        "Gibb",
-        "Maurice"
+        "Jan Smuts",
+        "Smuts"
       ],
       [
-        "Vince Melouney",
-        "Vincent Kevin Melouney",
-        "Melouney",
-        "Vince"
+        "Lord Palmerston",
+        "Palmerston"
+      ],
+      [
+        "Earl of Derby",
+        "Lord Derby",
+        "Edward Smith-Stanley",
+        "Derby"
+      ],
+      [
+        "Benjamin Disraeli",
+        "Disraeli"
+      ],
+      [
+        "Robert Peel",
+        "Peel"
+      ],
+      [
+        "George Canning",
+        "Canning"
+      ],
+      [
+        "Abraham Lincoln",
+        "Lincoln"
+      ],
+      [
+        "Nelson Mandela",
+        "Mandela"
+      ],
+      [
+        "Mahatma Gandhi",
+        "Gandhi"
+      ],
+      [
+        "Millicent Fawcett",
+        "Fawcett"
       ]
     ],
-    "explanation": "Robin Gibb, Barry Gibb, Maurice Gibb and Vince Melouney.",
-    "source": "https://en.wikipedia.org/wiki/Bee_Gees",
-    "bankId": "band-bee-gees",
-    "ease": 9.3
+    "reject": [
+      "Emmeline Pankhurst",
+      "Pankhurst",
+      "Oliver Cromwell",
+      "Cromwell",
+      "Richard the Lionheart",
+      "Boudica",
+      "Boudicca",
+      "Horatio Nelson",
+      "Nelson",
+      "Margaret Thatcher",
+      "Queen Victoria",
+      "Clement Attlee",
+      "George V",
+      "Martin Luther King"
+    ],
+    "explanation": "Twelve statues stand there, including Churchill, Lincoln, Mandela, Gandhi and Millicent Fawcett, the only woman.",
+    "source": "https://en.wikipedia.org/wiki/Parliament_Square",
+    "bankId": "open-person-with-a-statue-in-parliament-square",
+    "ease": 18.8
   }
 ]

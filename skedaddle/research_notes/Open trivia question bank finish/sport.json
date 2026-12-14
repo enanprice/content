@@ -11,14 +11,17 @@
       "Squash",
       [
         "Table tennis",
-        "Ping pong",
-        "Ping-pong"
+        "Ping pong"
       ],
-      "Padel",
+      [
+        "Padel",
+        "Paddle"
+      ],
       "Pickleball",
       [
         "Racquetball",
-        "Racketball"
+        "Racketball",
+        "Squash 57"
       ],
       [
         "Real tennis",
@@ -61,15 +64,32 @@
       "Vigoro",
       "Brännboll",
       "Lapta",
-      [
-        "Gilli-danda",
-        "Gilli danda"
-      ],
+      "Gilli-danda",
       "Stickball",
       "Wiffle ball",
-      "Matkot",
-      "Teeball",
-      "Kilikiti"
+      [
+        "Matkot",
+        "Beach bats",
+        "Frescobol"
+      ],
+      [
+        "Teeball",
+        "T-ball"
+      ],
+      "Kilikiti",
+      "Racketlon",
+      [
+        "Short tennis",
+        "Mini tennis"
+      ],
+      "Touchtennis",
+      "Swingball",
+      "Bat and trap",
+      "Trap-ball",
+      "Oina",
+      "Tamburello",
+      "Jokari",
+      "Pop tennis"
     ],
     "reject": [
       "Golf",
@@ -107,15 +127,11 @@
       "Basketball",
       "Netball",
       "Volleyball",
-      [
-        "Beach volleyball"
-      ],
+      "Beach volleyball",
       "Sitting volleyball",
       "Baseball",
       "Handball",
-      [
-        "Beach handball"
-      ],
+      "Beach handball",
       "Dodgeball",
       "Softball",
       [
@@ -146,39 +162,55 @@
       "Gaelic football",
       [
         "Australian rules football",
-        "Aussie rules football"
+        "Aussie rules football",
+        "AFL",
+        "Aussie rules"
       ],
-      [
-        "Rugby football"
-      ],
+      "Rugby football",
       "Canadian football",
       "Flag football",
       "Paddleball",
       "Wiffle ball",
       "Stickball",
       "Throwball",
-      [
-        "Kin-Ball",
-        "Kinball"
-      ],
+      "Kin-Ball",
       [
         "Cycle ball",
         "Radball"
       ],
       "Ball hockey",
-      "Teeball",
+      [
+        "Teeball",
+        "T-ball"
+      ],
       "Footbag",
-      [
-        "Five-a-side football"
-      ],
-      [
-        "Wheelchair basketball"
-      ],
-      [
-        "Water basketball"
-      ],
+      "Five-a-side football",
+      "Wheelchair basketball",
+      "Water basketball",
       "Hardball",
-      "Pesäpallo"
+      "Pesäpallo",
+      "Teqball",
+      "Slamball",
+      "Gateball",
+      "Wallball",
+      "Walking football",
+      [
+        "Bubble football",
+        "Bubble soccer"
+      ],
+      [
+        "Quadball",
+        "Quidditch"
+      ],
+      "Touch football",
+      "Powerchair football",
+      [
+        "Blind football",
+        "Football 5-a-side"
+      ],
+      "Amputee football",
+      "Beach football",
+      "Wheelchair football"
     ],
     "reject": [
       "Pinball",
@@ -227,7 +259,14 @@
         "Steeplechase",
         "Relay",
         "Decathlon",
-        "Heptathlon"
+        "Heptathlon",
+        "Hurdling",
+        "Sprints",
+        "Pole vaulting",
+        "Athletics track",
+        "Walking",
+        "Shot",
+        "Throwing"
       ],
       "Badminton",
       [
@@ -246,7 +285,8 @@
         "Kayaking",
         "Kayak",
         "Canoe slalom",
-        "Canoe sprint"
+        "Canoe sprint",
+        "Kayak cross"
       ],
       [
         "Cycling",
@@ -256,17 +296,36 @@
         "Mountain biking",
         "Track cycling",
         "Road cycling",
-        "Keirin"
+        "Keirin",
+        "Mountain bike",
+        "MTB",
+        "Road race",
+        "Sprint cycling",
+        "Cycle racing",
+        "Bike racing"
       ],
-      "Diving",
+      [
+        "Diving",
+        "Springboard diving",
+        "Platform diving",
+        "High diving"
+      ],
       [
         "Equestrian",
         "Dressage",
         "Show jumping",
         "Eventing",
-        "Horse riding"
+        "Horse riding",
+        "Jumping",
+        "Equestrianism"
       ],
-      "Fencing",
+      [
+        "Fencing",
+        "Epee",
+        "Foil",
+        "Sabre",
+        "Saber"
+      ],
       [
         "Football",
         "Soccer"
@@ -289,8 +348,14 @@
         "Marathon swimming",
         "Open water swimming"
       ],
-      "Modern pentathlon",
-      "Rowing",
+      [
+        "Modern pentathlon",
+        "Pentathlon"
+      ],
+      [
+        "Rowing",
+        "Sculling"
+      ],
       [
         "Rugby sevens",
         "Rugby",
@@ -299,9 +364,21 @@
       [
         "Sailing",
         "Windsurfing",
-        "Kitesurfing"
+        "Kitesurfing",
+        "Kite foiling",
+        "Formula Kite",
+        "iQFoil",
+        "Dinghy sailing"
       ],
-      "Shooting",
+      [
+        "Shooting",
+        "Clay pigeon shooting",
+        "Trap",
+        "Skeet",
+        "Rifle shooting",
+        "Pistol shooting",
+        "Sport shooting"
+      ],
       "Skateboarding",
       [
         "Sport climbing",
@@ -324,11 +401,16 @@
       "Triathlon",
       [
         "Volleyball",
-        "Beach volleyball"
+        "Beach volleyball",
+        "Indoor volleyball"
       ],
       "Water polo",
       "Weightlifting",
-      "Wrestling"
+      [
+        "Wrestling",
+        "Greco-Roman wrestling",
+        "Freestyle wrestling"
+      ]
     ],
     "reject": [
       "Cricket",
@@ -374,7 +456,10 @@
       ],
       "Belgium",
       "Croatia",
-      "Switzerland",
+      [
+        "Switzerland",
+        "Swiss"
+      ],
       "Austria",
       "Norway",
       "Sweden",
@@ -384,11 +469,13 @@
       ],
       [
         "Czechia",
-        "Czech Republic"
+        "Czech Republic",
+        "Czech"
       ],
       [
         "Bosnia and Herzegovina",
-        "Bosnia"
+        "Bosnia",
+        "Bosnia-Herzegovina"
       ],
       "Argentina",
       "Brazil",
@@ -412,11 +499,19 @@
       [
         "South Korea",
         "Korea",
-        "Korea Republic"
+        "Korea Republic",
+        "Republic of Korea"
       ],
       "Australia",
-      "Iran",
-      "Saudi Arabia",
+      [
+        "Iran",
+        "IR Iran"
+      ],
+      [
+        "Saudi Arabia",
+        "Saudi",
+        "KSA"
+      ],
       "Qatar",
       "Jordan",
       "Uzbekistan",
@@ -433,14 +528,17 @@
       ],
       [
         "Cape Verde",
-        "Cabo Verde"
+        "Cabo Verde",
+        "Cape Verde Islands"
       ],
       "South Africa",
       [
         "DR Congo",
         "Democratic Republic of the Congo",
         "Congo DR",
-        "Congo"
+        "Congo",
+        "DRC",
+        "Congo-Kinshasa"
       ],
       "New Zealand"
     ],
@@ -500,11 +598,13 @@
         "Draughts",
         "Checkers"
       ],
-      "Ludo",
+      [
+        "Ludo",
+        "Uckers"
+      ],
       "Risk",
       [
         "The Game of Life",
-        "Game of Life",
         "Life"
       ],
       "Trivial Pursuit",
@@ -516,25 +616,21 @@
       ],
       [
         "Catan",
-        "Settlers of Catan"
+        "Settlers of Catan",
+        "Settlers"
       ],
       [
         "Battleship",
-        "Battleships"
+        "Battleships",
+        "Sea Battle"
       ],
       [
         "Connect 4",
         "Connect Four"
       ],
-      [
-        "Guess Who",
-        "Guess Who?"
-      ],
+      "Guess Who",
       "Operation",
-      [
-        "Mouse Trap",
-        "Mousetrap"
-      ],
+      "Mouse Trap",
       "Pictionary",
       "Articulate",
       "Ticket to Ride",
@@ -544,10 +640,7 @@
         "Hungry Hippos",
         "Hungry Hungry Hippos"
       ],
-      [
-        "Sorry!",
-        "Sorry"
-      ],
+      "Sorry!",
       [
         "Othello",
         "Reversi"
@@ -555,7 +648,8 @@
       [
         "Mancala",
         "Oware",
-        "Bao"
+        "Bao",
+        "Kalah"
       ],
       "Stratego",
       "Mastermind",
@@ -597,7 +691,10 @@
         "Hnefatafl",
         "Tafl"
       ],
-      "Fox and Geese",
+      [
+        "Fox and Geese",
+        "Fox and Hounds"
+      ],
       "Cranium",
       "Balderdash",
       "Upwords",
@@ -664,7 +761,39 @@
       "Cluedo Junior",
       "Kingdom Builder",
       "Lords of Waterdeep",
-      "Jumanji"
+      "Jumanji",
+      "Rummikub",
+      [
+        "Mahjong",
+        "Mahjongg"
+      ],
+      "Boggle",
+      "Yahtzee",
+      "Qwirkle",
+      [
+        "Carrom",
+        "Carrom board"
+      ],
+      "Sequence",
+      "Crokinole",
+      [
+        "Escape from Atlantis",
+        "Survive!"
+      ],
+      "Space Crusade",
+      "Coppit",
+      [
+        "Game of the Goose",
+        "Goose"
+      ],
+      [
+        "Gomoku",
+        "Five in a row"
+      ],
+      "Pente",
+      "Hare and Tortoise",
+      "Tsuro",
+      "Machi Koro"
     ],
     "reject": [
       "Jenga",
@@ -674,12 +803,12 @@
       "Exploding Kittens",
       "Poker",
       "Dominoes",
-      "Kerplunk",
       "Buckaroo",
       "Rubik's Cube",
       "Snap",
       "Blackjack",
-      "Solitaire"
+      "Solitaire",
+      "Kerplunk"
     ],
     "knowable": 10,
     "topShare": 0.4,
@@ -695,12 +824,14 @@
     "prompt": "A card game",
     "category": "sport & games",
     "answers": [
-      "Snap",
+      [
+        "Snap",
+        "Irish snap"
+      ],
       "Go Fish",
       [
         "Poker",
         "Texas hold 'em",
-        "Texas holdem",
         "Omaha",
         "Stud poker"
       ],
@@ -711,9 +842,7 @@
         "Vingt-et-un"
       ],
       "Uno",
-      [
-        "Uno Flip"
-      ],
+      "Uno Flip",
       [
         "Rummy",
         "Gin rummy",
@@ -730,7 +859,10 @@
         "Pyramid",
         "Clock patience"
       ],
-      "Old Maid",
+      [
+        "Old Maid",
+        "Scabby Queen"
+      ],
       [
         "Cheat",
         "Bullshit",
@@ -754,13 +886,20 @@
         "Knockout whist",
         "Contract whist",
         "Oh Hell",
-        "German whist"
+        "German whist",
+        "Nomination whist",
+        "Solo whist",
+        "Oh Heck",
+        "Up and down the river"
       ],
       "Hearts",
       "Black Maria",
       "Spades",
       "Canasta",
-      "Cribbage",
+      [
+        "Cribbage",
+        "Crib"
+      ],
       [
         "Baccarat",
         "Punto banco",
@@ -773,10 +912,7 @@
         "Pokémon cards",
         "Pokémon TCG"
       ],
-      [
-        "Yu-Gi-Oh!",
-        "Yu-Gi-Oh"
-      ],
+      "Yu-Gi-Oh!",
       [
         "Magic: The Gathering",
         "Magic",
@@ -829,7 +965,8 @@
       [
         "Racing Demon",
         "Nertz",
-        "Pounce"
+        "Pounce",
+        "Demon"
       ],
       [
         "Spoons",
@@ -885,7 +1022,22 @@
       "Sheepshead",
       "Uno No Mercy",
       "Kings",
-      "Ride the Bus"
+      "Ride the Bus",
+      [
+        "Higher or Lower",
+        "Play Your Cards Right",
+        "Higher Lower"
+      ],
+      [
+        "Napoleon",
+        "Nap"
+      ],
+      "Flip 7",
+      "Skyjo",
+      "Unstable Unicorns",
+      "Taco Cat Goat Cheese Pizza",
+      "Lost Cities",
+      "Dutch Blitz"
     ],
     "reject": [
       "Monopoly",
@@ -1023,7 +1175,9 @@
         "Pec fly",
         "Pec deck",
         "Cable crossover",
-        "Cable fly"
+        "Cable fly",
+        "Reverse fly",
+        "Rear delt fly"
       ],
       [
         "Lateral raise",
@@ -1055,7 +1209,8 @@
       "Battle ropes",
       [
         "Sled push",
-        "Sled pull"
+        "Sled pull",
+        "Prowler"
       ],
       "Wall ball",
       "Muscle-up",
@@ -1095,14 +1250,21 @@
       ],
       [
         "Rowing",
-        "Rowing machine"
+        "Rowing machine",
+        "Erg"
       ],
       [
         "Skipping",
         "Jump rope"
       ],
-      "Stair climber",
-      "Cross trainer",
+      [
+        "Stair climber",
+        "Stairmaster"
+      ],
+      [
+        "Cross trainer",
+        "Elliptical"
+      ],
       [
         "Weightlifting",
         "Lifting weights"
@@ -1111,7 +1273,41 @@
       "Pistol squat",
       "Jefferson curl",
       "Zottman curl",
-      "Woodchopper"
+      "Woodchopper",
+      "Inchworm",
+      "Bear crawl",
+      "Hollow hold",
+      [
+        "V-up",
+        "V-sit"
+      ],
+      "Flutter kicks",
+      "High knees",
+      "Butt kicks",
+      "Skaters",
+      [
+        "Turkish get-up",
+        "Get-up"
+      ],
+      "Overhead squat",
+      "Nordic curl",
+      "Glute ham raise",
+      "Landmine press",
+      [
+        "Assault bike",
+        "Air bike"
+      ],
+      "SkiErg",
+      "Cable crunch",
+      "Plank jacks",
+      "Wall walk",
+      "Reverse lunge",
+      "Side lunge",
+      "Rack pull",
+      "Trap bar deadlift",
+      "Kettlebell clean",
+      "Tyre flip",
+      "Rope climb"
     ],
     "reject": [
       "Dumbbell",
@@ -1140,7 +1336,10 @@
       "Diving",
       "Surfing",
       "Water polo",
-      "Rowing",
+      [
+        "Rowing",
+        "Sculling"
+      ],
       [
         "Canoeing",
         "Canoe",
@@ -1149,12 +1348,14 @@
       ],
       [
         "Kayaking",
-        "Kayak"
+        "Kayak",
+        "Sea kayaking"
       ],
       [
         "Sailing",
         "Yachting",
-        "Dinghy sailing"
+        "Dinghy sailing",
+        "Yacht racing"
       ],
       [
         "Windsurfing",
@@ -1164,10 +1365,7 @@
         "Kitesurfing",
         "Kiteboarding"
       ],
-      [
-        "Water skiing",
-        "Waterskiing"
-      ],
+      "Water skiing",
       "Wakeboarding",
       [
         "Jet skiing",
@@ -1176,7 +1374,8 @@
       [
         "Paddleboarding",
         "Stand-up paddleboarding",
-        "SUP"
+        "SUP",
+        "Paddleboard"
       ],
       [
         "Artistic swimming",
@@ -1204,7 +1403,11 @@
         "Open water swimming",
         "Wild swimming",
         "Marathon swimming",
-        "Channel swimming"
+        "Channel swimming",
+        "Ice swimming",
+        "Cold water swimming",
+        "Sea swimming",
+        "Outdoor swimming"
       ],
       [
         "Dragon boat racing",
@@ -1217,7 +1420,9 @@
       "Underwater rugby",
       [
         "Cliff diving",
-        "High diving"
+        "High diving",
+        "Cliff jumping",
+        "Tombstoning"
       ],
       "Coasteering",
       [
@@ -1232,15 +1437,17 @@
       [
         "Foiling",
         "Hydrofoiling",
-        "Wing foiling",
-        "Wingfoiling"
+        "Wing foiling"
       ],
       "Skimboarding",
       "Bodysurfing",
       "Spearfishing",
       "Tubing",
       "Aquathlon",
-      "Lifesaving",
+      [
+        "Lifesaving",
+        "Surf lifesaving"
+      ],
       "Fin swimming",
       [
         "Aqua aerobics",
@@ -1248,13 +1455,24 @@
       ],
       [
         "Fishing",
-        "Angling"
+        "Angling",
+        "Fly fishing",
+        "Sea fishing"
       ],
       "Water volleyball",
       "Canyoning",
       "Gig rowing",
       "Outrigger canoeing",
-      "Water basketball"
+      "Water basketball",
+      "Surfski",
+      [
+        "Hydrospeed",
+        "Riverboarding"
+      ],
+      "Bog snorkelling",
+      "Water jousting",
+      "Synchronised diving",
+      "Canoe marathon"
     ],
     "reject": [
       "Ice hockey",
@@ -1280,11 +1498,7 @@
     "answers": [
       "Karate",
       "Judo",
-      [
-        "Taekwondo",
-        "Tae Kwon Do",
-        "Tae kwon-do"
-      ],
+      "Taekwondo",
       [
         "Kung fu",
         "Gung fu",
@@ -1294,18 +1508,21 @@
       [
         "Jujutsu",
         "Jiu-jitsu",
-        "Ju-jitsu",
-        "Jujitsu"
+        "Ju-jitsu"
       ],
       [
         "Brazilian jiu-jitsu",
         "BJJ"
       ],
       "Aikido",
-      "Kickboxing",
+      [
+        "Kickboxing",
+        "K-1"
+      ],
       [
         "Muay Thai",
-        "Thai boxing"
+        "Thai boxing",
+        "Muay boran"
       ],
       "Boxing",
       [
@@ -1317,7 +1534,9 @@
       [
         "Mixed martial arts",
         "MMA",
-        "Cage fighting"
+        "Cage fighting",
+        "Vale tudo",
+        "UFC"
       ],
       "Krav Maga",
       "Capoeira",
@@ -1327,7 +1546,6 @@
       ],
       [
         "Tai chi",
-        "T'ai chi",
         "Taiji",
         "Tai chi chuan"
       ],
@@ -1352,7 +1570,10 @@
         "Kali"
       ],
       "Ninjutsu",
-      "Kalaripayattu",
+      [
+        "Kalaripayattu",
+        "Kalari"
+      ],
       [
         "Hung Gar",
         "Hung Ga"
@@ -1409,7 +1630,12 @@
       "Sumo wrestling",
       "Kurash",
       "Ssireum",
-      "Taido"
+      "Taido",
+      "Taekkyon",
+      "Silambam",
+      "Gatka",
+      "Luta livre",
+      "Shootfighting"
     ],
     "reject": [
       "Yoga",
@@ -1448,13 +1674,9 @@
         "Sudoku",
         "Killer sudoku"
       ],
-      [
-        "Wordsearch",
-        "Word search"
-      ],
+      "Wordsearch",
       [
         "Rubik's Cube",
-        "Rubiks cube",
         "Speed cube",
         "Rubik's Revenge",
         "Pyraminx",
@@ -1478,7 +1700,6 @@
       "Tangram",
       [
         "Dot-to-dot",
-        "Dot to dot",
         "Join the dots"
       ],
       "Spot the difference",
@@ -1486,22 +1707,26 @@
       [
         "Sliding puzzle",
         "15 puzzle",
-        "Sliding block puzzle"
+        "Sliding block puzzle",
+        "Tile puzzle"
       ],
       "Tower of Hanoi",
-      "KenKen",
+      [
+        "KenKen",
+        "Calcudoku"
+      ],
       "Futoshiki",
       "Word ladder",
       "Connections",
       "Codeword",
-      [
-        "Brain teaser",
-        "Brainteaser"
-      ],
+      "Brain teaser",
       "Lateral thinking puzzle",
       "Mechanical puzzle",
       "Escape room",
-      "Rebus",
+      [
+        "Rebus",
+        "Dingbats"
+      ],
       [
         "Cryptogram",
         "Cipher",
@@ -1517,7 +1742,9 @@
       "Mahjong solitaire",
       [
         "Kriss kross",
-        "Fill-in"
+        "Fill-in",
+        "Word fit",
+        "Fit-in"
       ],
       [
         "Arrowword",
@@ -1551,7 +1778,25 @@
       "Wire puzzle",
       "Pattern puzzle",
       "Sequence puzzle",
-      "Missing number"
+      "Missing number",
+      "Hitori",
+      "Nurikabe",
+      "Masyu",
+      "Star Battle",
+      [
+        "Binairo",
+        "Takuzu",
+        "Binary puzzle"
+      ],
+      "Fillomino",
+      "Acrostic",
+      "Waffle",
+      "Octordle",
+      "Sokoban",
+      "Peg solitaire",
+      "Tango",
+      "Pips",
+      "Crossword puzzle"
     ],
     "reject": [
       "Quiz",
@@ -1589,10 +1834,7 @@
         "Dead lions"
       ],
       "Simon says",
-      [
-        "Hide and seek",
-        "Hide-and-seek"
-      ],
+      "Hide and seek",
       "Sardines",
       [
         "Treasure hunt",
@@ -1606,10 +1848,7 @@
       "Sack race",
       "Egg and spoon race",
       "Three-legged race",
-      [
-        "Piñata",
-        "Pinata"
-      ],
+      "Piñata",
       "Limbo",
       "Charades",
       [
@@ -1621,24 +1860,17 @@
         "Telephone",
         "Broken telephone"
       ],
-      [
-        "Duck duck goose",
-        "Duck, duck, goose"
-      ],
+      "Duck duck goose",
       [
         "Blind man's buff",
         "Blind man's bluff"
       ],
-      [
-        "What's the time, Mr Wolf?",
-        "What's the time Mr Wolf"
-      ],
+      "What's the time, Mr Wolf?",
       "Hot potato",
       [
         "Grandmother's footsteps",
         "Granny's footsteps",
         "Red light, green light",
-        "Red light green light",
         "Statues"
       ],
       [
@@ -1693,9 +1925,14 @@
       "Chocolate game",
       [
         "Musical islands",
-        "Musical hoops"
+        "Musical hoops",
+        "Musical mats"
       ],
-      "Fishing game",
+      [
+        "Fishing game",
+        "Hook a duck",
+        "Fishing for ducks"
+      ],
       "Hangman",
       "Rock paper scissors",
       "Keep the balloon up",
@@ -1705,7 +1942,29 @@
       "Squeak piggy squeak",
       "Farmer's in his den",
       "Ring a ring o' roses",
-      "Dodgeball"
+      "Dodgeball",
+      "British bulldog",
+      "Pass the slipper",
+      "Oranges and lemons",
+      [
+        "London Bridge is falling down",
+        "London Bridge"
+      ],
+      "Head, shoulders, knees and toes",
+      "Traffic lights",
+      "Pictionary",
+      "Sleeping bunnies",
+      [
+        "Hoopla",
+        "Ring toss"
+      ],
+      "Wheelbarrow race",
+      "Parachute games",
+      [
+        "Heads up",
+        "Who am I?"
+      ],
+      "Truth or dare"
     ],
     "reject": [
       "Monopoly",
@@ -1727,44 +1986,68 @@
     "prompt": "A gardening tool",
     "category": "sport & games",
     "answers": [
-      "Spade",
+      [
+        "Spade",
+        "Border spade"
+      ],
       [
         "Fork",
         "Garden fork",
         "Hand fork",
-        "Pitchfork"
+        "Pitchfork",
+        "Border fork",
+        "Digging fork"
       ],
       [
         "Rake",
-        "Leaf rake"
+        "Leaf rake",
+        "Lawn rake",
+        "Spring-tine rake",
+        "Wire rake"
       ],
       [
         "Hoe",
         "Dutch hoe",
         "Draw hoe"
       ],
-      "Trowel",
+      [
+        "Trowel",
+        "Hand trowel"
+      ],
       [
         "Shears",
         "Hedge shears",
         "Garden shears",
-        "Grass shears"
+        "Grass shears",
+        "Hedge clippers",
+        "Edging shears",
+        "Clippers"
       ],
       [
         "Secateurs",
         "Pruners",
         "Pruning shears"
       ],
-      "Wheelbarrow",
+      [
+        "Wheelbarrow",
+        "Barrow"
+      ],
       "Watering can",
       [
         "Hose",
-        "Hosepipe"
+        "Hosepipe",
+        "Garden hose",
+        "Hose reel"
       ],
       [
         "Lawnmower",
         "Mower",
-        "Lawn mower"
+        "Flymo",
+        "Ride-on mower",
+        "Robot mower",
+        "Hover mower",
+        "Cylinder mower",
+        "Rotary mower"
       ],
       [
         "Strimmer",
@@ -1855,7 +2138,22 @@
       "Soil tester",
       "Leaf sweeper",
       "Snips",
-      "Pressure washer"
+      "Pressure washer",
+      [
+        "Shredder",
+        "Garden shredder"
+      ],
+      [
+        "Hori hori",
+        "Soil knife"
+      ],
+      "Propagator",
+      [
+        "Twine",
+        "Garden twine"
+      ],
+      "Cloche",
+      "Hand rake"
     ],
     "reject": [
       "Hammer",
@@ -1885,13 +2183,11 @@
       "Handstand",
       [
         "Forward roll",
-        "Roly-poly",
-        "Roly poly"
+        "Roly-poly"
       ],
       "Backward roll",
       [
         "Backflip",
-        "Back flip",
         "Back somersault",
         "Back tuck",
         "Back salto"
@@ -1907,10 +2203,7 @@
         "Salto",
         "Flip"
       ],
-      [
-        "Round-off",
-        "Roundoff"
-      ],
+      "Round-off",
       [
         "Walkover",
         "Back walkover",
@@ -1922,7 +2215,8 @@
         "Front handspring",
         "Flick-flack",
         "Flic-flac",
-        "Flick"
+        "Flick",
+        "Flip-flop"
       ],
       [
         "Splits",
@@ -1931,7 +2225,8 @@
       ],
       [
         "Bridge",
-        "Crab"
+        "Crab",
+        "Bridge kickover"
       ],
       [
         "Aerial",
@@ -1939,7 +2234,11 @@
         "Side aerial",
         "Front aerial"
       ],
-      "Layout",
+      [
+        "Layout",
+        "Back layout",
+        "Front layout"
+      ],
       "Pike",
       "Tuck",
       "Straddle",
@@ -1961,7 +2260,8 @@
       [
         "Double back",
         "Double backflip",
-        "Double back somersault"
+        "Double back somersault",
+        "Triple-double"
       ],
       "Arabesque",
       [
@@ -1986,7 +2286,8 @@
       [
         "Flair",
         "Thomas flair",
-        "Pommel circles"
+        "Pommel circles",
+        "Scissors"
       ],
       [
         "Iron cross",
@@ -2017,8 +2318,7 @@
       "Full-in",
       [
         "Whip",
-        "Whipback",
-        "Whip back"
+        "Whipback"
       ],
       "Barani",
       "Rudi",
@@ -2047,7 +2347,12 @@
       "Moonsault",
       "Handstand pirouette",
       "Shaposhnikova",
-      "Comaneci"
+      "Comaneci",
+      "Butterfly",
+      "Thomas salto",
+      "Hecht",
+      "Stalder",
+      "Pak salto"
     ],
     "reject": [
       "Vault",
@@ -2088,10 +2393,13 @@
       [
         "Bobsleigh",
         "Bobsled",
-        "Bobsledding"
+        "Bobsledding",
+        "Monobob",
+        "Bob"
       ],
       [
-        "Cross-country skiing"
+        "Cross-country skiing",
+        "Nordic skiing"
       ],
       "Curling",
       [
@@ -2126,7 +2434,10 @@
         "Short-track speed skating"
       ],
       "Skeleton",
-      "Ski jumping",
+      [
+        "Ski jumping",
+        "Ski jump"
+      ],
       [
         "Ski mountaineering",
         "Skimo"
@@ -2169,7 +2480,10 @@
         "Princess Daisy"
       ],
       "Rosalina",
-      "Tanooki Mario",
+      [
+        "Tanooki Mario",
+        "Tanuki Mario"
+      ],
       "Cat Peach",
       "Yoshi",
       "Toad",
@@ -2187,7 +2501,10 @@
       "Baby Daisy",
       "Baby Rosalina",
       "Metal Mario",
-      "Pink Gold Peach",
+      [
+        "Pink Gold Peach",
+        "Rose Gold Peach"
+      ],
       "Gold Mario",
       "Wario",
       "Waluigi",
@@ -2202,13 +2519,36 @@
         "Bowser Junior"
       ],
       "Dry Bowser",
-      "Lemmy",
-      "Larry",
-      "Wendy",
-      "Ludwig",
-      "Iggy",
-      "Roy",
-      "Morton",
+      [
+        "Lemmy",
+        "Lemmy Koopa"
+      ],
+      [
+        "Larry",
+        "Larry Koopa"
+      ],
+      [
+        "Wendy",
+        "Wendy O. Koopa",
+        "Wendy Koopa"
+      ],
+      [
+        "Ludwig",
+        "Ludwig von Koopa"
+      ],
+      [
+        "Iggy",
+        "Iggy Koopa"
+      ],
+      [
+        "Roy",
+        "Roy Koopa"
+      ],
+      [
+        "Morton",
+        "Morton Koopa Jr.",
+        "Morton Koopa"
+      ],
       [
         "Koopalings",
         "Koopaling"
@@ -2218,9 +2558,16 @@
         "Inkling Girl",
         "Inkling Boy"
       ],
-      "Villager",
+      [
+        "Villager",
+        "Female Villager",
+        "Male Villager"
+      ],
       "Isabelle",
-      "Link",
+      [
+        "Link",
+        "Champion's Tunic Link"
+      ],
       "Mii",
       "Birdo",
       "Petey Piranha",
@@ -2267,11 +2614,18 @@
     "prompt": "A Pokémon type",
     "category": "sport & games",
     "answers": [
-      "Normal",
+      [
+        "Normal",
+        "Colorless",
+        "Colourless"
+      ],
       "Fire",
       "Water",
       "Grass",
-      "Electric",
+      [
+        "Electric",
+        "Lightning"
+      ],
       "Ice",
       "Fighting",
       "Poison",
@@ -2282,21 +2636,25 @@
       "Rock",
       "Ghost",
       "Dragon",
-      "Dark",
-      "Steel",
+      [
+        "Dark",
+        "Darkness"
+      ],
+      [
+        "Steel",
+        "Metal"
+      ],
       "Fairy",
-      "Stellar"
+      "Stellar",
+      "Shadow"
     ],
     "reject": [
       "Earth",
-      "Metal",
       "Light",
       "Plant",
       "Insect",
-      "Lightning",
       "Wind",
       "Sound",
-      "Shadow",
       "Magic",
       "Cosmic",
       "Air",
@@ -2324,7 +2682,6 @@
       [
         "Barcelona",
         "Barça",
-        "Barca",
         "FC Barcelona"
       ],
       [
@@ -2336,27 +2693,38 @@
       [
         "Athletic Club",
         "Athletic Bilbao",
-        "Bilbao"
+        "Bilbao",
+        "Athletic"
       ],
       [
         "Sevilla",
-        "Seville"
+        "Seville",
+        "Sevilla FC"
       ],
       [
         "Real Betis",
         "Betis"
       ],
-      "Valencia",
+      [
+        "Valencia",
+        "Valencia CF"
+      ],
       "Villarreal",
       [
         "Real Sociedad",
-        "Sociedad"
+        "Sociedad",
+        "La Real"
       ],
       [
         "Celta Vigo",
-        "Celta"
+        "Celta",
+        "Celta de Vigo",
+        "RC Celta"
       ],
-      "Espanyol",
+      [
+        "Espanyol",
+        "RCD Espanyol"
+      ],
       "Getafe",
       "Osasuna",
       [
@@ -2369,19 +2737,18 @@
       ],
       "Elche",
       "Levante",
-      [
-        "Málaga",
-        "Malaga"
-      ],
+      "Málaga",
       [
         "Racing Santander",
-        "Racing"
+        "Racing",
+        "Racing de Santander"
       ],
       [
         "Deportivo La Coruña",
         "Deportivo",
         "Depor",
-        "Deportivo A Coruña"
+        "Deportivo A Coruña",
+        "Deportivo de La Coruña"
       ]
     ],
     "reject": [
@@ -2425,7 +2792,8 @@
       "Villa Park",
       [
         "Vitality Stadium",
-        "Dean Court"
+        "Dean Court",
+        "Vitality"
       ],
       [
         "Gtech Community Stadium",
@@ -2438,13 +2806,19 @@
         "Amex Stadium",
         "Falmer Stadium"
       ],
-      "Stamford Bridge",
+      [
+        "Stamford Bridge",
+        "The Bridge"
+      ],
       [
         "Coventry Building Society Arena",
         "CBS Arena",
         "Ricoh Arena"
       ],
-      "Selhurst Park",
+      [
+        "Selhurst Park",
+        "Selhurst"
+      ],
       [
         "Hill Dickinson Stadium",
         "Everton Stadium",
@@ -2454,7 +2828,8 @@
       [
         "MKM Stadium",
         "KCOM Stadium",
-        "KC Stadium"
+        "KC Stadium",
+        "Hull City Stadium"
       ],
       "Portman Road",
       "Elland Road",
@@ -2468,15 +2843,13 @@
         "Old Trafford",
         "Theatre of Dreams"
       ],
-      [
-        "St James' Park",
-        "St James Park"
-      ],
+      "St James' Park",
       "City Ground",
       "Stadium of Light",
       [
         "Tottenham Hotspur Stadium",
-        "Spurs Stadium"
+        "Spurs Stadium",
+        "New White Hart Lane"
       ]
     ],
     "reject": [
@@ -2574,7 +2947,8 @@
       [
         "Formula One",
         "F1",
-        "Formula 1"
+        "Formula 1",
+        "Grand Prix racing"
       ],
       [
         "Formula Two",
@@ -2595,7 +2969,8 @@
       [
         "NASCAR",
         "Stock car racing",
-        "Stock cars"
+        "Stock cars",
+        "Oval racing"
       ],
       [
         "Rallying",
@@ -2608,7 +2983,9 @@
         "MotoGP",
         "Motorcycle racing",
         "Motorbike racing",
-        "Grand Prix motorcycle racing"
+        "Grand Prix motorcycle racing",
+        "Moto2",
+        "Moto3"
       ],
       [
         "Superbikes",
@@ -2618,17 +2995,19 @@
       [
         "Motocross",
         "MX",
-        "Supercross"
+        "Supercross",
+        "Freestyle motocross",
+        "FMX"
       ],
       [
         "Speedway",
-        "Motorcycle speedway"
+        "Motorcycle speedway",
+        "Grasstrack"
       ],
       [
         "Karting",
         "Go-karting",
-        "Go karts",
-        "Go-karts"
+        "Go karts"
       ],
       "Drag racing",
       "Drifting",
@@ -2637,7 +3016,8 @@
         "Le Mans",
         "24 Hours of Le Mans",
         "WEC",
-        "Sports car racing"
+        "Sports car racing",
+        "IMSA"
       ],
       [
         "Touring car racing",
@@ -2655,7 +3035,8 @@
       ],
       [
         "Hill climb",
-        "Hillclimbing"
+        "Hillclimbing",
+        "Pikes Peak"
       ],
       [
         "Monster trucks",
@@ -2685,7 +3066,10 @@
       "Autograss",
       "Hot rod racing",
       "Supermoto",
-      "Off-road racing",
+      [
+        "Off-road racing",
+        "Extreme E"
+      ],
       "Sprint car racing",
       "Formula Ford",
       [
@@ -2700,7 +3084,23 @@
       ],
       "Midget car racing",
       "Lawnmower racing",
-      "Sim racing"
+      "Sim racing",
+      [
+        "Formula 4",
+        "F4",
+        "Formula Four"
+      ],
+      [
+        "Supercars",
+        "V8 Supercars"
+      ],
+      "Autocross",
+      "Ice racing",
+      [
+        "Historic racing",
+        "Classic car racing"
+      ],
+      "Formula racing"
     ],
     "reject": [
       "Cycling",
@@ -2735,13 +3135,15 @@
         "Road bike",
         "Racing bike",
         "Racer",
-        "Road racing bicycle"
+        "Road racing bicycle",
+        "Endurance bike",
+        "Racing bicycle"
       ],
       "Tandem",
       [
         "Penny-farthing",
-        "Penny farthing",
-        "High wheeler"
+        "High wheeler",
+        "Ordinary"
       ],
       [
         "Folding bike",
@@ -2751,13 +3153,13 @@
       [
         "Electric bike",
         "E-bike",
-        "Ebike",
-        "Electric bicycle"
+        "Electric bicycle",
+        "Pedelec"
       ],
       [
         "Fixie",
         "Fixed-gear",
-        "Fixed gear"
+        "Fixed wheel"
       ],
       [
         "Hybrid",
@@ -2782,7 +3184,10 @@
       [
         "Cargo bike",
         "Bakfiets",
-        "Box bike"
+        "Box bike",
+        "Butcher's bike",
+        "Delivery bike",
+        "Longtail"
       ],
       [
         "Track bike",
@@ -2793,25 +3198,24 @@
         "TT bike",
         "Triathlon bike"
       ],
-      [
-        "Fat bike",
-        "Fatbike"
-      ],
+      "Fat bike",
       "Balance bike",
       [
         "Dutch bike",
         "City bike",
         "Town bike",
         "Roadster",
-        "Commuter bike"
+        "Commuter bike",
+        "Sit-up-and-beg",
+        "Shopper",
+        "Utility bike"
       ],
-      [
-        "Cyclocross bike",
-        "Cyclo-cross bike"
-      ],
+      "Cyclocross bike",
       [
         "Chopper",
-        "Raleigh Chopper"
+        "Raleigh Chopper",
+        "Grifter",
+        "Raleigh Grifter"
       ],
       [
         "Boneshaker",
@@ -2822,17 +3226,16 @@
         "Enduro bike",
         "Trail bike",
         "Hardtail",
-        "Full suspension"
+        "Full suspension",
+        "XC bike",
+        "Cross-country bike"
       ],
       [
         "Trials bike",
         "Dirt jumper",
         "Jump bike"
       ],
-      [
-        "Single-speed",
-        "Singlespeed"
-      ],
+      "Single-speed",
       [
         "Step-through",
         "Ladies' bike"
@@ -2840,19 +3243,14 @@
       "Safety bicycle",
       "Lowrider",
       "Bamboo bike",
-      [
-        "Tall bike",
-        "Tallbike"
-      ],
+      "Tall bike",
       [
         "Hire bike",
         "Boris bike",
         "Santander bike",
         "Lime bike"
       ],
-      [
-        "Kids' bike"
-      ],
+      "Kids' bike",
       "Stunt bike",
       "Aero bike"
     ],
@@ -2882,7 +3280,10 @@
     "prompt": "A shot in tennis",
     "category": "sport & games",
     "answers": [
-      "Forehand",
+      [
+        "Forehand",
+        "Forehand drive"
+      ],
       [
         "Backhand",
         "Two-handed backhand",
@@ -2912,7 +3313,11 @@
         "Drop shot",
         "Drop"
       ],
-      "Slice",
+      [
+        "Slice",
+        "Backhand slice",
+        "Sliced backhand"
+      ],
       "Topspin",
       "Passing shot",
       [
@@ -2938,19 +3343,16 @@
         "Inside-out forehand",
         "Inside out"
       ],
-      [
-        "Down the line"
-      ],
-      [
-        "Cross-court",
-        "Crosscourt"
-      ],
-      [
-        "Chip and charge"
-      ],
+      "Down the line",
+      "Cross-court",
+      "Chip and charge",
       "Backspin",
       "Bounce smash",
-      "Sneak attack"
+      "Sneak attack",
+      [
+        "Angle",
+        "Short angle"
+      ]
     ],
     "reject": [
       "Deuce",
@@ -2979,34 +3381,41 @@
     "prompt": "A craft that uses yarn or thread",
     "category": "sport & games",
     "answers": [
-      "Knitting",
+      [
+        "Knitting",
+        "Machine knitting"
+      ],
       [
         "Crochet",
         "Crocheting",
         "Amigurumi",
         "Tunisian crochet"
       ],
-      "Embroidery",
       [
-        "Cross-stitch",
-        "Cross stitch"
+        "Embroidery",
+        "Needlework",
+        "Hand embroidery"
       ],
+      "Cross-stitch",
       [
         "Sewing",
-        "Hand sewing"
+        "Hand sewing",
+        "Dressmaking",
+        "Tailoring",
+        "Machine sewing"
       ],
       "Weaving",
-      [
-        "Macramé",
-        "Macrame"
-      ],
+      "Macramé",
       "Quilting",
-      "Needlepoint",
+      [
+        "Needlepoint",
+        "Canvaswork",
+        "Bargello"
+      ],
       "Tapestry",
       "Tatting",
       [
         "Lace-making",
-        "Lacemaking",
         "Bobbin lace"
       ],
       [
@@ -3017,7 +3426,9 @@
       [
         "Rug hooking",
         "Latch hook",
-        "Rug making"
+        "Rug making",
+        "Rag rugging",
+        "Proggy"
       ],
       [
         "Friendship bracelets",
@@ -3048,9 +3459,15 @@
       ],
       "Tassel making",
       "Appliqué",
-      "Patchwork",
+      [
+        "Patchwork",
+        "English paper piecing"
+      ],
       "Smocking",
-      "Darning",
+      [
+        "Darning",
+        "Mending"
+      ],
       "Crewelwork",
       "Blackwork",
       "Sashiko",
@@ -3063,7 +3480,20 @@
       "Visible mending",
       "Tufting",
       "Bookbinding",
-      "Beading"
+      "Beading",
+      [
+        "Tablet weaving",
+        "Card weaving",
+        "Inkle weaving"
+      ],
+      "Goldwork",
+      "Stumpwork",
+      [
+        "Nalbinding",
+        "Nålebinding"
+      ],
+      "Yarn bombing",
+      "Lucet"
     ],
     "reject": [
       "Origami",
@@ -3089,7 +3519,10 @@
     "prompt": "A nickname of a Premier League club in 2026–27",
     "category": "sport & games",
     "answers": [
-      "Gunners",
+      [
+        "Gunners",
+        "Gooners"
+      ],
       [
         "Villans",
         "Lions"
@@ -3135,7 +3568,8 @@
         "Magpies",
         "Toon",
         "Toon Army",
-        "Geordies"
+        "Geordies",
+        "Mags"
       ],
       [
         "Tricky Trees",
@@ -3150,12 +3584,8 @@
         "Spurs",
         "Lilywhites"
       ],
-      [
-        "United"
-      ],
-      [
-        "City"
-      ]
+      "United",
+      "City"
     ],
     "reject": [
       "Hammers",
@@ -3191,7 +3621,6 @@
     "answers": [
       [
         "Step-over",
-        "Stepover",
         "Scissors"
       ],
       [
@@ -3212,8 +3641,7 @@
       "Scissor kick",
       [
         "Elastico",
-        "Flip flap",
-        "Flip-flap"
+        "Flip flap"
       ],
       [
         "Roulette",
@@ -3242,7 +3670,6 @@
       [
         "Heel flick",
         "Backheel",
-        "Back heel",
         "Heel chop"
       ],
       [
@@ -3260,7 +3687,9 @@
         "Body feint",
         "Feint",
         "Dummy",
-        "Shimmy"
+        "Shimmy",
+        "Matthews feint",
+        "Stanley Matthews"
       ],
       "Hocus pocus",
       [
@@ -3284,15 +3713,14 @@
         "Trivela",
         "Outside of the boot"
       ],
+      "Knuckleball",
       [
-        "Knuckleball",
-        "Knuckle ball"
+        "Finesse shot",
+        "Curler",
+        "Bender"
       ],
-      "Finesse shot",
       "Okocha step-over",
-      [
-        "Scoop turn"
-      ],
+      "Scoop turn",
       "Rondo",
       "Bridge",
       "Toe poke",
@@ -3300,7 +3728,18 @@
       "Elastico chop",
       "Lane change",
       "Cut inside",
-      "Cuauhteminha"
+      "Cuauhteminha",
+      [
+        "Bergkamp turn",
+        "Bergkamp flick"
+      ],
+      "Heel to heel",
+      "Stop and go",
+      "Tornado spin",
+      "Bolasie flick",
+      "No-look pass",
+      "Akka",
+      "Sole drag"
     ],
     "reject": [
       "Header",
@@ -3338,7 +3777,8 @@
       ],
       [
         "Oscar Piastri",
-        "Piastri"
+        "Piastri",
+        "Oscar"
       ],
       [
         "Max Verstappen",
@@ -3351,24 +3791,29 @@
       ],
       [
         "Charles Leclerc",
-        "Leclerc"
+        "Leclerc",
+        "Charles"
       ],
       [
         "Lewis Hamilton",
-        "Hamilton"
+        "Hamilton",
+        "Lewis"
       ],
       [
         "George Russell",
-        "Russell"
+        "Russell",
+        "George"
       ],
       [
         "Kimi Antonelli",
         "Antonelli",
-        "Andrea Kimi Antonelli"
+        "Andrea Kimi Antonelli",
+        "Kimi"
       ],
       [
         "Fernando Alonso",
-        "Alonso"
+        "Alonso",
+        "Fernando"
       ],
       [
         "Lance Stroll",
@@ -3389,7 +3834,8 @@
       ],
       [
         "Carlos Sainz",
-        "Sainz"
+        "Sainz",
+        "Carlos"
       ],
       [
         "Esteban Ocon",
@@ -3410,8 +3856,7 @@
       ],
       [
         "Nico Hülkenberg",
-        "Hulkenberg",
-        "Hülkenberg"
+        "Hulkenberg"
       ],
       [
         "Gabriel Bortoleto",
@@ -3424,7 +3869,8 @@
       ],
       [
         "Valtteri Bottas",
-        "Bottas"
+        "Bottas",
+        "Valtteri"
       ]
     ],
     "reject": [
@@ -3473,7 +3919,6 @@
       ],
       [
         "The Angel Islington",
-        "Angel Islington",
         "The Angel"
       ],
       "Euston Road",
@@ -3484,10 +3929,7 @@
       "Bow Street",
       "Marlborough Street",
       "Vine Street",
-      [
-        "Strand",
-        "The Strand"
-      ],
+      "Strand",
       "Fleet Street",
       "Trafalgar Square",
       "Leicester Square",
@@ -3515,12 +3957,10 @@
         "Liverpool Street"
       ],
       [
-        "Electric Company"
+        "Electric Company",
+        "Electricity Company"
       ],
-      [
-        "Water Works",
-        "Waterworks"
-      ]
+      "Water Works"
     ],
     "reject": [
       "Go",
@@ -3603,7 +4043,8 @@
       ],
       [
         "Preston North End",
-        "Preston"
+        "Preston",
+        "PNE"
       ],
       [
         "Queens Park Rangers",
@@ -3611,7 +4052,8 @@
       ],
       [
         "Sheffield United",
-        "Sheff Utd"
+        "Sheff Utd",
+        "Sheffield Utd"
       ],
       "Southampton",
       [
@@ -3637,7 +4079,10 @@
         "Wolves",
         "Wolverhampton"
       ],
-      "Wrexham"
+      [
+        "Wrexham",
+        "Wrexham AFC"
+      ]
     ],
     "reject": [
       "Leicester City",
@@ -3741,7 +4186,7 @@
       "https://en.wikipedia.org/wiki/2025%E2%80%9326_Women%27s_Super_League",
       "https://en.wikipedia.org/wiki/2026%E2%80%9327_Women%27s_Super_League"
     ],
-    "completeness": "complete (flag: recent): the 2025–26 article states the league expands to 14 for 2026–27 with Birmingham, Crystal Palace and Charlton promoted and Leicester relegated; the 2026–27 article itself was not fetched"
+    "completeness": "complete: the 14 clubs confirmed by the 2026–27 Women's Super League article (Birmingham, Crystal Palace and Charlton up via expansion and play-off; Leicester down)"
   },
   {
     "prompt": "A sport at the 2026 Commonwealth Games in Glasgow",
@@ -3826,7 +4271,10 @@
       "Bologna",
       "Cagliari",
       "Como",
-      "Fiorentina",
+      [
+        "Fiorentina",
+        "Viola"
+      ],
       "Frosinone",
       "Genoa",
       [
@@ -3845,14 +4293,20 @@
         "Milan"
       ],
       "Monza",
-      "Napoli",
+      [
+        "Napoli",
+        "SSC Napoli"
+      ],
       "Parma",
       [
         "Roma",
         "AS Roma"
       ],
       "Sassuolo",
-      "Torino",
+      [
+        "Torino",
+        "Toro"
+      ],
       "Udinese",
       [
         "Venezia",
@@ -3908,7 +4362,8 @@
       [
         "Golden State Warriors",
         "Warriors",
-        "Golden State"
+        "Golden State",
+        "Dubs"
       ],
       [
         "Miami Heat",
@@ -3986,7 +4441,8 @@
         "Minnesota Timberwolves",
         "Timberwolves",
         "Wolves",
-        "Minnesota"
+        "Minnesota",
+        "T-Wolves"
       ],
       [
         "Oklahoma City Thunder",
@@ -4043,7 +4499,8 @@
       ],
       [
         "San Antonio Spurs",
-        "San Antonio"
+        "San Antonio",
+        "Spurs"
       ]
     ],
     "reject": [
@@ -4070,7 +4527,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/National_Basketball_Association"
     ],
-    "completeness": "complete: all 30 franchises, with nicknames and home cities; \"Spurs\" alone is left out deliberately so a typo cannot slip Tottenham in, but \"San Antonio Spurs\" and \"San Antonio\" count. Defunct names (SuperSonics, Bobcats, New Jersey Nets) are rejected"
+    "completeness": "complete: all 30 franchises, with nicknames and home cities; \"Spurs\" alone now counts (it is the team's everyday name). Defunct names (SuperSonics, Bobcats, New Jersey Nets) are rejected"
   },
   {
     "prompt": "A position in netball",
@@ -4090,7 +4547,8 @@
       ],
       [
         "Centre",
-        "Center"
+        "Center",
+        "C"
       ],
       [
         "Wing Defence",
@@ -4104,8 +4562,7 @@
       ],
       [
         "Goal Keeper",
-        "GK",
-        "Goalkeeper"
+        "GK"
       ]
     ],
     "reject": [
@@ -4127,18 +4584,24 @@
       "https://en.wikipedia.org/wiki/Netball",
       "https://www.englandnetball.co.uk/"
     ],
-    "completeness": "complete: the seven positions and their bib letters (bare \"C\" is not listed because a single letter is too easy to hit by accident)"
+    "completeness": "complete: the seven positions and their bib letters (bare \"C\" accepted as the Centre bib)"
   },
   {
     "prompt": "A type of golf club",
     "category": "sport & games",
     "answers": [
-      "Driver",
+      [
+        "Driver",
+        "1-wood",
+        "One wood"
+      ],
       [
         "Putter",
         "Belly putter",
         "Long putter",
-        "Broomstick putter"
+        "Broomstick putter",
+        "Mallet putter",
+        "Blade putter"
       ],
       [
         "Iron",
@@ -4155,14 +4618,20 @@
         "8-iron",
         "9-iron",
         "Seven iron",
-        "Nine iron"
+        "Nine iron",
+        "Driving iron",
+        "Cavity back",
+        "Muscle back"
       ],
       [
         "Wedge",
         "Approach wedge"
       ],
       "Pitching wedge",
-      "Sand wedge",
+      [
+        "Sand wedge",
+        "Sand iron"
+      ],
       "Lob wedge",
       "Gap wedge",
       [
@@ -4176,7 +4645,8 @@
       [
         "Hybrid",
         "Rescue",
-        "Utility"
+        "Utility",
+        "Rescue club"
       ],
       "Chipper",
       "Mashie",
@@ -4292,7 +4762,8 @@
       [
         "Pigeon",
         "King pigeon",
-        "Flying pigeon"
+        "Flying pigeon",
+        "Half pigeon"
       ],
       "Happy baby",
       [
@@ -4349,7 +4820,9 @@
       [
         "Garland",
         "Malasana",
-        "Yogi squat"
+        "Yogi squat",
+        "Squat",
+        "Squat pose"
       ],
       [
         "Locust",
@@ -4411,7 +4884,8 @@
       "Thread the needle",
       [
         "Chaturanga",
-        "Four-limbed staff"
+        "Four-limbed staff",
+        "Low plank"
       ],
       "Handstand",
       "Forearm stand",
@@ -4431,15 +4905,28 @@
       "Eight-angle",
       "Compass",
       "Bird of paradise",
-      "Mermaid"
+      "Mermaid",
+      [
+        "Monkey",
+        "Hanumanasana",
+        "Splits",
+        "Front splits"
+      ],
+      "Wild thing",
+      [
+        "Side lunge",
+        "Skandasana"
+      ],
+      [
+        "Bridge pose",
+        "Setu bandhasana"
+      ]
     ],
     "reject": [
       "Sun salutation",
       "Namaste",
       "Om",
-      "Pilates",
-      "Splits",
-      "Squat"
+      "Pilates"
     ],
     "knowable": 3,
     "topShare": 0.5,
@@ -4494,10 +4981,7 @@
       ],
       "360",
       "Fakie",
-      [
-        "Half-cab",
-        "Halfcab"
-      ],
+      "Half-cab",
       [
         "Caballerial",
         "Cab"
@@ -4541,7 +5025,10 @@
       "Bluntslide",
       "Noseblunt",
       "Darkslide",
-      "Primo",
+      [
+        "Primo",
+        "Rail stand"
+      ],
       "Casper",
       "Rock to fakie",
       "Rock and roll",
@@ -4615,7 +5102,13 @@
       ],
       "Ollie north",
       "Hang ten",
-      "Shove-it 360"
+      "Shove-it 360",
+      [
+        "Carve",
+        "Carving"
+      ],
+      "Firecracker",
+      "Fingerflip"
     ],
     "reject": [
       "Backflip",
@@ -4653,7 +5146,13 @@
         "Straight pool",
         "Blackball",
         "English pool",
-        "American pool"
+        "American pool",
+        "Pocket billiards",
+        "Killer pool",
+        "Chinese eight-ball",
+        "Heyball",
+        "Pool billiards",
+        "Bumper pool"
       ],
       [
         "Billiards",
@@ -4684,7 +5183,13 @@
       "Golf billiards",
       "Bank pool",
       "One-pocket",
-      "Killer"
+      "Killer",
+      [
+        "Five-pin billiards",
+        "Italian billiards",
+        "Goriziana",
+        "Pin billiards"
+      ]
     ],
     "reject": [
       "Darts",
@@ -4713,7 +5218,6 @@
     "answers": [
       [
         "Showjumping",
-        "Show jumping",
         "Jumping"
       ],
       "Dressage",
@@ -4722,7 +5226,8 @@
         "Three-day eventing",
         "Horse trials",
         "One-day event",
-        "Cross-country"
+        "Cross-country",
+        "Hunter trials"
       ],
       [
         "Horse racing",
@@ -4783,18 +5288,37 @@
       [
         "Showing",
         "Show hunter",
-        "Hunter"
+        "Hunter",
+        "Working hunter"
       ],
       "Team penning",
       "Cutting",
-      "Buzkashi",
+      [
+        "Buzkashi",
+        "Kokpar",
+        "Kok-boru"
+      ],
       "Jousting",
       "Para-dressage",
       "Pony racing",
       "Working equitation",
-      "Calf roping",
+      [
+        "Calf roping",
+        "Team roping",
+        "Roping",
+        "Tie-down roping"
+      ],
       "Hunter pace",
-      "Side-saddle"
+      "Side-saddle",
+      "Mounted archery",
+      "Skijoring",
+      [
+        "Charreada",
+        "Charreria"
+      ],
+      "Pato",
+      "Steer wrestling",
+      "Pole bending"
     ],
     "reject": [
       "Horse riding",
@@ -4828,8 +5352,7 @@
       "Hooker",
       [
         "Lock",
-        "Second row",
-        "Second-row"
+        "Second row"
       ],
       [
         "Flanker",
@@ -4848,13 +5371,10 @@
       ],
       [
         "Scrum-half",
-        "Scrum half",
-        "Halfback",
-        "Half-back"
+        "Halfback"
       ],
       [
         "Fly-half",
-        "Fly half",
         "Outside half",
         "Stand-off",
         "Out-half",
@@ -4873,21 +5393,14 @@
         "Winger",
         "Wing three-quarter"
       ],
-      [
-        "Full-back",
-        "Fullback"
-      ],
-      [
-        "Front row"
-      ],
+      "Full-back",
+      "Front row",
       [
         "Back row",
         "Loose forward"
       ],
-      [
-        "Three-quarter",
-        "Threequarter"
-      ]
+      "Three-quarter",
+      "Back three"
     ],
     "reject": [
       "Striker",
@@ -4917,12 +5430,14 @@
     "answers": [
       [
         "Bowled",
-        "Clean bowled"
+        "Clean bowled",
+        "Bowled out"
       ],
       [
         "Caught",
         "Caught behind",
-        "Caught and bowled"
+        "Caught and bowled",
+        "Caught out"
       ],
       [
         "LBW",
@@ -4934,12 +5449,21 @@
         "Mankad",
         "Mankaded"
       ],
-      "Stumped",
+      [
+        "Stumped",
+        "Stumping"
+      ],
       "Hit wicket",
-      "Obstructing the field",
+      [
+        "Obstructing the field",
+        "Obstruction"
+      ],
       "Hit the ball twice",
       "Timed out",
-      "Handled the ball",
+      [
+        "Handled the ball",
+        "Handled ball"
+      ],
       "Retired out"
     ],
     "reject": [
@@ -5047,14 +5571,16 @@
         "Figure-eight knot",
         "Figure eight",
         "Figure-eight loop",
-        "Figure of eight loop"
+        "Figure of eight loop",
+        "Figure 8",
+        "Figure 8 knot"
       ],
       "Clove hitch",
-      "Sheet bend",
       [
-        "Slip knot",
-        "Slipknot"
+        "Sheet bend",
+        "Weaver's knot"
       ],
+      "Slip knot",
       [
         "Half hitch",
         "Two half hitches",
@@ -5068,11 +5594,13 @@
       ],
       [
         "Fisherman's knot",
-        "Double fisherman's"
+        "Double fisherman's",
+        "Englishman's knot"
       ],
       [
         "Hangman's knot",
-        "Noose"
+        "Noose",
+        "Hangman's noose"
       ],
       [
         "Windsor knot",
@@ -5101,14 +5629,12 @@
         "Lark's head",
         "Girth hitch"
       ],
-      [
-        "Taut-line hitch",
-        "Tautline hitch"
-      ],
+      "Taut-line hitch",
       "Blood knot",
       [
         "Clinch knot",
-        "Improved clinch knot"
+        "Improved clinch knot",
+        "Trilene knot"
       ],
       "Palomar knot",
       "Uni knot",
@@ -5136,7 +5662,8 @@
       [
         "Bow",
         "Bow knot",
-        "Shoelace knot"
+        "Shoelace knot",
+        "Double bow"
       ],
       [
         "Chain sinnet",
@@ -5151,7 +5678,21 @@
       "Hunter's bend",
       "Pile hitch",
       "Icicle hitch",
-      "Matthew Walker knot"
+      "Matthew Walker knot",
+      "Scaffold knot",
+      "Dropper loop",
+      "Perfection loop",
+      "Albright knot",
+      "Nail knot",
+      "Arbor knot",
+      "Bimini twist",
+      "Snell knot",
+      "Cat's paw",
+      "Crown knot",
+      "Wall knot",
+      "Tom fool's knot",
+      "Handcuff knot",
+      "Lanyard knot"
     ],
     "reject": [
       "Celtic knot",
@@ -5183,33 +5724,38 @@
       [
         "Hammer throw",
         "Scottish hammer",
-        "Hammer"
+        "Hammer",
+        "Heavy hammer",
+        "Light hammer"
       ],
       [
         "Stone put",
         "Putting the stone",
         "Braemar stone",
         "Open stone",
-        "Shot put"
+        "Shot put",
+        "Clachneart"
       ],
       [
         "Weight for distance",
-        "Weight throw"
+        "Weight throw",
+        "Throwing the weight"
       ],
       [
         "Weight over the bar",
         "Weight for height"
       ],
-      "Sheaf toss",
       [
-        "Tug of war",
-        "Tug-of-war"
+        "Sheaf toss",
+        "Sheaf"
       ],
+      "Tug of war",
       [
         "Highland dancing",
         "Sword dance",
         "Highland fling",
-        "Dancing"
+        "Dancing",
+        "Seann triubhas"
       ],
       [
         "Piping",
@@ -5227,7 +5773,8 @@
       [
         "Wrestling",
         "Backhold wrestling",
-        "Scottish backhold"
+        "Scottish backhold",
+        "Cumberland wrestling"
       ],
       [
         "Running",
@@ -5247,8 +5794,17 @@
         "Maide-leisg",
         "Pulling the stick"
       ],
-      "Stone of strength",
-      "Kilted mile"
+      [
+        "Stone of strength",
+        "Atlas stones",
+        "Dinnie Stones",
+        "Stones"
+      ],
+      "Kilted mile",
+      [
+        "Heavy events",
+        "Heavies"
+      ]
     ],
     "reject": [
       "Haggis hurling",
@@ -5301,7 +5857,8 @@
       [
         "Italian Game",
         "Italian",
-        "Giuoco Piano"
+        "Giuoco Piano",
+        "Giuoco Pianissimo"
       ],
       "King's Gambit",
       [
@@ -5316,9 +5873,7 @@
         "King's Indian Defence",
         "King's Indian"
       ],
-      [
-        "King's Indian Attack"
-      ],
+      "King's Indian Attack",
       [
         "Nimzo-Indian",
         "Nimzo-Indian Defence"
@@ -5334,7 +5889,8 @@
       [
         "Dutch Defence",
         "Dutch",
-        "Stonewall"
+        "Stonewall",
+        "Leningrad Dutch"
       ],
       [
         "Scandinavian Defence",
@@ -5384,7 +5940,8 @@
       "Danish Gambit",
       [
         "Benoni",
-        "Benoni Defence"
+        "Benoni Defence",
+        "Modern Benoni"
       ],
       [
         "Benko Gambit",
@@ -5428,9 +5985,7 @@
         "Bongcloud Attack"
       ],
       "Englund Gambit",
-      [
-        "Latvian Gambit"
-      ],
+      "Latvian Gambit",
       "Elephant Gambit",
       [
         "Grob",
@@ -5438,7 +5993,8 @@
       ],
       [
         "Polish Opening",
-        "Sokolsky"
+        "Sokolsky",
+        "Orangutan"
       ],
       [
         "Larsen's Opening",
@@ -5452,67 +6008,75 @@
         "Centre Game",
         "Center Game"
       ],
-      [
-        "Bishop's Opening"
-      ],
-      [
-        "Owen's Defence"
-      ],
-      [
-        "Nimzowitsch Defence"
-      ],
-      [
-        "Old Indian"
-      ],
-      [
-        "Bogo-Indian"
-      ],
+      "Bishop's Opening",
+      "Owen's Defence",
+      "Nimzowitsch Defence",
+      "Old Indian",
+      "Bogo-Indian",
       [
         "Tarrasch Defence",
         "Tarrasch"
       ],
-      [
-        "Albin Countergambit"
-      ],
-      [
-        "Jobava London"
-      ],
+      "Albin Countergambit",
+      "Jobava London",
       [
         "Wayward Queen Attack",
         "Parham Attack"
       ],
-      [
-        "Stafford Gambit"
-      ],
+      "Stafford Gambit",
       [
         "Traxler",
         "Traxler Counterattack"
       ],
-      [
-        "Halloween Gambit"
-      ],
-      [
-        "Jerome Gambit"
-      ],
-      [
-        "Torre Attack"
-      ],
-      [
-        "Veresov"
-      ],
+      "Halloween Gambit",
+      "Jerome Gambit",
+      "Torre Attack",
+      "Veresov",
       [
         "Blackmar-Diemer Gambit",
         "Blackmar–Diemer"
       ],
+      "Van 't Kruijs",
+      "Mieses Opening",
+      "Petroff",
       [
-        "Van 't Kruijs"
+        "King's Pawn Game",
+        "King's Pawn Opening",
+        "King's pawn",
+        "e4",
+        "1.e4"
       ],
       [
-        "Mieses Opening"
+        "Queen's Pawn Game",
+        "Queen's Pawn Opening",
+        "Queen's pawn",
+        "d4",
+        "1.d4"
       ],
       [
-        "Petroff"
-      ]
+        "Marshall Attack",
+        "Marshall Gambit"
+      ],
+      [
+        "Berlin Defence",
+        "Berlin",
+        "Berlin Wall"
+      ],
+      "Grand Prix Attack",
+      [
+        "Alapin",
+        "Alapin Sicilian"
+      ],
+      "Rossolimo",
+      "Sveshnikov",
+      "Taimanov",
+      "Accelerated Dragon",
+      "From's Gambit",
+      [
+        "St. George Defence",
+        "St George"
+      ],
+      "Closed Sicilian"
     ],
     "reject": [
       "Scholar's mate",
@@ -5522,9 +6086,7 @@
       "En passant",
       "Stalemate",
       "Gambit",
-      "Opening",
-      "King's pawn",
-      "e4"
+      "Opening"
     ],
     "knowable": 3,
     "topShare": 0.55,
@@ -5552,7 +6114,8 @@
       [
         "Point",
         "Backward point",
-        "Deep point"
+        "Deep point",
+        "Deep backward point"
       ],
       [
         "Cover",
@@ -5568,7 +6131,6 @@
       "Mid-on",
       [
         "Mid-wicket",
-        "Midwicket",
         "Deep mid-wicket",
         "Short mid-wicket"
       ],
@@ -5576,17 +6138,20 @@
         "Square leg",
         "Deep square leg",
         "Backward square leg",
-        "Short square leg"
+        "Short square leg",
+        "Deep backward square"
       ],
       [
         "Fine leg",
         "Deep fine leg",
-        "Short fine leg"
+        "Short fine leg",
+        "Short fine"
       ],
       [
         "Third man",
         "Short third man",
-        "Fine third man"
+        "Fine third man",
+        "Deep third"
       ],
       "Long on",
       "Long off",
@@ -5610,7 +6175,6 @@
       "Long stop",
       [
         "Wicketkeeper",
-        "Wicket-keeper",
         "Keeper"
       ],
       "Straight hit"

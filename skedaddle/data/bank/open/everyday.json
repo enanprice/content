@@ -1,0 +1,7037 @@
+[
+ {
+  "prompt": "A GCSE subject",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Maths",
+    "Mathematics",
+    "Math"
+   ],
+   "English Language",
+   "English Literature",
+   [
+    "English",
+    "English Lit",
+    "English Lang"
+   ],
+   "Statistics",
+   [
+    "Further Maths",
+    "Further Mathematics"
+   ],
+   "Biology",
+   "Chemistry",
+   "Physics",
+   [
+    "Combined Science",
+    "Science",
+    "Double Science",
+    "Triple Science",
+    "Trilogy",
+    "Integrated Science"
+   ],
+   [
+    "Computer Science",
+    "Computing",
+    "CS",
+    "Comp Sci"
+   ],
+   [
+    "Digital Technology",
+    "ICT",
+    "Information Technology",
+    "IT"
+   ],
+   "Geography",
+   "History",
+   "Ancient History",
+   [
+    "Classical Civilisation",
+    "Classics"
+   ],
+   [
+    "Religious Studies",
+    "RE",
+    "RS",
+    "Religious Education",
+    "Religion"
+   ],
+   [
+    "Citizenship Studies",
+    "Citizenship"
+   ],
+   [
+    "Art and Design",
+    "Art",
+    "Fine Art",
+    "Photography",
+    "Textiles",
+    "Textile Design",
+    "Graphic Communication",
+    "Graphics",
+    "Three-dimensional Design",
+    "3D Design"
+   ],
+   [
+    "Design and Technology",
+    "DT",
+    "D&T",
+    "Design Technology",
+    "Product Design",
+    "Resistant Materials"
+   ],
+   "Engineering",
+   "Electronics",
+   [
+    "Food Preparation and Nutrition",
+    "Food Tech",
+    "Food Technology",
+    "Food",
+    "Food and Nutrition"
+   ],
+   [
+    "Hospitality and Catering",
+    "Catering"
+   ],
+   "Drama",
+   "Dance",
+   "Music",
+   "Media Studies",
+   [
+    "Film Studies",
+    "Film"
+   ],
+   [
+    "Physical Education",
+    "PE",
+    "Sport",
+    "Sports Science",
+    "PE and Sport"
+   ],
+   [
+    "Business",
+    "Business Studies"
+   ],
+   "Economics",
+   "Psychology",
+   "Sociology",
+   "Astronomy",
+   "Geology",
+   "Law",
+   "Natural History",
+   "Health and Social Care",
+   "Child Development",
+   "Home Economics",
+   [
+    "Agriculture and Land Use",
+    "Agriculture"
+   ],
+   "Moving Image Arts",
+   "Motor Vehicle and Road User Studies",
+   [
+    "Leisure, Travel and Tourism",
+    "Travel and Tourism",
+    "Leisure and Tourism"
+   ],
+   "Accounting",
+   "French",
+   "German",
+   "Spanish",
+   "Italian",
+   "Latin",
+   [
+    "Ancient Greek",
+    "Classical Greek",
+    "Greek"
+   ],
+   "Modern Greek",
+   "Arabic",
+   [
+    "Bengali",
+    "Bangla"
+   ],
+   [
+    "Chinese",
+    "Mandarin",
+    "Chinese (Mandarin)"
+   ],
+   "Japanese",
+   [
+    "Modern Hebrew",
+    "Hebrew"
+   ],
+   "Biblical Hebrew",
+   [
+    "Panjabi",
+    "Punjabi"
+   ],
+   "Polish",
+   "Portuguese",
+   "Russian",
+   "Turkish",
+   "Urdu",
+   "Gujarati",
+   [
+    "Persian",
+    "Farsi"
+   ],
+   [
+    "Welsh",
+    "Welsh Language",
+    "Welsh Second Language",
+    "Welsh Literature"
+   ],
+   [
+    "Irish",
+    "Gaeilge"
+   ],
+   [
+    "British Sign Language",
+    "BSL",
+    "Sign Language"
+   ]
+  ],
+  "reject": [
+   "PSHE",
+   "Philosophy",
+   "Form time",
+   "Tutor time",
+   "Lunch",
+   "Break",
+   "Assembly",
+   "Detention",
+   "Life Skills",
+   "Sex Education",
+   "Gaelic"
+  ],
+  "knowable": 15,
+  "topShare": 0.3,
+  "ease": 98,
+  "explanation": "Dozens count, from Maths, English and Science to Astronomy, Latin, Geology and Urdu.",
+  "sources": [
+   "https://www.gov.uk/government/collections/gcse-subject-content",
+   "https://www.wjec.co.uk/qualifications/",
+   "https://ccea.org.uk/qualifications/gcse",
+   "https://en.wikipedia.org/wiki/List_of_GCSE_subjects"
+  ],
+  "completeness": "near-complete: covers Ofqual-regulated GCSEs plus WJEC (Wales) and CCEA (Northern Ireland) subjects; ICT, Accounting and British Sign Language accepted as International GCSE / approved-content subjects. Niche Welsh vocational GCSEs may be missing."
+ },
+ {
+  "prompt": "A kitchen appliance",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Fridge",
+    "Refrigerator"
+   ],
+   "Freezer",
+   [
+    "Fridge freezer",
+    "Fridge-freezer"
+   ],
+   "Chest freezer",
+   [
+    "Oven",
+    "Electric oven",
+    "Gas oven"
+   ],
+   [
+    "Cooker",
+    "Stove",
+    "Range cooker",
+    "Range",
+    "Aga"
+   ],
+   [
+    "Hob",
+    "Induction hob",
+    "Gas hob",
+    "Cooktop"
+   ],
+   [
+    "Microwave",
+    "Microwave oven"
+   ],
+   "Toaster",
+   "Kettle",
+   "Dishwasher",
+   "Washing machine",
+   [
+    "Tumble dryer",
+    "Dryer",
+    "Tumble drier"
+   ],
+   [
+    "Washer dryer",
+    "Washer-dryer"
+   ],
+   "Air fryer",
+   [
+    "Deep fat fryer",
+    "Deep fryer",
+    "Chip fryer"
+   ],
+   [
+    "Blender",
+    "Liquidiser",
+    "Nutribullet",
+    "Smoothie maker"
+   ],
+   [
+    "Hand blender",
+    "Stick blender"
+   ],
+   "Food processor",
+   [
+    "Stand mixer",
+    "Mixer",
+    "Hand mixer",
+    "Electric whisk",
+    "KitchenAid"
+   ],
+   [
+    "Slow cooker",
+    "Crockpot",
+    "Crock-Pot"
+   ],
+   [
+    "Pressure cooker",
+    "Instant Pot",
+    "Multicooker",
+    "Multi-cooker",
+    "Ninja Foodi"
+   ],
+   "Rice cooker",
+   [
+    "Coffee machine",
+    "Coffee maker",
+    "Espresso machine",
+    "Bean-to-cup machine",
+    "Nespresso",
+    "Tassimo",
+    "Dolce Gusto",
+    "Filter coffee machine",
+    "Cafetiere"
+   ],
+   [
+    "Bread maker",
+    "Breadmaker",
+    "Bread machine"
+   ],
+   [
+    "Sandwich toaster",
+    "Toastie maker",
+    "Sandwich maker",
+    "Panini press"
+   ],
+   "Juicer",
+   "Waffle maker",
+   [
+    "Grill",
+    "Health grill",
+    "George Foreman grill",
+    "Contact grill"
+   ],
+   [
+    "Extractor fan",
+    "Extractor hood",
+    "Cooker hood",
+    "Hood"
+   ],
+   "Soup maker",
+   "Milk frother",
+   "Popcorn maker",
+   "Ice cream maker",
+   "Yoghurt maker",
+   [
+    "Ice maker",
+    "Ice machine"
+   ],
+   [
+    "Wine cooler",
+    "Wine fridge",
+    "Drinks fridge",
+    "Mini fridge"
+   ],
+   "Steamer",
+   "Egg boiler",
+   "Halogen oven",
+   "Pizza oven",
+   "Dehydrator",
+   [
+    "Sous vide",
+    "Sous-vide"
+   ],
+   "Thermomix",
+   [
+    "Hot water dispenser",
+    "Instant hot water tap",
+    "Boiling water tap",
+    "Water dispenser",
+    "Water cooler"
+   ],
+   [
+    "SodaStream",
+    "Soda maker"
+   ],
+   [
+    "Electric can opener",
+    "Can opener",
+    "Tin opener"
+   ],
+   "Spiraliser",
+   [
+    "Griddle",
+    "Electric griddle"
+   ],
+   "Chocolate fountain",
+   [
+    "Hot plate",
+    "Hotplate"
+   ],
+   [
+    "Waste disposal",
+    "Garbage disposal",
+    "Waste disposal unit"
+   ]
+  ],
+  "reject": [
+   "Sink",
+   "Tap",
+   "Spatula",
+   "Whisk",
+   "Knife",
+   "Fork",
+   "Spoon",
+   "Pan",
+   "Saucepan",
+   "Frying pan",
+   "Plate"
+  ],
+  "knowable": 10,
+  "topShare": 0.2,
+  "ease": 97,
+  "explanation": "Fridge, oven, microwave, toaster, kettle, dishwasher and air fryer all count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Home_appliance",
+   "https://en.wikipedia.org/wiki/List_of_home_appliances"
+  ],
+  "completeness": "near-complete: open everyday category; the list covers the common electrical kitchen appliances and well-known brand names used as generics."
+ },
+ {
+  "prompt": "A job in a hospital",
+  "category": "everyday life",
+  "answers": [
+   "Doctor",
+   "Nurse",
+   "Surgeon",
+   [
+    "Consultant",
+    "Consultant doctor"
+   ],
+   "Registrar",
+   [
+    "Junior doctor",
+    "Resident doctor",
+    "Foundation doctor",
+    "House officer",
+    "Houseman"
+   ],
+   "Midwife",
+   "Porter",
+   [
+    "Paramedic",
+    "Emergency care assistant"
+   ],
+   [
+    "Anaesthetist",
+    "Anesthesiologist",
+    "Anaesthesiologist"
+   ],
+   "Radiographer",
+   "Radiologist",
+   "Sonographer",
+   "Pharmacist",
+   "Pharmacy technician",
+   [
+    "Physiotherapist",
+    "Physio"
+   ],
+   [
+    "Occupational therapist",
+    "OT"
+   ],
+   [
+    "Speech and language therapist",
+    "Speech therapist"
+   ],
+   [
+    "Dietitian",
+    "Dietician",
+    "Nutritionist"
+   ],
+   [
+    "Healthcare assistant",
+    "HCA",
+    "Nursing assistant",
+    "Care assistant",
+    "Nursing associate",
+    "Support worker",
+    "Healthcare support worker"
+   ],
+   "Receptionist",
+   "Ward clerk",
+   [
+    "Medical secretary",
+    "Secretary"
+   ],
+   [
+    "Cleaner",
+    "Domestic"
+   ],
+   [
+    "Cook",
+    "Chef",
+    "Caterer",
+    "Catering assistant",
+    "Dinner lady"
+   ],
+   [
+    "Security guard",
+    "Security"
+   ],
+   "Chaplain",
+   "Phlebotomist",
+   "Paediatrician",
+   "Cardiologist",
+   "Oncologist",
+   "Neurologist",
+   "Dermatologist",
+   "Gynaecologist",
+   "Obstetrician",
+   "Haematologist",
+   "Urologist",
+   "Ophthalmologist",
+   "Gastroenterologist",
+   "Geriatrician",
+   "Neurosurgeon",
+   "Orthopaedic surgeon",
+   "Cardiac surgeon",
+   "Plastic surgeon",
+   "Pathologist",
+   "Psychiatrist",
+   "Psychologist",
+   "Neonatologist",
+   "Microbiologist",
+   "Endocrinologist",
+   "Rheumatologist",
+   "Nephrologist",
+   "Intensivist",
+   "Matron",
+   [
+    "Ward sister",
+    "Sister",
+    "Charge nurse",
+    "Ward manager"
+   ],
+   [
+    "Theatre nurse",
+    "Scrub nurse",
+    "Theatre practitioner",
+    "Operating department practitioner",
+    "ODP"
+   ],
+   [
+    "Nurse practitioner",
+    "Advanced nurse practitioner",
+    "Specialist nurse",
+    "Clinical nurse specialist"
+   ],
+   [
+    "Physician associate",
+    "Physician assistant"
+   ],
+   "Physician",
+   "Biomedical scientist",
+   [
+    "Lab technician",
+    "Laboratory technician",
+    "Medical laboratory assistant",
+    "Scientist"
+   ],
+   "Audiologist",
+   "Optometrist",
+   "Orthoptist",
+   "Dentist",
+   "Orthodontist",
+   "Podiatrist",
+   "Prosthetist",
+   "Orthotist",
+   "Play specialist",
+   "Social worker",
+   [
+    "Manager",
+    "Hospital manager",
+    "Chief executive"
+   ],
+   [
+    "Administrator",
+    "Admin",
+    "Medical records officer",
+    "Clerk"
+   ],
+   [
+    "Mortuary technician",
+    "Anatomical pathology technician",
+    "Mortician"
+   ],
+   [
+    "Ambulance driver",
+    "Ambulance technician"
+   ],
+   "Volunteer",
+   [
+    "Maintenance worker",
+    "Electrician",
+    "Plumber",
+    "Estates officer",
+    "Engineer"
+   ],
+   [
+    "Medical engineer",
+    "Clinical engineer"
+   ],
+   [
+    "Healthcare scientist",
+    "Clinical scientist"
+   ],
+   "Counsellor",
+   "Interpreter",
+   "Patient transport driver",
+   "Health visitor",
+   [
+    "Arts therapist",
+    "Music therapist",
+    "Art therapist"
+   ],
+   "Paramedic practitioner",
+   "IT technician",
+   "Medical student",
+   "Student nurse"
+  ],
+  "reject": [
+   "Vet",
+   "Teacher",
+   "Pilot",
+   "Police officer",
+   "Firefighter",
+   "Lawyer"
+  ],
+  "knowable": 10,
+  "topShare": 0.4,
+  "ease": 96,
+  "explanation": "Doctor, nurse, surgeon, midwife, porter, radiographer and pharmacist are all hospital jobs.",
+  "sources": [
+   "https://www.healthcareers.nhs.uk/explore-roles",
+   "https://en.wikipedia.org/wiki/Hospital"
+  ],
+  "completeness": "near-complete: open-ended; list covers NHS Health Careers role families and the main medical specialties. GP deliberately not listed (GPs work in surgeries), so it is neither accepted nor rejected."
+ },
+ {
+  "prompt": "A UK supermarket chain (trading in 2026)",
+  "category": "everyday life",
+  "answers": [
+   "Tesco",
+   [
+    "Sainsbury's",
+    "Sainsburys",
+    "Sainsbury"
+   ],
+   "Asda",
+   "Aldi",
+   [
+    "Morrisons",
+    "Morrison's",
+    "Morrisons Daily"
+   ],
+   "Lidl",
+   [
+    "Co-op",
+    "Coop",
+    "Co-operative",
+    "Cooperative",
+    "Co-op Food",
+    "Scotmid"
+   ],
+   [
+    "Waitrose",
+    "Waitrose & Partners",
+    "Little Waitrose"
+   ],
+   [
+    "Marks & Spencer",
+    "M&S",
+    "Marks and Spencer",
+    "M&S Food",
+    "Marks and Sparks",
+    "Marks"
+   ],
+   "Iceland",
+   "Ocado",
+   "Farmfoods",
+   "Booths",
+   [
+    "Spar",
+    "Eurospar"
+   ],
+   "Costco",
+   "Heron Foods",
+   "Budgens",
+   "Londis",
+   "Nisa",
+   [
+    "Premier",
+    "Premier Stores"
+   ],
+   "One Stop",
+   "Costcutter",
+   [
+    "Whole Foods Market",
+    "Whole Foods"
+   ],
+   "Amazon Fresh",
+   "Planet Organic",
+   "Mace",
+   "Centra",
+   "SuperValu",
+   [
+    "Dunnes Stores",
+    "Dunnes"
+   ],
+   [
+    "Jack's",
+    "Jacks"
+   ],
+   [
+    "Fulton's Foods",
+    "Fultons"
+   ],
+   [
+    "Tesco Express",
+    "Tesco Extra",
+    "Tesco Metro"
+   ],
+   "Sainsbury's Local",
+   "Bestway",
+   "Lidl Plus",
+   [
+    "Food Warehouse",
+    "The Food Warehouse"
+   ],
+   "Cook",
+   [
+    "Day-Today",
+    "Day Today"
+   ],
+   "Proudfoot",
+   "Abbey Supermarkets"
+  ],
+  "reject": [
+   "Safeway",
+   "Kwik Save",
+   "Somerfield",
+   "Netto",
+   "Walmart",
+   "Woolworths",
+   "B&M",
+   "Home Bargains",
+   "Poundland",
+   "Wilko",
+   "Kroger",
+   "Target",
+   "Carrefour"
+  ],
+  "knowable": 9,
+  "topShare": 0.35,
+  "ease": 96,
+  "explanation": "Tesco, Sainsbury's, Asda, Aldi, Morrisons, Lidl, Co-op, Waitrose and Iceland all count.",
+  "sources": [
+   "https://www.kantar.com/campaigns/grocery-market-share/great-britain",
+   "https://en.wikipedia.org/wiki/List_of_supermarket_chains_in_the_United_Kingdom"
+  ],
+  "completeness": "near-complete: all grocers in Kantar's GB share table plus convenience symbol groups and NI chains; very small regional independents may be missing. Closed chains (Safeway, Kwik Save, Somerfield, Netto) are rejected because the prompt says 2026."
+ },
+ {
+  "prompt": "A part of a bicycle",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Saddle",
+    "Seat"
+   ],
+   [
+    "Handlebars",
+    "Handlebar",
+    "Bars"
+   ],
+   "Pedal",
+   "Chain",
+   "Wheel",
+   [
+    "Tyre",
+    "Tire"
+   ],
+   [
+    "Inner tube",
+    "Tube"
+   ],
+   "Spoke",
+   "Rim",
+   "Hub",
+   [
+    "Brake",
+    "Brakes",
+    "Disc brake",
+    "Rim brake",
+    "V-brake",
+    "Calliper",
+    "Caliper"
+   ],
+   "Brake lever",
+   [
+    "Brake pad",
+    "Brake block",
+    "Brake shoe"
+   ],
+   [
+    "Brake cable",
+    "Cable",
+    "Gear cable"
+   ],
+   [
+    "Gears",
+    "Gear"
+   ],
+   "Derailleur",
+   "Cassette",
+   [
+    "Sprocket",
+    "Cog"
+   ],
+   "Chainring",
+   [
+    "Crank",
+    "Crank arm",
+    "Crankset"
+   ],
+   "Bottom bracket",
+   "Frame",
+   "Fork",
+   "Headset",
+   "Stem",
+   [
+    "Seat post",
+    "Seatpost"
+   ],
+   "Seat clamp",
+   "Bell",
+   [
+    "Light",
+    "Lights",
+    "Front light",
+    "Back light",
+    "Lamp",
+    "Headlight"
+   ],
+   "Reflector",
+   [
+    "Mudguard",
+    "Fender"
+   ],
+   [
+    "Kickstand",
+    "Stand"
+   ],
+   [
+    "Pannier rack",
+    "Rack",
+    "Carrier",
+    "Pannier"
+   ],
+   "Basket",
+   "Valve",
+   [
+    "Quick release",
+    "Quick-release skewer",
+    "Skewer"
+   ],
+   [
+    "Gear shifter",
+    "Shifter",
+    "Gear lever"
+   ],
+   [
+    "Grips",
+    "Handlebar grips"
+   ],
+   [
+    "Bar tape",
+    "Handlebar tape"
+   ],
+   "Bar ends",
+   [
+    "Crossbar",
+    "Top tube"
+   ],
+   "Down tube",
+   "Seat tube",
+   [
+    "Chainstay",
+    "Chain stay"
+   ],
+   [
+    "Seat stay",
+    "Seatstay"
+   ],
+   "Dropout",
+   "Axle",
+   "Freewheel",
+   [
+    "Toe clip",
+    "Toe clips"
+   ],
+   "Cleat",
+   [
+    "Bottle cage",
+    "Water bottle cage"
+   ],
+   "Pump",
+   [
+    "Suspension",
+    "Shock absorber",
+    "Shocks",
+    "Suspension fork"
+   ],
+   [
+    "Disc",
+    "Rotor",
+    "Brake disc"
+   ],
+   [
+    "Chain guard",
+    "Chainguard"
+   ],
+   [
+    "Stabilisers",
+    "Training wheels"
+   ],
+   "Spoke reflector",
+   [
+    "Lock",
+    "Bike lock"
+   ],
+   [
+    "Bearing",
+    "Bearings",
+    "Ball bearing"
+   ],
+   [
+    "Nipple",
+    "Spoke nipple"
+   ],
+   "Derailleur hanger",
+   [
+    "Bike computer",
+    "Speedometer"
+   ],
+   [
+    "Motor",
+    "Battery"
+   ],
+   "Pedal crank",
+   "Jockey wheel",
+   "Head tube"
+  ],
+  "reject": [
+   "Engine",
+   "Exhaust",
+   "Steering wheel",
+   "Windscreen",
+   "Bumper",
+   "Seatbelt",
+   "Helmet"
+  ],
+  "knowable": 10,
+  "topShare": 0.25,
+  "ease": 95,
+  "explanation": "Saddle, chain, pedals, handlebars, spokes, brakes and gears are all bike parts.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_bicycle_parts"
+  ],
+  "completeness": "near-complete: based on Wikipedia's List of bicycle parts plus common accessories (bell, lights, lock, basket)."
+ },
+ {
+  "prompt": "A hairstyle",
+  "category": "everyday life",
+  "answers": [
+   "Bob",
+   "Mullet",
+   [
+    "Pixie cut",
+    "Pixie"
+   ],
+   [
+    "Buzz cut",
+    "Buzzcut",
+    "Skinhead",
+    "Shaved head",
+    "Number one"
+   ],
+   "Crew cut",
+   [
+    "Ponytail",
+    "High ponytail",
+    "Pony"
+   ],
+   [
+    "Plait",
+    "Plaits",
+    "Braid",
+    "Braids",
+    "French plait",
+    "French braid",
+    "Dutch braid",
+    "Dutch plait",
+    "Fishtail",
+    "Fishtail plait",
+    "Box braids",
+    "Knotless braids"
+   ],
+   [
+    "Bun",
+    "Top knot",
+    "Man bun",
+    "Space buns",
+    "Messy bun",
+    "Chignon"
+   ],
+   "Quiff",
+   [
+    "Fade",
+    "Skin fade",
+    "Low fade",
+    "Mid fade",
+    "High fade",
+    "Taper",
+    "Taper fade",
+    "Burst fade",
+    "Drop fade"
+   ],
+   "Undercut",
+   [
+    "Mohawk",
+    "Mohican",
+    "Faux hawk",
+    "Fauxhawk"
+   ],
+   [
+    "Dreadlocks",
+    "Dreads",
+    "Locs",
+    "Locks"
+   ],
+   "Cornrows",
+   "Afro",
+   "Perm",
+   [
+    "Fringe",
+    "Bangs",
+    "Curtain bangs",
+    "Curtain fringe"
+   ],
+   [
+    "Bowl cut",
+    "Pudding bowl"
+   ],
+   [
+    "Pigtails",
+    "Bunches"
+   ],
+   "Beehive",
+   [
+    "Lob",
+    "Long bob"
+   ],
+   [
+    "Shag",
+    "Shag cut"
+   ],
+   "Wolf cut",
+   [
+    "Curtains",
+    "Curtain haircut",
+    "Middle part",
+    "Middle parting"
+   ],
+   "Flat top",
+   [
+    "Side parting",
+    "Side part",
+    "Parting"
+   ],
+   [
+    "Comb-over",
+    "Combover"
+   ],
+   [
+    "Slicked back",
+    "Slick back",
+    "Slicked-back hair"
+   ],
+   "Pompadour",
+   [
+    "Crop",
+    "French crop",
+    "Textured crop",
+    "Caesar",
+    "Caesar cut"
+   ],
+   "Bantu knots",
+   [
+    "Twists",
+    "Twist out",
+    "Two-strand twists",
+    "Sponge twists"
+   ],
+   [
+    "Waves",
+    "360 waves",
+    "Beach waves"
+   ],
+   [
+    "Ringlets",
+    "Curls"
+   ],
+   [
+    "Layers",
+    "Layered",
+    "Layered cut"
+   ],
+   [
+    "Blowout",
+    "Blow-dry",
+    "Blowdry"
+   ],
+   [
+    "Half up half down",
+    "Half-up"
+   ],
+   "Bedhead",
+   "Hime cut",
+   "Butterfly cut",
+   [
+    "Rachel",
+    "The Rachel"
+   ],
+   [
+    "Feathered",
+    "Feathered hair"
+   ],
+   [
+    "Asymmetric bob",
+    "A-line bob"
+   ],
+   "Victory rolls",
+   "Finger waves",
+   [
+    "Mop top",
+    "Moptop"
+   ],
+   [
+    "Edgar",
+    "Edgar cut"
+   ],
+   "Jheri curl",
+   [
+    "Hi-top fade",
+    "High top"
+   ],
+   "Short back and sides",
+   "Ivy League",
+   "Mod cut",
+   "Bouffant",
+   "Updo",
+   "French twist",
+   [
+    "Crown braid",
+    "Halo braid",
+    "Milkmaid braid"
+   ],
+   [
+    "Liberty spikes",
+    "Spikes",
+    "Spiky"
+   ],
+   [
+    "Rattail",
+    "Rat tail"
+   ],
+   "Topknot",
+   "Brush cut",
+   [
+    "Mushroom cut",
+    "Mushroom"
+   ],
+   [
+    "Eboy haircut",
+    "E-boy"
+   ],
+   [
+    "Broccoli haircut",
+    "Broccoli"
+   ]
+  ],
+  "reject": [
+   "Shampoo",
+   "Conditioner",
+   "Hairspray",
+   "Gel",
+   "Comb",
+   "Brush"
+  ],
+  "knowable": 10,
+  "topShare": 0.2,
+  "ease": 91,
+  "explanation": "Bob, mullet, fade, quiff, ponytail, plaits, bun, afro and buzz cut all count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_hairstyles"
+  ],
+  "completeness": "near-complete: based on Wikipedia's List of hairstyles plus current UK barber and TikTok names; new slang names may be missing."
+ },
+ {
+  "prompt": "A kind of house or home in the UK",
+  "category": "everyday life",
+  "answers": [
+   "Detached",
+   [
+    "Semi-detached",
+    "Semi",
+    "Semi detached house"
+   ],
+   [
+    "Terraced",
+    "Terrace",
+    "Terraced house",
+    "Mid-terrace"
+   ],
+   [
+    "End of terrace",
+    "End terrace"
+   ],
+   "Bungalow",
+   [
+    "Flat",
+    "Apartment",
+    "Studio flat",
+    "Studio",
+    "Studio apartment"
+   ],
+   "Maisonette",
+   [
+    "Cottage",
+    "Thatched cottage"
+   ],
+   [
+    "Townhouse",
+    "Town house"
+   ],
+   "Mansion",
+   "Penthouse",
+   "Duplex",
+   "Villa",
+   "Chalet",
+   "Farmhouse",
+   [
+    "Manor house",
+    "Manor",
+    "Stately home",
+    "Country house"
+   ],
+   "Castle",
+   "Palace",
+   [
+    "Council house",
+    "Council flat",
+    "Social housing",
+    "Housing association"
+   ],
+   [
+    "Tower block",
+    "High-rise",
+    "High rise",
+    "Block of flats"
+   ],
+   [
+    "Mews house",
+    "Mews"
+   ],
+   [
+    "Back-to-back",
+    "Back to back"
+   ],
+   "Lodge",
+   [
+    "Barn conversion",
+    "Converted barn"
+   ],
+   [
+    "Granny flat",
+    "Annexe",
+    "Annex"
+   ],
+   [
+    "Caravan",
+    "Static caravan",
+    "Mobile home",
+    "Park home"
+   ],
+   [
+    "Houseboat",
+    "Narrowboat",
+    "Canal boat"
+   ],
+   "Tiny house",
+   [
+    "Log cabin",
+    "Cabin"
+   ],
+   "Croft",
+   [
+    "Bedsit",
+    "Bedsitter"
+   ],
+   [
+    "HMO",
+    "House share",
+    "Shared house"
+   ],
+   [
+    "Almshouse",
+    "Almshouses"
+   ],
+   [
+    "Vicarage",
+    "Rectory",
+    "Manse",
+    "Parsonage"
+   ],
+   "Tied cottage",
+   [
+    "Prefab",
+    "Prefabricated house"
+   ],
+   [
+    "New build",
+    "New-build"
+   ],
+   "Listed building",
+   [
+    "Retirement home",
+    "Care home",
+    "Sheltered housing"
+   ],
+   [
+    "Hall",
+    "Hall of residence",
+    "Student halls"
+   ],
+   "Longhouse",
+   "Coach house",
+   "Gatehouse",
+   "Townhouse flat",
+   [
+    "Cottage flat",
+    "Four-in-a-block"
+   ],
+   "Tenement",
+   [
+    "Dormer bungalow",
+    "Chalet bungalow"
+   ],
+   [
+    "Hut",
+    "Shack"
+   ],
+   "Lighthouse",
+   "Treehouse",
+   [
+    "Eco house",
+    "Earthship"
+   ]
+  ],
+  "reject": [
+   "Igloo",
+   "Tent",
+   "Teepee",
+   "Tipi",
+   "Yurt",
+   "Hotel",
+   "Shed"
+  ],
+  "knowable": 7,
+  "topShare": 0.25,
+  "ease": 89,
+  "explanation": "Detached, semi-detached, terraced, bungalow, flat, maisonette and cottage all count.",
+  "sources": [
+   "https://www.gov.uk/government/statistics/english-housing-survey-2023-to-2024-headline-report",
+   "https://en.wikipedia.org/wiki/House_types_in_the_United_Kingdom"
+  ],
+  "completeness": "near-complete: open category; covers the English Housing Survey dwelling types and common estate-agent and everyday terms."
+ },
+ {
+  "prompt": "A star sign of the zodiac",
+  "category": "everyday life",
+  "answers": [
+   "Aries",
+   "Taurus",
+   "Gemini",
+   "Cancer",
+   "Leo",
+   "Virgo",
+   "Libra",
+   [
+    "Scorpio",
+    "Scorpius"
+   ],
+   "Sagittarius",
+   [
+    "Capricorn",
+    "Capricornus"
+   ],
+   "Aquarius",
+   "Pisces"
+  ],
+  "reject": [
+   "Ophiuchus",
+   "Orion",
+   "Pegasus",
+   "Ursa Major",
+   "Dragon",
+   "Rat",
+   "Tiger"
+  ],
+  "knowable": 9,
+  "topShare": 0.15,
+  "ease": 89,
+  "explanation": "The twelve: Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpio, Sagittarius, Capricorn, Aquarius and Pisces.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astrological_sign"
+  ],
+  "completeness": "complete: the twelve signs of Western astrology. Ophiuchus rejected: it is not one of the twelve horoscope signs. Chinese zodiac animals rejected (different system, already in the bank)."
+ },
+ {
+  "prompt": "One of the six main world religions in RE",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Christianity",
+    "Christian",
+    "Catholicism",
+    "Catholic",
+    "Protestantism",
+    "Church of England",
+    "Anglican"
+   ],
+   [
+    "Islam",
+    "Muslim",
+    "Moslem"
+   ],
+   [
+    "Judaism",
+    "Jewish",
+    "Jew"
+   ],
+   [
+    "Hinduism",
+    "Hindu"
+   ],
+   [
+    "Buddhism",
+    "Buddhist"
+   ],
+   [
+    "Sikhism",
+    "Sikh",
+    "Sikhi"
+   ]
+  ],
+  "reject": [
+   "Jainism",
+   "Shinto",
+   "Taoism",
+   "Atheism",
+   "Humanism",
+   "Rastafari",
+   "Bahai",
+   "Zoroastrianism",
+   "Paganism",
+   "Mormonism",
+   "Scientology",
+   "Confucianism",
+   "Jehovah's Witness"
+  ],
+  "knowable": 6,
+  "topShare": 0.35,
+  "ease": 88,
+  "explanation": "The six studied in UK RE: Christianity, Islam, Judaism, Hinduism, Buddhism and Sikhism.",
+  "sources": [
+   "https://www.gov.uk/government/publications/religious-studies-gcse",
+   "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021"
+  ],
+  "completeness": "complete: the six principal religions of the RE curriculum and GCSE Religious Studies content (also the six named tick-boxes on the 2021 England and Wales census). Branches of Christianity accepted as Christianity."
+ },
+ {
+  "prompt": "A kind of hat",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Cap",
+    "Baseball cap",
+    "Snapback",
+    "Fitted cap",
+    "Trucker cap",
+    "Peaked cap"
+   ],
+   [
+    "Beanie",
+    "Woolly hat",
+    "Bobble hat",
+    "Knitted hat",
+    "Toque"
+   ],
+   [
+    "Bowler",
+    "Bowler hat",
+    "Derby"
+   ],
+   "Top hat",
+   "Fedora",
+   "Trilby",
+   "Beret",
+   "Sombrero",
+   [
+    "Cowboy hat",
+    "Stetson",
+    "Ten-gallon hat"
+   ],
+   [
+    "Sun hat",
+    "Sunhat",
+    "Floppy hat"
+   ],
+   "Bucket hat",
+   [
+    "Panama",
+    "Panama hat"
+   ],
+   [
+    "Flat cap",
+    "Newsboy cap",
+    "Baker boy cap",
+    "Peaky Blinders cap"
+   ],
+   "Deerstalker",
+   [
+    "Boater",
+    "Straw boater",
+    "Straw hat"
+   ],
+   "Fez",
+   "Turban",
+   [
+    "Helmet",
+    "Hard hat",
+    "Crash helmet",
+    "Riding hat"
+   ],
+   [
+    "Crown",
+    "Tiara"
+   ],
+   "Balaclava",
+   [
+    "Pork pie hat",
+    "Pork pie"
+   ],
+   "Homburg",
+   [
+    "Trapper hat",
+    "Ushanka",
+    "Russian hat"
+   ],
+   "Bonnet",
+   "Cloche",
+   "Fascinator",
+   "Mortarboard",
+   "Busby",
+   "Bearskin",
+   [
+    "Tricorn",
+    "Tricorne"
+   ],
+   [
+    "Bicorne",
+    "Bicorn"
+   ],
+   [
+    "Visor",
+    "Sun visor"
+   ],
+   "Sou'wester",
+   [
+    "Tam o' shanter",
+    "Tam"
+   ],
+   "Glengarry",
+   "Balmoral",
+   [
+    "Kippah",
+    "Yarmulke",
+    "Skullcap"
+   ],
+   "Mitre",
+   "Pith helmet",
+   [
+    "Chef's hat",
+    "Toque blanche"
+   ],
+   "Party hat",
+   [
+    "Witch's hat",
+    "Wizard hat"
+   ],
+   [
+    "Dunce's cap",
+    "Dunce cap"
+   ],
+   "Jester hat",
+   [
+    "Santa hat",
+    "Christmas hat"
+   ],
+   "Boonie hat",
+   "Akubra",
+   "Bush hat",
+   "Fisherman's hat",
+   [
+    "Cowl",
+    "Hood"
+   ],
+   [
+    "Headscarf",
+    "Hijab",
+    "Bandana"
+   ],
+   [
+    "Pillbox hat",
+    "Pillbox"
+   ],
+   "Cocktail hat",
+   [
+    "Conical hat",
+    "Rice hat",
+    "Non la"
+   ],
+   "Kufi",
+   "Fur hat",
+   "Garrison cap",
+   [
+    "Captain's hat",
+    "Sailor hat"
+   ],
+   "Gatsby cap",
+   "Cabbie hat",
+   "Tuque",
+   "Kepi",
+   "Shako",
+   "Snood",
+   "Veil",
+   "Ascot cap"
+  ],
+  "reject": [
+   "Scarf",
+   "Gloves",
+   "Glasses",
+   "Wig",
+   "Headphones"
+  ],
+  "knowable": 8,
+  "topShare": 0.25,
+  "ease": 87,
+  "explanation": "Cap, beanie, bowler, top hat, fedora, beret, sombrero and bucket hat all count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_headgear"
+  ],
+  "completeness": "near-complete: based on Wikipedia's List of headgear; helmets, crowns, hoods and religious headwear accepted as headgear."
+ },
+ {
+  "prompt": "A fabric or material for clothes",
+  "category": "everyday life",
+  "answers": [
+   "Cotton",
+   "Wool",
+   "Silk",
+   "Polyester",
+   "Denim",
+   "Linen",
+   "Leather",
+   "Nylon",
+   "Velvet",
+   "Satin",
+   "Lace",
+   "Cashmere",
+   [
+    "Fleece",
+    "Polar fleece"
+   ],
+   "Corduroy",
+   [
+    "Tweed",
+    "Harris Tweed"
+   ],
+   "Chiffon",
+   [
+    "Lycra",
+    "Spandex",
+    "Elastane"
+   ],
+   "Suede",
+   "Jersey",
+   "Flannel",
+   "Felt",
+   "Canvas",
+   [
+    "Rayon",
+    "Viscose",
+    "Modal",
+    "Lyocell",
+    "Tencel"
+   ],
+   "Acrylic",
+   "Chenille",
+   "Muslin",
+   "Gingham",
+   "Tartan",
+   "Calico",
+   "Organza",
+   "Tulle",
+   "Taffeta",
+   "Damask",
+   "Brocade",
+   "Gabardine",
+   "Poplin",
+   "Seersucker",
+   [
+    "Towelling",
+    "Terry towelling",
+    "Terry"
+   ],
+   "Velour",
+   "Mohair",
+   "Angora",
+   "Alpaca",
+   "Merino",
+   "Lambswool",
+   "Hemp",
+   "Bamboo",
+   [
+    "Jute",
+    "Hessian",
+    "Burlap"
+   ],
+   "Crepe",
+   "Georgette",
+   "Voile",
+   "Sateen",
+   "Twill",
+   "Chambray",
+   "Cheesecloth",
+   "Oilcloth",
+   [
+    "Gore-Tex",
+    "Goretex"
+   ],
+   "Neoprene",
+   "Microfibre",
+   "PVC",
+   "Vinyl",
+   [
+    "Faux fur",
+    "Fur",
+    "Fake fur"
+   ],
+   "Moleskin",
+   "Madras",
+   "Organdie",
+   "Crinoline",
+   "Lamé",
+   "Sequins",
+   "Mesh",
+   "Tricot",
+   "Interlock",
+   "Ripstop",
+   "Polyamide",
+   "Polypropylene",
+   "Faux leather",
+   "Pleather",
+   "Rubber",
+   "Latex",
+   "Sheepskin",
+   "Shearling",
+   "Camel hair",
+   "Vicuña",
+   "Yak",
+   "Batiste",
+   "Lawn",
+   "Sharkskin",
+   "Worsted",
+   "Serge",
+   "Melton",
+   "Loden",
+   "Bouclé",
+   "Herringbone",
+   "Houndstooth",
+   "Pique",
+   "Jacquard",
+   "Plush",
+   "Minky",
+   "Sherpa",
+   "Elastic",
+   "Knit",
+   "Knitwear",
+   "Oxford cloth",
+   "Broadcloth",
+   "Cambric",
+   "Chintz",
+   "Toile",
+   "Dimity",
+   "Duck",
+   "Drill",
+   "Khaki",
+   "Ticking",
+   "Waxed cotton",
+   "Wax",
+   "Kevlar",
+   "Polycotton",
+   "Ramie",
+   "Cupro",
+   "Acetate",
+   "Triacetate",
+   "Silk satin",
+   "Charmeuse",
+   "Habotai",
+   "Dupion",
+   "Shantung",
+   "Pongee",
+   "Crepe de chine",
+   "Mousseline",
+   "Gauze",
+   "Scrim",
+   "Bombazine",
+   "Barathea",
+   "Moire",
+   "Nankeen",
+   "Kersey",
+   "Tartan cloth",
+   "Dungaree",
+   "Buckram",
+   "Leatherette",
+   "Nubuck",
+   "Patent leather",
+   "Snakeskin",
+   "Crocodile skin",
+   "Mink",
+   "Ermine",
+   "Silk crepe",
+   "Cotton drill",
+   "Down",
+   "Feathers"
+  ],
+  "reject": [
+   "Plastic",
+   "Metal",
+   "Paper",
+   "Wood",
+   "Glass",
+   "Stone"
+  ],
+  "knowable": 7,
+  "topShare": 0.45,
+  "ease": 85,
+  "explanation": "Cotton, wool, silk, polyester, denim, linen, velvet, nylon and leather all count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_fabrics",
+   "https://en.wikipedia.org/wiki/Textile"
+  ],
+  "completeness": "near-complete: based on Wikipedia's List of fabrics plus fibres and leathers (prompt says 'or material' so leather, fur and rubber count)."
+ },
+ {
+  "prompt": "A coffee drink on a café menu",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Latte",
+    "Caffe latte",
+    "Iced latte",
+    "Spanish latte",
+    "Vanilla latte",
+    "Caramel latte",
+    "Pumpkin spice latte",
+    "Oat latte"
+   ],
+   [
+    "Cappuccino",
+    "Iced cappuccino"
+   ],
+   [
+    "Americano",
+    "Iced americano",
+    "Caffe americano"
+   ],
+   [
+    "Espresso",
+    "Single espresso",
+    "Double espresso",
+    "Doppio",
+    "Shot"
+   ],
+   "Flat white",
+   [
+    "Mocha",
+    "Mochaccino",
+    "Caffe mocha",
+    "White mocha"
+   ],
+   [
+    "Macchiato",
+    "Latte macchiato",
+    "Caramel macchiato",
+    "Espresso macchiato"
+   ],
+   "Cortado",
+   [
+    "Frappuccino",
+    "Frappe",
+    "Iced frappe",
+    "Greek frappe"
+   ],
+   "Iced coffee",
+   [
+    "Cold brew",
+    "Nitro cold brew",
+    "Nitro"
+   ],
+   "Affogato",
+   "Ristretto",
+   "Lungo",
+   "Piccolo",
+   "Irish coffee",
+   [
+    "Filter coffee",
+    "Drip coffee",
+    "Black coffee",
+    "White coffee",
+    "Pour over",
+    "Pour-over",
+    "Batch brew"
+   ],
+   "Long black",
+   "Cafe au lait",
+   "Cafe con leche",
+   "Turkish coffee",
+   [
+    "Vietnamese coffee",
+    "Ca phe sua da"
+   ],
+   "Dirty chai",
+   "Red eye",
+   "Gibraltar",
+   [
+    "Cafe bombon",
+    "Bombon"
+   ],
+   [
+    "Con panna",
+    "Espresso con panna"
+   ],
+   [
+    "Vienna coffee",
+    "Viennese coffee",
+    "Einspanner"
+   ],
+   "Breve",
+   [
+    "Freddo espresso",
+    "Freddo cappuccino"
+   ],
+   "Shakerato",
+   [
+    "Dalgona coffee",
+    "Whipped coffee"
+   ],
+   "Espresso tonic",
+   [
+    "Decaf",
+    "Decaf coffee"
+   ],
+   "Instant coffee",
+   [
+    "Cafetiere",
+    "French press"
+   ],
+   "Espresso martini",
+   [
+    "Cuban coffee",
+    "Cafecito"
+   ],
+   [
+    "Corretto",
+    "Caffe corretto"
+   ],
+   "Mazagran",
+   "Iced mocha",
+   "Bulletproof coffee",
+   "Flat black",
+   [
+    "Magic",
+    "Melbourne magic"
+   ],
+   "Cappuccino freddo"
+  ],
+  "reject": [
+   "Hot chocolate",
+   "Chai latte",
+   "Matcha latte",
+   "Matcha",
+   "Tea",
+   "Babyccino",
+   "Smoothie",
+   "Milkshake",
+   "Chai"
+  ],
+  "knowable": 7,
+  "topShare": 0.35,
+  "ease": 84,
+  "explanation": "Latte, cappuccino, americano, espresso, flat white, mocha and macchiato all count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_coffee_drinks"
+  ],
+  "completeness": "near-complete: based on Wikipedia's List of coffee drinks plus UK chain-menu names. Drinks with no coffee (hot chocolate, chai latte, matcha latte, babyccino) are rejected."
+ },
+ {
+  "prompt": "A UK mobile phone network",
+  "category": "everyday life",
+  "answers": [
+   "EE",
+   "O2",
+   "Vodafone",
+   [
+    "Three",
+    "3"
+   ],
+   "VodafoneThree",
+   "giffgaff",
+   "Tesco Mobile",
+   "Sky Mobile",
+   [
+    "Virgin Mobile",
+    "Virgin Media",
+    "Virgin Media O2",
+    "Virgin"
+   ],
+   [
+    "BT Mobile",
+    "BT"
+   ],
+   [
+    "Plusnet Mobile",
+    "Plusnet"
+   ],
+   [
+    "iD Mobile",
+    "ID"
+   ],
+   "Smarty",
+   "Voxi",
+   "Lebara",
+   [
+    "Lycamobile",
+    "Lyca",
+    "Lyca Mobile"
+   ],
+   "Asda Mobile",
+   "Talkmobile",
+   "1pMobile",
+   "Superdrug Mobile",
+   "Spusu",
+   "Honest Mobile",
+   "Ecotalk",
+   "Truphone",
+   [
+    "Utility Warehouse",
+    "UW"
+   ],
+   [
+    "TalkTalk Mobile",
+    "TalkTalk"
+   ],
+   "Sainsbury's Mobile",
+   [
+    "Vectone",
+    "Vectone Mobile"
+   ],
+   "Now Mobile",
+   "Orange",
+   "T-Mobile",
+   [
+    "Cellnet",
+    "BT Cellnet"
+   ],
+   [
+    "One2One",
+    "One 2 One"
+   ],
+   "Freedompop",
+   "Cmlink",
+   "Ttfone",
+   "Ovivo",
+   [
+    "Your Co-op Mobile",
+    "Co-op Mobile"
+   ],
+   "Mozillion",
+   [
+    "Talk Home",
+    "TalkHome"
+   ]
+  ],
+  "reject": [
+   "Apple",
+   "Samsung",
+   "Android",
+   "iPhone",
+   "Verizon",
+   "AT&T"
+  ],
+  "knowable": 6,
+  "topShare": 0.3,
+  "ease": 83,
+  "explanation": "EE, O2, Vodafone and Three are the big four; giffgaff, Tesco Mobile, Sky Mobile, Voxi and Smarty count too.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_mobile_network_operators_in_Europe#United_Kingdom",
+   "https://www.ofcom.org.uk/phones-and-broadband/mobile-phones"
+  ],
+  "completeness": "near-complete: four network operators plus the main virtual networks (MVNOs), and former UK networks (Orange, T-Mobile, One2One, Cellnet) accepted. Tiny niche MVNOs may be missing; Vodafone and Three merged in 2025 but both brands are accepted."
+ },
+ {
+  "prompt": "A BBC TV channel, past or present",
+  "category": "everyday life",
+  "answers": [
+   [
+    "BBC One",
+    "BBC1",
+    "BBC 1",
+    "One"
+   ],
+   [
+    "BBC Two",
+    "BBC2",
+    "BBC 2",
+    "Two"
+   ],
+   [
+    "BBC Three",
+    "BBC3",
+    "BBC 3",
+    "Three"
+   ],
+   [
+    "BBC Four",
+    "BBC4",
+    "BBC 4",
+    "Four"
+   ],
+   [
+    "BBC News",
+    "BBC News Channel",
+    "BBC News 24",
+    "News 24",
+    "BBC World News"
+   ],
+   [
+    "BBC Parliament",
+    "Parliament"
+   ],
+   "CBBC",
+   "CBeebies",
+   "BBC Scotland",
+   [
+    "BBC Alba",
+    "Alba"
+   ],
+   "BBC Choice",
+   "BBC Knowledge",
+   "BBC HD",
+   [
+    "BBC Red Button",
+    "Red Button"
+   ],
+   [
+    "BBC One Wales",
+    "BBC Wales"
+   ],
+   [
+    "BBC One Northern Ireland",
+    "BBC Northern Ireland"
+   ],
+   "BBC Brit",
+   "BBC Earth",
+   "BBC First",
+   "BBC America",
+   "BBC Kids",
+   "BBC Prime",
+   "BBC Entertainment",
+   "BBC Lifestyle",
+   "BBC Canada",
+   "BBC Arabic",
+   "BBC Persian",
+   "BBC Food",
+   "BBC Japan",
+   [
+    "BBC UKTV",
+    "UKTV"
+   ],
+   "BBC Nordic",
+   "BBC World Service",
+   [
+    "BBC Learning Zone",
+    "Learning Zone"
+   ],
+   [
+    "BBC Television Service",
+    "BBC Television"
+   ]
+  ],
+  "reject": [
+   "ITV",
+   "ITV1",
+   "Channel 4",
+   "Channel 5",
+   "Sky One",
+   "E4",
+   "Dave",
+   "BBC iPlayer",
+   "iPlayer",
+   "BBC Sounds",
+   "Radio 1",
+   "BBC Radio 1",
+   "Radio 4",
+   "BBC Five"
+  ],
+  "knowable": 6,
+  "topShare": 0.4,
+  "ease": 82,
+  "explanation": "BBC One, Two, Three and Four, BBC News, BBC Parliament, CBBC, CBeebies, BBC Scotland and BBC Alba.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_BBC_television_channels_and_streaming_services",
+   "https://www.advanced-television.com/2026/10/20/linear-channels-axed-in-latest-round-of-bbc-cuts/"
+  ],
+  "completeness": "near-complete: 'past or present' because the BBC announced in October 2026 that BBC Three and BBC Scotland linear channels close in spring 2027, and CBBC/BBC Four linear closures have been repeatedly proposed. Includes international and defunct BBC channels; iPlayer and radio stations rejected."
+ },
+ {
+  "prompt": "A UK bank holiday (any part of the UK)",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Christmas Day",
+    "Christmas"
+   ],
+   "Boxing Day",
+   [
+    "New Year's Day",
+    "New Year",
+    "New Years Day",
+    "1st January"
+   ],
+   [
+    "2 January",
+    "2nd January",
+    "Second of January"
+   ],
+   "Good Friday",
+   [
+    "Easter Monday",
+    "Easter"
+   ],
+   [
+    "Early May bank holiday",
+    "May Day",
+    "May Day bank holiday",
+    "Early May"
+   ],
+   [
+    "Spring bank holiday",
+    "Late May bank holiday",
+    "Whit Monday",
+    "Whitsun"
+   ],
+   [
+    "Summer bank holiday",
+    "August bank holiday",
+    "Late summer bank holiday"
+   ],
+   [
+    "St Patrick's Day",
+    "Saint Patrick's Day",
+    "Paddy's Day"
+   ],
+   [
+    "Battle of the Boyne",
+    "Orangemen's Day",
+    "The Twelfth",
+    "Twelfth of July",
+    "12th July"
+   ],
+   [
+    "St Andrew's Day",
+    "Saint Andrew's Day"
+   ]
+  ],
+  "reject": [
+   "Easter Sunday",
+   "Christmas Eve",
+   "New Year's Eve",
+   "St George's Day",
+   "St David's Day",
+   "Halloween",
+   "Bonfire Night",
+   "Valentine's Day",
+   "Mother's Day",
+   "Father's Day",
+   "Remembrance Sunday",
+   "Burns Night",
+   "Shrove Tuesday",
+   "Pancake Day"
+  ],
+  "knowable": 6,
+  "topShare": 0.4,
+  "ease": 82,
+  "explanation": "England and Wales have eight; Scotland adds 2 January and St Andrew's Day, Northern Ireland St Patrick's Day and 12 July.",
+  "sources": [
+   "https://www.gov.uk/bank-holidays"
+  ],
+  "completeness": "complete: every regular bank holiday in England & Wales, Scotland and Northern Ireland per gov.uk. One-off royal bank holidays not included."
+ },
+ {
+  "prompt": "A shade of blue",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Navy",
+    "Navy blue",
+    "French navy"
+   ],
+   "Royal blue",
+   [
+    "Sky blue",
+    "Sky"
+   ],
+   [
+    "Baby blue",
+    "Light blue",
+    "Pale blue"
+   ],
+   "Turquoise",
+   "Teal",
+   "Cyan",
+   "Azure",
+   [
+    "Cobalt",
+    "Cobalt blue"
+   ],
+   [
+    "Sapphire",
+    "Sapphire blue"
+   ],
+   [
+    "Cerulean",
+    "Cerulean blue"
+   ],
+   "Indigo",
+   "Ultramarine",
+   "Aquamarine",
+   [
+    "Aqua",
+    "Aqua blue"
+   ],
+   "Powder blue",
+   "Midnight blue",
+   "Electric blue",
+   [
+    "Denim",
+    "Denim blue"
+   ],
+   "Steel blue",
+   [
+    "Duck egg",
+    "Duck egg blue"
+   ],
+   "Prussian blue",
+   "Periwinkle",
+   [
+    "Cornflower",
+    "Cornflower blue"
+   ],
+   "Oxford blue",
+   "Cambridge blue",
+   [
+    "Petrol blue",
+    "Petrol"
+   ],
+   [
+    "Ice blue",
+    "Icy blue"
+   ],
+   "Dark blue",
+   [
+    "Slate blue",
+    "Slate"
+   ],
+   [
+    "Air Force blue",
+    "RAF blue"
+   ],
+   [
+    "Peacock blue",
+    "Peacock"
+   ],
+   [
+    "Sea blue",
+    "Ocean blue",
+    "Marine blue"
+   ],
+   [
+    "Tiffany blue",
+    "Robin's egg blue",
+    "Robin egg blue"
+   ],
+   "Egyptian blue",
+   [
+    "Lapis",
+    "Lapis lazuli"
+   ],
+   "Persian blue",
+   "Carolina blue",
+   "Dodger blue",
+   "Alice blue",
+   "Cadet blue",
+   "Yale blue",
+   "Columbia blue",
+   [
+    "Klein blue",
+    "International Klein Blue",
+    "IKB"
+   ],
+   "Bondi blue",
+   "Celeste",
+   "Celadon blue",
+   [
+    "Ink blue",
+    "Ink"
+   ],
+   "Ice",
+   "Teal blue",
+   "Turquoise blue",
+   "Neon blue",
+   "Pastel blue",
+   "Light sky blue",
+   "Deep sky blue",
+   "Medium blue",
+   "Royal navy",
+   "Delft blue",
+   "Wedgwood blue",
+   "Chelsea blue",
+   "Everton blue",
+   "Imperial blue",
+   "Space cadet",
+   "True blue",
+   "Smalt",
+   [
+    "Blue-grey",
+    "Blue grey",
+    "Bluish grey"
+   ],
+   "Glaucous",
+   "Sapphire navy",
+   "Indanthrene",
+   "Phthalo blue",
+   "Spanish blue",
+   "Picton blue",
+   "Pacific blue",
+   "Caribbean blue",
+   "Arctic blue",
+   "Blueberry",
+   "Bluebell",
+   "Forget-me-not",
+   "Hyacinth",
+   [
+    "Aegean blue",
+    "Aegean"
+   ],
+   "Mediterranean blue",
+   "Admiral blue",
+   "Police blue",
+   "Light steel blue",
+   "Powder",
+   "Air superiority blue",
+   "Pigeon blue",
+   "Uranian blue",
+   "Maya blue",
+   "Liberty blue",
+   "Tufts blue",
+   "Duke blue",
+   "Majorelle blue",
+   "Sky-blue pink"
+  ],
+  "reject": [
+   "Blue",
+   "Green",
+   "Purple",
+   "Violet",
+   "Lilac",
+   "Lavender",
+   "Mint",
+   "Seafoam",
+   "Grey",
+   "Magenta"
+  ],
+  "knowable": 6,
+  "topShare": 0.35,
+  "ease": 80,
+  "explanation": "Navy, royal blue, sky blue, baby blue, turquoise, teal, cobalt and cyan all count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shades_of_blue",
+   "https://en.wikipedia.org/wiki/Web_colors"
+  ],
+  "completeness": "near-complete: built from Wikipedia's Shades of blue and the CSS/X11 named colours plus UK paint and kit names; any truly unlisted paint-chart name will be marked wrong."
+ },
+ {
+  "prompt": "A UK bank or building society",
+  "category": "everyday life",
+  "answers": [
+   "Barclays",
+   "HSBC",
+   [
+    "Lloyds",
+    "Lloyds Bank",
+    "Lloyds TSB"
+   ],
+   [
+    "NatWest",
+    "National Westminster"
+   ],
+   "Santander",
+   [
+    "Halifax",
+    "Bank of Scotland"
+   ],
+   [
+    "Nationwide",
+    "Nationwide Building Society"
+   ],
+   "Monzo",
+   [
+    "Starling",
+    "Starling Bank"
+   ],
+   "Revolut",
+   "TSB",
+   [
+    "Virgin Money",
+    "Clydesdale",
+    "Clydesdale Bank",
+    "Yorkshire Bank"
+   ],
+   "Metro Bank",
+   [
+    "Co-operative Bank",
+    "Co-op Bank",
+    "Coop Bank"
+   ],
+   [
+    "Royal Bank of Scotland",
+    "RBS"
+   ],
+   "Ulster Bank",
+   "First Direct",
+   [
+    "Chase",
+    "Chase UK"
+   ],
+   "Tesco Bank",
+   "Sainsbury's Bank",
+   [
+    "Danske Bank",
+    "Danske"
+   ],
+   "Bank of Ireland",
+   [
+    "AIB",
+    "First Trust Bank",
+    "Allied Irish"
+   ],
+   "Handelsbanken",
+   "Coutts",
+   [
+    "C. Hoare & Co",
+    "Hoare's",
+    "Hoares"
+   ],
+   "Cater Allen",
+   "Kroo",
+   "Zopa",
+   [
+    "Atom",
+    "Atom Bank"
+   ],
+   "Bank of England",
+   "Triodos",
+   "Investec",
+   "Close Brothers",
+   [
+    "Paragon",
+    "Paragon Bank"
+   ],
+   "Shawbrook",
+   "OakNorth",
+   "Allica",
+   "Unity Trust Bank",
+   "Arbuthnot Latham",
+   "Weatherbys",
+   "Secure Trust Bank",
+   "Aldermore",
+   "Hampden & Co",
+   "Adam & Company",
+   "Kleinwort Hambros",
+   [
+    "Al Rayan",
+    "Al Rayan Bank"
+   ],
+   "Gatehouse Bank",
+   "United Trust Bank",
+   "Cynergy Bank",
+   "Bank of London",
+   "Tide",
+   "Wise",
+   "Chetwood",
+   [
+    "Marcus",
+    "Marcus by Goldman Sachs"
+   ],
+   "Standard Chartered",
+   "Charter Savings Bank",
+   "Monument",
+   "Recognise Bank",
+   "Bank North",
+   [
+    "Post Office",
+    "Post Office Money"
+   ],
+   [
+    "M&S Bank",
+    "Marks & Spencer Bank"
+   ],
+   [
+    "Coventry",
+    "Coventry Building Society"
+   ],
+   [
+    "Yorkshire",
+    "Yorkshire Building Society"
+   ],
+   [
+    "Skipton",
+    "Skipton Building Society"
+   ],
+   [
+    "Leeds",
+    "Leeds Building Society"
+   ],
+   [
+    "Principality",
+    "Principality Building Society"
+   ],
+   [
+    "West Bromwich",
+    "West Brom",
+    "West Bromwich Building Society"
+   ],
+   [
+    "Newcastle",
+    "Newcastle Building Society"
+   ],
+   [
+    "Nottingham",
+    "Nottingham Building Society"
+   ],
+   [
+    "Cumberland",
+    "Cumberland Building Society"
+   ],
+   [
+    "National Counties",
+    "Family Building Society"
+   ],
+   [
+    "Progressive",
+    "Progressive Building Society"
+   ],
+   [
+    "Cambridge",
+    "Cambridge Building Society"
+   ],
+   [
+    "Monmouthshire",
+    "Monmouthshire Building Society"
+   ],
+   [
+    "Leek",
+    "Leek United",
+    "Leek Building Society"
+   ],
+   [
+    "Saffron",
+    "Saffron Building Society"
+   ],
+   [
+    "Furness",
+    "Furness Building Society"
+   ],
+   [
+    "Darlington",
+    "Darlington Building Society"
+   ],
+   "Hinckley & Rugby",
+   [
+    "Marsden",
+    "Marsden Building Society"
+   ],
+   "Melton Mowbray",
+   "Market Harborough",
+   "Tipton & Coseley",
+   [
+    "Newbury",
+    "Newbury Building Society"
+   ],
+   [
+    "Bath",
+    "Bath Building Society"
+   ],
+   [
+    "Mansfield",
+    "Mansfield Building Society"
+   ],
+   [
+    "Loughborough",
+    "Loughborough Building Society"
+   ],
+   [
+    "Ecology",
+    "Ecology Building Society"
+   ],
+   [
+    "Penrith",
+    "Penrith Building Society"
+   ],
+   [
+    "Harpenden",
+    "Harpenden Building Society"
+   ],
+   [
+    "Chorley",
+    "Chorley Building Society"
+   ],
+   [
+    "Buckinghamshire",
+    "Buckinghamshire Building Society"
+   ],
+   [
+    "Vernon",
+    "Vernon Building Society"
+   ],
+   "Stafford Railway",
+   [
+    "Swansea",
+    "Swansea Building Society"
+   ],
+   [
+    "Teachers",
+    "Teachers Building Society"
+   ],
+   "Earl Shilton",
+   [
+    "Dudley",
+    "Dudley Building Society"
+   ],
+   [
+    "Beverley",
+    "Beverley Building Society"
+   ],
+   "Holmesdale",
+   [
+    "Scottish",
+    "Scottish Building Society"
+   ],
+   [
+    "Chelsea",
+    "Chelsea Building Society"
+   ],
+   "Norwich & Peterborough",
+   "Britannia",
+   "Manchester Building Society",
+   "Kent Reliance",
+   [
+    "Abbey National",
+    "Abbey"
+   ],
+   "Alliance & Leicester",
+   "Bradford & Bingley",
+   "Northern Rock",
+   "Woolwich",
+   [
+    "Cheltenham & Gloucester",
+    "C&G"
+   ],
+   [
+    "Midland",
+    "Midland Bank"
+   ],
+   "Girobank",
+   "Dunfermline",
+   "Derbyshire",
+   "Smile",
+   "Cahoot",
+   "Intelligent Finance",
+   "Egg"
+  ],
+  "reject": [
+   "Bank of America",
+   "Wells Fargo",
+   "PayPal",
+   "Klarna",
+   "Visa",
+   "Mastercard",
+   "Amex"
+  ],
+  "knowable": 6,
+  "topShare": 0.25,
+  "ease": 79,
+  "explanation": "Barclays, HSBC, Lloyds, NatWest, Santander, Halifax, Nationwide, Monzo and Starling all count.",
+  "sources": [
+   "https://www.bankofengland.co.uk/prudential-regulation/authorisations/which-firms-does-the-pra-regulate",
+   "https://www.bsa.org.uk/information/consumer-factsheets/general/building-society-members",
+   "https://en.wikipedia.org/wiki/List_of_banks_in_the_United_Kingdom"
+  ],
+  "completeness": "near-complete: main high-street, app and Northern Irish banks, every BSA member building society, and well-known former banks (Abbey, Northern Rock, Midland...). Some small PRA-licensed wholesale banks may be missing."
+ },
+ {
+  "prompt": "A rank in today's British Army",
+  "category": "everyday life",
+  "answers": [
+   "Private",
+   "Lance Corporal",
+   "Corporal",
+   "Sergeant",
+   [
+    "Staff Sergeant",
+    "Colour Sergeant"
+   ],
+   [
+    "Warrant Officer",
+    "Warrant Officer Class 2",
+    "Warrant Officer Class 1",
+    "WO1",
+    "WO2"
+   ],
+   [
+    "Sergeant Major",
+    "Regimental Sergeant Major",
+    "Company Sergeant Major",
+    "RSM",
+    "CSM"
+   ],
+   "Officer Cadet",
+   [
+    "Second Lieutenant",
+    "2nd Lieutenant"
+   ],
+   "Lieutenant",
+   "Captain",
+   "Major",
+   [
+    "Lieutenant Colonel",
+    "Lieutenant-Colonel"
+   ],
+   "Colonel",
+   "Brigadier",
+   [
+    "Major General",
+    "Major-General"
+   ],
+   [
+    "Lieutenant General",
+    "Lieutenant-General"
+   ],
+   "General",
+   "Field Marshal",
+   "Trooper",
+   "Gunner",
+   "Sapper",
+   "Signaller",
+   "Guardsman",
+   "Rifleman",
+   "Fusilier",
+   "Kingsman",
+   "Craftsman",
+   "Ranger",
+   "Air Trooper",
+   "Musician",
+   "Bombardier",
+   "Lance Bombardier",
+   "Lance Sergeant",
+   "Corporal of Horse",
+   "Staff Corporal",
+   "Lance Corporal of Horse",
+   [
+    "Squadron Corporal Major",
+    "Regimental Corporal Major"
+   ],
+   "Highlander"
+  ],
+  "reject": [
+   "Admiral",
+   "Commander",
+   "Commodore",
+   "Lieutenant Commander",
+   "Squadron Leader",
+   "Wing Commander",
+   "Air Marshal",
+   "Air Commodore",
+   "Petty Officer",
+   "Able Seaman",
+   "Midshipman",
+   "Ensign",
+   "Cornet",
+   "Marshal",
+   "Sergeant at Arms",
+   "Soldier",
+   "Constable",
+   "Inspector"
+  ],
+  "knowable": 6,
+  "topShare": 0.3,
+  "ease": 72,
+  "explanation": "From Private, Corporal and Sergeant up through Lieutenant, Captain, Major, Colonel and Brigadier to General and Field Marshal.",
+  "sources": [
+   "https://www.army.mod.uk/who-we-are/our-people/ranks/",
+   "https://en.wikipedia.org/wiki/British_Army_officer_rank_insignia",
+   "https://en.wikipedia.org/wiki/British_Army_other_ranks_rank_insignia"
+  ],
+  "completeness": "complete: every current British Army rank plus the regimental titles that replace Private, Lance Corporal and Corporal (Trooper, Gunner, Sapper, Bombardier...). Navy and RAF ranks rejected; historic Ensign and Cornet rejected."
+ },
+ {
+  "prompt": "A Japanese car brand",
+  "category": "everyday life",
+  "answers": [
+   "Toyota",
+   "Honda",
+   "Nissan",
+   "Mazda",
+   "Mitsubishi",
+   "Subaru",
+   "Suzuki",
+   "Lexus",
+   "Infiniti",
+   "Daihatsu",
+   "Isuzu",
+   "Acura",
+   "Datsun",
+   "Scion",
+   "Mitsuoka",
+   [
+    "Century",
+    "Toyota Century"
+   ],
+   "Hino",
+   "Prince",
+   "Eunos",
+   "Autozam",
+   "Efini",
+   [
+    "Afeela",
+    "Sony Honda Mobility"
+   ],
+   [
+    "GR",
+    "Gazoo Racing",
+    "Toyota Gazoo Racing"
+   ],
+   "Nismo",
+   [
+    "Fuso",
+    "Mitsubishi Fuso"
+   ],
+   [
+    "UD Trucks",
+    "UD"
+   ],
+   "Hinomaru",
+   "Ohta",
+   "Tommykaira",
+   "Aspark",
+   "Dome"
+  ],
+  "reject": [
+   "Hyundai",
+   "Kia",
+   "Yamaha",
+   "Kawasaki",
+   "Sony",
+   "Proton",
+   "Daewoo",
+   "Tata",
+   "BYD",
+   "Nokia",
+   "Samsung",
+   "Panasonic"
+  ],
+  "knowable": 6,
+  "topShare": 0.35,
+  "ease": 68,
+  "explanation": "Toyota, Honda, Nissan, Mazda, Mitsubishi, Subaru, Suzuki and Lexus are all Japanese.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_car_brands#Japan",
+   "https://en.wikipedia.org/wiki/Automotive_industry_in_Japan"
+  ],
+  "completeness": "complete for road-car marques past and present, including luxury and defunct sub-brands; motorbike makers (Yamaha, Kawasaki) rejected; Korean brands rejected."
+ },
+ {
+  "prompt": "A pattern on fabric or clothes",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Stripes",
+    "Striped",
+    "Stripy",
+    "Pinstripe",
+    "Breton stripe",
+    "Candy stripe",
+    "Pinstripes"
+   ],
+   [
+    "Polka dot",
+    "Polka dots",
+    "Spots",
+    "Spotty",
+    "Dots",
+    "Dotted"
+   ],
+   [
+    "Tartan",
+    "Plaid"
+   ],
+   [
+    "Check",
+    "Checked",
+    "Checks",
+    "Chequered",
+    "Checkerboard",
+    "Buffalo check",
+    "Windowpane check",
+    "Glen check",
+    "Prince of Wales check",
+    "Burberry check",
+    "Nova check"
+   ],
+   "Gingham",
+   [
+    "Houndstooth",
+    "Dogtooth",
+    "Pied-de-poule"
+   ],
+   "Paisley",
+   [
+    "Floral",
+    "Flowers",
+    "Flowery",
+    "Ditsy",
+    "Ditsy floral",
+    "Liberty print"
+   ],
+   [
+    "Leopard print",
+    "Leopard",
+    "Animal print",
+    "Cheetah print",
+    "Zebra print",
+    "Zebra",
+    "Tiger print",
+    "Snakeskin",
+    "Snake print",
+    "Cow print",
+    "Giraffe print",
+    "Crocodile print"
+   ],
+   [
+    "Camouflage",
+    "Camo"
+   ],
+   "Argyle",
+   "Herringbone",
+   "Chevron",
+   [
+    "Zigzag",
+    "Zig-zag"
+   ],
+   [
+    "Fair Isle",
+    "Nordic",
+    "Snowflake"
+   ],
+   [
+    "Tie-dye",
+    "Tie dye"
+   ],
+   "Damask",
+   [
+    "Toile",
+    "Toile de Jouy"
+   ],
+   "Chintz",
+   "Ikat",
+   "Batik",
+   "Geometric",
+   "Abstract",
+   [
+    "Harlequin",
+    "Diamond",
+    "Diamonds"
+   ],
+   [
+    "Aztec",
+    "Tribal"
+   ],
+   [
+    "Ombre",
+    "Ombré"
+   ],
+   "Marl",
+   "Hearts",
+   "Stars",
+   "Moire",
+   "Quatrefoil",
+   "Trellis",
+   [
+    "Greek key",
+    "Meander"
+   ],
+   "Fleur-de-lis",
+   "Pied de coq",
+   "Madras",
+   "Gingham check",
+   "Polka",
+   [
+    "Tropical",
+    "Hawaiian",
+    "Palm print"
+   ],
+   "Psychedelic",
+   [
+    "Marble",
+    "Marbled"
+   ],
+   [
+    "Swirl",
+    "Swirls"
+   ],
+   "Shibori",
+   "Kente",
+   [
+    "Ankara",
+    "Wax print",
+    "African print"
+   ],
+   "Bandana print",
+   "Lattice",
+   "Honeycomb",
+   [
+    "Scales",
+    "Fish scale"
+   ],
+   [
+    "Feather",
+    "Feathers"
+   ],
+   "Bird's eye",
+   "Basketweave",
+   [
+    "Cable knit",
+    "Cable"
+   ],
+   "Pinwheel",
+   "Paisley print",
+   "Tattersall",
+   "Gun club check",
+   "Shepherd's check",
+   "Sailor stripe",
+   "Rainbow",
+   "Gradient",
+   [
+    "Flame",
+    "Flames"
+   ],
+   [
+    "Leaves",
+    "Leaf"
+   ],
+   "Botanical",
+   "Polka-dot",
+   "Moroccan",
+   "Ogee",
+   "Mosaic",
+   "Patchwork",
+   "Squares",
+   "Circles",
+   "Triangles",
+   [
+    "Waves",
+    "Wavy"
+   ],
+   "Dalmatian",
+   "Plaid check"
+  ],
+  "reject": [
+   "Plain",
+   "Cotton",
+   "Silk",
+   "Denim",
+   "Velvet",
+   "Bold",
+   "Colour"
+  ],
+  "knowable": 6,
+  "topShare": 0.3,
+  "ease": 64,
+  "explanation": "Stripes, polka dots, tartan, check, gingham, houndstooth, paisley, floral and leopard print all count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pattern_(fashion)",
+   "https://en.wikipedia.org/wiki/List_of_fabric_names"
+  ],
+  "completeness": "near-complete: open category; covers named textile patterns and common print descriptions. Some overlap with the fabric question (gingham, tartan) is unavoidable but the subject differs."
+ },
+ {
+  "prompt": "A font (typeface)",
+  "category": "everyday life",
+  "answers": [
+   "Arial",
+   "Times New Roman",
+   [
+    "Comic Sans",
+    "Comic Sans MS"
+   ],
+   "Calibri",
+   [
+    "Helvetica",
+    "Helvetica Neue"
+   ],
+   "Verdana",
+   "Georgia",
+   "Garamond",
+   [
+    "Courier",
+    "Courier New"
+   ],
+   "Tahoma",
+   "Impact",
+   "Century Gothic",
+   "Cambria",
+   "Aptos",
+   [
+    "Segoe UI",
+    "Segoe"
+   ],
+   [
+    "Trebuchet MS",
+    "Trebuchet"
+   ],
+   "Gill Sans",
+   "Futura",
+   "Baskerville",
+   "Bodoni",
+   "Rockwell",
+   [
+    "Lucida",
+    "Lucida Console",
+    "Lucida Handwriting",
+    "Lucida Sans",
+    "Lucida Grande"
+   ],
+   "Palatino",
+   "Book Antiqua",
+   "Franklin Gothic",
+   "Candara",
+   "Consolas",
+   "Constantia",
+   "Corbel",
+   "Arial Black",
+   "Arial Narrow",
+   [
+    "Bookman",
+    "Bookman Old Style"
+   ],
+   [
+    "Brush Script",
+    "Brush Script MT"
+   ],
+   "Papyrus",
+   "Wingdings",
+   "Webdings",
+   "Symbol",
+   "Open Sans",
+   "Roboto",
+   "Lato",
+   "Montserrat",
+   "Poppins",
+   "Raleway",
+   "Oswald",
+   "Inter",
+   "Nunito",
+   "Lexend",
+   [
+    "Source Sans",
+    "Source Sans Pro"
+   ],
+   [
+    "Noto Sans",
+    "Noto"
+   ],
+   "Ubuntu",
+   "Playfair Display",
+   "Merriweather",
+   "Pacifico",
+   "Lobster",
+   "Bebas Neue",
+   [
+    "San Francisco",
+    "SF Pro"
+   ],
+   "Avenir",
+   "Gotham",
+   "Frutiger",
+   [
+    "Myriad",
+    "Myriad Pro"
+   ],
+   "Minion",
+   "Univers",
+   "Akzidenz-Grotesk",
+   "Clarendon",
+   "Didot",
+   "Optima",
+   "Copperplate",
+   "Perpetua",
+   "Caslon",
+   "Sabon",
+   "Bembo",
+   [
+    "Johnston",
+    "Johnston Sans"
+   ],
+   "Transport",
+   "Rail Alphabet",
+   "Cooper Black",
+   "Chalkboard",
+   "Marker Felt",
+   "Monaco",
+   "Menlo",
+   "American Typewriter",
+   "Trajan",
+   "Algerian",
+   "Jokerman",
+   "Chiller",
+   [
+    "Curlz",
+    "Curlz MT"
+   ],
+   "Harrington",
+   "Kristen ITC",
+   "Showcard Gothic",
+   "Stencil",
+   [
+    "Old English",
+    "Old English Text",
+    "Blackletter",
+    "Gothic"
+   ],
+   "Fraktur",
+   "Edwardian Script",
+   "Vivaldi",
+   "Bradley Hand",
+   "Segoe Print",
+   "Segoe Script",
+   "Ink Free",
+   "MV Boli",
+   "Gabriola",
+   "Sitka",
+   "Bahnschrift",
+   "Grandview",
+   "Seaford",
+   "Skeena",
+   "Tenorite",
+   "Abadi",
+   "Calibri Light",
+   "Comic Neue",
+   "Sassoon",
+   "Fira Sans",
+   "Arial Rounded",
+   "Proxima Nova",
+   "Circular",
+   "Times",
+   "Tiresias",
+   "Courier Prime",
+   "Dyslexie",
+   "OpenDyslexic",
+   "Gill Sans MT",
+   "Century Schoolbook",
+   "Century",
+   "Goudy",
+   "Garamond Premier",
+   "Cascadia Code",
+   "Fira Code",
+   "Jetbrains Mono",
+   "Source Code Pro",
+   "Space Grotesk",
+   "DM Sans",
+   "Work Sans",
+   "Quicksand",
+   "Karla",
+   "Barlow",
+   "Mulish",
+   "Rubik",
+   "Manrope",
+   "Josefin Sans",
+   "Dancing Script",
+   "Caveat",
+   "Amatic",
+   "Indie Flower",
+   "Shadows Into Light",
+   "Permanent Marker",
+   "Press Start 2P",
+   "Comfortaa",
+   "Abril Fatface",
+   "Cinzel",
+   "Libre Baskerville",
+   "EB Garamond",
+   "Cormorant",
+   "Crimson",
+   "Arvo",
+   "Roboto Slab",
+   "Roboto Mono",
+   "PT Sans",
+   "PT Serif",
+   "Exo",
+   "Titillium",
+   "Archivo",
+   "Anton",
+   "Fjalla One",
+   "Righteous",
+   "Bangers",
+   "Luckiest Guy",
+   "Fredoka",
+   "Baloo",
+   "Chewy",
+   "Neue Haas Grotesk",
+   "Eurostile",
+   "Avant Garde",
+   "ITC Avant Garde",
+   "Tiempos",
+   "Georgia Pro",
+   "Verdana Pro",
+   "Gotham Rounded",
+   "Museo",
+   "Neutraface",
+   "Peignot",
+   "Mistral",
+   "Snell Roundhand",
+   "Zapfino",
+   "Zapf Dingbats",
+   "Hoefler Text",
+   "Charter",
+   "Iowan Old Style",
+   "Big Caslon",
+   "Herculanum",
+   "Skia",
+   "Cochin",
+   "Didot LT",
+   "Geneva",
+   "New York",
+   "Chicago",
+   "Lucida Calligraphy",
+   "Matura",
+   "Mongolian Baiti",
+   "Elephant",
+   "Broadway",
+   "Bauhaus",
+   "Berlin Sans",
+   "Castellar",
+   "Colonna",
+   "Engravers MT",
+   "Felix Titling",
+   "Forte",
+   "Freestyle Script",
+   "French Script",
+   "Gigi",
+   "Goudy Stout",
+   "Haettenschweiler",
+   "High Tower Text",
+   "Imprint MT Shadow",
+   "Informal Roman",
+   "Juice ITC",
+   "Kunstler Script",
+   "Magneto",
+   "Maiandra",
+   "Niagara",
+   "Old English Text MT",
+   "Onyx",
+   "Parchment",
+   "Playbill",
+   "Poor Richard",
+   "Ravie",
+   "Rage Italic",
+   "Script MT",
+   "Snap ITC",
+   "Tempus Sans",
+   "Tw Cen MT",
+   "Tw Cen",
+   "Viner Hand",
+   "Vladimir Script",
+   "Wide Latin",
+   "Agency FB",
+   "Aharoni",
+   "Bell MT",
+   "Bernard MT",
+   "Blackadder ITC",
+   "Bodoni MT",
+   "Britannic",
+   "Californian FB",
+   "Calisto MT",
+   "Centaur",
+   "Cooper",
+   "Footlight MT",
+   "Gloucester",
+   "Lucida Bright",
+   "Lucida Fax",
+   "Modern No. 20",
+   "Monotype Corsiva",
+   "Nirmala UI",
+   "Perpetua Titling",
+   "Pristina",
+   "Rockwell Extra Bold",
+   "Segoe UI Emoji",
+   "Sylfaen",
+   "Arial Unicode",
+   "Batang",
+   "Gulim",
+   "MS Gothic",
+   "MS Mincho",
+   "SimSun",
+   "Microsoft YaHei",
+   "Meiryo",
+   "Leelawadee",
+   "Ebrima",
+   "Gadugi",
+   "Javanese Text",
+   "Myanmar Text",
+   "Yu Gothic",
+   "Letter-join",
+   "Sassoon Primary",
+   "Sassoon Infant",
+   "Precursive",
+   "NHS Frutiger",
+   "BBC Reith",
+   "Reith",
+   "Gotham Narrow",
+   "Founders Grotesk",
+   "GT Walsheim",
+   "Graphik",
+   "Neue Montreal",
+   "Druk",
+   "Cheltenham",
+   "Times Europa",
+   "Guardian Egyptian",
+   "Kievit",
+   "Bitstream Vera",
+   "DejaVu Sans",
+   "Liberation Sans",
+   "Liberation Serif",
+   "Carlito",
+   "Caladea",
+   "Droid Sans",
+   "Segoe Fluent",
+   "Product Sans",
+   "Google Sans",
+   "Proxima Soft",
+   "Futura PT",
+   "Aileron",
+   "Calluna"
+  ],
+  "reject": [
+   "Bold",
+   "Italic",
+   "Underline",
+   "Serif",
+   "Sans serif",
+   "Sans-serif",
+   "Cursive",
+   "Bubble writing",
+   "Capitals",
+   "Word",
+   "Google Docs",
+   "Emoji",
+   "Font size"
+  ],
+  "knowable": 5,
+  "topShare": 0.4,
+  "ease": 62,
+  "explanation": "Arial, Times New Roman, Comic Sans, Calibri, Helvetica, Verdana and Georgia are all fonts.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_typefaces",
+   "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+   "https://fonts.google.com/"
+  ],
+  "completeness": "near-complete: thousands of typefaces exist; the list covers every font shipped with Windows/Office and macOS, the most-used Google Fonts and famous classic and UK-specific faces (Johnston, Transport, Gill Sans, Sassoon). Style words (bold, italic, serif) rejected."
+ },
+ {
+  "prompt": "An imperial unit of measurement",
+  "category": "everyday life",
+  "answers": [
+   "Inch",
+   [
+    "Foot",
+    "Feet"
+   ],
+   "Yard",
+   "Mile",
+   "Furlong",
+   "Chain",
+   "Link",
+   [
+    "Rod",
+    "Pole",
+    "Perch"
+   ],
+   "League",
+   "Fathom",
+   "Hand",
+   [
+    "Thou",
+    "Mil"
+   ],
+   [
+    "Cable",
+    "Cable length"
+   ],
+   "Nautical mile",
+   "Acre",
+   "Rood",
+   [
+    "Square mile",
+    "Square foot",
+    "Square inch",
+    "Square yard"
+   ],
+   [
+    "Cubic foot",
+    "Cubic inch",
+    "Cubic yard"
+   ],
+   "Pint",
+   "Quart",
+   "Gallon",
+   "Gill",
+   "Fluid ounce",
+   [
+    "Fluid drachm",
+    "Fluid dram"
+   ],
+   "Minim",
+   "Peck",
+   "Bushel",
+   "Ounce",
+   "Pound",
+   "Stone",
+   "Hundredweight",
+   [
+    "Ton",
+    "Long ton"
+   ],
+   "Quarter",
+   [
+    "Drachm",
+    "Dram"
+   ],
+   "Grain",
+   "Slug",
+   "Barleycorn",
+   "Pennyweight",
+   "Troy ounce",
+   "Hogshead",
+   "Barrel",
+   "Firkin",
+   "Kilderkin",
+   "Chaldron",
+   "Span",
+   "Cubit",
+   "Ell"
+  ],
+  "reject": [
+   "Metre",
+   "Meter",
+   "Litre",
+   "Liter",
+   "Kilogram",
+   "Gram",
+   "Centimetre",
+   "Millimetre",
+   "Kilometre",
+   "Tonne",
+   "Hectare",
+   "Cup",
+   "Teaspoon",
+   "Tablespoon",
+   "Fahrenheit",
+   "Celsius",
+   "Knot",
+   "Horsepower",
+   "Second"
+  ],
+  "knowable": 6,
+  "topShare": 0.3,
+  "ease": 63,
+  "explanation": "Inch, foot, yard, mile, pint, gallon, ounce, pound and stone are all imperial units.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Imperial_units",
+   "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1"
+  ],
+  "completeness": "complete for the imperial system (Weights and Measures Act 1985 Schedule 1 and Wikipedia's Imperial units) plus traditional English units (barleycorn, hogshead, ell) accepted. Metric units, US cup and temperature scales rejected."
+ },
+ {
+  "prompt": "A UK discount shop chain (not a supermarket)",
+  "category": "everyday life",
+  "answers": [
+   [
+    "B&M",
+    "B and M",
+    "B&M Bargains"
+   ],
+   "Home Bargains",
+   "Poundland",
+   "Poundstretcher",
+   [
+    "The Range",
+    "Range"
+   ],
+   [
+    "Wilko",
+    "Wilkinson",
+    "Wilkinsons"
+   ],
+   "Savers",
+   "Quality Save",
+   [
+    "TK Maxx",
+    "TJ Maxx",
+    "TK Max"
+   ],
+   "Primark",
+   "Matalan",
+   "Shoe Zone",
+   [
+    "Pep&Co",
+    "Pep and Co",
+    "Pepco"
+   ],
+   [
+    "The Original Factory Shop",
+    "Original Factory Shop"
+   ],
+   "Yorkshire Trading Company",
+   "Poundworld",
+   [
+    "99p Stores",
+    "99p Store"
+   ],
+   "Bargain Buys",
+   [
+    "Flying Tiger",
+    "Flying Tiger Copenhagen",
+    "Tiger"
+   ],
+   "Dealz",
+   [
+    "Choice Discount Stores",
+    "Choice"
+   ],
+   [
+    "Store Twenty One",
+    "Store 21"
+   ],
+   "Peacocks",
+   [
+    "QD",
+    "QD Stores"
+   ],
+   "Family Bargains",
+   "What!",
+   "Instore",
+   "Discount UK",
+   "The Works",
+   "Boyes",
+   "Wynsors",
+   "Bargain Booze"
+  ],
+  "reject": [
+   "Aldi",
+   "Lidl",
+   "Iceland",
+   "Farmfoods",
+   "Heron Foods",
+   "Tesco",
+   "Asda",
+   "Costco",
+   "Woolworths",
+   "Argos",
+   "Dunelm",
+   "Ikea"
+  ],
+  "knowable": 4,
+  "topShare": 0.35,
+  "ease": 62,
+  "explanation": "B&M, Home Bargains, Poundland, Poundstretcher, The Range, Wilko and Savers all count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Discount_store",
+   "https://www.retail-week.com/stores/wilko-returns-to-the-high-street-as-the-range-owner-plans-aggressive-store-rollout/7044859.article"
+  ],
+  "completeness": "near-complete: past or present, since closed chains (Poundworld, 99p Stores) are accepted. Value fashion and off-price chains (Primark, TK Maxx, Matalan) accepted as discount shops. Wilko trades again under The Range's owner CDS. Grocery discounters rejected per the clarifier."
+ },
+ {
+  "prompt": "A UK airline, past or present",
+  "category": "everyday life",
+  "answers": [
+   [
+    "British Airways",
+    "BA"
+   ],
+   [
+    "easyJet",
+    "Easy Jet"
+   ],
+   [
+    "Jet2",
+    "Jet2.com"
+   ],
+   [
+    "Virgin Atlantic",
+    "Virgin"
+   ],
+   [
+    "TUI",
+    "TUI Airways",
+    "Thomson",
+    "Thomsonfly",
+    "Britannia Airways"
+   ],
+   [
+    "Ryanair",
+    "Ryanair UK"
+   ],
+   [
+    "Wizz Air",
+    "Wizz Air UK",
+    "Wizz"
+   ],
+   "Loganair",
+   [
+    "BA CityFlyer",
+    "CityFlyer"
+   ],
+   "BA Euroflyer",
+   "Eastern Airways",
+   "Aurigny",
+   "Blue Islands",
+   "Titan Airways",
+   [
+    "Norse Atlantic",
+    "Norse Atlantic UK"
+   ],
+   "Flybe",
+   [
+    "Monarch",
+    "Monarch Airlines"
+   ],
+   [
+    "Thomas Cook",
+    "Thomas Cook Airlines"
+   ],
+   [
+    "BMI",
+    "British Midland"
+   ],
+   "bmibaby",
+   [
+    "British Caledonian",
+    "BCal"
+   ],
+   [
+    "Dan-Air",
+    "Dan Air"
+   ],
+   [
+    "Laker",
+    "Laker Airways",
+    "Skytrain"
+   ],
+   "BOAC",
+   [
+    "BEA",
+    "British European Airways"
+   ],
+   [
+    "Go",
+    "Go Fly"
+   ],
+   "Buzz",
+   "Astraeus",
+   "Excel Airways",
+   [
+    "XL Airways",
+    "XL"
+   ],
+   [
+    "First Choice",
+    "First Choice Airways"
+   ],
+   "Air 2000",
+   "Airtours",
+   "MyTravel",
+   "Zoom",
+   "Hebridean Air",
+   [
+    "Isles of Scilly Skybus",
+    "Skybus"
+   ],
+   "2Excel",
+   "Global Supply Systems",
+   "Emerald Airlines UK",
+   "Logan Air",
+   "Highland Airways",
+   "Silverjet",
+   "Eos Airlines",
+   "MAXjet",
+   "Scot Airways",
+   "Air UK",
+   "British United",
+   "Court Line",
+   "Air Europe",
+   "Brymon",
+   "Jersey European",
+   "Manx Airlines",
+   "Gill Airways",
+   [
+    "Flyglobespan",
+    "Globespan"
+   ],
+   "Flybmi",
+   "Stobart Air",
+   "Air Southwest",
+   "Virgin Express",
+   "Little Red"
+  ],
+  "reject": [
+   "Aer Lingus",
+   "Emirates",
+   "Qatar Airways",
+   "KLM",
+   "Lufthansa",
+   "Air France",
+   "Delta",
+   "American Airlines",
+   "United",
+   "Etihad",
+   "Air India",
+   "Turkish Airlines",
+   "Vueling",
+   "Iberia"
+  ],
+  "knowable": 5,
+  "topShare": 0.35,
+  "ease": 62,
+  "explanation": "British Airways, easyJet, Jet2, Virgin Atlantic, TUI and Loganair are UK airlines; Flybe and Monarch count too.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_airlines_of_the_United_Kingdom",
+   "https://en.wikipedia.org/wiki/List_of_defunct_airlines_of_the_United_Kingdom"
+  ],
+  "completeness": "near-complete: current and well-known defunct UK carriers; Ryanair and Wizz Air accepted because Ryanair UK and Wizz Air UK are UK-registered subsidiaries; Aer Lingus (Irish, though IAG-owned) rejected."
+ },
+ {
+  "prompt": "A British slang word for money",
+  "category": "everyday life",
+  "answers": [
+   "Quid",
+   "Dosh",
+   "Dough",
+   "Bread",
+   "Wonga",
+   "Readies",
+   [
+    "Moolah",
+    "Moola",
+    "Mula"
+   ],
+   "Lolly",
+   "Brass",
+   "Dinero",
+   "Fiver",
+   "Tenner",
+   "Score",
+   "Pony",
+   "Monkey",
+   "Grand",
+   "Ton",
+   "Bob",
+   "Nicker",
+   [
+    "P's",
+    "Ps",
+    "P"
+   ],
+   "Bands",
+   "Bag",
+   "Racks",
+   "Paper",
+   "Cheddar",
+   "Guap",
+   "Bucks",
+   [
+    "Smackers",
+    "Smackeroos"
+   ],
+   [
+    "Spondulicks",
+    "Spondoolies"
+   ],
+   [
+    "Folding",
+    "Folding stuff"
+   ],
+   "Wedge",
+   "Wad",
+   "Shrapnel",
+   "Coppers",
+   "Ackers",
+   "Rhino",
+   [
+    "Lucre",
+    "Filthy lucre"
+   ],
+   "Loot",
+   "Bones",
+   "Clams",
+   "Benjamins",
+   "Bills",
+   [
+    "Gs",
+    "G"
+   ],
+   "K",
+   "Nuggets",
+   [
+    "Bangers and mash",
+    "Bangers"
+   ],
+   "Lady Godiva",
+   "Archer",
+   "Cockle",
+   "Bullseye",
+   "Bar",
+   "Quids",
+   "Blue",
+   "Pink",
+   "Greenbacks",
+   "Mazuma"
+  ],
+  "reject": [
+   "Money",
+   "Cash",
+   "Pound",
+   "Pence",
+   "Penny",
+   "Euro",
+   "Credit",
+   "Card"
+  ],
+  "knowable": 5,
+  "topShare": 0.4,
+  "ease": 60,
+  "explanation": "Quid, dosh, dough, wonga, readies, moolah, a fiver, a tenner, a grand and 'bands' all count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Money_slang#United_Kingdom",
+   "https://en.wikipedia.org/wiki/List_of_British_regional_nicknames_for_money"
+  ],
+  "completeness": "near-complete: built from Wikipedia's Money slang (UK) section, Cockney rhyming slang for sums and current youth slang (bands, Ps, racks, guap). Slang is open-ended; 'cash' and 'money' themselves rejected as not slang."
+ },
+ {
+  "prompt": "A currency in use today (not a pound, dollar or euro)",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Yen",
+    "Japanese yen"
+   ],
+   [
+    "Rupee",
+    "Indian rupee",
+    "Pakistani rupee",
+    "Sri Lankan rupee",
+    "Nepalese rupee",
+    "Mauritian rupee"
+   ],
+   [
+    "Peso",
+    "Mexican peso",
+    "Argentine peso",
+    "Chilean peso",
+    "Colombian peso",
+    "Philippine peso",
+    "Cuban peso",
+    "Uruguayan peso",
+    "Dominican peso"
+   ],
+   [
+    "Franc",
+    "Swiss franc",
+    "CFA franc",
+    "Congolese franc",
+    "Rwandan franc",
+    "Burundian franc",
+    "Guinean franc",
+    "Djiboutian franc",
+    "CFP franc",
+    "Comorian franc"
+   ],
+   [
+    "Yuan",
+    "Renminbi",
+    "RMB",
+    "Chinese yuan"
+   ],
+   [
+    "Rouble",
+    "Ruble",
+    "Russian rouble",
+    "Belarusian rouble"
+   ],
+   [
+    "Krona",
+    "Swedish krona",
+    "Icelandic krona"
+   ],
+   [
+    "Krone",
+    "Danish krone",
+    "Norwegian krone"
+   ],
+   [
+    "Rand",
+    "South African rand"
+   ],
+   [
+    "Real",
+    "Brazilian real"
+   ],
+   [
+    "Won",
+    "South Korean won",
+    "North Korean won"
+   ],
+   [
+    "Dirham",
+    "UAE dirham",
+    "Moroccan dirham"
+   ],
+   [
+    "Riyal",
+    "Saudi riyal",
+    "Qatari riyal"
+   ],
+   [
+    "Rial",
+    "Iranian rial",
+    "Omani rial",
+    "Yemeni rial"
+   ],
+   [
+    "Lira",
+    "Turkish lira"
+   ],
+   [
+    "Zloty",
+    "Złoty",
+    "Polish zloty"
+   ],
+   [
+    "Forint",
+    "Hungarian forint"
+   ],
+   [
+    "Koruna",
+    "Czech koruna",
+    "Czech crown",
+    "Crown"
+   ],
+   [
+    "Leu",
+    "Romanian leu",
+    "Moldovan leu",
+    "Lei"
+   ],
+   [
+    "Baht",
+    "Thai baht"
+   ],
+   [
+    "Ringgit",
+    "Malaysian ringgit"
+   ],
+   [
+    "Rupiah",
+    "Indonesian rupiah"
+   ],
+   [
+    "Dong",
+    "Vietnamese dong"
+   ],
+   [
+    "Shekel",
+    "New shekel",
+    "Israeli shekel",
+    "Sheqel"
+   ],
+   [
+    "Dinar",
+    "Kuwaiti dinar",
+    "Jordanian dinar",
+    "Iraqi dinar",
+    "Bahraini dinar",
+    "Libyan dinar",
+    "Tunisian dinar",
+    "Algerian dinar",
+    "Serbian dinar"
+   ],
+   [
+    "Denar",
+    "Macedonian denar"
+   ],
+   [
+    "Naira",
+    "Nigerian naira"
+   ],
+   [
+    "Cedi",
+    "Ghanaian cedi"
+   ],
+   [
+    "Shilling",
+    "Kenyan shilling",
+    "Ugandan shilling",
+    "Tanzanian shilling",
+    "Somali shilling"
+   ],
+   [
+    "Birr",
+    "Ethiopian birr"
+   ],
+   [
+    "Kwacha",
+    "Zambian kwacha",
+    "Malawian kwacha"
+   ],
+   "Kwanza",
+   "Pula",
+   "Metical",
+   "Ariary",
+   "Dalasi",
+   "Leone",
+   "Loti",
+   "Lilangeni",
+   "Nakfa",
+   "Ouguiya",
+   "Dobra",
+   [
+    "Escudo",
+    "Cape Verdean escudo"
+   ],
+   [
+    "Zimbabwe Gold",
+    "ZiG"
+   ],
+   "Afghani",
+   "Lek",
+   "Dram",
+   "Manat",
+   "Lari",
+   "Tenge",
+   [
+    "Som",
+    "Kyrgyz som"
+   ],
+   "Somoni",
+   [
+    "Sum",
+    "Uzbek sum"
+   ],
+   "Taka",
+   "Ngultrum",
+   "Rufiyaa",
+   "Kyat",
+   "Kip",
+   "Riel",
+   [
+    "Tugrik",
+    "Tögrög"
+   ],
+   "Pataca",
+   "Kina",
+   "Vatu",
+   "Tala",
+   [
+    "Pa'anga",
+    "Paanga"
+   ],
+   "Hryvnia",
+   [
+    "Convertible mark",
+    "Mark",
+    "Konvertibilna marka"
+   ],
+   "Boliviano",
+   [
+    "Sol",
+    "Peruvian sol"
+   ],
+   [
+    "Guarani",
+    "Guaraní"
+   ],
+   [
+    "Bolivar",
+    "Bolívar"
+   ],
+   [
+    "Colon",
+    "Colón",
+    "Costa Rican colon"
+   ],
+   [
+    "Cordoba",
+    "Córdoba"
+   ],
+   "Lempira",
+   "Quetzal",
+   "Gourde",
+   "Balboa",
+   [
+    "Florin",
+    "Aruban florin"
+   ],
+   [
+    "Guilder",
+    "Caribbean guilder",
+    "Netherlands Antillean guilder"
+   ]
+  ],
+  "reject": [
+   "Pound",
+   "Dollar",
+   "Euro",
+   "Cent",
+   "Pence",
+   "Penny",
+   "Bitcoin",
+   "Ethereum",
+   "Peseta",
+   "Drachma",
+   "Deutschmark",
+   "Mark (German)",
+   "Lev",
+   "Kuna",
+   "Punt",
+   "Markka",
+   "Schilling",
+   "Escudo (Portugal)",
+   "Ecu",
+   "Sterling",
+   "Ducat",
+   "Doubloon",
+   "Sestertius",
+   "Denarius",
+   "Groat"
+  ],
+  "knowable": 5,
+  "topShare": 0.3,
+  "ease": 60,
+  "explanation": "Yen, rupee, peso, franc, yuan, rouble, krona, rand and won are all in use today.",
+  "sources": [
+   "https://www.six-group.com/en/products-services/financial-information/data-standards.html",
+   "https://en.wikipedia.org/wiki/List_of_circulating_currencies",
+   "https://en.wikipedia.org/wiki/ISO_4217"
+  ],
+  "completeness": "complete for currency unit names on the ISO 4217 active list, excluding every pound, dollar and euro. Bulgaria's lev and Croatia's kuna rejected: Bulgaria adopted the euro on 1 Jan 2026 and Croatia in 2023 (VERIFY lev status before scheduling). Former currencies and crypto rejected per the clarifier. Note: 'Schilling' (Austrian, rejected) is one letter from 'Shilling' (accepted); the matcher's exact-reject rule handles it."
+ },
+ {
+  "prompt": "A Russell Group university",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Oxford",
+    "University of Oxford",
+    "Oxford University"
+   ],
+   [
+    "Cambridge",
+    "University of Cambridge",
+    "Cambridge University"
+   ],
+   [
+    "Birmingham",
+    "University of Birmingham"
+   ],
+   [
+    "Bristol",
+    "University of Bristol"
+   ],
+   [
+    "Cardiff",
+    "Cardiff University"
+   ],
+   [
+    "Durham",
+    "Durham University"
+   ],
+   [
+    "Edinburgh",
+    "University of Edinburgh"
+   ],
+   [
+    "Exeter",
+    "University of Exeter"
+   ],
+   [
+    "Glasgow",
+    "University of Glasgow"
+   ],
+   [
+    "Imperial",
+    "Imperial College",
+    "Imperial College London"
+   ],
+   [
+    "King's College London",
+    "KCL",
+    "King's College",
+    "Kings"
+   ],
+   [
+    "Leeds",
+    "University of Leeds"
+   ],
+   [
+    "Liverpool",
+    "University of Liverpool"
+   ],
+   [
+    "LSE",
+    "London School of Economics"
+   ],
+   [
+    "Manchester",
+    "University of Manchester"
+   ],
+   [
+    "Newcastle",
+    "Newcastle University"
+   ],
+   [
+    "Nottingham",
+    "University of Nottingham"
+   ],
+   [
+    "Queen Mary",
+    "Queen Mary University of London",
+    "QMUL"
+   ],
+   [
+    "Queen's University Belfast",
+    "Queen's Belfast",
+    "QUB",
+    "Queen's"
+   ],
+   [
+    "Sheffield",
+    "University of Sheffield"
+   ],
+   [
+    "Southampton",
+    "University of Southampton"
+   ],
+   [
+    "UCL",
+    "University College London"
+   ],
+   [
+    "Warwick",
+    "University of Warwick"
+   ],
+   [
+    "York",
+    "University of York"
+   ]
+  ],
+  "reject": [
+   "Oxford Brookes",
+   "Sheffield Hallam",
+   "Manchester Metropolitan",
+   "Leeds Beckett",
+   "Liverpool John Moores",
+   "Nottingham Trent",
+   "Birmingham City",
+   "Glasgow Caledonian",
+   "Edinburgh Napier",
+   "Cardiff Metropolitan",
+   "Southampton Solent",
+   "York St John",
+   "UWE",
+   "Northumbria",
+   "St Andrews",
+   "Bath",
+   "Loughborough",
+   "Lancaster",
+   "Leicester",
+   "Sussex",
+   "Harvard",
+   "Yale",
+   "Stanford",
+   "MIT",
+   "Open University"
+  ],
+  "knowable": 6,
+  "topShare": 0.4,
+  "ease": 55,
+  "explanation": "The 24 include Oxford, Cambridge, UCL, Imperial, Manchester, Edinburgh, Bristol, Durham and Warwick.",
+  "sources": [
+   "https://russellgroup.ac.uk/about/our-universities/"
+  ],
+  "completeness": "complete: the Russell Group's 24 member universities (unchanged since 2012). Same-city non-members (Oxford Brookes, Sheffield Hallam, Manchester Met...) explicitly rejected so the matcher can't forgive them."
+ },
+ {
+  "prompt": "A UK national newspaper, past or present",
+  "category": "everyday life",
+  "answers": [
+   [
+    "The Sun",
+    "Sun",
+    "Sun on Sunday"
+   ],
+   [
+    "Daily Mail",
+    "Mail",
+    "The Mail"
+   ],
+   "Mail on Sunday",
+   [
+    "The Times",
+    "Times"
+   ],
+   "Sunday Times",
+   [
+    "The Guardian",
+    "Guardian"
+   ],
+   [
+    "The Observer",
+    "Observer"
+   ],
+   [
+    "Daily Telegraph",
+    "Telegraph",
+    "The Telegraph"
+   ],
+   "Sunday Telegraph",
+   [
+    "Daily Mirror",
+    "Mirror",
+    "The Mirror"
+   ],
+   "Sunday Mirror",
+   [
+    "Daily Express",
+    "Express"
+   ],
+   "Sunday Express",
+   [
+    "Daily Star",
+    "Star"
+   ],
+   "Daily Star Sunday",
+   [
+    "i",
+    "The i",
+    "i paper",
+    "inews"
+   ],
+   [
+    "Financial Times",
+    "FT"
+   ],
+   "Metro",
+   [
+    "The Independent",
+    "Independent",
+    "Indy"
+   ],
+   "Independent on Sunday",
+   [
+    "Sunday People",
+    "The People",
+    "People"
+   ],
+   "Morning Star",
+   "Daily Record",
+   "Sunday Mail",
+   [
+    "The Herald",
+    "Herald",
+    "Glasgow Herald"
+   ],
+   [
+    "The Scotsman",
+    "Scotsman"
+   ],
+   "Scotland on Sunday",
+   "The National",
+   "Sunday Post",
+   "Belfast Telegraph",
+   "Irish News",
+   [
+    "News Letter",
+    "Belfast News Letter"
+   ],
+   "Western Mail",
+   "Racing Post",
+   [
+    "The New European",
+    "New European"
+   ],
+   [
+    "Sunday Sport",
+    "Daily Sport"
+   ],
+   "News of the World",
+   "Today",
+   "Daily Herald",
+   "News Chronicle",
+   "Daily Sketch",
+   "The European",
+   "Sunday Correspondent",
+   "Sporting Life",
+   "Sunday Herald",
+   [
+    "The Sunday Business",
+    "Sunday Business"
+   ],
+   "Daily Worker",
+   [
+    "The Jewish Chronicle",
+    "Jewish Chronicle"
+   ],
+   [
+    "The Voice",
+    "Voice"
+   ],
+   "Eastern Eye",
+   "Morning Post",
+   "Daily Chronicle",
+   "Reynolds News",
+   "Sunday Dispatch",
+   "Sunday Pictorial",
+   "Sunday Chronicle",
+   "Empire News",
+   "News on Sunday"
+  ],
+  "reject": [
+   "Evening Standard",
+   "London Standard",
+   "Standard",
+   "Manchester Evening News",
+   "Yorkshire Post",
+   "Liverpool Echo",
+   "City AM",
+   "The Economist",
+   "Private Eye",
+   "New York Times",
+   "Washington Post",
+   "Daily Planet",
+   "Daily Prophet",
+   "Beano"
+  ],
+  "knowable": 5,
+  "topShare": 0.35,
+  "ease": 54,
+  "explanation": "The Sun, Daily Mail, The Times, The Guardian, The Telegraph, the Mirror, Metro and the i all count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_newspapers_in_the_United_Kingdom",
+   "https://www.abc.org.uk/"
+  ],
+  "completeness": "near-complete: all current UK national dailies and Sundays (including Scotland/NI/Wales nationals and the online-only Independent) plus famous defunct titles. London's Standard and city papers rejected as regional; magazines rejected."
+ },
+ {
+  "prompt": "A job title ending in '-ician'",
+  "category": "everyday life",
+  "answers": [
+   "Electrician",
+   "Magician",
+   "Musician",
+   "Politician",
+   "Mathematician",
+   "Technician",
+   "Optician",
+   "Physician",
+   [
+    "Paediatrician",
+    "Pediatrician"
+   ],
+   "Beautician",
+   [
+    "Dietician",
+    "Dietitian"
+   ],
+   "Statistician",
+   "Clinician",
+   "Logician",
+   "Mortician",
+   "Academician",
+   "Obstetrician",
+   "Geriatrician",
+   "Phonetician",
+   "Theoretician",
+   "Tactician",
+   "Rhetorician",
+   "Cosmetician",
+   [
+    "Aesthetician",
+    "Esthetician"
+   ],
+   "Diagnostician",
+   "Dialectician",
+   "Metaphysician",
+   "Mechanician",
+   "Arithmetician",
+   "Geometrician",
+   "Logistician",
+   "Econometrician",
+   "Psychometrician",
+   "Biostatistician",
+   "Informatician",
+   "Patrician",
+   "Practician",
+   "Semiotician",
+   "Acoustician",
+   "Ballistician",
+   "Pyrotechnician",
+   "Syntactician"
+  ],
+  "reject": [
+   "Electricity",
+   "Magic",
+   "Music",
+   "Politics",
+   "Physicist",
+   "Chemist",
+   "Dentist",
+   "Pharmacist",
+   "Plumber",
+   "Optometrist"
+  ],
+  "knowable": 5,
+  "topShare": 0.3,
+  "ease": 55,
+  "explanation": "Electrician, magician, musician, politician, mathematician, technician, optician and physician all end in -ician.",
+  "sources": [
+   "https://www.merriam-webster.com/wordfinder/classic/ends/all/-1/ician/1",
+   "https://en.wikipedia.org/wiki/-ician"
+  ],
+  "completeness": "near-complete: built from dictionary word lists ending in -ician; rare coinages may be missing. Patrician accepted though more a rank than a job."
+ },
+ {
+  "prompt": "A UK charity with shops on the high street",
+  "category": "everyday life",
+  "answers": [
+   "Oxfam",
+   [
+    "British Heart Foundation",
+    "BHF"
+   ],
+   [
+    "Cancer Research UK",
+    "Cancer Research",
+    "CRUK"
+   ],
+   [
+    "Barnardo's",
+    "Barnardos"
+   ],
+   "Sue Ryder",
+   "Scope",
+   [
+    "Age UK",
+    "Help the Aged",
+    "Age Concern"
+   ],
+   "Marie Curie",
+   [
+    "British Red Cross",
+    "Red Cross"
+   ],
+   "Mind",
+   [
+    "Salvation Army",
+    "Sally Army",
+    "SA Trading"
+   ],
+   "Shelter",
+   "Cats Protection",
+   "Blue Cross",
+   "RSPCA",
+   "PDSA",
+   "Dogs Trust",
+   "Save the Children",
+   [
+    "Air Ambulance",
+    "Air Ambulance Service"
+   ],
+   "YMCA",
+   "Sense",
+   "Emmaus",
+   [
+    "St Vincent de Paul",
+    "Vincent's",
+    "SVP"
+   ],
+   "TRAID",
+   "FARA",
+   "Mencap",
+   [
+    "Macmillan",
+    "Macmillan Cancer Support"
+   ],
+   "DEBRA",
+   "NSPCC",
+   [
+    "Royal British Legion",
+    "British Legion",
+    "Poppy shop"
+   ],
+   "Crisis",
+   [
+    "Children's Society",
+    "The Children's Society"
+   ],
+   "Action for Children",
+   [
+    "Tenovus",
+    "Tenovus Cancer Care"
+   ],
+   [
+    "Chest Heart & Stroke Scotland",
+    "CHSS"
+   ],
+   "Bernardo's",
+   [
+    "Hospice",
+    "Local hospice",
+    "Hospice shop"
+   ],
+   "St Christopher's Hospice",
+   "St Luke's Hospice",
+   "St Ann's Hospice",
+   "St Catherine's Hospice",
+   "St Peter's Hospice",
+   "St Michael's Hospice",
+   "St Barnabas Hospice",
+   "St Wilfrid's Hospice",
+   "Martin House",
+   "Demelza",
+   "Acorns",
+   "Naomi House",
+   "Shooting Star",
+   "Helen & Douglas House",
+   "Keech Hospice",
+   "Rennie Grove",
+   "Princess Alice Hospice",
+   "Pilgrims Hospice",
+   "Ellenor",
+   "Severn Hospice",
+   "Ashgate Hospice",
+   "Rowcroft",
+   "Thames Hospice",
+   "Prospect Hospice",
+   "Hospiscare",
+   "Julia's House",
+   "Children's Hospice South West",
+   [
+    "Great Ormond Street",
+    "GOSH"
+   ],
+   "Teenage Cancer Trust",
+   "Animal Welfare Trust",
+   "Wood Green",
+   [
+    "Battersea",
+    "Battersea Dogs & Cats Home"
+   ],
+   "Woodgreen",
+   "Alzheimer's Society",
+   "Leonard Cheshire",
+   "Whizz-Kidz",
+   "Action Cancer",
+   "Sightsavers",
+   "Guide Dogs",
+   "RNIB",
+   "RNLI",
+   "Christian Aid",
+   "CAFOD",
+   "Tearfund",
+   "Islamic Relief",
+   "Muslim Aid",
+   "Shaw Trust",
+   "Heart Research UK",
+   "Bliss",
+   [
+    "British Lung Foundation",
+    "Asthma + Lung UK"
+   ],
+   "Kidney Care UK",
+   "Prostate Cancer UK",
+   "Breast Cancer Now",
+   "Cancer Research Wales",
+   "Little Havens",
+   "Havens Hospices",
+   [
+    "EACH",
+    "East Anglia's Children's Hospices"
+   ],
+   "Rainbows",
+   "Claire House",
+   "Zoe's Place",
+   "Francis House",
+   "Bluebell Wood",
+   "Derian House"
+  ],
+  "reject": [
+   "Cash Converters",
+   "CEX",
+   "CeX",
+   "Poundland",
+   "TK Maxx",
+   "Children in Need",
+   "Comic Relief",
+   "Red Nose Day",
+   "UNICEF",
+   "WWF",
+   "Greenpeace",
+   "Amnesty"
+  ],
+  "knowable": 4,
+  "topShare": 0.35,
+  "ease": 52,
+  "explanation": "Oxfam, British Heart Foundation, Cancer Research UK, Barnardo's, Sue Ryder, Scope, Age UK and the Red Cross all run high-street shops.",
+  "sources": [
+   "https://www.charityretail.org.uk/",
+   "https://en.wikipedia.org/wiki/Charity_shop#United_Kingdom"
+  ],
+  "completeness": "near-complete: national chains with shop estates per the Charity Retail Association plus large hospice and children's-hospice chains; hundreds of local hospices run shops, so 'Hospice' alone is accepted but an unlisted local hospice name could be missed. Charities without shops (Comic Relief, UNICEF, WWF) rejected."
+ },
+ {
+  "prompt": "A UK shop chain with '&' in its name",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Marks & Spencer",
+    "M&S",
+    "Marks and Spencer",
+    "M and S",
+    "Marks & Sparks"
+   ],
+   [
+    "B&Q",
+    "B and Q"
+   ],
+   [
+    "B&M",
+    "B and M",
+    "B&M Bargains"
+   ],
+   [
+    "H&M",
+    "H and M",
+    "Hennes & Mauritz"
+   ],
+   [
+    "Holland & Barrett",
+    "Holland and Barrett"
+   ],
+   [
+    "Mamas & Papas",
+    "Mamas and Papas"
+   ],
+   [
+    "Fortnum & Mason",
+    "Fortnum and Mason"
+   ],
+   [
+    "Russell & Bromley",
+    "Russell and Bromley"
+   ],
+   [
+    "Jack & Jones",
+    "Jack and Jones"
+   ],
+   [
+    "Abercrombie & Fitch",
+    "A&F",
+    "Abercrombie and Fitch"
+   ],
+   [
+    "Barker & Stonehouse",
+    "Barker and Stonehouse"
+   ],
+   [
+    "Gieves & Hawkes",
+    "Gieves and Hawkes"
+   ],
+   [
+    "& Other Stories",
+    "Other Stories",
+    "And Other Stories"
+   ],
+   [
+    "Pep&Co",
+    "Pep and Co",
+    "Pep & Co"
+   ],
+   [
+    "Berry Bros. & Rudd",
+    "Berry Bros",
+    "Berry Brothers and Rudd"
+   ],
+   [
+    "H&T",
+    "H&T Pawnbrokers",
+    "Harvey & Thompson"
+   ],
+   "Crabtree & Evelyn",
+   [
+    "Ben & Jerry's",
+    "Ben and Jerry's"
+   ],
+   [
+    "Frankie & Benny's",
+    "Frankie and Benny's"
+   ],
+   "Miller & Carter",
+   [
+    "Mappin & Webb",
+    "Mappin and Webb"
+   ],
+   [
+    "Feather & Black",
+    "Feather and Black"
+   ],
+   "Cox & Cox",
+   [
+    "Charles & Keith",
+    "Charles and Keith"
+   ],
+   [
+    "Bang & Olufsen",
+    "B&O"
+   ],
+   "Turnbull & Asser",
+   "Ede & Ravenscroft",
+   [
+    "Lock & Co",
+    "Lock & Co Hatters"
+   ],
+   [
+    "Tiffany & Co",
+    "Tiffany"
+   ],
+   [
+    "Dolce & Gabbana",
+    "D&G"
+   ],
+   [
+    "Coutts & Co",
+    "Coutts"
+   ],
+   "Strutt & Parker",
+   "Hall & Woodhouse",
+   [
+    "Heal's",
+    "Heal & Son"
+   ],
+   [
+    "Monsoon Accessorize",
+    "Monsoon & Accessorize"
+   ],
+   [
+    "P&O",
+    "P&O Ferries"
+   ],
+   "C&A",
+   [
+    "John Lewis & Partners",
+    "John Lewis"
+   ],
+   [
+    "Waitrose & Partners",
+    "Waitrose"
+   ],
+   "Dickins & Jones",
+   "Swan & Edgar",
+   "Marshall & Snelgrove",
+   "Derry & Toms",
+   "Bourne & Hollingsworth",
+   "Garrard & Co",
+   [
+    "Asprey & Co",
+    "Asprey"
+   ],
+   "Paxton & Whitfield",
+   "Truefitt & Hill",
+   "Bettys & Taylors",
+   [
+    "Joe & the Juice",
+    "Joe and the Juice"
+   ],
+   "Smith & Wollensky",
+   "Hotel du Vin & Bistro"
+  ],
+  "reject": [
+   "Marks",
+   "Spencer",
+   "Tesco",
+   "Boots",
+   "Next",
+   "Zara",
+   "Argos",
+   "Primark"
+  ],
+  "knowable": 4,
+  "topShare": 0.35,
+  "ease": 48,
+  "explanation": "M&S, B&Q, B&M, H&M, Holland & Barrett, Mamas & Papas and Fortnum & Mason all have '&' in their names.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marks_%26_Spencer",
+   "https://en.wikipedia.org/wiki/B%26Q",
+   "https://en.wikipedia.org/wiki/B%26M",
+   "https://en.wikipedia.org/wiki/H%26M",
+   "https://en.wikipedia.org/wiki/Holland_%26_Barrett"
+  ],
+  "completeness": "near-complete: any business with '&' could count; the list covers UK retail, department-store, food and drink chains with '&' in the trading name, including famous closed ones (C&A, Dickins & Jones). Brands that are not shop chains (Black & Decker, Johnson & Johnson) are mostly left out, so an unusual true answer could be missed."
+ },
+ {
+  "prompt": "A mainline railway terminus in London",
+  "category": "everyday life",
+  "answers": [
+   [
+    "King's Cross",
+    "Kings Cross",
+    "London King's Cross"
+   ],
+   [
+    "St Pancras",
+    "St Pancras International",
+    "Saint Pancras"
+   ],
+   "Euston",
+   "Paddington",
+   [
+    "Victoria",
+    "London Victoria"
+   ],
+   [
+    "Waterloo",
+    "London Waterloo"
+   ],
+   [
+    "Liverpool Street",
+    "Liverpool St"
+   ],
+   "London Bridge",
+   "Charing Cross",
+   "Cannon Street",
+   "Fenchurch Street",
+   "Marylebone",
+   "Moorgate",
+   [
+    "Blackfriars",
+    "London Blackfriars"
+   ],
+   "Waterloo East",
+   "Broad Street",
+   "Holborn Viaduct",
+   "Bishopsgate",
+   "Nine Elms",
+   "Waterloo International"
+  ],
+  "reject": [
+   "Stratford",
+   "Clapham Junction",
+   "Liverpool Lime Street",
+   "Lime Street",
+   "Heathrow",
+   "Gatwick",
+   "Bank",
+   "Oxford Circus",
+   "Piccadilly",
+   "Westminster",
+   "Baker Street",
+   "Old Street"
+  ],
+  "knowable": 4,
+  "topShare": 0.35,
+  "ease": 45,
+  "explanation": "The 14 London termini include King's Cross, St Pancras, Euston, Paddington, Victoria, Waterloo and Liverpool Street.",
+  "sources": [
+   "https://www.networkrail.co.uk/communities/passengers/our-stations/",
+   "https://en.wikipedia.org/wiki/London_station_group"
+  ],
+  "completeness": "complete: Network Rail's 14 London termini (the London station group, including Moorgate and Blackfriars) plus closed former termini (Broad Street, Holborn Viaduct, Bishopsgate, Nine Elms) accepted."
+ },
+ {
+  "prompt": "A gift in 'The Twelve Days of Christmas'",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Partridge in a pear tree",
+    "Partridge",
+    "Pear tree"
+   ],
+   [
+    "Turtle doves",
+    "Turtle dove",
+    "Doves"
+   ],
+   [
+    "French hens",
+    "Hens"
+   ],
+   [
+    "Calling birds",
+    "Colly birds",
+    "Collie birds"
+   ],
+   [
+    "Gold rings",
+    "Golden rings",
+    "Five gold rings",
+    "Rings"
+   ],
+   [
+    "Geese a-laying",
+    "Geese",
+    "Geese laying"
+   ],
+   [
+    "Swans a-swimming",
+    "Swans",
+    "Swans swimming"
+   ],
+   [
+    "Maids a-milking",
+    "Maids",
+    "Milkmaids",
+    "Maids milking"
+   ],
+   [
+    "Ladies dancing",
+    "Ladies"
+   ],
+   [
+    "Lords a-leaping",
+    "Lords",
+    "Lords leaping"
+   ],
+   [
+    "Pipers piping",
+    "Pipers"
+   ],
+   [
+    "Drummers drumming",
+    "Drummers"
+   ]
+  ],
+  "reject": [
+   "Reindeer",
+   "Elves",
+   "Snowmen",
+   "Bells",
+   "Angels",
+   "Wise men"
+  ],
+  "knowable": 4,
+  "topShare": 0.4,
+  "ease": 45,
+  "explanation": "From a partridge in a pear tree, two turtle doves and five gold rings up to twelve drummers drumming.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Twelve_Days_of_Christmas_(song)"
+  ],
+  "completeness": "complete: all twelve gifts, with the older 'colly birds' and 'golden rings' variants."
+ },
+ {
+  "prompt": "A rank of the British peerage",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Duke",
+    "Duchess"
+   ],
+   [
+    "Marquess",
+    "Marquis",
+    "Marchioness"
+   ],
+   [
+    "Earl",
+    "Countess"
+   ],
+   [
+    "Viscount",
+    "Viscountess"
+   ],
+   [
+    "Baron",
+    "Baroness"
+   ]
+  ],
+  "reject": [
+   "Count",
+   "Lord",
+   "Lady",
+   "Knight",
+   "Prince",
+   "Princess",
+   "King",
+   "Queen",
+   "Baronet",
+   "Sir",
+   "Dame",
+   "Squire",
+   "Esquire",
+   "Archduke",
+   "Grand Duke",
+   "Laird",
+   "Peer"
+  ],
+  "knowable": 3,
+  "topShare": 0.45,
+  "ease": 42,
+  "explanation": "Five ranks: duke, marquess, earl, viscount and baron.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peerages_in_the_United_Kingdom",
+   "https://www.parliament.uk/about/mps-and-lords/about-lords/lords-types/"
+  ],
+  "completeness": "complete: the five ranks; female equivalents accepted. Count rejected (continental title; the British equivalent is earl)."
+ },
+ {
+  "prompt": "A part of a church building",
+  "category": "everyday life",
+  "answers": [
+   "Nave",
+   "Altar",
+   "Aisle",
+   "Pulpit",
+   "Font",
+   "Chancel",
+   "Transept",
+   "Apse",
+   "Crypt",
+   "Spire",
+   "Steeple",
+   [
+    "Tower",
+    "Bell tower",
+    "Church tower"
+   ],
+   [
+    "Belfry",
+    "Bells"
+   ],
+   [
+    "Vestry",
+    "Sacristy"
+   ],
+   [
+    "Choir",
+    "Quire",
+    "Choir stalls"
+   ],
+   "Lectern",
+   [
+    "Pew",
+    "Pews"
+   ],
+   "Porch",
+   "Narthex",
+   "Cloister",
+   [
+    "Chapel",
+    "Lady Chapel",
+    "Side chapel"
+   ],
+   "Sanctuary",
+   [
+    "Rood screen",
+    "Rood",
+    "Chancel screen"
+   ],
+   [
+    "Lychgate",
+    "Lych gate"
+   ],
+   "Gargoyle",
+   [
+    "Buttress",
+    "Flying buttress"
+   ],
+   [
+    "Stained glass",
+    "Stained glass window",
+    "Window",
+    "Rose window"
+   ],
+   [
+    "Organ",
+    "Organ loft"
+   ],
+   [
+    "Gallery",
+    "Loft"
+   ],
+   "Chantry",
+   "Ambulatory",
+   "Clerestory",
+   "Triforium",
+   [
+    "Vault",
+    "Vaulting",
+    "Ceiling"
+   ],
+   [
+    "Arch",
+    "Arches"
+   ],
+   [
+    "Column",
+    "Pillar",
+    "Pier"
+   ],
+   [
+    "Baptistery",
+    "Baptistry"
+   ],
+   "Tabernacle",
+   [
+    "Reredos",
+    "Altarpiece"
+   ],
+   [
+    "Communion rail",
+    "Altar rail"
+   ],
+   [
+    "Churchyard",
+    "Graveyard"
+   ],
+   "Dome",
+   "Cupola",
+   [
+    "Weathervane",
+    "Weathercock"
+   ],
+   "Clock",
+   [
+    "Door",
+    "West door"
+   ],
+   [
+    "Hassock",
+    "Kneeler"
+   ],
+   "Crossing",
+   "Undercroft",
+   "Chapter house",
+   "Presbytery",
+   [
+    "Squint",
+    "Hagioscope"
+   ],
+   "Sedilia",
+   "Piscina",
+   "Misericord",
+   "Corbel",
+   "Spandrel",
+   "Pinnacle",
+   "Finial",
+   "Lantern",
+   "Font cover",
+   [
+    "Candles",
+    "Candlestick"
+   ],
+   [
+    "Cross",
+    "Crucifix"
+   ],
+   "Confessional",
+   [
+    "Holy water stoup",
+    "Stoup"
+   ],
+   "Stations of the Cross",
+   "Icon",
+   [
+    "Memorial",
+    "Plaque",
+    "Tomb"
+   ],
+   "Ringing chamber",
+   "Tympanum",
+   "Mullion",
+   "Tracery",
+   "Rib",
+   "Boss",
+   "Sanctuary lamp",
+   [
+    "Bishop's throne",
+    "Cathedra"
+   ],
+   "Choir screen",
+   [
+    "Galilee",
+    "Galilee porch"
+   ],
+   "Westwork",
+   "Aumbry",
+   "Credence table",
+   "Pulpitum",
+   "Retrochoir",
+   "Bema",
+   "Iconostasis"
+  ],
+  "reject": [
+   "Minaret",
+   "Mihrab",
+   "Mosque",
+   "Synagogue",
+   "Temple",
+   "Bible",
+   "Vicar",
+   "Priest",
+   "Hymn",
+   "Prayer"
+  ],
+  "knowable": 5,
+  "topShare": 0.3,
+  "ease": 44,
+  "explanation": "Nave, altar, aisle, pulpit, font, spire, crypt, transept and pews are all parts of a church.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Church_architecture",
+   "https://en.wikipedia.org/wiki/Glossary_of_architecture"
+  ],
+  "completeness": "near-complete: structural parts plus fixed furnishings, from Wikipedia's church architecture articles and glossary. People and books rejected."
+ },
+ {
+  "prompt": "A tax or duty in the UK today",
+  "category": "everyday life",
+  "answers": [
+   "Income tax",
+   [
+    "VAT",
+    "Value added tax"
+   ],
+   [
+    "National Insurance",
+    "NI",
+    "National Insurance contributions",
+    "NICs"
+   ],
+   "Council tax",
+   [
+    "Inheritance tax",
+    "Death duty",
+    "Death duties"
+   ],
+   [
+    "Capital gains tax",
+    "CGT"
+   ],
+   "Corporation tax",
+   [
+    "Stamp duty",
+    "Stamp duty land tax",
+    "SDLT",
+    "Land and buildings transaction tax",
+    "LBTT",
+    "Land transaction tax"
+   ],
+   "Stamp duty reserve tax",
+   [
+    "Fuel duty",
+    "Petrol tax",
+    "Petrol duty",
+    "Hydrocarbon oil duty"
+   ],
+   [
+    "Alcohol duty",
+    "Beer duty",
+    "Wine duty",
+    "Spirits duty",
+    "Cider duty"
+   ],
+   [
+    "Tobacco duty",
+    "Cigarette tax"
+   ],
+   [
+    "Air passenger duty",
+    "APD"
+   ],
+   [
+    "Vehicle excise duty",
+    "Road tax",
+    "Car tax",
+    "VED"
+   ],
+   [
+    "Business rates",
+    "Rates",
+    "Non-domestic rates"
+   ],
+   [
+    "Sugar tax",
+    "Soft Drinks Industry Levy",
+    "Soft drinks levy"
+   ],
+   "Landfill tax",
+   "Insurance premium tax",
+   "Apprenticeship levy",
+   [
+    "Bank levy",
+    "Bank surcharge"
+   ],
+   "Digital services tax",
+   "Climate change levy",
+   [
+    "Gambling duty",
+    "Betting duty",
+    "General betting duty",
+    "Gaming duty",
+    "Remote gaming duty",
+    "Machine games duty",
+    "Bingo duty",
+    "Lottery duty"
+   ],
+   [
+    "Plastic packaging tax",
+    "Plastic tax"
+   ],
+   [
+    "Energy Profits Levy",
+    "Windfall tax"
+   ],
+   [
+    "Annual tax on enveloped dwellings",
+    "ATED"
+   ],
+   "Aggregates levy",
+   [
+    "Customs duty",
+    "Import duty",
+    "Tariff",
+    "Tariffs"
+   ],
+   "Electricity generator levy",
+   "Economic crime levy",
+   "Residential property developer tax",
+   [
+    "Vaping products duty",
+    "Vape tax",
+    "Vaping duty"
+   ],
+   [
+    "Tourist tax",
+    "Visitor levy",
+    "Tourism tax"
+   ],
+   [
+    "TV licence",
+    "Licence fee",
+    "TV licence fee"
+   ],
+   "Excise duty",
+   "Diverted profits tax",
+   "Petroleum revenue tax",
+   [
+    "Pillar Two",
+    "Multinational top-up tax",
+    "Domestic top-up tax"
+   ],
+   "High income child benefit charge",
+   "Dividend tax"
+  ],
+  "reject": [
+   "Poll tax",
+   "Community charge",
+   "Window tax",
+   "Bedroom tax",
+   "Tithe",
+   "Ship money",
+   "Hat tax",
+   "Sales tax",
+   "Mansion tax",
+   "Wealth tax",
+   "Fine"
+  ],
+  "knowable": 4,
+  "topShare": 0.35,
+  "ease": 40,
+  "explanation": "Income tax, VAT, National Insurance, council tax, stamp duty, fuel duty, road tax and the sugar tax all count.",
+  "sources": [
+   "https://www.gov.uk/browse/tax",
+   "https://www.gov.uk/government/collections/hmrc-tax-and-duty-rates",
+   "https://www.gov.uk/government/publications/vaping-products-duty"
+  ],
+  "completeness": "near-complete: every HMRC-administered tax and duty plus local and devolved taxes; the TV licence fee accepted (ONS classifies it as a tax); Vaping Products Duty (from 1 Oct 2026) and Scottish/Welsh visitor levies accepted; abolished taxes (poll tax, window tax) and nicknames for non-taxes (bedroom tax, a benefit cut) rejected."
+ },
+ {
+  "prompt": "A Jewish festival or holy day",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Hanukkah",
+    "Chanukah",
+    "Hanukah",
+    "Chanukkah",
+    "Festival of Lights"
+   ],
+   [
+    "Passover",
+    "Pesach",
+    "Pesah"
+   ],
+   [
+    "Yom Kippur",
+    "Day of Atonement"
+   ],
+   [
+    "Rosh Hashanah",
+    "Rosh Hashana",
+    "Jewish New Year"
+   ],
+   "Purim",
+   [
+    "Sukkot",
+    "Succot",
+    "Sukkos",
+    "Tabernacles",
+    "Feast of Tabernacles"
+   ],
+   [
+    "Shavuot",
+    "Shavuos",
+    "Feast of Weeks",
+    "Pentecost (Jewish)"
+   ],
+   [
+    "Simchat Torah",
+    "Simchas Torah"
+   ],
+   "Shemini Atzeret",
+   [
+    "Tu BiShvat",
+    "Tu B'Shevat"
+   ],
+   [
+    "Tisha B'Av",
+    "Tisha BeAv"
+   ],
+   [
+    "Lag BaOmer",
+    "Lag B'Omer"
+   ],
+   [
+    "Shabbat",
+    "Sabbath",
+    "Shabbos"
+   ],
+   "Rosh Chodesh",
+   "Hoshana Rabbah",
+   "Pesach Sheni",
+   "Tu B'Av",
+   [
+    "Fast of Esther",
+    "Ta'anit Esther"
+   ],
+   "Fast of Gedaliah",
+   [
+    "Tenth of Tevet",
+    "Asarah B'Tevet"
+   ],
+   [
+    "Seventeenth of Tammuz",
+    "17th of Tammuz"
+   ],
+   [
+    "Yom HaShoah",
+    "Holocaust Remembrance Day"
+   ],
+   [
+    "High Holy Days",
+    "High Holidays",
+    "Days of Awe"
+   ],
+   "Selichot",
+   "Yom Kippur Katan"
+  ],
+  "reject": [
+   "Bar mitzvah",
+   "Bat mitzvah",
+   "Kwanzaa",
+   "Diwali",
+   "Eid",
+   "Ramadan",
+   "Easter",
+   "Christmas",
+   "Vaisakhi",
+   "Holi",
+   "Seder",
+   "Kosher",
+   "Torah"
+  ],
+  "knowable": 3,
+  "topShare": 0.5,
+  "ease": 38,
+  "explanation": "Hanukkah, Passover, Yom Kippur, Rosh Hashanah, Purim, Sukkot and Shavuot are all Jewish festivals.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jewish_holidays",
+   "https://www.bbc.co.uk/religion/religions/judaism/holydays/"
+  ],
+  "completeness": "complete for biblical, rabbinic and minor holy days and fasts (per Wikipedia's Jewish holidays). Ceremonies (bar mitzvah) and the Seder meal rejected. Israeli civic days not listed, to keep it non-political."
+ },
+ {
+  "prompt": "A medical specialist whose title ends '-ologist'",
+  "category": "everyday life",
+  "answers": [
+   "Cardiologist",
+   "Neurologist",
+   "Dermatologist",
+   "Oncologist",
+   "Radiologist",
+   [
+    "Gynaecologist",
+    "Gynecologist"
+   ],
+   [
+    "Ophthalmologist",
+    "Opthalmologist"
+   ],
+   "Urologist",
+   [
+    "Haematologist",
+    "Hematologist"
+   ],
+   "Pathologist",
+   "Histopathologist",
+   "Rheumatologist",
+   "Gastroenterologist",
+   "Endocrinologist",
+   "Nephrologist",
+   "Immunologist",
+   [
+    "Anaesthesiologist",
+    "Anesthesiologist"
+   ],
+   "Audiologist",
+   "Psychologist",
+   "Neonatologist",
+   "Virologist",
+   "Microbiologist",
+   "Toxicologist",
+   "Epidemiologist",
+   "Pulmonologist",
+   [
+    "Otolaryngologist",
+    "Otorhinolaryngologist"
+   ],
+   "Rhinologist",
+   "Laryngologist",
+   "Otologist",
+   "Cytologist",
+   "Venereologist",
+   "Gerontologist",
+   "Proctologist",
+   "Andrologist",
+   "Hepatologist",
+   "Neuroradiologist",
+   "Trichologist",
+   "Phlebologist",
+   "Angiologist",
+   "Perinatologist",
+   "Pharmacologist",
+   "Physiologist",
+   "Embryologist",
+   "Serologist",
+   "Odontologist",
+   "Periodontologist",
+   "Parasitologist",
+   "Bacteriologist",
+   "Allergologist",
+   "Diabetologist",
+   "Infectiologist",
+   "Traumatologist",
+   "Sexologist",
+   "Neuropsychologist",
+   "Neuropathologist",
+   "Dermatopathologist",
+   "Haemato-oncologist",
+   "Cardiac electrophysiologist",
+   "Electrophysiologist",
+   "Reflexologist",
+   "Psychopharmacologist",
+   "Hematopathologist",
+   "Somnologist",
+   "Gynaecological oncologist",
+   "Neurotologist"
+  ],
+  "reject": [
+   "Geologist",
+   "Zoologist",
+   "Archaeologist",
+   "Astrologist",
+   "Meteorologist",
+   "Sociologist",
+   "Ecologist",
+   "Psychiatrist",
+   "Paediatrician",
+   "Dentist",
+   "Orthodontist",
+   "Podiatrist",
+   "Ornithologist",
+   "Entomologist",
+   "Seismologist",
+   "Volcanologist",
+   "Theologist",
+   "Criminologist",
+   "Biologist",
+   "Mycologist"
+  ],
+  "knowable": 4,
+  "topShare": 0.3,
+  "ease": 35,
+  "explanation": "Cardiologist (heart), neurologist (brain), dermatologist (skin), oncologist (cancer) and radiologist (scans) all count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Medical_specialty",
+   "https://www.healthcareers.nhs.uk/explore-roles/doctors/roles-doctors"
+  ],
+  "completeness": "near-complete: every -ologist specialty in NHS doctor roles and Wikipedia's Medical specialty list, plus allied health -ologists (audiologist, psychologist, trichologist). Non-medical -ologists (geologist, zoologist, biologist) rejected; psychiatrist rejected because it ends -iatrist."
+ },
+ {
+  "prompt": "A material for a traditional wedding anniversary",
+  "category": "everyday life",
+  "answers": [
+   "Paper",
+   "Cotton",
+   "Leather",
+   "Linen",
+   "Fruit",
+   "Flowers",
+   "Wood",
+   "Sugar",
+   "Iron",
+   "Wool",
+   "Copper",
+   "Bronze",
+   "Pottery",
+   "Willow",
+   "Tin",
+   [
+    "Aluminium",
+    "Aluminum"
+   ],
+   "Steel",
+   "Silk",
+   "Lace",
+   "Ivory",
+   "Crystal",
+   "Glass",
+   "China",
+   "Porcelain",
+   "Silver",
+   "Pearl",
+   "Coral",
+   "Jade",
+   "Ruby",
+   "Sapphire",
+   "Gold",
+   "Emerald",
+   "Diamond",
+   "Blue sapphire",
+   "Platinum",
+   "Oak",
+   "Candy",
+   [
+    "Desk set",
+    "Clocks",
+    "Clock",
+    "Watches"
+   ]
+  ],
+  "reject": [
+   "Titanium",
+   "Rubber",
+   "Concrete",
+   "Chocolate",
+   "Cash"
+  ],
+  "knowable": 4,
+  "topShare": 0.35,
+  "ease": 38,
+  "explanation": "Paper is the 1st, then cotton, leather... silver is the 25th, ruby the 40th, gold the 50th and diamond the 60th.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wedding_anniversary",
+   "https://www.hallmark.co.uk/"
+  ],
+  "completeness": "near-complete: UK and US traditional and modern lists differ and vary by source; every material on Wikipedia's anniversary table is accepted, plus common gemstone variants. Gameable by guessing 'gold' (wrong guesses are free), so ease is set a little higher than recall alone would suggest."
+ },
+ {
+  "prompt": "A note length in music (British or US name)",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Crotchet",
+    "Quarter note"
+   ],
+   [
+    "Quaver",
+    "Eighth note"
+   ],
+   [
+    "Minim",
+    "Half note"
+   ],
+   [
+    "Semibreve",
+    "Whole note"
+   ],
+   [
+    "Semiquaver",
+    "Sixteenth note"
+   ],
+   [
+    "Breve",
+    "Double whole note"
+   ],
+   [
+    "Demisemiquaver",
+    "Thirty-second note",
+    "32nd note"
+   ],
+   [
+    "Hemidemisemiquaver",
+    "Sixty-fourth note",
+    "64th note"
+   ],
+   [
+    "Semihemidemisemiquaver",
+    "Quasihemidemisemiquaver",
+    "Hundred twenty-eighth note",
+    "128th note"
+   ],
+   [
+    "Longa",
+    "Long",
+    "Quadruple whole note"
+   ],
+   [
+    "Maxima",
+    "Large",
+    "Octuple whole note"
+   ],
+   [
+    "Dotted crotchet",
+    "Dotted quarter note"
+   ],
+   [
+    "Dotted minim",
+    "Dotted half note"
+   ],
+   [
+    "Dotted quaver",
+    "Dotted eighth note"
+   ],
+   "Dotted semibreve",
+   [
+    "Triplet",
+    "Crotchet triplet",
+    "Quaver triplet"
+   ]
+  ],
+  "reject": [
+   "Rest",
+   "Sharp",
+   "Flat",
+   "Natural",
+   "Clef",
+   "Treble clef",
+   "Bass clef",
+   "Bar",
+   "Stave",
+   "Do",
+   "Re",
+   "Mi",
+   "Crotchety",
+   "Semitone",
+   "Tone",
+   "Octave",
+   "Chord",
+   "Beat",
+   "Tempo"
+  ],
+  "knowable": 3,
+  "topShare": 0.4,
+  "ease": 30,
+  "explanation": "Semibreve, minim, crotchet, quaver and semiquaver (whole, half, quarter, eighth and sixteenth notes).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Note_value",
+   "https://www.bbc.co.uk/bitesize/guides/zcbkcj6/revision/1"
+  ],
+  "completeness": "complete: all note values from maxima to the 128th note in British and US naming; dotted forms and triplets accepted."
+ },
+ {
+  "prompt": "A pre-decimal British coin other than the penny",
+  "category": "everyday life",
+  "answers": [
+   "Farthing",
+   [
+    "Halfpenny",
+    "Ha'penny",
+    "Half penny",
+    "Hapenny"
+   ],
+   [
+    "Threepence",
+    "Threepenny bit",
+    "Thruppence",
+    "Thrupenny bit",
+    "Thruppenny bit",
+    "Joey"
+   ],
+   [
+    "Sixpence",
+    "Tanner",
+    "Sixpenny bit"
+   ],
+   [
+    "Shilling",
+    "Bob"
+   ],
+   [
+    "Florin",
+    "Two shillings",
+    "Two bob",
+    "Two-shilling piece"
+   ],
+   [
+    "Half crown",
+    "Half a crown",
+    "Half-crown",
+    "Halfcrown"
+   ],
+   "Crown",
+   "Double florin",
+   "Sovereign",
+   "Half sovereign",
+   "Guinea",
+   "Half guinea",
+   [
+    "Groat",
+    "Fourpence",
+    "Fourpenny piece"
+   ],
+   "Half farthing",
+   "Third farthing",
+   "Quarter farthing",
+   [
+    "Twopence",
+    "Tuppence",
+    "Cartwheel twopence",
+    "Twopenny piece"
+   ],
+   "Noble",
+   "Angel",
+   "Unite",
+   "Laurel",
+   "Testoon",
+   [
+    "Two guineas",
+    "Five guineas"
+   ],
+   [
+    "Five pounds",
+    "Five-pound coin",
+    "Two pounds",
+    "Two-pound coin",
+    "Double sovereign"
+   ],
+   "Maundy money",
+   [
+    "Ryal",
+    "Rose noble"
+   ],
+   "Half groat",
+   "Silver penny",
+   "Shilling piece",
+   "Quarter guinea",
+   "Third guinea",
+   "Spur ryal",
+   "Thistle crown",
+   "Britain crown",
+   "Halfpence",
+   [
+    "Copper",
+    "Coppers"
+   ]
+  ],
+  "reject": [
+   "Penny",
+   "Pound",
+   "Pound coin",
+   "Pence",
+   "Decimal",
+   "Cent",
+   "Doubloon",
+   "Ducat",
+   "Denarius",
+   "Sestertius",
+   "Mark",
+   "Euro",
+   "Dime",
+   "Nickel"
+  ],
+  "knowable": 3,
+  "topShare": 0.35,
+  "ease": 32,
+  "explanation": "Farthing, halfpenny, threepence, sixpence, shilling, florin, half crown, crown, sovereign and guinea.",
+  "sources": [
+   "https://www.royalmint.com/discover/uk-coins/coin-design-and-specifications/pre-decimal-coins/",
+   "https://en.wikipedia.org/wiki/Coins_of_the_pound_sterling",
+   "https://en.wikipedia.org/wiki/%C2%A3sd"
+  ],
+  "completeness": "near-complete: every coin of the 1816-1970 sterling system plus well-known earlier English coins (groat, noble, angel, unite) accepted. The penny is excluded by the prompt to stop a free guess; the 1983 pound coin rejected (decimal era)."
+ },
+ {
+  "prompt": "An award in the UK honours system",
+  "category": "everyday life",
+  "answers": [
+   [
+    "OBE",
+    "Officer of the Order of the British Empire"
+   ],
+   [
+    "MBE",
+    "Member of the Order of the British Empire"
+   ],
+   [
+    "CBE",
+    "Commander of the Order of the British Empire"
+   ],
+   [
+    "KBE",
+    "Knight Commander"
+   ],
+   [
+    "DBE",
+    "Dame Commander"
+   ],
+   [
+    "GBE",
+    "Knight Grand Cross"
+   ],
+   [
+    "BEM",
+    "British Empire Medal"
+   ],
+   [
+    "Knighthood",
+    "Knight",
+    "Knight Bachelor",
+    "Sir"
+   ],
+   [
+    "Damehood",
+    "Dame"
+   ],
+   [
+    "CH",
+    "Companion of Honour",
+    "Order of the Companions of Honour"
+   ],
+   [
+    "OM",
+    "Order of Merit"
+   ],
+   [
+    "Peerage",
+    "Life peerage",
+    "Life peer"
+   ],
+   [
+    "Order of the Garter",
+    "Garter",
+    "KG",
+    "LG"
+   ],
+   [
+    "Order of the Thistle",
+    "Thistle",
+    "KT"
+   ],
+   [
+    "Order of the Bath",
+    "CB",
+    "KCB",
+    "GCB"
+   ],
+   [
+    "Order of St Michael and St George",
+    "CMG",
+    "KCMG",
+    "GCMG"
+   ],
+   [
+    "Royal Victorian Order",
+    "MVO",
+    "LVO",
+    "CVO",
+    "KCVO",
+    "GCVO"
+   ],
+   [
+    "Royal Victorian Medal",
+    "RVM"
+   ],
+   "Royal Victorian Chain",
+   [
+    "Victoria Cross",
+    "VC"
+   ],
+   [
+    "George Cross",
+    "GC"
+   ],
+   [
+    "George Medal",
+    "GM"
+   ],
+   [
+    "Military Cross",
+    "MC"
+   ],
+   [
+    "Distinguished Service Order",
+    "DSO"
+   ],
+   [
+    "Distinguished Flying Cross",
+    "DFC"
+   ],
+   [
+    "Distinguished Service Cross",
+    "DSC"
+   ],
+   [
+    "Conspicuous Gallantry Cross",
+    "CGC"
+   ],
+   [
+    "King's Gallantry Medal",
+    "Queen's Gallantry Medal",
+    "KGM",
+    "QGM"
+   ],
+   [
+    "King's Police Medal",
+    "Queen's Police Medal",
+    "KPM",
+    "QPM"
+   ],
+   [
+    "King's Fire Service Medal",
+    "QFSM",
+    "KFSM"
+   ],
+   [
+    "King's Ambulance Service Medal",
+    "QAM",
+    "KAM"
+   ],
+   [
+    "Royal Red Cross",
+    "RRC",
+    "ARRC"
+   ],
+   "Polar Medal",
+   "Elizabeth Cross",
+   [
+    "Baronetcy",
+    "Baronet"
+   ],
+   [
+    "Imperial Service Order",
+    "ISO"
+   ],
+   [
+    "Air Force Cross",
+    "AFC"
+   ],
+   "Distinguished Flying Medal",
+   "Military Medal",
+   [
+    "King's Commendation",
+    "Queen's Commendation"
+   ],
+   "Mention in Despatches",
+   "Order of the Indian Empire",
+   "Order of the Star of India",
+   "Order of St Patrick",
+   "Royal Guelphic Order",
+   [
+    "King's Volunteer Reserves Medal",
+    "Queen's Volunteer Reserves Medal"
+   ]
+  ],
+  "reject": [
+   "PhD",
+   "Nobel Prize",
+   "Oscar",
+   "BAFTA",
+   "Freedom of the City",
+   "Pride of Britain",
+   "Knight of the Round Table",
+   "Duke",
+   "Earl",
+   "Baron"
+  ],
+  "knowable": 3,
+  "topShare": 0.4,
+  "ease": 30,
+  "explanation": "OBE, MBE, CBE, knighthood, damehood, BEM and Companion of Honour are the familiar ones.",
+  "sources": [
+   "https://www.gov.uk/honours/types-of-honours-and-awards",
+   "https://en.wikipedia.org/wiki/Orders,_decorations,_and_medals_of_the_United_Kingdom"
+  ],
+  "completeness": "near-complete: all current orders, grades and decorations (gov.uk types of honours plus Wikipedia's orders, decorations and medals list) including gallantry awards; life peerage accepted (it is conferred through honours lists) but hereditary peerage ranks (Duke, Earl) rejected to keep this distinct from the peerage question."
+ },
+ {
+  "prompt": "A UK government department (as of 2026)",
+  "category": "everyday life",
+  "answers": [
+   "Home Office",
+   [
+    "HM Treasury",
+    "Treasury",
+    "The Treasury",
+    "Exchequer"
+   ],
+   [
+    "Foreign, Commonwealth and Development Office",
+    "Foreign Office",
+    "FCDO",
+    "FCO",
+    "Foreign and Commonwealth Office",
+    "Department for International Development",
+    "DFID"
+   ],
+   [
+    "Ministry of Defence",
+    "MoD",
+    "Defence Ministry",
+    "Department of Defence"
+   ],
+   [
+    "Department for Education",
+    "DfE",
+    "Department of Education",
+    "Education Department"
+   ],
+   [
+    "Department of Health and Social Care",
+    "Department of Health",
+    "DHSC",
+    "Health Department",
+    "DoH"
+   ],
+   [
+    "Department for Work and Pensions",
+    "DWP",
+    "Department of Work and Pensions"
+   ],
+   [
+    "Ministry of Justice",
+    "MoJ",
+    "Justice Ministry",
+    "Department of Justice"
+   ],
+   [
+    "Department for Transport",
+    "DfT",
+    "Department of Transport",
+    "Transport Department"
+   ],
+   [
+    "Department for Environment, Food and Rural Affairs",
+    "DEFRA",
+    "Department for Environment",
+    "Department of the Environment"
+   ],
+   [
+    "Department for Energy Security and Net Zero",
+    "DESNZ",
+    "Department of Energy",
+    "Energy Department",
+    "Department for Energy"
+   ],
+   [
+    "Department for Business, Innovation, Science and Trade",
+    "Department for Business and Trade",
+    "DBT",
+    "Department for Science, Innovation and Technology",
+    "DSIT",
+    "Department for Business",
+    "Department of Trade",
+    "Department for Business, Energy and Industrial Strategy",
+    "BEIS",
+    "Department for International Trade",
+    "DIT",
+    "Board of Trade",
+    "Department of Business",
+    "Department for Science"
+   ],
+   [
+    "Department for Digital, Culture, Media and Sport",
+    "Department for Culture, Media and Sport",
+    "DCMS",
+    "Department of Culture",
+    "Culture Department"
+   ],
+   [
+    "Ministry of Housing, Communities and Local Government",
+    "MHCLG",
+    "Department for Levelling Up, Housing and Communities",
+    "DLUHC",
+    "Housing Ministry",
+    "Department for Communities and Local Government",
+    "DCLG"
+   ],
+   "Cabinet Office",
+   [
+    "Prime Minister's Office",
+    "Number 10",
+    "No 10",
+    "Downing Street",
+    "10 Downing Street"
+   ],
+   [
+    "Attorney General's Office",
+    "Attorney General"
+   ],
+   "Northern Ireland Office",
+   [
+    "Scotland Office",
+    "Scottish Office",
+    "Office of the Secretary of State for Scotland"
+   ],
+   [
+    "Wales Office",
+    "Welsh Office",
+    "Office of the Secretary of State for Wales"
+   ],
+   "Office of the Advocate General for Scotland",
+   "Office of the Leader of the House of Commons",
+   "Office of the Leader of the House of Lords",
+   [
+    "UK Export Finance",
+    "UKEF"
+   ],
+   [
+    "HM Revenue and Customs",
+    "HMRC",
+    "Inland Revenue",
+    "Revenue and Customs"
+   ],
+   "Ofsted",
+   "Ofqual",
+   "Ofgem",
+   "Ofwat",
+   [
+    "Crown Prosecution Service",
+    "CPS"
+   ],
+   "Charity Commission",
+   [
+    "Competition and Markets Authority",
+    "CMA"
+   ],
+   [
+    "Food Standards Agency",
+    "FSA"
+   ],
+   "Forestry Commission",
+   "Government Actuary's Department",
+   "Government Legal Department",
+   [
+    "HM Land Registry",
+    "Land Registry"
+   ],
+   "National Archives",
+   [
+    "National Crime Agency",
+    "NCA"
+   ],
+   [
+    "National Savings and Investments",
+    "NS&I"
+   ],
+   [
+    "Office of Rail and Road",
+    "ORR"
+   ],
+   [
+    "Serious Fraud Office",
+    "SFO"
+   ],
+   "Supreme Court",
+   [
+    "UK Statistics Authority",
+    "Office for National Statistics",
+    "ONS"
+   ]
+  ],
+  "reject": [
+   "NHS",
+   "DVLA",
+   "Parliament",
+   "House of Commons",
+   "House of Lords",
+   "Bank of England",
+   "BBC",
+   "Police",
+   "Met Police",
+   "MI5",
+   "MI6",
+   "GCHQ",
+   "Royal Mail",
+   "Department of Homeland Security",
+   "Pentagon",
+   "Home Department",
+   "Ministry of Magic",
+   "Jobcentre"
+  ],
+  "knowable": 4,
+  "topShare": 0.3,
+  "ease": 32,
+  "explanation": "The Home Office, the Treasury, the Foreign Office, the Ministry of Defence, the Department for Education and the Department of Health all count.",
+  "sources": [
+   "https://www.gov.uk/government/organisations",
+   "https://assets.publishing.service.gov.uk/media/6ad0eb6267af5c09d0479688/October_2026_-_List_of_Ministerial_Responsibilities.pdf"
+  ],
+  "completeness": "complete for the 24 ministerial and 20 non-ministerial departments on gov.uk/government/organisations (fetched 14 Dec 2026), with recent former names accepted as aliases (DBT, DSIT, BEIS, DCMS, DLUHC, DFID). Executive agencies (DVLA), the NHS and intelligence agencies rejected. Re-check gov.uk before scheduling: department names changed during 2026."
+ },
+ {
+  "prompt": "A person on the back of a Bank of England note since 1970",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Winston Churchill",
+    "Churchill"
+   ],
+   [
+    "Jane Austen",
+    "Austen"
+   ],
+   [
+    "J. M. W. Turner",
+    "JMW Turner",
+    "Turner",
+    "William Turner"
+   ],
+   [
+    "Alan Turing",
+    "Turing"
+   ],
+   [
+    "Charles Darwin",
+    "Darwin"
+   ],
+   [
+    "Charles Dickens",
+    "Dickens"
+   ],
+   [
+    "Isaac Newton",
+    "Newton"
+   ],
+   [
+    "William Shakespeare",
+    "Shakespeare"
+   ],
+   [
+    "Florence Nightingale",
+    "Nightingale"
+   ],
+   [
+    "Duke of Wellington",
+    "Wellington",
+    "Arthur Wellesley"
+   ],
+   [
+    "Christopher Wren",
+    "Wren"
+   ],
+   [
+    "Michael Faraday",
+    "Faraday"
+   ],
+   [
+    "George Stephenson",
+    "Stephenson"
+   ],
+   [
+    "John Houblon",
+    "Houblon"
+   ],
+   [
+    "Elizabeth Fry",
+    "Fry"
+   ],
+   [
+    "Edward Elgar",
+    "Elgar"
+   ],
+   [
+    "Adam Smith",
+    "Smith"
+   ],
+   [
+    "Matthew Boulton",
+    "Boulton"
+   ],
+   [
+    "James Watt",
+    "Watt"
+   ]
+  ],
+  "reject": [
+   "Queen Elizabeth II",
+   "King Charles",
+   "Charles III",
+   "Isambard Kingdom Brunel",
+   "Brunel",
+   "Robert Burns",
+   "Walter Scott",
+   "Mary Somerville",
+   "Nan Shepherd",
+   "Mary Seacole",
+   "Emmeline Pankhurst",
+   "Robert Stephenson",
+   "Thomas Edison",
+   "Albert Einstein",
+   "Queen Victoria"
+  ],
+  "knowable": 3,
+  "topShare": 0.3,
+  "ease": 26,
+  "explanation": "Churchill (£5), Austen (£10), Turner (£20) and Turing (£50) today; earlier Darwin, Dickens, Newton, Shakespeare, Nightingale and others.",
+  "sources": [
+   "https://www.bankofengland.co.uk/banknotes/withdrawn-banknotes",
+   "https://www.bankofengland.co.uk/banknotes/current-banknotes",
+   "https://en.wikipedia.org/wiki/Bank_of_England_note_issues"
+  ],
+  "completeness": "complete: every historical figure on the reverse of Bank of England Series D (from 1970), E, F and G notes. Monarchs (front) and Scottish-bank note figures rejected."
+ },
+ {
+  "prompt": "A university degree, by its letters",
+  "category": "everyday life",
+  "answers": [
+   "BA",
+   [
+    "BSc",
+    "BS"
+   ],
+   "MA",
+   "MSc",
+   [
+    "PhD",
+    "DPhil"
+   ],
+   "MBA",
+   "LLB",
+   "LLM",
+   "MEng",
+   "BEng",
+   "MPhil",
+   "MD",
+   [
+    "MBBS",
+    "MBChB",
+    "BMBS",
+    "BM BCh",
+    "MB ChB",
+    "MB BS"
+   ],
+   "BDS",
+   "BVSc",
+   "BMus",
+   "MMus",
+   "BEd",
+   "MEd",
+   "EdD",
+   "MRes",
+   "MMath",
+   "MChem",
+   "MPhys",
+   "MSci",
+   "MBiol",
+   "MPharm",
+   "BArch",
+   "MArch",
+   "BFA",
+   "MFA",
+   "DSc",
+   "DLitt",
+   "LLD",
+   "DD",
+   "BD",
+   "BTh",
+   [
+    "BN",
+    "BNurs"
+   ],
+   "BSW",
+   "MSW",
+   "MPA",
+   "MPP",
+   "MLitt",
+   "BPhil",
+   "FdA",
+   "FdSc",
+   "BBA",
+   "MPH",
+   "DClinPsy",
+   "DBA",
+   "BCL",
+   "MSt",
+   "MJur",
+   "EngD",
+   "BMedSci",
+   "MChiro",
+   "MSocSci",
+   "BSocSci",
+   "MTh",
+   "ThD",
+   "MDiv",
+   "BVM&S",
+   "BVetMed",
+   "MDes",
+   "BDes",
+   "MComp",
+   "MS",
+   "MCh",
+   "DM",
+   "DMus",
+   "AB",
+   "JD",
+   "DDS",
+   "DVM",
+   "PsyD",
+   "BSN",
+   "MSN",
+   "DNP",
+   "PharmD",
+   "MLA",
+   "MLIS"
+  ],
+  "reject": [
+   "GCSE",
+   "BTEC",
+   "PGCE",
+   "NVQ",
+   "HND",
+   "HNC",
+   "OBE",
+   "MBE",
+   "CBE",
+   "UCAS",
+   "IB",
+   "AS level",
+   "A level"
+  ],
+  "knowable": 3,
+  "topShare": 0.35,
+  "ease": 26,
+  "explanation": "BA, BSc, MA, MSc, PhD, MBA, LLB and MEng are all degrees.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/British_degree_abbreviations",
+   "https://www.qaa.ac.uk/the-quality-code/qualifications-frameworks"
+  ],
+  "completeness": "near-complete: built from Wikipedia's British degree abbreviations plus common US degrees (BS, JD, DDS). Short letter strings: the matcher needs exact 2-letter matches (verify BA/MA/MD/DD/AA/AS behave)."
+ },
+ {
+  "prompt": "A UK supermarket's premium own-brand range",
+  "category": "everyday life",
+  "answers": [
+   [
+    "Tesco Finest",
+    "Finest",
+    "Finest*"
+   ],
+   [
+    "Taste the Difference",
+    "Sainsbury's Taste the Difference",
+    "TTD"
+   ],
+   [
+    "Extra Special",
+    "Asda Extra Special"
+   ],
+   [
+    "Exceptional",
+    "Exceptional by Asda",
+    "Asda Exceptional"
+   ],
+   [
+    "The Best",
+    "Morrisons The Best",
+    "Best"
+   ],
+   [
+    "Specially Selected",
+    "Aldi Specially Selected"
+   ],
+   [
+    "Deluxe",
+    "Lidl Deluxe"
+   ],
+   [
+    "Irresistible",
+    "Co-op Irresistible"
+   ],
+   [
+    "No.1",
+    "Waitrose No.1",
+    "Number 1",
+    "No 1"
+   ],
+   [
+    "Duchy Organic",
+    "Duchy Originals",
+    "Duchy"
+   ],
+   [
+    "M&S Collection",
+    "Collection",
+    "Marks & Spencer Collection"
+   ],
+   [
+    "Luxury",
+    "Iceland Luxury"
+   ],
+   [
+    "Ocado's own range",
+    "Ocado Own Range"
+   ],
+   "Waitrose Signature",
+   "Sainsbury's Inspired to Cook",
+   [
+    "Gastropub",
+    "M&S Gastropub"
+   ],
+   "Taste the Difference Signature",
+   "Finest Signature",
+   "Co-op Gro"
+  ],
+  "reject": [
+   "Tesco Value",
+   "Everyday Value",
+   "Basics",
+   "Sainsbury's Basics",
+   "Smart Price",
+   "Just Essentials",
+   "Savers",
+   "Morrisons Savers",
+   "Everyday Essentials",
+   "Stockwell",
+   "Hearty Food Co",
+   "By Sainsbury's",
+   "Asda Price",
+   "Essential Waitrose",
+   "Plan",
+   "Co-op Honest Value"
+  ],
+  "knowable": 3,
+  "topShare": 0.45,
+  "ease": 18,
+  "explanation": "Tesco Finest, Sainsbury's Taste the Difference, Asda Extra Special, Morrisons The Best, Aldi Specially Selected and Lidl Deluxe.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tesco_Finest",
+   "https://en.wikipedia.org/wiki/Taste_the_Difference",
+   "https://www.asda.com/",
+   "https://www.aldi.co.uk/specially-selected"
+  ],
+  "completeness": "near-complete: top-tier own-label ranges of every major UK grocer (Asda's newer 'Exceptional' range and its older 'Extra Special' both accepted). Value ranges explicitly rejected."
+ }
+]

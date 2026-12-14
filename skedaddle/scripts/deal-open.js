@@ -148,9 +148,15 @@ usable.sort((a, b) => b.ease - a.ease);
 const early = usable.filter(q => q.knowable >= 6);
 const strata = Array.from({ length: CONFIG.ROUNDS }, () => []);
 const taken = new Set();
+// Each round aims at its own point on the whole bank's difficulty curve: round 1 at the easiest 2.5%,
+// round 20 at the hardest 2.5%. (Taking the easiest remaining questions instead would leave the hard
+// half of the bank unplayed and make round 20 only middling.) Each deal uses the bank evenly across
+// the curve, so what's left over keeps the same shape for the next deal.
+const targetFor = r => usable[Math.min(usable.length - 1, Math.floor(usable.length * (r + 0.5) / CONFIG.ROUNDS))].ease;
 for (let r = 0; r < CONFIG.ROUNDS; r++) {
-  const pool = (r < 10 ? early : usable).filter(q => !taken.has(q.id));
-  // Take the easiest remaining questions for this round: rounds fill in order, so ease falls steadily.
+  const target = targetFor(r);
+  const pool = (r < 10 ? early : usable).filter(q => !taken.has(q.id))
+    .sort((a, b) => Math.abs(a.ease - target) - Math.abs(b.ease - target));
   for (const q of pool.slice(0, nDays)) { strata[r].push(q); taken.add(q.id); }
 }
 
@@ -184,7 +190,7 @@ for (let r = 0; r < CONFIG.ROUNDS; r++) {
   // Any day still missing this round borrows the closest-ease spare that fits.
   for (const d of days.filter(d => d.qs.length === r)) {
     // Nearest in ease to this round's stratum; the final sort by ease keeps the day climbing.
-    const target = strata[r].length ? strata[r][Math.floor(strata[r].length / 2)].ease : 50;
+    const target = targetFor(r);
     const below = Math.min(...d.qs.map(x => x.ease), 101);
     let pool = [];
     for (capSlack = 0; capSlack <= 2 && !pool.length; capSlack++) {

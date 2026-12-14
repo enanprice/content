@@ -24,6 +24,19 @@ test("the real question files are valid, sourced, fact-checked and get harder ch
   const research = JSON.parse(readFileSync(join(dir, "research.json"), "utf8"));
   const tiers = CONFIG.TIERS.map(t => t.name);
   for (const qs of [...Object.values(days), practice]) {
+    // Days dealt from the open bank (scripts/deal-open.js) carry their own evidence: list answers
+    // drawn from several sources (research_notes/Open trivia question bank*/) and an ease averaged
+    // from the researcher's estimate and three independent raters. They must each have a real
+    // source and a rating, and every day must get harder round by round by that rating.
+    if (qs.length && qs.every(q => String(q.bankId || "").startsWith("open-"))) {
+      for (const q of qs) {
+        assert.match(q.source || "", /^https:\/\/\S+$/, `${q.id} needs a source`);
+        assert.equal(typeof q.ease, "number", `${q.id} needs an ease rating`);
+      }
+      for (let i = 1; i < qs.length; i++) assert.ok(qs[i].ease <= qs[i - 1].ease, `${qs[i].id}: easier than the round before`);
+      assert.ok(qs[0].ease - qs.at(-1).ease >= 40, `${qs[0].id}: round 1 to 20 should span a real climb`);
+      continue;
+    }
     for (const q of qs) {
       assert.match(q.source || "", /^https:\/\/en\.wikipedia\.org\/wiki\//, `${q.id} needs a Wikipedia source`);
       assert.ok(research[q.id] && research[q.id].found, `${q.id}: answer not confirmed in its source (run npm run research-questions)`);
