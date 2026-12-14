@@ -25,20 +25,37 @@ const SCALES = { hundred: 100, thousand: 1e3, million: 1e6, billion: 1e9 };
 const NUMBER_WORD = w => w in SMALL || w in TENS || w in SCALES || w === "and" || w === "a";
 
 /** Lower-case, strip accents and punctuation, drop a leading article. */
+// Answer lists are normalised over and over (every guess is compared with every answer), so results
+// are remembered. The cache is cleared when it gets big, so it can't grow without limit.
+const normCache = new Map();
 export function normalize(s) {
+  const key = String(s ?? "");
+  let v = normCache.get(key);
+  if (v === undefined) {
+    if (normCache.size > 50000) normCache.clear();
+    v = normalizeRaw(key);
+    normCache.set(key, v);
+  }
+  return v;
+}
+function normalizeRaw(s) {
   let t = String(s ?? "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
   t = t.replace(/&/g, " and ").replace(/\+/g, " plus ").replace(/(\w)\s*-\s*$/, "$1 minus").replace(/ ['’]?n['’]? /g, " and ");
   t = t.replace(/['’`]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
   return t.replace(/^(the|a|an) /, "");
 }
 // Plurals: berries -> berry, boxes -> box, matches -> match, dogs -> dog (not "glass" or "bus").
-const stem = w => w.length <= 3 ? w
+const IRREGULAR = { mice: "mouse", geese: "goose", wolves: "wolf", oxen: "ox", men: "man", women: "woman", children: "child",
+  feet: "foot", teeth: "tooth", knives: "knife", leaves: "leaf", wives: "wife", lives: "life", loaves: "loaf", halves: "half",
+  calves: "calf", shelves: "shelf", thieves: "thief", elves: "elf", dwarves: "dwarf", scarves: "scarf", hooves: "hoof",
+  lice: "louse" };   // not the Latin ones (cacti, fungi): a quiz may ask for exactly that plural
+const stem = w => IRREGULAR[w] || (w.length <= 3 ? w
   : w.length > 4 && w.endsWith("ies") ? w.slice(0, -3) + "y"
   : /(ch|sh|x|ss|z)es$/.test(w) ? w.slice(0, -2)
-  : w.endsWith("s") && !w.endsWith("ss") && !w.endsWith("us") ? w.slice(0, -1) : w;
+  : w.endsWith("s") && !w.endsWith("ss") && !w.endsWith("us") ? w.slice(0, -1) : w);
 /** Spelt the way it sounds: "Filipines" and "Philippines", "Cardashian" and "Kardashian" share a key. */
-const sound = t => t.replace(/ph/g, "f").replace(/ck/g, "k").replace(/q/g, "k").replace(/c(?=[eiy])/g, "s").replace(/c/g, "k")
-  .replace(/z/g, "s").replace(/y/g, "i").replace(/([^aeiou ])h/g, "$1").replace(/(.)\1+/g, "$1");
+const sound = t => t.replace(/ch/g, "ç").replace(/ph/g, "f").replace(/ck/g, "k").replace(/q/g, "k").replace(/c(?=[eiy])/g, "s").replace(/c/g, "k")
+  .replace(/z/g, "s").replace(/y/g, "i").replace(/([wrgk])h/g, "$1").replace(/(.)\1+/g, "$1");
 const squash = t => t.split(" ").map(stem).join("");
 
 /** Parse number words and digits. Returns null unless every token is part of one number. */
@@ -108,7 +125,12 @@ export function distance(a, b) {
 // should never cost a player who clearly knew the answer.
 export const tolerance = len => (len <= 3 ? 0 : len <= 6 ? 1 : len <= 10 ? 2 : len <= 14 ? 3 : 4);
 const wordTolerance = n => (n <= 3 ? 0 : n <= 6 ? 1 : n <= 10 ? 2 : 3);
-const words = s => normalize(s).split(" ").filter(Boolean).map(stem);
+const wordCache = new Map();
+const words = s => {
+  let v = wordCache.get(s);
+  if (!v) { if (wordCache.size > 50000) wordCache.clear(); v = normalize(s).split(" ").filter(Boolean).map(stem); wordCache.set(s, v); }
+  return v;
+};
 
 /** The one slip was at the very start: a missing first letter, or the first two swapped. */
 const slipAtStart = (t, g) => t === g.slice(1) || (t.length === g.length && t[0] === g[1] && t[1] === g[0] && t.slice(2) === g.slice(2));
@@ -120,8 +142,7 @@ function wordSlips(t, g, alone) {
   const d = distance(t, g);
   if (g.length <= 2) return !alone && d === 1 && t.length === g.length ? 1 : null;       // "de Vinci": a small joining word in a longer name
   if (g.length === 3) return (d === 1 && t.length === 2 && t[0] === g[0]) || (t.length === 3 && t[0] === g[0] && t[1] === g[2] && t[2] === g[1]) ? 1 : null;  // a missing letter or a swap ("dgo"), not a different word ("dink" isn't "DNK")
-  if (g.length >= 4 && sound(t) === sound(g)) return Math.min(d, 1);
-  if (g.length >= 6 && d === 1 && t.length === g.length) return 1;                        // one wrong letter anywhere, even the first, in a longer word
+  if (g.length >= 5 && sound(t) === sound(g)) return Math.min(d, 1);
   if (d > wordTolerance(g.length)) return null;
   if (t[0] === g[0]) return d;
   return g.length >= 5 && d === 1 && slipAtStart(t, g) ? 1 : null;
@@ -134,7 +155,7 @@ export function slips(input, answer) {
   const t = tw.join(""), g = gw.join("");
   if (t === g) return 0;
   const numbered = w => w.some(x => /\d/.test(x) || /^[ivxlc]+$/.test(x) && x.length <= 4);   // "Henry VII" is not "Henry VIII"
-  if (g.length >= 4 && !numbered(gw) && !numbered(tw) && sound(t) === sound(g)) return 1;
+  if (g.length >= 5 && !numbered(gw) && !numbered(tw) && sound(t) === sound(g)) return 1;
   if (tw.length === gw.length) {
     let sum = 0, loose = 0, anchored = false;
     for (let i = 0; i < gw.length; i++) {
@@ -171,7 +192,13 @@ export function judge(input, q) {
     const got = parseNumber(raw);
     const nums = goods.map(g => parseNumber(g, { strict: true })).filter(v => v != null);
     const hit = got != null && nums.some(v => Math.abs(v - got) < 1e-9);
-    return { correct: hit, exact: hit, matched: hit ? q.answer : null };
+    if (hit) return { correct: true, exact: true, matched: q.answer };
+    // Words listed alongside a number still count as typed ("El" with "Eleven"), and so do number
+    // words spelt out ("one-eighty" for 180), but a number is never fuzzy: 17 is not 71.
+    const words = goods.filter(g => parseNumber(g, { strict: true }) == null);
+    if (!words.length) return { correct: false, exact: false, matched: null };
+    const v = judge(raw, { answer: words[0], accept: words.slice(1), reject: bads });
+    return v.correct ? { ...v, matched: q.answer } : v;
   }
   const t = squash(normalize(raw));
   if (!t) return { correct: false, exact: false, matched: null };
@@ -239,8 +266,8 @@ export function surnames(q) {
 
 // Words people add or leave off a name: "Everest" for Mount Everest, "Tottenham" for Tottenham
 // Hotspur, "Thames" for River Thames. The short form counts when it points to only one answer.
-const LEAD = new Set(["mount", "mt", "river", "lake", "loch", "saint", "st", "sir", "dame", "lord", "lady", "cape", "isle", "of"]);
-const TRAIL = new Set(["river", "island", "islands", "mountain", "mountains", "city", "united", "utd", "town", "county", "fc", "afc", "rovers", "athletic", "wanderers", "albion", "hotspur", "rangers"]);
+const LEAD = new Set(["mount", "mt", "river", "lake", "loch", "saint", "st", "sir", "dame", "lord", "lady", "cape", "isle", "battle", "siege", "of"]);
+const TRAIL = new Set(["river", "island", "islands", "mountain", "mountains", "city", "united", "utd", "town", "county", "fc", "afc", "rovers", "athletic", "wanderers", "albion", "hotspur", "rangers", "castle", "abbey", "cathedral"]);
 function trimWords(w, lead, trail) {
   let a = 0, b = w.length;
   while (a < b - 1 && lead.has(w[a])) a++;
@@ -251,8 +278,8 @@ export function shortForms(q) {
   const opts = answerOptions(q), out = new Map();
   if (opts.length < 2) return out;
   const full = new Set(), owner = new Map();
-  for (const o of opts) for (const a of [o.answer, ...o.accept]) {
-    full.add(squash(normalize(a)));
+  for (const o of opts) for (const a of [o.answer, ...o.accept]) full.add(squash(normalize(a)));
+  for (const o of opts) for (const a of [o.answer]) {   // from the main name only: "Lion City" is a nickname for Singapore, not "Lion"
     const w = normalize(a).split(" ").filter(Boolean);
     const short = trimWords(w, LEAD, TRAIL).join(" ");
     if (short.length < 4 || short === w.join(" ")) continue;
@@ -266,25 +293,73 @@ export function shortForms(q) {
 const FILLER = new Set(["dog", "dogs", "breed", "cat", "bird", "fish", "tree", "flower", "plant", "river", "mountain", "lake",
   "city", "town", "country", "island", "brand", "company", "film", "movie", "game", "band", "group", "team", "club", "car", "sport", "fc"]);
 
-export function judgeAny(input, q) {
+// Everything about a question that doesn't depend on the guess, worked out once per question:
+// lists can run to 1,000+ answers, and the game server judges every guess against them.
+const prepared = new WeakMap();
+function prep(q) {
+  let p = prepared.get(q);
+  if (p) return p;
   const short = surnames(q), trimmed = shortForms(q);
-  const opts = answerOptions(q).map(o => ({ ...o,
-    accept: [...o.accept, ...(short.has(o.answer) ? [short.get(o.answer)] : []), ...(trimmed.get(o.answer) || [])], reject: q.reject }));
+  const opts = answerOptions(q).map(o => {
+    // Trimmed short forms ("Everest") count only when typed exactly; typos are judged against the full names.
+    const accept = [...o.accept, ...(short.has(o.answer) ? [short.get(o.answer)] : []), ...(trimmed.get(o.answer) || [])];
+    const raw = [o.answer, ...o.accept, ...(short.has(o.answer) ? [short.get(o.answer)] : [])];
+    return { answer: o.answer, accept, reject: q.reject, numeric: numericAnswer(o) != null,
+      forms: raw.map(f => ({ f, len: squash(normalize(f)).length })) };
+  });
+  const exact = new Map();
+  opts.forEach(o => { if (!o.numeric) for (const f of [o.answer, ...o.accept]) { const k = squash(normalize(f)); if (k && !exact.has(k)) exact.set(k, o); } });
+  const bad = new Set((q.reject || []).map(b => squash(normalize(b))).filter(Boolean));
+  p = { opts, exact, bad, named: new Set(normalize(q.question || "").split(" ").filter(x => x.length >= 3)) };
+  prepared.set(q, p);
+  return p;
+}
+
+export function judgeAny(input, q) {
+  const P = prep(q);
+  const whole = squash(normalize(String(input ?? "").slice(0, MAX_ANSWER_LENGTH)));
+  if (P.exact.has(whole)) return { correct: true, exact: true, matched: P.exact.get(whole).answer };
+  if (P.bad.has(whole)) return { correct: false, exact: true, matched: null };   // a listed wrong answer stays wrong, however it's trimmed
   const tries = [input];
   const w = normalize(input).split(" ").filter(Boolean), cut = trimWords(w, FILLER, FILLER);
   if (cut.length < w.length && cut.join("").length >= 3) tries.push(cut.join(" "));
   const ABBR = { utd: "united", mt: "mount", st: "saint", ft: "fort", pt: "port", intl: "international", univ: "university" };
   if (w.some(x => x in ABBR)) tries.push(w.map(x => ABBR[x] || x).join(" "));
+  const unprefixed = trimWords(w, P.named, new Set());   // "Ford Fiesta" when the question already says Ford
+  if (unprefixed.length < w.length && unprefixed.join("").length >= 3) tries.push(unprefixed.join(" "));
   const bare = trimWords(w, LEAD, TRAIL);   // "Mt Everest" -> "Everest", which the trimmed answers accept
   if (bare.length < w.length && bare.join("").length >= 4) tries.push(bare.join(" "));
-  let fuzzy = null;
-  for (const t of tries) {
-    for (const o of opts) {
-      const v = judge(t, o);
-      if (v.correct && v.exact) return { correct: true, exact: true, matched: o.answer };
-      if (v.correct && !fuzzy) fuzzy = { correct: true, exact: false, matched: o.answer };
+  const seen = new Set();
+  for (let i = tries.length - 1; i >= 0; i--) { const k = squash(normalize(tries[i])); if (seen.has(k)) tries.splice(i, 1); else seen.add(k); }
+  for (const t of tries.slice(1)) {
+    const k = squash(normalize(t));
+    if (P.exact.has(k) && !P.bad.has(k)) return { correct: true, exact: true, matched: P.exact.get(k).answer };
+  }
+  // Typos are forgiven on what was typed (and with filler words like "dog" removed), not on the
+  // abbreviated or trimmed rewrites, which must match exactly: stacking both lets "Jane" become St James's.
+  const fuzzyTries = [input, ...(cut.length < w.length && cut.join("").length >= 3 ? [cut.join(" ")] : [])];
+  for (const t of fuzzyTries) {
+    const len = squash(normalize(t)).length;
+    let best = null;
+    for (const o of P.opts) {
+      if (o.numeric) {   // numbers have their own rules (never fuzzy); there are only ever a few
+        const v = judge(t, o);
+        if (v.correct) return { correct: true, exact: v.exact, matched: o.answer };
+        continue;
+      }
+      for (const { f, len: l } of o.forms) {
+        // Only answers of about the right length can be a typo of this guess: no more letters added or
+        // lost than that answer's typo allowance (plus one for a plural or a space).
+        if (Math.abs(l - len) > Math.max(1, tolerance(l)) + 1) continue;
+        const d = slips(t, f);
+        if (d != null && (!best || d < best.d)) best = { d, o };
+      }
     }
-    if (fuzzy) return fuzzy;
+    // A near miss that is just as close to a known wrong answer doesn't get the benefit of the doubt.
+    if (best && !(q.reject || []).some(b => { const d = slips(t, b); return d != null && d <= best.d; })) {
+      return { correct: true, exact: false, matched: best.o.answer };
+    }
+    if (best) return { correct: false, exact: false, matched: null };
   }
   return { correct: false, exact: false, matched: null };
 }

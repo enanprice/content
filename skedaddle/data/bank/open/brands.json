@@ -27,7 +27,14 @@
     "iPhone 14",
     "iPhone 15",
     "iPhone 16",
-    "iPhone 17"
+    "iPhone 17",
+    "iPhone 18",
+    "iPhone 18 Pro",
+    "iPhone 18 Pro Max",
+    "iPhone 16e",
+    "iPhone Plus",
+    "iPhone 5c",
+    "iPhone 3G"
    ],
    [
     "iPad",
@@ -45,13 +52,18 @@
    ],
    "MacBook Air",
    "MacBook Pro",
-   "iMac",
+   [
+    "iMac",
+    "iMac Pro"
+   ],
    "Mac mini",
    "Mac Pro",
    "Mac Studio",
    [
     "Apple Watch",
-    "iWatch"
+    "iWatch",
+    "Apple Watch Ultra",
+    "Apple Watch SE"
    ],
    [
     "AirPods",
@@ -73,7 +85,8 @@
     "iPod Touch",
     "iPod Nano",
     "iPod Shuffle",
-    "iPod Classic"
+    "iPod Classic",
+    "iPod Mini"
    ],
    [
     "Vision Pro",
@@ -87,7 +100,12 @@
    "Pro Display XDR",
    "iBook",
    "PowerBook",
-   "Power Mac",
+   [
+    "Power Mac",
+    "Power Macintosh",
+    "Power Mac G4 Cube",
+    "Mac Cube"
+   ],
    "eMac",
    [
     "Apple II",
@@ -108,12 +126,37 @@
    [
     "AirPort",
     "AirPort Extreme",
-    "Time Capsule"
+    "Time Capsule",
+    "AirPort Express"
    ],
    [
     "Beats",
     "Beats by Dre"
-   ]
+   ],
+   [
+    "iPhone Duo",
+    "Foldable iPhone"
+   ],
+   "Xserve",
+   [
+    "Apple III",
+    "Apple 3"
+   ],
+   "iPod Hi-Fi",
+   [
+    "Cinema Display",
+    "Apple Cinema Display"
+   ],
+   "Thunderbolt Display",
+   [
+    "QuickTake",
+    "Apple QuickTake"
+   ],
+   [
+    "Pippin",
+    "Apple Pippin"
+   ],
+   "iSight"
   ],
   "reject": [
    "Samsung",
@@ -158,7 +201,9 @@
    [
     "Google",
     "Pixel",
-    "Google Pixel"
+    "Google Pixel",
+    "Nexus",
+    "Google Nexus"
    ],
    [
     "Motorola",
@@ -270,7 +315,24 @@
    "Kodak",
    "Benq",
    "Sagem",
-   "Vodafone Smart"
+   "Vodafone Smart",
+   [
+    "EE",
+    "EE Kestrel",
+    "EE Harrier",
+    "EE Hawk"
+   ],
+   "Razer",
+   "Sonim",
+   "AGM",
+   "Unihertz",
+   [
+    "Yota",
+    "YotaPhone"
+   ],
+   "Emporia",
+   "INQ",
+   "Land Rover Explore"
   ],
   "reject": [
    "Android",
@@ -278,7 +340,6 @@
    "Windows",
    "Snapdragon",
    "Qualcomm",
-   "EE",
    "O2",
    "Three"
   ],
@@ -290,7 +351,7 @@
    "https://en.wikipedia.org/wiki/List_of_mobile_phone_brands_by_country",
    "https://en.wikipedia.org/wiki/List_of_best-selling_mobile_phones"
   ],
-  "completeness": "near-complete: there are hundreds of small Chinese and Indian phone makers; every brand sold in UK shops since 2000 is in."
+  "completeness": "near-complete: there are hundreds of small Chinese and Indian phone makers; every brand sold in UK shops since 2000 is in. Audit Dec 2026: EE accepted (EE sold its own-brand Kestrel, Harrier and Hawk smartphones 2014-17, like Vodafone Smart)."
  },
  {
   "prompt": "A brand of trainers",
@@ -302,7 +363,13 @@
     "Air Force 1",
     "Air Force",
     "Dunk",
-    "Nike Air"
+    "Nike Air",
+    "Nike SB",
+    "Air Max 90",
+    "Air Max 95",
+    "Cortez",
+    "Blazer",
+    "Vapormax"
    ],
    [
     "Adidas",
@@ -312,7 +379,9 @@
     "Superstar",
     "Ultraboost",
     "Campus",
-    "Spezial"
+    "Spezial",
+    "Handball Spezial",
+    "Forum"
    ],
    "Puma",
    [
@@ -320,15 +389,21 @@
     "NB"
    ],
    "Reebok",
-   "Vans",
+   [
+    "Vans",
+    "Old Skool"
+   ],
    [
     "Converse",
     "Chuck Taylor",
-    "All Star"
+    "All Star",
+    "Chucks"
    ],
    [
     "Asics",
-    "Onitsuka Tiger"
+    "Onitsuka Tiger",
+    "Gel-Kayano",
+    "Gel-Lyte"
    ],
    "Skechers",
    "Fila",
@@ -461,7 +536,19 @@
    "Loewe",
    "Miu Miu",
    "Bape",
-   "Palm Angels"
+   "Palm Angels",
+   "Emerica",
+   "Globe",
+   "Osiris",
+   "Airwalk",
+   "Lakai",
+   [
+    "Dunlop",
+    "Green Flash",
+    "Dunlop Green Flash"
+   ],
+   "Kangaroos",
+   "Patrick"
   ],
   "reject": [
    "Crocs",
@@ -510,7 +597,8 @@
    ],
    [
     "Now",
-    "Now TV"
+    "Now TV",
+    "Sky Now"
    ],
    [
     "BBC iPlayer",
@@ -524,7 +612,8 @@
    [
     "Channel 4",
     "All 4",
-    "4oD"
+    "4oD",
+    "Channel 4 Streaming"
    ],
    [
     "Paramount+",
@@ -592,7 +681,12 @@
    "ClassicsOnline",
    "BBC Three",
    "YouTube Premium",
-   "Amazon Freevee"
+   "Amazon Freevee",
+   [
+    "Arrow",
+    "Arrow Player"
+   ],
+   "HIDIVE"
   ],
   "reject": [
    "BritBox",
@@ -626,7 +720,9 @@
     "Maccy D's",
     "Mackies",
     "McD",
-    "Maccas"
+    "Maccas",
+    "Mickey D's",
+    "Macdonalds"
    ],
    [
     "KFC",
@@ -640,7 +736,8 @@
    "Greggs",
    [
     "Domino's",
-    "Dominoes"
+    "Dominoes",
+    "Domino's Pizza"
    ],
    "Pizza Hut",
    [
@@ -734,7 +831,17 @@
    [
     "MEATliquor",
     "Meat Liquor"
-   ]
+   ],
+   "Chaiiwala",
+   [
+    "PFC",
+    "Perfect Fried Chicken"
+   ],
+   [
+    "SFC",
+    "Southern Fried Chicken"
+   ],
+   "Kebabish Original"
   ],
   "reject": [
    "Raising Cane's",
@@ -911,7 +1018,26 @@
    "Retroid",
    "GPD",
    "Hyperkin",
-   "Polymega"
+   "Polymega",
+   "RCA",
+   "Epoch",
+   "Pioneer",
+   "JVC",
+   "Zeebo",
+   "Mad Catz",
+   "Razer",
+   "Tapwave",
+   "Interton",
+   [
+    "GCE",
+    "General Consumer Electronics"
+   ],
+   "AtGames",
+   [
+    "Sinclair",
+    "ZX Spectrum Vega"
+   ],
+   "APF Electronics"
   ],
   "reject": [
    "Google",
@@ -944,9 +1070,15 @@
    "Sony",
    [
     "Beats",
-    "Beats by Dre"
+    "Beats by Dre",
+    "Powerbeats",
+    "Beats Studio",
+    "Beats Solo"
    ],
-   "Bose",
+   [
+    "Bose",
+    "QuietComfort"
+   ],
    "JBL",
    "Skullcandy",
    "Sennheiser",
@@ -1081,7 +1213,11 @@
    "Native Union",
    "Aiwa",
    "Sanyo",
-   "Ministry of Sound"
+   "Ministry of Sound",
+   "Urbanista",
+   "Jaybird",
+   "Harman Kardon",
+   "Realme"
   ],
   "reject": [
    "Spotify",
@@ -1127,7 +1263,9 @@
     "SNES",
     "Super Nintendo",
     "Super NES",
-    "Super Famicom"
+    "Super Famicom",
+    "Super Famicom Jr",
+    "SNES Jr"
    ],
    [
     "NES",
@@ -1187,7 +1325,12 @@
     "NES Mini",
     "NES Classic"
    ],
-   "Wii Mini"
+   "Wii Mini",
+   "Game Boy Light",
+   "iQue Player",
+   "Panasonic Q",
+   "64DD",
+   "Famicom Disk System"
   ],
   "reject": [
    "PlayStation",
@@ -1238,7 +1381,9 @@
    "Dr Pepper",
    [
     "Tango",
-    "Tango Ice Blast"
+    "Tango Ice Blast",
+    "Cherry Tango",
+    "Apple Tango"
    ],
    [
     "Irn-Bru",
@@ -1324,7 +1469,20 @@
    "Fanta Lemon",
    "Sprite Zero",
    "Pepsi Lime",
-   "Lemon Fanta"
+   "Lemon Fanta",
+   [
+    "R Whites",
+    "R. White's",
+    "R White's Lemonade"
+   ],
+   "Purdey's",
+   "Hartridges",
+   "Ben Shaws",
+   "Cresta",
+   "Quatro",
+   "Corona",
+   "Moxie",
+   "Cheerwine"
   ],
   "reject": [
    "Oasis",
@@ -1369,7 +1527,10 @@
    "Playmobil",
    "Mattel",
    "Hasbro",
-   "Fisher-Price",
+   [
+    "Fisher-Price",
+    "Little People"
+   ],
    [
     "Mega Bloks",
     "Mega",
@@ -1395,7 +1556,10 @@
    ],
    "Bratz",
    "MGA",
-   "Little Tikes",
+   [
+    "Little Tikes",
+    "Cozy Coupe"
+   ],
    "VTech",
    "LeapFrog",
    "Tomy",
@@ -1512,7 +1676,58 @@
    "Hot Wheels Monster Trucks",
    "Mr Potato Head",
    "Kerplunk",
-   "Operation"
+   "Operation",
+   [
+    "Dinky",
+    "Dinky Toys"
+   ],
+   "Britains",
+   "Subbuteo",
+   "Plasticine",
+   [
+    "He-Man",
+    "Masters of the Universe"
+   ],
+   "Kenner",
+   "Tamiya",
+   "Revell",
+   [
+    "Wham-O",
+    "Frisbee",
+    "Hula Hoop"
+   ],
+   [
+    "Early Learning Centre",
+    "ELC"
+   ],
+   "Chad Valley",
+   "Peppa Pig",
+   "Bluey",
+   "X-Shot",
+   "Flair",
+   "Golden Bear",
+   "Vivid",
+   "Bachmann",
+   "Tri-ang",
+   "Pedigree",
+   "Palitoy",
+   "Waddingtons",
+   [
+    "MB Games",
+    "Milton Bradley"
+   ],
+   "Jenga",
+   [
+    "Connect 4",
+    "Connect Four"
+   ],
+   "Buckaroo",
+   "Hungry Hippos",
+   "Mouse Trap",
+   "Guess Who",
+   "Twister",
+   "Step2",
+   "Razor"
   ],
   "reject": [
    "Smyths",
@@ -1606,7 +1821,16 @@
    "Hartge",
    "AC Schnitzer",
    "Irmscher",
-   "Lorinser"
+   "Lorinser",
+   "Goliath",
+   "Hansa",
+   "Amphicar",
+   "StreetScooter",
+   "Carlsson",
+   [
+    "ABT",
+    "ABT Sportsline"
+   ]
   ],
   "reject": [
    "Mini",
@@ -1662,7 +1886,9 @@
     "Omen",
     "Pavilion",
     "Envy",
-    "Spectre"
+    "Spectre",
+    "EliteBook",
+    "ProBook"
    ],
    [
     "Lenovo",
@@ -1702,7 +1928,10 @@
     "Sony",
     "Vaio"
    ],
-   "Huawei",
+   [
+    "Huawei",
+    "MateBook"
+   ],
    [
     "LG",
     "LG Gram"
@@ -1744,7 +1973,10 @@
    "System76",
    "Tuxedo",
    "Purism",
-   "Schenker",
+   [
+    "Schenker",
+    "XMG"
+   ],
    "Eurocom",
    "Positivo",
    "Sharp",
@@ -1765,7 +1997,25 @@
    "Thunderobot",
    "Redmi",
    "Ninkear",
-   "Blackview"
+   "Blackview",
+   "Advent",
+   [
+    "Time",
+    "Time Computers"
+   ],
+   "Mesh",
+   "Novatech",
+   "Zoostorm",
+   "Viglen",
+   "Apricot",
+   [
+    "RM",
+    "Research Machines"
+   ],
+   [
+    "Pine64",
+    "Pinebook"
+   ]
   ],
   "reject": [
    "Windows",
@@ -1793,7 +2043,9 @@
    [
     "Lynx",
     "Axe",
-    "Lynx Africa"
+    "Lynx Africa",
+    "Lynx Apollo",
+    "Lynx Excite"
    ],
    [
     "Sure",
@@ -1871,7 +2123,15 @@
    "Scholl",
    "Odaban",
    "Carriwell",
-   "Wild Refill"
+   "Wild Refill",
+   "Nuud",
+   "Denim",
+   "Insignia",
+   "Blue Stratos",
+   [
+    "Dr Squatch",
+    "Dr. Squatch"
+   ]
   ],
   "reject": [
    "Febreze",
@@ -1903,7 +2163,10 @@
     "Three UK"
    ],
    "VodafoneThree",
-   "giffgaff",
+   [
+    "giffgaff",
+    "Giff Gaff"
+   ],
    "Tesco Mobile",
    "Sky Mobile",
    "Virgin Mobile",
@@ -2161,7 +2424,27 @@
    "YouTube Studio",
    "YouTube TV",
    "YouTube Shorts",
-   "YouTube Create"
+   "YouTube Create",
+   "Google Wave",
+   "Google Buzz",
+   [
+    "Google Talk",
+    "GTalk"
+   ],
+   [
+    "SketchUp",
+    "Google SketchUp"
+   ],
+   "Google Go",
+   "Google Shopping",
+   "Google Vids",
+   "Google Play Games",
+   [
+    "Health Connect",
+    "Google Health Connect"
+   ],
+   "Live Transcribe",
+   "Google AI Studio"
   ],
   "reject": [
    "Facebook",
@@ -2218,7 +2501,9 @@
    ],
    [
     "Revolution",
-    "Makeup Revolution"
+    "Makeup Revolution",
+    "I Heart Revolution",
+    "Revolution Pro"
    ],
    "Barry M",
    "Max Factor",
@@ -2358,7 +2643,26 @@
    "Hermès Beauty",
    "Byredo",
    "Dibs",
-   "Summer Fridays"
+   "Summer Fridays",
+   "Sephora Collection",
+   "Dermacol",
+   "Kryolan",
+   "Snazaroo",
+   "Erborian",
+   "Nudestix",
+   [
+    "L.A. Girl",
+    "LA Girl"
+   ],
+   "Constance Carroll",
+   "Lisa Eldridge",
+   "Mary Kay",
+   "Oriflame",
+   [
+    "The Body Shop",
+    "Body Shop"
+   ],
+   "KKW Beauty"
   ],
   "reject": [
    "Boots",
@@ -2452,7 +2756,11 @@
    "Hype",
    "Predator",
    "Krating Daeng",
-   "Lipovitan"
+   "Lipovitan",
+   [
+    "Amp",
+    "Mountain Dew Amp"
+   ]
   ],
   "reject": [
    "Gatorade",
@@ -2488,7 +2796,10 @@
     "Facebook Messenger"
    ],
    "Threads",
-   "Meta AI",
+   [
+    "Meta AI",
+    "Meta AI app"
+   ],
    "Edits",
    "Messenger Kids",
    "Facebook Lite",
@@ -2528,7 +2839,21 @@
    "Facebook Marketplace",
    "Instagram Reels",
    "IGTV",
-   "Bolt"
+   "Bolt",
+   "Supernatural",
+   "Beat Saber",
+   "Onavo",
+   [
+    "Facebook Moments",
+    "Moments"
+   ],
+   "Facebook Camera",
+   "Facebook Home",
+   [
+    "Hello",
+    "Facebook Hello"
+   ],
+   "Hobbi"
   ],
   "reject": [
    "Snapchat",
@@ -2560,12 +2885,21 @@
   "category": "brands & products",
   "answers": [
    "CeraVe",
-   "The Ordinary",
-   "Nivea",
+   [
+    "The Ordinary",
+    "Deciem"
+   ],
+   [
+    "Nivea",
+    "Nivea Sun"
+   ],
    "Neutrogena",
    "Garnier",
    "Simple",
-   "La Roche-Posay",
+   [
+    "La Roche-Posay",
+    "LRP"
+   ],
    "Clinique",
    "Bubble",
    "Drunk Elephant",
@@ -2716,7 +3050,26 @@
    "Wild",
    "Simple Kind to Skin",
    "Johnson's",
-   "Carex"
+   "Carex",
+   "Pond's",
+   "Altruist",
+   "Neal's Yard Remedies",
+   [
+    "Dr. Dennis Gross",
+    "Dr Dennis Gross"
+   ],
+   "Beauty Pie",
+   "Fenty Skin",
+   [
+    "Botanics",
+    "Boots Botanics"
+   ],
+   "Soap & Glory",
+   "Banana Boat",
+   "Ultrasun",
+   "Oilatum",
+   "Diprobase",
+   "Cetraben"
   ],
   "reject": [
    "Sephora",
@@ -2741,8 +3094,14 @@
   "prompt": "A brand of shampoo",
   "category": "brands & products",
   "answers": [
-   "Head & Shoulders",
-   "Pantene",
+   [
+    "Head & Shoulders",
+    "H&S"
+   ],
+   [
+    "Pantene",
+    "Pantene Pro-V"
+   ],
    "Herbal Essences",
    [
     "TRESemmé",
@@ -2865,7 +3224,15 @@
    "Bounce Curl",
    "Jim + Henry",
    "Gisou",
-   "Bellamianta"
+   "Bellamianta",
+   "Alpecin",
+   [
+    "Plantur 39",
+    "Plantur"
+   ],
+   "label.m",
+   "Selsun",
+   "Polytar"
   ],
   "reject": [
    "Colgate",
@@ -2925,7 +3292,19 @@
    "Hope Star",
    "Kurogane",
    "Efini",
-   "Cony"
+   "Cony",
+   [
+    "Century",
+    "Toyota Century"
+   ],
+   [
+    "GR",
+    "Gazoo Racing",
+    "Toyota Gazoo Racing"
+   ],
+   "Nismo",
+   "Dome",
+   "Hinomaru"
   ],
   "reject": [
    "Hyundai",
@@ -2951,7 +3330,7 @@
    "https://en.wikipedia.org/wiki/List_of_car_brands",
    "https://en.wikipedia.org/wiki/Automotive_industry_in_Japan"
   ],
-  "completeness": "complete for car and commercial-vehicle brands. Yamaha and Kawasaki (motorbikes, not cars) and Korean brands are rejected. Afeela is the Sony-Honda car brand."
+  "completeness": "complete for car and commercial-vehicle brands. Yamaha and Kawasaki (motorbikes, not cars) and Korean brands are rejected. Afeela is the Sony-Honda car brand. Audit Dec 2026: Century accepted (Toyota made it a standalone brand above Lexus in Oct 2025); kept in step with the everyday 'A Japanese car brand' question."
  },
  {
   "prompt": "A fashion brand from Italy",
@@ -2974,7 +3353,10 @@
    ],
    "Fendi",
    "Valentino",
-   "Moschino",
+   [
+    "Moschino",
+    "Love Moschino"
+   ],
    "Bottega Veneta",
    "Miu Miu",
    "Missoni",
@@ -3029,7 +3411,10 @@
    "Pinko",
    "Patrizia Pepe",
    "Twinset",
-   "Kappa",
+   [
+    "Kappa",
+    "Robe di Kappa"
+   ],
    "Fila",
    "Ellesse",
    "Diadora",
@@ -3076,7 +3461,16 @@
    "Ermanno Scervino",
    "Antonio Marras",
    "Vivetta",
-   "Sunnei"
+   "Sunnei",
+   [
+    "Max&Co",
+    "Max and Co"
+   ],
+   "Marella",
+   "Falconeri",
+   "Isaia",
+   "Pomellato",
+   "Gas Jeans"
   ],
   "reject": [
    "Chanel",
@@ -3245,7 +3639,16 @@
    "Maison Kitsuné",
    "Kitsuné",
    "Maison Margiela",
-   "Avnier"
+   "Avnier",
+   "Dim",
+   "Jacadi",
+   "Bonpoint",
+   "Façonnable",
+   "Cacharel",
+   "Chevignon",
+   "Daniel Hechter",
+   "Ted Lapidus",
+   "Azzaro"
   ],
   "reject": [
    "Gucci",
@@ -3281,7 +3684,11 @@
   "answers": [
    "Aston Martin",
    "McLaren",
-   "Jaguar",
+   [
+    "Jaguar",
+    "Jaguar Land Rover",
+    "JLR"
+   ],
    [
     "Land Rover",
     "Range Rover",
@@ -3390,7 +3797,6 @@
    "Strathcarron",
    "Farbio",
    "Keating",
-   "Vencer",
    "Charge Cars",
    "Munro",
    "Tolman",
@@ -3402,7 +3808,20 @@
    "Tiger",
    "Robin Hood",
    "GKD",
-   "Spectre"
+   "Spectre",
+   "Commer",
+   "Karrier",
+   "Albion",
+   "AEC",
+   "Thornycroft",
+   "Clyno",
+   "Napier",
+   "Crossley",
+   "Arrol-Johnston",
+   "Argyll",
+   "Caparo",
+   "Riversimple",
+   "Arrival"
   ],
   "reject": [
    "DeLorean",
@@ -3418,7 +3837,8 @@
    "Lamborghini",
    "Ferrari",
    "Tesla",
-   "Hyundai"
+   "Hyundai",
+   "Vencer"
   ],
   "knowable": 6,
   "topShare": 0.25,
@@ -3428,7 +3848,7 @@
    "https://en.wikipedia.org/wiki/List_of_car_brands",
    "https://en.wikipedia.org/wiki/Automotive_industry_in_the_United_Kingdom"
   ],
-  "completeness": "near-complete: all major and historic British marques plus the main specialist makers; tiny kit-car makers may be missing. DeLorean (a US company with a Belfast factory) is rejected; Nissan, Toyota and Honda build cars in Britain but are Japanese brands."
+  "completeness": "near-complete: all major and historic British marques plus the main specialist makers; tiny kit-car makers may be missing. DeLorean (a US company with a Belfast factory) is rejected; Nissan, Toyota and Honda build cars in Britain but are Japanese brands. Audit Dec 2026: Vencer removed (a Dutch maker)."
  },
  {
   "prompt": "A Lego theme",
@@ -3622,7 +4042,9 @@
    ],
    [
     "Space",
-    "Lego Space"
+    "Lego Space",
+    "Classic Space",
+    "Lego Classic Space"
    ],
    [
     "Sports",
@@ -3658,7 +4080,9 @@
    ],
    [
     "Wild West",
-    "Lego Wild West"
+    "Lego Wild West",
+    "Western",
+    "Lego Western"
    ],
    [
     "World Racers",
@@ -3807,7 +4231,10 @@
    ],
    [
     "Harry Potter",
-    "Lego Harry Potter"
+    "Lego Harry Potter",
+    "Wizarding World",
+    "Lego Wizarding World",
+    "Fantastic Beasts"
    ],
    [
     "Horizon",
@@ -3963,7 +4390,9 @@
    ],
    [
     "Minifigures",
-    "Lego Minifigures"
+    "Lego Minifigures",
+    "Collectible Minifigures",
+    "CMF"
    ],
    [
     "Monkie Kid",
@@ -3985,6 +4414,92 @@
    [
     "Toy Story",
     "Lego Toy Story"
+   ],
+   [
+    "Town",
+    "Lego Town"
+   ],
+   [
+    "Trains",
+    "Lego Trains"
+   ],
+   [
+    "Scala",
+    "Lego Scala"
+   ],
+   [
+    "Paradisa",
+    "Lego Paradisa"
+   ],
+   [
+    "Galaxy Squad",
+    "Lego Galaxy Squad"
+   ],
+   [
+    "Alien Conquest",
+    "Lego Alien Conquest"
+   ],
+   [
+    "Space Police",
+    "Lego Space Police"
+   ],
+   [
+    "Mars Mission",
+    "Lego Mars Mission"
+   ],
+   [
+    "Life on Mars",
+    "Lego Life on Mars"
+   ],
+   [
+    "Blacktron",
+    "Lego Blacktron"
+   ],
+   [
+    "Ice Planet",
+    "Lego Ice Planet",
+    "Ice Planet 2002"
+   ],
+   [
+    "M-Tron",
+    "Lego M-Tron"
+   ],
+   [
+    "Kingdoms",
+    "Lego Kingdoms"
+   ],
+   [
+    "Knights' Kingdom",
+    "Lego Knights' Kingdom"
+   ],
+   [
+    "Model Team",
+    "Lego Model Team"
+   ],
+   [
+    "Modular Buildings",
+    "Lego Modular Buildings",
+    "Modulars"
+   ],
+   [
+    "Seasonal",
+    "Lego Seasonal"
+   ],
+   [
+    "Primo",
+    "Lego Primo"
+   ],
+   [
+    "Explore",
+    "Lego Explore"
+   ],
+   [
+    "Factory",
+    "Lego Factory"
+   ],
+   [
+    "Bricks & More",
+    "Lego Bricks & More"
    ]
   ],
   "reject": [
@@ -4012,9 +4527,20 @@
   "prompt": "A brand of camera",
   "category": "brands & products",
   "answers": [
-   "Canon",
-   "Nikon",
-   "Sony",
+   [
+    "Canon",
+    "PowerShot",
+    "IXUS"
+   ],
+   [
+    "Nikon",
+    "Coolpix",
+    "Nikkormat"
+   ],
+   [
+    "Sony",
+    "Cyber-shot"
+   ],
    [
     "Fujifilm",
     "Fuji",
@@ -4030,8 +4556,16 @@
    ],
    "GoPro",
    "Leica",
-   "Kodak",
-   "Polaroid",
+   [
+    "Kodak",
+    "Brownie",
+    "Box Brownie",
+    "Instamatic"
+   ],
+   [
+    "Polaroid",
+    "Impossible Project"
+   ],
    "Pentax",
    "Ricoh",
    "Hasselblad",
@@ -4119,7 +4653,22 @@
    "Snap",
    "Snapchat Spectacles",
    "Meta Ray-Ban",
-   "Ray-Ban Meta"
+   "Ray-Ban Meta",
+   "Diana",
+   "Graflex",
+   "Bolex",
+   "Hanimex",
+   "Prinz",
+   "Jessops",
+   "SJCAM",
+   "Garmin",
+   "Minox",
+   "Zorki",
+   [
+    "Exakta",
+    "Ihagee"
+   ],
+   "Bell & Howell"
   ],
   "reject": [
    "Snapchat",
@@ -4128,7 +4677,6 @@
    "Apple",
    "Photoshop",
    "Adobe",
-   "Jessops",
    "Boots"
   ],
   "knowable": 5,
@@ -4139,33 +4687,50 @@
    "https://en.wikipedia.org/wiki/List_of_digital_camera_brands",
    "https://en.wikipedia.org/wiki/List_of_photographic_equipment_makers"
   ],
-  "completeness": "near-complete: photo, action, cine and instant camera makers past and present; security and webcam makers (Ring, Logitech) are accepted. Apple/iPhone are rejected: a phone is not a camera brand (owner may prefer to accept)."
+  "completeness": "near-complete: photo, action, cine and instant camera makers past and present; security and webcam makers (Ring, Logitech) are accepted. Apple/iPhone are rejected: a phone is not a camera brand (owner may prefer to accept). Audit Dec 2026: Jessops accepted (it sold Jessops-branded film and digital cameras)."
  },
  {
   "prompt": "A car model made by Ford",
   "category": "brands & products",
   "answers": [
-   "Fiesta",
+   [
+    "Fiesta",
+    "XR2",
+    "Fiesta XR2"
+   ],
    "Focus",
    "Ka",
    "Mondeo",
    "Mustang",
    "Puma",
    "Kuga",
-   "Escort",
+   [
+    "Escort",
+    "XR3i",
+    "XR3",
+    "Escort XR3i",
+    "RS Turbo",
+    "Escort Mexico"
+   ],
    "Transit",
    "Ranger",
    "Capri",
-   "Cortina",
+   [
+    "Cortina",
+    "Lotus Cortina"
+   ],
    "Explorer",
    [
     "F-150",
     "F150",
-    "F-Series"
+    "F-Series",
+    "F-250",
+    "F-350"
    ],
    [
     "Model T",
-    "Model-T"
+    "Model-T",
+    "Tin Lizzie"
    ],
    [
     "GT",
@@ -4188,7 +4753,13 @@
    "EcoSport",
    "Edge",
    "Bronco",
-   "Sierra",
+   [
+    "Sierra",
+    "Sapphire",
+    "Sierra Sapphire",
+    "XR4i",
+    "XR4x4"
+   ],
    "Granada",
    "Anglia",
    "Zephyr",
@@ -4303,7 +4874,9 @@
    "Capri EV",
    "Explorer EV",
    "Shelby Mustang",
-   "Shelby"
+   "Shelby",
+   "P100",
+   "Taunus"
   ],
   "reject": [
    "Corsa",
@@ -4398,7 +4971,10 @@
    "Laverda",
    "Peugeot",
    "Kymco",
-   "SYM",
+   [
+    "SYM",
+    "Sanyang"
+   ],
    "Daelim",
    "Hyosung",
    "Can-Am",
@@ -4509,7 +5085,21 @@
    "Maico",
    "Münch",
    "Victoria",
-   "Bombardier"
+   "Bombardier",
+   "Yezdi",
+   "Lifan",
+   "Zongshen",
+   "Loncin",
+   "Haojue",
+   "Garelli",
+   [
+    "Motobécane",
+    "Mobylette"
+   ],
+   [
+    "Solex",
+    "VéloSolex"
+   ]
   ],
   "reject": [
    "Ferrari",
@@ -4544,7 +5134,9 @@
     "Numatic",
     "Hetty",
     "James",
-    "George"
+    "George",
+    "Charles",
+    "Harry"
    ],
    "Hoover",
    "Shark",
@@ -4569,7 +5161,10 @@
     "iRobot",
     "Roomba"
    ],
-   "Ecovacs",
+   [
+    "Ecovacs",
+    "Deebot"
+   ],
    "Roborock",
    "Eufy",
    "Tower",
@@ -4644,7 +5239,9 @@
    "Electrolux Rapido",
    "Vax Blade",
    "Henry Hoover",
-   "Dyson Ball"
+   "Dyson Ball",
+   "Polti",
+   "Rainbow"
   ],
   "reject": [
    "Fairy",
@@ -4673,7 +5270,10 @@
     "Bic Cristal",
     "Biro"
    ],
-   "Parker",
+   [
+    "Parker",
+    "Parker Jotter"
+   ],
    [
     "Pilot",
     "Frixion",
@@ -4794,7 +5394,13 @@
    "Swan",
    "Osmiroid",
    "Yard-O-Led",
-   "Onoto"
+   "Onoto",
+   [
+    "Fisher",
+    "Fisher Space Pen"
+   ],
+   "Montegrappa",
+   "Omas"
   ],
   "reject": [
    "Casio",
@@ -4928,7 +5534,12 @@
    "Willow Water",
    "Hollywell",
    "Holywell",
-   "Kinley"
+   "Kinley",
+   "Aqua Pura",
+   "Thirsty Planet",
+   "One Water",
+   "Ashbeck",
+   "Saskia"
   ],
   "reject": [
    "Thames Water",
@@ -5053,7 +5664,9 @@
    "Miller & Carter",
    "Chiquito",
    "Giraffe",
-   "Bills",
+   [
+    "Bills"
+   ],
    "Gail's",
    "Black Sheep Coffee",
    "Coffee#1",
@@ -5088,7 +5701,6 @@
    "Zaap",
    "Tampopo",
    "Shoryu",
-   "Kanada-Ya",
    "Bone Daddies",
    "Flat Iron",
    "Blacklock",
@@ -5117,7 +5729,26 @@
    "Lahore Kebab House",
    "Wing Shack",
    "Big Moe's",
-   "Smash Burger Club"
+   "Smash Burger Club",
+   [
+    "The Ivy",
+    "Ivy",
+    "Ivy Collection"
+   ],
+   "Cosy Club",
+   "Loungers",
+   "Giggling Squid",
+   "Comptoir Libanais",
+   "Pho",
+   "Boston Tea Party",
+   "BrewDog",
+   "Revolution",
+   "Chaiiwala",
+   "Creams",
+   "Kaspa's",
+   "Heavenly Desserts",
+   "Strada",
+   "Chick King"
   ],
   "reject": [
    "Nando's",
@@ -5146,7 +5777,8 @@
    "Joe & the Juice",
    "Le Pain Quotidien",
    "Jollibee",
-   "German Doner Kebab"
+   "German Doner Kebab",
+   "Kanada-Ya"
   ],
   "knowable": 3,
   "topShare": 0.3,
@@ -5157,7 +5789,7 @@
    "https://en.wikipedia.org/wiki/Nando%27s",
    "https://en.wikipedia.org/wiki/Wimpy_(restaurant)"
   ],
-  "completeness": "near-complete: national and regional chains are in; small local chains may be missing. Wimpy is accepted: the brand began in the US (1934) but the UK chain was founded by J. Lyons in London in 1954 and is British-owned. Pub chains are accepted but never shown. Nando's (South Africa, 1987) and TGI Fridays (US) are the main traps."
+  "completeness": "near-complete: national and regional chains are in; small local chains may be missing. Wimpy is accepted: the brand began in the US (1934) but the UK chain was founded by J. Lyons in London in 1954 and is British-owned. Pub chains are accepted but never shown. Nando's (South Africa, 1987) and TGI Fridays (US) are the main traps. Audit Dec 2026: Kanada-Ya removed and rejected (founded in Yukuhashi, Japan, in 2009)."
  },
  {
   "prompt": "A car brand with an animal on its badge (past or present)",
@@ -5182,7 +5814,18 @@
    "MAN",
    "Mack",
    "Roewe",
-   "Pegaso"
+   "Pegaso",
+   "Morris",
+   "Baojun",
+   [
+    "Iso",
+    "Iso Rivolta"
+   ],
+   [
+    "GAZ",
+    "Volga"
+   ],
+   "Eagle"
   ],
   "reject": [
    "Mustang",
@@ -5225,7 +5868,7 @@
    "https://en.wikipedia.org/wiki/Proton_Holdings",
    "https://en.wikipedia.org/wiki/Holden"
   ],
-  "completeness": "near-complete: mythical animals count (Vauxhall, Saab and Scania griffins, Alfa Romeo's serpent). Truck makers with animal badges (Scania griffin, MAN lion, Mack bulldog) are accepted. Dodge used a ram badge until 2010; Ram is now its own brand. Proton's badge is a tiger; Holden's (closed 2021) a lion; Simca's a swallow; Pegaso's a winged horse; Roewe's two lions. The Ford Mustang has a horse but Ford's badge does not, so Mustang is rejected (it is a model, not a brand). Winged badges with no animal (Bentley, Aston Martin, Mini) are rejected."
+  "completeness": "near-complete: mythical animals count (Vauxhall, Saab and Scania griffins, Alfa Romeo's serpent). Truck makers with animal badges (Scania griffin, MAN lion, Mack bulldog) are accepted. Dodge used a ram badge until 2010; Ram is now its own brand. Proton's badge is a tiger; Holden's (closed 2021) a lion; Simca's a swallow; Pegaso's a winged horse; Roewe's two lions. The Ford Mustang has a horse but Ford's badge does not, so Mustang is rejected (it is a model, not a brand). Winged badges with no animal (Bentley, Aston Martin, Mini) are rejected. Audit Dec 2026: Morris (ox fording a river, from the Oxford arms), Baojun (horse's head), Iso (griffin), GAZ/Volga (deer) and Eagle (eagle's head) added."
  },
  {
   "prompt": "A brand of outdoor clothing (for hiking or camping)",
@@ -5289,7 +5932,8 @@
    "Mountain Warehouse",
    [
     "Quechua",
-    "Decathlon"
+    "Decathlon",
+    "Forclaz"
    ],
    "Vaude",
    "Schöffel",
@@ -5358,7 +6002,8 @@
    "Sea to Summit",
    "Mountain Life",
    "Swiss Tech",
-   "Karrimor SF"
+   "Karrimor SF",
+   "Go Outdoors"
   ],
   "reject": [
    "Nike",
@@ -5386,10 +6031,21 @@
   "answers": [
    [
     "HP",
-    "Hewlett-Packard"
+    "Hewlett-Packard",
+    "LaserJet",
+    "DeskJet",
+    "OfficeJet"
    ],
-   "Canon",
-   "Epson",
+   [
+    "Canon",
+    "Pixma",
+    "Selphy"
+   ],
+   [
+    "Epson",
+    "EcoTank",
+    "Stylus"
+   ],
    "Brother",
    "Kodak",
    "Lexmark",
@@ -5477,7 +6133,11 @@
    "DNP",
    "Kodak Alaris",
    "Xiaomi",
-   "Huawei"
+   "Huawei",
+   "Casio",
+   "Seiko",
+   "Fujitsu",
+   "NEC"
   ],
   "reject": [
    "Microsoft",
@@ -5529,7 +6189,9 @@
     "Capri-Sun",
     "Capri Sun"
    ],
-   "Bickfords"
+   "Bickfords",
+   "Quosh",
+   "Thorncroft"
   ],
   "reject": [
    "Oasis",
@@ -5607,7 +6269,20 @@
    "Musto",
    "Henri Lloyd",
    "Gill",
-   "Admiral Sportswear"
+   "Admiral Sportswear",
+   "Gray-Nicolls",
+   [
+    "Gunn & Moore",
+    "GM"
+   ],
+   "Grays",
+   "Rapha",
+   "Le Col",
+   "dhb",
+   "Endura",
+   "Glenmuir",
+   "Prostar",
+   "Rhino"
   ],
   "reject": [
    "Nike",
@@ -5732,7 +6407,13 @@
    "Cyma",
    "Graham",
    "Perrelet",
-   "Hautlence"
+   "Hautlence",
+   "Rotary",
+   "Bell & Ross",
+   "Ball",
+   "Chronoswiss",
+   "Ernest Borel",
+   "Zodiac"
   ],
   "reject": [
    "Seiko",
@@ -5746,14 +6427,12 @@
    "Michael Kors",
    "Sekonda",
    "Accurist",
-   "Rotary",
    "Ingersoll",
    "Junghans",
    "Glashütte",
    "A. Lange & Söhne",
    "Nomos",
    "Sinn",
-   "Bell & Ross",
    "Christopher Ward",
    "Daniel Wellington",
    "Apple Watch",
@@ -5770,7 +6449,7 @@
    "https://en.wikipedia.org/wiki/List_of_watch_manufacturers",
    "https://en.wikipedia.org/wiki/Swiss_watch_industry"
   ],
-  "completeness": "near-complete for Swiss watch houses; tiny independents may be missing. Cartier (a French house whose watches are made in Switzerland by Swiss-owned Richemont), Hamilton (US-founded, Swiss-made, Swatch-owned), Panerai (Italian-founded, Swiss-based) and Movado (founded in Switzerland, now US-owned) are accepted. German, Japanese and British brands are rejected; Christopher Ward is British though it uses Swiss movements."
+  "completeness": "near-complete for Swiss watch houses; tiny independents may be missing. Cartier (a French house whose watches are made in Switzerland by Swiss-owned Richemont), Hamilton (US-founded, Swiss-made, Swatch-owned), Panerai (Italian-founded, Swiss-based) and Movado (founded in Switzerland, now US-owned) are accepted. German, Japanese and British brands are rejected; Christopher Ward is British though it uses Swiss movements. Audit Dec 2026: Rotary (founded in La Chaux-de-Fonds in 1895) and Bell & Ross (watches made in La Chaux-de-Fonds, treated like Cartier) moved from reject to accepted."
  },
  {
   "prompt": "A brand of hairdryer or hair straighteners",
@@ -5867,7 +6546,9 @@
    "Beurer",
    "Sencor",
    "Bosch",
-   "Rio Beauty"
+   "Rio Beauty",
+   "Pifco",
+   "Valera"
   ],
   "reject": [
    "Head & Shoulders",
@@ -5907,9 +6588,15 @@
    ],
    "Alpine",
    "Simca",
-   "Talbot",
+   [
+    "Talbot",
+    "Talbot-Lago"
+   ],
    "Venturi",
-   "Panhard",
+   [
+    "Panhard",
+    "Panhard et Levassor"
+   ],
    "Delage",
    "Delahaye",
    "Facel Vega",
@@ -5962,7 +6649,9 @@
    "Rochet-Schneider",
    "Hurtu",
    "Turcat-Méry",
-   "Monica"
+   "Monica",
+   "Mobilize",
+   "Secma"
   ],
   "reject": [
    "Dacia",
@@ -5999,14 +6688,21 @@
     "Stratocaster",
     "Strat",
     "Telecaster",
-    "Tele"
+    "Tele",
+    "Jazzmaster",
+    "Jaguar",
+    "Mustang",
+    "Precision Bass",
+    "Jazz Bass"
    ],
    [
     "Gibson",
     "Les Paul",
     "SG",
     "Flying V",
-    "Explorer"
+    "Explorer",
+    "ES-335",
+    "Firebird"
    ],
    "Ibanez",
    "Epiphone",
@@ -6124,7 +6820,9 @@
    "Balaguer",
    "Aristides",
    "Legator",
-   "Ciji"
+   "Ciji",
+   "Hohner",
+   "Vigier"
   ],
   "reject": [
    "Marshall",
@@ -6137,8 +6835,7 @@
    "Casio",
    "Korg",
    "Steinway",
-   "Kawai",
-   "Hohner"
+   "Kawai"
   ],
   "knowable": 3,
   "topShare": 0.45,
@@ -6147,7 +6844,7 @@
   "sources": [
    "https://en.wikipedia.org/wiki/List_of_guitar_manufacturers"
   ],
-  "completeness": "near-complete: open category; model names (Stratocaster, Telecaster, Les Paul, SG) are accepted with their makers. Amp makers (Marshall, Orange) are rejected. Martin and Taylor are accepted because both have made electric models (Martin GT/E-series, Taylor T5)."
+  "completeness": "near-complete: open category; model names (Stratocaster, Telecaster, Les Paul, SG) are accepted with their makers. Amp makers (Marshall, Orange) are rejected. Martin and Taylor are accepted because both have made electric models (Martin GT/E-series, Taylor T5). Audit Dec 2026: Hohner accepted (it made electric guitars, e.g. the Madcat and G2T)."
  },
  {
   "prompt": "A company that designs or makes computer chips",
@@ -6284,7 +6981,30 @@
    "Kunlun",
    "Tencent",
    "Vivo",
-   "Oppo"
+   "Oppo",
+   "ATI",
+   "3dfx",
+   "S3",
+   "Matrox",
+   "MOS Technology",
+   "Signetics",
+   "Freescale",
+   "LSI",
+   "Nexperia",
+   "Alphawave",
+   "Pragmatic Semiconductor",
+   "XMOS",
+   "Espressif",
+   [
+    "YMTC",
+    "Yangtze Memory"
+   ],
+   [
+    "CXMT",
+    "ChangXin Memory"
+   ],
+   "Winbond",
+   "Mobileye"
   ],
   "reject": [
    "ASML",
@@ -6421,7 +7141,8 @@
    "Zotye",
    "Lifan",
    "Qoros",
-   "Venucia"
+   "Venucia",
+   "Austin"
   ],
   "reject": [
    "Proton",
@@ -6455,13 +7176,18 @@
    "https://www.autoexpress.co.uk/best/chinese-car-brands",
    "https://www.carwow.co.uk/editorial/choosing-a-car/makes-by-country/who-are-these-chinese-car-brands"
   ],
-  "completeness": "near-complete: all Chinese car brands on sale in the UK and all main Chinese brands worldwide, plus foreign brands under Chinese majority or joint control. Smart is accepted as a 50:50 Mercedes-Geely venture. Proton (Geely 49.9%) and Aston Martin (Geely about 17%) are rejected as minority stakes; this may surprise strong players. Leapmotor is Chinese with a Stellantis minority stake. Check for new UK arrivals before scheduling."
+  "completeness": "near-complete: all Chinese car brands on sale in the UK and all main Chinese brands worldwide, plus foreign brands under Chinese majority or joint control. Smart is accepted as a 50:50 Mercedes-Geely venture. Proton (Geely 49.9%) and Aston Martin (Geely about 17%) are rejected as minority stakes; this may surprise strong players. Leapmotor is Chinese with a Stellantis minority stake. Check for new UK arrivals before scheduling. Audit Dec 2026: Austin accepted (dormant marque; trademark owned by SAIC Motor per Wikipedia)."
  },
  {
   "prompt": "A brand of bicycle",
   "category": "brands & products",
   "answers": [
-   "Raleigh",
+   [
+    "Raleigh",
+    "Chopper",
+    "Grifter",
+    "Burner"
+   ],
    "Boardman",
    "Carrera",
    "Trek",
@@ -6630,7 +7356,14 @@
    "Volt",
    "EAZY",
    "Freego",
-   "MiRider"
+   "MiRider",
+   "On-One",
+   "Calibre",
+   "Voodoo",
+   "Pendleton",
+   "Time",
+   "BH",
+   "Falcon"
   ],
   "reject": [
    "Halfords",
@@ -6675,7 +7408,10 @@
    ],
    "Yonex",
    "Prince",
-   "Dunlop",
+   [
+    "Dunlop",
+    "Maxply"
+   ],
    "Slazenger",
    "Tecnifibre",
    "Donnay",
@@ -6710,7 +7446,9 @@
    "Le Coq Sportif",
    "Sergio Tacchini",
    "Toalson",
-   "Yamaha"
+   "Yamaha",
+   "Ektelon",
+   "Grays"
   ],
   "reject": [
    "Nike",

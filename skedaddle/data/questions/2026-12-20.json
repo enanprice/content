@@ -4,455 +4,424 @@
     "date": "2026-12-20",
     "round": 1,
     "difficulty": "easy",
-    "category": "brands & products",
-    "question": "A film or TV streaming service in the UK (2026)",
+    "category": "everyday life",
+    "question": "A UK supermarket chain (trading in 2026)",
     "answers": [
-      "Netflix",
+      "Tesco",
       [
-        "Disney+",
-        "Disney Plus",
-        "Disney"
+        "Sainsbury's",
+        "Sainsburys",
+        "Sainsbury"
       ],
       [
-        "Prime Video",
-        "Amazon Prime",
-        "Amazon Prime Video",
-        "Amazon",
-        "Prime"
+        "Asda",
+        "Asda Express"
+      ],
+      "Aldi",
+      [
+        "Morrisons",
+        "Morrison's",
+        "Morrisons Daily"
+      ],
+      "Lidl",
+      [
+        "Co-op",
+        "Coop",
+        "Co-operative",
+        "Cooperative",
+        "Co-op Food",
+        "Scotmid"
       ],
       [
-        "Apple TV",
-        "Apple TV+",
-        "Apple TV Plus"
+        "Waitrose",
+        "Waitrose & Partners",
+        "Little Waitrose"
       ],
       [
-        "Now",
-        "Now TV"
+        "Marks & Spencer",
+        "M&S",
+        "Marks and Spencer",
+        "M&S Food",
+        "Marks and Sparks",
+        "Marks"
+      ],
+      "Iceland",
+      "Ocado",
+      "Farmfoods",
+      "Booths",
+      [
+        "Spar",
+        "Eurospar"
+      ],
+      "Costco",
+      "Heron Foods",
+      "Budgens",
+      "Londis",
+      "Nisa",
+      [
+        "Premier",
+        "Premier Stores"
+      ],
+      "One Stop",
+      "Costcutter",
+      [
+        "Whole Foods Market",
+        "Whole Foods"
+      ],
+      "Amazon Fresh",
+      "Planet Organic",
+      "Mace",
+      "Centra",
+      "SuperValu",
+      [
+        "Dunnes Stores",
+        "Dunnes"
       ],
       [
-        "BBC iPlayer",
-        "iPlayer"
+        "Fulton's Foods",
+        "Fultons"
       ],
       [
-        "ITVX",
-        "ITV Hub",
-        "ITV"
+        "Tesco Express",
+        "Tesco Extra",
+        "Tesco Metro"
       ],
+      "Sainsbury's Local",
+      "Bestway",
+      "Lidl Plus",
       [
-        "Channel 4",
-        "All 4",
-        "4oD"
+        "Food Warehouse",
+        "The Food Warehouse"
       ],
+      "Cook",
       [
-        "Paramount+",
-        "Paramount Plus"
+        "Day-Today",
+        "Day Today"
       ],
-      [
-        "HBO Max",
-        "HBO",
-        "Max"
-      ],
-      [
-        "5",
-        "My5",
-        "Channel 5",
-        "Channel 5 app"
-      ],
-      "YouTube",
-      [
-        "Sky Go",
-        "Sky",
-        "Sky Kids"
-      ],
-      [
-        "U",
-        "UKTV Play",
-        "UKTV"
-      ],
-      "STV Player",
-      [
-        "S4C Clic",
-        "S4C"
-      ],
-      "Crunchyroll",
-      [
-        "Discovery+",
-        "Discovery Plus"
-      ],
-      [
-        "TNT Sports",
-        "TNT Sports app"
-      ],
-      "DAZN",
-      "MUBI",
-      "Hayu",
-      "BFI Player",
-      [
-        "Curzon Home Cinema",
-        "Curzon"
-      ],
-      "Rakuten TV",
-      "Pluto TV",
-      "Tubi",
-      "Plex",
-      "Freely",
-      "Shudder",
-      "Sky Store",
-      [
-        "Google TV",
-        "Google Play Movies"
-      ],
-      [
-        "Virgin TV Go",
-        "Virgin Media"
-      ],
-      "ClassicsOnline",
-      "BBC Three",
-      "YouTube Premium",
-      "Amazon Freevee"
+      "Proudfoot",
+      "Abbey Supermarkets"
     ],
     "reject": [
-      "BritBox",
-      "Hulu",
-      "Peacock",
-      "Viaplay",
-      "Lionsgate+",
-      "Starzplay",
-      "Funimation",
-      "Spotify",
-      "Twitch",
-      "TikTok"
+      "Safeway",
+      "Kwik Save",
+      "Somerfield",
+      "Netto",
+      "Walmart",
+      "Woolworths",
+      "B&M",
+      "Home Bargains",
+      "Poundland",
+      "Wilko",
+      "Kroger",
+      "Target",
+      "Carrefour",
+      "Jack's"
     ],
-    "explanation": "Netflix, Disney+, Prime Video, Apple TV, Now, BBC iPlayer, ITVX, Channel 4, Paramount+ and, since March 2026, HBO Max.",
-    "source": "https://en.wikipedia.org/wiki/List_of_streaming_media_services",
-    "bankId": "open-film-or-tv-streaming-service-in-the-uk-2026",
-    "ease": 95.3
+    "explanation": "Tesco, Sainsbury's, Asda, Aldi, Morrisons, Lidl, Co-op, Waitrose and Iceland all count.",
+    "source": "https://www.kantar.com/campaigns/grocery-market-share/great-britain",
+    "bankId": "open-uk-supermarket-chain-trading-in-2026",
+    "ease": 97
   },
   {
     "id": "2026-12-20-r02",
     "date": "2026-12-20",
     "round": 2,
     "difficulty": "easy",
-    "category": "food & drink",
-    "question": "A kind of cheese",
+    "category": "food",
+    "question": "A sauce or condiment",
     "answers": [
-      "Cheddar",
-      "Mozzarella",
-      "Brie",
-      "Camembert",
       [
-        "Parmesan",
-        "Parmigiano Reggiano",
-        "Parmigiano"
-      ],
-      "Feta",
-      "Stilton",
-      "Edam",
-      "Gouda",
-      "Halloumi",
-      "Red Leicester",
-      "Wensleydale",
-      [
-        "Emmental",
-        "Emmentaler",
-        "Swiss cheese"
-      ],
-      "Gruyère",
-      "Roquefort",
-      "Gorgonzola",
-      "Mascarpone",
-      "Ricotta",
-      "Cottage cheese",
-      [
-        "Cream cheese",
-        "Philadelphia",
-        "Soft cheese"
-      ],
-      "Paneer",
-      "Double Gloucester",
-      "Lancashire",
-      "Cheshire",
-      "Caerphilly",
-      "Manchego",
-      [
-        "Monterey Jack",
-        "Jack"
-      ],
-      "Colby",
-      [
-        "American cheese",
-        "Processed cheese",
-        "Cheese slices"
-      ],
-      "Provolone",
-      [
-        "Pecorino",
-        "Pecorino Romano"
-      ],
-      "Jarlsberg",
-      "Havarti",
-      [
-        "Babybel",
-        "Mini Babybel"
-      ],
-      "Dairylea",
-      [
-        "Laughing Cow",
-        "La Vache qui rit"
-      ],
-      "Boursin",
-      "Cathedral City",
-      "Leerdammer",
-      "Primula",
-      "Pilgrims Choice",
-      [
-        "Cheestrings",
-        "Cheese strings",
-        "String cheese"
-      ],
-      "Blue cheese",
-      [
-        "Goat's cheese",
-        "Chèvre"
-      ],
-      "Sheep's cheese",
-      "Danish Blue",
-      "Dolcelatte",
-      "Taleggio",
-      "Fontina",
-      "Asiago",
-      "Burrata",
-      "Stracciatella",
-      "Scamorza",
-      "Bocconcini",
-      "Grana Padano",
-      "Pecorino Sardo",
-      "Comté",
-      "Reblochon",
-      "Raclette",
-      [
-        "Munster",
-        "Muenster"
-      ],
-      "Port Salut",
-      "Saint Agur",
-      "Morbier",
-      "Beaufort",
-      "Cantal",
-      "Époisses",
-      "Pont-l'Évêque",
-      "Livarot",
-      "Neufchâtel",
-      "Mimolette",
-      "Tomme",
-      [
-        "Vacherin",
-        "Vacherin Mont d'Or",
-        "Mont d'Or"
-      ],
-      "Brillat-Savarin",
-      "Bleu d'Auvergne",
-      "Fourme d'Ambert",
-      "Saint-Nectaire",
-      "Coulommiers",
-      "Chaource",
-      "Saint Paulin",
-      "Caprice des Dieux",
-      "Chaumes",
-      [
-        "Crottin de Chavignol",
-        "Crottin"
-      ],
-      "Valençay",
-      "Ossau-Iraty",
-      "Banon",
-      "Maroilles",
-      "Langres",
-      "Abondance",
-      "Saint-Marcellin",
-      "Rocamadour",
-      "Cancoillotte",
-      [
-        "Cornish Yarg",
-        "Yarg"
-      ],
-      "Shropshire Blue",
-      "Stinking Bishop",
-      [
-        "Sage Derby",
-        "Derby"
-      ],
-      "Swaledale",
-      [
-        "Dorset Blue Vinny",
-        "Blue Vinny"
-      ],
-      "Lincolnshire Poacher",
-      "Red Windsor",
-      "Applewood",
-      "Cornish Brie",
-      "Somerset Brie",
-      "Cornish Blue",
-      "Stichelton",
-      "Beenleigh Blue",
-      "Barkham Blue",
-      "Ticklemore",
-      "Waterloo",
-      "Tunworth",
-      "Baron Bigod",
-      [
-        "Gloucester",
-        "Single Gloucester"
-      ],
-      "Lanark Blue",
-      "Dunlop",
-      "Bonnet",
-      "Crowdie",
-      "Caboc",
-      [
-        "Isle of Mull",
-        "Mull cheddar"
-      ],
-      "Orkney cheddar",
-      "Y Fenni",
-      "Perl Las",
-      "Gorwydd Caerphilly",
-      "Hafod",
-      "Coolea",
-      "Cashel Blue",
-      "Durrus",
-      "Gubbeen",
-      "Ardrahan",
-      "Dubliner",
-      "Kerrygold",
-      [
-        "Red Cheddar",
-        "Mature cheddar",
-        "Extra mature cheddar",
-        "Mild cheddar",
-        "Vintage cheddar"
-      ],
-      "White Stilton",
-      "Blue Stilton",
-      "Smoked cheese",
-      "Kefalotyri",
-      "Graviera",
-      "Kasseri",
-      "Mizithra",
-      "Manouri",
-      "Anthotyros",
-      "Labneh",
-      "Akkawi",
-      "Nabulsi",
-      "Queso fresco",
-      "Queso blanco",
-      [
-        "Queso Oaxaca",
-        "Oaxaca"
-      ],
-      "Cotija",
-      "Chihuahua",
-      "Panela",
-      "Idiazabal",
-      "Mahón",
-      "Cabrales",
-      "Tetilla",
-      "Torta del Casar",
-      "Zamorano",
-      "Roncal",
-      "Murcia al Vino",
-      [
-        "Queijo da Serra",
-        "Serra da Estrela"
-      ],
-      "Maasdam",
-      "Leyden",
-      "Limburger",
-      "Herve",
-      "Appenzeller",
-      "Tête de Moine",
-      "Sbrinz",
-      [
-        "Tilsit",
-        "Tilsiter"
-      ],
-      "Quark",
-      "Cambozola",
-      "Butterkäse",
-      "Bergkäse",
-      "Danbo",
-      "Esrom",
-      [
-        "Gjetost",
-        "Brunost",
-        "Brown cheese"
-      ],
-      "Västerbotten",
-      "Herrgård",
-      [
-        "Leipäjuusto",
-        "Squeaky cheese",
-        "Bread cheese"
-      ],
-      "Oscypek",
-      "Bryndza",
-      "Sirene",
-      "Kashkaval",
-      "Telemea",
-      "Chhena",
-      "Quesillo",
-      "Requeijão",
-      "Catupiry",
-      [
-        "Queijo minas",
-        "Minas cheese"
+        "Ketchup",
+        "Tomato ketchup",
+        "Tomato sauce",
+        "Red sauce"
       ],
       [
-        "Cheddar curds",
-        "Cheese curds",
-        "Curds"
+        "Mayonnaise",
+        "Mayo"
       ],
-      "Velveeta",
-      "Pepper Jack",
-      "Brick cheese",
-      "Teleme",
-      "Colby-Jack",
-      "Pule",
-      "Casu marzu",
-      "Caciocavallo",
-      "Castelmagno",
-      "Montasio",
-      "Robiola",
       [
-        "Stracchino",
-        "Crescenza"
+        "Garlic mayo",
+        "Aioli",
+        "Garlic mayonnaise"
       ],
-      "Bel Paese",
-      "Pecorino Toscano",
-      "Ricotta salata",
-      "Fior di latte",
       [
-        "Buffalo mozzarella",
-        "Mozzarella di bufala"
+        "Sriracha mayo",
+        "Chipotle mayo",
+        "Spicy mayo"
       ],
-      "Smoked Applewood",
-      "Fromage frais",
-      "Kwark",
-      "Tvorog",
-      "Sulguni",
-      "Imeruli",
-      "Chura",
-      "Ackawi"
+      [
+        "Brown sauce",
+        "HP",
+        "HP Sauce",
+        "Daddies"
+      ],
+      [
+        "Mustard",
+        "English mustard",
+        "Dijon mustard",
+        "Wholegrain mustard",
+        "American mustard",
+        "French mustard",
+        "Honey mustard"
+      ],
+      [
+        "Barbecue sauce",
+        "BBQ sauce",
+        "BBQ"
+      ],
+      "Salad cream",
+      [
+        "Sweet chilli sauce",
+        "Sweet chilli",
+        "Chilli sauce"
+      ],
+      [
+        "Hot sauce",
+        "Tabasco",
+        "Frank's",
+        "Frank's RedHot",
+        "Buffalo sauce"
+      ],
+      "Sriracha",
+      [
+        "Peri peri sauce",
+        "Piri piri",
+        "Peri peri",
+        "Nando's sauce"
+      ],
+      [
+        "Soy sauce",
+        "Soya sauce",
+        "Soy",
+        "Tamari"
+      ],
+      "Gravy",
+      [
+        "Mint sauce",
+        "Mint jelly"
+      ],
+      [
+        "Tartare sauce",
+        "Tartar sauce"
+      ],
+      [
+        "Worcestershire sauce",
+        "Worcester sauce",
+        "Lea & Perrins"
+      ],
+      [
+        "Horseradish",
+        "Horseradish sauce"
+      ],
+      [
+        "Cranberry sauce",
+        "Cranberry"
+      ],
+      "Apple sauce",
+      "Bread sauce",
+      "Pesto",
+      "Hollandaise",
+      "Béarnaise",
+      [
+        "Béchamel",
+        "White sauce",
+        "Parsley sauce"
+      ],
+      "Cheese sauce",
+      [
+        "Curry sauce",
+        "Chip shop curry sauce",
+        "Katsu sauce",
+        "Katsu curry sauce"
+      ],
+      [
+        "Hoisin",
+        "Hoisin sauce"
+      ],
+      [
+        "Plum sauce",
+        "Duck sauce"
+      ],
+      [
+        "Teriyaki",
+        "Teriyaki sauce"
+      ],
+      "Oyster sauce",
+      "Fish sauce",
+      [
+        "Sweet and sour",
+        "Sweet and sour sauce"
+      ],
+      "Black bean sauce",
+      [
+        "Satay",
+        "Satay sauce",
+        "Peanut sauce"
+      ],
+      [
+        "Salsa",
+        "Tomato salsa",
+        "Pico de gallo",
+        "Salsa verde"
+      ],
+      [
+        "Guacamole",
+        "Guac"
+      ],
+      "Tzatziki",
+      "Raita",
+      [
+        "Garlic sauce",
+        "Garlic and herb",
+        "Kebab sauce",
+        "Chilli and garlic",
+        "Yoghurt sauce"
+      ],
+      [
+        "Ranch",
+        "Ranch dressing"
+      ],
+      [
+        "Thousand Island",
+        "Thousand Island dressing",
+        "Burger sauce",
+        "Big Mac sauce",
+        "Special sauce"
+      ],
+      [
+        "Marie Rose",
+        "Marie Rose sauce",
+        "Seafood sauce",
+        "Cocktail sauce"
+      ],
+      [
+        "Salad dressing",
+        "Caesar dressing",
+        "Vinaigrette",
+        "French dressing",
+        "Italian dressing",
+        "Blue cheese dressing"
+      ],
+      [
+        "Vinegar",
+        "Malt vinegar",
+        "Balsamic vinegar",
+        "Balsamic glaze",
+        "Balsamic"
+      ],
+      [
+        "Relish",
+        "Burger relish",
+        "Sweetcorn relish",
+        "Onion relish"
+      ],
+      [
+        "Chutney",
+        "Mango chutney",
+        "Onion chutney"
+      ],
+      [
+        "Pickle",
+        "Branston",
+        "Branston pickle"
+      ],
+      "Piccalilli",
+      "Chimichurri",
+      "Harissa",
+      "Gochujang",
+      "Tahini",
+      "Hummus",
+      [
+        "Salt",
+        "Pepper",
+        "Salt and pepper"
+      ],
+      [
+        "Honey",
+        "Jam",
+        "Maple syrup",
+        "Golden syrup"
+      ],
+      "Marmite",
+      [
+        "Chocolate sauce",
+        "Caramel sauce",
+        "Toffee sauce",
+        "Butterscotch sauce"
+      ],
+      [
+        "Custard",
+        "Crème anglaise"
+      ],
+      [
+        "Coulis",
+        "Raspberry coulis"
+      ],
+      [
+        "Pasta sauce",
+        "Tomato and basil sauce",
+        "Bolognese",
+        "Arrabbiata",
+        "Marinara",
+        "Carbonara",
+        "Alfredo",
+        "Puttanesca",
+        "Napoli",
+        "Pomodoro"
+      ],
+      [
+        "Peppercorn sauce",
+        "Pepper sauce",
+        "Diane sauce",
+        "Mushroom sauce"
+      ],
+      "Enchilada sauce",
+      "Mole",
+      "Sambal",
+      "Ponzu",
+      [
+        "Wasabi",
+        "Pickled ginger"
+      ],
+      [
+        "Chilli oil",
+        "Chilli crisp",
+        "Crispy chilli oil"
+      ],
+      [
+        "Hot honey"
+      ],
+      [
+        "Ketchup curry",
+        "Currywurst sauce"
+      ],
+      [
+        "Jerk sauce"
+      ],
+      [
+        "Remoulade"
+      ],
+      [
+        "Mint yoghurt"
+      ],
+      [
+        "Tomato relish"
+      ],
+      [
+        "Dipping sauce"
+      ]
     ],
     "reject": [
-      "Cheesecake",
-      "Cheese and onion",
-      "Quorn",
-      "Tofu"
+      "Butter",
+      "Cheese",
+      "Oil",
+      "Olive oil",
+      "Sugar"
     ],
-    "explanation": "Cheddar, mozzarella, brie, parmesan, feta, stilton, halloumi and Red Leicester lead hundreds of others.",
-    "source": "https://en.wikipedia.org/wiki/List_of_cheeses",
-    "bankId": "open-kind-of-cheese",
+    "explanation": "Sauces and condiments include ketchup, mayo, brown sauce, mustard, BBQ sauce, salad cream, soy sauce, gravy, mint sauce and sweet chilli.",
+    "source": "https://en.wikipedia.org/wiki/List_of_condiments",
+    "bankId": "open-sauce-or-condiment",
     "ease": 92
   },
   {
@@ -460,1269 +429,1028 @@
     "date": "2026-12-20",
     "round": 3,
     "difficulty": "easy",
-    "category": "everyday life",
-    "question": "A hairstyle",
+    "category": "food & drink",
+    "question": "A kind of bread",
     "answers": [
-      "Bob",
-      "Mullet",
       [
-        "Pixie cut",
-        "Pixie"
+        "Baguette",
+        "French stick",
+        "French bread"
       ],
       [
-        "Buzz cut",
-        "Buzzcut",
-        "Skinhead",
-        "Shaved head",
-        "Number one"
+        "Naan",
+        "Nan",
+        "Naan bread",
+        "Peshwari naan",
+        "Garlic naan"
       ],
-      "Crew cut",
       [
-        "Ponytail",
-        "High ponytail",
-        "Pony"
+        "Pitta",
+        "Pita"
       ],
+      "Ciabatta",
+      "Focaccia",
+      "Bagel",
+      "Brioche",
+      "Sourdough",
+      [
+        "Rye",
+        "Rye bread"
+      ],
+      [
+        "Tortilla",
+        "Wrap"
+      ],
+      [
+        "Chapati",
+        "Chapatti"
+      ],
+      "Roti",
+      "Paratha",
+      "Crumpet",
+      "Bloomer",
+      "Cob",
+      [
+        "Bap",
+        "Barm",
+        "Barm cake",
+        "Bread roll",
+        "Roll",
+        "Batch",
+        "Breadcake",
+        "Stottie"
+      ],
+      [
+        "Soda bread",
+        "Wheaten bread"
+      ],
+      [
+        "Wholemeal",
+        "Wholemeal bread",
+        "Wholewheat",
+        "Brown bread",
+        "Brown"
+      ],
+      [
+        "White bread",
+        "White",
+        "Sliced bread",
+        "Sandwich loaf",
+        "Tin loaf",
+        "Split tin"
+      ],
+      [
+        "Granary",
+        "Seeded",
+        "Multigrain",
+        "Malted"
+      ],
+      "Pumpernickel",
+      "Challah",
+      "Croissant",
+      [
+        "English muffin",
+        "Muffin"
+      ],
+      "Pikelet",
+      "Teacake",
+      "Lavash",
+      "Injera",
+      [
+        "Matzo",
+        "Matzah"
+      ],
+      [
+        "Puri",
+        "Poori"
+      ],
+      "Bhatura",
+      "Kulcha",
+      "Cornbread",
+      "Banana bread",
+      "Garlic bread",
+      "Flatbread",
+      "Pretzel",
+      [
+        "Bao",
+        "Bao bun",
+        "Steamed bun"
+      ],
+      "Pandesal",
+      "Pan de muerto",
+      "Stollen",
+      "Panettone",
+      "Pandoro",
+      "Brown soda bread",
+      "Bara brith",
+      "Lardy cake",
+      [
+        "Chelsea bun",
+        "Bun"
+      ],
+      "Hot cross bun",
+      [
+        "Fruit loaf",
+        "Malt loaf",
+        "Soreen"
+      ],
+      [
+        "Milk bread",
+        "Shokupan",
+        "Japanese milk bread"
+      ],
+      "Cottage loaf",
+      [
+        "Farmhouse loaf",
+        "Farmhouse"
+      ],
+      [
+        "Spelt bread",
+        "Spelt"
+      ],
+      [
+        "Potato bread",
+        "Potato farl",
+        "Farl"
+      ],
+      "Rye sourdough",
+      "Black bread",
+      "Borodinsky",
+      "Ficelle",
+      "Pain de campagne",
+      "Fougasse",
+      "Pain de mie",
+      "Ekmek",
+      "Simit",
+      "Pide",
+      "Lahmacun",
+      "Khubz",
+      "Barbari",
+      "Sangak",
+      "Taftoon",
+      "Markook",
+      "Arepa",
+      "Pupusa",
+      "Bammy",
+      "Coco bread",
+      "Johnny cake",
+      "Damper",
+      "Bannock",
+      "Scone",
+      "Oatcake",
+      [
+        "Grissini",
+        "Breadsticks"
+      ],
+      "Piadina",
+      "Carta di musica",
+      "Pane carasau",
+      "Ciabattina",
+      "Rosetta",
+      "Michetta",
+      "Appam",
+      "Dosa",
+      [
+        "Pav",
+        "Pav bread"
+      ],
+      "Kaiser roll",
+      "Brötchen",
+      "Vollkornbrot",
+      "Zopf",
+      [
+        "Knäckebröd",
+        "Crispbread",
+        "Ryvita"
+      ],
+      "Lefse",
+      "Rieska",
+      "Limpa",
+      "Vánočka",
+      "Kalach",
+      "Pogača",
+      "Lángos",
+      "Bialy",
+      [
+        "Hoagie roll",
+        "Sub roll"
+      ],
+      [
+        "Hot dog bun",
+        "Hot dog roll"
+      ],
+      [
+        "Burger bun",
+        "Hamburger bun"
+      ],
+      "Brioche bun",
+      "Finger roll",
+      "Ciabatta roll",
+      "Panini",
+      "Toast",
+      "Melba toast",
+      "Crostini",
+      "Bruschetta",
+      "Taboon",
+      "Tandoori roti",
+      "Missi roti",
+      "Rumali roti",
+      "Laffa",
+      "Manakish",
+      "Barmbrack",
+      "Blaa",
+      "Stottie cake",
+      "Oven bottom muffin",
+      "Huffkin",
+      "Sally Lunn",
+      "Bath bun",
+      "Danish loaf",
+      [
+        "Vienna bread",
+        "Vienna loaf"
+      ],
+      "Baton",
       [
         "Plait",
-        "Plaits",
-        "Braid",
-        "Braids",
-        "French plait",
-        "French braid",
-        "Dutch braid",
-        "Dutch plait",
-        "Fishtail",
-        "Fishtail plait",
-        "Box braids",
-        "Knotless braids"
+        "Plaited loaf"
+      ],
+      "Unleavened bread",
+      "Gluten-free bread",
+      "Rye crispbread",
+      [
+        "Tiger bread",
+        "Giraffe bread",
+        "Dutch crunch"
       ],
       [
-        "Bun",
-        "Top knot",
-        "Man bun",
-        "Space buns",
-        "Messy bun",
-        "Chignon"
+        "Pain d'épi",
+        "Epi"
       ],
-      "Quiff",
+      "Boule",
+      "Batard",
+      "Miche",
       [
-        "Fade",
-        "Skin fade",
-        "Low fade",
-        "Mid fade",
-        "High fade",
-        "Taper",
-        "Taper fade",
-        "Burst fade",
-        "Drop fade"
+        "Pane pugliese",
+        "Pugliese"
       ],
-      "Undercut",
+      "Altamura",
+      "Pan de cristal",
+      "Mollete",
+      "Telera",
+      "Bolillo",
+      "Concha",
+      "Pão de queijo",
+      "Pão francês",
+      "Chorek",
+      "Tsoureki",
+      "Paska",
+      "Kulich",
+      "Pulla",
+      "Bara",
+      "Roti canai",
+      "Mantou",
+      "Youtiao",
+      "Shaobing",
       [
-        "Mohawk",
-        "Mohican",
-        "Faux hawk",
-        "Fauxhawk"
-      ],
-      [
-        "Dreadlocks",
-        "Dreads",
-        "Locs",
-        "Locks"
-      ],
-      "Cornrows",
-      "Afro",
-      "Perm",
-      [
-        "Fringe",
-        "Bangs",
-        "Curtain bangs",
-        "Curtain fringe"
+        "Cong you bing",
+        "Scallion pancake"
       ],
       [
-        "Bowl cut",
-        "Pudding bowl"
+        "Melonpan",
+        "Melon pan"
+      ],
+      "Anpan",
+      "Ensaïmada",
+      "Pan dulce",
+      "Monkey bread",
+      "Soda farl",
+      "Wholegrain",
+      [
+        "Iced bun",
+        "Finger bun"
       ],
       [
-        "Pigtails",
-        "Bunches"
+        "Bánh mì",
+        "Banh mi"
       ],
-      "Beehive",
+      "Khachapuri",
+      "Pain au chocolat",
+      "Pan loaf",
+      "Plain loaf",
       [
-        "Lob",
-        "Long bob"
+        "Morning roll",
+        "Rowie",
+        "Buttery",
+        "Aberdeen roll"
       ],
-      [
-        "Shag",
-        "Shag cut"
-      ],
-      "Wolf cut",
-      [
-        "Curtains",
-        "Curtain haircut",
-        "Middle part",
-        "Middle parting"
-      ],
-      "Flat top",
-      [
-        "Side parting",
-        "Side part",
-        "Parting"
-      ],
-      [
-        "Comb-over",
-        "Combover"
-      ],
-      [
-        "Slicked back",
-        "Slick back",
-        "Slicked-back hair"
-      ],
-      "Pompadour",
-      [
-        "Crop",
-        "French crop",
-        "Textured crop",
-        "Caesar",
-        "Caesar cut"
-      ],
-      "Bantu knots",
-      [
-        "Twists",
-        "Twist out",
-        "Two-strand twists",
-        "Sponge twists"
-      ],
-      [
-        "Waves",
-        "360 waves",
-        "Beach waves"
-      ],
-      [
-        "Ringlets",
-        "Curls"
-      ],
-      [
-        "Layers",
-        "Layered",
-        "Layered cut"
-      ],
-      [
-        "Blowout",
-        "Blow-dry",
-        "Blowdry"
-      ],
-      [
-        "Half up half down",
-        "Half-up"
-      ],
-      "Bedhead",
-      "Hime cut",
-      "Butterfly cut",
-      [
-        "Rachel",
-        "The Rachel"
-      ],
-      [
-        "Feathered",
-        "Feathered hair"
-      ],
-      [
-        "Asymmetric bob",
-        "A-line bob"
-      ],
-      "Victory rolls",
-      "Finger waves",
-      [
-        "Mop top",
-        "Moptop"
-      ],
-      [
-        "Edgar",
-        "Edgar cut"
-      ],
-      "Jheri curl",
-      [
-        "Hi-top fade",
-        "High top"
-      ],
-      "Short back and sides",
-      "Ivy League",
-      "Mod cut",
-      "Bouffant",
-      "Updo",
-      "French twist",
-      [
-        "Crown braid",
-        "Halo braid",
-        "Milkmaid braid"
-      ],
-      [
-        "Liberty spikes",
-        "Spikes",
-        "Spiky"
-      ],
-      [
-        "Rattail",
-        "Rat tail"
-      ],
-      "Topknot",
-      "Brush cut",
-      [
-        "Mushroom cut",
-        "Mushroom"
-      ],
-      [
-        "Eboy haircut",
-        "E-boy"
-      ],
-      [
-        "Broccoli haircut",
-        "Broccoli"
-      ]
+      "Scuffler"
     ],
     "reject": [
-      "Shampoo",
-      "Conditioner",
-      "Hairspray",
-      "Gel",
-      "Comb",
-      "Brush"
+      "Cake",
+      "Biscuit",
+      "Pancake",
+      "Cracker"
     ],
-    "explanation": "Bob, mullet, fade, quiff, ponytail, plaits, bun, afro and buzz cut all count.",
-    "source": "https://en.wikipedia.org/wiki/List_of_hairstyles",
-    "bankId": "open-hairstyle",
-    "ease": 89.8
+    "explanation": "Baguette, naan, pitta, ciabatta, bagel, brioche, sourdough, focaccia and tortilla.",
+    "source": "https://en.wikipedia.org/wiki/List_of_breads",
+    "bankId": "open-kind-of-bread",
+    "ease": 89.5
   },
   {
     "id": "2026-12-20-r04",
     "date": "2026-12-20",
     "round": 4,
     "difficulty": "easy",
-    "category": "people & history",
-    "question": "A character in a nursery rhyme",
+    "category": "brands & products",
+    "question": "A car brand that started in Germany",
     "answers": [
-      "Humpty Dumpty",
       [
-        "Jack and Jill",
-        "Jack",
-        "Jill"
+        "Volkswagen",
+        "VW"
       ],
       [
-        "Little Bo Peep",
-        "Bo Peep"
+        "Mercedes",
+        "Mercedes-Benz",
+        "Merc",
+        "Benz"
       ],
-      "Old King Cole",
+      "BMW",
+      "Audi",
+      "Porsche",
+      "Opel",
+      "Smart",
       [
-        "Georgie Porgie",
-        "Georgie"
-      ],
-      [
-        "Little Miss Muffet",
-        "Miss Muffet"
-      ],
-      [
-        "Mary",
-        "Mary Mary Quite Contrary",
-        "Mary Had a Little Lamb"
+        "Maybach",
+        "Mercedes-Maybach"
       ],
       [
-        "Little Jack Horner",
-        "Jack Horner"
+        "AMG",
+        "Mercedes-AMG"
       ],
+      "Trabant",
+      "Wartburg",
+      "Borgward",
+      "Alpina",
+      "Ruf",
+      "Brabus",
+      "Wiesmann",
+      "Artega",
       [
-        "Old Mother Hubbard",
-        "Mother Hubbard"
+        "Gumpert",
+        "Apollo"
       ],
-      "Wee Willie Winkie",
-      "Simple Simon",
+      "Isdera",
+      "Horch",
+      "DKW",
+      "Auto Union",
+      "NSU",
+      "Glas",
+      "Lloyd",
+      "Goggomobil",
+      "Messerschmitt",
+      "Heinkel",
+      "Hanomag",
+      "Adler",
+      "Wanderer",
+      "Melkus",
+      "Sono Motors",
       [
-        "Pieman",
-        "The Pieman"
+        "e.GO",
+        "eGo"
       ],
-      "Tom, the Piper's Son",
+      "Daimler",
+      "Magirus",
+      "MAN",
+      "Bugatti",
+      "Zündapp",
+      "Stoewer",
+      "Maico",
+      "Tempo",
+      "Barkas",
+      "Multicar",
+      "Lotec",
+      "Yes!",
+      "Gemballa",
+      "Techart",
+      "Hartge",
+      "AC Schnitzer",
+      "Irmscher",
+      "Lorinser",
+      "Goliath",
+      "Hansa",
+      "Amphicar",
+      "StreetScooter",
+      "Carlsson",
       [
-        "Little Boy Blue",
-        "Boy Blue"
-      ],
-      [
-        "Doctor Foster",
-        "Dr Foster"
-      ],
-      [
-        "Grand Old Duke of York",
-        "Duke of York"
-      ],
-      [
-        "Jack Sprat",
-        "Jack Sprat's wife"
-      ],
-      "Peter Piper",
-      [
-        "Bobby Shafto",
-        "Bobbie Shafto"
-      ],
-      "Polly",
-      [
-        "Sukey",
-        "Sukie"
-      ],
-      "Lucy Locket",
-      "Kitty Fisher",
-      "Queen of Hearts",
-      "Knave of Hearts",
-      "King of Hearts",
-      [
-        "Cat and the Fiddle",
-        "Cat",
-        "Fiddle"
-      ],
-      [
-        "Cow",
-        "Cow that jumped over the moon"
-      ],
-      [
-        "Little Dog",
-        "Little dog laughed"
-      ],
-      [
-        "Dish and the Spoon",
-        "Dish",
-        "Spoon"
-      ],
-      [
-        "Incy Wincy Spider",
-        "Itsy Bitsy Spider",
-        "Incey Wincey Spider"
-      ],
-      [
-        "Baa Baa Black Sheep",
-        "Black sheep"
-      ],
-      [
-        "Three Blind Mice",
-        "Blind mice"
-      ],
-      "Farmer's wife",
-      [
-        "Pussycat",
-        "Pussy cat pussy cat"
-      ],
-      [
-        "Johnny Green",
-        "Little Johnny Green"
-      ],
-      [
-        "Tommy Stout",
-        "Little Tommy Stout"
-      ],
-      "Johnny Flynn",
-      [
-        "Mouse",
-        "Hickory Dickory Dock mouse"
-      ],
-      "Solomon Grundy",
-      [
-        "Mother Goose",
-        "Old Mother Goose"
-      ],
-      [
-        "Little Tommy Tucker",
-        "Tommy Tucker"
-      ],
-      [
-        "Peter Peter Pumpkin Eater",
-        "Peter Pumpkin Eater"
-      ],
-      [
-        "John",
-        "My son John",
-        "Diddle diddle dumpling"
-      ],
-      [
-        "Butcher",
-        "Baker",
-        "Candlestick maker"
-      ],
-      [
-        "Tweedledum",
-        "Tweedledee"
-      ],
-      [
-        "Lion and the Unicorn",
-        "Lion",
-        "Unicorn"
-      ],
-      "Yankee Doodle",
-      [
-        "Little Polly Flinders",
-        "Polly Flinders"
-      ],
-      "Elsie Marley",
-      [
-        "Jack be nimble",
-        "Jack B. Nimble"
-      ],
-      [
-        "Fine lady upon a white horse",
-        "Fine lady",
-        "Banbury Cross lady"
-      ],
-      [
-        "Weasel",
-        "Pop goes the weasel"
-      ],
-      "Muffin Man",
-      [
-        "Old woman who lived in a shoe",
-        "Old woman in a shoe"
-      ],
-      "Hector Protector",
-      [
-        "Goosey Goosey Gander",
-        "Old man who wouldn't say his prayers"
-      ],
-      [
-        "Little piggy",
-        "This little piggy",
-        "Piggy"
-      ],
-      "Ding Dong Bell",
-      [
-        "Little Robin Redbreast",
-        "Robin Redbreast"
-      ],
-      [
-        "Cock Robin",
-        "Who killed Cock Robin"
-      ],
-      "Wise men of Gotham",
-      "Old MacDonald",
-      [
-        "Five little ducks",
-        "Mother duck"
-      ],
-      "Five little monkeys",
-      "Five little speckled frogs",
-      "Ten green bottles",
-      [
-        "Little Teapot",
-        "I'm a Little Teapot"
-      ],
-      [
-        "Twinkle Twinkle Little Star",
-        "Little star"
-      ],
-      [
-        "Rock-a-bye Baby",
-        "Baby"
-      ],
-      "Polly put the kettle on",
-      [
-        "Ladybird",
-        "Ladybird Ladybird"
-      ],
-      "Hey diddle diddle",
-      [
-        "Sing a Song of Sixpence",
-        "Maid",
-        "Blackbird",
-        "Blackbirds"
-      ],
-      "Lavender's blue",
-      [
-        "Mary Mack",
-        "Miss Mary Mack"
-      ],
-      "Old Grey Mare",
-      [
-        "Oranges and lemons",
-        "Bells of St Clement's"
-      ],
-      "Ring a ring o' roses",
-      "Billy Boy",
-      [
-        "Little Bo-Peep's sheep",
-        "Sheep"
-      ],
-      "Little Tom Tinker",
-      "Higglety Pigglety",
-      [
-        "Black hen",
-        "My black hen"
+        "ABT",
+        "ABT Sportsline"
       ]
     ],
     "reject": [
-      "Gingerbread Man",
-      "Goldilocks",
-      "Little Red Riding Hood",
-      "Peter Rabbit",
-      "Paddington"
+      "Mini",
+      "Rolls-Royce",
+      "Bentley",
+      "Lamborghini",
+      "Skoda",
+      "Seat",
+      "Cupra",
+      "Volvo",
+      "Ford",
+      "Vauxhall",
+      "Fiat",
+      "Ferrari",
+      "Peugeot",
+      "Renault",
+      "Citroën",
+      "Toyota",
+      "Lexus",
+      "Tesla",
+      "Polestar",
+      "Scania",
+      "Ducati"
     ],
-    "explanation": "Humpty Dumpty, Jack and Jill, Little Bo Peep, Old King Cole and Little Miss Muffet are all nursery-rhyme characters.",
-    "source": "https://en.wikipedia.org/wiki/List_of_nursery_rhymes",
-    "bankId": "open-character-in-a-nursery-rhyme",
-    "ease": 87.8
+    "explanation": "Volkswagen, Mercedes-Benz, BMW, Audi, Porsche and Opel; Mini, Rolls-Royce, Bentley and Lamborghini are German-owned but did not start in Germany.",
+    "source": "https://en.wikipedia.org/wiki/List_of_car_brands",
+    "bankId": "open-car-brand-that-started-in-germany",
+    "ease": 87.3
   },
   {
     "id": "2026-12-20-r05",
     "date": "2026-12-20",
     "round": 5,
     "difficulty": "easy",
-    "category": "animals & nature",
-    "question": "A kind of shark",
+    "category": "film, tv & music",
+    "question": "A Disney or Pixar animated film villain",
     "answers": [
+      "Scar",
+      "Ursula",
+      "Jafar",
+      "Maleficent",
       [
-        "Great white shark",
-        "Great white",
-        "White shark",
-        "White pointer"
+        "Cruella de Vil",
+        "Cruella"
+      ],
+      "Hades",
+      "Gaston",
+      [
+        "Captain Hook",
+        "Hook"
       ],
       [
-        "Hammerhead shark",
-        "Hammerhead",
-        "Great hammerhead",
-        "Scalloped hammerhead"
-      ],
-      "Tiger shark",
-      "Whale shark",
-      [
-        "Bull shark",
-        "Zambezi shark"
-      ],
-      "Basking shark",
-      [
-        "Mako shark",
-        "Mako",
-        "Shortfin mako",
-        "Longfin mako"
-      ],
-      "Nurse shark",
-      "Lemon shark",
-      "Blue shark",
-      [
-        "Thresher shark",
-        "Thresher"
-      ],
-      "Goblin shark",
-      [
-        "Megamouth shark",
-        "Megamouth"
-      ],
-      "Greenland shark",
-      "Porbeagle",
-      [
-        "Blacktip shark",
-        "Blacktip",
-        "Blacktip reef shark"
+        "Mr. Smee",
+        "Smee"
       ],
       [
-        "Whitetip shark",
-        "Oceanic whitetip",
-        "Whitetip reef shark"
+        "Evil Queen",
+        "Queen Grimhilde",
+        "Wicked Queen",
+        "The Witch"
       ],
       [
-        "Reef shark",
-        "Grey reef shark",
-        "Caribbean reef shark"
+        "Mother Gothel",
+        "Gothel"
       ],
       [
-        "Sand tiger shark",
-        "Sand tiger",
-        "Ragged-tooth shark",
-        "Grey nurse shark"
+        "Hans",
+        "Prince Hans"
       ],
-      "Wobbegong",
+      "Shere Khan",
+      "Kaa",
       [
-        "Angel shark",
-        "Angelshark",
-        "Monkfish"
+        "Frollo",
+        "Judge Claude Frollo"
       ],
       [
-        "Dogfish",
-        "Spurdog",
-        "Spiny dogfish",
-        "Lesser spotted dogfish",
-        "Nursehound",
-        "Catshark",
-        "Small-spotted catshark"
+        "Governor Ratcliffe",
+        "Ratcliffe"
       ],
-      "Cookiecutter shark",
-      "Frilled shark",
+      "Shan Yu",
+      "Yzma",
+      "Kronk",
       [
-        "Sixgill shark",
-        "Bluntnose sixgill"
+        "Dr. Facilier",
+        "Doctor Facilier",
+        "Shadow Man"
       ],
       [
-        "Sevengill shark",
-        "Broadnose sevengill"
+        "Lady Tremaine",
+        "Wicked Stepmother",
+        "Stepmother"
       ],
-      "Leopard shark",
-      "Zebra shark",
-      "Epaulette shark",
-      "Bamboo shark",
-      "Port Jackson shark",
+      "Anastasia",
+      "Drizella",
+      "Lucifer",
+      "Queen of Hearts",
       [
-        "Horn shark",
-        "Bullhead shark"
+        "Madame Medusa",
+        "Medusa"
       ],
-      "Bonnethead",
-      "Sawshark",
-      "Silky shark",
-      "Dusky shark",
-      "Sandbar shark",
-      "Tope",
-      "Smoothhound",
-      "Galapagos shark",
-      "Lantern shark",
-      "Sleeper shark",
-      "Gulper shark",
-      "Carpet shark",
-      "Swell shark",
-      "Salmon shark",
-      "Spinner shark",
+      "Prince John",
+      "Sir Hiss",
+      "Sheriff of Nottingham",
       [
-        "Copper shark",
-        "Bronze whaler"
+        "Ratigan",
+        "Professor Ratigan"
       ],
-      "Requiem shark",
-      "Ground shark",
-      "Mackerel shark",
-      "Megalodon",
-      "Cretoxyrhina",
-      "Helicoprion",
-      "Hybodus",
-      "Stethacanthus",
-      "Southern African frilled shark",
-      "Cow shark",
-      "Sharp-nose seven-gill shark",
-      "Blunt-nose six-gill shark",
-      "Big-eyed six-gill shark",
-      "Atlantic six-gill shark",
-      "Broad-nose seven-gill shark",
-      "Dwarf gulper shark",
-      "Dumb gulper shark",
-      "African gulper shark",
-      "Longfin gulper shark",
-      "Small-fin gulper shark",
-      "Seychelles gulper shark",
-      "Leaf-scale gulper shark",
-      "Mosaic gulper shark",
-      "Little gulper shark",
-      "Western gulper shark",
-      "Southern dogfish",
-      "Mini gulper shark",
-      "Slender gulper shark",
-      "Bird-beak dogfish",
-      "Rough long-nose dogfish",
-      "Arrow-head dogfish",
-      "Long-snout dogfish",
-      "Kite-fin shark",
-      "Tail-light shark",
-      "Pygmy shark",
-      "Long-nose pygmy shark",
-      "Large-tooth cookiecutter shark",
-      "Pocket shark",
-      "American pocket shark",
-      "Small-eye pygmy shark",
-      "Spined pygmy shark",
-      "Bramble shark",
-      "Prickly shark",
-      "Hook-tooth dogfish",
-      "High-fin dogfish",
-      "Black dogfish",
-      "Granular dogfish",
-      "Bare-skin dogfish",
-      "Comb-tooth dogfish",
-      "Ornate dogfish",
-      "White-fin dogfish",
-      "Whitecheek lanternshark",
-      "New Zealand lanternshark",
-      "Ninja lanternshark",
-      "Blurred lanternshark",
-      "Short-tail lanternshark",
-      "Barrie's lanternshark",
-      "Lined lanternshark",
-      "Broad-snout lanternshark",
-      "Cylindrical lanternshark",
-      "Tail-spot lanternshark",
-      "Compagno's lanternshark",
-      "Comb-tooth lanternshark",
-      "Pink lanternshark",
-      "Black-mouth lanternshark",
-      "Pygmy lanternshark",
-      "Broad-band lanternshark",
-      "Southern lanternshark",
-      "Caribbean lanternshark",
-      "Short-fin smooth lanternshark",
-      "Laila's lanternshark",
-      "Small-eye lanternshark",
-      "Black-belly lanternshark",
-      "Marsha's lanternshark",
-      "Moller's lanternshark",
-      "Dwarf lanternshark",
-      "African lanternshark",
-      "Great lanternshark",
-      "False lanternshark",
-      "Smooth lanternshark",
-      "Dense-scale lanternshark",
-      "West Indian lanternshark",
-      "Papuan lanternshark",
-      "Fringe-fin lanternshark",
-      "Sculpted lanternshark",
-      "Thorny lanternshark",
-      "Rasp-tooth dogfish",
-      "Velvet-belly lanternshark",
-      "Splendid lanternshark",
-      "Bristled lanternshark",
-      "Traveller lanternshark",
-      "Hawaiian lanternshark",
-      "Green lanternshark",
-      "West Australian lanternshark",
-      "Guadalupe lanternshark",
-      "Chilean lanternshark",
-      "Papua short-tail lanternshark",
-      "Viper dogfish",
-      "Rough shark",
-      "Prickly dogfish",
-      "Caribbean roughshark",
-      "Angular roughshark",
-      "Japanese roughshark",
-      "Sail-fin roughshark",
-      "Portuguese dogfish",
-      "Rough-skin dogfish",
-      "Long-nose velvet dogfish",
-      "White-tail dogfish",
-      "Azores dogfish",
-      "Sparse-tooth dogfish",
-      "Sherwood's dogfish",
-      "Japanese velvet dogfish",
-      "Large-spine velvet dogfish",
-      "Plunket shark",
-      "Knife-tooth dogfish",
-      "Southern sleeper shark",
-      "Taiwan sleeper shark",
-      "Frog shark",
-      "Pacific sleeper shark",
-      "Little sleeper shark",
-      "Long-nose sleeper shark",
-      "Velvet dogfish",
-      "Dogfish shark",
-      "Rough-skin spurdog",
-      "Southern Mandarin dogfish",
-      "Mandarin dogfish",
-      "Blunt-nose spiny dogfish",
-      "Eastern high-fin spurdog",
-      "Western high-fin spurdog",
-      "Northeastern Brazilian dogfish",
-      "Long-nosed African spurdog",
-      "Long-nose spurdog",
-      "Boretzi dogfish",
-      "Japanese short-nose spurdog",
-      "Big-head spurdog",
-      "Green-eye spurdog",
-      "Gulf dogfish",
-      "Fat-spine spurdog",
-      "Cuban dogfish",
-      "Edmund's spurdog",
-      "Taiwan spurdog",
-      "Eastern long-nose spurdog",
-      "Northern spiny dogfish",
-      "Indonesian short-snout spurdog",
-      "Japanese spurdog",
-      "Seychelles spurdog",
-      "Atlantic lobefin dogfish",
-      "Malagasy skinny spurdog",
-      "Smith's dogfish",
-      "Short-nose spurdog",
-      "Black-tailed spurdog",
-      "Short-spine spurdog",
-      "Indonesian greeneye spurdog",
-      "Western long-nose spurdog",
-      "Bar-tail spurdog",
-      "Humpback dogfish",
-      "Cyrano spurdog",
-      "Kermadec spiny dogfish",
-      "Shirai's spurdog",
-      "Pacific spiny dogfish",
-      "Lombok high-fin spurdog",
-      "Anna's sixgill sawshark",
-      "Kaja's sixgill sawshark",
-      "Six-gill sawshark",
-      "Long-nose sawshark",
-      "Tropical sawshark",
-      "Japanese sawshark",
-      "Lana's sawshark",
-      "African dwarf sawshark",
-      "Short-nose sawshark",
-      "Bahamas sawshark",
-      "Saw-back angelshark",
-      "African angelshark",
-      "Eastern angelshark",
-      "Argentine angelshark",
-      "Chilean angelshark",
-      "Australian angelshark",
-      "Philippines angelshark",
-      "Pacific angelshark",
-      "David's angelshark",
-      "Atlantic angelshark",
-      "Taiwan angelshark",
-      "Angular angelshark",
-      "Disparate angelshark",
-      "Japanese angelshark",
-      "Lea's angelshark",
-      "Indonesian angelshark",
-      "Short-crested angelshark",
-      "Mexican angelshark",
-      "Clouded angelshark",
-      "Hidden angelshark",
-      "Smooth-back angelshark",
-      "Western angelshark",
-      "Ornate angelshark",
-      "Ocellated angelshark",
-      "Vari's angelshark",
-      "Crested bullhead shark",
-      "Japanese bullhead shark",
-      "Painted hornshark",
-      "Mexican hornshark",
-      "Oman bullhead shark",
-      "Galapagos bullhead shark",
-      "White-spotted bullhead shark",
-      "Zebra bullhead shark",
-      "Cryptic hornshark",
-      "Pelagic thresher shark",
-      "Big-eye thresher shark",
-      "Porbeagle shark",
-      "Sand shark",
-      "Crocodile shark",
-      "Blind shark",
-      "Blue-grey carpetshark",
-      "Pacific nurse shark",
-      "Tawny nurse shark",
-      "Short-tail nurse shark",
-      "Arabian carpetshark",
-      "Burmese bamboo shark",
-      "Grey bamboo shark",
-      "Hasselt's bamboo shark",
-      "Slender bamboo shark",
-      "White-spotted bamboo shark",
-      "Brown-banded bamboo shark",
-      "Indonesian speckled carpetshark",
-      "Cenderawasih epaulette shark",
-      "Papuan epaulette shark",
-      "Halmahera epaulette shark",
-      "Triton epaulette shark",
-      "Leopard epaulette shark",
-      "Hooded carpetshark",
-      "Speckled carpetshark",
-      "Seychelles carpetshark",
-      "Wobbegong shark",
-      "Tasselled wobbegong",
-      "Floral banded wobbegong",
-      "Banded wobbegong",
-      "Western wobbegong",
-      "Japanese wobbegong",
-      "Indonesian wobbegong",
-      "Spotted wobbegong",
-      "Ornate wobbegong",
-      "Dwarf spotted wobbegong",
-      "Network wobbegong",
-      "Northern wobbegong",
-      "Cobbler wobbegong",
-      "Collared carpetshark",
-      "Barbel-throat carpetshark",
-      "Taiwan saddled carpetshark",
-      "Saddle carpetshark",
-      "Elongated carpetshark",
-      "Rusty carpetshark",
-      "Ginger carpetshark",
-      "Necklace carpetshark",
-      "Black-nose shark",
-      "Silver-tip shark",
-      "Big-nose shark",
-      "Graceful shark",
-      "Pig-eye shark",
-      "Borneo shark",
-      "Nervous shark",
-      "Pacific smalltail shark",
-      "Coates' shark",
-      "White-cheek shark",
-      "Pondicherry shark",
-      "Human's whaler shark",
-      "Fine-tooth shark",
-      "Smooth-tooth blacktip shark",
-      "Oceanic whitetip shark",
-      "Hard-nose shark",
-      "Lost shark",
-      "Small-tail shark",
-      "Black-spot shark",
-      "Night shark",
-      "Spot-tail shark",
-      "Australian blacktip shark",
-      "Indonesian whaler shark",
-      "Ganges shark",
-      "Northern river shark",
-      "Spear-tooth shark",
-      "Mukah river shark",
-      "Dagger-nose shark",
-      "Broad-fin shark",
-      "Borneo broadfin shark",
-      "Slit-eye shark",
-      "White-nose shark",
-      "Sickle-fin lemon shark",
-      "Milk shark",
-      "Brazilian sharpnose shark",
-      "Pacific sharpnose shark",
-      "Grey sharpnose shark",
-      "Caribbean sharpnose shark",
-      "Australian sharpnose shark",
-      "Atlantic sharpnose shark",
-      "Spade-nose shark",
-      "Pacific spade-nose shark",
-      "Weasel shark",
-      "Hook-tooth shark",
-      "Australian weasel shark",
-      "Sickle-fin weasel shark",
-      "Snaggle-tooth shark",
-      "White-tip weasel shark",
-      "Atlantic weasel shark",
-      "Slender weasel shark",
-      "Straight-tooth weasel shark",
-      "Bristle catshark",
-      "White-tip bristle shark",
-      "Beige bristle shark",
-      "Black-gill bristle shark",
-      "Indonesian bristle shark",
-      "Roughback bristle shark",
-      "Barbeled houndshark",
-      "Deepsea catshark",
-      "White-bodied catshark",
-      "Rough-skin catshark",
-      "White ghost catshark",
-      "Pinocchio catshark",
-      "Short-belly catshark",
-      "Brown catshark",
-      "Big-head catshark",
-      "Hoary catshark",
-      "Flaccid catshark",
-      "Fedorov's catshark",
-      "Garrick's catshark",
-      "Humpback catshark",
-      "Long-fin catshark",
-      "Small-belly catshark",
-      "Short-nose demon catshark",
-      "Broad-nose catshark",
-      "Japanese catshark",
-      "Long-nose catshark",
-      "Iceland catshark",
-      "Long-head catshark",
-      "Flat-head catshark",
-      "Broad-mouth catshark",
-      "Ghost catshark",
-      "Manocherian's catshark",
-      "Black rough-scale catshark",
-      "Small-eye catshark",
-      "Small-dorsal catshark",
-      "Milk-eye catshark",
-      "Large-nose catshark",
-      "Ridge-egg catshark",
-      "Small-fin catshark",
-      "Fat catshark",
-      "Borneo catshark",
-      "Deep-water catshark",
-      "Broad-gill catshark",
-      "Saldanha catshark",
-      "Pale catshark",
-      "South China catshark",
-      "Sponge-head catshark",
-      "Panama ghost catshark",
-      "Yang's longnose catshark",
-      "Galbraith's catshark",
-      "Black wonder catshark",
-      "Australian spotted catshark",
-      "Blotched catshark",
-      "Starry catshark",
-      "Western spotted catshark",
-      "Pale-spotted catshark",
-      "Dwarf catshark",
-      "Orange-spotted catshark",
-      "Variegated catshark",
-      "Gulf catshark",
-      "Arabian catshark",
-      "Bach's catshark",
-      "Dusky catshark",
-      "Broad-head catshark",
-      "New Zealand catshark",
-      "Jaguar catshark",
-      "Bristly catshark",
-      "Spotless catshark",
-      "Sombre catshark",
-      "Mud catshark",
-      "Dusky-snout catshark",
-      "Narrow-head catshark",
-      "Error Seamount catshark",
-      "Vivaldi's catshark",
-      "Lollipop catshark",
-      "Southern lollipop catshark",
-      "Australian saw-tail catshark",
-      "Northern saw-tail catshark",
-      "Antilles catshark",
-      "Rough-tail catshark",
-      "Atlantic saw-tail catshark",
-      "Long-fin saw-tail catshark",
-      "Gecko catshark",
-      "Philippines sawtail catshark",
-      "Slender saw-tail catshark",
-      "Long-nose saw-tail catshark",
-      "Black-mouth catshark",
-      "Southern saw-tail catshark",
-      "Mouse catshark",
-      "Broad-fin saw-tail catshark",
-      "Peppered catshark",
-      "African saw-tail catshark",
-      "Phallic catshark",
-      "Black-tip saw-tail catshark",
-      "Dwarf saw-tail catshark",
-      "Springer's saw-tail catshark",
-      "Speckled catshark",
-      "Black-spotted catshark",
-      "Lined catshark",
-      "Indonesian speckled catshark",
-      "Tiger catshark",
-      "Quagga catshark",
-      "Rusty catshark",
-      "Puff adder shyshark",
-      "Brown shyshark",
-      "Natal shyshark",
-      "Dark shyshark",
-      "Honeycomb catshark",
-      "Grinning catshark",
-      "Crying catshark",
-      "White-spotted catshark",
-      "Izak catshark",
-      "White-clasper catshark",
-      "Brazilian file-tail catshark",
-      "Campeche catshark",
-      "Velvet catshark",
-      "McMillan's catshark",
-      "Salamander catshark",
-      "File-tail catshark",
-      "Rough-back catshark",
-      "Gulf of Mexico file-tail catshark",
-      "One-fin catshark",
-      "Fin-back catshark",
-      "Harlequin catshark",
-      "Cuban ribbontail catshark",
-      "Pygmy ribbontail catshark",
-      "African ribbontail catshark",
-      "Philippines ribbontail catshark",
-      "Graceful catshark",
-      "Magnificent catshark",
-      "False catshark",
-      "Sulu gollumshark",
-      "White-marked gollumshark",
-      "Dwarf false catshark",
-      "Bali catshark",
-      "Spotted-belly catshark",
-      "Banded sand catshark",
-      "Australian marbled catshark",
-      "Coral catshark",
-      "Eastern banded catshark",
-      "Kanakorum catshark",
-      "Australian black-spotted catshark",
-      "White-fin swellshark",
-      "Cook's swellshark",
-      "Reticulated swellshark",
-      "Formosa swellshark",
-      "Australian reticulated swellshark",
-      "Draughtsboard shark",
-      "Australian swellshark",
-      "Painted swellshark",
-      "Sarawak pygmy swellshark",
-      "Flag-tail swellshark",
-      "Indian swellshark",
-      "Speckled swellshark",
-      "Steven's swellshark",
-      "Balloon shark",
-      "Blotchy swellshark",
-      "Saddled swellshark",
-      "Narrow-bar swellshark",
-      "Philippines swellshark",
-      "Striped catshark",
-      "Leopard catshark",
-      "Narrow-mouthed catshark",
-      "Red-spotted catshark",
-      "Narrow-tail catshark",
-      "Lizard catshark",
-      "Slender catshark",
-      "Boa catshark",
-      "Yellow-spotted catshark",
-      "West African catshark",
-      "Comoro catshark",
-      "Brown-spotted catshark",
-      "Cinder cloudy catshark",
-      "Freckled catshark",
-      "White-saddled catshark",
-      "Chain catshark",
-      "Izu catshark",
-      "Cloudy catshark",
-      "Dark-freckled catshark",
-      "Oakley's catshark",
-      "Wing-head shark",
-      "Shovelbill shark",
-      "Bonnethead shark",
-      "Houndshark",
-      "Whiskery shark",
-      "Tope shark",
-      "Sail-back houndshark",
-      "Deep-water sickle-fin houndshark",
-      "Ocellated topeshark",
-      "Sickle-fin houndshark",
-      "Indonesian houndshark",
-      "Japanese topeshark",
-      "White-fin topeshark",
-      "Black-tip tope",
-      "Long-nose houndshark",
-      "Big-eye houndshark",
-      "White-margin fin houndshark",
-      "Gummy shark",
-      "Mangalore houndshark",
-      "Western spotted gummy shark",
-      "Eastern spotted gummy shark",
-      "Flap-nose houndshark",
-      "Sharp-fin houndshark",
-      "Spotted houndshark",
-      "Sharp-tooth houndshark",
-      "Banded houndshark"
+      "Fidget",
+      "Sykes",
+      "Horned King",
+      "Clayton",
+      [
+        "Edgar",
+        "Edgar Balthazar"
+      ],
+      "Stromboli",
+      [
+        "Honest John",
+        "Foulfellow"
+      ],
+      "Gideon",
+      [
+        "The Coachman",
+        "Coachman"
+      ],
+      "Monstro",
+      "Chernabog",
+      [
+        "Pete",
+        "Peg-Leg Pete"
+      ],
+      "Madam Mim",
+      [
+        "Percival McLeach",
+        "McLeach"
+      ],
+      [
+        "Flotsam and Jetsam",
+        "Flotsam",
+        "Jetsam"
+      ],
+      "Iago",
+      [
+        "Shenzi",
+        "Banzai",
+        "Ed",
+        "Hyenas"
+      ],
+      [
+        "Pain and Panic",
+        "Pain",
+        "Panic"
+      ],
+      [
+        "Rourke",
+        "Commander Rourke"
+      ],
+      "Helga Sinclair",
+      [
+        "Captain Gantu",
+        "Gantu"
+      ],
+      [
+        "Dr. Hämsterviel",
+        "Hamsterviel"
+      ],
+      "Scroop",
+      "Alameda Slim",
+      [
+        "Bowler Hat Guy",
+        "Doris"
+      ],
+      "Dr. Calico",
+      [
+        "King Candy",
+        "Turbo"
+      ],
+      [
+        "Professor Callaghan",
+        "Yokai",
+        "Callaghan"
+      ],
+      [
+        "Bellwether",
+        "Dawn Bellwether"
+      ],
+      "Tamatoa",
+      [
+        "Te Kā",
+        "Te Ka"
+      ],
+      [
+        "Magnifico",
+        "King Magnifico"
+      ],
+      [
+        "Pawbert Lynxley",
+        "Pawbert"
+      ],
+      [
+        "Milton Lynxley",
+        "Milton"
+      ],
+      "Amos Slade",
+      [
+        "Si and Am",
+        "Si",
+        "Am"
+      ],
+      "Snoops",
+      "Mad Madam Mim",
+      "Aunt Sarah",
+      "Arthur virus",
+      "Druun",
+      "Namaari",
+      "Matangi",
+      [
+        "Sid",
+        "Sid Phillips"
+      ],
+      [
+        "Stinky Pete",
+        "The Prospector",
+        "Prospector"
+      ],
+      [
+        "Zurg",
+        "Emperor Zurg"
+      ],
+      [
+        "Al McWhiggin",
+        "Al"
+      ],
+      [
+        "Lotso",
+        "Lots-o'-Huggin' Bear"
+      ],
+      "Gabby Gabby",
+      "Hopper",
+      [
+        "Randall",
+        "Randall Boggs"
+      ],
+      [
+        "Henry J. Waternoose",
+        "Waternoose"
+      ],
+      [
+        "Syndrome",
+        "Buddy Pine"
+      ],
+      [
+        "The Underminer",
+        "Underminer"
+      ],
+      [
+        "Screenslaver",
+        "Evelyn Deavor",
+        "Evelyn"
+      ],
+      [
+        "Chef Skinner",
+        "Skinner"
+      ],
+      "Chick Hicks",
+      [
+        "Professor Z",
+        "Professor Zündapp"
+      ],
+      [
+        "Miles Axlerod",
+        "Axlerod"
+      ],
+      "Jackson Storm",
+      "AUTO",
+      [
+        "Charles Muntz",
+        "Muntz"
+      ],
+      "Mor'du",
+      [
+        "Ernesto de la Cruz",
+        "Ernesto"
+      ],
+      "Lilypad",
+      [
+        "Grigon",
+        "Lord Grigon"
+      ],
+      "Darla",
+      [
+        "Ego",
+        "Anton Ego"
+      ],
+      [
+        "Hopper's gang",
+        "Molt"
+      ],
+      "Lyle Tiberius Rourke",
+      "Mr. Waternoose",
+      [
+        "Queen Celeste",
+        "Celeste"
+      ],
+      [
+        "Mayor Jerry",
+        "Jerry Generazzo"
+      ],
+      "Titus",
+      [
+        "Ercole Visconti",
+        "Ercole"
+      ],
+      "Thunderclap",
+      "Nalo",
+      "Foxy Loxy",
+      "Kron",
+      [
+        "Jasper and Horace",
+        "Jasper",
+        "Horace"
+      ],
+      "Zira",
+      "Morgana",
+      "Ripslinger",
+      "Oogie Boogie",
+      "Merlock"
     ],
     "reject": [
-      "Shark",
-      "Sawfish",
-      "Stingray",
-      "Ray",
-      "Manta ray",
-      "Skate",
-      "Whale",
-      "Killer whale",
-      "Orca",
-      "Dolphin",
-      "Jaws",
-      "Baby shark",
-      "Sharknado",
-      "Barracuda",
-      "Swordfish",
-      "Marlin",
-      "Pike"
+      "Lord Farquaad",
+      "Farquaad",
+      "Gru",
+      "Vector",
+      "Megamind",
+      "Voldemort",
+      "Darth Vader",
+      "Thanos",
+      "Joker",
+      "Bowser",
+      "Shredder",
+      "Rothbart",
+      "Grinch"
     ],
-    "explanation": "Great white, hammerhead, tiger, whale, bull, basking and mako sharks all count, as does the extinct megalodon.",
-    "source": "https://en.wikipedia.org/wiki/List_of_sharks",
-    "bankId": "open-kind-of-shark",
-    "ease": 82.5
+    "explanation": "Scar, Ursula, Jafar, Maleficent, Cruella de Vil, Hades, Gaston, Captain Hook and Pixar's Lotso all count.",
+    "source": "https://disney.fandom.com/wiki/Category:Villains",
+    "bankId": "open-disney-or-pixar-animated-film-villain",
+    "ease": 84
   },
   {
     "id": "2026-12-20-r06",
     "date": "2026-12-20",
     "round": 6,
     "difficulty": "medium",
-    "category": "games & internet",
-    "question": "A unit of computer storage",
+    "category": "animals & nature",
+    "question": "A tree that grows wild in Britain",
     "answers": [
-      "Bit",
       [
-        "Nibble",
-        "Nybble"
-      ],
-      "Byte",
-      [
-        "Kilobyte",
-        "KB",
-        "K"
+        "Oak",
+        "English oak",
+        "Pedunculate oak",
+        "Sessile oak",
+        "Durmast oak"
       ],
       [
-        "Megabyte",
-        "MB",
-        "Meg",
-        "Megs"
+        "Holm oak",
+        "Evergreen oak"
+      ],
+      "Turkey oak",
+      "Red oak",
+      [
+        "Ash",
+        "Common ash"
+      ],
+      "Beech",
+      [
+        "Birch",
+        "Silver birch",
+        "Downy birch"
       ],
       [
-        "Gigabyte",
-        "GB",
-        "Gig",
-        "Gigs"
+        "Willow",
+        "Goat willow",
+        "Pussy willow",
+        "Crack willow",
+        "White willow",
+        "Grey willow",
+        "Bay willow",
+        "Osier",
+        "Weeping willow",
+        "Sallow"
       ],
       [
-        "Terabyte",
-        "TB"
+        "Pine",
+        "Scots pine"
       ],
       [
-        "Petabyte",
-        "PB"
+        "Corsican pine",
+        "Black pine"
+      ],
+      "Lodgepole pine",
+      "Maritime pine",
+      "Monterey pine",
+      "Yew",
+      "Holly",
+      [
+        "Rowan",
+        "Mountain ash"
+      ],
+      "Hazel",
+      "Sycamore",
+      [
+        "Horse chestnut",
+        "Conker tree"
       ],
       [
-        "Exabyte",
-        "EB"
+        "Sweet chestnut",
+        "Chestnut",
+        "Spanish chestnut"
       ],
       [
-        "Zettabyte",
-        "ZB"
+        "Elm",
+        "English elm",
+        "Wych elm",
+        "Field elm",
+        "Dutch elm"
       ],
       [
-        "Yottabyte",
-        "YB"
-      ],
-      "Ronnabyte",
-      "Quettabyte",
-      "Brontobyte",
-      [
-        "Kibibyte",
-        "KiB"
+        "Alder",
+        "Common alder",
+        "Grey alder"
       ],
       [
-        "Mebibyte",
-        "MiB"
+        "Hawthorn",
+        "May tree",
+        "Midland hawthorn"
       ],
       [
-        "Gibibyte",
-        "GiB"
+        "Blackthorn",
+        "Sloe"
       ],
       [
-        "Tebibyte",
-        "TiB"
-      ],
-      "Pebibyte",
-      "Exbibyte",
-      "Zebibyte",
-      "Yobibyte",
-      [
-        "Kilobit",
-        "Kb"
+        "Lime",
+        "Linden",
+        "Small-leaved lime",
+        "Large-leaved lime",
+        "Common lime"
       ],
       [
-        "Megabit",
-        "Mb"
+        "Maple",
+        "Field maple",
+        "Norway maple"
       ],
       [
-        "Gigabit",
-        "Gb"
+        "Cherry",
+        "Wild cherry",
+        "Gean",
+        "Bird cherry",
+        "Black cherry"
       ],
-      "Terabit",
-      "Word",
-      "Octet"
+      [
+        "Poplar",
+        "Black poplar",
+        "White poplar",
+        "Grey poplar",
+        "Lombardy poplar"
+      ],
+      "Aspen",
+      "Hornbeam",
+      "Whitebeam",
+      [
+        "Wild service tree",
+        "Service tree",
+        "Chequers tree"
+      ],
+      [
+        "Crab apple",
+        "Apple"
+      ],
+      [
+        "Pear",
+        "Wild pear",
+        "Plymouth pear"
+      ],
+      [
+        "Plum",
+        "Wild plum",
+        "Cherry plum",
+        "Damson",
+        "Bullace"
+      ],
+      [
+        "Elder",
+        "Elderflower",
+        "Elderberry"
+      ],
+      "Juniper",
+      [
+        "Larch",
+        "European larch",
+        "Japanese larch"
+      ],
+      [
+        "Spruce",
+        "Norway spruce",
+        "Sitka spruce",
+        "Christmas tree"
+      ],
+      [
+        "Fir",
+        "Douglas fir",
+        "Silver fir",
+        "Grand fir",
+        "Noble fir"
+      ],
+      "Box",
+      [
+        "Strawberry tree",
+        "Arbutus"
+      ],
+      "Spindle",
+      [
+        "Buckthorn",
+        "Alder buckthorn",
+        "Purging buckthorn"
+      ],
+      [
+        "Plane",
+        "London plane"
+      ],
+      "Laburnum",
+      [
+        "False acacia",
+        "Robinia",
+        "Black locust"
+      ],
+      [
+        "Cedar",
+        "Atlas cedar",
+        "Cedar of Lebanon"
+      ],
+      [
+        "Redwood",
+        "Coast redwood",
+        "Sequoia",
+        "Giant redwood",
+        "Wellingtonia"
+      ],
+      "Monkey puzzle",
+      [
+        "Eucalyptus",
+        "Gum tree",
+        "Blue gum",
+        "Cider gum"
+      ],
+      [
+        "Cabbage palm",
+        "Cabbage tree",
+        "Torbay palm"
+      ],
+      [
+        "Hemlock",
+        "Western hemlock"
+      ],
+      [
+        "Cypress",
+        "Leyland cypress",
+        "Leylandii",
+        "Lawson cypress",
+        "Monterey cypress"
+      ],
+      "Western red cedar",
+      [
+        "Cherry laurel",
+        "Laurel"
+      ],
+      "Walnut",
+      "Fig",
+      "Mulberry",
+      "Guelder rose",
+      "Dogwood",
+      "Cotoneaster",
+      "Sorbus",
+      "Tree of heaven"
     ],
     "reject": [
-      "Gigahertz",
-      "Megahertz",
-      "Hertz",
-      "Megapixel",
-      "Pixel",
-      "Kilowatt",
-      "Gram",
-      "Megaton",
-      "Bitcoin"
+      "Palm tree",
+      "Palm",
+      "Coconut tree",
+      "Banana tree",
+      "Baobab",
+      "Orange tree",
+      "Lemon tree",
+      "Olive tree",
+      "Mango tree",
+      "Bamboo",
+      "Cactus",
+      "Rhododendron",
+      "Oak apple",
+      "Acorn",
+      "Conker",
+      "Bonsai"
     ],
-    "explanation": "Bit, nibble, byte, then kilobyte, megabyte, gigabyte, terabyte and petabyte.",
-    "source": "https://en.wikipedia.org/wiki/Units_of_information",
-    "bankId": "open-unit-of-computer-storage",
-    "ease": 81.3
+    "explanation": "Oak, ash, beech, birch, yew, holly and rowan are native; naturalised trees such as sycamore and horse chestnut count too.",
+    "source": "https://en.wikipedia.org/wiki/List_of_trees_of_Great_Britain_and_Ireland",
+    "bankId": "open-tree-that-grows-wild-in-britain",
+    "ease": 81
   },
   {
     "id": "2026-12-20-r07",
@@ -1730,636 +1458,752 @@
     "round": 7,
     "difficulty": "medium",
     "category": "science & body",
-    "question": "A part of the respiratory system",
+    "question": "A part of a flower",
     "answers": [
+      "Petal",
+      "Sepal",
+      "Stamen",
       [
-        "Lungs",
-        "Lung"
+        "Anther",
+        "Pollen sac"
+      ],
+      "Filament",
+      "Carpel",
+      "Pistil",
+      "Stigma",
+      "Style",
+      "Ovary",
+      "Ovule",
+      [
+        "Receptacle",
+        "Torus"
       ],
       [
-        "Trachea",
-        "Windpipe"
+        "Nectary",
+        "Nectar gland"
+      ],
+      "Nectar",
+      [
+        "Pollen",
+        "Pollen grain"
       ],
       [
-        "Bronchus",
-        "Bronchi"
+        "Stalk",
+        "Flower stalk",
+        "Pedicel",
+        "Peduncle"
       ],
+      "Bract",
+      "Tepal",
+      "Corolla",
+      "Calyx",
+      "Perianth",
+      "Androecium",
+      "Gynoecium",
+      "Pollen tube",
+      "Spur",
+      "Corona",
       [
-        "Bronchiole",
-        "Bronchioles"
+        "Floret",
+        "Disc floret",
+        "Ray floret"
       ],
-      [
-        "Alveoli",
-        "Alveolus",
-        "Air sacs",
-        "Air sac"
-      ],
-      "Diaphragm",
-      [
-        "Nose",
-        "Nostrils",
-        "Nasal cavity"
-      ],
-      "Mouth",
-      [
-        "Larynx",
-        "Voice box"
-      ],
-      [
-        "Pharynx",
-        "Throat"
-      ],
-      "Epiglottis",
-      [
-        "Intercostal muscles",
-        "Intercostals"
-      ],
-      [
-        "Ribs",
-        "Ribcage"
-      ],
-      [
-        "Pleura",
-        "Pleural membrane",
-        "Pleural cavity",
-        "Pleural fluid"
-      ],
-      [
-        "Sinuses",
-        "Sinus"
-      ],
-      "Cilia",
-      [
-        "Vocal cords",
-        "Vocal folds"
-      ],
-      "Airways",
-      [
-        "Turbinates",
-        "Nasal conchae"
-      ],
-      "Glottis"
+      "Hypanthium"
     ],
     "reject": [
-      "Heart",
-      "Stomach",
-      "Blood",
-      "Oxygen",
-      "Mucus",
-      "Tonsils",
-      "Capillaries",
-      "Oesophagus"
+      "Stem",
+      "Root",
+      "Leaf",
+      "Seed",
+      "Thorn",
+      "Bud"
     ],
-    "explanation": "The lungs, trachea (windpipe), bronchi, alveoli and diaphragm are all part of the respiratory system.",
-    "source": "https://www.bbc.co.uk/bitesize/guides/z9xxsbk/revision/1",
-    "bankId": "open-part-of-the-respiratory-system",
-    "ease": 72.8
+    "explanation": "Petals, sepals, stamens, anthers, stigmas and ovaries are all parts of a flower.",
+    "source": "https://www.bbc.co.uk/bitesize/guides/zgqbcj6/revision/1",
+    "bankId": "open-part-of-a-flower",
+    "ease": 79
   },
   {
     "id": "2026-12-20-r08",
     "date": "2026-12-20",
     "round": 8,
     "difficulty": "medium",
-    "category": "film, tv & music",
-    "question": "A spell in Harry Potter",
+    "category": "people & history",
+    "question": "A type of warrior from history",
     "answers": [
+      "Knight",
+      "Samurai",
       [
-        "Expelliarmus",
-        "Disarming Charm"
+        "Ninja",
+        "Shinobi"
       ],
       [
-        "Wingardium Leviosa",
-        "Levitation Charm"
+        "Viking",
+        "Vikings",
+        "Viking warrior"
+      ],
+      "Gladiator",
+      [
+        "Spartan",
+        "Spartans",
+        "Spartan hoplite"
+      ],
+      "Hoplite",
+      [
+        "Legionary",
+        "Legionnaire",
+        "Roman legionary",
+        "Roman soldier"
+      ],
+      "Centurion",
+      "Musketeer",
+      "Crusader",
+      [
+        "Knight Templar",
+        "Templar",
+        "Templars"
       ],
       [
-        "Avada Kedavra",
-        "Killing Curse"
+        "Knight Hospitaller",
+        "Hospitaller"
       ],
-      "Lumos",
-      "Lumos Maxima",
-      "Nox",
+      "Teutonic Knight",
       [
-        "Expecto Patronum",
-        "Patronus Charm"
-      ],
-      "Alohomora",
-      [
-        "Accio",
-        "Summoning Charm"
+        "Berserker",
+        "Berserk"
       ],
       [
-        "Crucio",
-        "Cruciatus Curse"
+        "Huscarl",
+        "Housecarl"
       ],
       [
-        "Imperio",
-        "Imperius Curse"
+        "Mongol",
+        "Mongol warrior",
+        "Horse archer"
+      ],
+      "Janissary",
+      "Mamluk",
+      "Cossack",
+      "Conquistador",
+      [
+        "Hussar",
+        "Winged hussar"
+      ],
+      "Cuirassier",
+      "Dragoon",
+      [
+        "Archer",
+        "Longbowman",
+        "Bowman"
+      ],
+      "Crossbowman",
+      "Pikeman",
+      "Cataphract",
+      [
+        "Varangian",
+        "Varangian Guard"
+      ],
+      "Ronin",
+      "Ashigaru",
+      [
+        "Zulu warrior",
+        "Impi"
       ],
       [
-        "Stupefy",
-        "Stunning Spell",
-        "Stunner"
+        "Eagle warrior",
+        "Jaguar warrior",
+        "Aztec warrior"
       ],
       [
-        "Obliviate",
-        "Memory Charm"
+        "Amazon",
+        "Amazons"
       ],
-      "Riddikulus",
-      "Sectumsempra",
+      "Redcoat",
+      "Highlander",
+      "Minuteman",
+      "Gurkha",
       [
-        "Petrificus Totalus",
-        "Full Body-Bind Curse",
-        "Body-Bind"
+        "Praetorian",
+        "Praetorian Guard"
       ],
-      "Reparo",
       [
-        "Protego",
-        "Shield Charm"
+        "Immortals",
+        "Persian Immortal"
       ],
-      "Protego Maxima",
-      "Protego Totalum",
-      "Incendio",
-      "Aguamenti",
+      "Shieldmaiden",
+      "Man-at-arms",
+      "Squire",
+      "Yeoman",
+      "Billman",
+      "Halberdier",
+      "Arquebusier",
+      "Grenadier",
+      "Lancer",
+      "Uhlan",
+      "Sepoy",
+      "Zouave",
+      "Rifleman",
+      "Fusilier",
       [
-        "Morsmordre",
-        "Dark Mark"
+        "Cavalryman",
+        "Cavalry",
+        "Knight on horseback"
       ],
-      "Levicorpus",
-      "Liberacorpus",
-      "Episkey",
+      "Charioteer",
+      "Peltast",
+      "Velites",
       [
-        "Confundo",
-        "Confundus Charm"
+        "Auxiliary",
+        "Auxilia"
       ],
-      "Diffindo",
-      "Engorgio",
-      "Reducio",
-      "Silencio",
-      "Sonorus",
-      "Quietus",
-      "Rictusempra",
-      "Serpensortia",
-      "Tarantallegra",
       [
-        "Finite Incantatem",
-        "Finite"
+        "Celtic warrior",
+        "Celt",
+        "Gaul"
       ],
-      "Muffliato",
       [
-        "Legilimens",
-        "Legilimency"
+        "Hun",
+        "Huns"
       ],
-      "Portus",
-      "Reducto",
-      "Impedimenta",
-      "Expulso",
       [
-        "Bombarda",
-        "Bombarda Maxima"
+        "Goth",
+        "Goths"
       ],
-      "Colloportus",
-      "Ferula",
-      "Piertotum Locomotor",
       [
-        "Point Me",
-        "Four-Point Spell"
+        "Saxon",
+        "Anglo-Saxon warrior"
       ],
-      "Priori Incantatem",
-      "Prior Incantato",
-      "Densaugeo",
-      "Deletrius",
-      "Orchideous",
-      "Specialis Revelio",
-      "Scourgify",
-      "Tergeo",
-      "Locomotor",
+      "Swordsman",
+      "Spearman",
+      "Horseman",
+      "Mercenary",
+      "Soldier",
+      "Pirate",
+      "Corsair",
+      "Privateer",
       [
-        "Locomotor Mortis",
-        "Leg-Locker Curse"
+        "Sohei",
+        "Warrior monk"
       ],
-      "Mobiliarbus",
-      "Mobilicorpus",
-      "Anapneo",
-      "Relashio",
-      "Waddiwasi",
-      "Langlock",
-      "Homenum Revelio",
-      "Cave Inimicum",
-      "Salvio Hexia",
-      "Repello Muggletum",
-      "Repello Inimicum",
-      "Glisseo",
-      "Descendo",
-      "Defodio",
-      "Duro",
-      "Geminio",
-      "Oppugno",
-      "Avis",
-      "Fianto Duri",
-      "Brackium Emendo",
       [
-        "Rennervate",
-        "Enervate",
-        "Ennervate"
+        "Swiss pikeman",
+        "Landsknecht"
       ],
-      "Meteolojinx Recanto",
-      "Arresto Momentum",
-      "Ascendio",
+      "Bogatyr",
+      "Rajput",
+      "Sikh warrior",
+      "Maori warrior",
+      "Apache warrior",
+      "Comanche",
+      "Retiarius",
+      "Murmillo",
+      "Secutor",
       [
-        "Capacious Extremis",
-        "Undetectable Extension Charm"
+        "Thraex",
+        "Thracian"
       ],
-      "Erecto",
-      "Impervius",
-      "Alarte Ascendare",
-      "Aparecium",
-      "Avifors",
-      "Deprimo",
-      "Dissendium",
-      "Evanesco",
-      "Flagrate",
-      "Furnunculus",
-      "Incarcerous",
-      "Oscausi",
-      "Partis Temporus",
-      "Reparifarge",
-      "Spongify",
-      "Vera Verto",
-      "Vipera Evanesca",
-      "Vulnera Sanentur",
-      "Obscuro",
-      "Confringo",
       [
-        "Fidelius Charm",
-        "Fidelius"
+        "Thegn",
+        "Thane"
       ],
-      "Imperturbable Charm",
-      "Disillusionment Charm",
-      "Bubble-Head Charm",
-      "Cheering Charm",
-      "Tickling Charm",
-      "Jelly-Legs Jinx",
-      "Bat-Bogey Hex",
       [
-        "Slug-vomiting Charm",
-        "Eat slugs"
+        "Fyrd",
+        "Fyrdman"
       ],
-      "Conjunctivitis Curse",
-      "Babbling Curse",
-      "Petrificus",
-      "Anteoculatia",
-      "Cantis",
-      "Lacarnum Inflamari",
-      "Locomotor Wibbly",
-      "Peskipiksi Pesternomi",
-      "Pack",
-      "Ventus",
-      "Verdimillious",
-      "Vermillious",
-      "Flipendo",
-      "Depulso",
-      "Diminuendo",
-      "Expecto",
-      "Herbivicus",
-      "Lumos Solem",
-      "Skurge",
-      "Slugulus Eructo",
-      "Tentaclifors",
-      "Trip Jinx",
-      "Engorgio Skullus",
-      "Redactum Skullus",
-      "Pullus",
-      "Revelio",
-      "Calvorio",
-      "Immobulus",
-      "Lapifors",
-      "Levioso",
-      "Glacius",
-      "Arania Exumei",
-      "Ebublio",
-      "Avenseguim",
-      "Harmonia Nectere Passus",
-      "Homorphus",
-      "Informous",
-      "Inanimatus Conjurus",
-      "Melofors",
-      "Nebulus",
-      "Orbis",
-      "Periculum",
-      "Piscifors",
-      "Protego Diabolica",
-      "Reverte",
-      "Snufflifors",
-      "Steleus",
-      "Transmogrifian Torture",
-      "Unbreakable Vow",
-      "Wingardium"
+      [
+        "Sipahi",
+        "Spahi"
+      ],
+      "Ghazi",
+      [
+        "Hashashin",
+        "Assassin"
+      ],
+      "Bashi-bazouk",
+      [
+        "Condottiero",
+        "Condottieri"
+      ],
+      "Gallowglass",
+      "Kern",
+      [
+        "Border reiver",
+        "Reiver"
+      ],
+      [
+        "Cavalier",
+        "Royalist"
+      ],
+      "Roundhead",
+      "Ironsides",
+      "Swiss Guard",
+      [
+        "Companion cavalry",
+        "Hetairoi"
+      ],
+      "Phalangite",
+      [
+        "Hastatus",
+        "Hastati"
+      ],
+      "Principes",
+      "Triarii",
+      "Equites",
+      "Kshatriya",
+      [
+        "Onna-musha",
+        "Onna-bushi"
+      ],
+      "Hwarang",
+      "Buffalo Soldier",
+      "Dog Soldier",
+      [
+        "Agojie",
+        "Dahomey Amazons",
+        "Mino"
+      ],
+      "Fianna",
+      [
+        "Ulfhednar",
+        "Úlfheðnar"
+      ],
+      [
+        "Jomsviking",
+        "Jomsvikings"
+      ],
+      "Pict",
+      "Vandal",
+      "Scythian",
+      "Paladin",
+      "Saracen",
+      "Buccaneer"
     ],
     "reject": [
-      "Abracadabra",
-      "Hocus Pocus",
-      "Bibbidi-Bobbidi-Boo",
-      "Polyjuice Potion",
-      "Polyjuice",
-      "Felix Felicis",
-      "Amortentia",
-      "Veritaserum",
-      "Horcrux",
-      "Muggle",
-      "Quidditch",
-      "Patronus",
-      "Dumbledore"
+      "Jedi",
+      "Sith",
+      "Kratos",
+      "Stormtrooper",
+      "Power Ranger"
     ],
-    "explanation": "Expelliarmus, Wingardium Leviosa, Lumos, Expecto Patronum, Alohomora, Accio, Stupefy and Avada Kedavra all count.",
-    "source": "https://harrypotter.fandom.com/wiki/List_of_spells",
-    "bankId": "open-spell-in-harry-potter",
-    "ease": 66.8
+    "explanation": "Knights, samurai, Vikings, gladiators, Spartans, ninjas and Roman legionaries are all warriors from history.",
+    "source": "https://en.wikipedia.org/wiki/Warrior",
+    "bankId": "open-type-of-warrior-from-history",
+    "ease": 78.3
   },
   {
     "id": "2026-12-20-r09",
     "date": "2026-12-20",
     "round": 9,
     "difficulty": "medium",
-    "category": "animals & nature",
-    "question": "A marsupial",
+    "category": "games & internet",
+    "question": "A fighter in Super Smash Bros. Ultimate",
     "answers": [
+      "Mario",
       [
-        "Kangaroo",
-        "Red kangaroo",
-        "Grey kangaroo",
-        "Eastern grey kangaroo",
-        "Western grey kangaroo"
+        "Donkey Kong",
+        "DK"
       ],
-      "Tree kangaroo",
+      "Link",
+      "Samus",
+      "Dark Samus",
+      "Yoshi",
+      "Kirby",
+      "Fox",
+      "Pikachu",
+      "Luigi",
+      "Ness",
       [
-        "Koala",
-        "Koala bear"
+        "Captain Falcon",
+        "Falcon"
       ],
-      "Wombat",
+      "Jigglypuff",
       [
-        "Wallaby",
-        "Rock wallaby",
-        "Hare-wallaby",
-        "Nail-tail wallaby",
-        "Red-necked wallaby"
-      ],
-      [
-        "Wallaroo",
-        "Euro"
-      ],
-      "Quokka",
-      "Pademelon",
-      "Potoroo",
-      "Bettong",
-      [
-        "Rat-kangaroo",
-        "Musky rat-kangaroo"
+        "Peach",
+        "Princess Peach"
       ],
       [
-        "Possum",
-        "Brushtail possum",
-        "Ringtail possum",
-        "Pygmy possum",
-        "Honey possum",
-        "Leadbeater's possum"
+        "Daisy",
+        "Princess Daisy"
+      ],
+      "Bowser",
+      [
+        "Ice Climbers",
+        "Popo",
+        "Nana",
+        "Ice Climber"
+      ],
+      "Sheik",
+      [
+        "Zelda",
+        "Princess Zelda"
       ],
       [
-        "Opossum",
-        "Virginia opossum",
-        "Water opossum",
-        "Yapok",
-        "Mouse opossum",
-        "Shrew opossum"
+        "Dr. Mario",
+        "Doctor Mario"
       ],
-      "Tasmanian devil",
-      "Bandicoot",
-      "Bilby",
+      "Pichu",
+      "Falco",
+      "Marth",
+      "Lucina",
+      "Young Link",
       [
-        "Glider",
-        "Sugar glider",
-        "Greater glider",
-        "Squirrel glider",
-        "Feathertail glider"
+        "Ganondorf",
+        "Ganon"
       ],
-      "Numbat",
-      "Quoll",
+      "Mewtwo",
+      "Roy",
+      "Chrom",
       [
-        "Thylacine",
-        "Tasmanian tiger",
-        "Tasmanian wolf"
+        "Mr. Game & Watch",
+        "Mr Game and Watch",
+        "Game & Watch"
       ],
-      "Dunnart",
-      "Antechinus",
-      "Phascogale",
-      "Planigale",
-      "Cuscus",
-      "Marsupial mole",
-      "Kowari",
-      "Ningaui",
-      "Kultarr",
-      "Mulgara",
-      "Monito del monte",
-      "Diprotodon",
+      "Meta Knight",
+      "Pit",
+      "Dark Pit",
       [
-        "Marsupial lion",
-        "Thylacoleo"
+        "Zero Suit Samus",
+        "ZSS"
       ],
-      "Dibbler"
+      "Wario",
+      [
+        "Snake",
+        "Solid Snake"
+      ],
+      "Ike",
+      [
+        "Pokémon Trainer",
+        "Red",
+        "Leaf",
+        "Pokemon Trainer"
+      ],
+      "Squirtle",
+      "Ivysaur",
+      "Charizard",
+      "Diddy Kong",
+      "Lucas",
+      "Sonic",
+      [
+        "King Dedede",
+        "Dedede"
+      ],
+      [
+        "Olimar",
+        "Captain Olimar"
+      ],
+      "Alph",
+      "Lucario",
+      [
+        "R.O.B.",
+        "Robot",
+        "ROB"
+      ],
+      "Toon Link",
+      "Wolf",
+      "Villager",
+      [
+        "Mega Man",
+        "Megaman"
+      ],
+      "Wii Fit Trainer",
+      [
+        "Rosalina",
+        "Rosalina & Luma",
+        "Luma"
+      ],
+      "Little Mac",
+      "Greninja",
+      [
+        "Mii Brawler",
+        "Mii",
+        "Mii Fighter"
+      ],
+      "Mii Swordfighter",
+      "Mii Gunner",
+      "Palutena",
+      [
+        "Pac-Man",
+        "Pacman"
+      ],
+      "Robin",
+      "Shulk",
+      [
+        "Bowser Jr.",
+        "Bowser Junior"
+      ],
+      "Larry",
+      "Roy Koopa",
+      "Wendy",
+      "Iggy",
+      "Morton",
+      "Lemmy",
+      "Ludwig",
+      [
+        "Duck Hunt",
+        "Duck Hunt Duo",
+        "Duck Hunt Dog"
+      ],
+      "Ryu",
+      "Ken",
+      "Cloud",
+      "Corrin",
+      "Bayonetta",
+      "Inkling",
+      "Ridley",
+      [
+        "Simon",
+        "Simon Belmont"
+      ],
+      [
+        "Richter",
+        "Richter Belmont"
+      ],
+      [
+        "King K. Rool",
+        "K. Rool",
+        "King K Rool"
+      ],
+      "Isabelle",
+      "Incineroar",
+      "Piranha Plant",
+      "Joker",
+      [
+        "Hero",
+        "Luminary",
+        "Erdrick",
+        "Solo",
+        "Eight"
+      ],
+      [
+        "Banjo & Kazooie",
+        "Banjo",
+        "Kazooie",
+        "Banjo-Kazooie"
+      ],
+      [
+        "Terry",
+        "Terry Bogard"
+      ],
+      "Byleth",
+      "Min Min",
+      "Steve",
+      "Alex",
+      "Zombie",
+      "Enderman",
+      "Sephiroth",
+      "Pyra",
+      "Mythra",
+      [
+        "Pyra/Mythra",
+        "Pyra and Mythra"
+      ],
+      [
+        "Kazuya",
+        "Kazuya Mishima"
+      ],
+      "Sora"
     ],
     "reject": [
-      "Platypus",
-      "Echidna",
-      "Kangaroo rat",
-      "Kangaroo mouse",
-      "Seahorse",
-      "Pelican",
-      "Raccoon",
-      "Sloth",
-      "Hamster",
-      "Dingo",
-      "Kookaburra",
-      "Emu",
-      "Lemur",
-      "Aardvark",
-      "Armadillo",
-      "Bandicoot rat"
+      "Waluigi",
+      "Shadow",
+      "Tails",
+      "Crash",
+      "Spyro",
+      "Master Chief",
+      "Goku",
+      "Geno",
+      "Rayman",
+      "Shovel Knight",
+      "Skull Kid",
+      "Funky Kong",
+      "Toad",
+      "Navi"
     ],
-    "explanation": "Kangaroos, koalas, wombats, wallabies, Tasmanian devils and opossums are marsupials; platypuses and echidnas lay eggs instead.",
-    "source": "https://en.wikipedia.org/wiki/Marsupial",
-    "bankId": "open-marsupial",
-    "ease": 63.3
+    "explanation": "89 fighters, from Mario, Link and Pikachu to guests like Sonic, Pac-Man, Steve and Sora.",
+    "source": "https://www.ssbwiki.com/Super_Smash_Bros._Ultimate",
+    "bankId": "open-fighter-in-super-smash-bros-ultimate",
+    "ease": 70
   },
   {
     "id": "2026-12-20-r10",
     "date": "2026-12-20",
     "round": 10,
     "difficulty": "medium",
-    "category": "film, tv & music",
-    "question": "A Jedi in Star Wars films or TV",
+    "category": "everyday things",
+    "question": "A kind of make-up product",
     "answers": [
       [
-        "Luke Skywalker",
-        "Luke"
-      ],
-      "Yoda",
-      [
-        "Obi-Wan Kenobi",
-        "Obi-Wan",
-        "Obi Wan",
-        "Ben Kenobi",
-        "Kenobi"
+        "Lipstick",
+        "Lippy",
+        "Liquid lipstick"
       ],
       [
-        "Anakin Skywalker",
-        "Anakin"
+        "Lip gloss",
+        "Gloss",
+        "Lipgloss"
       ],
       [
-        "Qui-Gon Jinn",
-        "Qui-Gon"
+        "Lip liner",
+        "Lip pencil"
       ],
       [
-        "Mace Windu",
-        "Mace"
+        "Lip balm",
+        "Chapstick",
+        "Lip oil",
+        "Lip tint",
+        "Lip stain",
+        "Lip plumper",
+        "Tinted lip balm"
+      ],
+      "Mascara",
+      [
+        "Eyeliner",
+        "Liquid eyeliner",
+        "Kohl",
+        "Kajal",
+        "Eye pencil",
+        "Gel liner"
       ],
       [
-        "Ahsoka Tano",
-        "Ahsoka"
+        "Eyeshadow",
+        "Eye shadow",
+        "Eyeshadow palette",
+        "Palette"
       ],
       [
-        "Rey",
-        "Rey Skywalker"
+        "Foundation",
+        "Liquid foundation",
+        "Base",
+        "Skin tint",
+        "Tinted moisturiser"
       ],
       [
-        "Leia",
-        "Princess Leia",
-        "Leia Organa"
-      ],
-      "Ben Solo",
-      [
-        "Grogu",
-        "Baby Yoda"
+        "BB cream",
+        "CC cream"
       ],
       [
-        "Count Dooku",
-        "Dooku"
-      ],
-      "Ki-Adi-Mundi",
-      "Plo Koon",
-      "Kit Fisto",
-      "Aayla Secura",
-      "Shaak Ti",
-      [
-        "Luminara Unduli",
-        "Luminara"
+        "Concealer",
+        "Colour corrector"
       ],
       [
-        "Barriss Offee",
-        "Barriss"
-      ],
-      "Depa Billaba",
-      "Saesee Tiin",
-      "Agen Kolar",
-      "Eeth Koth",
-      "Even Piell",
-      "Adi Gallia",
-      "Yaddle",
-      "Oppo Rancisis",
-      "Yarael Poof",
-      "Stass Allie",
-      "Coleman Trebor",
-      "Jocasta Nu",
-      "Quinlan Vos",
-      [
-        "Kanan Jarrus",
-        "Kanan",
-        "Caleb Dume"
+        "Powder",
+        "Face powder",
+        "Setting powder",
+        "Pressed powder",
+        "Loose powder",
+        "Translucent powder",
+        "Banana powder"
       ],
       [
-        "Ezra Bridger",
-        "Ezra"
+        "Blusher",
+        "Blush",
+        "Rouge",
+        "Cream blush"
       ],
       [
-        "Cal Kestis",
-        "Cal"
+        "Bronzer",
+        "Bronzing powder"
       ],
       [
-        "Cere Junda",
-        "Cere"
-      ],
-      "Baylan Skoll",
-      [
-        "Master Sol",
-        "Sol"
+        "Highlighter",
+        "Strobe cream",
+        "Illuminator"
       ],
       [
-        "Jecki Lon",
-        "Jecki"
+        "Contour",
+        "Contouring",
+        "Contour stick"
       ],
       [
-        "Yord Fandar",
-        "Yord"
+        "Primer",
+        "Face primer",
+        "Eye primer"
       ],
       [
-        "Osha Aniseya",
-        "Osha"
+        "Setting spray",
+        "Fixing spray",
+        "Setting mist"
       ],
-      "Indara",
-      "Kelnacca",
-      "Torbin",
-      "Vernestra Rwoh",
-      "Avar Kriss",
-      "Tera Sinube",
-      "Dagan Gera",
-      "Taron Malicos",
-      "Trilla Suduri",
-      "Eno Cordova",
-      "Jaro Tapal",
-      "Pong Krell",
-      "Sifo-Dyas",
-      "Bultar Swan",
-      "Rahm Kota",
-      "Revan",
-      "Bastila Shan",
-      "Jaina Solo",
-      "Kyle Katarn",
-      "Mara Jade",
-      "Nahdar Vebb",
-      "Bolla Ropal",
       [
-        "Tiplar",
-        "Tiplee"
+        "False eyelashes",
+        "False lashes",
+        "Lashes",
+        "Falsies",
+        "Strip lashes",
+        "Lash extensions"
       ],
-      "Vernestra",
-      "Jedi Master Sol"
+      [
+        "Eyebrow pencil",
+        "Brow pencil",
+        "Brow gel",
+        "Eyebrow gel",
+        "Brow pomade",
+        "Brow powder",
+        "Brow wax",
+        "Brow soap"
+      ],
+      [
+        "Nail varnish",
+        "Nail polish",
+        "Varnish"
+      ],
+      [
+        "Glitter",
+        "Body glitter",
+        "Face glitter"
+      ],
+      [
+        "Face paint",
+        "Greasepaint",
+        "Stage make-up"
+      ],
+      [
+        "Fake tan",
+        "Self-tan",
+        "Tanning lotion"
+      ],
+      [
+        "Compact",
+        "Cushion compact"
+      ],
+      [
+        "Make-up brush",
+        "Brushes",
+        "Beauty blender",
+        "Sponge",
+        "Make-up sponge"
+      ],
+      [
+        "Eyelash curler",
+        "Lash curler"
+      ],
+      "Freckle pen",
+      [
+        "Lash serum"
+      ],
+      [
+        "Cheek tint",
+        "Cheek stain"
+      ]
     ],
     "reject": [
-      "Darth Vader",
-      "Vader",
-      "Kylo Ren",
-      "Darth Maul",
-      "Maul",
-      "Palpatine",
-      "Emperor Palpatine",
-      "Darth Sidious",
-      "Han Solo",
-      "Han",
-      "Chewbacca",
-      "Din Djarin",
-      "The Mandalorian",
-      "Mando",
-      "Boba Fett",
-      "Finn",
-      "Poe Dameron",
-      "R2-D2",
-      "C-3PO",
-      "Padmé",
-      "Gandalf",
-      "Dumbledore"
+      "Maybelline",
+      "MAC",
+      "Rimmel",
+      "Fenty",
+      "Charlotte Tilbury",
+      "L'Oréal",
+      "NYX",
+      "Moisturiser",
+      "Perfume",
+      "Serum",
+      "Shampoo",
+      "Deodorant"
     ],
-    "explanation": "Luke Skywalker, Yoda, Obi-Wan Kenobi, Anakin, Qui-Gon Jinn, Mace Windu, Ahsoka and Rey are all Jedi.",
-    "source": "https://starwars.fandom.com/wiki/Jedi_Order",
-    "bankId": "open-jedi-in-star-wars-films-or-tv",
-    "ease": 60.5
+    "explanation": "Make-up products include lipstick, lip gloss, mascara, eyeliner, eyeshadow, foundation, concealer, powder, blusher, bronzer, highlighter and primer.",
+    "source": "https://en.wikipedia.org/wiki/Cosmetics",
+    "bankId": "open-kind-of-make-up-product",
+    "ease": 64.8
   },
   {
     "id": "2026-12-20-r11",
@@ -2367,1165 +2211,1575 @@
     "round": 11,
     "difficulty": "hard",
     "category": "sport & games",
-    "question": "A sport at the 2026 Commonwealth Games in Glasgow",
+    "question": "A Premier League stadium in 2026–27",
     "answers": [
       [
-        "Athletics",
-        "Para athletics",
-        "Running",
-        "Track and field",
-        "Sprinting",
-        "Marathon"
+        "Emirates Stadium",
+        "Emirates",
+        "Arsenal Stadium"
+      ],
+      "Villa Park",
+      [
+        "Vitality Stadium",
+        "Dean Court",
+        "Vitality"
       ],
       [
-        "Swimming",
-        "Para swimming"
+        "Gtech Community Stadium",
+        "Brentford Community Stadium",
+        "Gtech"
       ],
       [
-        "Gymnastics",
-        "Artistic gymnastics"
+        "American Express Stadium",
+        "Amex",
+        "Amex Stadium",
+        "Falmer Stadium"
       ],
       [
-        "Track cycling",
-        "Cycling",
-        "Para cycling"
-      ],
-      "Netball",
-      [
-        "3x3 basketball",
-        "Basketball",
-        "Wheelchair basketball",
-        "3x3 wheelchair basketball"
+        "Stamford Bridge",
+        "The Bridge"
       ],
       [
-        "Bowls",
-        "Lawn bowls",
-        "Para bowls"
+        "Coventry Building Society Arena",
+        "CBS Arena",
+        "Ricoh Arena"
       ],
-      "Boxing",
-      "Judo",
       [
-        "Weightlifting",
-        "Para powerlifting",
-        "Powerlifting"
+        "Selhurst Park",
+        "Selhurst"
+      ],
+      [
+        "Hill Dickinson Stadium",
+        "Everton Stadium",
+        "Bramley-Moore Dock"
+      ],
+      "Craven Cottage",
+      [
+        "MKM Stadium",
+        "KCOM Stadium",
+        "KC Stadium",
+        "Hull City Stadium"
+      ],
+      "Portman Road",
+      "Elland Road",
+      "Anfield",
+      [
+        "Etihad Stadium",
+        "Etihad",
+        "City of Manchester Stadium"
+      ],
+      [
+        "Old Trafford",
+        "Theatre of Dreams"
+      ],
+      [
+        "St James' Park",
+        "St James Park"
+      ],
+      "City Ground",
+      "Stadium of Light",
+      [
+        "Tottenham Hotspur Stadium",
+        "Spurs Stadium",
+        "New White Hart Lane"
       ]
     ],
     "reject": [
-      "Football",
-      "Hockey",
-      "Rugby sevens",
-      "Rugby",
-      "Squash",
-      "Table tennis",
-      "Badminton",
-      "Cricket",
-      "Diving",
-      "Triathlon",
-      "Wrestling",
-      "Beach volleyball",
-      "Tennis",
-      "Golf",
-      "Rowing",
-      "Shooting",
-      "Mountain biking",
-      "Road cycling",
-      "Rhythmic gymnastics"
+      "Wembley",
+      "Wembley Stadium",
+      "Goodison Park",
+      "London Stadium",
+      "Molineux",
+      "Turf Moor",
+      "Bramall Lane",
+      "Hillsborough",
+      "St Mary's",
+      "King Power Stadium",
+      "Highbury",
+      "Upton Park",
+      "Boleyn Ground",
+      "White Hart Lane",
+      "Maine Road",
+      "Kenilworth Road",
+      "Ewood Park",
+      "Riverside Stadium"
     ],
-    "explanation": "Glasgow 2026 had just 10 sports: athletics, swimming, gymnastics, track cycling, netball, 3x3 basketball, bowls, boxing, judo and weightlifting.",
-    "source": "https://en.wikipedia.org/wiki/2026_Commonwealth_Games",
-    "bankId": "open-sport-at-the-2026-commonwealth-games-in-glasgow",
-    "ease": 58.3
+    "explanation": "Grounds include Old Trafford, Anfield, the Emirates, the Etihad, Stamford Bridge and newcomers Portman Road, the MKM Stadium and the CBS Arena.",
+    "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+    "bankId": "open-premier-league-stadium-in-2026-27",
+    "ease": 64.3
   },
   {
     "id": "2026-12-20-r12",
     "date": "2026-12-20",
     "round": 12,
     "difficulty": "hard",
-    "category": "brands & products",
-    "question": "A brand of squash (the drink)",
+    "category": "food & drink",
+    "question": "A kind of flour",
     "answers": [
       [
-        "Robinsons",
-        "Robinsons Fruit Creations",
-        "Robinson's"
+        "Plain flour",
+        "Plain",
+        "All-purpose flour",
+        "All-purpose"
       ],
-      "Vimto",
-      "Ribena",
       [
-        "Kia-Ora",
-        "Kia Ora"
+        "Self-raising flour",
+        "Self-raising",
+        "Self-rising"
       ],
-      "Rocks",
-      "MiWadi",
-      "Belvoir",
-      "Bottlegreen",
-      "Jucee",
-      "Sun Quench",
-      "Rose's",
-      "Teisseire",
-      "Squash'd",
-      "Fruit Shoot",
       [
-        "Capri-Sun",
-        "Capri Sun"
+        "Strong flour",
+        "Strong white flour",
+        "Bread flour",
+        "Strong bread flour"
       ],
-      "Bickfords"
+      [
+        "Wholemeal flour",
+        "Wholemeal",
+        "Wholewheat flour",
+        "Whole wheat"
+      ],
+      [
+        "White flour",
+        "White"
+      ],
+      [
+        "Brown flour",
+        "Brown"
+      ],
+      [
+        "Cornflour",
+        "Corn starch",
+        "Cornstarch"
+      ],
+      [
+        "Rice flour",
+        "Glutinous rice flour"
+      ],
+      [
+        "Gram flour",
+        "Chickpea flour",
+        "Besan"
+      ],
+      [
+        "Buckwheat flour",
+        "Buckwheat"
+      ],
+      [
+        "Spelt flour",
+        "Spelt"
+      ],
+      [
+        "Rye flour",
+        "Rye"
+      ],
+      [
+        "Almond flour",
+        "Ground almonds",
+        "Almond"
+      ],
+      [
+        "Coconut flour",
+        "Coconut"
+      ],
+      [
+        "00 flour",
+        "Tipo 00",
+        "Double zero"
+      ],
+      "Semolina",
+      [
+        "Tapioca flour",
+        "Tapioca",
+        "Tapioca starch"
+      ],
+      [
+        "Potato flour",
+        "Potato starch"
+      ],
+      [
+        "Oat flour",
+        "Oat"
+      ],
+      [
+        "Chapati flour",
+        "Atta",
+        "Chapatti flour"
+      ],
+      [
+        "Masa harina",
+        "Masa"
+      ],
+      [
+        "Maize flour",
+        "Corn flour",
+        "Cornmeal",
+        "Polenta"
+      ],
+      [
+        "Cassava flour",
+        "Cassava"
+      ],
+      [
+        "Teff flour",
+        "Teff"
+      ],
+      [
+        "Malted flour",
+        "Granary flour",
+        "Malted grain flour"
+      ],
+      "Cake flour",
+      [
+        "Sorghum flour",
+        "Sorghum",
+        "Jowar"
+      ],
+      "Banana flour",
+      "Chestnut flour",
+      "Arrowroot",
+      [
+        "Barley flour",
+        "Barley"
+      ],
+      "Hemp flour",
+      [
+        "Quinoa flour",
+        "Quinoa"
+      ],
+      [
+        "Millet flour",
+        "Millet",
+        "Bajra"
+      ],
+      "Gluten-free flour",
+      "Pastry flour",
+      [
+        "Wheat flour",
+        "Wheat"
+      ],
+      [
+        "Durum flour",
+        "Durum",
+        "Durum wheat"
+      ],
+      [
+        "Emmer flour",
+        "Emmer"
+      ],
+      [
+        "Einkorn flour",
+        "Einkorn"
+      ],
+      [
+        "Khorasan flour",
+        "Kamut"
+      ],
+      [
+        "Amaranth flour",
+        "Amaranth"
+      ],
+      "Lupin flour",
+      "Pea flour",
+      "Lentil flour",
+      [
+        "Soya flour",
+        "Soy flour"
+      ],
+      "Acorn flour",
+      "Cricket flour",
+      "Fava bean flour",
+      [
+        "Ragi",
+        "Finger millet flour"
+      ],
+      "Urad flour",
+      [
+        "Sooji",
+        "Rava"
+      ],
+      "Maida",
+      "Wholegrain flour",
+      "Stoneground flour",
+      "Pizza flour",
+      "Sponge flour",
+      "Seeded flour",
+      "Bleached flour",
+      "Unbleached flour",
+      "Cracked wheat",
+      "Graham flour",
+      "Sauce flour",
+      "Tigernut flour",
+      "Plantain flour"
     ],
     "reject": [
-      "Oasis",
-      "Fanta",
-      "Tango",
-      "Coca-Cola",
-      "Pepsi",
-      "Innocent",
-      "Tropicana",
-      "Um Bongo",
-      "Lucozade",
-      "Volvic",
-      "Evian",
-      "Squash",
-      "Cordial",
-      "Lemonade"
+      "Flower",
+      "Baking powder",
+      "Bicarbonate of soda",
+      "Yeast",
+      "Icing sugar",
+      "Custard powder"
     ],
-    "explanation": "Robinsons, Ribena, Vimto and Kia-Ora are the best known; Belvoir, Bottlegreen and Rose's make cordials.",
-    "source": "https://en.wikipedia.org/wiki/Squash_(drink)",
-    "bankId": "open-brand-of-squash-the-drink",
-    "ease": 55.3
+    "explanation": "Plain, self-raising, strong bread, wholemeal and cornflour; gram, rice, spelt, rye and 00 are harder.",
+    "source": "https://en.wikipedia.org/wiki/Flour",
+    "bankId": "open-kind-of-flour",
+    "ease": 56
   },
   {
     "id": "2026-12-20-r13",
     "date": "2026-12-20",
     "round": 13,
     "difficulty": "hard",
-    "category": "people & history",
-    "question": "A god or goddess of ancient Egypt",
+    "category": "maths & logic",
+    "question": "A square number between 100 and 200",
     "answers": [
       [
-        "Ra",
-        "Re",
-        "Amun-Ra",
-        "Amun-Re",
-        "Ra-Horakhty"
+        "121",
+        "One hundred and twenty-one"
       ],
       [
-        "Amun",
-        "Amon",
-        "Amen"
+        "144",
+        "One hundred and forty-four",
+        "A gross",
+        "Gross"
       ],
       [
-        "Anubis",
-        "Anpu"
-      ],
-      "Osiris",
-      "Isis",
-      "Horus",
-      [
-        "Set",
-        "Seth"
+        "169",
+        "One hundred and sixty-nine"
       ],
       [
-        "Thoth",
-        "Djehuty"
+        "196",
+        "One hundred and ninety-six"
       ],
       [
-        "Bastet",
-        "Bast"
-      ],
-      "Hathor",
-      "Ptah",
-      "Sobek",
-      "Sekhmet",
-      "Nut",
-      "Geb",
-      "Shu",
-      "Tefnut",
-      "Nephthys",
-      "Atum",
-      "Aten",
-      "Khepri",
-      "Khnum",
-      "Ma'at",
-      "Bes",
-      [
-        "Taweret",
-        "Tawaret"
-      ],
-      [
-        "Hapi",
-        "Hapy"
-      ],
-      [
-        "Apophis",
-        "Apep"
-      ],
-      [
-        "Khonsu",
-        "Khons"
-      ],
-      "Mut",
-      "Montu",
-      "Neith",
-      "Wadjet",
-      "Nekhbet",
-      [
-        "Serket",
-        "Selket"
-      ],
-      "Seshat",
-      "Min",
-      "Heka",
-      "Hu",
-      "Sia",
-      [
-        "Nun",
-        "Nu"
-      ],
-      "Naunet",
-      "Amaunet",
-      "Heh",
-      "Kek",
-      "Imhotep",
-      "Meretseger",
-      "Renenutet",
-      "Wepwawet",
-      "Anuket",
-      "Satis",
-      "Aker",
-      "Babi",
-      "Mafdet",
-      "Menhit",
-      "Tatenen",
-      [
-        "Sopdet",
-        "Sothis"
-      ],
-      "Sopdu",
-      "Shezmu",
-      "Ammit",
-      "Serapis",
-      "Harpocrates",
-      "Khenti-Amentiu",
-      "Andjety",
-      [
-        "Seker",
-        "Sokar"
-      ],
-      "Meskhenet",
-      "Heqet",
-      "Iah",
-      "Kebechet",
-      "Mehen",
-      "Qetesh",
-      "Reshep",
-      "Anhur",
-      "Hesat",
-      "Mertseger",
-      "Nehebkau",
-      "Pakhet",
-      "Raet-Tawy",
-      "Wosret",
-      "Ihy",
-      "Hedetet",
-      "Bat"
+        "100",
+        "One hundred"
+      ]
     ],
     "reject": [
-      "Ramesses",
-      "Tutankhamun",
-      "Cleopatra",
-      "Nefertiti",
-      "Sphinx",
-      "Zeus",
-      "Pharaoh",
-      "Moses"
+      "200",
+      "225"
     ],
-    "explanation": "Ra the sun god, Anubis with his jackal head, Osiris, Isis, Horus and the cat goddess Bastet were all Egyptian gods.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Egyptian_deities",
-    "bankId": "open-god-or-goddess-of-ancient-egypt",
-    "ease": 48.8
+    "explanation": "121, 144, 169 and 196.",
+    "source": "https://oeis.org/A000290",
+    "bankId": "open-square-number-between-100-and-200",
+    "ease": 52.5
   },
   {
     "id": "2026-12-20-r14",
     "date": "2026-12-20",
     "round": 14,
     "difficulty": "hard",
-    "category": "food & drink",
-    "question": "A Greek dish or food",
+    "category": "brands & products",
+    "question": "A restaurant chain that started in the UK",
     "answers": [
-      "Moussaka",
-      "Souvlaki",
-      "Gyros",
-      "Tzatziki",
-      "Feta",
-      "Baklava",
+      "Greggs",
       [
-        "Spanakopita",
-        "Spinach pie"
+        "Pret",
+        "Pret A Manger"
+      ],
+      "Wagamama",
+      "Pizza Express",
+      "Leon",
+      "Itsu",
+      "Wasabi",
+      "Tortilla",
+      "Chopstix",
+      [
+        "Costa",
+        "Costa Coffee"
       ],
       [
-        "Dolmades",
-        "Dolmadakia",
-        "Dolmas",
-        "Stuffed vine leaves"
+        "Caffè Nero",
+        "Cafe Nero"
       ],
       [
-        "Taramasalata",
-        "Taramosalata"
+        "Frankie & Benny's",
+        "Frankie and Benny's"
+      ],
+      "Harvester",
+      "Toby Carvery",
+      "Beefeater",
+      "Brewers Fayre",
+      "Bella Italia",
+      "Zizzi",
+      "Prezzo",
+      [
+        "ASK",
+        "ASK Italian"
+      ],
+      "Carluccio's",
+      "Franco Manca",
+      [
+        "Gourmet Burger Kitchen",
+        "GBK"
+      ],
+      "Byron",
+      "Honest Burgers",
+      [
+        "Yo! Sushi",
+        "Yo Sushi"
       ],
       [
-        "Greek salad",
-        "Horiatiki",
-        "Village salad"
+        "Café Rouge",
+        "Cafe Rouge"
       ],
-      "Kleftiko",
-      "Stifado",
-      "Pastitsio",
-      "Loukoumades",
-      "Saganaki",
+      "Côte",
+      "Las Iguanas",
+      "Turtle Bay",
+      "Wildwood",
+      "Pizza Pilgrims",
+      "Rudy's",
+      "Tops Pizza",
+      "Pizza GoGo",
+      "Fireaway",
+      "Ping Pong",
+      "Busaba",
+      "Dishoom",
+      "Mowgli",
+      "Bundobust",
+      "Wahaca",
+      "Barburrito",
+      "Boojum",
+      "Chicken Cottage",
+      "Morley's",
       [
-        "Keftedes",
-        "Greek meatballs"
+        "Dixy Chicken",
+        "Dixy"
       ],
-      "Galaktoboureko",
+      "Sam's Chicken",
       [
-        "Gemista",
-        "Stuffed peppers",
-        "Stuffed tomatoes"
+        "Favorite Chicken",
+        "Favourite Chicken"
       ],
-      "Fasolada",
-      "Avgolemono",
+      "Harry Ramsden's",
+      "Little Chef",
+      "Happy Eater",
+      "Wimpy",
+      "Spudulike",
+      "Patty & Bun",
       [
-        "Tiropita",
-        "Cheese pie"
+        "MEATliquor",
+        "Meat Liquor"
       ],
+      "Bleecker",
+      "Burger & Lobster",
+      "Hawksmoor",
+      "Miller & Carter",
+      "Chiquito",
+      "Giraffe",
       [
-        "Greek yoghurt",
-        "Greek yogurt"
+        "Bills"
       ],
-      "Koulouri",
-      "Bougatsa",
-      "Melomakarona",
-      "Kourabiedes",
-      "Halva",
-      "Skordalia",
+      "Gail's",
+      "Black Sheep Coffee",
+      "Coffee#1",
+      "Pod",
+      "Tossed",
+      "Crussh",
+      "Abokado",
+      "EAT",
+      "Benugo",
+      "Patisserie Valerie",
+      "Paul Rhodes",
+      "Hotel Chocolat",
+      "Slug & Lettuce",
+      "Wetherspoon",
+      "Hungry Horse",
+      "Flaming Grill",
+      "Sizzling Pubs",
+      "Pizza Union",
+      "Bella Pasta",
+      "Pizzaland",
+      "Garfunkel's",
+      "Angus Steakhouse",
+      "Berni Inn",
+      "Deep Pan Pizza",
+      "Old Orleans",
+      "Cafe Giardino",
+      "Brgr.Co",
+      "Rosa's Thai",
+      "Rosa's",
+      "Banana Tree",
+      "Thaikhun",
+      "Zaap",
+      "Tampopo",
+      "Shoryu",
+      "Bone Daddies",
+      "Flat Iron",
+      "Blacklock",
+      "Gaucho",
+      "Cau",
+      "Côte Brasserie",
+      "Brasserie Blanc",
+      "Browns",
+      "All Bar One",
+      "Pizza Express Jazz",
+      "Pret Express",
+      "Coffee Republic",
+      "AMT Coffee",
+      "Upper Crust",
+      "Caffè Ritazza",
+      "Burger Shack",
+      "Squid Ink",
+      "Chicken Shop",
+      "Butchies",
+      "Absurd Bird",
+      "Clucking Oinks",
+      "Chicken George",
+      "Roosters Piri Piri",
+      "Peri Peri Original",
+      "Pepe's",
+      "Lahore Kebab House",
+      "Wing Shack",
+      "Big Moe's",
+      "Smash Burger Club",
       [
-        "Fava",
-        "Greek fava"
+        "The Ivy",
+        "Ivy",
+        "Ivy Collection"
       ],
-      [
-        "Kolokithokeftedes",
-        "Courgette fritters"
-      ],
-      "Halloumi",
-      [
-        "Pitta",
-        "Pita",
-        "Pita bread"
-      ],
-      [
-        "Olives",
-        "Kalamata olives",
-        "Kalamata"
-      ],
-      "Kokoretsi",
-      "Kontosouvli",
-      "Bifteki",
-      "Soutzoukakia",
-      [
-        "Giouvetsi",
-        "Youvetsi"
-      ],
-      "Briam",
-      [
-        "Gigantes",
-        "Gigantes plaki"
-      ],
-      "Horta",
-      "Dakos",
-      "Melitzanosalata",
-      [
-        "Tirokafteri",
-        "Htipiti"
-      ],
-      "Kataifi",
-      "Revithia",
-      "Spetsofai",
-      "Kakavia",
-      "Psarosoupa",
-      [
-        "Octopus",
-        "Grilled octopus",
-        "Htapodi"
-      ],
-      [
-        "Kalamari",
-        "Kalamarakia",
-        "Calamari"
-      ],
-      [
-        "Kritharaki",
-        "Orzo"
-      ],
-      "Trahana",
-      "Bougiourdi",
-      "Graviera",
-      "Kefalotyri",
-      "Kasseri",
-      "Mizithra",
-      "Loukaniko",
-      "Lamb kleftiko",
-      "Pita gyros",
-      "Tsoureki",
-      "Vasilopita",
-      "Diples",
-      "Ekmek kataifi",
-      "Portokalopita",
-      "Karidopita",
-      "Revani",
-      "Rizogalo",
-      [
-        "Spoon sweets",
-        "Glyko tou koutaliou"
-      ],
-      "Pasteli",
-      "Lalangites",
-      "Koupepia",
-      "Sheftalia",
-      "Afelia",
-      "Kolokassi",
-      "Lountza",
-      [
-        "Frappé",
-        "Greek frappé"
-      ],
-      "Greek coffee",
-      "Mountain tea",
-      "Fasolakia",
-      "Arakas",
-      "Imam baildi",
-      "Papoutsakia",
-      [
-        "Bakaliaros",
-        "Skordalia with cod"
-      ],
-      "Marides",
-      "Garides saganaki",
-      "Kotopoulo",
-      [
-        "Lemon potatoes",
-        "Greek lemon potatoes"
-      ],
-      "Hortopita",
-      [
-        "Paidakia",
-        "Lamb chops"
-      ],
-      "Kreatopita",
-      "Gyropita",
-      "Magiritsa",
-      [
-        "Fakes",
-        "Lentil soup"
-      ]
+      "Cosy Club",
+      "Loungers",
+      "Giggling Squid",
+      "Comptoir Libanais",
+      "Pho",
+      "Boston Tea Party",
+      "BrewDog",
+      "Revolution",
+      "Chaiiwala",
+      "Creams",
+      "Kaspa's",
+      "Heavenly Desserts",
+      "Strada",
+      "Chick King"
     ],
     "reject": [
-      "Hummus",
-      "Falafel",
-      "Kebab",
-      "Doner",
-      "Paella",
-      "Ouzo",
-      "Retsina",
-      "Pizza",
-      "Lasagne"
+      "Nando's",
+      "McDonald's",
+      "KFC",
+      "Burger King",
+      "Pizza Hut",
+      "Domino's",
+      "Subway",
+      "Five Guys",
+      "Starbucks",
+      "TGI Fridays",
+      "Krispy Kreme",
+      "Taco Bell",
+      "Wingstop",
+      "Popeyes",
+      "Wendy's",
+      "Chipotle",
+      "Tim Hortons",
+      "Shake Shack",
+      "Papa John's",
+      "Hard Rock Cafe",
+      "Rainforest Cafe",
+      "Bubba Gump",
+      "Paul",
+      "Joe & the Juice",
+      "Le Pain Quotidien",
+      "Jollibee",
+      "German Doner Kebab",
+      "Kanada-Ya"
     ],
-    "explanation": "Moussaka, souvlaki, gyros, tzatziki, feta, baklava, Greek salad and spanakopita.",
-    "source": "https://en.wikipedia.org/wiki/List_of_Greek_dishes",
-    "bankId": "open-greek-dish-or-food",
-    "ease": 46
+    "explanation": "Greggs, Pret, Wagamama, Pizza Express, Costa, Leon, Itsu, Frankie & Benny's and Wimpy's UK chain all started in Britain; Nando's started in South Africa.",
+    "source": "https://en.wikipedia.org/wiki/List_of_restaurant_chains_in_the_United_Kingdom",
+    "bankId": "open-restaurant-chain-that-started-in-the-uk",
+    "ease": 46.3
   },
   {
     "id": "2026-12-20-r15",
     "date": "2026-12-20",
     "round": 15,
     "difficulty": "hard",
-    "category": "animals & nature",
-    "question": "A mollusc",
+    "category": "sport & games",
+    "question": "A yoga pose",
     "answers": [
       [
-        "Snail",
-        "Garden snail",
-        "Giant African land snail",
-        "Roman snail",
-        "Escargot",
-        "Apple snail",
-        "Pond snail",
-        "Ramshorn snail"
-      ],
-      "Sea snail",
-      [
-        "Slug",
-        "Leopard slug",
-        "Banana slug"
+        "Downward dog",
+        "Downward-facing dog",
+        "Adho mukha svanasana",
+        "Down dog"
       ],
       [
-        "Sea slug",
-        "Nudibranch"
-      ],
-      "Sea hare",
-      "Octopus",
-      "Squid",
-      "Cuttlefish",
-      "Nautilus",
-      "Argonaut",
-      [
-        "Mussel",
-        "Zebra mussel",
-        "Freshwater mussel",
-        "Pearl mussel",
-        "Swan mussel"
+        "Upward dog",
+        "Upward-facing dog"
       ],
       [
-        "Oyster",
-        "Pearl oyster"
+        "Child's pose",
+        "Balasana",
+        "Child"
       ],
       [
-        "Clam",
-        "Giant clam",
-        "Razor clam",
-        "Quahog",
-        "Geoduck",
-        "Venus clam"
+        "Tree",
+        "Tree pose",
+        "Vrksasana"
       ],
       [
-        "Scallop",
-        "Queen scallop"
-      ],
-      "Cockle",
-      "Whelk",
-      [
-        "Winkle",
-        "Periwinkle"
-      ],
-      "Limpet",
-      [
-        "Abalone",
-        "Ormer",
-        "Paua"
+        "Warrior",
+        "Warrior I",
+        "Warrior II",
+        "Warrior III",
+        "Virabhadrasana",
+        "Warrior pose"
       ],
       [
-        "Conch",
-        "Cone snail"
+        "Reverse warrior",
+        "Peaceful warrior",
+        "Humble warrior"
       ],
-      "Cowrie",
-      "Chiton",
-      "Ammonite",
-      "Belemnite",
-      "Tusk shell",
-      "Shipworm",
-      "Top shell",
-      "Triton",
-      "Murex",
-      "Nerite",
-      "Piddock",
-      "Pen shell",
       [
-        "Sea butterfly",
-        "Pteropod"
+        "Cobra",
+        "Bhujangasana",
+        "Baby cobra"
       ],
-      "Bivalve",
-      "Gastropod",
-      "Cephalopod",
-      "Razor shell",
-      "Dog whelk",
-      "Slipper limpet",
-      "Cuttle"
+      [
+        "Lotus",
+        "Padmasana",
+        "Half lotus"
+      ],
+      [
+        "Mountain",
+        "Tadasana"
+      ],
+      "Plank",
+      "Side plank",
+      "Bridge",
+      [
+        "Cat-cow",
+        "Cat",
+        "Cow"
+      ],
+      [
+        "Corpse",
+        "Savasana",
+        "Shavasana"
+      ],
+      [
+        "Triangle",
+        "Trikonasana",
+        "Revolved triangle"
+      ],
+      [
+        "Boat",
+        "Navasana"
+      ],
+      [
+        "Crow",
+        "Crane",
+        "Bakasana",
+        "Side crow"
+      ],
+      [
+        "Pigeon",
+        "King pigeon",
+        "Flying pigeon",
+        "Half pigeon"
+      ],
+      "Happy baby",
+      [
+        "Chair",
+        "Utkatasana"
+      ],
+      [
+        "Cobbler's pose",
+        "Bound angle",
+        "Butterfly",
+        "Baddha konasana"
+      ],
+      [
+        "Camel",
+        "Ustrasana"
+      ],
+      [
+        "Fish",
+        "Matsyasana"
+      ],
+      [
+        "Plough",
+        "Plow",
+        "Halasana"
+      ],
+      [
+        "Headstand",
+        "Sirsasana"
+      ],
+      [
+        "Shoulder stand",
+        "Sarvangasana"
+      ],
+      [
+        "Half moon",
+        "Ardha chandrasana"
+      ],
+      [
+        "Eagle",
+        "Garudasana"
+      ],
+      [
+        "Dancer",
+        "Lord of the dance",
+        "Natarajasana"
+      ],
+      [
+        "Wheel",
+        "Upward bow",
+        "Chakrasana",
+        "Urdhva dhanurasana"
+      ],
+      "Sphinx",
+      [
+        "Garland",
+        "Malasana",
+        "Yogi squat",
+        "Squat",
+        "Squat pose"
+      ],
+      [
+        "Locust",
+        "Salabhasana"
+      ],
+      [
+        "Bow",
+        "Dhanurasana"
+      ],
+      "Frog",
+      "Lizard",
+      [
+        "Low lunge",
+        "Crescent lunge",
+        "Anjaneyasana"
+      ],
+      "Extended side angle",
+      [
+        "Standing forward bend",
+        "Forward fold",
+        "Uttanasana"
+      ],
+      [
+        "Seated forward bend",
+        "Paschimottanasana"
+      ],
+      "Dolphin",
+      "Firefly",
+      "Scorpion",
+      [
+        "Reclined twist",
+        "Supine twist",
+        "Seated twist",
+        "Half lord of the fishes"
+      ],
+      [
+        "Easy pose",
+        "Sukhasana",
+        "Cross-legged"
+      ],
+      [
+        "Hero",
+        "Virasana"
+      ],
+      [
+        "Staff",
+        "Dandasana"
+      ],
+      "Gate",
+      "Pyramid",
+      "Wide-legged forward bend",
+      "Goddess",
+      "Star",
+      "Legs up the wall",
+      [
+        "Puppy",
+        "Extended puppy"
+      ],
+      "Thread the needle",
+      [
+        "Chaturanga",
+        "Four-limbed staff",
+        "Low plank"
+      ],
+      "Handstand",
+      "Forearm stand",
+      [
+        "Peacock",
+        "Mayurasana"
+      ],
+      [
+        "Fire log",
+        "Double pigeon"
+      ],
+      [
+        "Cow face",
+        "Gomukhasana"
+      ],
+      "Head-to-knee",
+      "Eight-angle",
+      "Compass",
+      "Bird of paradise",
+      "Mermaid",
+      [
+        "Monkey",
+        "Hanumanasana",
+        "Splits",
+        "Front splits"
+      ],
+      "Wild thing",
+      [
+        "Side lunge",
+        "Skandasana"
+      ],
+      [
+        "Bridge pose",
+        "Setu bandhasana"
+      ]
     ],
     "reject": [
-      "Crab",
-      "Lobster",
-      "Prawn",
-      "Shrimp",
-      "Barnacle",
-      "Starfish",
-      "Sea urchin",
-      "Jellyfish",
-      "Coral",
-      "Hermit crab",
-      "Woodlouse",
-      "Worm",
-      "Earthworm",
-      "Brachiopod",
-      "Lamp shell",
-      "Sea anemone",
-      "Calamari",
-      "Mollusc",
-      "Shellfish",
-      "Tortoise",
-      "Turtle"
+      "Sun salutation",
+      "Namaste",
+      "Om",
+      "Pilates"
     ],
-    "explanation": "Snails, slugs, octopuses, squid, mussels, oysters, clams and scallops are all molluscs; crabs and barnacles are crustaceans.",
-    "source": "https://en.wikipedia.org/wiki/Mollusca",
-    "bankId": "open-mollusc",
-    "ease": 40.5
+    "explanation": "Downward dog, child's pose, tree, warrior, cobra, lotus and the plank are all yoga poses.",
+    "source": "https://en.wikipedia.org/wiki/List_of_asanas",
+    "bankId": "open-yoga-pose",
+    "ease": 43
   },
   {
     "id": "2026-12-20-r16",
     "date": "2026-12-20",
     "round": 16,
     "difficulty": "brutal",
-    "category": "film, tv & music",
-    "question": "A singing voice type, like in a choir",
+    "category": "places",
+    "question": "A city with over 10 million people",
     "answers": [
-      "Soprano",
+      "Jakarta",
+      "Dhaka",
+      "Tokyo",
       [
-        "Mezzo-soprano",
-        "Mezzo"
+        "Delhi",
+        "New Delhi"
       ],
-      "Alto",
-      "Contralto",
-      "Countertenor",
-      "Tenor",
-      "Baritone",
-      "Bass-baritone",
-      "Bass",
+      "Shanghai",
       [
-        "Treble",
-        "Boy soprano"
+        "Guangzhou",
+        "Canton"
       ],
-      "Basso profundo",
+      "Cairo",
+      "Manila",
       [
-        "Coloratura",
-        "Coloratura soprano"
+        "Kolkata",
+        "Calcutta"
       ],
-      "Lyric soprano",
-      "Dramatic soprano",
-      "Soubrette",
-      "Heldentenor",
-      "Castrato",
+      "Seoul",
+      "Karachi",
       [
-        "Sopranist",
-        "Male soprano"
+        "Mumbai",
+        "Bombay"
       ],
-      "Haute-contre",
-      "Bass profundo",
-      "Basso cantante",
-      "Basso buffo",
-      "Lyric tenor",
-      "Spinto",
-      "Dramatic tenor",
-      "Baritenor",
-      "Second soprano",
-      "First tenor",
+      "São Paulo",
+      "Bangkok",
       [
-        "Second tenor",
-        "Second bass"
+        "Mexico City",
+        "Ciudad de México"
       ],
-      "First bass",
-      "Cambiata"
+      [
+        "Beijing",
+        "Peking"
+      ],
+      "Lahore",
+      "Istanbul",
+      "Moscow",
+      [
+        "Ho Chi Minh City",
+        "Saigon"
+      ],
+      "Buenos Aires",
+      [
+        "New York City",
+        "New York",
+        "NYC"
+      ],
+      "Shenzhen",
+      [
+        "Bengaluru",
+        "Bangalore"
+      ],
+      "Osaka",
+      "Lagos",
+      [
+        "Los Angeles",
+        "LA"
+      ],
+      [
+        "Chennai",
+        "Madras"
+      ],
+      "Kinshasa",
+      "Bogotá",
+      "Lima",
+      "London",
+      [
+        "Rio de Janeiro",
+        "Rio"
+      ],
+      "Paris",
+      "Hyderabad",
+      "Luanda",
+      "Dar es Salaam",
+      "Suzhou",
+      "Hangzhou",
+      "Wuhan",
+      [
+        "Tianjin",
+        "Tientsin"
+      ],
+      "Johannesburg",
+      [
+        "Chongqing",
+        "Chungking"
+      ],
+      "Surabaya",
+      "Chengdu",
+      "Xi'an",
+      "Dongguan",
+      "Harbin",
+      "Qingdao",
+      "Washington"
     ],
     "reject": [
-      "Falsetto",
-      "Vibrato",
-      "Harmony",
-      "Melody",
-      "Choir",
-      "Solo",
-      "Rap",
-      "Beatbox",
-      "Treble clef",
-      "Bass clef",
-      "Piano",
-      "Forte"
+      "Birmingham",
+      "Manchester",
+      "Sydney",
+      "Melbourne",
+      "Toronto",
+      "Berlin",
+      "Madrid",
+      "Rome",
+      "Hong Kong",
+      "Singapore",
+      "Dubai",
+      "Barcelona",
+      "Chicago",
+      "Houston",
+      "Riyadh"
     ],
-    "explanation": "Choirs sing SATB: soprano, alto, tenor and bass, plus mezzo-soprano, contralto, baritone, countertenor and treble.",
-    "source": "https://en.wikipedia.org/wiki/Voice_type",
-    "bankId": "open-singing-voice-type-like-in-a-choir",
-    "ease": 38.3
+    "explanation": "By city, urban-area or metro population: Tokyo, Delhi, Shanghai, Dhaka, Cairo, Mumbai, Beijing, São Paulo, Mexico City, New York, London, Paris, Istanbul and Lagos are among them.",
+    "source": "https://en.wikipedia.org/wiki/List_of_largest_cities",
+    "bankId": "open-city-with-over-10-million-people",
+    "ease": 39.5
   },
   {
     "id": "2026-12-20-r17",
     "date": "2026-12-20",
     "round": 17,
     "difficulty": "brutal",
-    "category": "science & body",
-    "question": "A strong acid",
+    "category": "people & history",
+    "question": "An Impressionist or Post-Impressionist painter",
     "answers": [
       [
-        "Hydrochloric acid",
-        "Hydrochloric",
-        "HCl",
-        "Hydrogen chloride",
-        "Muriatic acid",
-        "Spirits of salts"
+        "Claude Monet",
+        "Monet"
       ],
       [
-        "Sulfuric acid",
-        "Sulphuric acid",
-        "Sulfuric",
-        "Sulphuric",
-        "H2SO4",
-        "Oil of vitriol",
-        "Vitriol"
+        "Pierre-Auguste Renoir",
+        "Renoir"
       ],
       [
-        "Nitric acid",
-        "Nitric",
-        "HNO3",
-        "Aqua fortis"
+        "Edgar Degas",
+        "Degas"
       ],
       [
-        "Hydrobromic acid",
-        "Hydrobromic",
-        "HBr"
+        "Édouard Manet",
+        "Manet"
       ],
       [
-        "Hydroiodic acid",
-        "Hydroiodic",
-        "HI",
-        "Hydriodic acid"
+        "Camille Pissarro",
+        "Pissarro"
       ],
       [
-        "Perchloric acid",
-        "Perchloric",
-        "HClO4"
+        "Alfred Sisley",
+        "Sisley"
       ],
       [
-        "Chloric acid",
-        "Chloric",
-        "HClO3"
+        "Berthe Morisot",
+        "Morisot"
       ],
-      "Fluoroantimonic acid",
       [
-        "Triflic acid",
-        "Trifluoromethanesulfonic acid"
+        "Mary Cassatt",
+        "Cassatt"
       ],
-      "Magic acid",
-      "Fluorosulfuric acid",
-      "Carborane acid",
-      "Permanganic acid",
-      "Selenic acid",
-      "Aqua regia",
       [
-        "Fluoroboric acid",
-        "Tetrafluoroboric acid"
-      ]
+        "Gustave Caillebotte",
+        "Caillebotte"
+      ],
+      [
+        "Frédéric Bazille",
+        "Bazille"
+      ],
+      [
+        "Armand Guillaumin",
+        "Guillaumin"
+      ],
+      [
+        "Eva Gonzalès",
+        "Gonzalès"
+      ],
+      [
+        "Marie Bracquemond",
+        "Bracquemond",
+        "Félix Bracquemond"
+      ],
+      [
+        "Jean-Louis Forain",
+        "Forain"
+      ],
+      [
+        "Federico Zandomeneghi",
+        "Zandomeneghi"
+      ],
+      [
+        "Giuseppe De Nittis",
+        "De Nittis"
+      ],
+      [
+        "Stanislas Lépine",
+        "Lépine"
+      ],
+      [
+        "Albert Lebourg",
+        "Lebourg"
+      ],
+      [
+        "Philip Wilson Steer",
+        "Wilson Steer"
+      ],
+      [
+        "Walter Sickert",
+        "Sickert"
+      ],
+      [
+        "Childe Hassam",
+        "Hassam"
+      ],
+      [
+        "John Singer Sargent",
+        "Sargent"
+      ],
+      [
+        "Max Liebermann",
+        "Liebermann"
+      ],
+      [
+        "Lovis Corinth",
+        "Corinth"
+      ],
+      [
+        "Joaquín Sorolla",
+        "Sorolla"
+      ],
+      "Tom Roberts",
+      [
+        "Arthur Streeton",
+        "Streeton"
+      ],
+      [
+        "Frederick McCubbin",
+        "McCubbin"
+      ],
+      [
+        "Charles Conder",
+        "Conder"
+      ],
+      "Theodore Robinson",
+      [
+        "William Merritt Chase",
+        "Chase"
+      ],
+      [
+        "John Henry Twachtman",
+        "Twachtman"
+      ],
+      "Lucien Pissarro",
+      [
+        "Paul Cézanne",
+        "Cézanne"
+      ],
+      [
+        "Vincent van Gogh",
+        "Van Gogh",
+        "Vincent"
+      ],
+      [
+        "Paul Gauguin",
+        "Gauguin"
+      ],
+      [
+        "Georges Seurat",
+        "Seurat"
+      ],
+      [
+        "Paul Signac",
+        "Signac"
+      ],
+      [
+        "Henri de Toulouse-Lautrec",
+        "Toulouse-Lautrec",
+        "Lautrec"
+      ],
+      [
+        "Henri Rousseau",
+        "Rousseau"
+      ],
+      [
+        "Émile Bernard",
+        "Bernard"
+      ],
+      [
+        "Pierre Bonnard",
+        "Bonnard"
+      ],
+      [
+        "Édouard Vuillard",
+        "Vuillard"
+      ],
+      "Maurice Denis",
+      [
+        "Paul Sérusier",
+        "Sérusier"
+      ],
+      [
+        "Odilon Redon",
+        "Redon"
+      ],
+      [
+        "Louis Anquetin",
+        "Anquetin"
+      ],
+      "Henri-Edmond Cross",
+      [
+        "Maximilien Luce",
+        "Luce"
+      ],
+      [
+        "Théo van Rysselberghe",
+        "Van Rysselberghe"
+      ],
+      [
+        "Félix Vallotton",
+        "Vallotton"
+      ],
+      "Spencer Gore",
+      [
+        "Harold Gilman",
+        "Gilman"
+      ],
+      [
+        "Charles Angrand",
+        "Angrand"
+      ],
+      [
+        "Jan Toorop",
+        "Toorop"
+      ],
+      "Roger Fry",
+      "Duncan Grant",
+      "Laura Knight",
+      [
+        "Konstantin Korovin",
+        "Korovin"
+      ],
+      "Mary Fairchild MacMonnies",
+      [
+        "Eugène Boudin",
+        "Boudin"
+      ],
+      [
+        "Henri Rouart",
+        "Rouart"
+      ],
+      [
+        "Ludovic-Napoléon Lepic",
+        "Lepic"
+      ],
+      [
+        "Victor Vignon",
+        "Vignon"
+      ],
+      [
+        "George Clausen",
+        "Clausen"
+      ],
+      [
+        "J. Alden Weir",
+        "Alden Weir"
+      ],
+      [
+        "Frederick Carl Frieseke",
+        "Frieseke"
+      ],
+      [
+        "Edmund Tarbell",
+        "Tarbell"
+      ],
+      [
+        "Roderic O'Conor",
+        "O'Conor"
+      ],
+      [
+        "Charles Ginner",
+        "Ginner"
+      ],
+      [
+        "Robert Bevan",
+        "Bevan"
+      ],
+      "Vanessa Bell"
     ],
     "reject": [
-      "Hydrofluoric acid",
-      "Ethanoic acid",
-      "Acetic acid",
-      "Citric acid",
-      "Carbonic acid",
-      "Phosphoric acid",
-      "Lactic acid",
-      "Vinegar",
-      "Stomach acid",
-      "Sodium hydroxide",
-      "Ammonia"
+      "Picasso",
+      "Pablo Picasso",
+      "Dalí",
+      "Salvador Dalí",
+      "Matisse",
+      "Leonardo da Vinci",
+      "Rembrandt",
+      "Warhol",
+      "Klimt",
+      "Frida Kahlo",
+      "Kahlo",
+      "Munch",
+      "Turner",
+      "Monica",
+      "Banksy",
+      "Michelangelo",
+      "Vermeer"
     ],
-    "explanation": "Hydrochloric, sulfuric and nitric acids are the GCSE strong acids; hydrofluoric acid is actually weak.",
-    "source": "https://www.bbc.co.uk/bitesize/guides/z8x2sg8/revision/1",
-    "bankId": "open-strong-acid",
-    "ease": 35
+    "explanation": "Monet, Renoir and Degas were Impressionists; Van Gogh, Cézanne, Gauguin and Seurat were Post-Impressionists.",
+    "source": "https://en.wikipedia.org/wiki/Impressionism",
+    "bankId": "open-impressionist-or-post-impressionist-painter",
+    "ease": 36.3
   },
   {
     "id": "2026-12-20-r18",
     "date": "2026-12-20",
     "round": 18,
     "difficulty": "brutal",
-    "category": "places",
-    "question": "A US state that starts and ends with the same letter",
+    "category": "everyday things",
+    "question": "A type of window",
     "answers": [
-      "Alabama",
-      "Alaska",
-      "Arizona",
-      "Ohio"
+      [
+        "Bay window",
+        "Bay"
+      ],
+      [
+        "Bow window",
+        "Bow"
+      ],
+      [
+        "Sash window",
+        "Sash",
+        "Box sash",
+        "Double-hung",
+        "Double-hung window",
+        "Single-hung",
+        "Sliding sash",
+        "Yorkshire sash",
+        "Horizontal sliding sash"
+      ],
+      [
+        "Casement window",
+        "Casement"
+      ],
+      [
+        "French window",
+        "French doors"
+      ],
+      [
+        "Skylight",
+        "Rooflight",
+        "Roof light",
+        "Roof window",
+        "Velux"
+      ],
+      [
+        "Dormer window",
+        "Dormer"
+      ],
+      [
+        "Stained glass window",
+        "Stained glass"
+      ],
+      "Rose window",
+      [
+        "Lancet window",
+        "Lancet"
+      ],
+      [
+        "Oriel window",
+        "Oriel"
+      ],
+      "Picture window",
+      [
+        "Fixed window",
+        "Fixed light"
+      ],
+      [
+        "Awning window",
+        "Awning"
+      ],
+      [
+        "Hopper window",
+        "Hopper"
+      ],
+      [
+        "Pivot window",
+        "Pivot"
+      ],
+      [
+        "Tilt and turn",
+        "Tilt-and-turn window",
+        "Tilt and turn window"
+      ],
+      [
+        "Louvre window",
+        "Louvred window",
+        "Louvered window",
+        "Jalousie",
+        "Louvre"
+      ],
+      [
+        "Transom window",
+        "Transom"
+      ],
+      "Fanlight",
+      [
+        "Clerestory window",
+        "Clerestory"
+      ],
+      "Porthole",
+      [
+        "Roof lantern",
+        "Lantern"
+      ],
+      "Lunette",
+      [
+        "Oculus",
+        "Oeil-de-boeuf",
+        "Bullseye window",
+        "Round window",
+        "Circular window"
+      ],
+      [
+        "Palladian window",
+        "Venetian window",
+        "Serliana"
+      ],
+      [
+        "Shop window",
+        "Display window",
+        "Storefront"
+      ],
+      [
+        "Double glazing",
+        "Double-glazed window",
+        "Triple glazing",
+        "Secondary glazing"
+      ],
+      [
+        "Sliding window",
+        "Slider"
+      ],
+      [
+        "Egress window",
+        "Fire escape window",
+        "Emergency exit window"
+      ],
+      [
+        "Arched window",
+        "Arch window",
+        "Gothic window"
+      ],
+      [
+        "Leaded window",
+        "Leaded light",
+        "Leadlight"
+      ],
+      [
+        "Mullioned window",
+        "Mullion window",
+        "Cross window"
+      ],
+      "Sidelight",
+      [
+        "Thermal window",
+        "Diocletian window"
+      ],
+      [
+        "Frosted window",
+        "Frosted glass",
+        "Obscured glass"
+      ],
+      "Tinted window",
+      "Witch window",
+      "Eyebrow window",
+      "Garden window",
+      "Glass block window",
+      "Serving hatch",
+      "Hatch",
+      "Loophole",
+      "Arrow slit",
+      "Bullseye",
+      "Cottage window",
+      "Box window",
+      "Corner window",
+      "Ribbon window",
+      "Strip window",
+      "Juliet balcony",
+      "Patio doors"
     ],
     "reject": [
-      "Arkansas",
-      "Indiana",
-      "Oklahoma",
-      "Georgia",
-      "Kansas"
+      "Windows 11",
+      "Windows 10",
+      "Microsoft Windows",
+      "Windscreen",
+      "Curtain",
+      "Blinds"
     ],
-    "explanation": "Just four: Alabama, Alaska, Arizona and Ohio.",
-    "source": "https://en.wikipedia.org/wiki/U.S._state",
-    "bankId": "open-us-state-that-starts-and-ends-with-the-same-letter",
-    "ease": 30
+    "explanation": "Window types include bay, bow, sash, casement, French windows, skylights, dormers, stained glass, rose and oriel windows.",
+    "source": "https://en.wikipedia.org/wiki/Window",
+    "bankId": "open-type-of-window",
+    "ease": 31.7
   },
   {
     "id": "2026-12-20-r19",
     "date": "2026-12-20",
     "round": 19,
     "difficulty": "brutal",
-    "category": "games & internet",
-    "question": "A game on GamePigeon",
+    "category": "arts",
+    "question": "A James Bond film with a one-word title",
     "answers": [
-      [
-        "8-Ball",
-        "8 Ball",
-        "Eight Ball",
-        "Pool"
-      ],
-      [
-        "9-Ball",
-        "9 Ball",
-        "Nine Ball"
-      ],
-      [
-        "Mini Golf",
-        "Golf",
-        "Minigolf"
-      ],
-      [
-        "Basketball"
-      ],
-      [
-        "Cup Pong",
-        "Beer Pong"
-      ],
-      [
-        "Archery"
-      ],
-      [
-        "Darts"
-      ],
-      [
-        "Tanks"
-      ],
-      [
-        "Sea Battle",
-        "Battleship",
-        "Battleships"
-      ],
-      [
-        "Anagrams"
-      ],
-      [
-        "Mancala"
-      ],
-      [
-        "Knockout"
-      ],
-      [
-        "Shuffleboard"
-      ],
-      [
-        "Chess"
-      ],
-      [
-        "Checkers",
-        "Draughts"
-      ],
-      [
-        "Four in a Row",
-        "Connect Four",
-        "Connect 4"
-      ],
-      [
-        "Gomoku"
-      ],
-      [
-        "Reversi",
-        "Othello"
-      ],
-      [
-        "20 Questions",
-        "Twenty Questions"
-      ],
-      [
-        "Dots and Boxes",
-        "Dots & Boxes"
-      ],
-      [
-        "Word Hunt"
-      ],
-      [
-        "Word Bites"
-      ],
-      [
-        "Filler"
-      ],
-      [
-        "Crazy 8",
-        "Crazy Eights"
-      ],
-      [
-        "Paintball"
-      ],
-      [
-        "Poker"
-      ]
+      "Skyfall",
+      "Spectre",
+      "Goldfinger",
+      "GoldenEye",
+      "Thunderball",
+      "Moonraker",
+      "Octopussy"
     ],
     "reject": [
-      "Wordle",
-      "Uno",
-      "Snake",
-      "Tic-tac-toe",
-      "Bowling",
-      "Scrabble",
-      "Monopoly",
-      "Words with Friends"
+      "Dr. No",
+      "Dr No",
+      "Casino Royale",
+      "Quantum of Solace",
+      "No Time to Die",
+      "Goldmember"
     ],
-    "explanation": "8-Ball, Cup Pong, Word Hunt, Mini Golf, Sea Battle, Anagrams, Darts, Archery and more in iMessage.",
-    "source": "https://apps.apple.com/gb/app/gamepigeon/id1124197642",
-    "bankId": "open-game-on-gamepigeon",
-    "ease": 24.3
+    "explanation": "Skyfall, Spectre, Goldfinger, GoldenEye, Thunderball, Moonraker and Octopussy.",
+    "source": "https://en.wikipedia.org/wiki/List_of_James_Bond_films",
+    "bankId": "open-james-bond-film-with-a-one-word-title",
+    "ease": 26.8
   },
   {
     "id": "2026-12-20-r20",
     "date": "2026-12-20",
     "round": 20,
     "difficulty": "brutal",
-    "category": "food & drink",
-    "question": "A food named after a real person (not a brand)",
+    "category": "animals & nature",
+    "question": "A flatfish",
     "answers": [
-      "Sandwich",
       [
-        "Pizza Margherita",
-        "Margherita"
+        "Plaice",
+        "American plaice"
       ],
       [
-        "Victoria sponge",
-        "Victoria sandwich",
-        "Victoria cake"
+        "Sole",
+        "Dover sole",
+        "Common sole",
+        "Sand sole",
+        "Thickback sole",
+        "Solenette",
+        "Slip sole"
       ],
       [
-        "Beef Wellington",
-        "Wellington"
-      ],
-      "Pavlova",
-      "Caesar salad",
-      "Nachos",
-      "Eggs Benedict",
-      [
-        "Peach Melba",
-        "Melba toast",
-        "Melba"
-      ],
-      "Granny Smith",
-      [
-        "Earl Grey",
-        "Earl Grey tea",
-        "Lady Grey"
+        "Lemon sole",
+        "Lemon dab"
       ],
       [
-        "Beef Stroganoff",
-        "Stroganoff"
-      ],
-      "Carpaccio",
-      [
-        "Battenberg",
-        "Battenberg cake"
-      ],
-      [
-        "Garibaldi",
-        "Garibaldi biscuit"
+        "Flounder",
+        "Fluke",
+        "Summer flounder",
+        "Winter flounder",
+        "Starry flounder",
+        "Yellowtail flounder",
+        "Peacock flounder",
+        "Witch flounder"
       ],
       [
-        "Bramley",
-        "Bramley apple"
+        "Halibut",
+        "Atlantic halibut",
+        "Pacific halibut",
+        "Greenland halibut"
+      ],
+      "Turbot",
+      "Brill",
+      [
+        "Dab",
+        "Long rough dab"
       ],
       [
-        "Cox",
-        "Cox's Orange Pippin"
-      ],
-      "Chateaubriand",
-      "Tarte Tatin",
-      "Crêpes Suzette",
-      [
-        "Fettuccine Alfredo",
-        "Alfredo"
+        "Megrim",
+        "Whiff"
       ],
       [
-        "Kung Pao chicken",
-        "Kung Pao"
+        "Witch",
+        "Torbay sole",
+        "Grey sole"
       ],
+      "Topknot",
       [
-        "General Tso's chicken",
-        "General Tso"
+        "Tonguefish",
+        "Tongue sole"
       ],
-      "Salisbury steak",
+      "Windowpane",
+      "Scaldfish",
+      "Petrale sole",
+      "Rex sole",
+      "Arrowtooth flounder",
       [
-        "Reuben sandwich",
-        "Reuben"
+        "Spiny turbot",
+        "Psettodes"
       ],
-      "Cobb salad",
-      "Waldorf salad",
-      "Lamington",
-      "Béchamel",
+      "Hogchoker",
+      "Righteye flounder",
+      "Lefteye flounder",
       [
-        "Mornay",
-        "Mornay sauce"
-      ],
-      "Béarnaise",
-      "Praline",
-      "Madeleine",
-      "Tournedos Rossini",
-      "Oysters Rockefeller",
-      "Lobster Newberg",
-      "Chicken à la King",
-      [
-        "Chicken Tetrazzini",
-        "Tetrazzini"
-      ],
-      "Bananas Foster",
-      [
-        "Mozartkugel",
-        "Mozart balls"
-      ],
-      [
-        "Sachertorte",
-        "Sacher torte"
-      ],
-      [
-        "Dobos torte",
-        "Dobostorte"
-      ],
-      [
-        "Esterházy torte",
-        "Esterhazy"
-      ],
-      "Kaiser roll",
-      "Kaiserschmarrn",
-      [
-        "Charlotte",
-        "Charlotte russe"
-      ],
-      "Frangipane",
-      "Graham cracker",
-      "Hass avocado",
-      "Boysenberry",
-      "Loganberry",
-      "Clementine",
-      "Greengage",
-      "Victoria plum",
-      [
-        "Bartlett pear",
-        "Williams pear"
-      ],
-      [
-        "Bircher muesli",
-        "Bircher"
-      ],
-      "Bath Oliver",
-      "Marie biscuit",
-      [
-        "Sally Lunn",
-        "Sally Lunn bun"
-      ],
-      "Woolton pie",
-      [
-        "Omelette Arnold Bennett",
-        "Arnold Bennett"
-      ],
-      "Pommes Anna",
-      "Potatoes O'Brien",
-      [
-        "Parmentier",
-        "Hachis Parmentier"
-      ],
-      "Duxelles",
-      "Mirepoix",
-      "Soubise",
-      "Chiboust",
-      "Nesselrode",
-      [
-        "Salade Olivier",
-        "Olivier salad"
-      ],
-      "Mapo tofu",
-      "Dongpo pork",
-      "Pozharsky cutlet",
-      "Cherry Garcia",
-      "Elvis sandwich",
-      "Luther burger",
-      "Hot Brown",
-      "Shirley Temple",
-      "Arnold Palmer",
-      [
-        "Hamantash",
-        "Hamantaschen"
-      ],
-      "Kossuth cake",
-      "Rigó Jancsi",
-      "Strawberries Romanoff",
-      "Veal Oscar",
-      "Eggs Sardou",
-      "Biscuit Tortoni",
-      [
-        "Napoleon",
-        "Napoleon pastry"
-      ],
-      [
-        "Gâteau Saint-Honoré",
-        "Saint-Honoré",
-        "St Honoré"
-      ],
-      "Coquilles Saint-Jacques",
-      [
-        "Princess cake",
-        "Prinsesstårta"
-      ],
-      "Prinzregententorte",
-      "Pêches Melba",
-      "Jansson's Temptation",
-      "Runeberg torte",
-      [
-        "Bismarck herring",
-        "Bismarck"
-      ],
-      [
-        "Lindström",
-        "Biff à la Lindström"
-      ],
-      "Wallenberg",
-      [
-        "Iskender kebab",
-        "Iskender"
-      ],
-      "Beyti kebab",
-      "Margarita pizza",
-      "Queen Mother's cake",
-      "Martha Washington cake",
-      "Lady Curzon soup",
-      "Bibb lettuce",
-      "Bing cherry",
-      "Seckel pear",
-      "James Grieve",
-      "Lord Lambourne",
-      "McIntosh",
-      "Baldwin apple",
-      "Hubbard squash",
-      "Bintje",
-      "Jenny Lind melon",
-      "Cleopatra mandarin",
-      "Kneipp bread",
-      [
-        "Leibniz biscuit",
-        "Leibniz-Keks"
+        "Sanddab",
+        "Pacific sanddab"
       ]
     ],
     "reject": [
-      "McDonald's",
-      "Cadbury",
-      "Kellogg's",
-      "Heinz",
-      "Ben & Jerry's",
-      "Dr Pepper",
-      "Mars",
-      "Hershey's",
-      "Big Mac",
-      "Bloody Mary",
-      "Bellini",
-      "Margarita",
-      "Frankfurter",
-      "Hamburger",
-      "Bolognese"
+      "Skate",
+      "Ray",
+      "Stingray",
+      "Manta ray",
+      "Monkfish",
+      "John Dory",
+      "Pomfret",
+      "Flathead",
+      "Cod",
+      "Haddock",
+      "Pollock",
+      "Hake",
+      "Butterfish",
+      "Angel shark",
+      "Flatworm"
     ],
-    "explanation": "Sandwich (Earl of Sandwich), pizza Margherita, Victoria sponge, beef Wellington, pavlova, Caesar salad, nachos and eggs Benedict.",
-    "source": "https://en.wikipedia.org/wiki/List_of_foods_named_after_people",
-    "bankId": "open-food-named-after-a-real-person-not-a-brand",
-    "ease": 20.5
+    "explanation": "Plaice, sole, flounder, halibut, turbot, brill and dab are flatfish; skates and rays are flat but are not flatfish.",
+    "source": "https://en.wikipedia.org/wiki/Flatfish",
+    "bankId": "open-flatfish",
+    "ease": 20.8
   }
 ]

@@ -107,7 +107,7 @@ function repair(q) {
 const past = [];
 for (const f of readdirSync(DAYS_DIR).filter(f => f.endsWith(".json"))) {
   const date = f.slice(0, 10);
-  if (date > today) continue;
+  if (date >= first && date > today) continue;   // every day before the first dealt one counts as played
   for (const q of JSON.parse(readFileSync(join(DAYS_DIR, f), "utf8"))) past.push({ key: normalize(q.question), answers: answerKeys(q), date });
 }
 

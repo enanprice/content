@@ -29,7 +29,9 @@
     "Double Science",
     "Triple Science",
     "Trilogy",
-    "Integrated Science"
+    "Integrated Science",
+    "Separate Sciences",
+    "Single Science"
    ],
    [
     "Computer Science",
@@ -190,6 +192,14 @@
     "British Sign Language",
     "BSL",
     "Sign Language"
+   ],
+   [
+    "Learning for Life and Work",
+    "LLW"
+   ],
+   [
+    "Government and Politics",
+    "Politics"
    ]
   ],
   "reject": [
@@ -223,7 +233,9 @@
   "answers": [
    [
     "Fridge",
-    "Refrigerator"
+    "Refrigerator",
+    "Larder fridge",
+    "American fridge freezer"
    ],
    "Freezer",
    [
@@ -251,7 +263,8 @@
    ],
    [
     "Microwave",
-    "Microwave oven"
+    "Microwave oven",
+    "Combi microwave"
    ],
    "Toaster",
    "Kettle",
@@ -394,7 +407,29 @@
     "Waste disposal",
     "Garbage disposal",
     "Waste disposal unit"
-   ]
+   ],
+   [
+    "Coffee grinder",
+    "Grinder",
+    "Spice grinder"
+   ],
+   [
+    "Mincer",
+    "Meat grinder"
+   ],
+   "Electric knife",
+   "Vacuum sealer",
+   [
+    "Teasmade",
+    "Tea maker"
+   ],
+   "Warming drawer",
+   [
+    "Toaster oven",
+    "Mini oven"
+   ],
+   "Steam oven",
+   "Food slicer"
   ],
   "reject": [
    "Sink",
@@ -423,8 +458,21 @@
   "prompt": "A job in a hospital",
   "category": "everyday life",
   "answers": [
-   "Doctor",
-   "Nurse",
+   [
+    "Doctor",
+    "Hospital doctor",
+    "A&E doctor",
+    "Emergency doctor",
+    "Locum"
+   ],
+   [
+    "Nurse",
+    "Staff nurse",
+    "Senior nurse",
+    "Agency nurse",
+    "Mental health nurse",
+    "Paediatric nurse"
+   ],
    "Surgeon",
    [
     "Consultant",
@@ -436,7 +484,11 @@
     "Resident doctor",
     "Foundation doctor",
     "House officer",
-    "Houseman"
+    "Houseman",
+    "Senior house officer",
+    "SHO",
+    "Intern",
+    "Resident"
    ],
    "Midwife",
    "Porter",
@@ -447,9 +499,14 @@
    [
     "Anaesthetist",
     "Anesthesiologist",
-    "Anaesthesiologist"
+    "Anaesthesiologist",
+    "Anesthetist"
    ],
-   "Radiographer",
+   [
+    "Radiographer",
+    "Therapeutic radiographer",
+    "Radiotherapist"
+   ],
    "Radiologist",
    "Sonographer",
    "Pharmacist",
@@ -503,7 +560,10 @@
    ],
    "Chaplain",
    "Phlebotomist",
-   "Paediatrician",
+   [
+    "Paediatrician",
+    "Pediatrician"
+   ],
    "Cardiologist",
    "Oncologist",
    "Neurologist",
@@ -515,9 +575,18 @@
    "Ophthalmologist",
    "Gastroenterologist",
    "Geriatrician",
-   "Neurosurgeon",
-   "Orthopaedic surgeon",
-   "Cardiac surgeon",
+   [
+    "Neurosurgeon",
+    "Brain surgeon"
+   ],
+   [
+    "Orthopaedic surgeon",
+    "Orthopedic surgeon"
+   ],
+   [
+    "Cardiac surgeon",
+    "Heart surgeon"
+   ],
    "Plastic surgeon",
    "Pathologist",
    "Psychiatrist",
@@ -618,7 +687,34 @@
    "Paramedic practitioner",
    "IT technician",
    "Medical student",
-   "Student nurse"
+   "Student nurse",
+   [
+    "GP",
+    "General practitioner"
+   ],
+   "General surgeon",
+   "Vascular surgeon",
+   "ENT surgeon",
+   "Trauma surgeon",
+   "Transplant surgeon",
+   "Paediatric surgeon",
+   [
+    "Maxillofacial surgeon",
+    "Dental surgeon"
+   ],
+   "Perfusionist",
+   [
+    "Ward host",
+    "Ward hostess",
+    "Housekeeper"
+   ],
+   [
+    "Sterile services technician",
+    "Decontamination technician"
+   ],
+   "Clinical coder",
+   "Psychotherapist",
+   "Bed manager"
   ],
   "reject": [
    "Vet",
@@ -636,7 +732,7 @@
    "https://www.healthcareers.nhs.uk/explore-roles",
    "https://en.wikipedia.org/wiki/Hospital"
   ],
-  "completeness": "near-complete: open-ended; list covers NHS Health Careers role families and the main medical specialties. GP deliberately not listed (GPs work in surgeries), so it is neither accepted nor rejected."
+  "completeness": "near-complete: open-ended; list covers NHS Health Careers role families and the main medical specialties. GP deliberately not listed (GPs work in surgeries), so it is neither accepted nor rejected. Audit Dec 2026: GP now accepted (GP trainees rotate through hospital posts and GPs staff hospital urgent treatment centres)."
  },
  {
   "prompt": "A UK supermarket chain (trading in 2026)",
@@ -648,7 +744,10 @@
     "Sainsburys",
     "Sainsbury"
    ],
-   "Asda",
+   [
+    "Asda",
+    "Asda Express"
+   ],
    "Aldi",
    [
     "Morrisons",
@@ -710,10 +809,6 @@
     "Dunnes"
    ],
    [
-    "Jack's",
-    "Jacks"
-   ],
-   [
     "Fulton's Foods",
     "Fultons"
    ],
@@ -750,7 +845,8 @@
    "Wilko",
    "Kroger",
    "Target",
-   "Carrefour"
+   "Carrefour",
+   "Jack's"
   ],
   "knowable": 9,
   "topShare": 0.35,
@@ -760,7 +856,7 @@
    "https://www.kantar.com/campaigns/grocery-market-share/great-britain",
    "https://en.wikipedia.org/wiki/List_of_supermarket_chains_in_the_United_Kingdom"
   ],
-  "completeness": "near-complete: all grocers in Kantar's GB share table plus convenience symbol groups and NI chains; very small regional independents may be missing. Closed chains (Safeway, Kwik Save, Somerfield, Netto) are rejected because the prompt says 2026."
+  "completeness": "near-complete: all grocers in Kantar's GB share table plus convenience symbol groups and NI chains; very small regional independents may be missing. Closed chains (Safeway, Kwik Save, Somerfield, Netto) are rejected because the prompt says 2026. Audit Dec 2026: Jack's removed and rejected (Tesco closed or converted all Jack's stores in March 2022; the name lives on only as an own-label range). Amazon Fresh kept: its UK shops closed after Sept 2025 but Amazon Fresh online grocery still trades."
  },
  {
   "prompt": "A part of a bicycle",
@@ -773,11 +869,21 @@
    [
     "Handlebars",
     "Handlebar",
-    "Bars"
+    "Bars",
+    "Drop bars",
+    "Drops"
    ],
-   "Pedal",
+   [
+    "Pedal",
+    "Clipless pedals"
+   ],
    "Chain",
-   "Wheel",
+   [
+    "Wheel",
+    "Front wheel",
+    "Back wheel",
+    "Rear wheel"
+   ],
    [
     "Tyre",
     "Tire"
@@ -798,7 +904,11 @@
     "Calliper",
     "Caliper"
    ],
-   "Brake lever",
+   [
+    "Brake lever",
+    "Brake hoods",
+    "Hoods"
+   ],
    [
     "Brake pad",
     "Brake block",
@@ -813,7 +923,11 @@
     "Gears",
     "Gear"
    ],
-   "Derailleur",
+   [
+    "Derailleur",
+    "Rear derailleur",
+    "Front derailleur"
+   ],
    "Cassette",
    [
     "Sprocket",
@@ -857,7 +971,9 @@
     "Pannier rack",
     "Rack",
     "Carrier",
-    "Pannier"
+    "Pannier",
+    "Saddlebag",
+    "Seat bag"
    ],
    "Basket",
    "Valve",
@@ -869,7 +985,9 @@
    [
     "Gear shifter",
     "Shifter",
-    "Gear lever"
+    "Gear lever",
+    "Brifters",
+    "STI"
    ],
    [
     "Grips",
@@ -951,7 +1069,15 @@
    ],
    "Pedal crank",
    "Jockey wheel",
-   "Head tube"
+   "Head tube",
+   "Dynamo",
+   "Groupset",
+   [
+    "Hub gear",
+    "Hub gears",
+    "Sturmey-Archer"
+   ],
+   "Mudflap"
   ],
   "reject": [
    "Engine",
@@ -975,7 +1101,13 @@
   "prompt": "A hairstyle",
   "category": "everyday life",
   "answers": [
-   "Bob",
+   [
+    "Bob",
+    "Bixie",
+    "French bob",
+    "Italian bob",
+    "Blunt bob"
+   ],
    "Mullet",
    [
     "Pixie cut",
@@ -992,7 +1124,8 @@
    [
     "Ponytail",
     "High ponytail",
-    "Pony"
+    "Pony",
+    "Bubble ponytail"
    ],
    [
     "Plait",
@@ -1006,7 +1139,14 @@
     "Fishtail",
     "Fishtail plait",
     "Box braids",
-    "Knotless braids"
+    "Knotless braids",
+    "Fulani braids",
+    "Goddess braids",
+    "Ghana braids",
+    "Waterfall braid",
+    "Rope braid",
+    "Crochet braids",
+    "Bubble braids"
    ],
    [
     "Bun",
@@ -1039,7 +1179,9 @@
     "Dreadlocks",
     "Dreads",
     "Locs",
-    "Locks"
+    "Locks",
+    "Faux locs",
+    "Sisterlocks"
    ],
    "Cornrows",
    "Afro",
@@ -1102,7 +1244,9 @@
     "Twists",
     "Twist out",
     "Two-strand twists",
-    "Sponge twists"
+    "Sponge twists",
+    "Senegalese twists",
+    "Passion twists"
    ],
    [
     "Waves",
@@ -1143,7 +1287,10 @@
     "A-line bob"
    ],
    "Victory rolls",
-   "Finger waves",
+   [
+    "Finger waves",
+    "Marcel wave"
+   ],
    [
     "Mop top",
     "Moptop"
@@ -1190,6 +1337,28 @@
    [
     "Broccoli haircut",
     "Broccoli"
+   ],
+   "Pageboy",
+   [
+    "Ducktail",
+    "DA",
+    "Duck's arse"
+   ],
+   "Tonsure",
+   [
+    "Jellyfish haircut",
+    "Jellyfish cut"
+   ],
+   "Octopus cut",
+   [
+    "Weave",
+    "Sew-in"
+   ],
+   "Silk press",
+   [
+    "Afro puffs",
+    "Afro puff",
+    "Puff"
    ]
   ],
   "reject": [
@@ -1223,7 +1392,9 @@
     "Terraced",
     "Terrace",
     "Terraced house",
-    "Mid-terrace"
+    "Mid-terrace",
+    "Two-up two-down",
+    "Through terrace"
    ],
    [
     "End of terrace",
@@ -1235,7 +1406,9 @@
     "Apartment",
     "Studio flat",
     "Studio",
-    "Studio apartment"
+    "Studio apartment",
+    "Garden flat",
+    "Basement flat"
    ],
    "Maisonette",
    [
@@ -1368,7 +1541,20 @@
    [
     "Eco house",
     "Earthship"
-   ]
+   ],
+   [
+    "Link-detached",
+    "Link detached"
+   ],
+   "Bothy",
+   "Shepherd's hut",
+   [
+    "Loft apartment",
+    "Loft",
+    "Warehouse conversion"
+   ],
+   "Blackhouse",
+   "Mansion block"
   ],
   "reject": [
    "Igloo",
@@ -1455,7 +1641,9 @@
    ],
    [
     "Hinduism",
-    "Hindu"
+    "Hindu",
+    "Sanatana Dharma",
+    "Hindu Dharma"
    ],
    [
     "Buddhism",
@@ -1509,14 +1697,18 @@
     "Woolly hat",
     "Bobble hat",
     "Knitted hat",
-    "Toque"
+    "Toque",
+    "Pom-pom hat"
    ],
    [
     "Bowler",
     "Bowler hat",
     "Derby"
    ],
-   "Top hat",
+   [
+    "Top hat",
+    "Topper"
+   ],
    "Fedora",
    "Trilby",
    "Beret",
@@ -1558,7 +1750,9 @@
    ],
    [
     "Crown",
-    "Tiara"
+    "Tiara",
+    "Coronet",
+    "Diadem"
    ],
    "Balaclava",
    [
@@ -1573,8 +1767,14 @@
    ],
    "Bonnet",
    "Cloche",
-   "Fascinator",
-   "Mortarboard",
+   [
+    "Fascinator",
+    "Hatinator"
+   ],
+   [
+    "Mortarboard",
+    "Graduation cap"
+   ],
    "Busby",
    "Bearskin",
    [
@@ -1658,7 +1858,42 @@
    "Shako",
    "Snood",
    "Veil",
-   "Ascot cap"
+   "Ascot cap",
+   "Mob cap",
+   [
+    "Nightcap",
+    "Night cap"
+   ],
+   "Taqiyah",
+   "Patka",
+   [
+    "Chullo",
+    "Earflap hat",
+    "Peruvian hat"
+   ],
+   [
+    "Cossack hat",
+    "Papakha"
+   ],
+   [
+    "Coonskin cap",
+    "Davy Crockett hat"
+   ],
+   [
+    "Swimming cap",
+    "Swim cap",
+    "Bathing cap"
+   ],
+   "Shower cap",
+   "Wimple",
+   "Zucchetto",
+   "Biretta",
+   [
+    "Custodian helmet",
+    "Policeman's helmet",
+    "Bobby's helmet"
+   ],
+   "Easter bonnet"
   ],
   "reject": [
    "Scarf",
@@ -1680,7 +1915,11 @@
   "prompt": "A fabric or material for clothes",
   "category": "everyday life",
   "answers": [
-   "Cotton",
+   [
+    "Cotton",
+    "Egyptian cotton",
+    "Brushed cotton"
+   ],
    "Wool",
    "Silk",
    "Polyester",
@@ -1688,7 +1927,10 @@
    "Linen",
    "Leather",
    "Nylon",
-   "Velvet",
+   [
+    "Velvet",
+    "Crushed velvet"
+   ],
    "Satin",
    "Lace",
    "Cashmere",
@@ -1696,7 +1938,10 @@
     "Fleece",
     "Polar fleece"
    ],
-   "Corduroy",
+   [
+    "Corduroy",
+    "Cord"
+   ],
    [
     "Tweed",
     "Harris Tweed"
@@ -1784,7 +2029,11 @@
    "Ripstop",
    "Polyamide",
    "Polypropylene",
-   "Faux leather",
+   [
+    "Faux leather",
+    "PU leather",
+    "Vegan leather"
+   ],
    "Pleather",
    "Rubber",
    "Latex",
@@ -1857,7 +2106,41 @@
    "Silk crepe",
    "Cotton drill",
    "Down",
-   "Feathers"
+   "Feathers",
+   "Oilskin",
+   "Alcantara",
+   "Cordura",
+   "Softshell",
+   [
+    "Winceyette",
+    "Wincyette"
+   ],
+   "Crimplene",
+   "Bri-nylon",
+   [
+    "Terylene",
+    "Dacron"
+   ],
+   "Boiled wool",
+   [
+    "Net",
+    "Netting"
+   ],
+   [
+    "Teddy",
+    "Teddy fleece",
+    "Borg"
+   ],
+   "Velveteen",
+   "Scuba",
+   "Ponte",
+   [
+    "Rib",
+    "Ribbed knit"
+   ],
+   "Broderie anglaise",
+   "Tana lawn",
+   "Pashmina"
   ],
   "reject": [
    "Plastic",
@@ -1905,7 +2188,8 @@
     "Single espresso",
     "Double espresso",
     "Doppio",
-    "Shot"
+    "Shot",
+    "Short black"
    ],
    "Flat white",
    [
@@ -1956,7 +2240,11 @@
     "Ca phe sua da"
    ],
    "Dirty chai",
-   "Red eye",
+   [
+    "Red eye",
+    "Black eye",
+    "Dead eye"
+   ],
    "Gibraltar",
    [
     "Cafe bombon",
@@ -2008,7 +2296,17 @@
     "Magic",
     "Melbourne magic"
    ],
-   "Cappuccino freddo"
+   "Cappuccino freddo",
+   [
+    "Cafe creme",
+    "Café crème"
+   ],
+   "Cortadito",
+   "Cafe de olla",
+   [
+    "Shaken espresso",
+    "Iced shaken espresso"
+   ]
   ],
   "reject": [
    "Hot chocolate",
@@ -2115,7 +2413,9 @@
    [
     "Talk Home",
     "TalkHome"
-   ]
+   ],
+   "Slice Mobile",
+   "Post Office Mobile"
   ],
   "reject": [
    "Apple",
@@ -2222,7 +2522,14 @@
    [
     "BBC Television Service",
     "BBC Television"
-   ]
+   ],
+   [
+    "BBC Two Wales",
+    "BBC 2W",
+    "BBC2 Wales"
+   ],
+   "BBC One Scotland",
+   "BBC Two Northern Ireland"
   ],
   "reject": [
    "ITV",
@@ -2307,6 +2614,19 @@
    [
     "St Andrew's Day",
     "Saint Andrew's Day"
+   ],
+   [
+    "Coronation bank holiday",
+    "Coronation"
+   ],
+   [
+    "Jubilee bank holiday",
+    "Jubilee",
+    "Platinum Jubilee"
+   ],
+   [
+    "State funeral",
+    "Queen's funeral"
    ]
   ],
   "reject": [
@@ -2332,7 +2652,7 @@
   "sources": [
    "https://www.gov.uk/bank-holidays"
   ],
-  "completeness": "complete: every regular bank holiday in England & Wales, Scotland and Northern Ireland per gov.uk. One-off royal bank holidays not included."
+  "completeness": "complete: every regular bank holiday in England & Wales, Scotland and Northern Ireland per gov.uk. One-off royal bank holidays not included. Audit Dec 2026: one-off royal bank holidays (2022 jubilee and state funeral, 2023 coronation) now accepted; they were proclaimed bank holidays."
  },
  {
   "prompt": "A shade of blue",
@@ -2420,7 +2740,8 @@
    [
     "Sea blue",
     "Ocean blue",
-    "Marine blue"
+    "Marine blue",
+    "Marine"
    ],
    [
     "Tiffany blue",
@@ -2503,7 +2824,18 @@
    "Tufts blue",
    "Duke blue",
    "Majorelle blue",
-   "Sky-blue pink"
+   "Sky-blue pink",
+   [
+    "French blue",
+    "Bleu de France"
+   ],
+   [
+    "Dusty blue",
+    "Dusky blue"
+   ],
+   "Han blue",
+   "Hague blue",
+   "Stiffkey blue"
   ],
   "reject": [
    "Blue",
@@ -2557,7 +2889,10 @@
     "Starling Bank"
    ],
    "Revolut",
-   "TSB",
+   [
+    "TSB",
+    "Trustee Savings Bank"
+   ],
    [
     "Virgin Money",
     "Clydesdale",
@@ -2584,7 +2919,8 @@
    "Sainsbury's Bank",
    [
     "Danske Bank",
-    "Danske"
+    "Danske",
+    "Northern Bank"
    ],
    "Bank of Ireland",
    [
@@ -2824,7 +3160,20 @@
    "Smile",
    "Cahoot",
    "Intelligent Finance",
-   "Egg"
+   "Egg",
+   "Tandem",
+   "Vanquis",
+   "Hodge",
+   "Martins Bank",
+   "Williams & Glyn's",
+   "Birmingham Midshires",
+   "Bristol & West",
+   "Portman",
+   [
+    "NS&I",
+    "National Savings",
+    "National Savings and Investments"
+   ]
   ],
   "reject": [
    "Bank of America",
@@ -2850,10 +3199,24 @@
   "prompt": "A rank in today's British Army",
   "category": "everyday life",
   "answers": [
-   "Private",
-   "Lance Corporal",
-   "Corporal",
-   "Sergeant",
+   [
+    "Private",
+    "Pte"
+   ],
+   [
+    "Lance Corporal",
+    "L/Cpl",
+    "Lance Jack"
+   ],
+   [
+    "Corporal",
+    "Cpl"
+   ],
+   [
+    "Sergeant",
+    "Sgt",
+    "Sarge"
+   ],
    [
     "Staff Sergeant",
     "Colour Sergeant"
@@ -2877,15 +3240,30 @@
     "Second Lieutenant",
     "2nd Lieutenant"
    ],
-   "Lieutenant",
-   "Captain",
-   "Major",
+   [
+    "Lieutenant",
+    "Lt"
+   ],
+   [
+    "Captain",
+    "Capt"
+   ],
+   [
+    "Major",
+    "Maj"
+   ],
    [
     "Lieutenant Colonel",
     "Lieutenant-Colonel"
    ],
-   "Colonel",
-   "Brigadier",
+   [
+    "Colonel",
+    "Col"
+   ],
+   [
+    "Brigadier",
+    "Brig"
+   ],
    [
     "Major General",
     "Major-General"
@@ -2894,7 +3272,10 @@
     "Lieutenant General",
     "Lieutenant-General"
    ],
-   "General",
+   [
+    "General",
+    "Gen"
+   ],
    "Field Marshal",
    "Trooper",
    "Gunner",
@@ -2918,7 +3299,10 @@
     "Squadron Corporal Major",
     "Regimental Corporal Major"
    ],
-   "Highlander"
+   "Highlander",
+   "Drummer",
+   "Piper",
+   "Bugler"
   ],
   "reject": [
    "Admiral",
@@ -3001,7 +3385,11 @@
    "Ohta",
    "Tommykaira",
    "Aspark",
-   "Dome"
+   "Dome",
+   "Toyopet",
+   "Kurogane",
+   "Hope Star",
+   "Cony"
   ],
   "reject": [
    "Hyundai",
@@ -3050,7 +3438,9 @@
    ],
    [
     "Tartan",
-    "Plaid"
+    "Plaid",
+    "Black Watch",
+    "Royal Stewart"
    ],
    [
     "Check",
@@ -3220,7 +3610,18 @@
     "Wavy"
    ],
    "Dalmatian",
-   "Plaid check"
+   "Plaid check",
+   "Chalk stripe",
+   [
+    "Hoops",
+    "Hooped",
+    "Rugby stripe"
+   ],
+   "Puppytooth",
+   "Intarsia",
+   "Jacquard",
+   "Brocade",
+   "Monogram"
   ],
   "reject": [
    "Plain",
@@ -3357,7 +3758,8 @@
    "Bembo",
    [
     "Johnston",
-    "Johnston Sans"
+    "Johnston Sans",
+    "New Johnston"
    ],
    "Transport",
    "Rail Alphabet",
@@ -3595,7 +3997,13 @@
    "Proxima Soft",
    "Futura PT",
    "Aileron",
-   "Calluna"
+   "Calluna",
+   "Satoshi",
+   "Geist",
+   "Atkinson Hyperlegible",
+   "Coolvetica",
+   "Highway Gothic",
+   "Twinkl Cursive"
   ],
   "reject": [
    "Bold",
@@ -3630,7 +4038,8 @@
    "Inch",
    [
     "Foot",
-    "Feet"
+    "Feet",
+    "ft"
    ],
    "Yard",
    "Mile",
@@ -3679,10 +4088,19 @@
    "Minim",
    "Peck",
    "Bushel",
-   "Ounce",
-   "Pound",
+   [
+    "Ounce",
+    "oz"
+   ],
+   [
+    "Pound",
+    "lb"
+   ],
    "Stone",
-   "Hundredweight",
+   [
+    "Hundredweight",
+    "cwt"
+   ],
    [
     "Ton",
     "Long ton"
@@ -3704,7 +4122,11 @@
    "Chaldron",
    "Span",
    "Cubit",
-   "Ell"
+   "Ell",
+   "Scruple",
+   "Pottle",
+   "Tod",
+   "Nail"
   ],
   "reject": [
    "Metre",
@@ -3775,7 +4197,8 @@
    ],
    [
     "The Original Factory Shop",
-    "Original Factory Shop"
+    "Original Factory Shop",
+    "The Factory Shop"
    ],
    "Yorkshire Trading Company",
    "Poundworld",
@@ -3810,7 +4233,8 @@
    "The Works",
    "Boyes",
    "Wynsors",
-   "Bargain Booze"
+   "Bargain Booze",
+   "Homesense"
   ],
   "reject": [
    "Aldi",
@@ -3967,7 +4391,18 @@
    "Stobart Air",
    "Air Southwest",
    "Virgin Express",
-   "Little Red"
+   "Little Red",
+   "Imperial Airways",
+   "Cambrian Airways",
+   "Silver City Airways",
+   "Channel Express",
+   "GB Airways",
+   "British Mediterranean Airways",
+   "Caledonian Airways",
+   "British Island Airways",
+   "British World Airlines",
+   "British Regional Airlines",
+   "Air Atlantique"
   ],
   "reject": [
    "Aer Lingus",
@@ -4080,7 +4515,18 @@
    "Blue",
    "Pink",
    "Greenbacks",
-   "Mazuma"
+   "Mazuma",
+   [
+    "Ayrton Senna",
+    "Ayrton"
+   ],
+   "Carpet",
+   [
+    "Squids",
+    "Squid"
+   ],
+   "Coin",
+   "Large"
   ],
   "reject": [
    "Money",
@@ -4426,15 +4872,18 @@
    ],
    [
     "Birmingham",
-    "University of Birmingham"
+    "University of Birmingham",
+    "Birmingham University"
    ],
    [
     "Bristol",
-    "University of Bristol"
+    "University of Bristol",
+    "Bristol University"
    ],
    [
     "Cardiff",
-    "Cardiff University"
+    "Cardiff University",
+    "Cardiff Uni"
    ],
    [
     "Durham",
@@ -4442,15 +4891,18 @@
    ],
    [
     "Edinburgh",
-    "University of Edinburgh"
+    "University of Edinburgh",
+    "Edinburgh University"
    ],
    [
     "Exeter",
-    "University of Exeter"
+    "University of Exeter",
+    "Exeter University"
    ],
    [
     "Glasgow",
-    "University of Glasgow"
+    "University of Glasgow",
+    "Glasgow University"
    ],
    [
     "Imperial",
@@ -4465,11 +4917,13 @@
    ],
    [
     "Leeds",
-    "University of Leeds"
+    "University of Leeds",
+    "Leeds University"
    ],
    [
     "Liverpool",
-    "University of Liverpool"
+    "University of Liverpool",
+    "Liverpool University"
    ],
    [
     "LSE",
@@ -4477,7 +4931,8 @@
    ],
    [
     "Manchester",
-    "University of Manchester"
+    "University of Manchester",
+    "Manchester University"
    ],
    [
     "Newcastle",
@@ -4485,12 +4940,14 @@
    ],
    [
     "Nottingham",
-    "University of Nottingham"
+    "University of Nottingham",
+    "Nottingham University"
    ],
    [
     "Queen Mary",
     "Queen Mary University of London",
-    "QMUL"
+    "QMUL",
+    "QM"
    ],
    [
     "Queen's University Belfast",
@@ -4500,11 +4957,13 @@
    ],
    [
     "Sheffield",
-    "University of Sheffield"
+    "University of Sheffield",
+    "Sheffield University"
    ],
    [
     "Southampton",
-    "University of Southampton"
+    "University of Southampton",
+    "Southampton University"
    ],
    [
     "UCL",
@@ -4512,11 +4971,13 @@
    ],
    [
     "Warwick",
-    "University of Warwick"
+    "University of Warwick",
+    "Warwick University"
    ],
    [
     "York",
-    "University of York"
+    "University of York",
+    "York University"
    ]
   ],
   "reject": [
@@ -4577,7 +5038,8 @@
    "Sunday Times",
    [
     "The Guardian",
-    "Guardian"
+    "Guardian",
+    "Manchester Guardian"
    ],
    [
     "The Observer",
@@ -4688,7 +5150,11 @@
    "Sunday Pictorial",
    "Sunday Chronicle",
    "Empire News",
-   "News on Sunday"
+   "News on Sunday",
+   "The New Day",
+   "Daily News",
+   "Wales on Sunday",
+   "Sunday Life"
   ],
   "reject": [
    "Evening Standard",
@@ -4720,12 +5186,22 @@
   "prompt": "A job title ending in '-ician'",
   "category": "everyday life",
   "answers": [
-   "Electrician",
+   [
+    "Electrician",
+    "Auto electrician"
+   ],
    "Magician",
    "Musician",
    "Politician",
    "Mathematician",
-   "Technician",
+   [
+    "Technician",
+    "Lab technician",
+    "Dental technician",
+    "Pharmacy technician",
+    "IT technician",
+    "Sound technician"
+   ],
    "Optician",
    "Physician",
    [
@@ -4770,7 +5246,9 @@
    "Acoustician",
    "Ballistician",
    "Pyrotechnician",
-   "Syntactician"
+   "Syntactician",
+   "Cybernetician",
+   "Systematician"
   ],
   "reject": [
    "Electricity",
@@ -5147,7 +5625,19 @@
     "Joe and the Juice"
    ],
    "Smith & Wollensky",
-   "Hotel du Vin & Bistro"
+   "Hotel du Vin & Bistro",
+   [
+    "Selfridges & Co",
+    "Selfridges"
+   ],
+   "Bird & Blend",
+   "Slug & Lettuce",
+   "Burger & Lobster",
+   "Patty & Bun",
+   "Hawes & Curtis",
+   "Crockett & Jones",
+   "New & Lingwood",
+   "Konditor & Cook"
   ],
   "reject": [
    "Marks",
@@ -5253,16 +5743,20 @@
    [
     "Turtle doves",
     "Turtle dove",
-    "Doves"
+    "Doves",
+    "Two turtle doves"
    ],
    [
     "French hens",
-    "Hens"
+    "Hens",
+    "Three French hens"
    ],
    [
     "Calling birds",
     "Colly birds",
-    "Collie birds"
+    "Collie birds",
+    "Four calling birds",
+    "Four colly birds"
    ],
    [
     "Gold rings",
@@ -5273,35 +5767,43 @@
    [
     "Geese a-laying",
     "Geese",
-    "Geese laying"
+    "Geese laying",
+    "Six geese a-laying"
    ],
    [
     "Swans a-swimming",
     "Swans",
-    "Swans swimming"
+    "Swans swimming",
+    "Seven swans a-swimming",
+    "Seven swans"
    ],
    [
     "Maids a-milking",
     "Maids",
     "Milkmaids",
-    "Maids milking"
+    "Maids milking",
+    "Eight maids a-milking"
    ],
    [
     "Ladies dancing",
-    "Ladies"
+    "Ladies",
+    "Nine ladies dancing"
    ],
    [
     "Lords a-leaping",
     "Lords",
-    "Lords leaping"
+    "Lords leaping",
+    "Ten lords a-leaping"
    ],
    [
     "Pipers piping",
-    "Pipers"
+    "Pipers",
+    "Eleven pipers piping"
    ],
    [
     "Drummers drumming",
-    "Drummers"
+    "Drummers",
+    "Twelve drummers drumming"
    ]
   ],
   "reject": [
@@ -5345,6 +5847,10 @@
    [
     "Baron",
     "Baroness"
+   ],
+   [
+    "Lord of Parliament",
+    "Lady of Parliament"
    ]
   ],
   "reject": [
@@ -5374,17 +5880,24 @@
    "https://en.wikipedia.org/wiki/Peerages_in_the_United_Kingdom",
    "https://www.parliament.uk/about/mps-and-lords/about-lords/lords-types/"
   ],
-  "completeness": "complete: the five ranks; female equivalents accepted. Count rejected (continental title; the British equivalent is earl)."
+  "completeness": "complete: the five ranks; female equivalents accepted. Count rejected (continental title; the British equivalent is earl). Audit Dec 2026: Lord of Parliament (the lowest rank of the Peerage of Scotland) accepted."
  },
  {
   "prompt": "A part of a church building",
   "category": "everyday life",
   "answers": [
    "Nave",
-   "Altar",
+   [
+    "Altar",
+    "Communion table",
+    "Holy table"
+   ],
    "Aisle",
    "Pulpit",
-   "Font",
+   [
+    "Font",
+    "Baptismal font"
+   ],
    "Chancel",
    "Transept",
    "Apse",
@@ -5426,7 +5939,8 @@
    [
     "Rood screen",
     "Rood",
-    "Chancel screen"
+    "Chancel screen",
+    "Rood loft"
    ],
    [
     "Lychgate",
@@ -5441,7 +5955,8 @@
     "Stained glass",
     "Stained glass window",
     "Window",
-    "Rose window"
+    "Rose window",
+    "Lancet window"
    ],
    [
     "Organ",
@@ -5560,7 +6075,18 @@
    "Pulpitum",
    "Retrochoir",
    "Bema",
-   "Iconostasis"
+   "Iconostasis",
+   "Ambo",
+   "Easter sepulchre",
+   "Hymn board",
+   [
+    "Bench end",
+    "Poppyhead"
+   ],
+   [
+    "Roof",
+    "Hammerbeam roof"
+   ]
   ],
   "reject": [
    "Minaret",
@@ -5588,7 +6114,10 @@
   "prompt": "A tax or duty in the UK today",
   "category": "everyday life",
   "answers": [
-   "Income tax",
+   [
+    "Income tax",
+    "PAYE"
+   ],
    [
     "VAT",
     "Value added tax"
@@ -5597,13 +6126,15 @@
     "National Insurance",
     "NI",
     "National Insurance contributions",
-    "NICs"
+    "NICs",
+    "Employer's National Insurance"
    ],
    "Council tax",
    [
     "Inheritance tax",
     "Death duty",
-    "Death duties"
+    "Death duties",
+    "IHT"
    ],
    [
     "Capital gains tax",
@@ -5657,7 +6188,10 @@
     "Soft drinks levy"
    ],
    "Landfill tax",
-   "Insurance premium tax",
+   [
+    "Insurance premium tax",
+    "IPT"
+   ],
    "Apprenticeship levy",
    [
     "Bank levy",
@@ -5721,7 +6255,8 @@
     "Domestic top-up tax"
    ],
    "High income child benefit charge",
-   "Dividend tax"
+   "Dividend tax",
+   "Tonnage tax"
   ],
   "reject": [
    "Poll tax",
@@ -5761,7 +6296,8 @@
    [
     "Passover",
     "Pesach",
-    "Pesah"
+    "Pesah",
+    "Feast of Unleavened Bread"
    ],
    [
     "Yom Kippur",
@@ -5770,7 +6306,9 @@
    [
     "Rosh Hashanah",
     "Rosh Hashana",
-    "Jewish New Year"
+    "Jewish New Year",
+    "Yom Teruah",
+    "Feast of Trumpets"
    ],
    "Purim",
    [
@@ -5778,7 +6316,8 @@
     "Succot",
     "Sukkos",
     "Tabernacles",
-    "Feast of Tabernacles"
+    "Feast of Tabernacles",
+    "Feast of Booths"
    ],
    [
     "Shavuot",
@@ -5793,7 +6332,8 @@
    "Shemini Atzeret",
    [
     "Tu BiShvat",
-    "Tu B'Shevat"
+    "Tu B'Shevat",
+    "New Year for Trees"
    ],
    [
     "Tisha B'Av",
@@ -5835,7 +6375,24 @@
     "Days of Awe"
    ],
    "Selichot",
-   "Yom Kippur Katan"
+   "Yom Kippur Katan",
+   [
+    "Fast of the Firstborn",
+    "Ta'anit Bechorot"
+   ],
+   "Shushan Purim",
+   "Chol HaMoed",
+   "Sigd",
+   "Mimouna",
+   [
+    "Yom Ha'atzmaut",
+    "Israel Independence Day"
+   ],
+   "Yom HaZikaron",
+   [
+    "Yom Yerushalayim",
+    "Jerusalem Day"
+   ]
   ],
   "reject": [
    "Bar mitzvah",
@@ -5860,7 +6417,7 @@
    "https://en.wikipedia.org/wiki/Jewish_holidays",
    "https://www.bbc.co.uk/religion/religions/judaism/holydays/"
   ],
-  "completeness": "complete for biblical, rabbinic and minor holy days and fasts (per Wikipedia's Jewish holidays). Ceremonies (bar mitzvah) and the Seder meal rejected. Israeli civic days not listed, to keep it non-political."
+  "completeness": "complete for biblical, rabbinic and minor holy days and fasts (per Wikipedia's Jewish holidays). Ceremonies (bar mitzvah) and the Seder meal rejected. Israeli civic days not listed, to keep it non-political. Audit Dec 2026: the modern Israeli observances listed on Wikipedia's 'Jewish holidays' page are now accepted (accepting them takes no political position)."
  },
  {
   "prompt": "A medical specialist whose title ends '-ologist'",
@@ -5869,8 +6426,16 @@
    "Cardiologist",
    "Neurologist",
    "Dermatologist",
-   "Oncologist",
-   "Radiologist",
+   [
+    "Oncologist",
+    "Radiation oncologist",
+    "Clinical oncologist",
+    "Medical oncologist"
+   ],
+   [
+    "Radiologist",
+    "Interventional radiologist"
+   ],
    [
     "Gynaecologist",
     "Gynecologist"
@@ -5896,13 +6461,19 @@
     "Anesthesiologist"
    ],
    "Audiologist",
-   "Psychologist",
+   [
+    "Psychologist",
+    "Clinical psychologist"
+   ],
    "Neonatologist",
    "Virologist",
    "Microbiologist",
    "Toxicologist",
    "Epidemiologist",
-   "Pulmonologist",
+   [
+    "Pulmonologist",
+    "Respirologist"
+   ],
    [
     "Otolaryngologist",
     "Otorhinolaryngologist"
@@ -5945,7 +6516,14 @@
    "Hematopathologist",
    "Somnologist",
    "Gynaecological oncologist",
-   "Neurotologist"
+   "Neurotologist",
+   [
+    "Clinical neurophysiologist",
+    "Neurophysiologist"
+   ],
+   "Histologist",
+   "Stomatologist",
+   "Lymphologist"
   ],
   "reject": [
    "Geologist",
@@ -5986,7 +6564,10 @@
    "Paper",
    "Cotton",
    "Leather",
-   "Linen",
+   [
+    "Linen",
+    "Fine linen"
+   ],
    "Fruit",
    "Flowers",
    "Wood",
@@ -6028,7 +6609,9 @@
     "Clocks",
     "Clock",
     "Watches"
-   ]
+   ],
+   "Salt",
+   "Amethyst"
   ],
   "reject": [
    "Titanium",
@@ -6168,7 +6751,9 @@
     "Thruppence",
     "Thrupenny bit",
     "Thruppenny bit",
-    "Joey"
+    "Joey",
+    "Brass threepence",
+    "Silver threepence"
    ],
    [
     "Sixpence",
@@ -6183,7 +6768,8 @@
     "Florin",
     "Two shillings",
     "Two bob",
-    "Two-shilling piece"
+    "Two-shilling piece",
+    "Two bob bit"
    ],
    [
     "Half crown",
@@ -6191,7 +6777,11 @@
     "Half-crown",
     "Halfcrown"
    ],
-   "Crown",
+   [
+    "Crown",
+    "Five shillings",
+    "Five bob"
+   ],
    "Double florin",
    "Sovereign",
    "Half sovereign",
@@ -6260,7 +6850,9 @@
    "Mark",
    "Euro",
    "Dime",
-   "Nickel"
+   "Nickel",
+   "Ten bob",
+   "Ten shilling note"
   ],
   "knowable": 3,
   "topShare": 0.35,
@@ -6333,7 +6925,8 @@
     "Order of the Garter",
     "Garter",
     "KG",
-    "LG"
+    "LG",
+    "Knight of the Garter"
    ],
    [
     "Order of the Thistle",
@@ -6452,7 +7045,33 @@
    [
     "King's Volunteer Reserves Medal",
     "Queen's Volunteer Reserves Medal"
-   ]
+   ],
+   "Elizabeth Emblem",
+   [
+    "Distinguished Service Medal",
+    "DSM"
+   ],
+   [
+    "Conspicuous Gallantry Medal",
+    "CGM"
+   ],
+   [
+    "Distinguished Conduct Medal",
+    "DCM"
+   ],
+   [
+    "Air Force Medal",
+    "AFM"
+   ],
+   [
+    "Coronation Medal",
+    "King's Coronation Medal"
+   ],
+   [
+    "Jubilee Medal",
+    "Platinum Jubilee Medal"
+   ],
+   "Order of the British Empire"
   ],
   "reject": [
    "PhD",
@@ -6506,7 +7125,9 @@
     "Department for Education",
     "DfE",
     "Department of Education",
-    "Education Department"
+    "Education Department",
+    "DCSF",
+    "Department for Education and Skills"
    ],
    [
     "Department of Health and Social Care",
@@ -6518,7 +7139,9 @@
    [
     "Department for Work and Pensions",
     "DWP",
-    "Department of Work and Pensions"
+    "Department of Work and Pensions",
+    "Department of Social Security",
+    "DSS"
    ],
    [
     "Ministry of Justice",
@@ -6536,14 +7159,18 @@
     "Department for Environment, Food and Rural Affairs",
     "DEFRA",
     "Department for Environment",
-    "Department of the Environment"
+    "Department of the Environment",
+    "MAFF",
+    "Ministry of Agriculture"
    ],
    [
     "Department for Energy Security and Net Zero",
     "DESNZ",
     "Department of Energy",
     "Energy Department",
-    "Department for Energy"
+    "Department for Energy",
+    "DECC",
+    "Department of Energy and Climate Change"
    ],
    [
     "Department for Business, Innovation, Science and Trade",
@@ -6559,7 +7186,9 @@
     "DIT",
     "Board of Trade",
     "Department of Business",
-    "Department for Science"
+    "Department for Science",
+    "DTI",
+    "Department of Trade and Industry"
    ],
    [
     "Department for Digital, Culture, Media and Sport",
@@ -6903,7 +7532,26 @@
    "DNP",
    "PharmD",
    "MLA",
-   "MLIS"
+   "MLIS",
+   [
+    "BCom",
+    "BComm"
+   ],
+   "BTech",
+   "BOptom",
+   "MOptom",
+   "BChD",
+   "BVMS",
+   "BScEcon",
+   "DCL",
+   "DO",
+   "DPT",
+   [
+    "MBiochem",
+    "MBioch"
+   ],
+   "MNurs",
+   "BPharm"
   ],
   "reject": [
    "GCSE",
@@ -6974,7 +7622,8 @@
     "No.1",
     "Waitrose No.1",
     "Number 1",
-    "No 1"
+    "No 1",
+    "Waitrose 1"
    ],
    [
     "Duchy Organic",
@@ -7001,8 +7650,7 @@
     "M&S Gastropub"
    ],
    "Taste the Difference Signature",
-   "Finest Signature",
-   "Co-op Gro"
+   "Finest Signature"
   ],
   "reject": [
    "Tesco Value",
@@ -7020,7 +7668,9 @@
    "Asda Price",
    "Essential Waitrose",
    "Plan",
-   "Co-op Honest Value"
+   "Co-op Honest Value",
+   "Co-op Gro",
+   "Gro"
   ],
   "knowable": 3,
   "topShare": 0.45,
@@ -7032,6 +7682,6 @@
    "https://www.asda.com/",
    "https://www.aldi.co.uk/specially-selected"
   ],
-  "completeness": "near-complete: top-tier own-label ranges of every major UK grocer (Asda's newer 'Exceptional' range and its older 'Extra Special' both accepted). Value ranges explicitly rejected."
+  "completeness": "near-complete: top-tier own-label ranges of every major UK grocer (Asda's newer 'Exceptional' range and its older 'Extra Special' both accepted). Value ranges explicitly rejected. Audit Dec 2026: Co-op Gro removed (it is Co-op's vegan range, not a premium tier)."
  }
 ]

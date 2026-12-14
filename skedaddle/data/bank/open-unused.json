@@ -12,34 +12,10 @@
     "ease": 97
   },
   {
-    "id": "open-fast-food-chain-with-uk-restaurants-2026",
-    "question": "A fast-food chain with UK restaurants (2026)",
-    "area": "brands",
-    "ease": 97
-  },
-  {
-    "id": "open-uk-supermarket-chain-trading-in-2026",
-    "question": "A UK supermarket chain (trading in 2026)",
-    "area": "everyday",
-    "ease": 97
-  },
-  {
-    "id": "open-device-made-by-apple",
-    "question": "A device made by Apple",
-    "area": "brands",
-    "ease": 97
-  },
-  {
-    "id": "open-job-in-a-hospital",
-    "question": "A job in a hospital",
-    "area": "everyday",
-    "ease": 97
-  },
-  {
-    "id": "open-brand-of-fizzy-drink",
-    "question": "A brand of fizzy drink",
-    "area": "brands",
-    "ease": 97
+    "id": "open-breakfast-cereal-sold-in-the-uk",
+    "question": "A breakfast cereal sold in the UK",
+    "area": "food",
+    "ease": 95
   },
   {
     "id": "open-breed-of-dog",
@@ -66,64 +42,22 @@
     "ease": 94
   },
   {
-    "id": "open-word-for-a-baby-animal",
-    "question": "A word for a baby animal",
-    "area": "animals",
+    "id": "open-something-youd-keep-in-a-pencil-case",
+    "question": "Something you'd keep in a pencil case",
+    "area": "wildcard",
     "ease": 94
   },
   {
-    "id": "open-part-of-a-bicycle",
-    "question": "A part of a bicycle",
-    "area": "everyday",
+    "id": "open-item-of-school-uniform",
+    "question": "An item of school uniform",
+    "area": "wildcard",
     "ease": 94
   },
   {
-    "id": "open-way-of-cooking-an-egg",
-    "question": "A way of cooking an egg",
-    "area": "food",
-    "ease": 94
-  },
-  {
-    "id": "open-kind-of-hat",
-    "question": "A kind of hat",
-    "area": "everyday",
-    "ease": 90
-  },
-  {
-    "id": "open-card-game",
-    "question": "A card game",
-    "area": "sport",
-    "ease": 90
-  },
-  {
-    "id": "open-renewable-energy-source",
-    "question": "A renewable energy source",
-    "area": "science",
-    "ease": 90
-  },
-  {
-    "id": "open-brand-of-headphones",
-    "question": "A brand of headphones",
-    "area": "brands",
-    "ease": 90
-  },
-  {
-    "id": "open-gym-exercise",
-    "question": "A gym exercise",
-    "area": "sport",
-    "ease": 90
-  },
-  {
-    "id": "open-vegetable-that-grows-underground",
-    "question": "A vegetable that grows underground",
-    "area": "food",
-    "ease": 90
-  },
-  {
-    "id": "open-piece-of-school-science-lab-equipment",
-    "question": "A piece of school science lab equipment",
-    "area": "science",
-    "ease": 90
+    "id": "open-key-on-a-computer-keyboard-besides-letters-and-numbers",
+    "question": "A key on a computer keyboard, besides letters and numbers",
+    "area": "games",
+    "ease": 91
   },
   {
     "id": "open-google-app-or-service",
@@ -144,46 +78,16 @@
     "ease": 89
   },
   {
-    "id": "open-style-of-dance",
-    "question": "A style of dance",
-    "area": "screen",
-    "ease": 88
-  },
-  {
-    "id": "open-game-played-at-childrens-parties",
-    "question": "A game played at children's parties",
-    "area": "sport",
-    "ease": 88
-  },
-  {
-    "id": "open-type-of-puzzle",
-    "question": "A type of puzzle",
-    "area": "sport",
-    "ease": 88
-  },
-  {
-    "id": "open-martial-art",
-    "question": "A martial art",
-    "area": "sport",
-    "ease": 88
-  },
-  {
-    "id": "open-star-sign-of-the-zodiac",
-    "question": "A star sign of the zodiac",
-    "area": "everyday",
-    "ease": 88
-  },
-  {
-    "id": "open-app-in-microsoft-office-or-microsoft-365",
-    "question": "An app in Microsoft Office or Microsoft 365",
-    "area": "games",
-    "ease": 88
-  },
-  {
-    "id": "open-sea-creature-with-tentacles",
-    "question": "A sea creature with tentacles",
+    "id": "open-bird-that-cant-fly",
+    "question": "A bird that can't fly",
     "area": "animals",
-    "ease": 88
+    "ease": 87
+  },
+  {
+    "id": "open-percussion-instrument",
+    "question": "A percussion instrument",
+    "area": "screen",
+    "ease": 87
   },
   {
     "id": "open-brand-of-deodorant",
@@ -192,58 +96,16 @@
     "ease": 87
   },
   {
-    "id": "open-coffee-drink-you-can-order-in-a-cafe",
-    "question": "A coffee drink you can order in a café",
-    "area": "food",
+    "id": "open-country-with-land-in-its-name",
+    "question": "A country with 'land' in its name",
+    "area": "lateral",
     "ease": 86
   },
   {
-    "id": "open-gardening-tool",
-    "question": "A gardening tool",
-    "area": "sport",
+    "id": "open-uk-seaside-town-or-resort",
+    "question": "A UK seaside town or resort",
+    "area": "places",
     "ease": 86
-  },
-  {
-    "id": "open-character-in-peppa-pig",
-    "question": "A character in Peppa Pig",
-    "area": "screen",
-    "ease": 86
-  },
-  {
-    "id": "open-japanese-food-or-dish",
-    "question": "A Japanese food or dish",
-    "area": "food",
-    "ease": 86
-  },
-  {
-    "id": "open-kind-of-house-or-home-in-the-uk",
-    "question": "A kind of house or home in the UK",
-    "area": "everyday",
-    "ease": 86
-  },
-  {
-    "id": "open-shade-of-blue",
-    "question": "A shade of blue",
-    "area": "everyday",
-    "ease": 85
-  },
-  {
-    "id": "open-period-of-history-called-the-age",
-    "question": "A period of history called 'the ___ Age'",
-    "area": "history",
-    "ease": 85
-  },
-  {
-    "id": "open-web-browser-not-a-search-engine",
-    "question": "A web browser (not a search engine)",
-    "area": "games",
-    "ease": 85
-  },
-  {
-    "id": "open-bbc-tv-channel-past-or-present",
-    "question": "A BBC TV channel, past or present",
-    "area": "everyday",
-    "ease": 85
   },
   {
     "id": "open-app-owned-by-meta",
@@ -252,40 +114,22 @@
     "ease": 83
   },
   {
-    "id": "open-character-in-despicable-me-or-minions",
-    "question": "A character in Despicable Me or Minions",
+    "id": "open-uk-bank-or-building-society",
+    "question": "A UK bank or building society",
+    "area": "everyday",
+    "ease": 83
+  },
+  {
+    "id": "open-character-in-winnie-the-pooh",
+    "question": "A character in Winnie-the-Pooh",
     "area": "screen",
     "ease": 83
   },
   {
-    "id": "open-gymnastics-move",
-    "question": "A gymnastics move",
-    "area": "sport",
-    "ease": 82
-  },
-  {
-    "id": "open-dish-on-a-uk-indian-takeaway-menu",
-    "question": "A dish on a UK Indian takeaway menu",
-    "area": "food",
-    "ease": 82
-  },
-  {
-    "id": "open-emotion-character-in-the-inside-out-films",
-    "question": "An emotion character in the Inside Out films",
+    "id": "open-character-in-despicable-me-or-minions",
+    "question": "A character in Despicable Me or Minions",
     "area": "screen",
-    "ease": 82
-  },
-  {
-    "id": "open-dish-on-a-uk-chinese-takeaway-menu",
-    "question": "A dish on a UK Chinese takeaway menu",
-    "area": "food",
-    "ease": 82
-  },
-  {
-    "id": "open-mob-in-minecraft",
-    "question": "A mob in Minecraft",
-    "area": "games",
-    "ease": 82
+    "ease": 83
   },
   {
     "id": "open-plant-based-milk",
@@ -298,60 +142,6 @@
     "question": "A 2025–26 Premier League club from London",
     "area": "lateral",
     "ease": 79
-  },
-  {
-    "id": "open-force-in-physics",
-    "question": "A force in physics",
-    "area": "science",
-    "ease": 79
-  },
-  {
-    "id": "open-type-of-warrior-from-history",
-    "question": "A type of warrior from history",
-    "area": "history",
-    "ease": 78
-  },
-  {
-    "id": "open-mr-men-or-little-miss-character",
-    "question": "A Mr. Men or Little Miss character",
-    "area": "screen",
-    "ease": 78
-  },
-  {
-    "id": "open-hand-gesture-emoji",
-    "question": "A hand-gesture emoji",
-    "area": "games",
-    "ease": 78
-  },
-  {
-    "id": "open-bird-of-prey",
-    "question": "A bird of prey",
-    "area": "animals",
-    "ease": 78
-  },
-  {
-    "id": "open-part-of-the-eye",
-    "question": "A part of the eye",
-    "area": "science",
-    "ease": 78
-  },
-  {
-    "id": "open-kind-of-bean-the-vegetable",
-    "question": "A kind of bean (the vegetable)",
-    "area": "food",
-    "ease": 78
-  },
-  {
-    "id": "open-disease-caused-by-a-virus",
-    "question": "A disease caused by a virus",
-    "area": "science",
-    "ease": 76
-  },
-  {
-    "id": "open-muscle-in-the-human-body",
-    "question": "A muscle in the human body",
-    "area": "science",
-    "ease": 76
   },
   {
     "id": "open-brand-of-shampoo",
@@ -375,6 +165,12 @@
     "id": "open-uk-national-newspaper-past-or-present",
     "question": "A UK national newspaper, past or present",
     "area": "everyday",
+    "ease": 69
+  },
+  {
+    "id": "open-river-in-the-uk",
+    "question": "A river in the UK",
+    "area": "places",
     "ease": 69
   },
   {
@@ -456,15 +252,27 @@
     "ease": 67
   },
   {
-    "id": "open-kind-of-tooth-in-the-human-mouth",
-    "question": "A kind of tooth in the human mouth",
-    "area": "science",
-    "ease": 67
-  },
-  {
     "id": "open-uk-discount-shop-chain-not-a-supermarket",
     "question": "A UK discount shop chain (not a supermarket)",
     "area": "everyday",
+    "ease": 67
+  },
+  {
+    "id": "open-kind-or-brand-of-tea",
+    "question": "A kind or brand of tea",
+    "area": "wildcard",
+    "ease": 67
+  },
+  {
+    "id": "open-part-of-a-shoe",
+    "question": "A part of a shoe",
+    "area": "wildcard",
+    "ease": 67
+  },
+  {
+    "id": "open-coffee-shop-chain-in-the-uk",
+    "question": "A coffee shop chain in the UK",
+    "area": "wildcard",
     "ease": 67
   },
   {
@@ -492,6 +300,12 @@
     "ease": 65
   },
   {
+    "id": "open-music-streaming-service",
+    "question": "A music streaming service",
+    "area": "wildcard",
+    "ease": 65
+  },
+  {
     "id": "open-kind-of-sugar",
     "question": "A kind of sugar",
     "area": "food",
@@ -502,12 +316,6 @@
     "question": "An image file format",
     "area": "games",
     "ease": 65
-  },
-  {
-    "id": "open-premier-league-stadium-in-2026-27",
-    "question": "A Premier League stadium in 2026–27",
-    "area": "sport",
-    "ease": 64
   },
   {
     "id": "open-woodwind-instrument",
@@ -522,178 +330,28 @@
     "ease": 64
   },
   {
-    "id": "open-kind-of-sausage",
-    "question": "A kind of sausage",
-    "area": "food",
-    "ease": 64
-  },
-  {
-    "id": "open-brand-of-bottled-water",
-    "question": "A brand of bottled water",
-    "area": "brands",
-    "ease": 64
-  },
-  {
-    "id": "open-job-title-ending-in-ician",
-    "question": "A job title ending in '-ician'",
-    "area": "everyday",
-    "ease": 63
-  },
-  {
-    "id": "open-kind-of-rice-the-grain-not-a-dish",
-    "question": "A kind of rice (the grain, not a dish)",
-    "area": "food",
-    "ease": 63
-  },
-  {
-    "id": "open-salad-leaf",
-    "question": "A salad leaf",
-    "area": "food",
-    "ease": 63
-  },
-  {
-    "id": "open-uk-charity-with-shops-on-the-high-street",
-    "question": "A UK charity with shops on the high street",
-    "area": "everyday",
-    "ease": 62
-  },
-  {
-    "id": "open-spanish-dish-or-food",
-    "question": "A Spanish dish or food",
-    "area": "food",
-    "ease": 62
-  },
-  {
-    "id": "open-uk-shop-chain-with-and-in-its-name",
-    "question": "A UK shop chain with '&' in its name",
-    "area": "everyday",
-    "ease": 62
-  },
-  {
-    "id": "open-fashion-brand-from-italy",
-    "question": "A fashion brand from Italy",
-    "area": "brands",
-    "ease": 62
-  },
-  {
-    "id": "open-seabird",
-    "question": "A seabird",
-    "area": "animals",
-    "ease": 61
-  },
-  {
-    "id": "open-brand-of-pen",
-    "question": "A brand of pen",
-    "area": "brands",
-    "ease": 57
-  },
-  {
-    "id": "open-type-of-electromagnetic-wave",
-    "question": "A type of electromagnetic wave",
-    "area": "science",
-    "ease": 57
-  },
-  {
-    "id": "open-nickname-of-a-premier-league-club-in-2026-27",
-    "question": "A nickname of a Premier League club in 2026–27",
+    "id": "open-sport-at-the-2026-commonwealth-games-in-glasgow",
+    "question": "A sport at the 2026 Commonwealth Games in Glasgow",
     "area": "sport",
-    "ease": 57
+    "ease": 58
   },
   {
-    "id": "open-car-model-made-by-ford",
-    "question": "A car model made by Ford",
-    "area": "brands",
-    "ease": 56
+    "id": "open-method-of-separating-a-mixture",
+    "question": "A method of separating a mixture",
+    "area": "science",
+    "ease": 54
   },
   {
-    "id": "open-kind-of-flour",
-    "question": "A kind of flour",
-    "area": "food",
-    "ease": 56
+    "id": "open-mainline-railway-terminus-in-london",
+    "question": "A mainline railway terminus in London",
+    "area": "everyday",
+    "ease": 49
   },
   {
-    "id": "open-fashion-brand-from-france",
-    "question": "A fashion brand from France",
-    "area": "brands",
-    "ease": 56
-  },
-  {
-    "id": "open-hero-of-greek-myth",
-    "question": "A hero of Greek myth",
+    "id": "open-god-or-goddess-of-ancient-egypt",
+    "question": "A god or goddess of ancient Egypt",
     "area": "history",
-    "ease": 56
-  },
-  {
-    "id": "open-make-of-motorbike",
-    "question": "A make of motorbike",
-    "area": "brands",
-    "ease": 56
-  },
-  {
-    "id": "open-member-of-the-sidemen",
-    "question": "A member of the Sidemen",
-    "area": "games",
-    "ease": 56
-  },
-  {
-    "id": "open-japanese-video-game-company",
-    "question": "A Japanese video game company",
-    "area": "games",
-    "ease": 56
-  },
-  {
-    "id": "open-football-skill-move",
-    "question": "A football skill move",
-    "area": "sport",
-    "ease": 53
-  },
-  {
-    "id": "open-tax-or-duty-in-the-uk-today",
-    "question": "A tax or duty in the UK today",
-    "area": "everyday",
-    "ease": 53
-  },
-  {
-    "id": "open-variety-of-apple",
-    "question": "A variety of apple",
-    "area": "food",
-    "ease": 53
-  },
-  {
-    "id": "open-f1-race-driver-at-the-start-of-the-2026-season",
-    "question": "An F1 race driver at the start of the 2026 season",
-    "area": "sport",
-    "ease": 53
-  },
-  {
-    "id": "open-flower-that-grows-from-a-bulb",
-    "question": "A flower that grows from a bulb",
-    "area": "animals",
-    "ease": 53
-  },
-  {
-    "id": "open-square-number-between-100-and-200",
-    "question": "A square number between 100 and 200",
-    "area": "lateral",
-    "ease": 53
-  },
-  {
-    "id": "open-kind-of-parrot",
-    "question": "A kind of parrot",
-    "area": "animals",
-    "ease": 52
-  },
-  {
-    "id": "open-prefix-used-with-metric-units",
-    "question": "A prefix used with metric units",
-    "area": "science",
-    "ease": 51
-  },
-  {
-    "id": "open-brand-of-printer",
-    "question": "A brand of printer",
-    "area": "brands",
-    "ease": 51
+    "ease": 49
   },
   {
     "id": "open-kind-of-frog-or-toad",
@@ -702,112 +360,34 @@
     "ease": 48
   },
   {
-    "id": "open-jewish-festival-or-holy-day",
-    "question": "A Jewish festival or holy day",
-    "area": "everyday",
+    "id": "open-national-park-in-the-uk",
+    "question": "A national park in the UK",
+    "area": "places",
     "ease": 48
   },
   {
-    "id": "open-team-in-the-nba",
-    "question": "A team in the NBA",
-    "area": "sport",
-    "ease": 47
+    "id": "open-stone-fruit",
+    "question": "A stone fruit",
+    "area": "food",
+    "ease": 40
   },
   {
-    "id": "open-medical-specialist-whose-title-ends-ologist",
-    "question": "A medical specialist whose title ends '-ologist'",
+    "id": "open-university-degree-by-its-letters",
+    "question": "A university degree, by its letters",
     "area": "everyday",
-    "ease": 47
+    "ease": 40
   },
   {
-    "id": "open-cue-sport",
-    "question": "A cue sport",
-    "area": "sport",
-    "ease": 47
+    "id": "open-lord-of-the-rings-character-who-isnt-a-hobbit",
+    "question": "A Lord of the Rings character who isn't a hobbit",
+    "area": "screen",
+    "ease": 40
   },
   {
-    "id": "open-korean-dish-or-food",
-    "question": "A Korean dish or food",
-    "area": "food",
-    "ease": 47
-  },
-  {
-    "id": "open-seed-people-eat-not-a-nut-bean-or-grain",
-    "question": "A seed people eat (not a nut, bean or grain)",
-    "area": "food",
-    "ease": 46
-  },
-  {
-    "id": "open-type-of-golf-club",
-    "question": "A type of golf club",
-    "area": "sport",
-    "ease": 46
-  },
-  {
-    "id": "open-watch-brand-from-switzerland",
-    "question": "A watch brand from Switzerland",
-    "area": "brands",
-    "ease": 46
-  },
-  {
-    "id": "open-kind-of-beetle",
-    "question": "A kind of beetle",
-    "area": "animals",
-    "ease": 44
-  },
-  {
-    "id": "open-video-game-series-owned-by-microsoft",
-    "question": "A video game series owned by Microsoft",
+    "id": "open-animatronic-in-fnaf-1-besides-freddy",
+    "question": "An animatronic in FNAF 1, besides Freddy",
     "area": "games",
-    "ease": 44
-  },
-  {
-    "id": "open-uk-city-with-a-one-syllable-name",
-    "question": "A UK city with a one-syllable name",
-    "area": "lateral",
-    "ease": 44
-  },
-  {
-    "id": "open-position-in-netball",
-    "question": "A position in netball",
-    "area": "sport",
-    "ease": 44
-  },
-  {
-    "id": "open-car-brand-from-france",
-    "question": "A car brand from France",
-    "area": "brands",
-    "ease": 44
-  },
-  {
-    "id": "open-vegetable-in-the-onion-family",
-    "question": "A vegetable in the onion family",
-    "area": "food",
-    "ease": 43
-  },
-  {
-    "id": "open-thai-dish",
-    "question": "A Thai dish",
-    "area": "food",
-    "ease": 43
-  },
-  {
-    "id": "open-yoga-pose",
-    "question": "A yoga pose",
-    "area": "sport",
-    "ease": 43
-  },
-  {
-    "id": "open-2025-26-premier-league-club-with-a-double-letter",
-    "question": "A 2025–26 Premier League club with a double letter",
-    "area": "lateral",
-    "ease": 43
-  },
-  {
-    "id": "open-country-with-a-double-letter-in-its-name",
-    "question": "A country with a double letter in its name",
-    "area": "lateral",
-    "ease": 42
+    "ease": 40
   },
   {
     "id": "open-power-of-2-between-100-and-10-000",
@@ -816,148 +396,58 @@
     "ease": 40
   },
   {
-    "id": "open-sportswear-brand-founded-in-the-uk",
-    "question": "A sportswear brand founded in the UK",
+    "id": "open-company-that-designs-or-makes-computer-chips",
+    "question": "A company that designs or makes computer chips",
     "area": "brands",
-    "ease": 39
+    "ease": 38
   },
   {
-    "id": "open-chemical-element-whose-name-ends-in-ine",
-    "question": "A chemical element whose name ends in '-ine'",
+    "id": "open-prime-number-between-100-and-150",
+    "question": "A prime number between 100 and 150",
     "area": "lateral",
-    "ease": 39
+    "ease": 38
   },
   {
-    "id": "open-historical-figure-known-as-the-great",
-    "question": "A historical figure known as 'the Great'",
+    "id": "open-national-capital-in-the-southern-hemisphere",
+    "question": "A national capital in the Southern Hemisphere",
+    "area": "places",
+    "ease": 34
+  },
+  {
+    "id": "open-phobia-by-its-phobia-name",
+    "question": "A phobia, by its '-phobia' name",
+    "area": "wildcard",
+    "ease": 34
+  },
+  {
+    "id": "open-type-of-sailing-ship-from-history",
+    "question": "A type of sailing ship from history",
     "area": "history",
-    "ease": 39
+    "ease": 34
   },
   {
-    "id": "open-us-state-with-a-double-letter-in-its-name",
-    "question": "A US state with a double letter in its name",
-    "area": "lateral",
-    "ease": 39
-  },
-  {
-    "id": "open-film-or-tv-series-by-aardman-animations",
-    "question": "A film or TV series by Aardman Animations",
-    "area": "screen",
-    "ease": 39
-  },
-  {
-    "id": "open-us-state-with-a-four-letter-name",
-    "question": "A US state with a four-letter name",
-    "area": "lateral",
-    "ease": 39
-  },
-  {
-    "id": "open-equestrian-sport",
-    "question": "An equestrian sport",
-    "area": "sport",
-    "ease": 37
-  },
-  {
-    "id": "open-hindu-god-or-goddess",
-    "question": "A Hindu god or goddess",
-    "area": "history",
-    "ease": 37
-  },
-  {
-    "id": "open-boxing-weight-class-below-heavyweight",
-    "question": "A boxing weight class below heavyweight",
-    "area": "sport",
-    "ease": 37
-  },
-  {
-    "id": "open-way-a-batter-can-be-out-in-cricket",
-    "question": "A way a batter can be out in cricket",
-    "area": "sport",
-    "ease": 37
-  },
-  {
-    "id": "open-impressionist-or-post-impressionist-painter",
-    "question": "An Impressionist or Post-Impressionist painter",
-    "area": "history",
-    "ease": 36
-  },
-  {
-    "id": "open-sun-god-or-goddess-from-any-mythology",
-    "question": "A sun god or goddess from any mythology",
-    "area": "history",
-    "ease": 36
-  },
-  {
-    "id": "open-kind-of-cloud",
-    "question": "A kind of cloud",
-    "area": "science",
-    "ease": 36
-  },
-  {
-    "id": "open-real-pirate-or-privateer-from-history",
-    "question": "A real pirate or privateer from history",
-    "area": "history",
-    "ease": 36
-  },
-  {
-    "id": "open-kind-of-seal",
-    "question": "A kind of seal",
+    "id": "open-kind-of-duck",
+    "question": "A kind of duck",
     "area": "animals",
-    "ease": 36
-  },
-  {
-    "id": "open-kind-of-antelope",
-    "question": "A kind of antelope",
-    "area": "animals",
-    "ease": 36
-  },
-  {
-    "id": "open-stage-in-a-stars-life-cycle",
-    "question": "A stage in a star's life cycle",
-    "area": "science",
     "ease": 33
   },
   {
-    "id": "open-minecraft-enchantment",
-    "question": "A Minecraft enchantment",
+    "id": "open-rank-of-the-british-peerage",
+    "question": "A rank of the British peerage",
+    "area": "everyday",
+    "ease": 33
+  },
+  {
+    "id": "open-town-or-city-on-the-river-thames-not-london",
+    "question": "A town or city on the River Thames, not London",
+    "area": "places",
+    "ease": 29
+  },
+  {
+    "id": "open-legend-of-zelda-game",
+    "question": "A Legend of Zelda game",
     "area": "games",
-    "ease": 33
-  },
-  {
-    "id": "open-uk-monopoly-square-with-street-in-its-name",
-    "question": "A UK Monopoly square with 'Street' in its name",
-    "area": "lateral",
-    "ease": 33
-  },
-  {
-    "id": "open-ballet",
-    "question": "A ballet",
-    "area": "screen",
-    "ease": 33
-  },
-  {
-    "id": "open-breed-of-cattle",
-    "question": "A breed of cattle",
-    "area": "animals",
-    "ease": 32
-  },
-  {
-    "id": "open-brand-of-bicycle",
-    "question": "A brand of bicycle",
-    "area": "brands",
-    "ease": 32
-  },
-  {
-    "id": "open-angry-birds-character",
-    "question": "An Angry Birds character",
-    "area": "games",
-    "ease": 32
-  },
-  {
-    "id": "open-ph-indicator",
-    "question": "A pH indicator",
-    "area": "science",
-    "ease": 32
+    "ease": 29
   },
   {
     "id": "open-three-digit-cube-number",
@@ -978,112 +468,22 @@
     "ease": 28
   },
   {
-    "id": "open-member-of-bts",
-    "question": "A member of BTS",
-    "area": "screen",
-    "ease": 28
-  },
-  {
     "id": "open-kong-in-donkey-kong-games-besides-donkey-kong",
     "question": "A Kong in Donkey Kong games, besides Donkey Kong",
     "area": "games",
     "ease": 28
   },
   {
-    "id": "open-element-whose-symbol-and-name-start-differently",
-    "question": "An element whose symbol and name start differently",
-    "area": "science",
-    "ease": 27
-  },
-  {
-    "id": "open-simple-machine",
-    "question": "A simple machine",
-    "area": "science",
-    "ease": 27
-  },
-  {
-    "id": "open-logic-gate",
-    "question": "A logic gate",
-    "area": "games",
-    "ease": 27
-  },
-  {
-    "id": "open-james-bond-film-with-a-one-word-title",
-    "question": "A James Bond film with a one-word title",
-    "area": "lateral",
-    "ease": 27
-  },
-  {
-    "id": "open-monarch-of-scotland-before-1707",
-    "question": "A monarch of Scotland before 1707",
-    "area": "history",
-    "ease": 26
-  },
-  {
-    "id": "open-brand-of-tennis-racket",
-    "question": "A brand of tennis racket",
-    "area": "brands",
-    "ease": 23
-  },
-  {
-    "id": "open-record-label",
-    "question": "A record label",
+    "id": "open-italian-tempo-marking-in-music",
+    "question": "An Italian tempo marking in music",
     "area": "screen",
-    "ease": 22
+    "ease": 14
   },
   {
-    "id": "open-game-series-made-by-valve",
-    "question": "A game series made by Valve",
-    "area": "games",
-    "ease": 22
-  },
-  {
-    "id": "open-uk-supermarkets-premium-own-brand-range",
-    "question": "A UK supermarket's premium own-brand range",
-    "area": "everyday",
-    "ease": 22
-  },
-  {
-    "id": "open-car-brand-owned-by-a-chinese-company-2026",
-    "question": "A car brand owned by a Chinese company (2026)",
-    "area": "brands",
-    "ease": 21
-  },
-  {
-    "id": "open-android-version-named-after-a-sweet-treat",
-    "question": "An Android version named after a sweet treat",
-    "area": "games",
-    "ease": 21
-  },
-  {
-    "id": "open-london-tube-station-with-a-colour-in-its-name",
-    "question": "A London Tube station with a colour in its name",
-    "area": "lateral",
-    "ease": 21
-  },
-  {
-    "id": "open-flatfish",
-    "question": "A flatfish",
+    "id": "open-breed-of-sheep",
+    "question": "A breed of sheep",
     "area": "animals",
-    "ease": 21
-  },
-  {
-    "id": "open-pre-decimal-british-coin-other-than-the-penny",
-    "question": "A pre-decimal British coin other than the penny",
-    "area": "everyday",
-    "ease": 21
-  },
-  {
-    "id": "open-viking-leader-real-or-from-the-sagas",
-    "question": "A Viking leader, real or from the sagas",
-    "area": "history",
-    "ease": 21
-  },
-  {
-    "id": "open-british-butterfly",
-    "question": "A British butterfly",
-    "area": "animals",
-    "ease": 18
+    "ease": 13
   },
   {
     "id": "open-element-named-after-a-place-on-earth",

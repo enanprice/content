@@ -117,7 +117,16 @@
       "Shapers",
       "Tangy Toms",
       "Hoops",
-      "Doritos Dippers"
+      "Doritos Dippers",
+      [
+        "Snaps",
+        "Walkers Snaps"
+      ],
+      [
+        "Pop Works",
+        "Popworks"
+      ],
+      "Thai Bites"
     ],
     "reject": [
       "Mini Cheddars",
@@ -290,6 +299,24 @@
       [
         "Tinny",
         "Tin Toy"
+      ],
+      "Snappy",
+      "Mr. Mike",
+      "Legs",
+      "Roller Bob",
+      "Jingle Joe",
+      [
+        "Evil Dr. Porkchop",
+        "Dr. Porkchop"
+      ],
+      "One-Eyed Bart",
+      "Mrs. Nesbitt",
+      "Daisy",
+      "Dragon",
+      "Sox",
+      [
+        "Izzy Hawthorne",
+        "Izzy"
       ]
     ],
     "reject": [
@@ -466,7 +493,8 @@
       "Mouse",
       [
         "Wood mouse",
-        "Field mouse"
+        "Field mouse",
+        "Long-tailed field mouse"
       ],
       "House mouse",
       "Harvest mouse",
@@ -517,7 +545,8 @@
       [
         "Pipistrelle",
         "Common pipistrelle",
-        "Soprano pipistrelle"
+        "Soprano pipistrelle",
+        "Nathusius' pipistrelle"
       ],
       "Noctule",
       [
@@ -527,7 +556,8 @@
       ],
       [
         "Long-eared bat",
-        "Brown long-eared bat"
+        "Brown long-eared bat",
+        "Grey long-eared bat"
       ],
       "Daubenton's bat",
       "Natterer's bat",
@@ -600,7 +630,8 @@
       ],
       "Sei whale",
       "Bottlenose whale",
-      "Beaked whale"
+      "Beaked whale",
+      "Alcathoe bat"
     ],
     "reject": [
       "Wolf",
@@ -645,7 +676,10 @@
         "Three UK"
       ],
       "VodafoneThree",
-      "giffgaff",
+      [
+        "giffgaff",
+        "Giff Gaff"
+      ],
       "Tesco Mobile",
       "Sky Mobile",
       "Virgin Mobile",
@@ -766,12 +800,18 @@
         "Barcode reader"
       ],
       "Trackball",
-      "Sensor",
+      [
+        "Sensor",
+        "Temperature sensor",
+        "Accelerometer",
+        "Gyroscope"
+      ],
       [
         "Card reader",
         "Chip and PIN",
         "Chip and PIN reader",
-        "Magnetic stripe reader"
+        "Magnetic stripe reader",
+        "Smart card reader"
       ],
       [
         "QR code scanner",
@@ -800,13 +840,21 @@
         "Magnetic ink character reader"
       ],
       "Motion sensor",
-      "VR controller",
+      [
+        "VR controller",
+        "Motion controller",
+        "VR headset"
+      ],
       "Kinect",
       [
         "Steering wheel",
         "Racing wheel"
       ],
-      "Pedals",
+      [
+        "Pedals",
+        "Foot pedal",
+        "Foot mouse"
+      ],
       "Dance mat",
       [
         "Keypad",
@@ -830,7 +878,17 @@
         "Interactive whiteboard",
         "Smartboard"
       ],
-      "Headset"
+      "Headset",
+      "Braille keyboard",
+      "Concept keyboard",
+      [
+        "Sip-and-puff switch",
+        "Puff-suck switch",
+        "Sip and puff"
+      ],
+      "3D scanner",
+      "Balance board",
+      "Guitar controller"
     ],
     "reject": [
       "Monitor",
@@ -1001,6 +1059,16 @@
       [
         "Lycaon",
         "Werewolf"
+      ],
+      "Crommyonian Sow",
+      [
+        "Ismenian dragon",
+        "Dragon of Thebes"
+      ],
+      "Laestrygonians",
+      [
+        "Campe",
+        "Kampe"
       ]
     ],
     "reject": [
@@ -1072,7 +1140,9 @@
         "Blue-tongued skink",
         "Blue-tongue",
         "Fire skink",
-        "Shingleback"
+        "Shingleback",
+        "Blue-tongued lizard",
+        "Sleepy lizard"
       ],
       [
         "Slow worm",
@@ -1093,7 +1163,10 @@
         "Frilled lizard",
         "Frill-necked lizard"
       ],
-      "Thorny devil",
+      [
+        "Thorny devil",
+        "Moloch"
+      ],
       [
         "Basilisk",
         "Jesus Christ lizard"
@@ -1155,7 +1228,16 @@
       "Lacertid",
       "Mosasaur",
       "Megalania",
-      "Dragon lizard"
+      "Dragon lizard",
+      "Sungazer",
+      "Perentie",
+      "Crocodile skink",
+      "Galliwasp",
+      [
+        "Spiny-tailed iguana",
+        "Ctenosaur"
+      ],
+      "Leopard lizard"
     ],
     "reject": [
       "Crocodile",
@@ -1213,7 +1295,10 @@
         "West Yorkshire",
         "East Riding of Yorkshire"
       ],
-      "Huntingdonshire"
+      "Huntingdonshire",
+      "Devonshire",
+      "Dorsetshire",
+      "Somersetshire"
     ],
     "reject": [
       "Aberdeenshire",
@@ -1429,7 +1514,9 @@
       ],
       [
         "Space",
-        "Lego Space"
+        "Lego Space",
+        "Classic Space",
+        "Lego Classic Space"
       ],
       [
         "Sports",
@@ -1465,7 +1552,9 @@
       ],
       [
         "Wild West",
-        "Lego Wild West"
+        "Lego Wild West",
+        "Western",
+        "Lego Western"
       ],
       [
         "World Racers",
@@ -1614,7 +1703,10 @@
       ],
       [
         "Harry Potter",
-        "Lego Harry Potter"
+        "Lego Harry Potter",
+        "Wizarding World",
+        "Lego Wizarding World",
+        "Fantastic Beasts"
       ],
       [
         "Horizon",
@@ -1770,7 +1862,9 @@
       ],
       [
         "Minifigures",
-        "Lego Minifigures"
+        "Lego Minifigures",
+        "Collectible Minifigures",
+        "CMF"
       ],
       [
         "Monkie Kid",
@@ -1792,6 +1886,92 @@
       [
         "Toy Story",
         "Lego Toy Story"
+      ],
+      [
+        "Town",
+        "Lego Town"
+      ],
+      [
+        "Trains",
+        "Lego Trains"
+      ],
+      [
+        "Scala",
+        "Lego Scala"
+      ],
+      [
+        "Paradisa",
+        "Lego Paradisa"
+      ],
+      [
+        "Galaxy Squad",
+        "Lego Galaxy Squad"
+      ],
+      [
+        "Alien Conquest",
+        "Lego Alien Conquest"
+      ],
+      [
+        "Space Police",
+        "Lego Space Police"
+      ],
+      [
+        "Mars Mission",
+        "Lego Mars Mission"
+      ],
+      [
+        "Life on Mars",
+        "Lego Life on Mars"
+      ],
+      [
+        "Blacktron",
+        "Lego Blacktron"
+      ],
+      [
+        "Ice Planet",
+        "Lego Ice Planet",
+        "Ice Planet 2002"
+      ],
+      [
+        "M-Tron",
+        "Lego M-Tron"
+      ],
+      [
+        "Kingdoms",
+        "Lego Kingdoms"
+      ],
+      [
+        "Knights' Kingdom",
+        "Lego Knights' Kingdom"
+      ],
+      [
+        "Model Team",
+        "Lego Model Team"
+      ],
+      [
+        "Modular Buildings",
+        "Lego Modular Buildings",
+        "Modulars"
+      ],
+      [
+        "Seasonal",
+        "Lego Seasonal"
+      ],
+      [
+        "Primo",
+        "Lego Primo"
+      ],
+      [
+        "Explore",
+        "Lego Explore"
+      ],
+      [
+        "Factory",
+        "Lego Factory"
+      ],
+      [
+        "Bricks & More",
+        "Lego Bricks & More"
       ]
     ],
     "reject": [
@@ -1880,7 +2060,17 @@
       "The Paper Dolls",
       "The Pearls",
       "The Raincoats",
-      "Girlschool"
+      "Girlschool",
+      "The Belle Stars",
+      "The Mo-Dettes",
+      "Savages",
+      "The Big Moon",
+      "Dream Wife",
+      "Honeyblood",
+      "Big Joanie",
+      "The Tuts",
+      "Nova Twins",
+      "The Staves"
     ],
     "reject": [
       "Blackpink",
@@ -2321,10 +2511,17 @@
     "question": "A part of a church building",
     "answers": [
       "Nave",
-      "Altar",
+      [
+        "Altar",
+        "Communion table",
+        "Holy table"
+      ],
       "Aisle",
       "Pulpit",
-      "Font",
+      [
+        "Font",
+        "Baptismal font"
+      ],
       "Chancel",
       "Transept",
       "Apse",
@@ -2366,7 +2563,8 @@
       [
         "Rood screen",
         "Rood",
-        "Chancel screen"
+        "Chancel screen",
+        "Rood loft"
       ],
       [
         "Lychgate",
@@ -2381,7 +2579,8 @@
         "Stained glass",
         "Stained glass window",
         "Window",
-        "Rose window"
+        "Rose window",
+        "Lancet window"
       ],
       [
         "Organ",
@@ -2500,7 +2699,18 @@
       "Pulpitum",
       "Retrochoir",
       "Bema",
-      "Iconostasis"
+      "Iconostasis",
+      "Ambo",
+      "Easter sepulchre",
+      "Hymn board",
+      [
+        "Bench end",
+        "Poppyhead"
+      ],
+      [
+        "Roof",
+        "Hammerbeam roof"
+      ]
     ],
     "reject": [
       "Minaret",
@@ -2584,7 +2794,10 @@
         "Rutilated quartz",
         "Clear quartz"
       ],
-      "Tiger's eye",
+      [
+        "Tiger's eye",
+        "Tigers eye"
+      ],
       "Malachite",
       "Obsidian",
       [
@@ -2703,7 +2916,10 @@
         "Red imported fire ant"
       ],
       "Bullet ant",
-      "Army ant",
+      [
+        "Army ant",
+        "Soldier ant"
+      ],
       [
         "Driver ant",
         "Safari ant",
@@ -2777,7 +2993,11 @@
       ],
       "Desert ant",
       "Velvet tree ant",
-      "Ponerine ant"
+      "Ponerine ant",
+      "Meat ant",
+      "Green-head ant",
+      "Amazon ant",
+      "Cornfield ant"
     ],
     "reject": [
       "Termite",
@@ -2818,7 +3038,9 @@
         "Pâte sucrée",
         "Pâte brisée",
         "Pâte sablée",
-        "Sablé"
+        "Sablé",
+        "Sweet pastry",
+        "Flan pastry"
       ],
       [
         "Filo",
@@ -2986,7 +3208,8 @@
         "Order of the Garter",
         "Garter",
         "KG",
-        "LG"
+        "LG",
+        "Knight of the Garter"
       ],
       [
         "Order of the Thistle",
@@ -3105,7 +3328,33 @@
       [
         "King's Volunteer Reserves Medal",
         "Queen's Volunteer Reserves Medal"
-      ]
+      ],
+      "Elizabeth Emblem",
+      [
+        "Distinguished Service Medal",
+        "DSM"
+      ],
+      [
+        "Conspicuous Gallantry Medal",
+        "CGM"
+      ],
+      [
+        "Distinguished Conduct Medal",
+        "DCM"
+      ],
+      [
+        "Air Force Medal",
+        "AFM"
+      ],
+      [
+        "Coronation Medal",
+        "King's Coronation Medal"
+      ],
+      [
+        "Jubilee Medal",
+        "Platinum Jubilee Medal"
+      ],
+      "Order of the British Empire"
     ],
     "reject": [
       "PhD",
@@ -3193,7 +3442,11 @@
       ],
       "Mei and the Kittenbus",
       "On Your Mark",
-      "Boro the Caterpillar"
+      "Boro the Caterpillar",
+      [
+        "Zen – Grogu and Dust Bunnies",
+        "Grogu and Dust Bunnies"
+      ]
     ],
     "reject": [
       "Akira",

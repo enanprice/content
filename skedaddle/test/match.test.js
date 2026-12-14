@@ -95,3 +95,19 @@ test("kinder autocorrect: sound-alike spellings, swaps, extra words and short fo
   yes({ question: "A fruit", answers: ["Strawberry", "Blueberry", "Tomato"] }, "strawberries", "blueberries", "tomatoes");
   nah({ question: "A monarch", answers: ["Henry VIII"] }, "Henry VII", "Henry IX");
 });
+
+test("number answers keep their text aliases; irregular plurals, battles, castles and maker names", async () => {
+  const { judgeAny } = await import("../shared/match.js");
+  const yes = (q, ...ins) => ins.forEach(i => assert.equal(judgeAny(i, q).correct, true, `"${i}" should count`));
+  const nah = (q, ...ins) => ins.forEach(i => assert.equal(judgeAny(i, q).correct, false, `"${i}" should not count`));
+  const st = { question: "A character in Stranger Things", answers: [["Eleven", "El", "Jane Hopper"], "Mike Wheeler"] };
+  yes(st, "Eleven", "11", "El", "Jane Hopper", "jane hoper");
+  nah(st, "12", "Twelve", "Elf");
+  yes({ question: "A skateboard trick", answers: [["180", "One-eighty"], "Ollie"] }, "180", "one eighty", "one-eighty");
+  nah({ question: "A skateboard trick", answers: [["180", "One-eighty"], "Ollie"] }, "18", "810");
+  yes({ question: "An animal in Aesop's fables", answers: ["Mouse", "Goose", "Wolf", "Ox"] }, "mice", "geese", "wolves", "oxen");
+  yes({ question: "A battle of the English Civil War", answers: ["Naseby", "Battle of Marston Moor"] }, "Battle of Naseby", "Marston Moor", "battle of marston moor");
+  yes({ question: "A castle Edward I built in Wales", answers: ["Conwy Castle", "Harlech"] }, "Conwy", "Harlech Castle");
+  yes({ question: "A Ford model", answers: ["Fiesta", "Focus", "Mondeo"] }, "Ford Fiesta", "ford focus", "Fiesta");
+  nah({ question: "A Ford model", answers: ["Fiesta", "Focus", "Mondeo"] }, "Ford", "Vauxhall Corsa");
+});
