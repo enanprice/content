@@ -275,6 +275,12 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 - Checked in a browser: index, about, privacy and answers contact no host but the site itself and the game server.
 - The privacy policy no longer lists Google, and says so.
 
+## 18e. Tip button (14 December)
+
+- Daily results show "Enjoyed today's run? Buy the explorer a coffee" under Copy result. It's a plain link to the owner's Ko-fi page, not Ko-fi's widget script, so nothing from Ko-fi loads unless a player taps it. Not shown on practice runs or the demo build.
+- Set `TIP_URL` in `shared/config.js` to the Ko-fi page (`https://ko-fi.com/<name>`). While it's empty, or anything other than a ko-fi.com page, the button stays hidden.
+- The privacy policy mentions the link and Ko-fi's own policy.
+
 ## 19. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.

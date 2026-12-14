@@ -6,7 +6,7 @@
 //
 // The server owns the clock. The countdown on screen is only a display of the server's
 // remaining time; when it hits zero we ask the server what happened.
-import { GAME_NAME, GAME_TAGLINE, CONFIG } from "../shared/config.js";
+import { GAME_NAME, GAME_TAGLINE, CONFIG, TIP_URL } from "../shared/config.js";
 import { normalize } from "../shared/match.js";
 import { londonDate, addDays } from "../shared/date.js";
 import { connect, practice as makePractice } from "./api.js";
@@ -461,6 +461,10 @@ async function showResults(run) {
   $("share-block").hidden = practice;
   $("sharebox").hidden = true;
   $("stats-block").hidden = practice;
+  // Tip jar: daily results only, and only once the owner has set a real Ko-fi link.
+  const tip = /^https:\/\/ko-fi\.com\/[\w-]+\/?$/.test(TIP_URL) && !practice && game.daily.mode !== "demo";
+  $("tip").hidden = !tip;
+  if (tip) $("tip-link").href = TIP_URL;
   // A leaderboard needs the game server: the demo only knows this device's runs, so it shows none.
   $("board-block").hidden = practice || game.daily.mode === "demo";
   $("practice").hidden = practice;

@@ -1,6 +1,8 @@
 // SKEDADDLE: every tunable value in one place. Shared by the server, the client and the tests.
 export const GAME_NAME = "SKEDADDLE";
 export const GAME_TAGLINE = "20 questions. One boulder. One run a day.";
+// The owner's Ko-fi page, e.g. "https://ko-fi.com/yourname". Empty hides the tip button.
+export const TIP_URL = "";
 
 export const CONFIG = Object.freeze({
   ROUNDS: 20,
