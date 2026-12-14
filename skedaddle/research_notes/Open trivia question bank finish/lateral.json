@@ -1,0 +1,1685 @@
+[
+ {
+  "prompt": "A country with 'land' in its name",
+  "category": "places",
+  "answers": [
+   "Swaziland",
+   "Finland",
+   "Iceland",
+   [
+    "Ireland",
+    "Republic of Ireland"
+   ],
+   "Marshall Islands",
+   [
+    "Netherlands",
+    "Holland"
+   ],
+   "New Zealand",
+   "Poland",
+   "Solomon Islands",
+   "Switzerland",
+   "Thailand",
+   "England",
+   "Scotland",
+   "Northern Ireland"
+  ],
+  "reject": [
+   "Greenland",
+   "Somaliland",
+   "Lapland",
+   "Queensland",
+   "Rhineland",
+   "Maryland"
+  ],
+  "knowable": 8,
+  "topShare": 0.25,
+  "ease": 75,
+  "explanation": "Fourteen, from Poland, Finland and Thailand to New Zealand, Switzerland and the Solomon Islands (Is-LAND-s).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+   "https://www.un.org/en/about-us/member-states"
+  ],
+  "completeness": "complete",
+  "rule": "Base set: the 193 UN member states, plus the two UN observer states (Vatican City/Holy See, Palestine), Kosovo and Taiwan, plus England, Scotland, Wales and Northern Ireland (UK pupils are taught these are countries). Each country has its common English names (e.g. Czechia/Czech Republic, Ivory Coast/Cote d'Ivoire, Eswatini/Swaziland, Myanmar/Burma, Netherlands/Holland, Turkey/Turkiye, East Timor/Timor-Leste, Ireland/Republic of Ireland/Eire, United States/America). A country counts if any of those names meets the rule, and only the names that meet it are accepted. A leading 'The' is ignored. Answers: any name containing the letters 'land' (so the Marshall and Solomon Islands count; Swaziland counts as a former name of Eswatini)."
+ },
+ {
+  "prompt": "A country with a Z in its name",
+  "category": "places",
+  "answers": [
+   "Azerbaijan",
+   "Belize",
+   "Bosnia and Herzegovina",
+   "Brazil",
+   "Congo-Brazzaville",
+   [
+    "Czechia",
+    "Czech Republic"
+   ],
+   "Swaziland",
+   "Kazakhstan",
+   "Kyrgyzstan",
+   "Mozambique",
+   "New Zealand",
+   "Switzerland",
+   "Tanzania",
+   "Uzbekistan",
+   "Venezuela",
+   "Zambia",
+   "Zimbabwe"
+  ],
+  "reject": [
+   "Swiss",
+   "Zanzibar",
+   "Zaire"
+  ],
+  "knowable": 7,
+  "topShare": 0.3,
+  "ease": 62,
+  "explanation": "Seventeen, including Brazil, Zambia, Zimbabwe, New Zealand, Switzerland, Mozambique and Venezuela.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+   "https://www.un.org/en/about-us/member-states"
+  ],
+  "completeness": "complete",
+  "rule": "Base set: the 193 UN member states, plus the two UN observer states (Vatican City/Holy See, Palestine), Kosovo and Taiwan, plus England, Scotland, Wales and Northern Ireland (UK pupils are taught these are countries). Each country has its common English names (e.g. Czechia/Czech Republic, Ivory Coast/Cote d'Ivoire, Eswatini/Swaziland, Myanmar/Burma, Netherlands/Holland, Turkey/Turkiye, East Timor/Timor-Leste, Ireland/Republic of Ireland/Eire, United States/America). A country counts if any of those names meets the rule, and only the names that meet it are accepted. A leading 'The' is ignored. Answers: any accepted name containing Z (Congo-Brazzaville and Swaziland count as names)."
+ },
+ {
+  "prompt": "A country whose name has just four letters",
+  "category": "places",
+  "answers": [
+   "Chad",
+   "Cuba",
+   "Fiji",
+   "Iran",
+   "Iraq",
+   "Eire",
+   "Laos",
+   "Mali",
+   "Oman",
+   "Peru",
+   "Togo"
+  ],
+  "reject": [
+   "Guam",
+   "Niue",
+   "Wales"
+  ],
+  "knowable": 6,
+  "topShare": 0.25,
+  "ease": 50,
+  "explanation": "Chad, Cuba, Fiji, Iran, Iraq, Laos, Mali, Oman, Peru and Togo (and Eire, an old name for Ireland).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+   "https://www.un.org/en/about-us/member-states"
+  ],
+  "completeness": "complete",
+  "rule": "Base set: the 193 UN member states, plus the two UN observer states (Vatican City/Holy See, Palestine), Kosovo and Taiwan, plus England, Scotland, Wales and Northern Ireland (UK pupils are taught these are countries). Each country has its common English names (e.g. Czechia/Czech Republic, Ivory Coast/Cote d'Ivoire, Eswatini/Swaziland, Myanmar/Burma, Netherlands/Holland, Turkey/Turkiye, East Timor/Timor-Leste, Ireland/Republic of Ireland/Eire, United States/America). A country counts if any of those names meets the rule, and only the names that meet it are accepted. A leading 'The' is ignored. Count letters only, ignoring spaces/punctuation. Guam and Niue are not sovereign countries."
+ },
+ {
+  "prompt": "A country with a one-syllable name",
+  "category": "places",
+  "answers": [
+   "Chad",
+   "France",
+   "Greece",
+   "Spain",
+   "Wales",
+   "Laos"
+  ],
+  "reject": [
+   "Chile",
+   "Qatar",
+   "Iran",
+   "Iraq",
+   "Japan",
+   "Malta",
+   "Guam"
+  ],
+  "knowable": 4,
+  "topShare": 0.35,
+  "ease": 45,
+  "explanation": "France, Spain, Greece, Chad and Wales (Laos too, as most Britons say it).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+   "https://www.un.org/en/about-us/member-states"
+  ],
+  "completeness": "complete",
+  "rule": "Base set: the 193 UN member states, plus the two UN observer states (Vatican City/Holy See, Palestine), Kosovo and Taiwan, plus England, Scotland, Wales and Northern Ireland (UK pupils are taught these are countries). Each country has its common English names (e.g. Czechia/Czech Republic, Ivory Coast/Cote d'Ivoire, Eswatini/Swaziland, Myanmar/Burma, Netherlands/Holland, Turkey/Turkiye, East Timor/Timor-Leste, Ireland/Republic of Ireland/Eire, United States/America). A country counts if any of those names meets the rule, and only the names that meet it are accepted. A leading 'The' is ignored. Syllables counted by hand on every name; only clear one-syllable names (Chad, France, Greece, Spain, Wales) plus Laos, which is one syllable in common UK speech ('Lowss') and two in others, so accepted as borderline."
+ },
+ {
+  "prompt": "A country that starts and ends with the same letter",
+  "category": "places",
+  "answers": [
+   "Albania",
+   "Algeria",
+   "Andorra",
+   "Angola",
+   [
+    "Antigua and Barbuda",
+    "Antigua"
+   ],
+   "Argentina",
+   "Armenia",
+   "Australia",
+   "Austria",
+   "Central African Republic",
+   "Czech Republic",
+   "Eire",
+   [
+    "St Kitts and Nevis",
+    "Saint Kitts and Nevis"
+   ],
+   [
+    "St Vincent and the Grenadines",
+    "Saint Vincent and the Grenadines"
+   ],
+   "Seychelles",
+   "Solomon Islands",
+   "America"
+  ],
+  "reject": [
+   "Africa",
+   "Asia"
+  ],
+  "knowable": 6,
+  "topShare": 0.3,
+  "ease": 50,
+  "explanation": "Mostly A…a (Australia, Argentina, Austria, Algeria, Angola), plus Seychelles, the Solomon Islands and Czech Republic.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+   "https://www.un.org/en/about-us/member-states"
+  ],
+  "completeness": "complete",
+  "rule": "Base set: the 193 UN member states, plus the two UN observer states (Vatican City/Holy See, Palestine), Kosovo and Taiwan, plus England, Scotland, Wales and Northern Ireland (UK pupils are taught these are countries). Each country has its common English names (e.g. Czechia/Czech Republic, Ivory Coast/Cote d'Ivoire, Eswatini/Swaziland, Myanmar/Burma, Netherlands/Holland, Turkey/Turkiye, East Timor/Timor-Leste, Ireland/Republic of Ireland/Eire, United States/America). A country counts if any of those names meets the rule, and only the names that meet it are accepted. A leading 'The' is ignored. First and last letters of the name (letters only, leading 'The' ignored). America counts as a common name for the USA."
+ },
+ {
+  "prompt": "A country with a double letter in its name",
+  "category": "places",
+  "answers": [
+   "Andorra",
+   "Cameroon",
+   "Congo-Brazzaville",
+   "Greece",
+   "Guinea-Bissau",
+   "Marshall Islands",
+   "Morocco",
+   "Holland",
+   "Philippines",
+   "Russia",
+   [
+    "St Kitts and Nevis",
+    "Saint Kitts and Nevis"
+   ],
+   "Seychelles",
+   "Sierra Leone",
+   "Holy See"
+  ],
+  "reject": [
+   "Mississippi",
+   "Tennessee",
+   "Sweden"
+  ],
+  "knowable": 4,
+  "topShare": 0.3,
+  "ease": 28,
+  "explanation": "Russia, Greece, Morocco, the Philippines, Cameroon, Andorra and Sierra Leone all have one.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+   "https://www.un.org/en/about-us/member-states"
+  ],
+  "completeness": "complete",
+  "rule": "Base set: the 193 UN member states, plus the two UN observer states (Vatican City/Holy See, Palestine), Kosovo and Taiwan, plus England, Scotland, Wales and Northern Ireland (UK pupils are taught these are countries). Each country has its common English names (e.g. Czechia/Czech Republic, Ivory Coast/Cote d'Ivoire, Eswatini/Swaziland, Myanmar/Burma, Netherlands/Holland, Turkey/Turkiye, East Timor/Timor-Leste, Ireland/Republic of Ireland/Eire, United States/America). A country counts if any of those names meets the rule, and only the names that meet it are accepted. A leading 'The' is ignored. The same letter twice in a row within one word (so 'East Timor' does not count across the space). Holland and Holy See count as names of the Netherlands and Vatican City."
+ },
+ {
+  "prompt": "A country whose name contains another country's",
+  "category": "places",
+  "answers": [
+   [
+    "Nigeria"
+   ],
+   [
+    "Romania"
+   ],
+   [
+    "Somalia"
+   ],
+   [
+    "South Sudan"
+   ],
+   [
+    "Equatorial Guinea"
+   ],
+   [
+    "Guinea-Bissau"
+   ],
+   [
+    "Papua New Guinea"
+   ],
+   [
+    "Dominican Republic"
+   ],
+   [
+    "DR Congo",
+    "Democratic Republic of the Congo",
+    "DRC",
+    "Congo-Kinshasa"
+   ],
+   [
+    "Northern Ireland"
+   ]
+  ],
+  "reject": [
+   "Niger",
+   "Oman",
+   "Mali",
+   "Sudan",
+   "Guinea",
+   "Dominica",
+   "Congo",
+   "Ireland",
+   "South Korea",
+   "North Korea",
+   "South Africa",
+   "Central African Republic"
+  ],
+  "knowable": 3,
+  "topShare": 0.35,
+  "ease": 18,
+  "explanation": "Nigeria hides Niger, Romania hides Oman, Somalia hides Mali, and there's Papua New Guinea, South Sudan and the Dominican Republic.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+   "https://www.un.org/en/about-us/member-states"
+  ],
+  "completeness": "complete",
+  "rule": "Base set: the 193 UN member states, plus the two UN observer states (Vatican City/Holy See, Palestine), Kosovo and Taiwan, plus England, Scotland, Wales and Northern Ireland (UK pupils are taught these are countries). Each country has its common English names (e.g. Czechia/Czech Republic, Ivory Coast/Cote d'Ivoire, Eswatini/Swaziland, Myanmar/Burma, Netherlands/Holland, Turkey/Turkiye, East Timor/Timor-Leste, Ireland/Republic of Ireland/Eire, United States/America). A country counts if any of those names meets the rule, and only the names that meet it are accepted. A leading 'The' is ignored. Script checked every name against every other country's names (4+ letters, so 'US' inside 'Russia' doesn't count). Answer is the longer name; 'Korea' alone is not a country."
+ },
+ {
+  "prompt": "A national capital with a one-syllable name",
+  "category": "places",
+  "answers": [
+   "Rome",
+   "Prague",
+   "Bern",
+   "Seoul",
+   "Minsk",
+   [
+    "Kyiv",
+    "Kiev"
+   ]
+  ],
+  "reject": [
+   "Bonn",
+   "Riga",
+   "Oslo",
+   "Doha",
+   "Baku",
+   "Lima",
+   "Paris"
+  ],
+  "knowable": 3,
+  "topShare": 0.5,
+  "ease": 30,
+  "explanation": "Rome, Prague, Bern, Seoul, Minsk and Kyiv.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_capitals"
+  ],
+  "completeness": "complete",
+  "rule": "Capitals of the same country set as above (UN 193 + observers + Kosovo, Taiwan + UK nations). Syllables counted by hand; Seoul ('sole') and Kyiv ('keev') are accepted as one syllable in common UK speech. Bern accepted though Switzerland calls it its 'federal city'."
+ },
+ {
+  "prompt": "A US state with a two-word name",
+  "category": "places",
+  "answers": [
+   "New Hampshire",
+   "New Jersey",
+   "New Mexico",
+   "New York",
+   "North Carolina",
+   "North Dakota",
+   "Rhode Island",
+   "South Carolina",
+   "South Dakota",
+   "West Virginia"
+  ],
+  "reject": [
+   "Washington DC",
+   "Puerto Rico",
+   "New England",
+   "New Orleans"
+  ],
+  "knowable": 5,
+  "topShare": 0.5,
+  "ease": 65,
+  "explanation": "Ten: New York, New Jersey, New Mexico, New Hampshire, North and South Carolina, North and South Dakota, Rhode Island and West Virginia.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S._state"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over the 50 states."
+ },
+ {
+  "prompt": "A US state with a four-letter name",
+  "category": "places",
+  "answers": [
+   "Iowa",
+   "Ohio",
+   "Utah"
+  ],
+  "reject": [
+   "Guam",
+   "Maine",
+   "Texas",
+   "Idaho"
+  ],
+  "knowable": 3,
+  "topShare": 0.5,
+  "ease": 30,
+  "explanation": "Just three: Iowa, Ohio and Utah.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S._state"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over the 50 states."
+ },
+ {
+  "prompt": "A US state with a double letter in its name",
+  "category": "places",
+  "answers": [
+   "Connecticut",
+   "Hawaii",
+   "Illinois",
+   "Massachusetts",
+   "Minnesota",
+   "Mississippi",
+   "Missouri",
+   "Pennsylvania",
+   "Tennessee"
+  ],
+  "reject": [
+   "Oregon",
+   "Georgia"
+  ],
+  "knowable": 4,
+  "topShare": 0.45,
+  "ease": 35,
+  "explanation": "Mississippi, Tennessee, Massachusetts, Missouri, Connecticut, Hawaii, Illinois, Minnesota and Pennsylvania.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S._state"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical: same letter twice in a row within a word."
+ },
+ {
+  "prompt": "A US state that starts and ends with the same letter",
+  "category": "places",
+  "answers": [
+   "Alabama",
+   "Alaska",
+   "Arizona",
+   "Ohio"
+  ],
+  "reject": [
+   "Arkansas",
+   "Indiana",
+   "Oklahoma",
+   "Georgia",
+   "Kansas"
+  ],
+  "knowable": 3,
+  "topShare": 0.35,
+  "ease": 30,
+  "explanation": "Just four: Alabama, Alaska, Arizona and Ohio.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S._state"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over the 50 states."
+ },
+ {
+  "prompt": "A chemical element whose name ends in '-on'",
+  "category": "science",
+  "answers": [
+   "Boron",
+   "Carbon",
+   "Neon",
+   "Silicon",
+   "Argon",
+   "Iron",
+   "Krypton",
+   "Xenon",
+   "Radon",
+   "Oganesson"
+  ],
+  "reject": [
+   "Nitrogen",
+   "Oxygen",
+   "Hydrogen",
+   "Silver"
+  ],
+  "knowable": 5,
+  "topShare": 0.35,
+  "ease": 55,
+  "explanation": "Carbon, iron, neon, argon, silicon, boron, krypton, xenon, radon and oganesson.",
+  "sources": [
+   "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "https://en.wikipedia.org/wiki/List_of_chemical_elements"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over the 118 IUPAC names (British spellings make no difference here)."
+ },
+ {
+  "prompt": "A chemical element whose name ends in '-ine'",
+  "category": "science",
+  "answers": [
+   "Fluorine",
+   "Chlorine",
+   "Bromine",
+   "Iodine",
+   "Astatine",
+   "Tennessine"
+  ],
+  "reject": [
+   "Chloride",
+   "Fluoride",
+   "Bromide",
+   "Iodide",
+   "Caffeine",
+   "Nicotine"
+  ],
+  "knowable": 3,
+  "topShare": 0.5,
+  "ease": 40,
+  "explanation": "The halogens: fluorine, chlorine, bromine, iodine, astatine and tennessine.",
+  "sources": [
+   "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "https://en.wikipedia.org/wiki/List_of_chemical_elements"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over the 118 IUPAC names."
+ },
+ {
+  "prompt": "A chemical element with a four-letter name",
+  "category": "science",
+  "answers": [
+   "Neon",
+   "Iron",
+   "Zinc",
+   "Gold",
+   "Lead"
+  ],
+  "reject": [
+   "Tin",
+   "Coal",
+   "Steel",
+   "Brass"
+  ],
+  "knowable": 3,
+  "topShare": 0.35,
+  "ease": 35,
+  "explanation": "Five: iron, gold, lead, zinc and neon.",
+  "sources": [
+   "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "https://en.wikipedia.org/wiki/List_of_chemical_elements"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over the 118 IUPAC names (tin has three letters)."
+ },
+ {
+  "prompt": "An SI unit named after a scientist",
+  "category": "science",
+  "answers": [
+   [
+    "Newton"
+   ],
+   [
+    "Joule"
+   ],
+   [
+    "Watt"
+   ],
+   [
+    "Volt"
+   ],
+   [
+    "Ohm"
+   ],
+   [
+    "Hertz"
+   ],
+   [
+    "Pascal"
+   ],
+   [
+    "Ampere",
+    "Amp"
+   ],
+   [
+    "Kelvin"
+   ],
+   [
+    "Coulomb"
+   ],
+   [
+    "Farad"
+   ],
+   [
+    "Tesla"
+   ],
+   [
+    "Henry"
+   ],
+   [
+    "Weber"
+   ],
+   [
+    "Siemens"
+   ],
+   [
+    "Becquerel"
+   ],
+   [
+    "Gray"
+   ],
+   [
+    "Sievert"
+   ],
+   [
+    "Degree Celsius",
+    "Celsius"
+   ]
+  ],
+  "reject": [
+   "Decibel",
+   "Bel",
+   "Fahrenheit",
+   "Gauss",
+   "Curie",
+   "Roentgen",
+   "Metre",
+   "Gram",
+   "Mole",
+   "Calorie"
+  ],
+  "knowable": 5,
+  "topShare": 0.4,
+  "ease": 50,
+  "explanation": "Newton, joule, watt, volt, ohm, hertz and pascal, plus the ampere and kelvin.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SI_derived_unit",
+   "https://en.wikipedia.org/wiki/SI_base_unit",
+   "https://www.bipm.org/en/measurement-units"
+  ],
+  "completeness": "complete",
+  "rule": "All SI base and named derived units whose names honour a person (2 base: ampere, kelvin; 17 derived, including degree Celsius). Non-SI units named after people (gauss, curie, bel/decibel, fahrenheit) are rejected."
+ },
+ {
+  "prompt": "A square number between 100 and 200",
+  "category": "maths & logic",
+  "answers": [
+   "121",
+   "144",
+   "169",
+   "196"
+  ],
+  "reject": [
+   "100",
+   "200",
+   "225"
+  ],
+  "knowable": 3,
+  "topShare": 0.5,
+  "ease": 48,
+  "explanation": "121, 144, 169 and 196.",
+  "sources": [
+   "https://oeis.org/A000290"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical: 11² to 14² (100 and 225 lie outside)."
+ },
+ {
+  "prompt": "A prime number between 100 and 150",
+  "category": "maths & logic",
+  "answers": [
+   "101",
+   "103",
+   "107",
+   "109",
+   "113",
+   "127",
+   "131",
+   "137",
+   "139",
+   "149"
+  ],
+  "reject": [
+   "111",
+   "117",
+   "119",
+   "121",
+   "133",
+   "143",
+   "100"
+  ],
+  "knowable": 3,
+  "topShare": 0.4,
+  "ease": 30,
+  "explanation": "101, 103, 107, 109, 113, 127, 131, 137, 139 and 149.",
+  "sources": [
+   "https://oeis.org/A000040"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical primality test over 101–149."
+ },
+ {
+  "prompt": "A power of 2 between 100 and 10,000",
+  "category": "maths & logic",
+  "answers": [
+   "128",
+   "256",
+   "512",
+   "1024",
+   "2048",
+   "4096",
+   "8192"
+  ],
+  "reject": [
+   "100",
+   "1000",
+   "10000",
+   "64",
+   "16384"
+  ],
+  "knowable": 3,
+  "topShare": 0.35,
+  "ease": 30,
+  "explanation": "128, 256, 512, 1024, 2048, 4096 and 8192.",
+  "sources": [
+   "https://oeis.org/A000079"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical: 2^7 to 2^13."
+ },
+ {
+  "prompt": "A two-digit prime that's still prime reversed",
+  "category": "maths & logic",
+  "answers": [
+   "11",
+   "13",
+   "17",
+   "31",
+   "37",
+   "71",
+   "73",
+   "79",
+   "97"
+  ],
+  "reject": [
+   "19",
+   "23",
+   "29",
+   "41",
+   "43",
+   "47",
+   "53",
+   "59",
+   "61",
+   "67",
+   "83",
+   "89"
+  ],
+  "knowable": 4,
+  "topShare": 0.35,
+  "ease": 45,
+  "explanation": "11, 13, 17, 31, 37, 71, 73, 79 and 97 (19 fails: 91 is 7 × 13).",
+  "sources": [
+   "https://oeis.org/A007500"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical: two-digit primes whose digit-reversal is also prime (11 counts: it reverses to itself)."
+ },
+ {
+  "prompt": "A number under 100 with exactly three factors",
+  "category": "maths & logic",
+  "answers": [
+   "4",
+   "9",
+   "25",
+   "49"
+  ],
+  "reject": [
+   "1",
+   "2",
+   "3",
+   "6",
+   "8",
+   "16",
+   "36"
+  ],
+  "knowable": 3,
+  "topShare": 0.35,
+  "ease": 22,
+  "explanation": "4, 9, 25 and 49: squares of primes, whose only factors are 1, the prime and itself.",
+  "sources": [
+   "https://oeis.org/A001248"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical divisor count over 1–99."
+ },
+ {
+  "prompt": "A three-digit square that's a palindrome",
+  "category": "maths & logic",
+  "answers": [
+   "121",
+   "484",
+   "676"
+  ],
+  "reject": [
+   "101",
+   "111",
+   "131",
+   "144",
+   "169",
+   "202",
+   "441"
+  ],
+  "knowable": 3,
+  "topShare": 0.6,
+  "ease": 20,
+  "explanation": "121 (11²), 484 (22²) and 676 (26²).",
+  "sources": [
+   "https://oeis.org/A002779"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical: all squares 100–999 tested for palindromes."
+ },
+ {
+  "prompt": "A number whose English name has three letters",
+  "category": "words & language",
+  "answers": [
+   "1",
+   "2",
+   "6",
+   "10"
+  ],
+  "reject": [
+   "4",
+   "5",
+   "9",
+   "0",
+   "3"
+  ],
+  "knowable": 4,
+  "topShare": 0.35,
+  "ease": 55,
+  "explanation": "One, two, six and ten (no other number is that short).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/English_numerals"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over number words; every other English number name is 4+ letters (zero, four, five, nine...)."
+ },
+ {
+  "prompt": "A capital letter that looks the same upside down",
+  "category": "words & language",
+  "answers": [
+   "H",
+   "I",
+   "N",
+   "O",
+   "S",
+   "X",
+   "Z"
+  ],
+  "reject": [
+   "M",
+   "W",
+   "U",
+   "A",
+   "E",
+   "V",
+   "T"
+  ],
+  "knowable": 4,
+  "topShare": 0.3,
+  "ease": 60,
+  "explanation": "H, I, N, O, S, X and Z all survive a half-turn.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rotational_symmetry"
+  ],
+  "completeness": "complete",
+  "rule": "Capitals with half-turn (order-2 rotational) symmetry in standard print. M and W swap into each other, so don't count."
+ },
+ {
+  "prompt": "A letter that's in no month's name",
+  "category": "words & language",
+  "answers": [
+   "K",
+   "Q",
+   "W",
+   "X",
+   "Z"
+  ],
+  "reject": [
+   "J",
+   "Y",
+   "V",
+   "B",
+   "H"
+  ],
+  "knowable": 3,
+  "topShare": 0.4,
+  "ease": 45,
+  "explanation": "K, Q, W, X and Z appear in none of January to December.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Month"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical: alphabet minus every letter of the twelve English month names."
+ },
+ {
+  "prompt": "A star sign with a five-letter name",
+  "category": "words & language",
+  "answers": [
+   "Aries",
+   "Libra",
+   "Virgo"
+  ],
+  "reject": [
+   "Leo",
+   "Pisces",
+   "Cancer",
+   "Gemini",
+   "Taurus"
+  ],
+  "knowable": 3,
+  "topShare": 0.4,
+  "ease": 40,
+  "explanation": "Aries, Libra and Virgo.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Astrological_sign"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over the twelve Western zodiac signs."
+ },
+ {
+  "prompt": "A Chinese zodiac animal with a three-letter name",
+  "category": "words & language",
+  "answers": [
+   "Rat",
+   "Dog",
+   "Pig",
+   "Ram"
+  ],
+  "reject": [
+   "Ox",
+   "Cat",
+   "Cow",
+   "Hen",
+   "Owl"
+  ],
+  "knowable": 3,
+  "topShare": 0.4,
+  "ease": 30,
+  "explanation": "Rat, dog and pig (and ram, another name for the goat/sheep year).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chinese_zodiac"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over the twelve animals (Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat/Sheep/Ram, Monkey, Rooster, Dog, Pig). Ox has two letters; the cat is in the Vietnamese zodiac, not the Chinese."
+ },
+ {
+  "prompt": "A planet whose name ends in S",
+  "category": "science",
+  "answers": [
+   "Venus",
+   "Mars",
+   "Uranus"
+  ],
+  "reject": [
+   "Pluto",
+   "Saturn",
+   "Neptune",
+   "Mercury",
+   "Earth"
+  ],
+  "knowable": 3,
+  "topShare": 0.55,
+  "ease": 70,
+  "explanation": "Venus, Mars and Uranus.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Solar_System"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over the eight planets (Pluto is a dwarf planet)."
+ },
+ {
+  "prompt": "A colour of the rainbow with six letters",
+  "category": "words & language",
+  "answers": [
+   "Orange",
+   "Yellow",
+   "Indigo",
+   [
+    "Violet",
+    "Purple"
+   ]
+  ],
+  "reject": [
+   "Red",
+   "Green",
+   "Blue",
+   "Pink",
+   "Magenta"
+  ],
+  "knowable": 4,
+  "topShare": 0.4,
+  "ease": 80,
+  "explanation": "Orange, yellow, indigo and violet.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rainbow"
+  ],
+  "completeness": "complete",
+  "rule": "Newton's seven colours (red, orange, yellow, green, blue, indigo, violet); purple accepted as the everyday name for violet, and it also has six letters."
+ },
+ {
+  "prompt": "A 2025–26 Premier League club from London",
+  "category": "sport & games",
+  "answers": [
+   "Arsenal",
+   "Brentford",
+   "Chelsea",
+   [
+    "Crystal Palace",
+    "Palace"
+   ],
+   "Fulham",
+   [
+    "Tottenham Hotspur",
+    "Tottenham",
+    "Spurs"
+   ],
+   [
+    "West Ham United",
+    "West Ham"
+   ]
+  ],
+  "reject": [
+   "Watford",
+   "QPR",
+   "Queens Park Rangers",
+   "Charlton",
+   "Millwall",
+   "Wimbledon",
+   "Leyton Orient"
+  ],
+  "knowable": 5,
+  "topShare": 0.35,
+  "ease": 82,
+  "explanation": "Seven: Arsenal, Chelsea, Tottenham, West Ham, Crystal Palace, Fulham and Brentford.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Premier_League",
+   "https://www.premierleague.com/clubs"
+  ],
+  "completeness": "complete",
+  "rule": "The 20 clubs of the finished 2025–26 season (Arsenal champions; West Ham, Burnley and Wolves relegated). Common short names accepted."
+ },
+ {
+  "prompt": "A 2025–26 Premier League club beginning with B",
+  "category": "sport & games",
+  "answers": [
+   [
+    "Bournemouth",
+    "AFC Bournemouth"
+   ],
+   "Brentford",
+   [
+    "Brighton & Hove Albion",
+    "Brighton"
+   ],
+   "Burnley"
+  ],
+  "reject": [
+   "Blackburn",
+   "Birmingham",
+   "Bolton",
+   "Barnsley",
+   "Blackpool",
+   "Bristol City",
+   "Bradford"
+  ],
+  "knowable": 3,
+  "topShare": 0.3,
+  "ease": 58,
+  "explanation": "Bournemouth, Brentford, Brighton and Burnley.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Premier_League",
+   "https://www.premierleague.com/clubs"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over the 20 clubs."
+ },
+ {
+  "prompt": "A 2025–26 Premier League club with a double letter",
+  "category": "sport & games",
+  "answers": [
+   [
+    "Aston Villa",
+    "Villa"
+   ],
+   [
+    "Leeds United",
+    "Leeds"
+   ],
+   "Liverpool",
+   [
+    "Nottingham Forest",
+    "Forest",
+    "Nott'm Forest"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Tottenham",
+    "Spurs"
+   ]
+  ],
+  "reject": [
+   "Millwall",
+   "Hull",
+   "Middlesbrough",
+   "Sheffield United",
+   "Coventry",
+   "Everton"
+  ],
+  "knowable": 3,
+  "topShare": 0.4,
+  "ease": 35,
+  "explanation": "Liverpool, Leeds, Tottenham, Aston Villa and Nottingham Forest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Premier_League",
+   "https://www.premierleague.com/clubs"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over the clubs' usual full names (letter doubled within a word); a qualifying club's short names (Spurs, Villa, Forest) are accepted too."
+ },
+ {
+  "prompt": "A 2025–26 Premier League club with an animal nickname",
+  "category": "sport & games",
+  "answers": [
+   [
+    "Wolves",
+    "Wolverhampton Wanderers",
+    "Wolverhampton"
+   ],
+   [
+    "Newcastle United",
+    "Newcastle",
+    "Magpies"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Brighton",
+    "Seagulls"
+   ],
+   [
+    "Crystal Palace",
+    "Palace",
+    "Eagles"
+   ],
+   [
+    "Sunderland",
+    "Black Cats"
+   ],
+   [
+    "Brentford",
+    "Bees"
+   ],
+   [
+    "Aston Villa",
+    "Villa",
+    "Lions"
+   ],
+   [
+    "Leeds United",
+    "Leeds",
+    "Peacocks"
+   ]
+  ],
+  "reject": [
+   "Leicester City",
+   "Foxes",
+   "Liverpool",
+   "Tottenham Hotspur",
+   "Everton",
+   "Norwich City",
+   "Hull City",
+   "Watford",
+   "Derby County",
+   "Swansea City",
+   "Cardiff City"
+  ],
+  "knowable": 3,
+  "topShare": 0.3,
+  "ease": 30,
+  "explanation": "Wolves, the Magpies (Newcastle), Seagulls (Brighton), Eagles (Palace), Black Cats (Sunderland), Bees (Brentford), Lions (Villa) and Peacocks (Leeds).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%9326_Premier_League",
+   "https://www.premierleague.com/clubs",
+   "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
+   "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
+   "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+  ],
+  "completeness": "near-complete: built from each club's Wikipedia infobox nickname; Wolves (short name, not infobox nickname) and Leeds' 'Peacocks' (second-listed) accepted as defensible",
+  "rule": "Clubs whose infobox nickname is an animal, plus Wolves. Liverpool's Liver bird and Spurs' cockerel are badges, not nicknames, so rejected; Leicester (Foxes) were not in the 2025–26 league."
+ },
+ {
+  "prompt": "A UK city with a one-syllable name",
+  "category": "places",
+  "answers": [
+   "Leeds",
+   "York",
+   "Bath",
+   [
+    "Hull",
+    "Kingston upon Hull"
+   ],
+   "Perth",
+   "Wells",
+   [
+    "Stoke",
+    "Stoke-on-Trent"
+   ]
+  ],
+  "reject": [
+   "Crewe",
+   "Slough",
+   "Poole",
+   "Ayr",
+   "Hove",
+   "Kent",
+   "Derby",
+   "Ely",
+   "Truro",
+   "Bonn"
+  ],
+  "knowable": 3,
+  "topShare": 0.35,
+  "ease": 32,
+  "explanation": "Leeds, York, Bath, Hull, Perth and Wells.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_cities_in_the_United_Kingdom"
+  ],
+  "completeness": "complete",
+  "rule": "The 76 places with city status in the UK (not Crown dependencies or overseas territories). Syllables counted by hand. Hull (Kingston upon Hull) and Stoke (Stoke-on-Trent) accepted by their everyday one-syllable names. Hove is only half of 'Brighton and Hove', so rejected."
+ },
+ {
+  "prompt": "An English county ending in '-shire'",
+  "category": "places",
+  "answers": [
+   "Bedfordshire",
+   "Berkshire",
+   "Buckinghamshire",
+   "Cambridgeshire",
+   "Cheshire",
+   "Derbyshire",
+   "Gloucestershire",
+   "Hampshire",
+   "Herefordshire",
+   "Hertfordshire",
+   "Lancashire",
+   "Leicestershire",
+   "Lincolnshire",
+   "Northamptonshire",
+   "Nottinghamshire",
+   "Oxfordshire",
+   "Shropshire",
+   "Staffordshire",
+   "Warwickshire",
+   "Wiltshire",
+   "Worcestershire",
+   [
+    "Yorkshire",
+    "North Yorkshire",
+    "South Yorkshire",
+    "West Yorkshire",
+    "East Riding of Yorkshire"
+   ],
+   "Huntingdonshire"
+  ],
+  "reject": [
+   "Aberdeenshire",
+   "Pembrokeshire",
+   "Ayrshire",
+   "Lanarkshire",
+   "Perthshire",
+   "Flintshire",
+   "Monmouthshire",
+   "Carmarthenshire",
+   "Denbighshire",
+   "Kent",
+   "Essex"
+  ],
+  "knowable": 10,
+  "topShare": 0.2,
+  "ease": 72,
+  "explanation": "Yorkshire, Lancashire, Hampshire, Cheshire, Oxfordshire, Wiltshire and many more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ceremonial_counties_of_England"
+  ],
+  "completeness": "complete",
+  "rule": "The 48 ceremonial counties of England, plus historic Yorkshire and Huntingdonshire. Scottish and Welsh shires are rejected (the prompt says English)."
+ },
+ {
+  "prompt": "A London Tube station with a colour in its name",
+  "category": "places",
+  "answers": [
+   "Green Park",
+   "White City",
+   "Whitechapel",
+   "Blackfriars",
+   "Blackhorse Road",
+   "Redbridge",
+   "Golders Green",
+   "Bethnal Green",
+   "Turnham Green",
+   "Parsons Green",
+   "Stepney Green",
+   "Kensal Green",
+   "Willesden Green",
+   "Wood Green",
+   "Bounds Green",
+   "Greenford",
+   "North Greenwich",
+   "Goldhawk Road"
+  ],
+  "reject": [
+   "Blackheath",
+   "Blackwall",
+   "Greenwich",
+   "White Hart Lane",
+   "Redhill",
+   "Silvertown",
+   "Brixton",
+   "Royal Oak"
+  ],
+  "knowable": 3,
+  "topShare": 0.35,
+  "ease": 22,
+  "explanation": "Green Park, White City, Blackfriars, Redbridge and plenty of Greens: Golders, Bethnal, Turnham, Parsons, Wood...",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_London_Underground_stations",
+   "https://tfl.gov.uk/maps/track/tube"
+  ],
+  "completeness": "complete",
+  "rule": "Script over the 272 London Underground stations searching for red, orange, yellow, green, blue, purple, pink, black, white, grey, brown, gold, silver. Gold (Golders Green, Goldhawk Road) counted generously; Overground/DLR/rail-only stations rejected."
+ },
+ {
+  "prompt": "A UK Monopoly square with 'Street' in its name",
+  "category": "sport & games",
+  "answers": [
+   "Bow Street",
+   "Marlborough Street",
+   "Vine Street",
+   "Fleet Street",
+   "Coventry Street",
+   "Regent Street",
+   "Oxford Street",
+   "Bond Street",
+   [
+    "Liverpool Street Station",
+    "Liverpool Street"
+   ],
+   [
+    "Fenchurch Street Station",
+    "Fenchurch St Station",
+    "Fenchurch Street"
+   ]
+  ],
+  "reject": [
+   "Baker Street",
+   "Carnaby Street",
+   "Old Kent Road",
+   "Whitechapel Road",
+   "Euston Road",
+   "Pentonville Road",
+   "Park Lane",
+   "Mayfair",
+   "Pall Mall",
+   "Whitehall",
+   "Strand",
+   "Piccadilly",
+   "Downing Street",
+   "Leicester Square"
+  ],
+  "knowable": 5,
+  "topShare": 0.3,
+  "ease": 30,
+  "explanation": "Oxford, Regent, Bond, Fleet, Bow, Vine, Coventry and Marlborough Streets, plus Liverpool Street and Fenchurch Street stations.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_London_Monopoly_locations",
+   "https://en.wikipedia.org/wiki/Monopoly_(game)"
+  ],
+  "completeness": "complete",
+  "rule": "The 28 property/station/utility squares of the classic UK (London) board."
+ },
+ {
+  "prompt": "A Paris 2024 Olympic sport ending in '-ing'",
+  "category": "sport & games",
+  "answers": [
+   [
+    "Swimming"
+   ],
+   [
+    "Cycling"
+   ],
+   [
+    "Boxing"
+   ],
+   [
+    "Diving"
+   ],
+   [
+    "Rowing"
+   ],
+   [
+    "Sailing"
+   ],
+   [
+    "Fencing"
+   ],
+   [
+    "Shooting"
+   ],
+   [
+    "Wrestling"
+   ],
+   [
+    "Weightlifting"
+   ],
+   [
+    "Surfing"
+   ],
+   [
+    "Skateboarding"
+   ],
+   [
+    "Canoeing"
+   ],
+   [
+    "Kayaking"
+   ],
+   [
+    "Breaking",
+    "Breakdancing"
+   ],
+   [
+    "Sport climbing",
+    "Climbing"
+   ],
+   [
+    "Artistic swimming",
+    "Synchronised swimming"
+   ],
+   [
+    "Marathon swimming"
+   ],
+   [
+    "Mountain biking"
+   ],
+   [
+    "BMX racing"
+   ],
+   [
+    "Trampolining"
+   ],
+   [
+    "Eventing"
+   ],
+   [
+    "Show jumping"
+   ],
+   [
+    "Horse riding"
+   ]
+  ],
+  "reject": [
+   "Running",
+   "Sprinting",
+   "Hurdling",
+   "Skiing",
+   "Skating",
+   "Curling",
+   "Snowboarding",
+   "Bowling",
+   "Darts",
+   "Karate"
+  ],
+  "knowable": 8,
+  "topShare": 0.3,
+  "ease": 70,
+  "explanation": "Swimming, cycling, boxing, rowing, sailing, fencing, diving, wrestling, surfing, skateboarding, breaking...",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_Summer_Olympics",
+   "https://olympics.com/en/paris-2024/sports"
+  ],
+  "completeness": "complete",
+  "rule": "The 32 sports and 48 disciplines of Paris 2024 by IOC name, plus their common names (kayaking for canoe events, trampolining, horse riding for equestrian, climbing). Athletics events (running) and Winter sports rejected."
+ },
+ {
+  "prompt": "A Pixar film with a one-word title",
+  "category": "arts",
+  "answers": [
+   "Cars",
+   "Ratatouille",
+   [
+    "WALL-E",
+    "Walle"
+   ],
+   "Up",
+   "Brave",
+   "Coco",
+   "Onward",
+   "Soul",
+   "Luca",
+   "Lightyear",
+   "Elemental",
+   "Elio",
+   "Hoppers",
+   "The Incredibles"
+  ],
+  "reject": [
+   "Cars 2",
+   "Cars 3",
+   "Incredibles 2",
+   "Frozen",
+   "Encanto",
+   "Moana",
+   "Tangled",
+   "Zootropolis",
+   "Zootopia",
+   "Wish",
+   "Bolt",
+   "Shrek",
+   "Minions"
+  ],
+  "knowable": 6,
+  "topShare": 0.3,
+  "ease": 62,
+  "explanation": "Up, Cars, Coco, Brave, Soul, Luca, Ratatouille, WALL-E, Onward, Lightyear, Elemental, Elio and Hoppers.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Pixar_films"
+  ],
+  "completeness": "complete",
+  "rule": "Pixar features released up to December 2026 (through Hoppers, March 2026, and Toy Story 5, June 2026). A leading 'The' is ignored (so The Incredibles counts); sequel numbers count as a word."
+ },
+ {
+  "prompt": "An official Disney Princess with a five-letter name",
+  "category": "arts",
+  "answers": [
+   "Belle",
+   "Ariel",
+   "Mulan",
+   "Tiana",
+   "Moana"
+  ],
+  "reject": [
+   "Elsa",
+   "Anna",
+   "Raya",
+   "Aurora",
+   "Merida",
+   "Jasmine",
+   "Elena"
+  ],
+  "knowable": 4,
+  "topShare": 0.3,
+  "ease": 45,
+  "explanation": "Belle, Ariel, Mulan, Tiana and Moana.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Disney_Princess"
+  ],
+  "completeness": "complete",
+  "rule": "The 13-strong official lineup (Snow White, Cinderella, Aurora, Ariel, Belle, Jasmine, Pocahontas, Mulan, Tiana, Rapunzel, Merida, Moana, Raya). Elsa and Anna are not in the franchise."
+ },
+ {
+  "prompt": "A James Bond film with a one-word title",
+  "category": "arts",
+  "answers": [
+   "Skyfall",
+   "Spectre",
+   "Goldfinger",
+   "GoldenEye",
+   "Thunderball",
+   "Moonraker",
+   "Octopussy"
+  ],
+  "reject": [
+   "Dr. No",
+   "Dr No",
+   "Casino Royale",
+   "Quantum of Solace",
+   "No Time to Die",
+   "Goldmember"
+  ],
+  "knowable": 3,
+  "topShare": 0.45,
+  "ease": 30,
+  "explanation": "Skyfall, Spectre, Goldfinger, GoldenEye, Thunderball, Moonraker and Octopussy.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_James_Bond_films"
+  ],
+  "completeness": "complete",
+  "rule": "The 25 Eon Bond films (no 26th released by December 2026). 'Dr. No' is two words."
+ },
+ {
+  "prompt": "A Shakespeare play with a one-word title",
+  "category": "arts",
+  "answers": [
+   "Macbeth",
+   "Hamlet",
+   "Othello",
+   "The Tempest",
+   "Coriolanus",
+   "Cymbeline",
+   "Pericles"
+  ],
+  "reject": [
+   "King Lear",
+   "Lear",
+   "Romeo and Juliet",
+   "Julius Caesar",
+   "Twelfth Night",
+   "Henry V",
+   "Richard III"
+  ],
+  "knowable": 3,
+  "topShare": 0.5,
+  "ease": 55,
+  "explanation": "Macbeth, Hamlet, Othello and The Tempest, plus Coriolanus, Cymbeline and Pericles.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shakespeare%27s_plays"
+  ],
+  "completeness": "complete",
+  "rule": "Shakespeare's plays by their usual titles; a leading 'The' is ignored (so The Tempest counts), and regnal numbers count as words (Henry V is two)."
+ },
+ {
+  "prompt": "A number from 1 to 20 with a V in its English name",
+  "category": "words & language",
+  "answers": [
+   "5",
+   "7",
+   "11",
+   "12",
+   "17"
+  ],
+  "reject": [
+   "4",
+   "6",
+   "9",
+   "15",
+   "20"
+  ],
+  "knowable": 4,
+  "topShare": 0.45,
+  "ease": 40,
+  "explanation": "Five, seven, eleven, twelve and seventeen.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/English_numerals"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical over the English names one to twenty."
+ },
+ {
+  "prompt": "A two-digit prime whose digits add up to 10",
+  "category": "maths & logic",
+  "answers": [
+   "19",
+   "37",
+   "73"
+  ],
+  "reject": [
+   "91",
+   "55",
+   "28",
+   "46",
+   "64",
+   "82"
+  ],
+  "knowable": 3,
+  "topShare": 0.4,
+  "ease": 18,
+  "explanation": "Only three: 19, 37 and 73 (91 = 7 x 13).",
+  "sources": [
+   "https://oeis.org/A000040"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical: two-digit numbers with digit sum 10 (19, 28, 37, 46, 55, 64, 73, 82, 91) filtered for primes."
+ },
+ {
+  "prompt": "A three-digit cube number",
+  "category": "maths & logic",
+  "answers": [
+   "125",
+   "216",
+   "343",
+   "512",
+   "729"
+  ],
+  "reject": [
+   "100",
+   "1000",
+   "64",
+   "144",
+   "256"
+  ],
+  "knowable": 3,
+  "topShare": 0.4,
+  "ease": 25,
+  "explanation": "125, 216, 343, 512 and 729 (5 to 9 cubed).",
+  "sources": [
+   "https://oeis.org/A000578"
+  ],
+  "completeness": "complete",
+  "rule": "Mechanical: n^3 for n = 5..9; 1000 has four digits."
+ }
+]

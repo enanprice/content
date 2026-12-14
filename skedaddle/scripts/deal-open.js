@@ -79,6 +79,7 @@ for (const f of readdirSync(BANK).filter(f => f.endsWith(".json")).sort()) {
       knowable: raw.knowable | 0,
       topShare: typeof raw.topShare === "number" ? raw.topShare : 0.5,
       ease: scores.reduce((s, v) => s + v, 0) / scores.length,
+      auditDrop: typeof raw.drop === "string" ? raw.drop : null,
       ratings: scores.length
     });
   }
@@ -115,6 +116,7 @@ let usable = [];
 for (const q of bank) {
   if (seenIds.has(q.id)) { drop(q, "duplicate prompt"); continue; }
   seenIds.add(q.id);
+  if (q.auditDrop) { drop(q, "answer audit: " + q.auditDrop); continue; }
   if (GUESSABLE.has(q.question.toLowerCase())) { drop(q, "small enough to brute-force with free guesses"); continue; }
   if (!q.explanation) { drop(q, "no explanation"); continue; }
   if (!Array.isArray(q.answers) || q.answers.length < 3) { drop(q, "fewer than 3 answers"); continue; }
