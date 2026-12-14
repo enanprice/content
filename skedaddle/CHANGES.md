@@ -254,6 +254,12 @@ The 18-to-35 ratings still put questions in the wrong order for the people actua
 
 - New logo: the wordmark now sits over the game itself, a hatched sandstone boulder carved with a squared temple key, right on the heels of a running explorer in a red scarf, on a red ground line that fades out at both ends. (The first version had a zig-zag rune that read as an "M" and a long gap between the two; the owner asked for both to go.) On load the boulder rolls in and the runner dashes off (skipped for reduced motion). The favicon is the same boulder and runner on a dark tile, readable at 16 px, and `og.png` (the link preview) is regenerated with the new logo.
 
+## 18b. Names on the leaderboard (14 December)
+
+- After a finished daily run, the results screen offers "Put a name on your run". The name replaces the anonymous tag on that day's board only; leaving it empty clears it. The server refuses a name until the run is over.
+- Names are 3–16 characters, must contain a letter, and are unique per day (ignoring case and punctuation), so nobody can pose as the leader. `shared/names.js` refuses slurs and swears, including leetspeak, spacing and repeated letters ("f.u.c.k", "fuuuck", "N1gga"), plus phone numbers, links and the game's own name. Place names like Scunthorpe, Essex and Middlesex pass. One known false positive: "cumbersome".
+- The last name used is remembered on the device and prefilled the next day, but never saved without a tap.
+
 ## 19. Removed
 
 - `unearthed/`: the old page, engine, museum world, the 779-question generated bank, the Wikidata harvest scripts and their research data (about 47 MB). It's all in the history of the original `content` repository (last commit `f9b52f1`) if anyone wants it back; the standalone skedaddle repo starts after it.

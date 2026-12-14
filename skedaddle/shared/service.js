@@ -1,6 +1,7 @@
 // The game's API, independent of HTTP. The Node server wraps it; the offline demo runs it in the browser.
 // `store` keeps runs, `questions.forDate(date)` returns the day's 20 questions, `clock()` returns ms.
 import { CONFIG } from "./config.js";
+import { checkName } from "./names.js";
 import { londonDate, msUntilNextLondonMidnight, addDays } from "./date.js";
 import { createRun, serveRound, settleTimeout, submitAnswer, publicView, compareRuns, playerStats, isOver, averageMs, abandonRun } from "./engine.js";
 
@@ -76,13 +77,30 @@ export function makeService({ store, questions, clock = Date.now }) {
       const now = today();
       const d = /^\d{4}-\d{2}-\d{2}$/.test(date || "") && date <= now ? date : now;
       const runs = store.forDate(d).filter(isOver).sort(compareRuns);
-      const rows = runs.map((r, i) => ({ rank: i + 1, name: tag(r.playerId), score: r.score, totalMs: r.totalMs,
+      const rows = runs.map((r, i) => ({ rank: i + 1, name: r.name || tag(r.playerId), named: Boolean(r.name), score: r.score, totalMs: r.totalMs,
                                          averageMs: averageMs(r), escaped: r.status === "escaped", you: r.playerId === playerId }));
       const you = rows.find(r => r.you) || null;
       const histogram = new Array(CONFIG.ROUNDS + 1).fill(0);
       for (const r of runs) histogram[Math.max(0, Math.min(CONFIG.ROUNDS, r.score))] += 1;
       const beat = you && rows.length > 1 ? Math.round((100 * (rows.length - you.rank)) / (rows.length - 1)) : null;
       return { date: d, final: d < now, total: rows.length, top: rows.slice(0, limit), you, histogram, beat };
+    },
+    /**
+     * Put a name on today's finished run (an empty name clears it). Names are checked here, on the
+     * server, whatever the page sends. Only today's run can be named, and only once it's over.
+     */
+    setName(playerId, name) {
+      const run = store.get(today(), playerId);
+      if (!run || !isOver(run)) return { error: "no-finished-run", message: "Finish today's run first.", status: 409 };
+      const v = checkName(name);
+      if (v.error) return { error: "bad-name", message: v.error, status: 400 };
+      const key = n => n.toLowerCase().replace(/[^a-z0-9]/g, "");
+      if (v.name && store.forDate(today()).some(r => r.playerId !== playerId && r.name && key(r.name) === key(v.name))) {
+        return { error: "name-taken", message: "Someone's already using that name today. Try another.", status: 409 };
+      }
+      if (v.name) run.name = v.name; else delete run.name;
+      store.put(run);
+      return { ok: true, name: v.name };
     },
     stats(playerId) {
       return playerStats(store.forPlayer(playerId), today());

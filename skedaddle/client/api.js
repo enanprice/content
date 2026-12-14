@@ -50,6 +50,7 @@ function remote(base = "") {
     state: () => call("GET", "api/run/state"),
     leaderboard: date => call("GET", "api/leaderboard" + (date ? `?date=${encodeURIComponent(date)}` : "")),
     stats: () => call("GET", "api/stats"),
+    setName: name => call("POST", "api/name", { name }),
     practicePool: async () => (await call("GET", "api/practice")).questions || []
   };
 }
@@ -71,6 +72,7 @@ function local(service, playerId, extra) {
     state: wrap(() => service.state(playerId)),
     leaderboard: wrap(date => service.leaderboard(date || null, playerId)),
     stats: wrap(() => service.stats(playerId)),
+    setName: wrap(name => service.setName(playerId, name)),
     ...extra
   };
 }

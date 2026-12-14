@@ -142,6 +142,14 @@
               <button type="button" id="board-yday" aria-pressed="false">Yesterday</button>
             </div>
           </div>
+          <form class="name-form" id="name-form" hidden autocomplete="off">
+            <label for="name-input">Put a name on your run</label>
+            <div class="name-row">
+              <input id="name-input" name="name" maxlength="16" spellcheck="false" autocapitalize="off" placeholder="Anonymous runner">
+              <button type="submit" id="name-save">Save</button>
+            </div>
+            <p class="name-hint" id="name-hint">Goes on today's board. 3 to 16 characters. Not your full real name.</p>
+          </form>
           <ol class="board-list" id="board"></ol>
           <figure class="spread" id="spread" hidden>
             <p class="beat" id="beat"></p>

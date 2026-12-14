@@ -184,6 +184,7 @@ export class Game extends DurableObject {
     if (method === "GET" && path === "/api/run/state") return reply(s.state(player));
     if (method === "GET" && path === "/api/leaderboard") return reply(s.leaderboard(url.searchParams.get("date"), player));
     if (method === "GET" && path === "/api/stats") return reply(s.stats(player));
+    if (method === "POST" && path === "/api/name") return reply(s.setName(player, (readBody() || {}).name));
     if (method === "POST" && path === "/api/run/start") return reply(s.start(player));
     if (method === "POST" && path === "/api/run/serve") return reply(s.serve(player));
     if (method === "POST" && path === "/api/run/answer") {
