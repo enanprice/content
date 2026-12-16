@@ -330,3 +330,6 @@ Checked against wrong answers: every day file's questions were fed 70,415 answer
 - Screens: snowdrifts and holly on the panels, a Santa hat on the logo, snowflakes either side of the map title.
 - It switches on by the player's date, 17 Dec to 1 Jan, and off by itself afterwards. `?festive` / `?nofestive` (or `data-festive="1"` on `<html>`) force it.
 - Smoother take-off: the climb is now worked out every frame instead of on a 16 ms timer (which juddered on 90/120 Hz phones), follows a curve with no sudden stop at the top, and the propeller's blade no longer flickers at random. `?trace` exposes the scene state for checking it.
+
+## 18j. Owner screens removed (16 Dec 2026)
+- The "Today's answers (password)" page (`answers.html`, `client/answers.js`) and the "Player stats (owner)" dialog (`client/owner.js`) are gone from the site, with their buttons. Players still see every answer on their results screen. The password-protected server endpoints behind them are left in place but unused.

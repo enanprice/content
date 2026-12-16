@@ -27,12 +27,12 @@ copyFileSync(join(ROOT, "favicon.svg"), join(OUT, "favicon.svg"));
 mkdirSync(join(OUT, "fonts"), { recursive: true });
 for (const f of readdirSync(join(ROOT, "fonts"))) copyFileSync(join(ROOT, "fonts", f), join(OUT, "fonts", f));
 const apiTag = API ? `<meta name="skedaddle-api" content="${API}">\n` : "";
-for (const page of ["index.html", "answers.html", "about.html", "privacy.html"]) {
+for (const page of ["index.html", "about.html", "privacy.html"]) {
   const html = brand(readFileSync(join(ROOT, page), "utf8")).replace("<!--SITE-->", siteTags()).replaceAll("%SITE%", SITE);
   writeFileSync(join(OUT, page), html.replace(/(<meta charset="utf-8">\n)/, `$1${apiTag}`));
 }
 copyFileSync(join(ROOT, "og.png"), join(OUT, "og.png"));
-// Search engines: the game and its how-to-play page (answers.html is noindex).
+// Search engines: the game and its how-to-play page .
 writeFileSync(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${SITE}</loc><lastmod>${londonDate(Date.now())}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
@@ -74,7 +74,7 @@ if (!API) writeFileSync(join(OUT, "client", "demo-data.js"),
 // Static hosts let browsers keep files for a while (GitHub Pages: 10 minutes, phones often longer), so
 // a fresh build could run half old code. Every local file is loaded as name?v=<hash of this build>, which
 // browsers treat as a new file. Every import of a module gets the same URL, so each still loads once.
-const files = ["index.html", "answers.html", ...["client", "shared"].flatMap(d => readdirSync(join(OUT, d)).map(f => `${d}/${f}`))];
+const files = ["index.html", ...["client", "shared"].flatMap(d => readdirSync(join(OUT, d)).map(f => `${d}/${f}`))];
 const hash = createHash("sha256");
 for (const f of files) hash.update(f).update(readFileSync(join(OUT, f)));
 const v = hash.digest("hex").slice(0, 10);
