@@ -30,12 +30,6 @@
     "ease": 95
   },
   {
-    "id": "open-board-game",
-    "question": "A board game",
-    "area": "sport",
-    "ease": 95
-  },
-  {
     "id": "open-character-in-the-super-mario-games-or-films",
     "question": "A character in the Super Mario games or films",
     "area": "screen",
@@ -78,28 +72,10 @@
     "ease": 89
   },
   {
-    "id": "open-bird-that-cant-fly",
-    "question": "A bird that can't fly",
-    "area": "animals",
-    "ease": 87
-  },
-  {
-    "id": "open-percussion-instrument",
-    "question": "A percussion instrument",
-    "area": "screen",
-    "ease": 87
-  },
-  {
     "id": "open-brand-of-deodorant",
     "question": "A brand of deodorant",
     "area": "brands",
     "ease": 87
-  },
-  {
-    "id": "open-country-with-land-in-its-name",
-    "question": "A country with 'land' in its name",
-    "area": "lateral",
-    "ease": 86
   },
   {
     "id": "open-uk-seaside-town-or-resort",
@@ -154,12 +130,6 @@
     "question": "A La Liga club in 2026–27",
     "area": "sport",
     "ease": 73
-  },
-  {
-    "id": "open-font-typeface",
-    "question": "A font (typeface)",
-    "area": "everyday",
-    "ease": 72
   },
   {
     "id": "open-uk-national-newspaper-past-or-present",
@@ -508,5 +478,443 @@
     "question": "A castle Edward I built or rebuilt in Wales",
     "area": "history",
     "ease": 9
+  },
+  {
+    "id": "open-bbc-tv-channel-past-or-present",
+    "question": "A BBC TV channel, past or present",
+    "area": "everyday",
+    "ease": 85
+  },
+  {
+    "id": "open-uk-supermarket-chain-trading-in-2026",
+    "question": "A UK supermarket chain (trading in 2026)",
+    "area": "everyday",
+    "ease": 97
+  },
+  {
+    "id": "open-kind-of-house-or-home-in-the-uk",
+    "question": "A kind of house or home in the UK",
+    "area": "everyday",
+    "ease": 86
+  },
+  {
+    "id": "open-uk-theme-park-past-or-present",
+    "question": "A UK theme park, past or present",
+    "area": "places",
+    "ease": 85
+  },
+  {
+    "id": "open-uk-charity-with-shops-on-the-high-street",
+    "question": "A UK charity with shops on the high street",
+    "area": "everyday",
+    "ease": 62
+  },
+  {
+    "id": "open-vegetable-in-the-onion-family",
+    "question": "A vegetable in the onion family",
+    "area": "food",
+    "ease": 43
+  },
+  {
+    "id": "open-character-in-kpop-demon-hunters",
+    "question": "A character in KPop Demon Hunters",
+    "area": "screen",
+    "ease": 40
+  },
+  {
+    "id": "open-person-on-the-back-of-a-bank-of-england-note-since-1970",
+    "question": "A person on the back of a Bank of England note since 1970",
+    "area": "everyday",
+    "ease": 25
+  },
+  {
+    "id": "open-british-butterfly",
+    "question": "A British butterfly",
+    "area": "animals",
+    "ease": 18
+  },
+  {
+    "id": "open-greek-dish-or-food",
+    "question": "A Greek dish or food",
+    "area": "food",
+    "ease": 46
+  },
+  {
+    "id": "open-mollusc",
+    "question": "A mollusc",
+    "area": "animals",
+    "ease": 40
+  },
+  {
+    "id": "open-club-in-the-efl-championship-in-2026-27",
+    "question": "A club in the EFL Championship in 2026–27",
+    "area": "sport",
+    "ease": 38
+  },
+  {
+    "id": "open-knot-you-can-tie-in-a-rope",
+    "question": "A knot you can tie in a rope",
+    "area": "sport",
+    "ease": 32
+  },
+  {
+    "id": "open-korean-dish-or-food",
+    "question": "A Korean dish or food",
+    "area": "food",
+    "ease": 47
+  },
+  {
+    "id": "open-city-in-china",
+    "question": "A city in China",
+    "area": "places",
+    "ease": 40
+  },
+  {
+    "id": "open-ballet",
+    "question": "A ballet",
+    "area": "screen",
+    "ease": 32
+  },
+  {
+    "id": "open-fielding-position-in-cricket",
+    "question": "A fielding position in cricket",
+    "area": "sport",
+    "ease": 15
+  },
+  {
+    "id": "open-restaurant-chain-that-started-in-the-uk",
+    "question": "A restaurant chain that started in the UK",
+    "area": "brands",
+    "ease": 46
+  },
+  {
+    "id": "open-yoga-pose",
+    "question": "A yoga pose",
+    "area": "sport",
+    "ease": 43
+  },
+  {
+    "id": "open-city-with-over-10-million-people",
+    "question": "A city with over 10 million people",
+    "area": "places",
+    "ease": 40
+  },
+  {
+    "id": "open-type-of-window",
+    "question": "A type of window",
+    "area": "wildcard",
+    "ease": 32
+  },
+  {
+    "id": "open-seed-people-eat-not-a-nut-bean-or-grain",
+    "question": "A seed people eat (not a nut, bean or grain)",
+    "area": "food",
+    "ease": 46
+  },
+  {
+    "id": "open-video-game-series-owned-by-microsoft",
+    "question": "A video game series owned by Microsoft",
+    "area": "games",
+    "ease": 44
+  },
+  {
+    "id": "open-type-of-sword",
+    "question": "A type of sword",
+    "area": "wildcard",
+    "ease": 40
+  },
+  {
+    "id": "open-london-tube-station-with-a-colour-in-its-name",
+    "question": "A London Tube station with a colour in its name",
+    "area": "lateral",
+    "ease": 21
+  },
+  {
+    "id": "open-club-in-italys-serie-a-in-2026-27",
+    "question": "A club in Italy's Serie A in 2026–27",
+    "area": "sport",
+    "ease": 48
+  },
+  {
+    "id": "open-doctor-who-monster-or-villain",
+    "question": "A Doctor Who monster or villain",
+    "area": "screen",
+    "ease": 41
+  },
+  {
+    "id": "open-us-national-park",
+    "question": "A US national park",
+    "area": "places",
+    "ease": 26
+  },
+  {
+    "id": "open-uk-supermarkets-premium-own-brand-range",
+    "question": "A UK supermarket's premium own-brand range",
+    "area": "everyday",
+    "ease": 22
+  },
+  {
+    "id": "open-engine-in-thomas-and-friends-not-thomas",
+    "question": "An engine in Thomas & Friends (not Thomas)",
+    "area": "screen",
+    "ease": 46
+  },
+  {
+    "id": "open-uk-city-with-a-one-syllable-name",
+    "question": "A UK city with a one-syllable name",
+    "area": "lateral",
+    "ease": 44
+  },
+  {
+    "id": "open-kind-of-antelope",
+    "question": "A kind of antelope",
+    "area": "animals",
+    "ease": 36
+  },
+  {
+    "id": "open-food-named-after-a-real-person-not-a-brand",
+    "question": "A food named after a real person (not a brand)",
+    "area": "food",
+    "ease": 20
+  },
+  {
+    "id": "open-watch-brand-from-switzerland",
+    "question": "A watch brand from Switzerland",
+    "area": "brands",
+    "ease": 46
+  },
+  {
+    "id": "open-us-state-with-a-four-letter-name",
+    "question": "A US state with a four-letter name",
+    "area": "lateral",
+    "ease": 39
+  },
+  {
+    "id": "open-way-a-batter-can-be-out-in-cricket",
+    "question": "A way a batter can be out in cricket",
+    "area": "sport",
+    "ease": 36
+  },
+  {
+    "id": "open-person-with-a-statue-in-parliament-square",
+    "question": "A person with a statue in Parliament Square",
+    "area": "history",
+    "ease": 19
+  },
+  {
+    "id": "open-kind-of-turtle-or-tortoise",
+    "question": "A kind of turtle or tortoise",
+    "area": "animals",
+    "ease": 46
+  },
+  {
+    "id": "open-car-brand-from-france",
+    "question": "A car brand from France",
+    "area": "brands",
+    "ease": 44
+  },
+  {
+    "id": "open-uk-monopoly-square-with-street-in-its-name",
+    "question": "A UK Monopoly square with 'Street' in its name",
+    "area": "lateral",
+    "ease": 32
+  },
+  {
+    "id": "open-james-bond-film-villain",
+    "question": "A James Bond film villain",
+    "area": "screen",
+    "ease": 14
+  },
+  {
+    "id": "open-shade-of-red-not-just-red",
+    "question": "A shade of red (not just 'red')",
+    "area": "wildcard",
+    "ease": 46
+  },
+  {
+    "id": "open-skateboard-trick",
+    "question": "A skateboard trick",
+    "area": "sport",
+    "ease": 41
+  },
+  {
+    "id": "open-sportswear-brand-founded-in-the-uk",
+    "question": "A sportswear brand founded in the UK",
+    "area": "brands",
+    "ease": 39
+  },
+  {
+    "id": "open-city-that-has-hosted-the-commonwealth-games",
+    "question": "A city that has hosted the Commonwealth Games",
+    "area": "places",
+    "ease": 36
+  },
+  {
+    "id": "open-2025-26-premier-league-club-with-a-double-letter",
+    "question": "A 2025–26 Premier League club with a double letter",
+    "area": "lateral",
+    "ease": 42
+  },
+  {
+    "id": "open-uk-place-with-st-saint-in-its-name",
+    "question": "A UK place with 'St' (Saint) in its name",
+    "area": "places",
+    "ease": 38
+  },
+  {
+    "id": "open-brand-of-bicycle",
+    "question": "A brand of bicycle",
+    "area": "brands",
+    "ease": 32
+  },
+  {
+    "id": "open-pre-decimal-british-coin-other-than-the-penny",
+    "question": "A pre-decimal British coin other than the penny",
+    "area": "everyday",
+    "ease": 21
+  },
+  {
+    "id": "open-medical-specialist-whose-title-ends-ologist",
+    "question": "A medical specialist whose title ends '-ologist'",
+    "area": "everyday",
+    "ease": 47
+  },
+  {
+    "id": "open-transformers-character",
+    "question": "A Transformers character",
+    "area": "screen",
+    "ease": 41
+  },
+  {
+    "id": "open-vegetable-in-the-cabbage-family",
+    "question": "A vegetable in the cabbage family",
+    "area": "food",
+    "ease": 38
+  },
+  {
+    "id": "open-brand-of-tennis-racket",
+    "question": "A brand of tennis racket",
+    "area": "brands",
+    "ease": 23
+  },
+  {
+    "id": "open-team-in-the-nba",
+    "question": "A team in the NBA",
+    "area": "sport",
+    "ease": 47
+  },
+  {
+    "id": "open-kind-of-squash-or-pumpkin",
+    "question": "A kind of squash or pumpkin",
+    "area": "food",
+    "ease": 30
+  },
+  {
+    "id": "open-game-on-gamepigeon",
+    "question": "A game on GamePigeon",
+    "area": "games",
+    "ease": 24
+  },
+  {
+    "id": "open-record-label",
+    "question": "A record label",
+    "area": "screen",
+    "ease": 22
+  },
+  {
+    "id": "open-cue-sport",
+    "question": "A cue sport",
+    "area": "sport",
+    "ease": 47
+  },
+  {
+    "id": "open-kind-of-beetle",
+    "question": "A kind of beetle",
+    "area": "animals",
+    "ease": 44
+  },
+  {
+    "id": "open-breed-of-cattle",
+    "question": "A breed of cattle",
+    "area": "animals",
+    "ease": 32
+  },
+  {
+    "id": "open-car-brand-owned-by-a-chinese-company-2026",
+    "question": "A car brand owned by a Chinese company (2026)",
+    "area": "brands",
+    "ease": 21
+  },
+  {
+    "id": "open-variety-of-chilli-pepper",
+    "question": "A variety of chilli pepper",
+    "area": "food",
+    "ease": 46
+  },
+  {
+    "id": "open-position-in-netball",
+    "question": "A position in netball",
+    "area": "sport",
+    "ease": 44
+  },
+  {
+    "id": "open-historical-figure-known-as-the-great",
+    "question": "A historical figure known as 'the Great'",
+    "area": "history",
+    "ease": 39
+  },
+  {
+    "id": "open-freshwater-fish-found-wild-in-britain",
+    "question": "A freshwater fish found wild in Britain",
+    "area": "animals",
+    "ease": 34
+  },
+  {
+    "id": "open-brand-of-cleaning-product",
+    "question": "A brand of cleaning product",
+    "area": "wildcard",
+    "ease": 46
+  },
+  {
+    "id": "open-uk-town-or-city-ending-in-bury",
+    "question": "A UK town or city ending in '-bury'",
+    "area": "places",
+    "ease": 42
+  },
+  {
+    "id": "open-plant-in-the-original-plants-vs-zombies",
+    "question": "A plant in the original Plants vs. Zombies",
+    "area": "games",
+    "ease": 40
+  },
+  {
+    "id": "open-uk-government-department-as-of-2026",
+    "question": "A UK government department (as of 2026)",
+    "area": "everyday",
+    "ease": 31
+  },
+  {
+    "id": "open-uk-music-festival",
+    "question": "A UK music festival",
+    "area": "wildcard",
+    "ease": 47
+  },
+  {
+    "id": "open-thai-dish",
+    "question": "A Thai dish",
+    "area": "food",
+    "ease": 43
+  },
+  {
+    "id": "open-note-length-in-music-british-or-us-name",
+    "question": "A note length in music (British or US name)",
+    "area": "everyday",
+    "ease": 34
+  },
+  {
+    "id": "open-angry-birds-character",
+    "question": "An Angry Birds character",
+    "area": "games",
+    "ease": 32
   }
 ]

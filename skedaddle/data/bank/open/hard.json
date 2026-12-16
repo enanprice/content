@@ -1,0 +1,7065 @@
+[
+ {
+  "prompt": "A Greek letter (not alpha, beta, gamma, delta, pi or omega)",
+  "category": "words",
+  "answers": [
+   "epsilon",
+   "zeta",
+   "eta",
+   "theta",
+   "iota",
+   "kappa",
+   "lambda",
+   "mu",
+   "nu",
+   "xi",
+   "omicron",
+   "rho",
+   "sigma",
+   "tau",
+   "upsilon",
+   "phi",
+   "chi",
+   "psi"
+  ],
+  "reject": [
+   "alpha",
+   "beta",
+   "gamma",
+   "delta",
+   "pi",
+   "omega",
+   "alef",
+   "aleph"
+  ],
+  "explanation": "Epsilon, zeta, eta, theta, iota, kappa, lambda, mu, nu, xi, omicron, rho, sigma, tau, upsilon, phi, chi and psi.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_alphabet"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10
+ },
+ {
+  "prompt": "A bone in the human arm or hand",
+  "category": "science & body",
+  "answers": [
+   [
+    "humerus",
+    "humerous"
+   ],
+   "radius",
+   "ulna",
+   "scaphoid",
+   "lunate",
+   "triquetrum",
+   "pisiform",
+   "trapezium",
+   "trapezoid",
+   "capitate",
+   "hamate",
+   [
+    "metacarpal",
+    "metacarpals"
+   ],
+   [
+    "phalanx",
+    "phalanges",
+    "phalange"
+   ],
+   [
+    "carpal",
+    "carpals",
+    "carpus"
+   ]
+  ],
+  "reject": [
+   "femur",
+   "tibia",
+   "fibula",
+   "patella",
+   "clavicle",
+   "scapula",
+   "funny bone"
+  ],
+  "explanation": "Humerus, radius and ulna in the arm; eight carpals, five metacarpals and the phalanges in the hand.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bones_of_the_upper_limb"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10
+ },
+ {
+  "prompt": "A constellation that isn't a sign of the zodiac",
+  "category": "space",
+  "answers": [
+   "Orion",
+   [
+    "Ursa Major",
+    "Great Bear"
+   ],
+   [
+    "Ursa Minor",
+    "Little Bear"
+   ],
+   "Cassiopeia",
+   [
+    "Cygnus",
+    "the Swan"
+   ],
+   "Andromeda",
+   "Pegasus",
+   "Perseus",
+   "Hercules",
+   "Draco",
+   "Lyra",
+   "Aquila",
+   "Centaurus",
+   [
+    "Crux",
+    "Southern Cross"
+   ],
+   "Canis Major",
+   "Canis Minor",
+   [
+    "Bootes",
+    "Boötes"
+   ],
+   "Auriga",
+   "Cepheus",
+   "Hydra",
+   "Lupus",
+   "Phoenix",
+   "Pavo",
+   "Corvus",
+   "Crater",
+   "Delphinus",
+   "Vulpecula",
+   "Sagitta",
+   "Lepus",
+   "Columba",
+   "Monoceros",
+   "Eridanus",
+   "Cetus",
+   "Carina",
+   "Puppis",
+   "Vela",
+   "Ara",
+   "Corona Borealis",
+   "Corona Australis",
+   "Serpens",
+   "Ophiuchus",
+   "Camelopardalis",
+   "Lynx",
+   "Leo Minor",
+   "Coma Berenices",
+   "Triangulum",
+   "Grus",
+   "Tucana",
+   "Hydrus",
+   "Dorado",
+   "Volans",
+   "Chamaeleon",
+   "Musca",
+   "Apus",
+   "Octans",
+   "Indus",
+   "Telescopium",
+   "Microscopium",
+   "Sculptor",
+   "Fornax",
+   "Caelum",
+   "Horologium",
+   "Reticulum",
+   "Pictor",
+   "Mensa",
+   "Norma",
+   "Circinus",
+   "Triangulum Australe",
+   "Antlia",
+   "Pyxis",
+   "Sextans",
+   "Scutum",
+   "Equuleus",
+   "Lacerta",
+   "Piscis Austrinus",
+   "Canes Venatici"
+  ],
+  "reject": [
+   "Aries",
+   "Taurus",
+   "Gemini",
+   "Cancer",
+   "Leo",
+   "Virgo",
+   "Libra",
+   "Scorpio",
+   "Scorpius",
+   "Sagittarius",
+   "Capricorn",
+   "Capricornus",
+   "Aquarius",
+   "Pisces",
+   "Plough",
+   "Big Dipper",
+   "Little Dipper",
+   "Orion's Belt",
+   "Pleiades",
+   "Milky Way"
+  ],
+  "explanation": "Orion, the Great Bear (Ursa Major), Cassiopeia, Cygnus, Andromeda, Pegasus, the Southern Cross (Crux) and 76 more. The Plough is part of Ursa Major, not a constellation.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/IAU_designated_constellations"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10
+ },
+ {
+  "prompt": "A figure of speech (not simile or metaphor)",
+  "category": "words",
+  "answers": [
+   "alliteration",
+   "hyperbole",
+   "personification",
+   "onomatopoeia",
+   "oxymoron",
+   "litotes",
+   "metonymy",
+   "synecdoche",
+   "irony",
+   "pun",
+   "euphemism",
+   "assonance",
+   "anaphora",
+   "chiasmus",
+   "zeugma",
+   "antithesis",
+   "apostrophe",
+   "understatement",
+   "paradox",
+   "rhetorical question",
+   "tautology",
+   "pleonasm",
+   "hendiadys",
+   "epistrophe",
+   "consonance",
+   "sibilance",
+   "meiosis",
+   "antanaclasis",
+   "polysyndeton",
+   "asyndeton",
+   "periphrasis",
+   "innuendo",
+   "sarcasm",
+   "climax",
+   "anticlimax",
+   "bathos",
+   "allusion",
+   "dysphemism",
+   "merism",
+   "kenning",
+   "transferred epithet",
+   "hypallage",
+   "aposiopesis",
+   "ellipsis",
+   "parallelism",
+   "malapropism",
+   "spoonerism",
+   "anadiplosis",
+   "epizeuxis"
+  ],
+  "reject": [
+   "simile",
+   "metaphor",
+   "rhyme",
+   "adjective",
+   "adverb"
+  ],
+  "explanation": "Alliteration, hyperbole, personification, onomatopoeia, oxymoron, irony, pun, euphemism, litotes and many more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Figure_of_speech"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10
+ },
+ {
+  "prompt": "A Dutch or Flemish painter born before 1650",
+  "category": "arts",
+  "answers": [
+   "Rembrandt",
+   "Vermeer",
+   "Rubens",
+   [
+    "van Eyck",
+    "Jan van Eyck"
+   ],
+   [
+    "Bosch",
+    "Hieronymus Bosch"
+   ],
+   [
+    "Bruegel",
+    "Brueghel",
+    "Breugel"
+   ],
+   [
+    "Hals",
+    "Frans Hals"
+   ],
+   [
+    "van Dyck",
+    "Anthony van Dyck",
+    "Vandyke"
+   ],
+   [
+    "Steen",
+    "Jan Steen"
+   ],
+   [
+    "de Hooch",
+    "Pieter de Hooch"
+   ],
+   [
+    "Ruisdael",
+    "Jacob van Ruisdael"
+   ],
+   "Hobbema",
+   "Memling",
+   [
+    "van der Weyden",
+    "Rogier van der Weyden"
+   ],
+   "Cuyp",
+   [
+    "Dou",
+    "Gerrit Dou"
+   ],
+   "Fabritius",
+   "Avercamp",
+   [
+    "Leyster",
+    "Judith Leyster"
+   ],
+   [
+    "ter Borch",
+    "Gerard ter Borch"
+   ],
+   "Metsu",
+   "Teniers",
+   "Jordaens",
+   "Snyders",
+   [
+    "Massys",
+    "Quentin Matsys"
+   ],
+   [
+    "Gossaert",
+    "Mabuse"
+   ],
+   "Campin",
+   "Bouts",
+   [
+    "van der Goes",
+    "Hugo van der Goes"
+   ],
+   [
+    "Gerard David"
+   ],
+   [
+    "Lucas van Leyden"
+   ],
+   "Saenredam",
+   [
+    "Paulus Potter"
+   ],
+   [
+    "van Goyen",
+    "Jan van Goyen"
+   ],
+   [
+    "Heda",
+    "Willem Claesz Heda"
+   ],
+   [
+    "Pieter Claesz"
+   ],
+   [
+    "Honthorst",
+    "Gerard van Honthorst"
+   ],
+   [
+    "ter Brugghen",
+    "Hendrick ter Brugghen"
+   ],
+   [
+    "Adriaen van Ostade"
+   ],
+   [
+    "Rachel Ruysch"
+   ],
+   [
+    "Willem van de Velde"
+   ],
+   [
+    "Aelbert Cuyp"
+   ],
+   [
+    "Joachim Patinir"
+   ],
+   [
+    "Hans Memling"
+   ],
+   [
+    "Roelant Savery"
+   ],
+   [
+    "Jan Brueghel"
+   ],
+   [
+    "Carel Fabritius"
+   ]
+  ],
+  "reject": [
+   "van Gogh",
+   "Vincent van Gogh",
+   "Mondrian",
+   "Escher",
+   "Magritte"
+  ],
+  "explanation": "Rembrandt, Vermeer, Rubens, van Eyck, Bosch, Bruegel, Frans Hals, van Dyck, Jan Steen and more. Van Gogh and Mondrian came much later.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dutch_Golden_Age_painting"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10
+ },
+ {
+  "prompt": "A Studio Ghibli film",
+  "category": "film, tv & music",
+  "answers": [
+   "Spirited Away",
+   [
+    "My Neighbour Totoro",
+    "My Neighbor Totoro",
+    "Totoro"
+   ],
+   "Princess Mononoke",
+   "Howl's Moving Castle",
+   [
+    "Kiki's Delivery Service",
+    "Kiki"
+   ],
+   "Ponyo",
+   [
+    "Castle in the Sky",
+    "Laputa"
+   ],
+   "Grave of the Fireflies",
+   "Porco Rosso",
+   [
+    "Nausicaa of the Valley of the Wind",
+    "Nausicaa",
+    "Nausicaä"
+   ],
+   "Whisper of the Heart",
+   "Pom Poko",
+   "Only Yesterday",
+   "Ocean Waves",
+   "My Neighbours the Yamadas",
+   "The Cat Returns",
+   "Tales from Earthsea",
+   [
+    "Arrietty",
+    "The Secret World of Arrietty"
+   ],
+   "From Up on Poppy Hill",
+   "The Wind Rises",
+   [
+    "The Tale of the Princess Kaguya",
+    "Princess Kaguya"
+   ],
+   "When Marnie Was There",
+   "The Red Turtle",
+   "Earwig and the Witch",
+   [
+    "The Boy and the Heron",
+    "How Do You Live"
+   ]
+  ],
+  "reject": [
+   "Akira",
+   "Your Name",
+   "Pokemon",
+   "Suzume",
+   "Paprika",
+   "Ghost in the Shell"
+  ],
+  "explanation": "Spirited Away, My Neighbour Totoro, Princess Mononoke, Howl's Moving Castle, Kiki's Delivery Service, Ponyo and The Boy and the Heron, among others.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Studio_Ghibli_works"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A Russian writer of the 1800s",
+  "category": "arts",
+  "answers": [
+   [
+    "Tolstoy",
+    "Leo Tolstoy"
+   ],
+   [
+    "Dostoevsky",
+    "Dostoyevsky",
+    "Fyodor Dostoevsky"
+   ],
+   [
+    "Chekhov",
+    "Anton Chekhov"
+   ],
+   [
+    "Pushkin",
+    "Alexander Pushkin"
+   ],
+   [
+    "Gogol",
+    "Nikolai Gogol"
+   ],
+   [
+    "Turgenev",
+    "Ivan Turgenev"
+   ],
+   [
+    "Lermontov",
+    "Mikhail Lermontov"
+   ],
+   [
+    "Goncharov",
+    "Ivan Goncharov"
+   ],
+   [
+    "Herzen",
+    "Alexander Herzen"
+   ],
+   "Saltykov-Shchedrin",
+   [
+    "Leskov",
+    "Nikolai Leskov"
+   ],
+   [
+    "Ostrovsky",
+    "Alexander Ostrovsky"
+   ],
+   [
+    "Krylov",
+    "Ivan Krylov"
+   ],
+   [
+    "Griboyedov",
+    "Alexander Griboyedov"
+   ],
+   [
+    "Nekrasov",
+    "Nikolai Nekrasov"
+   ],
+   [
+    "Tyutchev",
+    "Fyodor Tyutchev"
+   ],
+   [
+    "Fet",
+    "Afanasy Fet"
+   ],
+   [
+    "Korolenko",
+    "Vladimir Korolenko"
+   ],
+   [
+    "Garshin",
+    "Vsevolod Garshin"
+   ],
+   [
+    "Gorky",
+    "Maxim Gorky"
+   ],
+   [
+    "Chernyshevsky",
+    "Nikolai Chernyshevsky"
+   ],
+   [
+    "Karamzin",
+    "Nikolay Karamzin"
+   ],
+   [
+    "Zhukovsky",
+    "Vasily Zhukovsky"
+   ],
+   [
+    "Belinsky",
+    "Vissarion Belinsky"
+   ]
+  ],
+  "reject": [
+   "Nabokov",
+   "Bulgakov",
+   "Pasternak",
+   "Solzhenitsyn",
+   "Rasputin",
+   "Tchaikovsky",
+   "Ayn Rand"
+  ],
+  "explanation": "Tolstoy, Dostoevsky, Chekhov, Pushkin, Gogol, Turgenev, Lermontov and more. Nabokov, Bulgakov and Pasternak are 20th-century.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Russian_literature"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10
+ },
+ {
+  "prompt": "A piece of apparatus in artistic gymnastics",
+  "category": "sport & games",
+  "answers": [
+   [
+    "beam",
+    "balance beam"
+   ],
+   [
+    "vault",
+    "vaulting table",
+    "vaulting horse"
+   ],
+   [
+    "floor",
+    "floor exercise"
+   ],
+   [
+    "rings",
+    "still rings"
+   ],
+   [
+    "pommel horse",
+    "pommel"
+   ],
+   [
+    "parallel bars",
+    "p bars"
+   ],
+   [
+    "uneven bars",
+    "asymmetric bars"
+   ],
+   [
+    "high bar",
+    "horizontal bar"
+   ]
+  ],
+  "reject": [
+   "trampoline",
+   "ribbon",
+   "hoop",
+   "ball",
+   "clubs",
+   "rope",
+   "springboard",
+   "mat"
+  ],
+  "explanation": "Women: vault, uneven bars, beam, floor. Men: floor, pommel horse, rings, vault, parallel bars, high bar.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Artistic_gymnastics"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 8
+ },
+ {
+  "prompt": "An event in the men's decathlon",
+  "category": "sport & games",
+  "answers": [
+   [
+    "100 metres",
+    "100m",
+    "100 m",
+    "100 metre sprint"
+   ],
+   "long jump",
+   [
+    "shot put",
+    "shot",
+    "shotput"
+   ],
+   "high jump",
+   [
+    "400 metres",
+    "400m",
+    "400 m"
+   ],
+   [
+    "110 metres hurdles",
+    "110m hurdles",
+    "hurdles",
+    "110 hurdles"
+   ],
+   [
+    "discus",
+    "discus throw"
+   ],
+   "pole vault",
+   [
+    "javelin",
+    "javelin throw"
+   ],
+   [
+    "1500 metres",
+    "1500m",
+    "1500 m",
+    "1,500 metres"
+   ]
+  ],
+  "reject": [
+   "triple jump",
+   "hammer",
+   "hammer throw",
+   "marathon",
+   "200 metres",
+   "200m",
+   "800 metres",
+   "800m",
+   "steeplechase",
+   "swimming",
+   "fencing",
+   "shooting",
+   "cycling"
+  ],
+  "explanation": "100m, long jump, shot put, high jump, 400m, 110m hurdles, discus, pole vault, javelin and 1500m.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Decathlon"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10
+ },
+ {
+  "prompt": "A marsupial (not a kangaroo, wallaby or koala)",
+  "category": "animals & nature",
+  "answers": [
+   "wombat",
+   [
+    "possum",
+    "opossum"
+   ],
+   [
+    "Tasmanian devil",
+    "devil"
+   ],
+   "quokka",
+   "bandicoot",
+   "bilby",
+   "numbat",
+   "quoll",
+   "sugar glider",
+   "wallaroo",
+   "pademelon",
+   "potoroo",
+   "bettong",
+   "cuscus",
+   "dunnart",
+   "antechinus",
+   [
+    "thylacine",
+    "Tasmanian tiger"
+   ],
+   [
+    "tree kangaroo"
+   ],
+   "marsupial mole",
+   "phascogale",
+   "honey possum",
+   [
+    "glider",
+    "greater glider",
+    "squirrel glider"
+   ],
+   "kowari",
+   "planigale",
+   "ningaui",
+   "monito del monte",
+   "shrew opossum",
+   "rat-kangaroo",
+   "kultarr",
+   "mulgara",
+   "dibbler",
+   "euro"
+  ],
+  "reject": [
+   "kangaroo",
+   "wallaby",
+   "koala",
+   "platypus",
+   "echidna",
+   "dingo",
+   "sloth",
+   "armadillo",
+   "lemur"
+  ],
+  "explanation": "Wombat, possum, Tasmanian devil, quokka, bandicoot, bilby, numbat, quoll, sugar glider and more. Platypus and echidna are monotremes.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marsupial"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A country that borders Brazil",
+  "category": "places",
+  "answers": [
+   "Argentina",
+   "Uruguay",
+   "Paraguay",
+   "Bolivia",
+   "Peru",
+   "Colombia",
+   "Venezuela",
+   "Guyana",
+   "Suriname",
+   [
+    "France",
+    "French Guiana"
+   ]
+  ],
+  "reject": [
+   "Chile",
+   "Ecuador",
+   "Mexico",
+   "Panama",
+   "Portugal",
+   "Spain"
+  ],
+  "explanation": "Argentina, Uruguay, Paraguay, Bolivia, Peru, Colombia, Venezuela, Guyana, Suriname and France (French Guiana). Only Chile and Ecuador in South America don't.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Borders_of_Brazil"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10
+ },
+ {
+  "prompt": "One of golf's four men's major championships",
+  "category": "sport & games",
+  "answers": [
+   [
+    "The Masters",
+    "Masters",
+    "US Masters",
+    "Masters Tournament"
+   ],
+   [
+    "US Open",
+    "U.S. Open"
+   ],
+   [
+    "The Open",
+    "Open Championship",
+    "British Open",
+    "The Open Championship"
+   ],
+   [
+    "PGA Championship",
+    "US PGA",
+    "USPGA",
+    "PGA"
+   ]
+  ],
+  "reject": [
+   "Ryder Cup",
+   "Players Championship",
+   "Wimbledon",
+   "Solheim Cup",
+   "Tour Championship",
+   "Presidents Cup"
+  ],
+  "explanation": "The Masters, the PGA Championship, the US Open and The Open Championship.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Men%27s_major_golf_championships"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 4,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "An art movement of the 1900s",
+  "category": "arts",
+  "answers": [
+   "Cubism",
+   "Surrealism",
+   [
+    "Dada",
+    "Dadaism"
+   ],
+   "Futurism",
+   "Fauvism",
+   "Expressionism",
+   "Abstract Expressionism",
+   [
+    "Pop Art",
+    "Pop"
+   ],
+   "Minimalism",
+   [
+    "Op Art",
+    "Optical art"
+   ],
+   "Bauhaus",
+   "De Stijl",
+   "Constructivism",
+   "Suprematism",
+   "Vorticism",
+   "Art Deco",
+   "Art Nouveau",
+   "Conceptual art",
+   "Neo-Expressionism",
+   "Photorealism",
+   "Fluxus",
+   "Arte Povera",
+   "Land art",
+   "Precisionism",
+   "Orphism",
+   "Rayonism",
+   "Der Blaue Reiter",
+   "Die Brücke",
+   "Situationism",
+   "Young British Artists",
+   "Street art",
+   "Neo-Dada",
+   "Colour Field",
+   "Action painting",
+   "Lyrical Abstraction",
+   "Kinetic art",
+   "Performance art",
+   "Neo-plasticism",
+   "Purism",
+   "Metaphysical painting",
+   "New Objectivity",
+   "Harlem Renaissance",
+   "Social realism",
+   "Socialist realism",
+   "Magic realism",
+   "Tachisme",
+   "CoBrA",
+   "Stuckism",
+   "Graffiti art",
+   "Video art",
+   "Pointillism",
+   "Post-Impressionism"
+  ],
+  "reject": [
+   "Impressionism",
+   "Baroque",
+   "Renaissance",
+   "Romanticism",
+   "Rococo",
+   "Gothic",
+   "Realism"
+  ],
+  "explanation": "Cubism, Surrealism, Dada, Futurism, Fauvism, Expressionism, Pop Art, Bauhaus, Art Deco, Minimalism and more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_art_movements"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10
+ },
+ {
+  "prompt": "A Best Picture Oscar winner from 2001 to 2026",
+  "category": "film, tv & music",
+  "answers": [
+   "Gladiator",
+   "A Beautiful Mind",
+   "Chicago",
+   [
+    "The Lord of the Rings: The Return of the King",
+    "Return of the King",
+    "Lord of the Rings"
+   ],
+   "Million Dollar Baby",
+   "Crash",
+   "The Departed",
+   "No Country for Old Men",
+   "Slumdog Millionaire",
+   "The Hurt Locker",
+   "The King's Speech",
+   "The Artist",
+   "Argo",
+   "12 Years a Slave",
+   "Birdman",
+   "Spotlight",
+   "Moonlight",
+   "The Shape of Water",
+   "Green Book",
+   "Parasite",
+   "Nomadland",
+   "CODA",
+   [
+    "Everything Everywhere All at Once",
+    "Everything Everywhere"
+   ],
+   "Oppenheimer",
+   "Anora",
+   "One Battle After Another"
+  ],
+  "reject": [
+   "La La Land",
+   "Titanic",
+   "Avatar",
+   "Barbie",
+   "Brokeback Mountain",
+   "The Social Network",
+   "Dune",
+   "Joker",
+   "Black Panther",
+   "Top Gun",
+   "Conclave",
+   "The Brutalist",
+   "Wicked"
+  ],
+  "explanation": "Gladiator (2001 ceremony) through Oppenheimer, Anora and One Battle After Another (2026). La La Land was famously announced by mistake; Moonlight won.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10
+ },
+ {
+  "prompt": "A Chinese dynasty",
+  "category": "people & history",
+  "answers": [
+   "Ming",
+   "Qing",
+   "Han",
+   "Tang",
+   "Song",
+   "Yuan",
+   "Zhou",
+   "Shang",
+   "Qin",
+   "Xia",
+   "Sui",
+   "Jin",
+   "Liao",
+   "Northern Wei",
+   "Western Xia",
+   "Wu",
+   "Shu",
+   "Wei",
+   "Chen",
+   "Liang",
+   "Northern Song",
+   "Southern Song",
+   "Eastern Han",
+   "Western Han",
+   "Xin",
+   "Later Liang",
+   "Later Tang",
+   "Later Jin",
+   "Later Han",
+   "Later Zhou",
+   "Northern Qi",
+   "Northern Zhou",
+   "Eastern Jin",
+   "Western Jin"
+  ],
+  "reject": [
+   "Mao",
+   "Tokugawa",
+   "Meiji",
+   "Joseon",
+   "Mughal",
+   "Ottoman",
+   "Kuomintang",
+   "Manchu"
+  ],
+  "explanation": "Xia, Shang, Zhou, Qin, Han, Sui, Tang, Song, Yuan, Ming and Qing are the big ones.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dynasties_of_China"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10
+ },
+ {
+  "prompt": "A geological period",
+  "category": "science & body",
+  "answers": [
+   "Cambrian",
+   "Ordovician",
+   "Silurian",
+   "Devonian",
+   "Carboniferous",
+   "Permian",
+   "Triassic",
+   "Jurassic",
+   "Cretaceous",
+   [
+    "Paleogene",
+    "Palaeogene"
+   ],
+   "Neogene",
+   "Quaternary",
+   "Ediacaran",
+   "Cryogenian",
+   "Tonian",
+   "Stenian",
+   "Ectasian",
+   "Calymmian",
+   "Statherian",
+   "Orosirian",
+   "Rhyacian",
+   "Siderian",
+   "Mississippian",
+   "Pennsylvanian",
+   "Tertiary"
+  ],
+  "reject": [
+   "Holocene",
+   "Pleistocene",
+   "Eocene",
+   "Miocene",
+   "Pliocene",
+   "Oligocene",
+   "Paleocene",
+   "Mesozoic",
+   "Paleozoic",
+   "Cenozoic",
+   "Precambrian",
+   "Ice Age",
+   "Stone Age",
+   "Bronze Age",
+   "Anthropocene"
+  ],
+  "explanation": "Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian, Triassic, Jurassic, Cretaceous, Paleogene, Neogene, Quaternary and the Precambrian periods. Eocene, Holocene and the like are epochs; Mesozoic is an era.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geologic_time_scale"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10
+ },
+ {
+  "prompt": "A mathematician from ancient Greece",
+  "category": "numbers",
+  "answers": [
+   "Pythagoras",
+   "Euclid",
+   "Archimedes",
+   "Thales",
+   "Eratosthenes",
+   "Hipparchus",
+   "Apollonius",
+   "Diophantus",
+   "Hypatia",
+   "Ptolemy",
+   [
+    "Zeno",
+    "Zeno of Elea"
+   ],
+   "Eudoxus",
+   [
+    "Heron",
+    "Hero of Alexandria"
+   ],
+   "Pappus",
+   "Archytas",
+   "Theaetetus",
+   "Menelaus",
+   "Nicomachus",
+   "Proclus",
+   "Hippocrates of Chios",
+   "Aristarchus",
+   "Democritus",
+   "Anaximander",
+   "Theon",
+   "Philolaus",
+   "Hippias",
+   "Dinostratus",
+   "Menaechmus",
+   "Autolycus",
+   "Conon",
+   "Nicomedes",
+   "Diocles",
+   "Zenodorus",
+   "Hypsicles",
+   "Theodosius",
+   "Sporus",
+   "Serenus",
+   "Eutocius"
+  ],
+  "reject": [
+   "Aristotle",
+   "Socrates",
+   "Newton",
+   "Fibonacci",
+   "Euler",
+   "Descartes",
+   "Homer",
+   "Hippocrates"
+  ],
+  "explanation": "Pythagoras, Euclid, Archimedes, Thales, Eratosthenes, Hypatia, Ptolemy, Diophantus and more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_mathematics"
+  ],
+  "ease": 27,
+  "tier": 16,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A Roman emperor",
+  "category": "people & history",
+  "answers": [
+   "Augustus",
+   "Tiberius",
+   "Caligula",
+   "Claudius",
+   "Nero",
+   "Galba",
+   "Otho",
+   "Vitellius",
+   "Vespasian",
+   "Titus",
+   "Domitian",
+   "Nerva",
+   "Trajan",
+   "Hadrian",
+   "Antoninus Pius",
+   "Marcus Aurelius",
+   "Lucius Verus",
+   "Commodus",
+   "Pertinax",
+   "Didius Julianus",
+   "Septimius Severus",
+   "Caracalla",
+   "Geta",
+   "Macrinus",
+   "Elagabalus",
+   "Severus Alexander",
+   "Maximinus Thrax",
+   "Gordian",
+   "Philip the Arab",
+   "Decius",
+   "Valerian",
+   "Gallienus",
+   "Claudius Gothicus",
+   "Aurelian",
+   "Tacitus",
+   "Probus",
+   "Carus",
+   "Carinus",
+   "Numerian",
+   "Diocletian",
+   "Maximian",
+   "Constantius",
+   "Galerius",
+   "Constantine",
+   "Licinius",
+   "Maxentius",
+   "Julian",
+   "Jovian",
+   "Valentinian",
+   "Valens",
+   "Gratian",
+   "Theodosius",
+   "Honorius",
+   "Arcadius",
+   "Romulus Augustulus",
+   "Justinian",
+   "Heraclius",
+   "Majorian",
+   "Anthemius",
+   "Avitus",
+   "Petronius Maximus",
+   "Libius Severus",
+   "Olybrius",
+   "Glycerius",
+   "Julius Nepos",
+   "Pupienus",
+   "Balbinus",
+   "Trebonianus Gallus",
+   "Aemilian",
+   "Quintillus",
+   "Florianus",
+   "Severus",
+   "Constans",
+   "Magnus Maximus",
+   "Theodosius II",
+   "Valentinian III"
+  ],
+  "reject": [
+   "Julius Caesar",
+   "Caesar",
+   "Cicero",
+   "Spartacus",
+   "Pompey",
+   "Brutus",
+   "Mark Antony",
+   "Romulus",
+   "Remus",
+   "Hannibal",
+   "Maximus"
+  ],
+  "explanation": "Augustus, Tiberius, Caligula, Claudius, Nero, Vespasian, Trajan, Hadrian, Marcus Aurelius, Commodus, Constantine and many more. Julius Caesar was never emperor.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Roman_emperors"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "One of the Seven Wonders of the Ancient World",
+  "category": "people & history",
+  "answers": [
+   [
+    "Great Pyramid of Giza",
+    "Great Pyramid",
+    "Pyramids of Giza",
+    "pyramids",
+    "Pyramid of Giza",
+    "Pyramid of Khufu"
+   ],
+   [
+    "Hanging Gardens of Babylon",
+    "Hanging Gardens"
+   ],
+   [
+    "Temple of Artemis",
+    "Temple of Artemis at Ephesus"
+   ],
+   [
+    "Statue of Zeus at Olympia",
+    "Statue of Zeus"
+   ],
+   [
+    "Mausoleum at Halicarnassus",
+    "Mausoleum of Halicarnassus",
+    "Mausoleum"
+   ],
+   [
+    "Colossus of Rhodes",
+    "Colossus"
+   ],
+   [
+    "Lighthouse of Alexandria",
+    "Pharos of Alexandria",
+    "Pharos",
+    "Lighthouse at Alexandria"
+   ]
+  ],
+  "reject": [
+   "Great Wall of China",
+   "Colosseum",
+   "Parthenon",
+   "Stonehenge",
+   "Taj Mahal",
+   "Petra",
+   "Machu Picchu",
+   "Sphinx",
+   "Great Sphinx",
+   "Acropolis",
+   "Christ the Redeemer",
+   "Chichen Itza"
+  ],
+  "explanation": "The Great Pyramid of Giza, the Hanging Gardens of Babylon, the Temple of Artemis, the Statue of Zeus, the Mausoleum at Halicarnassus, the Colossus of Rhodes and the Lighthouse of Alexandria.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 7,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A desert in Asia",
+  "category": "places",
+  "answers": [
+   "Gobi",
+   "Thar",
+   [
+    "Taklamakan",
+    "Taklimakan"
+   ],
+   [
+    "Karakum",
+    "Kara Kum"
+   ],
+   [
+    "Kyzylkum",
+    "Kyzyl Kum"
+   ],
+   "Arabian",
+   [
+    "Rub' al Khali",
+    "Empty Quarter",
+    "Rub al Khali"
+   ],
+   "Syrian",
+   "Negev",
+   [
+    "Dasht-e Kavir",
+    "Great Salt Desert",
+    "Kavir"
+   ],
+   [
+    "Dasht-e Lut",
+    "Lut"
+   ],
+   "Ordos",
+   "Badain Jaran",
+   "Tengger",
+   "Kumtag",
+   "Judean",
+   "Wahiba Sands",
+   "Nefud",
+   "An Nafud",
+   "Dahna",
+   "Cholistan",
+   "Registan",
+   "Katpana",
+   "Aralkum",
+   "Betpak-Dala",
+   "Ladakh",
+   "Sinai"
+  ],
+  "reject": [
+   "Sahara",
+   "Kalahari",
+   "Namib",
+   "Atacama",
+   "Mojave",
+   "Sonoran",
+   "Antarctic",
+   "Great",
+   "Simpson",
+   "Patagonian"
+  ],
+  "explanation": "Gobi, Thar, Taklamakan, Karakum, Kyzylkum, the Arabian Desert and its Empty Quarter, the Syrian Desert, the Negev and more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_deserts_by_area"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A city that has hosted the Winter Olympics",
+  "category": "sport & games",
+  "answers": [
+   "Chamonix",
+   [
+    "St. Moritz",
+    "St Moritz",
+    "Saint Moritz"
+   ],
+   "Lake Placid",
+   "Garmisch-Partenkirchen",
+   "Oslo",
+   [
+    "Cortina d'Ampezzo",
+    "Cortina"
+   ],
+   [
+    "Squaw Valley",
+    "Palisades Tahoe"
+   ],
+   "Innsbruck",
+   "Grenoble",
+   "Sapporo",
+   "Sarajevo",
+   "Calgary",
+   "Albertville",
+   "Lillehammer",
+   "Nagano",
+   "Salt Lake City",
+   [
+    "Turin",
+    "Torino"
+   ],
+   "Vancouver",
+   "Sochi",
+   [
+    "Pyeongchang",
+    "PyeongChang"
+   ],
+   "Beijing",
+   [
+    "Milan",
+    "Milano"
+   ]
+  ],
+  "reject": [
+   "Whistler",
+   "Aspen",
+   "Zermatt",
+   "Davos",
+   "Val d'Isère",
+   "Courchevel",
+   "Banff",
+   "Moscow",
+   "Stockholm",
+   "Helsinki",
+   "Paris",
+   "London",
+   "Annecy",
+   "French Alps"
+  ],
+  "explanation": "From Chamonix 1924 to Milan and Cortina 2026. The 2030 Games go to the French Alps.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Winter_Olympic_Games"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A country in Central America",
+  "category": "places",
+  "answers": [
+   "Belize",
+   "Guatemala",
+   "Honduras",
+   "El Salvador",
+   "Nicaragua",
+   [
+    "Costa Rica"
+   ],
+   "Panama"
+  ],
+  "reject": [
+   "Mexico",
+   "Cuba",
+   "Jamaica",
+   "Colombia",
+   "Puerto Rico",
+   "Dominican Republic",
+   "Haiti",
+   "Venezuela",
+   "Ecuador"
+  ],
+  "explanation": "Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Central_America"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 7,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A collective noun for a group of birds (not 'flock')",
+  "category": "words",
+  "answers": [
+   [
+    "murder",
+    "murder of crows"
+   ],
+   [
+    "parliament",
+    "parliament of owls"
+   ],
+   [
+    "murmuration",
+    "murmuration of starlings"
+   ],
+   [
+    "gaggle",
+    "gaggle of geese"
+   ],
+   [
+    "skein",
+    "skein of geese"
+   ],
+   [
+    "exaltation",
+    "exaltation of larks"
+   ],
+   [
+    "charm",
+    "charm of finches",
+    "charm of goldfinches"
+   ],
+   [
+    "unkindness",
+    "unkindness of ravens"
+   ],
+   [
+    "conspiracy",
+    "conspiracy of ravens"
+   ],
+   [
+    "convocation",
+    "convocation of eagles"
+   ],
+   [
+    "bevy",
+    "bevy of quail"
+   ],
+   [
+    "covey",
+    "covey of partridges"
+   ],
+   [
+    "siege",
+    "siege of herons"
+   ],
+   [
+    "wisp",
+    "wisp of snipe"
+   ],
+   [
+    "tiding",
+    "tidings",
+    "tiding of magpies"
+   ],
+   [
+    "mischief",
+    "mischief of magpies"
+   ],
+   [
+    "pandemonium",
+    "pandemonium of parrots"
+   ],
+   [
+    "flamboyance",
+    "flamboyance of flamingos"
+   ],
+   [
+    "raft",
+    "raft of ducks"
+   ],
+   [
+    "paddling",
+    "paddling of ducks"
+   ],
+   [
+    "team",
+    "team of ducks"
+   ],
+   [
+    "kettle",
+    "kettle of hawks"
+   ],
+   [
+    "cast",
+    "cast of hawks"
+   ],
+   [
+    "host",
+    "host of sparrows"
+   ],
+   [
+    "descent",
+    "descent of woodpeckers"
+   ],
+   [
+    "richness",
+    "richness of martins"
+   ],
+   [
+    "chattering",
+    "chattering of choughs"
+   ],
+   [
+    "murmuration"
+   ],
+   [
+    "herd",
+    "herd of wrens"
+   ],
+   [
+    "colony",
+    "colony of penguins"
+   ],
+   [
+    "waddle",
+    "waddle of penguins"
+   ],
+   [
+    "rookery"
+   ],
+   [
+    "muster",
+    "muster of peacocks"
+   ],
+   [
+    "ostentation",
+    "ostentation of peacocks"
+   ],
+   [
+    "party",
+    "party of jays"
+   ],
+   [
+    "band",
+    "band of jays"
+   ],
+   [
+    "deceit",
+    "deceit of lapwings"
+   ],
+   [
+    "dole",
+    "dole of doves"
+   ],
+   [
+    "pitying",
+    "pitying of doves"
+   ],
+   [
+    "fall",
+    "fall of woodcock"
+   ],
+   [
+    "bouquet",
+    "bouquet of pheasants"
+   ],
+   [
+    "nye",
+    "nide",
+    "nye of pheasants"
+   ],
+   [
+    "wedge",
+    "wedge of swans"
+   ],
+   [
+    "bank",
+    "bank of swans"
+   ],
+   [
+    "lamentation",
+    "lamentation of swans"
+   ],
+   [
+    "mustering",
+    "mustering of storks"
+   ],
+   [
+    "piteousness",
+    "piteousness of doves"
+   ],
+   [
+    "congregation",
+    "congregation of plovers"
+   ],
+   [
+    "stand",
+    "stand of flamingos"
+   ],
+   [
+    "clattering",
+    "clattering of jackdaws"
+   ],
+   [
+    "train",
+    "train of jackdaws"
+   ],
+   [
+    "volery"
+   ],
+   [
+    "brood"
+   ],
+   [
+    "clutch"
+   ],
+   [
+    "parcel",
+    "parcel of penguins"
+   ],
+   [
+    "ascension",
+    "ascension of larks"
+   ],
+   [
+    "tok",
+    "tok of capercaillie"
+   ],
+   [
+    "fling",
+    "fling of dunlins"
+   ],
+   [
+    "spring",
+    "spring of teal"
+   ],
+   [
+    "sord",
+    "sord of mallards"
+   ],
+   [
+    "badling",
+    "badling of ducks"
+   ],
+   [
+    "dissimulation",
+    "dissimulation of birds"
+   ],
+   [
+    "asylum",
+    "asylum of loons"
+   ],
+   [
+    "kit",
+    "kit of pigeons"
+   ],
+   [
+    "loft",
+    "loft of pigeons"
+   ]
+  ],
+  "reject": [
+   "flock",
+   "herd of cows",
+   "pack",
+   "pride",
+   "school",
+   "shoal",
+   "swarm",
+   "troop",
+   "gang"
+  ],
+  "explanation": "A murder of crows, a parliament of owls, a murmuration of starlings, a gaggle or skein of geese, an exaltation of larks, a charm of finches and dozens more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_English_terms_of_venery,_by_animal"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A currency used in Asia (not a dollar)",
+  "category": "places",
+  "answers": [
+   "yen",
+   [
+    "yuan",
+    "renminbi",
+    "RMB"
+   ],
+   "won",
+   "rupee",
+   "baht",
+   "ringgit",
+   "rupiah",
+   "dong",
+   [
+    "peso",
+    "Philippine peso"
+   ],
+   "riyal",
+   "rial",
+   "dinar",
+   "dirham",
+   "taka",
+   "kyat",
+   "kip",
+   "riel",
+   "tenge",
+   "som",
+   "manat",
+   "lari",
+   "dram",
+   "afghani",
+   [
+    "tugrik",
+    "togrog"
+   ],
+   "ngultrum",
+   "rufiyaa",
+   [
+    "shekel",
+    "new shekel",
+    "sheqel"
+   ],
+   [
+    "lira",
+    "Turkish lira"
+   ],
+   "pataca",
+   [
+    "pound",
+    "Lebanese pound",
+    "Syrian pound"
+   ],
+   "somoni",
+   "sum",
+   "rouble",
+   "ruble"
+  ],
+  "reject": [
+   "dollar",
+   "euro",
+   "pound sterling",
+   "franc",
+   "krona",
+   "zloty",
+   "forint",
+   "bitcoin",
+   "sterling"
+  ],
+  "explanation": "Yen, yuan, won, rupee, baht, ringgit, rupiah, dong, riyal, dinar, dirham, taka, tenge and many more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_circulating_currencies"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10
+ },
+ {
+  "prompt": "A cocktail made with gin",
+  "category": "food & drink",
+  "answers": [
+   [
+    "martini",
+    "dry martini",
+    "gin martini"
+   ],
+   [
+    "gin and tonic",
+    "G&T",
+    "gin tonic"
+   ],
+   "negroni",
+   "Tom Collins",
+   "gimlet",
+   "French 75",
+   "Aviation",
+   "Bramble",
+   "Singapore Sling",
+   "Last Word",
+   [
+    "Corpse Reviver",
+    "Corpse Reviver No. 2"
+   ],
+   "Clover Club",
+   "White Lady",
+   [
+    "Gin Fizz",
+    "Ramos Gin Fizz",
+    "Ramos Fizz"
+   ],
+   "Bee's Knees",
+   "Southside",
+   "Hanky Panky",
+   "Martinez",
+   [
+    "Vesper",
+    "Vesper Martini"
+   ],
+   "Red Snapper",
+   "Pink Gin",
+   "Gin Rickey",
+   "Monkey Gland",
+   "Bronx",
+   "Long Island Iced Tea",
+   "Gin Sour",
+   "Negroni Sbagliato",
+   "Gibson",
+   "Pegu Club",
+   "Army & Navy",
+   "Gin Buck",
+   "Gin Sling",
+   "Gin Basil Smash",
+   "Breakfast Martini",
+   "Tuxedo",
+   "Alaska",
+   "Casino",
+   "Bijou",
+   "Twentieth Century",
+   "Satan's Whiskers",
+   "Paradise",
+   "Pink Lady",
+   "Salty Dog",
+   "Greyhound",
+   "Collins",
+   "Vieux Mot",
+   "Gin Daisy",
+   "Gin and It",
+   "Pimm's Cup"
+  ],
+  "reject": [
+   "mojito",
+   "margarita",
+   "daiquiri",
+   "cosmopolitan",
+   "pina colada",
+   "old fashioned",
+   "manhattan",
+   "mai tai",
+   "bloody mary",
+   "screwdriver",
+   "espresso martini",
+   "Moscow mule",
+   "cuba libre",
+   "caipirinha",
+   "Aperol spritz",
+   "sex on the beach",
+   "white russian"
+  ],
+  "explanation": "Martini, gin and tonic, negroni, Tom Collins, gimlet, French 75, Aviation, Bramble, Singapore Sling, Last Word and more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_cocktails"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10
+ },
+ {
+  "prompt": "A Knight of the Round Table",
+  "category": "people & history",
+  "answers": [
+   "Lancelot",
+   "Gawain",
+   "Galahad",
+   [
+    "Percival",
+    "Perceval",
+    "Parsifal",
+    "Parzival"
+   ],
+   [
+    "Bedivere",
+    "Bedwyr"
+   ],
+   [
+    "Kay",
+    "Cai",
+    "Sir Kay"
+   ],
+   [
+    "Tristan",
+    "Tristram"
+   ],
+   "Gareth",
+   "Lamorak",
+   "Bors",
+   "Gaheris",
+   "Agravain",
+   "Mordred",
+   [
+    "Ector",
+    "Ector de Maris"
+   ],
+   "Pellinore",
+   "Geraint",
+   [
+    "Yvain",
+    "Owain",
+    "Ywain"
+   ],
+   "Lucan",
+   "Dagonet",
+   "Safir",
+   "Palamedes",
+   "Elyan",
+   [
+    "Breunor",
+    "La Cote Male Taile"
+   ],
+   "Erec",
+   "Sagramore",
+   "Dinadan",
+   "Lionel",
+   "Bleoberis",
+   "Griflet",
+   "Caradoc",
+   "Tor",
+   "Aglovale",
+   "Morholt",
+   "Brunor",
+   "Calogrenant",
+   "Hector",
+   "Pelleas",
+   "Ironside",
+   "Persant",
+   "Segwarides",
+   "Urien",
+   "Uwain",
+   "Marhaus",
+   "Baudwin",
+   "Bagdemagus",
+   "Balin",
+   "Balan",
+   "Galehaut",
+   "Gingalain",
+   "Lot",
+   "Mador",
+   "Meliot",
+   "Morien",
+   "Patrise",
+   "Pinel",
+   "Tristram"
+  ],
+  "reject": [
+   "Arthur",
+   "King Arthur",
+   "Merlin",
+   "Guinevere",
+   "Morgan le Fay",
+   "Excalibur",
+   "Robin Hood",
+   "Lady of the Lake",
+   "Uther",
+   "Uther Pendragon",
+   "Green Knight",
+   "Nimue"
+  ],
+  "explanation": "Lancelot, Gawain, Galahad, Percival, Bedivere, Kay, Tristan, Gareth, Bors, Mordred and more. Arthur and Merlin don't count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Knights_of_the_Round_Table"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10
+ },
+ {
+  "prompt": "A composer of the Baroque era",
+  "category": "film, tv & music",
+  "answers": [
+   [
+    "Bach",
+    "J. S. Bach",
+    "Johann Sebastian Bach"
+   ],
+   [
+    "Handel",
+    "Händel",
+    "George Frideric Handel"
+   ],
+   [
+    "Vivaldi",
+    "Antonio Vivaldi"
+   ],
+   [
+    "Purcell",
+    "Henry Purcell"
+   ],
+   [
+    "Telemann",
+    "Georg Philipp Telemann"
+   ],
+   [
+    "Monteverdi",
+    "Claudio Monteverdi"
+   ],
+   [
+    "Corelli",
+    "Arcangelo Corelli"
+   ],
+   [
+    "Scarlatti",
+    "Domenico Scarlatti",
+    "Alessandro Scarlatti"
+   ],
+   [
+    "Rameau",
+    "Jean-Philippe Rameau"
+   ],
+   [
+    "Lully",
+    "Jean-Baptiste Lully"
+   ],
+   [
+    "Couperin",
+    "François Couperin"
+   ],
+   [
+    "Pachelbel",
+    "Johann Pachelbel"
+   ],
+   [
+    "Albinoni",
+    "Tomaso Albinoni"
+   ],
+   [
+    "Buxtehude",
+    "Dieterich Buxtehude"
+   ],
+   [
+    "Schütz",
+    "Schutz",
+    "Heinrich Schütz"
+   ],
+   [
+    "Charpentier",
+    "Marc-Antoine Charpentier"
+   ],
+   "Tartini",
+   "Torelli",
+   "Biber",
+   "Frescobaldi",
+   "Zelenka",
+   "Pergolesi",
+   "Marcello",
+   "Geminiani",
+   "Locatelli",
+   "Quantz",
+   "Blow",
+   "Boyce",
+   "Arne",
+   "Leclair",
+   "Marais",
+   "Sainte-Colombe",
+   "Froberger",
+   "Pasquini",
+   "Stradella",
+   "Cavalli",
+   "Carissimi",
+   "Caccini",
+   "Peri",
+   "Biagio Marini",
+   "Strozzi",
+   "Barbara Strozzi",
+   "Fux",
+   "Heinichen",
+   "Graupner",
+   "Hasse",
+   "Pisendel",
+   "Muffat",
+   "Kuhnau",
+   "Böhm",
+   "Bruhns",
+   "Weiss",
+   "Jacquet de La Guerre",
+   "Delalande",
+   "Campra",
+   "Mondonville",
+   "Sammartini",
+   "Durante",
+   "Leo",
+   "Porpora",
+   "Hotteterre",
+   "Boismortier",
+   "Dandrieu",
+   "Daquin"
+  ],
+  "reject": [
+   "Mozart",
+   "Beethoven",
+   "Haydn",
+   "Chopin",
+   "Schubert",
+   "Tchaikovsky",
+   "Brahms",
+   "Wagner",
+   "Verdi",
+   "Liszt",
+   "Debussy"
+  ],
+  "explanation": "Bach, Handel, Vivaldi, Purcell, Telemann, Monteverdi, Corelli, Scarlatti, Rameau, Lully, Pachelbel and more. Mozart and Haydn are Classical.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Baroque_composers"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10
+ },
+ {
+  "prompt": "A villain in a Shakespeare play",
+  "category": "arts",
+  "answers": [
+   "Iago",
+   "Macbeth",
+   "Lady Macbeth",
+   [
+    "Richard III",
+    "Richard",
+    "Richard of Gloucester"
+   ],
+   "Edmund",
+   "Goneril",
+   "Regan",
+   "Claudius",
+   "Shylock",
+   [
+    "Aaron",
+    "Aaron the Moor"
+   ],
+   "Tamora",
+   "Don John",
+   [
+    "Cornwall",
+    "Duke of Cornwall"
+   ],
+   "Angelo",
+   "Iachimo",
+   "Cloten",
+   [
+    "Antonio",
+    "Antonio (The Tempest)"
+   ],
+   "Sebastian",
+   "Caliban",
+   "Oliver",
+   "Duke Frederick",
+   "Proteus",
+   "Saturninus",
+   "Chiron",
+   "Demetrius",
+   "Oswald",
+   "Leontes",
+   "Tybalt",
+   "Cassius",
+   "Thersites",
+   "Pandarus",
+   "Joan la Pucelle",
+   "Suffolk",
+   "Jack Cade",
+   "Borachio",
+   "Conrade",
+   "Stephano",
+   "Trinculo",
+   "Lucio",
+   "Bertram",
+   "Parolles",
+   "Queen Margaret"
+  ],
+  "reject": [
+   "Hamlet",
+   "Othello",
+   "Romeo",
+   "Juliet",
+   "King Lear",
+   "Lear",
+   "Prospero",
+   "Puck",
+   "Falstaff",
+   "Brutus",
+   "Ophelia",
+   "Desdemona",
+   "Cordelia",
+   "Banquo",
+   "Mercutio",
+   "Portia"
+  ],
+  "explanation": "Iago, Macbeth and Lady Macbeth, Richard III, Edmund, Goneril and Regan, Claudius, Aaron, Tamora, Don John and more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Category:Shakespearean_villains"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10
+ },
+ {
+  "prompt": "A Greek hero who fought at Troy",
+  "category": "people & history",
+  "answers": [
+   "Achilles",
+   [
+    "Odysseus",
+    "Ulysses"
+   ],
+   "Agamemnon",
+   "Menelaus",
+   [
+    "Ajax",
+    "Aias",
+    "Ajax the Great",
+    "Ajax the Lesser"
+   ],
+   "Diomedes",
+   "Patroclus",
+   "Nestor",
+   "Philoctetes",
+   "Idomeneus",
+   [
+    "Neoptolemus",
+    "Pyrrhus"
+   ],
+   "Teucer",
+   "Palamedes",
+   "Protesilaus",
+   "Antilochus",
+   "Machaon",
+   "Podalirius",
+   "Epeius",
+   "Sinon",
+   "Thersites",
+   "Meriones",
+   "Eurypylus",
+   "Menestheus",
+   "Thrasymedes",
+   "Calchas",
+   "Phoenix",
+   "Automedon",
+   "Tlepolemus",
+   "Sthenelus",
+   "Euryalus",
+   "Thoas",
+   "Podarces",
+   "Eumelus",
+   "Peneleos",
+   "Leitus"
+  ],
+  "reject": [
+   "Hector",
+   "Paris",
+   "Priam",
+   "Aeneas",
+   "Helen",
+   "Hercules",
+   "Heracles",
+   "Perseus",
+   "Theseus",
+   "Jason",
+   "Cassandra",
+   "Andromache",
+   "Troilus",
+   "Memnon",
+   "Penthesilea",
+   "Zeus",
+   "Apollo"
+  ],
+  "explanation": "Achilles, Odysseus, Agamemnon, Menelaus, Ajax, Diomedes, Patroclus, Nestor and more. Hector, Paris and Aeneas were Trojans.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Achaean_leaders_in_the_Trojan_War"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A mountain over 8,000 metres high",
+  "category": "places",
+  "answers": [
+   [
+    "Everest",
+    "Mount Everest",
+    "Chomolungma",
+    "Sagarmatha"
+   ],
+   [
+    "K2",
+    "Godwin-Austen"
+   ],
+   [
+    "Kangchenjunga",
+    "Kanchenjunga"
+   ],
+   "Lhotse",
+   "Makalu",
+   "Cho Oyu",
+   "Dhaulagiri",
+   "Manaslu",
+   "Nanga Parbat",
+   "Annapurna",
+   [
+    "Gasherbrum I",
+    "Hidden Peak",
+    "Gasherbrum"
+   ],
+   "Broad Peak",
+   "Gasherbrum II",
+   [
+    "Shishapangma",
+    "Xixabangma"
+   ]
+  ],
+  "reject": [
+   "Kilimanjaro",
+   "Mont Blanc",
+   "Denali",
+   "McKinley",
+   "Aconcagua",
+   "Elbrus",
+   "Matterhorn",
+   "Fuji",
+   "Ben Nevis",
+   "Eiger",
+   "K1",
+   "Ama Dablam",
+   "Vinson"
+  ],
+  "explanation": "Everest, K2, Kangchenjunga, Lhotse, Makalu, Cho Oyu, Dhaulagiri, Manaslu, Nanga Parbat, Annapurna, Gasherbrum I and II, Broad Peak and Shishapangma.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10
+ },
+ {
+  "prompt": "A Platonic solid",
+  "category": "numbers",
+  "answers": [
+   "tetrahedron",
+   [
+    "cube",
+    "hexahedron"
+   ],
+   "octahedron",
+   "dodecahedron",
+   "icosahedron"
+  ],
+  "reject": [
+   "sphere",
+   "cylinder",
+   "cone",
+   "pyramid",
+   "prism",
+   "cuboid",
+   "square",
+   "triangle",
+   "torus"
+  ],
+  "explanation": "Tetrahedron, cube, octahedron, dodecahedron and icosahedron: the only five solids with identical regular faces.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Platonic_solid"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 5
+ },
+ {
+  "prompt": "A stock market index",
+  "category": "everyday",
+  "answers": [
+   [
+    "FTSE 100",
+    "FTSE",
+    "Footsie"
+   ],
+   [
+    "Dow Jones",
+    "Dow",
+    "Dow Jones Industrial Average",
+    "DJIA"
+   ],
+   [
+    "S&P 500",
+    "S and P 500",
+    "SP500",
+    "S&P"
+   ],
+   [
+    "Nasdaq",
+    "Nasdaq Composite",
+    "Nasdaq 100"
+   ],
+   [
+    "Nikkei",
+    "Nikkei 225"
+   ],
+   [
+    "DAX",
+    "DAX 40"
+   ],
+   [
+    "CAC 40",
+    "CAC"
+   ],
+   [
+    "Hang Seng"
+   ],
+   [
+    "Euro Stoxx 50",
+    "Euro Stoxx",
+    "Stoxx 600"
+   ],
+   [
+    "Russell 2000",
+    "Russell"
+   ],
+   [
+    "Sensex",
+    "BSE Sensex"
+   ],
+   [
+    "Nifty 50",
+    "Nifty"
+   ],
+   [
+    "ASX 200",
+    "S&P/ASX 200",
+    "All Ordinaries"
+   ],
+   [
+    "TSX",
+    "S&P/TSX Composite"
+   ],
+   [
+    "IBEX 35",
+    "IBEX"
+   ],
+   [
+    "FTSE MIB"
+   ],
+   [
+    "KOSPI"
+   ],
+   [
+    "SMI",
+    "Swiss Market Index"
+   ],
+   [
+    "AEX"
+   ],
+   [
+    "Shanghai Composite",
+    "SSE Composite",
+    "CSI 300"
+   ],
+   [
+    "Bovespa",
+    "Ibovespa"
+   ],
+   [
+    "FTSE 250"
+   ],
+   [
+    "FTSE All-Share"
+   ],
+   [
+    "Wilshire 5000"
+   ],
+   [
+    "MSCI World"
+   ],
+   [
+    "Straits Times Index",
+    "STI"
+   ],
+   [
+    "TOPIX"
+   ],
+   [
+    "OMX",
+    "OMX Stockholm 30"
+   ],
+   [
+    "BEL 20"
+   ],
+   [
+    "PSI 20"
+   ],
+   [
+    "ATX"
+   ],
+   [
+    "Merval"
+   ],
+   [
+    "IPC",
+    "S&P/BMV IPC"
+   ],
+   [
+    "Tadawul",
+    "TASI"
+   ],
+   [
+    "NZX 50"
+   ],
+   [
+    "Taiex"
+   ],
+   [
+    "JSE Top 40"
+   ],
+   [
+    "VIX"
+   ]
+  ],
+  "reject": [
+   "Bitcoin",
+   "NYSE",
+   "LSE",
+   "London Stock Exchange",
+   "New York Stock Exchange",
+   "Wall Street",
+   "Bloomberg",
+   "Moody's"
+  ],
+  "explanation": "FTSE 100, Dow Jones, S&P 500, Nasdaq, Nikkei 225, DAX, CAC 40, Hang Seng and many more. The NYSE and LSE are exchanges, not indices.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_stock_market_indices"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10
+ },
+ {
+  "prompt": "The name of a polygon with more than eight sides",
+  "category": "numbers",
+  "answers": [
+   [
+    "nonagon",
+    "enneagon"
+   ],
+   "decagon",
+   [
+    "hendecagon",
+    "undecagon",
+    "endecagon"
+   ],
+   "dodecagon",
+   [
+    "tridecagon",
+    "triskaidecagon"
+   ],
+   [
+    "tetradecagon",
+    "tetrakaidecagon"
+   ],
+   [
+    "pentadecagon",
+    "pentakaidecagon"
+   ],
+   [
+    "hexadecagon",
+    "hexakaidecagon"
+   ],
+   "heptadecagon",
+   "octadecagon",
+   [
+    "enneadecagon",
+    "nonadecagon"
+   ],
+   "icosagon",
+   "triacontagon",
+   "tetracontagon",
+   "pentacontagon",
+   "hexacontagon",
+   "heptacontagon",
+   "octacontagon",
+   "enneacontagon",
+   "hectogon",
+   "chiliagon",
+   "myriagon",
+   "megagon",
+   "googolgon",
+   "apeirogon",
+   "icositetragon",
+   "icosihenagon",
+   "icosidigon",
+   "icosipentagon"
+  ],
+  "reject": [
+   "octagon",
+   "heptagon",
+   "hexagon",
+   "pentagon",
+   "septagon",
+   "polygon",
+   "circle"
+  ],
+  "explanation": "Nonagon (9), decagon (10), hendecagon (11), dodecagon (12), and on up to the icosagon (20), chiliagon (1,000) and myriagon (10,000).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polygon"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10
+ },
+ {
+  "prompt": "An SI base unit",
+  "category": "science & body",
+  "answers": [
+   [
+    "metre",
+    "meter",
+    "m"
+   ],
+   [
+    "kilogram",
+    "kilogramme",
+    "kg"
+   ],
+   [
+    "second",
+    "s"
+   ],
+   [
+    "ampere",
+    "amp",
+    "A"
+   ],
+   [
+    "kelvin",
+    "K"
+   ],
+   [
+    "mole",
+    "mol"
+   ],
+   [
+    "candela",
+    "cd"
+   ]
+  ],
+  "reject": [
+   "newton",
+   "joule",
+   "watt",
+   "volt",
+   "ohm",
+   "pascal",
+   "hertz",
+   "gram",
+   "litre",
+   "celsius",
+   "degree",
+   "coulomb",
+   "minute",
+   "hour",
+   "inch",
+   "foot",
+   "mile",
+   "pound",
+   "tesla"
+  ],
+  "explanation": "Metre, kilogram, second, ampere, kelvin, mole and candela. Newton, joule and watt are derived units.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SI_base_unit"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 7,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A chess opening",
+  "category": "sport & games",
+  "answers": [
+   [
+    "Sicilian",
+    "Sicilian Defence",
+    "Sicilian Defense"
+   ],
+   [
+    "Ruy Lopez",
+    "Spanish",
+    "Spanish Opening"
+   ],
+   [
+    "Italian",
+    "Italian Game",
+    "Giuoco Piano"
+   ],
+   [
+    "French",
+    "French Defence"
+   ],
+   [
+    "Caro-Kann",
+    "Caro Kann"
+   ],
+   [
+    "Queen's Gambit",
+    "Queens Gambit",
+    "Queen's Gambit Declined",
+    "Queen's Gambit Accepted"
+   ],
+   [
+    "King's Gambit"
+   ],
+   [
+    "English",
+    "English Opening"
+   ],
+   [
+    "King's Indian",
+    "King's Indian Defence"
+   ],
+   [
+    "Nimzo-Indian"
+   ],
+   [
+    "Grünfeld",
+    "Grunfeld"
+   ],
+   [
+    "Dutch",
+    "Dutch Defence"
+   ],
+   [
+    "Pirc"
+   ],
+   [
+    "Alekhine's Defence",
+    "Alekhine"
+   ],
+   [
+    "Scandinavian",
+    "Centre Counter"
+   ],
+   [
+    "Scotch"
+   ],
+   [
+    "Slav",
+    "Semi-Slav"
+   ],
+   [
+    "Catalan"
+   ],
+   [
+    "London System",
+    "London"
+   ],
+   [
+    "Réti",
+    "Reti"
+   ],
+   [
+    "Benoni"
+   ],
+   [
+    "Benko Gambit",
+    "Benko"
+   ],
+   [
+    "Vienna",
+    "Vienna Game"
+   ],
+   [
+    "Petrov",
+    "Petroff",
+    "Russian Game",
+    "Russian Defence"
+   ],
+   [
+    "Philidor"
+   ],
+   [
+    "Evans Gambit"
+   ],
+   [
+    "Four Knights"
+   ],
+   [
+    "Bird's Opening",
+    "Bird"
+   ],
+   [
+    "Modern Defence",
+    "Modern"
+   ],
+   [
+    "Budapest Gambit"
+   ],
+   [
+    "Danish Gambit"
+   ],
+   [
+    "Queen's Indian"
+   ],
+   [
+    "Bogo-Indian"
+   ],
+   [
+    "Smith-Morra Gambit",
+    "Smith-Morra"
+   ],
+   [
+    "Dragon"
+   ],
+   [
+    "Najdorf"
+   ],
+   [
+    "Fried Liver"
+   ],
+   [
+    "Two Knights"
+   ],
+   [
+    "Colle"
+   ],
+   [
+    "Trompowsky"
+   ],
+   [
+    "Larsen"
+   ],
+   [
+    "Owen's Defence"
+   ],
+   [
+    "Grob"
+   ],
+   [
+    "Englund Gambit"
+   ],
+   [
+    "Latvian Gambit"
+   ],
+   [
+    "Albin Countergambit"
+   ],
+   [
+    "Stonewall"
+   ],
+   [
+    "Hippopotamus"
+   ],
+   [
+    "Sokolsky",
+    "Polish"
+   ],
+   [
+    "Ponziani"
+   ],
+   [
+    "Bishop's Opening"
+   ],
+   [
+    "Center Game",
+    "Centre Game"
+   ],
+   [
+    "Elephant Gambit"
+   ],
+   [
+    "Halloween Gambit"
+   ],
+   [
+    "Jobava London"
+   ],
+   [
+    "Torre Attack"
+   ],
+   [
+    "Nimzowitsch Defence"
+   ],
+   [
+    "Old Indian"
+   ],
+   [
+    "Stafford Gambit"
+   ],
+   [
+    "Marshall Attack"
+   ],
+   [
+    "Berlin Defence",
+    "Berlin"
+   ],
+   [
+    "Scholar's Mate"
+   ]
+  ],
+  "reject": [
+   "checkmate",
+   "castling",
+   "en passant",
+   "stalemate",
+   "fool's mate",
+   "pawn",
+   "king",
+   "queen",
+   "rook",
+   "bishop",
+   "knight",
+   "gambit"
+  ],
+  "explanation": "The Sicilian, Ruy Lopez, Italian, French, Caro-Kann, Queen's Gambit, King's Indian, English, London System and dozens more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_chess_openings"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10
+ },
+ {
+  "prompt": "A man or woman who has won the Tour de France",
+  "category": "sport & games",
+  "answers": [
+   [
+    "Merckx",
+    "Eddy Merckx"
+   ],
+   [
+    "Indurain",
+    "Miguel Induráin"
+   ],
+   [
+    "Hinault",
+    "Bernard Hinault"
+   ],
+   [
+    "Anquetil",
+    "Jacques Anquetil"
+   ],
+   [
+    "Froome",
+    "Chris Froome"
+   ],
+   [
+    "Wiggins",
+    "Bradley Wiggins"
+   ],
+   [
+    "Pogacar",
+    "Pogačar",
+    "Tadej Pogačar"
+   ],
+   [
+    "Vingegaard",
+    "Jonas Vingegaard"
+   ],
+   [
+    "Geraint Thomas",
+    "G Thomas"
+   ],
+   [
+    "Bernal",
+    "Egan Bernal"
+   ],
+   [
+    "Nibali",
+    "Vincenzo Nibali"
+   ],
+   [
+    "Contador",
+    "Alberto Contador"
+   ],
+   [
+    "Cadel Evans",
+    "Evans"
+   ],
+   [
+    "Sastre",
+    "Carlos Sastre"
+   ],
+   [
+    "Pereiro",
+    "Óscar Pereiro"
+   ],
+   [
+    "Pantani",
+    "Marco Pantani"
+   ],
+   [
+    "Ullrich",
+    "Jan Ullrich"
+   ],
+   [
+    "Riis",
+    "Bjarne Riis"
+   ],
+   [
+    "LeMond",
+    "Greg LeMond"
+   ],
+   [
+    "Roche",
+    "Stephen Roche"
+   ],
+   [
+    "Fignon",
+    "Laurent Fignon"
+   ],
+   [
+    "Delgado",
+    "Pedro Delgado"
+   ],
+   [
+    "Zoetemelk",
+    "Joop Zoetemelk"
+   ],
+   [
+    "Thévenet",
+    "Thevenet"
+   ],
+   [
+    "Van Impe",
+    "Lucien Van Impe"
+   ],
+   [
+    "Ocaña",
+    "Ocana",
+    "Luis Ocaña"
+   ],
+   [
+    "Gimondi",
+    "Felice Gimondi"
+   ],
+   [
+    "Bobet",
+    "Louison Bobet"
+   ],
+   [
+    "Coppi",
+    "Fausto Coppi"
+   ],
+   [
+    "Bartali",
+    "Gino Bartali"
+   ],
+   [
+    "Kübler",
+    "Kubler"
+   ],
+   [
+    "Koblet"
+   ],
+   [
+    "Gaul",
+    "Charly Gaul"
+   ],
+   [
+    "Bahamontes"
+   ],
+   [
+    "Aimar"
+   ],
+   [
+    "Pingeon"
+   ],
+   [
+    "Janssen"
+   ],
+   [
+    "Walkowiak"
+   ],
+   [
+    "Robic"
+   ],
+   [
+    "Garin",
+    "Maurice Garin"
+   ],
+   [
+    "Cornet",
+    "Henri Cornet"
+   ],
+   [
+    "Nencini",
+    "Gastone Nencini"
+   ],
+   [
+    "De Waele",
+    "Maurice De Waele"
+   ],
+   [
+    "Andy Schleck",
+    "Schleck"
+   ],
+   [
+    "Lapize"
+   ],
+   [
+    "Thys"
+   ],
+   [
+    "Petit-Breton"
+   ],
+   [
+    "Pottier"
+   ],
+   [
+    "Faber"
+   ],
+   [
+    "Trousselier"
+   ],
+   [
+    "Lambot"
+   ],
+   [
+    "Scieur"
+   ],
+   [
+    "Buysse"
+   ],
+   [
+    "Bottecchia"
+   ],
+   [
+    "Frantz"
+   ],
+   [
+    "Leducq"
+   ],
+   [
+    "Magne"
+   ],
+   [
+    "Speicher"
+   ],
+   [
+    "Maes"
+   ],
+   [
+    "Lapébie"
+   ],
+   [
+    "Pélissier"
+   ],
+   [
+    "Defraye"
+   ],
+   [
+    "Garrigou"
+   ],
+   [
+    "Ferrand-Hostalier"
+   ],
+   [
+    "Demi Vollering",
+    "Vollering"
+   ],
+   [
+    "Annemiek van Vleuten",
+    "van Vleuten"
+   ],
+   [
+    "Kasia Niewiadoma",
+    "Niewiadoma"
+   ],
+   [
+    "Pauline Ferrand-Prévot",
+    "Ferrand-Prevot"
+   ]
+  ],
+  "reject": [
+   "Lance Armstrong",
+   "Armstrong",
+   "Floyd Landis",
+   "Landis",
+   "Mark Cavendish",
+   "Cavendish",
+   "Peter Sagan",
+   "Sagan",
+   "Chris Hoy",
+   "Wout van Aert",
+   "Remco Evenepoel",
+   "Evenepoel",
+   "Primož Roglič",
+   "Roglic"
+  ],
+  "explanation": "Merckx, Hinault, Anquetil and Indurain won five each; Froome, Pogačar, Wiggins, Vingegaard and Thomas are recent. In the women's Tour, van Vleuten, Vollering, Niewiadoma and Ferrand-Prévot. Armstrong's seven were stripped.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Tour_de_France_general_classification_winners"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10
+ },
+ {
+  "prompt": "A film directed by Stanley Kubrick",
+  "category": "film, tv & music",
+  "answers": [
+   [
+    "2001: A Space Odyssey",
+    "2001",
+    "A Space Odyssey"
+   ],
+   "The Shining",
+   "A Clockwork Orange",
+   "Full Metal Jacket",
+   [
+    "Dr. Strangelove",
+    "Dr Strangelove",
+    "Doctor Strangelove"
+   ],
+   "Eyes Wide Shut",
+   "Barry Lyndon",
+   "Spartacus",
+   "Lolita",
+   "Paths of Glory",
+   "The Killing",
+   "Killer's Kiss",
+   "Fear and Desire"
+  ],
+  "reject": [
+   "A.I.",
+   "AI Artificial Intelligence",
+   "Napoleon",
+   "Apocalypse Now",
+   "Taxi Driver",
+   "The Godfather",
+   "Psycho",
+   "Vertigo",
+   "Alien",
+   "Blade Runner",
+   "Interstellar",
+   "Jaws"
+  ],
+  "explanation": "2001: A Space Odyssey, The Shining, A Clockwork Orange, Full Metal Jacket, Dr. Strangelove, Eyes Wide Shut, Barry Lyndon, Spartacus, Lolita and Paths of Glory, among others. A.I. was his project, but Spielberg directed it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stanley_Kubrick_filmography"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10
+ },
+ {
+  "prompt": "A metamorphic rock",
+  "category": "science & body",
+  "answers": [
+   "marble",
+   "slate",
+   "quartzite",
+   "gneiss",
+   "schist",
+   "phyllite",
+   "hornfels",
+   "serpentinite",
+   [
+    "soapstone",
+    "steatite"
+   ],
+   "eclogite",
+   "amphibolite",
+   "migmatite",
+   "anthracite",
+   "granulite",
+   "skarn",
+   "mylonite",
+   "greenschist",
+   "blueschist",
+   "metaconglomerate",
+   "novaculite",
+   "jadeitite",
+   "mica schist",
+   "lapis lazuli",
+   "metaquartzite",
+   "talc schist",
+   "verdite",
+   "cataclasite",
+   "metapelite"
+  ],
+  "reject": [
+   "granite",
+   "basalt",
+   "sandstone",
+   "limestone",
+   "chalk",
+   "obsidian",
+   "pumice",
+   "shale",
+   "flint",
+   "coal",
+   "clay",
+   "mudstone",
+   "conglomerate",
+   "diamond",
+   "quartz",
+   "gabbro",
+   "andesite"
+  ],
+  "explanation": "Marble, slate, quartzite, gneiss, schist, phyllite, hornfels, soapstone and more. Granite and basalt are igneous; sandstone and limestone are sedimentary.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Metamorphic_rock"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A landlocked country in Africa",
+  "category": "places",
+  "answers": [
+   "Chad",
+   "Mali",
+   "Niger",
+   "Ethiopia",
+   "Uganda",
+   "Rwanda",
+   "Burundi",
+   "Zambia",
+   "Zimbabwe",
+   "Botswana",
+   "Malawi",
+   "Lesotho",
+   [
+    "Eswatini",
+    "Swaziland"
+   ],
+   "South Sudan",
+   [
+    "Central African Republic",
+    "CAR"
+   ],
+   [
+    "Burkina Faso",
+    "Burkina"
+   ]
+  ],
+  "reject": [
+   "Nigeria",
+   "Kenya",
+   "Sudan",
+   "Congo",
+   "Democratic Republic of the Congo",
+   "DRC",
+   "Egypt",
+   "Libya",
+   "Somalia",
+   "Tanzania",
+   "Ghana",
+   "Mozambique",
+   "Namibia",
+   "Angola",
+   "Algeria",
+   "Morocco",
+   "South Africa",
+   "Cameroon",
+   "Senegal",
+   "Madagascar",
+   "Mauritania",
+   "Gabon",
+   "Eritrea",
+   "Djibouti",
+   "Benin",
+   "Togo"
+  ],
+  "explanation": "Chad, Mali, Niger, Ethiopia, Uganda, Rwanda, Burundi, Zambia, Zimbabwe, Botswana, Malawi, Lesotho, Eswatini, South Sudan, Central African Republic and Burkina Faso.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Landlocked_country"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A tempo marking in music",
+  "category": "film, tv & music",
+  "answers": [
+   "allegro",
+   "andante",
+   "adagio",
+   "presto",
+   "largo",
+   "lento",
+   "moderato",
+   "vivace",
+   "allegretto",
+   "andantino",
+   "larghetto",
+   "grave",
+   "prestissimo",
+   "adagietto",
+   "vivacissimo",
+   "allegrissimo",
+   "larghissimo",
+   "accelerando",
+   "ritardando",
+   "rallentando",
+   "a tempo",
+   "rubato",
+   "tempo giusto",
+   "molto allegro",
+   "allegro moderato",
+   "andante moderato",
+   "assai",
+   "maestoso",
+   "lentissimo",
+   "stringendo",
+   "ritenuto",
+   "accel",
+   "rit",
+   "rall",
+   "doppio movimento",
+   "l'istesso tempo",
+   "tempo primo",
+   "piu mosso",
+   "meno mosso",
+   "con moto",
+   "comodo",
+   "sostenuto",
+   "vivo",
+   "alla breve",
+   "agitato"
+  ],
+  "reject": [
+   "forte",
+   "piano",
+   "crescendo",
+   "diminuendo",
+   "fortissimo",
+   "pianissimo",
+   "staccato",
+   "legato",
+   "fermata",
+   "mezzo forte",
+   "sforzando",
+   "pizzicato",
+   "BPM",
+   "crotchet",
+   "minim"
+  ],
+  "explanation": "Largo, adagio, andante, moderato, allegro, vivace, presto and more. Forte and piano are loudness, not speed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tempo"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10
+ },
+ {
+  "prompt": "A Sherlock Holmes story by Arthur Conan Doyle",
+  "category": "arts",
+  "answers": [
+   "The Hound of the Baskervilles",
+   "A Study in Scarlet",
+   [
+    "The Sign of Four",
+    "The Sign of the Four"
+   ],
+   "The Valley of Fear",
+   "A Scandal in Bohemia",
+   "The Red-Headed League",
+   [
+    "The Speckled Band",
+    "The Adventure of the Speckled Band"
+   ],
+   "The Final Problem",
+   "The Empty House",
+   "Silver Blaze",
+   "The Blue Carbuncle",
+   "The Dancing Men",
+   "The Musgrave Ritual",
+   "The Reigate Squires",
+   "The Five Orange Pips",
+   "The Man with the Twisted Lip",
+   "The Copper Beeches",
+   "The Naval Treaty",
+   "The Greek Interpreter",
+   "The Gloria Scott",
+   "The Engineer's Thumb",
+   "The Noble Bachelor",
+   "The Beryl Coronet",
+   "The Boscombe Valley Mystery",
+   "A Case of Identity",
+   "The Yellow Face",
+   "The Stockbroker's Clerk",
+   "The Crooked Man",
+   "The Resident Patient",
+   "The Cardboard Box",
+   "The Norwood Builder",
+   "The Solitary Cyclist",
+   "The Priory School",
+   "Black Peter",
+   "Charles Augustus Milverton",
+   "The Six Napoleons",
+   "The Three Students",
+   "The Golden Pince-Nez",
+   "The Missing Three-Quarter",
+   "The Abbey Grange",
+   "The Second Stain",
+   "Wisteria Lodge",
+   "The Bruce-Partington Plans",
+   "The Devil's Foot",
+   "The Red Circle",
+   "Lady Frances Carfax",
+   "The Dying Detective",
+   "His Last Bow",
+   "The Illustrious Client",
+   "The Blanched Soldier",
+   "The Mazarin Stone",
+   "The Three Gables",
+   "The Sussex Vampire",
+   "The Three Garridebs",
+   "Thor Bridge",
+   "The Creeping Man",
+   "The Lion's Mane",
+   "The Veiled Lodger",
+   "Shoscombe Old Place",
+   "The Retired Colourman",
+   "The Adventure of the Speckled Band"
+  ],
+  "reject": [
+   "Sherlock",
+   "Elementary",
+   "Enola Holmes",
+   "Murder on the Orient Express",
+   "The Moonstone",
+   "Moriarty",
+   "Baker Street",
+   "The Lost World",
+   "The Abominable Bride",
+   "A Game of Shadows"
+  ],
+  "explanation": "Four novels (A Study in Scarlet, The Sign of Four, The Hound of the Baskervilles, The Valley of Fear) and 56 short stories, from A Scandal in Bohemia to The Retired Colourman.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Canon_of_Sherlock_Holmes"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10
+ },
+ {
+  "prompt": "A games console made by Sega",
+  "category": "sport & games",
+  "answers": [
+   "Master System",
+   [
+    "Mega Drive",
+    "Genesis",
+    "Sega Genesis"
+   ],
+   [
+    "Saturn",
+    "Sega Saturn"
+   ],
+   [
+    "Dreamcast"
+   ],
+   [
+    "Game Gear"
+   ],
+   "SG-1000",
+   "SG-3000",
+   [
+    "Nomad",
+    "Genesis Nomad"
+   ],
+   [
+    "32X",
+    "Sega 32X"
+   ],
+   [
+    "Mega-CD",
+    "Sega CD",
+    "Mega CD"
+   ],
+   [
+    "Pico",
+    "Sega Pico"
+   ],
+   [
+    "Mega Drive Mini",
+    "Genesis Mini"
+   ],
+   [
+    "Mark III"
+   ],
+   [
+    "Advanced Pico Beena",
+    "Beena"
+   ],
+   [
+    "Mega Jet"
+   ],
+   [
+    "Game Gear Micro"
+   ],
+   [
+    "Saturn Mini"
+   ],
+   [
+    "Mega Drive II"
+   ],
+   [
+    "CDX",
+    "Multi-Mega"
+   ],
+   [
+    "Teradrive"
+   ]
+  ],
+  "reject": [
+   "PlayStation",
+   "Xbox",
+   "GameCube",
+   "Wii",
+   "Switch",
+   "Nintendo 64",
+   "SNES",
+   "Game Boy",
+   "Atari",
+   "Neo Geo",
+   "Sonic",
+   "3DO",
+   "TurboGrafx"
+  ],
+  "explanation": "SG-1000, Master System, Mega Drive (Genesis), Game Gear, Mega-CD, 32X, Saturn and Dreamcast, plus the Pico and mini versions.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Sega_video_game_consoles"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10
+ },
+ {
+  "prompt": "A plant in the nightshade family",
+  "category": "animals & nature",
+  "answers": [
+   "tomato",
+   "potato",
+   [
+    "aubergine",
+    "eggplant",
+    "brinjal"
+   ],
+   [
+    "pepper",
+    "bell pepper",
+    "chilli",
+    "chili",
+    "capsicum",
+    "sweet pepper",
+    "jalapeño"
+   ],
+   "tobacco",
+   [
+    "deadly nightshade",
+    "belladonna"
+   ],
+   "petunia",
+   "mandrake",
+   [
+    "goji",
+    "goji berry",
+    "wolfberry"
+   ],
+   "tomatillo",
+   "tamarillo",
+   [
+    "datura",
+    "jimsonweed",
+    "thorn apple",
+    "angel's trumpet",
+    "brugmansia"
+   ],
+   "henbane",
+   [
+    "physalis",
+    "cape gooseberry",
+    "ground cherry",
+    "Chinese lantern",
+    "goldenberry"
+   ],
+   "naranjilla",
+   "pepino",
+   "bittersweet",
+   "black nightshade",
+   "woody nightshade",
+   "cocona",
+   "garden huckleberry",
+   "kangaroo apple",
+   "nicotiana",
+   "chilli pepper",
+   "paprika",
+   "cayenne",
+   "habanero"
+  ],
+  "reject": [
+   "sweet potato",
+   "yam",
+   "onion",
+   "garlic",
+   "carrot",
+   "cucumber",
+   "pumpkin",
+   "squash",
+   "lettuce",
+   "cabbage",
+   "mushroom",
+   "ginger",
+   "beetroot",
+   "black pepper",
+   "peppercorn"
+  ],
+  "explanation": "Tomato, potato, aubergine, peppers and chillies, tobacco, deadly nightshade, petunia, mandrake, goji, tomatillo and physalis. Sweet potato and black pepper aren't in the family.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Solanaceae"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10
+ },
+ {
+  "prompt": "A mineral on the Mohs hardness scale",
+  "category": "science & body",
+  "answers": [
+   "talc",
+   "gypsum",
+   "calcite",
+   "fluorite",
+   [
+    "apatite"
+   ],
+   [
+    "orthoclase",
+    "feldspar",
+    "orthoclase feldspar"
+   ],
+   "quartz",
+   "topaz",
+   "corundum",
+   "diamond"
+  ],
+  "reject": [
+   "granite",
+   "marble",
+   "ruby",
+   "sapphire",
+   "emerald",
+   "graphite",
+   "iron",
+   "steel",
+   "glass",
+   "gold",
+   "silver",
+   "copper",
+   "obsidian",
+   "jade"
+  ],
+  "explanation": "1 talc, 2 gypsum, 3 calcite, 4 fluorite, 5 apatite, 6 orthoclase feldspar, 7 quartz, 8 topaz, 9 corundum, 10 diamond.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohs_scale"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10
+ },
+ {
+  "prompt": "A poisonous mushroom or toadstool",
+  "category": "animals & nature",
+  "answers": [
+   "death cap",
+   "destroying angel",
+   [
+    "fly agaric",
+    "Amanita muscaria"
+   ],
+   "panther cap",
+   "deadly webcap",
+   "fool's webcap",
+   [
+    "funeral bell",
+    "deadly galerina",
+    "autumn skullcap"
+   ],
+   "false morel",
+   "sulphur tuft",
+   [
+    "jack-o'-lantern",
+    "jack o lantern mushroom"
+   ],
+   "deadly dapperling",
+   "fool's funnel",
+   "ivory funnel",
+   "livid pinkgill",
+   "yellow stainer",
+   "devil's bolete",
+   [
+    "satan's bolete"
+   ],
+   "brown roll-rim",
+   "poison pie",
+   "inkcap",
+   "common inkcap",
+   "conifer tuft",
+   "magic mushroom",
+   "liberty cap",
+   "angel's wings",
+   "podostroma",
+   "poison fire coral",
+   "green-spored parasol",
+   "false parasol",
+   "earthball",
+   "common earthball",
+   "lilac fibrecap",
+   "deadly fibrecap",
+   "Amanita",
+   "Amanita phalloides",
+   "Cortinarius",
+   "Galerina",
+   "Lepiota"
+  ],
+  "reject": [
+   "button mushroom",
+   "chanterelle",
+   "porcini",
+   "cep",
+   "shiitake",
+   "oyster mushroom",
+   "portobello",
+   "morel",
+   "truffle",
+   "chestnut mushroom",
+   "puffball",
+   "enoki",
+   "chicken of the woods",
+   "hen of the woods",
+   "mould"
+  ],
+  "explanation": "Death cap, destroying angel, fly agaric, panther cap, deadly webcap, funeral bell, false morel, sulphur tuft and more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_deadly_fungi"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A fruit in the rose family",
+  "category": "food & drink",
+  "answers": [
+   "apple",
+   "pear",
+   "cherry",
+   "plum",
+   "peach",
+   "apricot",
+   "almond",
+   "strawberry",
+   "raspberry",
+   "blackberry",
+   "quince",
+   "medlar",
+   "loquat",
+   [
+    "rowan",
+    "rowanberry"
+   ],
+   [
+    "hawthorn",
+    "haw"
+   ],
+   "sloe",
+   "nectarine",
+   [
+    "rosehip",
+    "rose hip"
+   ],
+   "cloudberry",
+   "loganberry",
+   "boysenberry",
+   "damson",
+   "greengage",
+   "mirabelle",
+   "tayberry",
+   "dewberry",
+   "wineberry",
+   "salmonberry",
+   "thimbleberry",
+   "crab apple",
+   "chokeberry",
+   "aronia",
+   "serviceberry",
+   "juneberry",
+   "saskatoon",
+   "cherry plum"
+  ],
+  "reject": [
+   "banana",
+   "orange",
+   "lemon",
+   "grape",
+   "mango",
+   "pineapple",
+   "kiwi",
+   "blueberry",
+   "cranberry",
+   "melon",
+   "watermelon",
+   "fig",
+   "pomegranate",
+   "avocado",
+   "gooseberry",
+   "blackcurrant",
+   "olive",
+   "date",
+   "mulberry",
+   "lime",
+   "coconut",
+   "lychee",
+   "papaya"
+  ],
+  "explanation": "Apple, pear, quince, cherry, plum, peach, apricot, almond, strawberry, raspberry, blackberry, medlar, loquat and more. Mulberry is a different family.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rosaceae"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10
+ },
+ {
+  "prompt": "An event in the modern pentathlon",
+  "category": "sport & games",
+  "answers": [
+   "fencing",
+   [
+    "swimming",
+    "200 metres freestyle"
+   ],
+   [
+    "riding",
+    "show jumping",
+    "equestrian",
+    "horse riding"
+   ],
+   [
+    "running",
+    "cross-country running"
+   ],
+   [
+    "shooting",
+    "pistol shooting",
+    "laser shooting"
+   ],
+   [
+    "laser run",
+    "laser-run"
+   ],
+   [
+    "obstacle",
+    "obstacle course",
+    "obstacle racing",
+    "ninja"
+   ]
+  ],
+  "reject": [
+   "cycling",
+   "javelin",
+   "archery",
+   "rowing",
+   "long jump",
+   "high jump",
+   "boxing",
+   "wrestling",
+   "canoeing",
+   "triathlon"
+  ],
+  "explanation": "Fencing, swimming and a laser run (running and pistol shooting) every time. Riding was replaced by an obstacle course in 2025, ahead of the 2028 Olympics.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Modern_pentathlon"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 7
+ },
+ {
+  "prompt": "A national capital that isn't its country's biggest city",
+  "category": "places",
+  "answers": [
+   "Canberra",
+   "Ottawa",
+   "Washington",
+   "Brasília",
+   "Ankara",
+   "Abuja",
+   "Bern",
+   "Wellington",
+   "Pretoria",
+   "Islamabad",
+   "Naypyidaw",
+   "Dodoma",
+   "Yamoussoukro",
+   "Rabat",
+   "Sucre",
+   "Astana",
+   "Hanoi",
+   "Beijing",
+   "Porto-Novo",
+   "Belmopan",
+   "Victoria",
+   "Valletta",
+   "Vaduz",
+   "Gitega",
+   "Ngerulmud",
+   "Putrajaya",
+   "Palikir",
+   "La Paz"
+  ],
+  "reject": [
+   "Sydney",
+   "Toronto",
+   "New York",
+   "Rio de Janeiro",
+   "São Paulo",
+   "Istanbul",
+   "Lagos",
+   "Zurich",
+   "Auckland",
+   "Johannesburg",
+   "Karachi",
+   "London",
+   "Paris",
+   "Tokyo",
+   "Moscow",
+   "Mumbai"
+  ],
+  "explanation": "Canberra, Ottawa, Washington, Brasília, Ankara, Abuja, Bern, Wellington, Pretoria, Islamabad, Naypyidaw, Dodoma, Rabat, Astana and more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_capital_cities_by_population"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10
+ },
+ {
+  "prompt": "An SI prefix for a unit smaller than milli-",
+  "category": "science & body",
+  "answers": [
+   "micro",
+   "nano",
+   "pico",
+   "femto",
+   "atto",
+   "zepto",
+   "yocto",
+   "ronto",
+   "quecto"
+  ],
+  "reject": [
+   "milli",
+   "centi",
+   "deci",
+   "kilo",
+   "mega",
+   "giga",
+   "tera",
+   "hecto",
+   "deca",
+   "mini"
+  ],
+  "explanation": "Micro, nano, pico, femto, atto, zepto, yocto, and the newest two, ronto and quecto (2022).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Metric_prefix"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 9,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A sports trophy named after a person",
+  "category": "sport & games",
+  "answers": [
+   "Stanley Cup",
+   "Davis Cup",
+   "Ryder Cup",
+   "Webb Ellis Cup",
+   "Jules Rimet Trophy",
+   "Vince Lombardi Trophy",
+   "Larry O'Brien Trophy",
+   "Heisman Trophy",
+   "Grey Cup",
+   "Walker Cup",
+   "Solheim Cup",
+   "Curtis Cup",
+   "Wightman Cup",
+   "Billie Jean King Cup",
+   "Bledisloe Cup",
+   "Laver Cup",
+   "Hopman Cup",
+   "Conn Smythe Trophy",
+   "Hart Trophy",
+   "Vezina Trophy",
+   "Calder Trophy",
+   "Sam Maguire Cup",
+   "Liam MacCarthy Cup",
+   "Thomas Cup",
+   "Uber Cup",
+   "Sudirman Cup",
+   "Swaythling Cup",
+   "Corbillon Cup",
+   "Weber Cup",
+   "Lonsdale Belt",
+   "Naismith Trophy",
+   "Bill Russell Trophy",
+   "Lady Byng Trophy",
+   "Norris Trophy",
+   "Art Ross Trophy",
+   "Ted Lindsay Award",
+   "Maurice Podoloff Trophy",
+   "Henri Delaunay Trophy",
+   "Lombardi",
+   "Stanley",
+   "Davis",
+   "Ryder",
+   "Rimet",
+   "Heisman",
+   "Lonsdale",
+   "Bledisloe",
+   "Solheim",
+   "Laver",
+   "Naismith",
+   "Sudirman"
+  ],
+  "reject": [
+   "World Cup",
+   "Ashes",
+   "Claret Jug",
+   "FA Cup",
+   "Champions League",
+   "Ballon d'Or",
+   "Super Bowl",
+   "America's Cup",
+   "Calcutta Cup",
+   "Olympic medal",
+   "Green Jacket",
+   "Wimbledon"
+  ],
+  "explanation": "Stanley Cup, Davis Cup, Ryder Cup, Webb Ellis Cup, Jules Rimet Trophy, Vince Lombardi Trophy, Heisman, Solheim Cup, Bledisloe Cup, Lonsdale Belt and more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stanley_Cup"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10
+ },
+ {
+  "prompt": "A sea strait",
+  "category": "places",
+  "answers": [
+   "Gibraltar",
+   "Bering",
+   "Hormuz",
+   "Malacca",
+   "Bosphorus",
+   "Bosporus",
+   "Dover",
+   "Magellan",
+   "Messina",
+   "Dardanelles",
+   "Taiwan",
+   "Cook",
+   "Bass",
+   "Torres",
+   "Hudson",
+   "Florida",
+   "Davis",
+   "Denmark",
+   "Sunda",
+   "Lombok",
+   "Korea",
+   "Tsugaru",
+   "Bab el Mandeb",
+   "Otranto",
+   "Kerch",
+   "Mackinac",
+   "Juan de Fuca",
+   "Palk",
+   "Menai",
+   "Georgia",
+   "Singapore",
+   "Makassar",
+   "Tiran",
+   "La Pérouse",
+   "Belle Isle",
+   "Bonifacio",
+   "Øresund",
+   "Oresund",
+   "Skagerrak",
+   "Kattegat",
+   "Formosa",
+   "Tatar",
+   "Nares",
+   "Fram",
+   "Drake Passage",
+   "Mozambique Channel",
+   "Johor",
+   "Seto",
+   "Kanmon",
+   "Shimonoseki",
+   "Lamu",
+   "Kara",
+   "Vilkitsky",
+   "Sicily",
+   "Strait of Sicily",
+   "Hellespont"
+  ],
+  "reject": [
+   "Suez Canal",
+   "Panama Canal",
+   "English Channel",
+   "Channel Tunnel",
+   "Cape Horn",
+   "Cape of Good Hope",
+   "Kiel Canal",
+   "Red Sea",
+   "Persian Gulf"
+  ],
+  "explanation": "Gibraltar, Bering, Hormuz, Malacca, Bosphorus, Dover, Magellan, Messina, the Dardanelles, Taiwan, Cook, Bass, Torres and many more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_straits"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 10
+ },
+ {
+  "prompt": "A winner of the Nobel Prize in Literature since 2000",
+  "category": "arts",
+  "answers": [
+   "Gao Xingjian",
+   [
+    "V. S. Naipaul",
+    "Naipaul"
+   ],
+   [
+    "Imre Kertész",
+    "Kertesz"
+   ],
+   [
+    "J. M. Coetzee",
+    "Coetzee"
+   ],
+   [
+    "Elfriede Jelinek",
+    "Jelinek"
+   ],
+   [
+    "Harold Pinter",
+    "Pinter"
+   ],
+   [
+    "Orhan Pamuk",
+    "Pamuk"
+   ],
+   [
+    "Doris Lessing",
+    "Lessing"
+   ],
+   [
+    "J. M. G. Le Clézio",
+    "Le Clezio"
+   ],
+   [
+    "Herta Müller",
+    "Herta Muller"
+   ],
+   [
+    "Mario Vargas Llosa",
+    "Vargas Llosa"
+   ],
+   [
+    "Tomas Tranströmer",
+    "Transtromer"
+   ],
+   [
+    "Mo Yan"
+   ],
+   [
+    "Alice Munro",
+    "Munro"
+   ],
+   [
+    "Patrick Modiano",
+    "Modiano"
+   ],
+   [
+    "Svetlana Alexievich",
+    "Alexievich"
+   ],
+   [
+    "Bob Dylan",
+    "Dylan"
+   ],
+   [
+    "Kazuo Ishiguro",
+    "Ishiguro"
+   ],
+   [
+    "Olga Tokarczuk",
+    "Tokarczuk"
+   ],
+   [
+    "Peter Handke",
+    "Handke"
+   ],
+   [
+    "Louise Glück",
+    "Gluck",
+    "Louise Gluck"
+   ],
+   [
+    "Abdulrazak Gurnah",
+    "Gurnah"
+   ],
+   [
+    "Annie Ernaux",
+    "Ernaux"
+   ],
+   [
+    "Jon Fosse",
+    "Fosse"
+   ],
+   [
+    "Han Kang"
+   ],
+   [
+    "László Krasznahorkai",
+    "Krasznahorkai"
+   ]
+  ],
+  "reject": [
+   "Toni Morrison",
+   "Gabriel García Márquez",
+   "Seamus Heaney",
+   "Haruki Murakami",
+   "Murakami",
+   "Salman Rushdie",
+   "Rushdie",
+   "Margaret Atwood",
+   "Philip Roth",
+   "J. K. Rowling",
+   "Stephen King",
+   "Leo Tolstoy",
+   "Hemingway",
+   "Ernest Hemingway",
+   "Günter Grass",
+   "Dario Fo",
+   "José Saramago",
+   "Wisława Szymborska"
+  ],
+  "explanation": "Gao Xingjian (2000) to László Krasznahorkai (2025), including Pinter, Pamuk, Lessing, Munro, Bob Dylan (2016), Ishiguro, Ernaux and Han Kang.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Nobel_laureates_in_Literature"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "One of the five French 'mother sauces' (repeat)",
+  "category": "food & drink",
+  "answers": [
+   [
+    "béchamel",
+    "bechamel",
+    "white sauce"
+   ],
+   "velouté",
+   [
+    "espagnole",
+    "brown sauce"
+   ],
+   "hollandaise",
+   [
+    "tomate",
+    "tomato sauce",
+    "sauce tomate"
+   ],
+   "veloute"
+  ],
+  "reject": [
+   "béarnaise",
+   "bearnaise",
+   "mayonnaise",
+   "beurre blanc",
+   "gravy",
+   "mornay",
+   "aioli",
+   "vinaigrette",
+   "demi-glace",
+   "pesto",
+   "ketchup",
+   "jus"
+  ],
+  "explanation": "Béchamel, velouté, espagnole, hollandaise and tomate, as set out by Escoffier. Béarnaise and mornay are daughters of these.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mother_sauce"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 6
+ },
+ {
+  "prompt": "A playwright of ancient Greek tragedy",
+  "category": "arts",
+  "answers": [
+   "Aeschylus",
+   "Sophocles",
+   "Euripides",
+   "Agathon",
+   "Ion of Chios",
+   "Phrynichus",
+   "Thespis",
+   "Choerilus",
+   "Pratinas",
+   "Achaeus",
+   "Critias",
+   "Neophron",
+   "Iophon",
+   "Astydamas",
+   "Carcinus",
+   "Chaeremon",
+   "Theodectes"
+  ],
+  "reject": [
+   "Aristophanes",
+   "Menander",
+   "Homer",
+   "Plato",
+   "Socrates",
+   "Aristotle",
+   "Sappho",
+   "Ovid",
+   "Virgil",
+   "Seneca",
+   "Shakespeare",
+   "Hesiod"
+  ],
+  "explanation": "Aeschylus, Sophocles and Euripides, whose plays survive; Agathon, Phrynichus and Thespis are known by name. Aristophanes wrote comedy.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Greek_tragedy"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 10
+ },
+ {
+  "prompt": "A dwarf planet other than Pluto",
+  "category": "space",
+  "answers": [
+   "Eris",
+   "Ceres",
+   "Haumea",
+   "Makemake",
+   "Gonggong",
+   "Quaoar",
+   "Sedna",
+   "Orcus",
+   "Salacia",
+   "Varuna",
+   "Ixion",
+   "2007 OR10"
+  ],
+  "reject": [
+   "Pluto",
+   "Charon",
+   "Mercury",
+   "Mars",
+   "Vesta",
+   "Pallas",
+   "Titan",
+   "Triton",
+   "Moon",
+   "Planet Nine",
+   "Xena",
+   "Nibiru"
+  ],
+  "explanation": "Eris, Ceres, Haumea and Makemake are recognised by the IAU; Gonggong, Quaoar, Sedna and Orcus are strong candidates.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dwarf_planet"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 10
+ },
+ {
+  "prompt": "A number in the Fibonacci sequence between 10 and 1,000",
+  "category": "numbers",
+  "answers": [
+   "13",
+   "21",
+   "34",
+   "55",
+   "89",
+   "144",
+   "233",
+   "377",
+   "610",
+   "987"
+  ],
+  "reject": [
+   "8",
+   "11",
+   "12",
+   "14",
+   "20",
+   "22",
+   "24",
+   "35",
+   "50",
+   "54",
+   "56",
+   "64",
+   "88",
+   "90",
+   "100",
+   "128",
+   "143",
+   "145",
+   "200",
+   "256",
+   "500",
+   "1000",
+   "1597"
+  ],
+  "explanation": "13, 21, 34, 55, 89, 144, 233, 377, 610 and 987. Each is the sum of the two before.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fibonacci_sequence"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 10
+ },
+ {
+  "prompt": "A Secretary-General of the United Nations, up to 2026",
+  "category": "people & history",
+  "answers": [
+   [
+    "Trygve Lie",
+    "Lie"
+   ],
+   [
+    "Dag Hammarskjöld",
+    "Hammarskjold",
+    "Hammarskjöld"
+   ],
+   [
+    "U Thant",
+    "Thant"
+   ],
+   [
+    "Kurt Waldheim",
+    "Waldheim"
+   ],
+   [
+    "Javier Pérez de Cuéllar",
+    "Perez de Cuellar",
+    "Pérez de Cuéllar"
+   ],
+   [
+    "Boutros Boutros-Ghali",
+    "Boutros-Ghali"
+   ],
+   [
+    "Kofi Annan",
+    "Annan"
+   ],
+   [
+    "Ban Ki-moon",
+    "Ban Ki moon",
+    "Ban"
+   ],
+   [
+    "António Guterres",
+    "Antonio Guterres",
+    "Guterres"
+   ]
+  ],
+  "reject": [
+   "Barack Obama",
+   "Tony Blair",
+   "Nelson Mandela",
+   "Jens Stoltenberg",
+   "Mark Rutte",
+   "Ursula von der Leyen",
+   "Christine Lagarde",
+   "Mikhail Gorbachev",
+   "Woodrow Wilson",
+   "Eleanor Roosevelt",
+   "Rebeca Grynspan",
+   "Michelle Bachelet"
+  ],
+  "explanation": "Trygve Lie, Dag Hammarskjöld, U Thant, Kurt Waldheim, Javier Pérez de Cuéllar, Boutros Boutros-Ghali, Kofi Annan, Ban Ki-moon and António Guterres.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Secretary-General_of_the_United_Nations"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 9
+ },
+ {
+  "prompt": "One of the three tiny bones in the middle ear",
+  "category": "science & body",
+  "answers": [
+   [
+    "malleus",
+    "hammer"
+   ],
+   [
+    "incus",
+    "anvil"
+   ],
+   [
+    "stapes",
+    "stirrup"
+   ]
+  ],
+  "reject": [
+   "cochlea",
+   "eardrum",
+   "tympanum",
+   "anvil bone",
+   "femur",
+   "hyoid",
+   "vestibule",
+   "ossicle",
+   "ossicles",
+   "pinna"
+  ],
+  "explanation": "The malleus (hammer), incus (anvil) and stapes (stirrup), the smallest bones in the body.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ossicles"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 3,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A Formula One world champion from before 1980",
+  "category": "sport & games",
+  "answers": [
+   [
+    "Farina",
+    "Nino Farina",
+    "Giuseppe Farina"
+   ],
+   [
+    "Fangio",
+    "Juan Manuel Fangio"
+   ],
+   [
+    "Ascari",
+    "Alberto Ascari"
+   ],
+   [
+    "Hawthorn",
+    "Mike Hawthorn"
+   ],
+   [
+    "Brabham",
+    "Jack Brabham"
+   ],
+   [
+    "Phil Hill"
+   ],
+   [
+    "Graham Hill",
+    "Hill"
+   ],
+   [
+    "Jim Clark",
+    "Clark"
+   ],
+   [
+    "Surtees",
+    "John Surtees"
+   ],
+   [
+    "Hulme",
+    "Denny Hulme"
+   ],
+   [
+    "Stewart",
+    "Jackie Stewart"
+   ],
+   [
+    "Rindt",
+    "Jochen Rindt"
+   ],
+   [
+    "Fittipaldi",
+    "Emerson Fittipaldi"
+   ],
+   [
+    "Lauda",
+    "Niki Lauda"
+   ],
+   [
+    "Hunt",
+    "James Hunt"
+   ],
+   [
+    "Andretti",
+    "Mario Andretti"
+   ],
+   [
+    "Scheckter",
+    "Jody Scheckter"
+   ]
+  ],
+  "reject": [
+   "Ayrton Senna",
+   "Senna",
+   "Alain Prost",
+   "Prost",
+   "Nelson Piquet",
+   "Piquet",
+   "Michael Schumacher",
+   "Schumacher",
+   "Lewis Hamilton",
+   "Hamilton",
+   "Nigel Mansell",
+   "Mansell",
+   "Stirling Moss",
+   "Moss",
+   "Damon Hill",
+   "Gilles Villeneuve",
+   "Jacques Villeneuve",
+   "Alan Jones",
+   "Keke Rosberg"
+  ],
+  "explanation": "Farina, Fangio, Ascari, Hawthorn, Brabham, Phil and Graham Hill, Clark, Surtees, Hulme, Stewart, Rindt, Fittipaldi, Lauda, Hunt, Andretti and Scheckter. Stirling Moss never won it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 10
+ },
+ {
+  "prompt": "One of the twelve Minor Prophets in the Bible",
+  "category": "people & history",
+  "answers": [
+   "Hosea",
+   "Joel",
+   "Amos",
+   "Obadiah",
+   "Jonah",
+   "Micah",
+   "Nahum",
+   "Habakkuk",
+   "Zephaniah",
+   "Haggai",
+   "Zechariah",
+   "Malachi"
+  ],
+  "reject": [
+   "Isaiah",
+   "Jeremiah",
+   "Ezekiel",
+   "Daniel",
+   "Elijah",
+   "Elisha",
+   "Moses",
+   "Samuel",
+   "Noah",
+   "Abraham",
+   "John the Baptist",
+   "Job",
+   "Lamentations"
+  ],
+  "explanation": "Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah and Malachi. Isaiah, Jeremiah, Ezekiel and Daniel are the Major Prophets.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Minor_prophet"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 10
+ },
+ {
+  "prompt": "One of the 'Big Four' accounting firms",
+  "category": "everyday",
+  "answers": [
+   [
+    "Deloitte",
+    "Deloitte Touche Tohmatsu"
+   ],
+   [
+    "PwC",
+    "PricewaterhouseCoopers",
+    "Price Waterhouse Coopers"
+   ],
+   [
+    "EY",
+    "Ernst & Young",
+    "Ernst and Young"
+   ],
+   [
+    "KPMG"
+   ]
+  ],
+  "reject": [
+   "Arthur Andersen",
+   "Andersen",
+   "Grant Thornton",
+   "BDO",
+   "McKinsey",
+   "Accenture",
+   "Goldman Sachs",
+   "JP Morgan",
+   "RSM",
+   "Mazars",
+   "Forvis Mazars",
+   "Bain",
+   "BCG"
+  ],
+  "explanation": "Deloitte, PwC, EY and KPMG. Arthur Andersen made it the Big Five until its collapse in 2002.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Big_Four_accounting_firms"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 4
+ },
+ {
+  "prompt": "A musical with songs by Stephen Sondheim (music or lyrics)",
+  "category": "film, tv & music",
+  "answers": [
+   "Sweeney Todd",
+   "Into the Woods",
+   "Company",
+   "Follies",
+   "A Little Night Music",
+   "Sunday in the Park with George",
+   "Assassins",
+   "Passion",
+   "Pacific Overtures",
+   "Merrily We Roll Along",
+   "Anyone Can Whistle",
+   [
+    "A Funny Thing Happened on the Way to the Forum",
+    "Forum"
+   ],
+   [
+    "Road Show",
+    "Bounce"
+   ],
+   "The Frogs",
+   "Saturday Night",
+   "Here We Are",
+   "West Side Story",
+   "Gypsy",
+   "Do I Hear a Waltz?",
+   "Evening Primrose",
+   "Marry Me a Little",
+   "Side by Side by Sondheim",
+   "Putting It Together"
+  ],
+  "reject": [
+   "Les Misérables",
+   "Les Mis",
+   "The Phantom of the Opera",
+   "Cats",
+   "Hamilton",
+   "Wicked",
+   "Chicago",
+   "Cabaret",
+   "Oklahoma",
+   "The Sound of Music",
+   "Evita",
+   "Rent",
+   "Mamma Mia",
+   "The Lion King",
+   "Annie",
+   "Grease",
+   "My Fair Lady"
+  ],
+  "explanation": "Sweeney Todd, Into the Woods, Company, Follies, A Little Night Music, Sunday in the Park with George, Assassins and more; he wrote the lyrics for West Side Story and Gypsy.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stephen_Sondheim"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 10
+ },
+ {
+  "prompt": "A kind of falcon",
+  "category": "animals & nature",
+  "answers": [
+   [
+    "peregrine",
+    "peregrine falcon"
+   ],
+   [
+    "kestrel",
+    "common kestrel",
+    "American kestrel",
+    "lesser kestrel"
+   ],
+   [
+    "merlin"
+   ],
+   [
+    "hobby",
+    "Eurasian hobby"
+   ],
+   [
+    "gyrfalcon"
+   ],
+   [
+    "lanner",
+    "lanner falcon"
+   ],
+   [
+    "saker",
+    "saker falcon"
+   ],
+   [
+    "prairie falcon"
+   ],
+   [
+    "aplomado falcon"
+   ],
+   [
+    "laughing falcon"
+   ],
+   [
+    "caracara"
+   ],
+   [
+    "red-footed falcon"
+   ],
+   [
+    "Eleonora's falcon"
+   ],
+   [
+    "sooty falcon"
+   ],
+   [
+    "bat falcon"
+   ],
+   [
+    "falconet"
+   ],
+   [
+    "Barbary falcon"
+   ],
+   [
+    "orange-breasted falcon"
+   ],
+   [
+    "New Zealand falcon",
+    "karearea"
+   ],
+   [
+    "brown falcon"
+   ],
+   [
+    "black falcon"
+   ],
+   [
+    "grey falcon"
+   ],
+   [
+    "Australian hobby"
+   ],
+   [
+    "Amur falcon"
+   ],
+   [
+    "red-necked falcon"
+   ],
+   [
+    "Taita falcon"
+   ],
+   [
+    "lagger falcon",
+    "laggar falcon"
+   ],
+   [
+    "forest falcon"
+   ],
+   [
+    "pygmy falcon"
+   ],
+   [
+    "Mauritius kestrel"
+   ],
+   [
+    "Seychelles kestrel"
+   ],
+   [
+    "fox kestrel"
+   ],
+   [
+    "greater kestrel"
+   ],
+   [
+    "Madagascar kestrel"
+   ],
+   [
+    "spotted kestrel"
+   ],
+   [
+    "Oriental hobby"
+   ],
+   [
+    "African hobby"
+   ]
+  ],
+  "reject": [
+   "hawk",
+   "eagle",
+   "golden eagle",
+   "buzzard",
+   "kite",
+   "red kite",
+   "osprey",
+   "harrier",
+   "sparrowhawk",
+   "goshawk",
+   "owl",
+   "vulture",
+   "condor",
+   "Millennium Falcon"
+  ],
+  "explanation": "Peregrine, kestrel, merlin, hobby, gyrfalcon, lanner, saker, prairie falcon and more. Hawks, eagles, kites and buzzards are a different family.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Falcon"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 10
+ },
+ {
+  "prompt": "A herb in the mint family",
+  "category": "food & drink",
+  "answers": [
+   "basil",
+   "oregano",
+   "thyme",
+   "rosemary",
+   "sage",
+   "lavender",
+   "marjoram",
+   "peppermint",
+   "spearmint",
+   "mint",
+   "lemon balm",
+   "savory",
+   "hyssop",
+   [
+    "catnip",
+    "catmint"
+   ],
+   [
+    "perilla",
+    "shiso"
+   ],
+   "patchouli",
+   "horehound",
+   [
+    "bergamot",
+    "bee balm",
+    "monarda"
+   ],
+   "betony",
+   "self-heal",
+   "chia",
+   "pennyroyal",
+   "Thai basil",
+   "holy basil",
+   "tulsi",
+   "summer savory",
+   "winter savory",
+   "clary sage",
+   "germander",
+   "skullcap",
+   "motherwort",
+   "dead-nettle",
+   "ground ivy",
+   "lemon thyme",
+   "apple mint",
+   "water mint",
+   "corn mint",
+   "Vietnamese balm",
+   "Cuban oregano",
+   "salvia"
+  ],
+  "reject": [
+   "parsley",
+   "coriander",
+   "cilantro",
+   "dill",
+   "chives",
+   "fennel",
+   "tarragon",
+   "bay",
+   "bay leaf",
+   "chervil",
+   "lovage",
+   "sorrel",
+   "lemongrass",
+   "garlic",
+   "ginger",
+   "chamomile"
+  ],
+  "explanation": "Basil, oregano, thyme, rosemary, sage, lavender, marjoram, the mints, lemon balm, savory, catnip and shiso are all in the mint family (Lamiaceae). Parsley, coriander and dill are not.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lamiaceae"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 10
+ },
+ {
+  "prompt": "A race in US horse racing's Triple Crown",
+  "category": "sport & games",
+  "answers": [
+   "Kentucky Derby",
+   [
+    "Preakness",
+    "Preakness Stakes"
+   ],
+   [
+    "Belmont",
+    "Belmont Stakes"
+   ]
+  ],
+  "reject": [
+   "Grand National",
+   "Epsom Derby",
+   "Derby",
+   "Breeders' Cup",
+   "Melbourne Cup",
+   "Prix de l'Arc de Triomphe",
+   "Arc",
+   "Cheltenham Gold Cup",
+   "2,000 Guineas",
+   "St Leger",
+   "Dubai World Cup",
+   "Travers"
+  ],
+  "explanation": "The Kentucky Derby, the Preakness Stakes and the Belmont Stakes.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triple_Crown_of_Thoroughbred_Racing_(United_States)"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 3,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A national capital on the River Danube",
+  "category": "places",
+  "answers": [
+   "Vienna",
+   "Bratislava",
+   "Budapest",
+   "Belgrade"
+  ],
+  "reject": [
+   "Prague",
+   "Bucharest",
+   "Sofia",
+   "Zagreb",
+   "Ljubljana",
+   "Berlin",
+   "Munich",
+   "Kyiv",
+   "Chisinau",
+   "Warsaw",
+   "Linz",
+   "Novi Sad",
+   "Passau"
+  ],
+  "explanation": "Vienna, Bratislava, Budapest and Belgrade. Bucharest and Sofia are near it, but not on it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danube"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 4,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "One of the classical orders of columns in architecture",
+  "category": "arts",
+  "answers": [
+   "Doric",
+   "Ionic",
+   "Corinthian",
+   "Tuscan",
+   "Composite"
+  ],
+  "reject": [
+   "Gothic",
+   "Romanesque",
+   "Baroque",
+   "Roman",
+   "Greek",
+   "Byzantine",
+   "Egyptian",
+   "pillar",
+   "column",
+   "arch",
+   "capital",
+   "pediment"
+  ],
+  "explanation": "Doric, Ionic and Corinthian (Greek), plus the Roman Tuscan and Composite.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Classical_order"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 5
+ },
+ {
+  "prompt": "A woman who has won the Nobel Prize in Physics or Chemistry",
+  "category": "science & body",
+  "answers": [
+   [
+    "Marie Curie",
+    "Curie",
+    "Marie Skłodowska-Curie"
+   ],
+   [
+    "Irène Joliot-Curie",
+    "Irene Joliot-Curie",
+    "Joliot-Curie"
+   ],
+   [
+    "Dorothy Hodgkin",
+    "Hodgkin"
+   ],
+   [
+    "Maria Goeppert Mayer",
+    "Goeppert Mayer",
+    "Maria Goeppert-Mayer"
+   ],
+   [
+    "Ada Yonath",
+    "Yonath"
+   ],
+   [
+    "Donna Strickland",
+    "Strickland"
+   ],
+   [
+    "Andrea Ghez",
+    "Ghez"
+   ],
+   [
+    "Anne L'Huillier",
+    "L'Huillier"
+   ],
+   [
+    "Frances Arnold",
+    "Arnold"
+   ],
+   [
+    "Emmanuelle Charpentier",
+    "Charpentier"
+   ],
+   [
+    "Jennifer Doudna",
+    "Doudna"
+   ],
+   [
+    "Carolyn Bertozzi",
+    "Bertozzi"
+   ]
+  ],
+  "reject": [
+   "Rosalind Franklin",
+   "Franklin",
+   "Lise Meitner",
+   "Meitner",
+   "Ada Lovelace",
+   "Lovelace",
+   "Jocelyn Bell Burnell",
+   "Bell Burnell",
+   "Chien-Shiung Wu",
+   "Wu",
+   "Vera Rubin",
+   "Rubin",
+   "Katalin Karikó",
+   "Kariko",
+   "May-Britt Moser",
+   "Barbara McClintock",
+   "Gertrude Elion",
+   "Tu Youyou",
+   "Mary Anning",
+   "Emmy Noether",
+   "Hedy Lamarr"
+  ],
+  "explanation": "Physics: Marie Curie, Maria Goeppert Mayer, Donna Strickland, Andrea Ghez, Anne L'Huillier. Chemistry: Marie Curie, Irène Joliot-Curie, Dorothy Hodgkin, Ada Yonath, Frances Arnold, Emmanuelle Charpentier, Jennifer Doudna, Carolyn Bertozzi. Rosalind Franklin and Lise Meitner were famously overlooked.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_female_Nobel_laureates"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 10
+ },
+ {
+  "prompt": "One of the nine Muses of Greek mythology",
+  "category": "people & history",
+  "answers": [
+   "Calliope",
+   "Clio",
+   "Erato",
+   "Euterpe",
+   "Melpomene",
+   "Polyhymnia",
+   "Terpsichore",
+   "Thalia",
+   "Urania"
+  ],
+  "reject": [
+   "Athena",
+   "Aphrodite",
+   "Hera",
+   "Artemis",
+   "Persephone",
+   "Medusa",
+   "Pandora",
+   "Psyche",
+   "Nike",
+   "Gaia",
+   "Iris",
+   "Hebe",
+   "Apollo",
+   "Muse"
+  ],
+  "explanation": "Calliope, Clio, Erato, Euterpe, Melpomene, Polyhymnia, Terpsichore, Thalia and Urania.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Muses"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 9,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A man who walked on the Moon (not Neil Armstrong or Buzz Aldrin)",
+  "category": "space",
+  "answers": [
+   [
+    "Pete Conrad",
+    "Conrad",
+    "Charles Conrad"
+   ],
+   [
+    "Alan Bean",
+    "Bean"
+   ],
+   [
+    "Alan Shepard",
+    "Shepard"
+   ],
+   [
+    "Edgar Mitchell",
+    "Mitchell"
+   ],
+   [
+    "David Scott",
+    "Dave Scott",
+    "Scott"
+   ],
+   [
+    "James Irwin",
+    "Jim Irwin",
+    "Irwin"
+   ],
+   [
+    "John Young",
+    "Young"
+   ],
+   [
+    "Charles Duke",
+    "Charlie Duke",
+    "Duke"
+   ],
+   [
+    "Gene Cernan",
+    "Eugene Cernan",
+    "Cernan"
+   ],
+   [
+    "Harrison Schmitt",
+    "Jack Schmitt",
+    "Schmitt"
+   ]
+  ],
+  "reject": [
+   "Neil Armstrong",
+   "Armstrong",
+   "Buzz Aldrin",
+   "Aldrin",
+   "Michael Collins",
+   "Collins",
+   "Yuri Gagarin",
+   "Gagarin",
+   "John Glenn",
+   "Glenn",
+   "Jim Lovell",
+   "Lovell",
+   "Fred Haise",
+   "Jack Swigert",
+   "Tim Peake",
+   "Chris Hadfield",
+   "Valentina Tereshkova",
+   "Gus Grissom",
+   "Frank Borman",
+   "Bill Anders",
+   "Ken Mattingly",
+   "Stuart Roosa",
+   "Al Worden",
+   "Ron Evans",
+   "Dick Gordon",
+   "Reid Wiseman",
+   "Victor Glover",
+   "Christina Koch",
+   "Jeremy Hansen"
+  ],
+  "explanation": "Pete Conrad, Alan Bean, Alan Shepard, Edgar Mitchell, David Scott, James Irwin, John Young, Charlie Duke, Gene Cernan and Harrison Schmitt. Michael Collins stayed in orbit.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Apollo_astronauts"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "A perfect number",
+  "category": "numbers",
+  "answers": [
+   "6",
+   "28",
+   "496",
+   "8128",
+   "33550336",
+   "8589869056",
+   "137438691328"
+  ],
+  "reject": [
+   "1",
+   "2",
+   "3",
+   "7",
+   "10",
+   "12",
+   "100",
+   "24",
+   "36",
+   "42",
+   "64",
+   "144",
+   "360",
+   "1000",
+   "1024"
+  ],
+  "explanation": "6, 28, 496 and 8,128 (each equals the sum of its other factors), then 33,550,336.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Perfect_number"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 7
+ },
+ {
+  "prompt": "A metrical foot in poetry",
+  "category": "words",
+  "answers": [
+   [
+    "iamb",
+    "iambus",
+    "iambic"
+   ],
+   [
+    "trochee",
+    "trochaic",
+    "choree"
+   ],
+   [
+    "spondee",
+    "spondaic"
+   ],
+   [
+    "dactyl",
+    "dactylic"
+   ],
+   [
+    "anapaest",
+    "anapest",
+    "anapestic",
+    "anapaestic"
+   ],
+   [
+    "pyrrhic",
+    "dibrach"
+   ],
+   "amphibrach",
+   "cretic",
+   [
+    "amphimacer"
+   ],
+   "bacchius",
+   "antibacchius",
+   "choriamb",
+   "molossus",
+   "tribrach",
+   "paeon",
+   "ionic",
+   "epitrite",
+   "dochmiac",
+   "antispast",
+   "proceleusmatic"
+  ],
+  "reject": [
+   "pentameter",
+   "iambic pentameter",
+   "hexameter",
+   "tetrameter",
+   "trimeter",
+   "sonnet",
+   "haiku",
+   "couplet",
+   "stanza",
+   "verse",
+   "rhyme",
+   "syllable",
+   "limerick",
+   "quatrain",
+   "caesura"
+  ],
+  "explanation": "Iamb, trochee, spondee, dactyl and anapaest are the common ones; pyrrhic, amphibrach and cretic follow. Pentameter is a line length, not a foot.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Foot_(prosody)"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "A hormone released by the pituitary gland",
+  "category": "science & body",
+  "answers": [
+   [
+    "growth hormone",
+    "somatotropin",
+    "human growth hormone",
+    "HGH",
+    "GH"
+   ],
+   "prolactin",
+   [
+    "thyroid-stimulating hormone",
+    "TSH",
+    "thyrotropin"
+   ],
+   [
+    "adrenocorticotropic hormone",
+    "ACTH",
+    "corticotropin"
+   ],
+   [
+    "follicle-stimulating hormone",
+    "FSH"
+   ],
+   [
+    "luteinising hormone",
+    "luteinizing hormone",
+    "LH"
+   ],
+   "oxytocin",
+   [
+    "vasopressin",
+    "antidiuretic hormone",
+    "ADH"
+   ],
+   [
+    "melanocyte-stimulating hormone",
+    "MSH"
+   ],
+   [
+    "endorphin",
+    "endorphins",
+    "beta-endorphin"
+   ],
+   [
+    "lipotropin"
+   ]
+  ],
+  "reject": [
+   "insulin",
+   "adrenaline",
+   "epinephrine",
+   "thyroxine",
+   "testosterone",
+   "oestrogen",
+   "estrogen",
+   "progesterone",
+   "cortisol",
+   "melatonin",
+   "serotonin",
+   "dopamine",
+   "glucagon",
+   "leptin",
+   "ghrelin"
+  ],
+  "explanation": "Growth hormone, prolactin, TSH, ACTH, FSH and LH from the front lobe; oxytocin and vasopressin (ADH) released from the back.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pituitary_gland"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10,
+  "drop": "theme already scheduled earlier in December"
+ },
+ {
+  "prompt": "A Mughal emperor",
+  "category": "people & history",
+  "answers": [
+   "Babur",
+   "Humayun",
+   "Akbar",
+   "Jahangir",
+   [
+    "Shah Jahan",
+    "Shahjahan"
+   ],
+   [
+    "Aurangzeb",
+    "Alamgir"
+   ],
+   [
+    "Bahadur Shah",
+    "Bahadur Shah I",
+    "Bahadur Shah II",
+    "Bahadur Shah Zafar"
+   ],
+   [
+    "Jahandar Shah"
+   ],
+   "Farrukhsiyar",
+   [
+    "Muhammad Shah"
+   ],
+   [
+    "Ahmad Shah Bahadur"
+   ],
+   [
+    "Alamgir II"
+   ],
+   [
+    "Shah Alam",
+    "Shah Alam II"
+   ],
+   [
+    "Akbar II"
+   ],
+   [
+    "Rafi ud-Darajat"
+   ],
+   [
+    "Shah Jahan II"
+   ],
+   [
+    "Azam Shah"
+   ],
+   [
+    "Shah Jahan III"
+   ]
+  ],
+  "reject": [
+   "Genghis Khan",
+   "Kublai Khan",
+   "Tamerlane",
+   "Timur",
+   "Ashoka",
+   "Chandragupta",
+   "Tipu Sultan",
+   "Suleiman",
+   "Saladin",
+   "Mumtaz Mahal",
+   "Nur Jahan",
+   "Shivaji",
+   "Ranjit Singh"
+  ],
+  "explanation": "Babur, Humayun, Akbar, Jahangir, Shah Jahan (who built the Taj Mahal) and Aurangzeb, down to Bahadur Shah Zafar in 1857.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mughal_emperors"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "An English word with a Q that isn't followed by a U",
+  "category": "words",
+  "answers": [
+   "qi",
+   "qat",
+   "qanat",
+   "qwerty",
+   "niqab",
+   "burqa",
+   "faqir",
+   "tranq",
+   "qadi",
+   "qibla",
+   "qigong",
+   "qorma",
+   "qawwali",
+   "sheqel",
+   "qintar",
+   "qindar",
+   "qoph",
+   "talaq",
+   "umiaq",
+   "qaid",
+   "qiviut",
+   "qabala",
+   "qasida",
+   "souq",
+   "tariqa",
+   "waqf",
+   "qepiq",
+   "qwerties",
+   "qats",
+   "qis",
+   "mbaqanga",
+   "inqilab",
+   "yaqona",
+   "qaimaqam",
+   "sheqalim",
+   "qindarka",
+   "buqsha",
+   "tranqs",
+   "qabalah",
+   "qajaq",
+   "qamutik",
+   "qigongs",
+   "qoppa",
+   "qabalism",
+   "zaqqum",
+   "qinghaosu"
+  ],
+  "reject": [
+   "Qatar",
+   "Iraq",
+   "Iqaluit",
+   "Qantas",
+   "Qing",
+   "Qur'an",
+   "Quran",
+   "queen",
+   "quiz",
+   "quick",
+   "quote",
+   "Nasdaq",
+   "Al-Qaeda",
+   "Qualcomm"
+  ],
+  "explanation": "Qi, qat, qanat, qwerty, niqab, burqa, faqir, qadi, qibla, qigong, qawwali, souq and more. Place and brand names like Qatar, Iraq and Qantas don't count.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_English_words_containing_Q_not_followed_by_U"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "A lanthanide element",
+  "category": "science & body",
+  "answers": [
+   "lanthanum",
+   "cerium",
+   "praseodymium",
+   "neodymium",
+   "promethium",
+   "samarium",
+   "europium",
+   "gadolinium",
+   "terbium",
+   "dysprosium",
+   "holmium",
+   "erbium",
+   "thulium",
+   "ytterbium",
+   "lutetium"
+  ],
+  "reject": [
+   "uranium",
+   "plutonium",
+   "thorium",
+   "actinium",
+   "yttrium",
+   "scandium",
+   "radium",
+   "titanium",
+   "tungsten",
+   "lithium",
+   "iridium",
+   "osmium",
+   "rare earth"
+  ],
+  "explanation": "Lanthanum, cerium, praseodymium, neodymium, promethium, samarium, europium, gadolinium, terbium, dysprosium, holmium, erbium, thulium, ytterbium and lutetium.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lanthanide"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "A letter used in Old English but dropped from the modern alphabet",
+  "category": "words",
+  "answers": [
+   [
+    "thorn"
+   ],
+   [
+    "eth",
+    "edh"
+   ],
+   [
+    "wynn",
+    "wyn"
+   ],
+   [
+    "yogh"
+   ],
+   [
+    "ash",
+    "aesc"
+   ],
+   [
+    "ethel"
+   ]
+  ],
+  "reject": [
+   "ampersand",
+   "&",
+   "long s",
+   "schwa",
+   "eszett",
+   "ß",
+   "rune",
+   "omega",
+   "x",
+   "z",
+   "q"
+  ],
+  "explanation": "Thorn (þ), eth (ð), wynn (ƿ) and ash (æ), plus yogh (ȝ) and ethel (œ) from later Old and Middle English.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Old_English_Latin_alphabet"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 6
+ },
+ {
+  "prompt": "A Japanese imperial era since 1868",
+  "category": "people & history",
+  "answers": [
+   "Meiji",
+   [
+    "Taisho",
+    "Taishō"
+   ],
+   [
+    "Showa",
+    "Shōwa"
+   ],
+   "Heisei",
+   "Reiwa"
+  ],
+  "reject": [
+   "Edo",
+   "Tokugawa",
+   "Kamakura",
+   "Muromachi",
+   "Heian",
+   "Nara",
+   "Sengoku",
+   "Hirohito",
+   "Akihito",
+   "Naruhito",
+   "Samurai",
+   "Shogun"
+  ],
+  "explanation": "Meiji (1868), Taishō (1912), Shōwa (1926), Heisei (1989) and Reiwa (2019).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Japanese_era_name"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 5
+ },
+ {
+  "prompt": "An amino acid used to build proteins",
+  "category": "science & body",
+  "answers": [
+   "glycine",
+   "alanine",
+   "valine",
+   "leucine",
+   "isoleucine",
+   "proline",
+   "phenylalanine",
+   "tryptophan",
+   "methionine",
+   "serine",
+   "threonine",
+   "cysteine",
+   "tyrosine",
+   "asparagine",
+   "glutamine",
+   [
+    "aspartic acid",
+    "aspartate"
+   ],
+   [
+    "glutamic acid",
+    "glutamate"
+   ],
+   "lysine",
+   "arginine",
+   "histidine",
+   "selenocysteine",
+   "pyrrolysine"
+  ],
+  "reject": [
+   "creatine",
+   "taurine",
+   "carnitine",
+   "collagen",
+   "keratin",
+   "glucose",
+   "insulin",
+   "DNA",
+   "RNA",
+   "adenine",
+   "guanine",
+   "cytosine",
+   "thymine",
+   "uracil",
+   "lactic acid",
+   "citric acid",
+   "omega 3",
+   "melanin",
+   "caffeine"
+  ],
+  "explanation": "There are 20 standard ones, including glycine, alanine, leucine, lysine, tryptophan, cysteine, glutamine and histidine, plus selenocysteine and pyrrolysine.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Proteinogenic_amino_acid"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "An opera by Giuseppe Verdi",
+  "category": "film, tv & music",
+  "answers": [
+   "Aida",
+   [
+    "La Traviata",
+    "Traviata"
+   ],
+   "Rigoletto",
+   "Nabucco",
+   "Otello",
+   "Falstaff",
+   [
+    "Il Trovatore",
+    "Trovatore"
+   ],
+   "Macbeth",
+   [
+    "Don Carlos",
+    "Don Carlo"
+   ],
+   [
+    "Un ballo in maschera",
+    "A Masked Ball"
+   ],
+   [
+    "La forza del destino",
+    "The Force of Destiny"
+   ],
+   "Simon Boccanegra",
+   "Ernani",
+   "Luisa Miller",
+   "I Lombardi",
+   "Attila",
+   "Stiffelio",
+   [
+    "Les vêpres siciliennes",
+    "I vespri siciliani",
+    "The Sicilian Vespers"
+   ],
+   "Oberto",
+   "Un giorno di regno",
+   "I due Foscari",
+   "Giovanna d'Arco",
+   "Alzira",
+   "I masnadieri",
+   "Il corsaro",
+   "La battaglia di Legnano",
+   "Aroldo",
+   "Jérusalem"
+  ],
+  "reject": [
+   "Carmen",
+   "La Bohème",
+   "Madama Butterfly",
+   "Tosca",
+   "Turandot",
+   "The Magic Flute",
+   "Don Giovanni",
+   "The Marriage of Figaro",
+   "The Barber of Seville",
+   "Pagliacci",
+   "Cavalleria rusticana",
+   "Fidelio",
+   "Tannhäuser",
+   "Requiem"
+  ],
+  "explanation": "Aida, La Traviata, Rigoletto, Nabucco, Otello, Falstaff, Il Trovatore, Macbeth, Don Carlos and more. Carmen is Bizet's; La Bohème, Tosca and Turandot are Puccini's.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_compositions_by_Giuseppe_Verdi"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "A chemical element named after a real person",
+  "category": "science & body",
+  "answers": [
+   "curium",
+   "einsteinium",
+   "fermium",
+   "mendelevium",
+   "nobelium",
+   "lawrencium",
+   "rutherfordium",
+   "seaborgium",
+   "bohrium",
+   "meitnerium",
+   "roentgenium",
+   "copernicium",
+   "flerovium",
+   "oganesson",
+   "samarium",
+   "gadolinium"
+  ],
+  "reject": [
+   "americium",
+   "polonium",
+   "plutonium",
+   "uranium",
+   "neptunium",
+   "francium",
+   "germanium",
+   "californium",
+   "berkelium",
+   "dubnium",
+   "hassium",
+   "darmstadtium",
+   "nihonium",
+   "moscovium",
+   "livermorium",
+   "tennessine",
+   "helium",
+   "promethium",
+   "thorium",
+   "vanadium"
+  ],
+  "explanation": "Curium (the Curies), einsteinium, fermium, mendelevium, nobelium, lawrencium, rutherfordium, seaborgium, bohrium, meitnerium, roentgenium, copernicium, flerovium and oganesson; samarium and gadolinium honour Samarsky and Gadolin. Promethium and thorium are named after gods.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_chemical_elements_named_after_people"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "A moon of Uranus",
+  "category": "space",
+  "answers": [
+   "Miranda",
+   "Ariel",
+   "Umbriel",
+   "Titania",
+   "Oberon",
+   "Puck",
+   "Cordelia",
+   "Ophelia",
+   "Bianca",
+   "Cressida",
+   "Desdemona",
+   "Juliet",
+   "Portia",
+   "Rosalind",
+   "Belinda",
+   "Perdita",
+   "Mab",
+   "Cupid",
+   "Caliban",
+   "Sycorax",
+   "Prospero",
+   "Setebos",
+   "Stephano",
+   "Trinculo",
+   "Francisco",
+   "Margaret",
+   "Ferdinand"
+  ],
+  "reject": [
+   "Titan",
+   "Triton",
+   "Europa",
+   "Io",
+   "Ganymede",
+   "Callisto",
+   "Phobos",
+   "Deimos",
+   "Charon",
+   "Enceladus",
+   "Moon",
+   "Luna",
+   "Hamlet",
+   "Romeo"
+  ],
+  "explanation": "Miranda, Ariel, Umbriel, Titania and Oberon are the big five, all named after characters from Shakespeare or Pope.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moons_of_Uranus"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "A vitamin's chemical name",
+  "category": "food & drink",
+  "answers": [
+   [
+    "retinol",
+    "retinal",
+    "retinoic acid"
+   ],
+   [
+    "thiamine",
+    "thiamin"
+   ],
+   [
+    "riboflavin"
+   ],
+   [
+    "niacin",
+    "nicotinic acid",
+    "niacinamide",
+    "nicotinamide"
+   ],
+   [
+    "pantothenic acid",
+    "pantothenate"
+   ],
+   [
+    "pyridoxine",
+    "pyridoxal"
+   ],
+   [
+    "biotin"
+   ],
+   [
+    "folic acid",
+    "folate"
+   ],
+   [
+    "cobalamin",
+    "cyanocobalamin",
+    "methylcobalamin"
+   ],
+   [
+    "ascorbic acid",
+    "ascorbate"
+   ],
+   [
+    "calciferol",
+    "cholecalciferol",
+    "ergocalciferol"
+   ],
+   [
+    "tocopherol",
+    "tocotrienol"
+   ],
+   [
+    "phylloquinone",
+    "menaquinone",
+    "phytonadione"
+   ]
+  ],
+  "reject": [
+   "vitamin C",
+   "vitamin D",
+   "calcium",
+   "iron",
+   "zinc",
+   "magnesium",
+   "potassium",
+   "omega 3",
+   "carotene",
+   "beta-carotene",
+   "protein",
+   "creatine",
+   "melatonin",
+   "caffeine"
+  ],
+  "explanation": "Retinol (A), thiamine (B1), riboflavin (B2), niacin (B3), pantothenic acid (B5), pyridoxine (B6), biotin (B7), folic acid (B9), cobalamin (B12), ascorbic acid (C), calciferol (D), tocopherol (E), phylloquinone (K).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vitamin"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "A Stoic philosopher",
+  "category": "people & history",
+  "answers": [
+   [
+    "Zeno of Citium",
+    "Zeno"
+   ],
+   "Cleanthes",
+   "Chrysippus",
+   "Seneca",
+   "Epictetus",
+   "Marcus Aurelius",
+   "Musonius Rufus",
+   "Posidonius",
+   "Panaetius",
+   "Diogenes of Babylon",
+   [
+    "Cato",
+    "Cato the Younger"
+   ],
+   "Hierocles",
+   "Antipater",
+   "Aristo",
+   "Persaeus",
+   "Herillus",
+   "Sphaerus",
+   "Crates of Mallus",
+   "Athenodorus",
+   "Cornutus",
+   "Arrian",
+   "Rubellius Plautus",
+   "Thrasea Paetus"
+  ],
+  "reject": [
+   "Socrates",
+   "Plato",
+   "Aristotle",
+   "Epicurus",
+   "Diogenes",
+   "Diogenes of Sinope",
+   "Pythagoras",
+   "Cicero",
+   "Nietzsche",
+   "Kant",
+   "Descartes",
+   "Confucius",
+   "Lucretius",
+   "Heraclitus",
+   "Plotinus"
+  ],
+  "explanation": "Zeno of Citium founded it; Cleanthes, Chrysippus, Seneca, Epictetus and Marcus Aurelius are the best known.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Stoic_philosophers"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "An ocean trench",
+  "category": "places",
+  "answers": [
+   [
+    "Mariana",
+    "Mariana Trench",
+    "Marianas"
+   ],
+   [
+    "Tonga",
+    "Tonga Trench"
+   ],
+   [
+    "Kermadec",
+    "Kermadec Trench"
+   ],
+   [
+    "Kuril-Kamchatka",
+    "Kuril",
+    "Kamchatka"
+   ],
+   [
+    "Philippine",
+    "Philippine Trench",
+    "Mindanao Trench"
+   ],
+   [
+    "Puerto Rico",
+    "Puerto Rico Trench"
+   ],
+   [
+    "Java",
+    "Sunda",
+    "Java Trench",
+    "Sunda Trench"
+   ],
+   [
+    "Peru-Chile",
+    "Atacama",
+    "Atacama Trench",
+    "Peru-Chile Trench"
+   ],
+   [
+    "Japan",
+    "Japan Trench"
+   ],
+   [
+    "Aleutian",
+    "Aleutian Trench"
+   ],
+   [
+    "South Sandwich",
+    "South Sandwich Trench"
+   ],
+   [
+    "Izu-Ogasawara",
+    "Izu-Bonin",
+    "Izu Trench",
+    "Bonin Trench"
+   ],
+   [
+    "Middle America",
+    "Middle America Trench"
+   ],
+   [
+    "Cayman",
+    "Cayman Trough"
+   ],
+   [
+    "Hellenic",
+    "Hellenic Trench"
+   ],
+   [
+    "Ryukyu",
+    "Ryukyu Trench"
+   ],
+   [
+    "Nankai",
+    "Nankai Trough"
+   ],
+   [
+    "Manila",
+    "Manila Trench"
+   ],
+   [
+    "New Hebrides",
+    "New Hebrides Trench"
+   ],
+   [
+    "Yap",
+    "Yap Trench"
+   ],
+   [
+    "Palau",
+    "Palau Trench"
+   ],
+   [
+    "Romanche",
+    "Romanche Trench"
+   ],
+   [
+    "Diamantina",
+    "Diamantina Fracture Zone"
+   ],
+   [
+    "Bougainville",
+    "New Britain",
+    "New Britain Trench"
+   ],
+   [
+    "Kurile"
+   ],
+   [
+    "Challenger Deep"
+   ],
+   [
+    "Cascadia",
+    "Cascadia Subduction Zone"
+   ],
+   [
+    "Hikurangi"
+   ],
+   [
+    "Puysegur"
+   ],
+   [
+    "Mussau"
+   ],
+   [
+    "Calabrian"
+   ]
+  ],
+  "reject": [
+   "Grand Canyon",
+   "Great Barrier Reef",
+   "Mid-Atlantic Ridge",
+   "Ring of Fire",
+   "Bermuda Triangle",
+   "Marianas Islands",
+   "Dead Sea",
+   "Atlantis",
+   "Rift Valley",
+   "San Andreas"
+  ],
+  "explanation": "The Mariana Trench (home of the Challenger Deep), Tonga, Kermadec, Kuril-Kamchatka, Philippine, Puerto Rico, Java, Peru-Chile and more.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oceanic_trench"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "A bone in the human foot",
+  "category": "science & body",
+  "answers": [
+   [
+    "talus",
+    "astragalus",
+    "ankle bone"
+   ],
+   [
+    "calcaneus",
+    "heel bone",
+    "calcaneum"
+   ],
+   "navicular",
+   "cuboid",
+   [
+    "cuneiform",
+    "medial cuneiform",
+    "intermediate cuneiform",
+    "lateral cuneiform"
+   ],
+   [
+    "metatarsal",
+    "metatarsals"
+   ],
+   [
+    "phalanx",
+    "phalanges",
+    "phalange"
+   ],
+   [
+    "sesamoid",
+    "sesamoids"
+   ],
+   [
+    "tarsal",
+    "tarsals",
+    "tarsus"
+   ]
+  ],
+  "reject": [
+   "tibia",
+   "fibula",
+   "femur",
+   "patella",
+   "ulna",
+   "radius",
+   "humerus",
+   "Achilles",
+   "Achilles tendon",
+   "carpal",
+   "metacarpal",
+   "toe",
+   "heel"
+  ],
+  "explanation": "Talus, calcaneus (heel bone), navicular, cuboid, three cuneiforms, five metatarsals and the phalanges.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Foot"
+  ],
+  "ease": 13,
+  "tier": 19,
+  "knowable": 9
+ },
+ {
+  "prompt": "A gas that makes up at least 0.03% of dry air",
+  "category": "science & body",
+  "answers": [
+   "nitrogen",
+   "oxygen",
+   "argon",
+   [
+    "carbon dioxide",
+    "CO2"
+   ]
+  ],
+  "reject": [
+   "hydrogen",
+   "helium",
+   "neon",
+   "methane",
+   "ozone",
+   "water vapour",
+   "steam",
+   "carbon monoxide",
+   "krypton",
+   "xenon",
+   "air"
+  ],
+  "explanation": "Nitrogen (78%), oxygen (21%), argon (0.93%) and carbon dioxide (about 0.04%).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 4
+ },
+ {
+  "prompt": "A pope since 1900 (name, with or without the number)",
+  "category": "people & history",
+  "answers": [
+   [
+    "Pius X",
+    "Pius"
+   ],
+   [
+    "Benedict XV",
+    "Benedict"
+   ],
+   [
+    "Pius XI"
+   ],
+   [
+    "Pius XII"
+   ],
+   [
+    "John XXIII",
+    "John"
+   ],
+   [
+    "Paul VI",
+    "Paul"
+   ],
+   [
+    "John Paul I",
+    "John Paul"
+   ],
+   [
+    "John Paul II"
+   ],
+   [
+    "Benedict XVI"
+   ],
+   [
+    "Francis",
+    "Pope Francis"
+   ],
+   [
+    "Leo XIV",
+    "Leo",
+    "Pope Leo"
+   ],
+   [
+    "Leo XIII"
+   ]
+  ],
+  "reject": [
+   "Peter",
+   "Gregory",
+   "Urban",
+   "Innocent",
+   "Clement",
+   "Alexander",
+   "Sixtus",
+   "Julius",
+   "Joan",
+   "Pope Joan",
+   "Ratzinger",
+   "Bergoglio",
+   "Wojtyla",
+   "Prevost"
+  ],
+  "explanation": "Pius X, Benedict XV, Pius XI, Pius XII, John XXIII, Paul VI, John Paul I and II, Benedict XVI, Francis and Leo XIV (2025). Leo XIII reigned until 1903.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_popes"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 10
+ },
+ {
+  "prompt": "A country that was part of Yugoslavia",
+  "category": "places",
+  "answers": [
+   "Slovenia",
+   "Croatia",
+   [
+    "Bosnia and Herzegovina",
+    "Bosnia"
+   ],
+   "Serbia",
+   "Montenegro",
+   [
+    "North Macedonia",
+    "Macedonia"
+   ],
+   "Kosovo"
+  ],
+  "reject": [
+   "Albania",
+   "Bulgaria",
+   "Romania",
+   "Hungary",
+   "Greece",
+   "Czechoslovakia",
+   "Slovakia",
+   "Czech Republic",
+   "Austria",
+   "Moldova",
+   "Ukraine"
+  ],
+  "explanation": "Slovenia, Croatia, Bosnia and Herzegovina, Serbia, Montenegro, North Macedonia and Kosovo.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Breakup_of_Yugoslavia"
+  ],
+  "ease": 22,
+  "tier": 17,
+  "knowable": 7
+ },
+ {
+  "prompt": "A member country of the Arctic Council",
+  "category": "places",
+  "answers": [
+   "Canada",
+   [
+    "Denmark",
+    "Greenland"
+   ],
+   "Finland",
+   "Iceland",
+   "Norway",
+   "Russia",
+   "Sweden",
+   [
+    "United States",
+    "USA",
+    "US",
+    "America",
+    "Alaska"
+   ]
+  ],
+  "reject": [
+   "UK",
+   "United Kingdom",
+   "Britain",
+   "China",
+   "Japan",
+   "Germany",
+   "Estonia",
+   "Antarctica",
+   "Svalbard",
+   "Faroe Islands",
+   "Netherlands",
+   "Poland"
+  ],
+  "explanation": "Canada, Denmark (for Greenland), Finland, Iceland, Norway, Russia, Sweden and the United States.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arctic_Council"
+  ],
+  "ease": 17,
+  "tier": 18,
+  "knowable": 8
+ },
+ {
+  "prompt": "A card in the Major Arcana of the tarot",
+  "category": "everyday",
+  "answers": [
+   [
+    "The Fool",
+    "Fool"
+   ],
+   [
+    "The Magician",
+    "Magician",
+    "The Magus"
+   ],
+   [
+    "The High Priestess",
+    "High Priestess",
+    "Priestess",
+    "The Papess"
+   ],
+   [
+    "The Empress",
+    "Empress"
+   ],
+   [
+    "The Emperor",
+    "Emperor"
+   ],
+   [
+    "The Hierophant",
+    "Hierophant",
+    "The Pope"
+   ],
+   [
+    "The Lovers",
+    "Lovers"
+   ],
+   [
+    "The Chariot",
+    "Chariot"
+   ],
+   [
+    "Strength",
+    "Fortitude"
+   ],
+   [
+    "The Hermit",
+    "Hermit"
+   ],
+   [
+    "Wheel of Fortune",
+    "The Wheel"
+   ],
+   [
+    "Justice"
+   ],
+   [
+    "The Hanged Man",
+    "Hanged Man"
+   ],
+   [
+    "Death"
+   ],
+   [
+    "Temperance"
+   ],
+   [
+    "The Devil",
+    "Devil"
+   ],
+   [
+    "The Tower",
+    "Tower"
+   ],
+   [
+    "The Star",
+    "Star"
+   ],
+   [
+    "The Moon",
+    "Moon"
+   ],
+   [
+    "The Sun",
+    "Sun"
+   ],
+   [
+    "Judgement",
+    "Judgment"
+   ],
+   [
+    "The World",
+    "World",
+    "The Universe"
+   ]
+  ],
+  "reject": [
+   "Ace of Cups",
+   "Ace",
+   "King",
+   "Queen",
+   "Knight",
+   "Page",
+   "Joker",
+   "Cups",
+   "Wands",
+   "Swords",
+   "Pentacles",
+   "Coins",
+   "The Lover",
+   "Hearts",
+   "Spades"
+  ],
+  "explanation": "From 0 The Fool, through The Magician, The High Priestess, The Lovers, The Chariot, Death and The Tower, to XXI The World.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Major_Arcana"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ },
+ {
+  "prompt": "A colour or metal in heraldry, by its heraldic name",
+  "category": "arts",
+  "answers": [
+   "or",
+   "argent",
+   "gules",
+   "azure",
+   "vert",
+   "sable",
+   "purpure",
+   [
+    "tenné",
+    "tenne",
+    "tawny"
+   ],
+   [
+    "sanguine",
+    "murrey"
+   ],
+   "ermine",
+   "vair",
+   [
+    "celeste",
+    "bleu celeste"
+   ],
+   "carnation",
+   "cendrée",
+   "brunâtre",
+   "rose",
+   "ermines",
+   "erminois",
+   "pean",
+   "counter-vair",
+   "potent"
+  ],
+  "reject": [
+   "red",
+   "blue",
+   "green",
+   "black",
+   "gold",
+   "silver",
+   "white",
+   "purple",
+   "yellow",
+   "orange",
+   "crimson",
+   "scarlet",
+   "navy",
+   "bronze",
+   "copper",
+   "lion",
+   "chevron",
+   "fess",
+   "pale",
+   "bend"
+  ],
+  "explanation": "The metals or (gold) and argent (silver); the colours gules (red), azure (blue), vert (green), sable (black) and purpure (purple); the stains tenné and sanguine; and the furs ermine and vair.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tincture_(heraldry)"
+  ],
+  "ease": 10,
+  "tier": 20,
+  "knowable": 10
+ }
+]

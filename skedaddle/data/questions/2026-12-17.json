@@ -1580,121 +1580,201 @@
     "date": "2026-12-17",
     "round": 5,
     "difficulty": "easy",
-    "category": "everyday life",
-    "question": "A BBC TV channel, past or present",
+    "category": "film, tv & music",
+    "question": "A percussion instrument",
     "answers": [
       [
-        "BBC One",
-        "BBC1",
-        "BBC 1",
-        "One"
+        "Drum",
+        "Drums"
       ],
       [
-        "BBC Two",
-        "BBC2",
-        "BBC 2",
-        "Two"
+        "Drum kit",
+        "Drum set"
       ],
       [
-        "BBC Three",
-        "BBC3",
-        "BBC 3",
-        "Three"
+        "Snare drum",
+        "Snare"
       ],
       [
-        "BBC Four",
-        "BBC4",
-        "BBC 4",
-        "Four"
+        "Bass drum",
+        "Kick drum"
       ],
       [
-        "BBC News",
-        "BBC News Channel",
-        "BBC News 24",
-        "News 24",
-        "BBC World News"
+        "Tom-tom",
+        "Tom"
       ],
       [
-        "BBC Parliament",
-        "Parliament"
+        "Cymbal",
+        "Cymbals"
       ],
-      "CBBC",
-      "CBeebies",
-      "BBC Scotland",
+      "Crash cymbal",
+      "Ride cymbal",
+      "Hi-hat",
       [
-        "BBC Alba",
-        "Alba"
+        "Gong",
+        "Tam-tam"
       ],
-      "BBC Choice",
-      "BBC Knowledge",
-      "BBC HD",
+      "Triangle",
+      "Tambourine",
+      "Xylophone",
+      "Glockenspiel",
+      "Marimba",
       [
-        "BBC Red Button",
-        "Red Button"
-      ],
-      [
-        "BBC One Wales",
-        "BBC Wales"
+        "Vibraphone",
+        "Vibes"
       ],
       [
-        "BBC One Northern Ireland",
-        "BBC Northern Ireland"
-      ],
-      "BBC Brit",
-      "BBC Earth",
-      "BBC First",
-      "BBC America",
-      "BBC Kids",
-      "BBC Prime",
-      "BBC Entertainment",
-      "BBC Lifestyle",
-      "BBC Canada",
-      "BBC Arabic",
-      "BBC Persian",
-      "BBC Food",
-      "BBC Japan",
-      [
-        "BBC UKTV",
-        "UKTV"
-      ],
-      "BBC Nordic",
-      "BBC World Service",
-      [
-        "BBC Learning Zone",
-        "Learning Zone"
+        "Timpani",
+        "Kettle drum",
+        "Kettledrum"
       ],
       [
-        "BBC Television Service",
-        "BBC Television"
+        "Bongos",
+        "Bongo"
       ],
       [
-        "BBC Two Wales",
-        "BBC 2W",
-        "BBC2 Wales"
+        "Congas",
+        "Conga"
       ],
-      "BBC One Scotland",
-      "BBC Two Northern Ireland"
+      "Djembe",
+      [
+        "Maracas",
+        "Maraca"
+      ],
+      "Castanets",
+      "Cowbell",
+      "Claves",
+      [
+        "Cajón",
+        "Cajon"
+      ],
+      [
+        "Steel drum",
+        "Steelpan",
+        "Steel pan"
+      ],
+      "Tabla",
+      [
+        "Tubular bells",
+        "Chimes"
+      ],
+      [
+        "Wood block",
+        "Woodblock",
+        "Temple blocks"
+      ],
+      [
+        "Güiro",
+        "Guiro"
+      ],
+      "Shaker",
+      "Rainstick",
+      "Washboard",
+      "Spoons",
+      [
+        "Bodhrán",
+        "Bodhran"
+      ],
+      [
+        "Agogô",
+        "Agogo"
+      ],
+      "Cabasa",
+      "Timbales",
+      "Taiko",
+      [
+        "Darbuka",
+        "Doumbek"
+      ],
+      [
+        "Handpan",
+        "Hang drum"
+      ],
+      "Sleigh bells",
+      "Anvil",
+      "Vibraslap",
+      "Ratchet",
+      "Thunder sheet",
+      [
+        "Kalimba",
+        "Thumb piano",
+        "Mbira"
+      ],
+      [
+        "Bell",
+        "Bells"
+      ],
+      "Handbells",
+      "Tabor",
+      "Finger cymbals",
+      "Celesta",
+      "Crotales",
+      [
+        "Whip",
+        "Slapstick"
+      ],
+      "Cuíca",
+      "Surdo",
+      "Tambourim",
+      "Pandeiro",
+      "Dhol",
+      "Dholak",
+      "Mridangam",
+      "Tenor drum",
+      [
+        "Field drum",
+        "Side drum"
+      ],
+      "Frame drum",
+      "Talking drum",
+      "Udu",
+      [
+        "Log drum",
+        "Slit drum"
+      ],
+      "Gamelan",
+      "Metallophone",
+      "Octoban",
+      "Electronic drums",
+      "Drum machine",
+      "Piano",
+      [
+        "Cymbalom",
+        "Cimbalom"
+      ],
+      "Hammered dulcimer",
+      "Woodpecker",
+      "Egg shaker",
+      "Clapper",
+      "Tingsha",
+      "Singing bowl",
+      "Tubano",
+      "Gong bass drum",
+      "Boomwhackers",
+      "Bones",
+      "Wind chimes",
+      "Bell tree",
+      "Flexatone",
+      [
+        "Chime bars",
+        "Chime bar"
+      ],
+      "Shekere",
+      "Daf",
+      "Floor tom"
     ],
     "reject": [
-      "ITV",
-      "ITV1",
-      "Channel 4",
-      "Channel 5",
-      "Sky One",
-      "E4",
-      "Dave",
-      "BBC iPlayer",
-      "iPlayer",
-      "BBC Sounds",
-      "Radio 1",
-      "BBC Radio 1",
-      "Radio 4",
-      "BBC Five"
+      "Drumsticks",
+      "Beatbox",
+      "Guitar",
+      "Bass guitar",
+      "Keyboard",
+      "Harp"
     ],
-    "explanation": "BBC One, Two, Three and Four, BBC News, BBC Parliament, CBBC, CBeebies, BBC Scotland and BBC Alba.",
-    "source": "https://en.wikipedia.org/wiki/List_of_BBC_television_channels_and_streaming_services",
-    "bankId": "open-bbc-tv-channel-past-or-present",
-    "ease": 84.8
+    "explanation": "Drums, cymbals, triangle, xylophone, tambourine, maracas, timpani and bongos all count.",
+    "source": "https://en.wikipedia.org/wiki/List_of_percussion_instruments",
+    "bankId": "open-percussion-instrument",
+    "ease": 87
   },
   {
     "id": "2026-12-17-r06",
@@ -2803,215 +2883,6 @@
     "date": "2026-12-17",
     "round": 14,
     "difficulty": "hard",
-    "category": "arts",
-    "question": "An official Disney Princess with a five-letter name",
-    "answers": [
-      "Belle",
-      "Ariel",
-      "Mulan",
-      "Tiana",
-      "Moana"
-    ],
-    "reject": [
-      "Elsa",
-      "Anna",
-      "Raya",
-      "Aurora",
-      "Merida",
-      "Jasmine",
-      "Elena"
-    ],
-    "explanation": "Belle, Ariel, Mulan, Tiana and Moana.",
-    "source": "https://en.wikipedia.org/wiki/Disney_Princess",
-    "bankId": "open-official-disney-princess-with-a-five-letter-name",
-    "ease": 46.3
-  },
-  {
-    "id": "2026-12-17-r15",
-    "date": "2026-12-17",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "food & drink",
-    "question": "A vegetable in the onion family",
-    "answers": [
-      [
-        "Onion",
-        "Red onion",
-        "White onion",
-        "Brown onion",
-        "Yellow onion",
-        "Spanish onion",
-        "Sweet onion"
-      ],
-      [
-        "Garlic",
-        "Elephant garlic",
-        "Black garlic",
-        "Smoked garlic",
-        "Garlic clove"
-      ],
-      "Leek",
-      [
-        "Shallot",
-        "Banana shallot",
-        "Echalion"
-      ],
-      [
-        "Chives",
-        "Garlic chives",
-        "Chinese chives"
-      ],
-      [
-        "Spring onion",
-        "Scallion",
-        "Green onion",
-        "Salad onion"
-      ],
-      [
-        "Wild garlic",
-        "Ramsons",
-        "Ramps",
-        "Wild leek"
-      ],
-      [
-        "Pearl onion",
-        "Silverskin",
-        "Cocktail onion",
-        "Baby onion",
-        "Button onion",
-        "Pickling onion"
-      ],
-      [
-        "Welsh onion",
-        "Japanese bunching onion",
-        "Negi"
-      ],
-      [
-        "Tree onion",
-        "Egyptian walking onion",
-        "Walking onion"
-      ],
-      [
-        "Cipollini",
-        "Cipolline"
-      ],
-      "Tropea onion",
-      "Vidalia",
-      "Walla Walla",
-      "Calçot",
-      [
-        "Potato onion",
-        "Multiplier onion"
-      ],
-      "Three-cornered leek",
-      "Crow garlic",
-      [
-        "Chinese onion",
-        "Rakkyo"
-      ],
-      "Nodding onion",
-      "Wild onion",
-      "Pickled onion",
-      "Onion chives",
-      "Babington's leek",
-      [
-        "Solo garlic",
-        "Single clove garlic"
-      ],
-      "Rocambole",
-      [
-        "Garlic scapes",
-        "Scapes"
-      ],
-      "Leek tops"
-    ],
-    "reject": [
-      "Leek and potato",
-      "Chicory",
-      "Celery",
-      "Fennel",
-      "Lemongrass",
-      "Ginger",
-      "Radish",
-      "Turnip",
-      "Asparagus"
-    ],
-    "explanation": "Onion, garlic, leek, shallot, chives and spring onion; wild garlic (ramsons) and elephant garlic too.",
-    "source": "https://en.wikipedia.org/wiki/Allium",
-    "bankId": "open-vegetable-in-the-onion-family",
-    "ease": 43.3
-  },
-  {
-    "id": "2026-12-17-r16",
-    "date": "2026-12-17",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "film, tv & music",
-    "question": "A character in KPop Demon Hunters",
-    "answers": [
-      "Rumi",
-      "Mira",
-      "Zoey",
-      "Jinu",
-      "Celine",
-      [
-        "Gwi-Ma",
-        "Gwima"
-      ],
-      "Bobby",
-      [
-        "Healer Han",
-        "Han"
-      ],
-      [
-        "Romance",
-        "Romance Saja"
-      ],
-      [
-        "Mystery",
-        "Mystery Saja"
-      ],
-      [
-        "Abby",
-        "Abby Saja"
-      ],
-      [
-        "Baby",
-        "Baby Saja"
-      ],
-      [
-        "Derpy",
-        "Derpy the tiger",
-        "Tiger"
-      ],
-      [
-        "Sussie",
-        "Sussie the magpie",
-        "Magpie"
-      ]
-    ],
-    "reject": [
-      "Huntrix",
-      "HUNTR/X",
-      "Saja Boys",
-      "Golden",
-      "Demon",
-      "Jungkook",
-      "Jennie",
-      "Lisa",
-      "Rosé",
-      "Bang Chan"
-    ],
-    "explanation": "Huntrix are Rumi, Mira and Zoey; Jinu leads the Saja Boys, and Gwi-Ma is the demon king.",
-    "source": "https://en.wikipedia.org/wiki/KPop_Demon_Hunters",
-    "bankId": "open-character-in-kpop-demon-hunters",
-    "ease": 40
-  },
-  {
-    "id": "2026-12-17-r17",
-    "date": "2026-12-17",
-    "round": 17,
-    "difficulty": "brutal",
     "category": "sport & games",
     "question": "A boxing weight class below heavyweight",
     "answers": [
@@ -3071,12 +2942,40 @@
     "explanation": "Classes below heavyweight run from minimumweight up through flyweight, bantamweight, featherweight, lightweight, welterweight and middleweight to cruiserweight.",
     "source": "https://en.wikipedia.org/wiki/Weight_class_(boxing)",
     "bankId": "open-boxing-weight-class-below-heavyweight",
-    "ease": 36.8
+    "ease": 40
   },
   {
-    "id": "2026-12-17-r18",
+    "id": "2026-12-17-r15",
     "date": "2026-12-17",
-    "round": 18,
+    "round": 15,
+    "difficulty": "hard",
+    "category": "arts",
+    "question": "An official Disney Princess with a five-letter name",
+    "answers": [
+      "Belle",
+      "Ariel",
+      "Mulan",
+      "Tiana",
+      "Moana"
+    ],
+    "reject": [
+      "Elsa",
+      "Anna",
+      "Raya",
+      "Aurora",
+      "Merida",
+      "Jasmine",
+      "Elena"
+    ],
+    "explanation": "Belle, Ariel, Mulan, Tiana and Moana.",
+    "source": "https://en.wikipedia.org/wiki/Disney_Princess",
+    "bankId": "open-official-disney-princess-with-a-five-letter-name",
+    "ease": 35
+  },
+  {
+    "id": "2026-12-17-r16",
+    "date": "2026-12-17",
+    "round": 16,
     "difficulty": "brutal",
     "category": "science & body",
     "question": "A pH indicator",
@@ -3160,254 +3059,241 @@
     "explanation": "Litmus, universal indicator, phenolphthalein and methyl orange are pH indicators, and so is red cabbage juice.",
     "source": "https://en.wikipedia.org/wiki/PH_indicator",
     "bankId": "open-ph-indicator",
-    "ease": 32
+    "ease": 30
+  },
+  {
+    "id": "2026-12-17-r17",
+    "date": "2026-12-17",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "people & history",
+    "question": "A Chinese dynasty",
+    "answers": [
+      "Ming",
+      "Qing",
+      "Han",
+      "Tang",
+      "Song",
+      "Yuan",
+      "Zhou",
+      "Shang",
+      "Qin",
+      "Xia",
+      "Sui",
+      "Jin",
+      "Liao",
+      "Northern Wei",
+      "Western Xia",
+      "Wu",
+      "Shu",
+      "Wei",
+      "Chen",
+      "Liang",
+      "Northern Song",
+      "Southern Song",
+      "Eastern Han",
+      "Western Han",
+      "Xin",
+      "Later Liang",
+      "Later Tang",
+      "Later Jin",
+      "Later Han",
+      "Later Zhou",
+      "Northern Qi",
+      "Northern Zhou",
+      "Eastern Jin",
+      "Western Jin"
+    ],
+    "reject": [
+      "Mao",
+      "Tokugawa",
+      "Meiji",
+      "Joseon",
+      "Mughal",
+      "Ottoman",
+      "Kuomintang",
+      "Manchu"
+    ],
+    "explanation": "Xia, Shang, Zhou, Qin, Han, Sui, Tang, Song, Yuan, Ming and Qing are the big ones.",
+    "source": "https://en.wikipedia.org/wiki/Dynasties_of_China",
+    "bankId": "open-chinese-dynasty",
+    "ease": 24
+  },
+  {
+    "id": "2026-12-17-r18",
+    "date": "2026-12-17",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "sport & games",
+    "question": "An event in the modern pentathlon",
+    "answers": [
+      "fencing",
+      [
+        "swimming",
+        "200 metres freestyle"
+      ],
+      [
+        "riding",
+        "show jumping",
+        "equestrian",
+        "horse riding"
+      ],
+      [
+        "running",
+        "cross-country running"
+      ],
+      [
+        "shooting",
+        "pistol shooting",
+        "laser shooting"
+      ],
+      [
+        "laser run",
+        "laser-run"
+      ],
+      [
+        "obstacle",
+        "obstacle course",
+        "obstacle racing",
+        "ninja"
+      ]
+    ],
+    "reject": [
+      "cycling",
+      "javelin",
+      "archery",
+      "rowing",
+      "long jump",
+      "high jump",
+      "boxing",
+      "wrestling",
+      "canoeing",
+      "triathlon"
+    ],
+    "explanation": "Fencing, swimming and a laser run (running and pistol shooting) every time. Riding was replaced by an obstacle course in 2025, ahead of the 2028 Olympics.",
+    "source": "https://en.wikipedia.org/wiki/Modern_pentathlon",
+    "bankId": "open-event-in-the-modern-pentathlon",
+    "ease": 19
   },
   {
     "id": "2026-12-17-r19",
     "date": "2026-12-17",
     "round": 19,
     "difficulty": "brutal",
-    "category": "everyday life",
-    "question": "A person on the back of a Bank of England note since 1970",
+    "category": "everyday",
+    "question": "One of the 'Big Four' accounting firms",
     "answers": [
       [
-        "Winston Churchill",
-        "Churchill"
+        "Deloitte",
+        "Deloitte Touche Tohmatsu"
       ],
       [
-        "Jane Austen",
-        "Austen"
+        "PwC",
+        "PricewaterhouseCoopers",
+        "Price Waterhouse Coopers"
       ],
       [
-        "J. M. W. Turner",
-        "JMW Turner",
-        "Turner",
-        "William Turner"
+        "EY",
+        "Ernst & Young",
+        "Ernst and Young"
       ],
       [
-        "Alan Turing",
-        "Turing"
-      ],
-      [
-        "Charles Darwin",
-        "Darwin"
-      ],
-      [
-        "Charles Dickens",
-        "Dickens"
-      ],
-      [
-        "Isaac Newton",
-        "Newton"
-      ],
-      [
-        "William Shakespeare",
-        "Shakespeare"
-      ],
-      [
-        "Florence Nightingale",
-        "Nightingale"
-      ],
-      [
-        "Duke of Wellington",
-        "Wellington",
-        "Arthur Wellesley"
-      ],
-      [
-        "Christopher Wren",
-        "Wren"
-      ],
-      [
-        "Michael Faraday",
-        "Faraday"
-      ],
-      [
-        "George Stephenson",
-        "Stephenson"
-      ],
-      [
-        "John Houblon",
-        "Houblon"
-      ],
-      [
-        "Elizabeth Fry",
-        "Fry"
-      ],
-      [
-        "Edward Elgar",
-        "Elgar"
-      ],
-      [
-        "Adam Smith",
-        "Smith"
-      ],
-      [
-        "Matthew Boulton",
-        "Boulton"
-      ],
-      [
-        "James Watt",
-        "Watt"
+        "KPMG"
       ]
     ],
     "reject": [
-      "Queen Elizabeth II",
-      "King Charles",
-      "Charles III",
-      "Isambard Kingdom Brunel",
-      "Brunel",
-      "Robert Burns",
-      "Walter Scott",
-      "Mary Somerville",
-      "Nan Shepherd",
-      "Mary Seacole",
-      "Emmeline Pankhurst",
-      "Robert Stephenson",
-      "Thomas Edison",
-      "Albert Einstein",
-      "Queen Victoria"
+      "Arthur Andersen",
+      "Andersen",
+      "Grant Thornton",
+      "BDO",
+      "McKinsey",
+      "Accenture",
+      "Goldman Sachs",
+      "JP Morgan",
+      "RSM",
+      "Mazars",
+      "Forvis Mazars",
+      "Bain",
+      "BCG"
     ],
-    "explanation": "Churchill (£5), Austen (£10), Turner (£20) and Turing (£50) today; earlier Darwin, Dickens, Newton, Shakespeare, Nightingale and others.",
-    "source": "https://www.bankofengland.co.uk/banknotes/withdrawn-banknotes",
-    "bankId": "open-person-on-the-back-of-a-bank-of-england-note-since-1970",
-    "ease": 25.3
+    "explanation": "Deloitte, PwC, EY and KPMG. Arthur Andersen made it the Big Five until its collapse in 2002.",
+    "source": "https://en.wikipedia.org/wiki/Big_Four_accounting_firms",
+    "bankId": "open-one-of-the-big-four-accounting-firms",
+    "ease": 14
   },
   {
     "id": "2026-12-17-r20",
     "date": "2026-12-17",
     "round": 20,
     "difficulty": "brutal",
-    "category": "animals & nature",
-    "question": "A British butterfly",
+    "category": "words",
+    "question": "A metrical foot in poetry",
     "answers": [
-      "Red admiral",
       [
-        "Peacock",
-        "Peacock butterfly"
-      ],
-      "Painted lady",
-      [
-        "Small tortoiseshell",
-        "Tortoiseshell"
-      ],
-      "Large tortoiseshell",
-      [
-        "Cabbage white",
-        "Large white"
-      ],
-      "Small white",
-      "Green-veined white",
-      [
-        "Brimstone",
-        "Common brimstone"
+        "iamb",
+        "iambus",
+        "iambic"
       ],
       [
-        "Orange-tip",
-        "Orange tip"
+        "trochee",
+        "trochaic",
+        "choree"
       ],
-      "Comma",
-      "Holly blue",
-      "Common blue",
-      "Small copper",
-      "Speckled wood",
-      "Meadow brown",
       [
-        "Gatekeeper",
-        "Hedge brown"
+        "spondee",
+        "spondaic"
       ],
-      "Ringlet",
-      "Marbled white",
-      "Small heath",
-      "Large heath",
       [
-        "Wall",
-        "Wall brown"
+        "dactyl",
+        "dactylic"
       ],
-      "Grayling",
-      "Swallowtail",
-      "Purple emperor",
-      "White admiral",
       [
-        "Clouded yellow",
-        "Dark clouded yellow"
+        "anapaest",
+        "anapest",
+        "anapestic",
+        "anapaestic"
       ],
-      "Wood white",
-      "Skipper",
-      "Chequered skipper",
-      "Small skipper",
-      "Essex skipper",
-      "Lulworth skipper",
-      "Silver-spotted skipper",
-      "Large skipper",
-      "Dingy skipper",
-      "Grizzled skipper",
-      "Hairstreak",
-      "Green hairstreak",
-      "Brown hairstreak",
-      "Purple hairstreak",
-      "White-letter hairstreak",
-      "Black hairstreak",
-      "Small blue",
-      "Silver-studded blue",
-      "Brown argus",
-      "Northern brown argus",
-      "Chalkhill blue",
-      "Adonis blue",
-      "Large blue",
-      "Duke of Burgundy",
-      "Fritillary",
-      "Small pearl-bordered fritillary",
-      "Pearl-bordered fritillary",
-      "High brown fritillary",
-      "Dark green fritillary",
-      "Silver-washed fritillary",
-      "Marsh fritillary",
-      "Glanville fritillary",
-      "Heath fritillary",
-      "Queen of Spain fritillary",
       [
-        "Small mountain ringlet",
-        "Mountain ringlet"
+        "pyrrhic",
+        "dibrach"
       ],
-      "Scotch argus",
-      "Arran brown",
-      "Black-veined white",
-      "Mazarine blue",
-      "Large copper",
-      "Pale clouded yellow",
-      "Berger's clouded yellow",
-      "Bath white",
-      "Long-tailed blue",
-      "Short-tailed blue",
-      "Scarce swallowtail",
-      "Geranium bronze",
-      "Yellow-legged tortoiseshell",
+      "amphibrach",
+      "cretic",
       [
-        "Camberwell beauty",
-        "Mourning cloak"
+        "amphimacer"
       ],
-      "Monarch",
-      "Map butterfly"
+      "bacchius",
+      "antibacchius",
+      "choriamb",
+      "molossus",
+      "tribrach",
+      "paeon",
+      "ionic",
+      "epitrite",
+      "dochmiac",
+      "antispast",
+      "proceleusmatic"
     ],
     "reject": [
-      "Moth",
-      "Tiger moth",
-      "Emperor moth",
-      "Cabbage moth",
-      "Blue morpho",
-      "Birdwing",
-      "Dragonfly",
-      "Damselfly",
-      "Admiral",
-      "Peacock moth",
-      "Monarch moth",
-      "Swallowtail moth",
-      "Brimstone moth",
-      "Butterfly"
+      "pentameter",
+      "iambic pentameter",
+      "hexameter",
+      "tetrameter",
+      "trimeter",
+      "sonnet",
+      "haiku",
+      "couplet",
+      "stanza",
+      "verse",
+      "rhyme",
+      "syllable",
+      "limerick",
+      "quatrain",
+      "caesura"
     ],
-    "explanation": "Red admiral, peacock, painted lady, small tortoiseshell, cabbage white and brimstone are common British butterflies.",
-    "source": "https://en.wikipedia.org/wiki/List_of_butterflies_of_Great_Britain",
-    "bankId": "open-british-butterfly",
-    "ease": 17.5
+    "explanation": "Iamb, trochee, spondee, dactyl and anapaest are the common ones; pyrrhic, amphibrach and cretic follow. Pentameter is a line length, not a foot.",
+    "source": "https://en.wikipedia.org/wiki/Foot_(prosody)",
+    "bankId": "open-metrical-foot-in-poetry",
+    "ease": 10
   }
 ]

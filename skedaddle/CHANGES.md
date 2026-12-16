@@ -317,3 +317,9 @@ Checked against wrong answers: every day file's questions were fed 70,415 answer
 - The matcher is English-only: number words, plurals and articles are English rules.
 - Question difficulty before launch rests on two loose proxies (answer word frequency and topic pageviews) plus my judgement, and the freshness check only catches clichés that reuse the same answer and some of the same words. Until a few hundred people have played, the order of chambers 6–15 especially is an educated guess.
 
+
+## 18h. Harder late rounds, fewer UK-only openers (16 Dec 2026)
+- Rounds 14–20 from 17 Dec to 2 Jan were too easy for adults: the difficulty scores came from imagined teenage raters, and "name any one" questions like a cut of beef or a golf club are easy whatever the rating says.
+- Each day now keeps its three hardest existing late questions (rounds 14–16) and gets four new hand-written ones (rounds 17–20), such as a moon of Uranus, a Mughal emperor, a lanthanide or a heraldic tincture. The new set is `data/bank/open/hard.json`, made by `scripts/hard-batch.py`. 24 drafts were dropped because they repeated an earlier theme. Late-round ease is now an adult estimate: 40, 35, 30, 24, 19, 14, 10.
+- UK-only questions were taken out of rounds 1–5 (BBC channel, UK supermarket, UK house type, UK theme park) and one of 18 Dec's three UK-only mid-round questions (charity shops) was swapped.
+- 73 displaced questions were never played and are back in `open-unused.json` (153 unused).

@@ -2479,197 +2479,6 @@
     "date": "2026-12-29",
     "round": 14,
     "difficulty": "hard",
-    "category": "sport & games",
-    "question": "A team in the NBA",
-    "answers": [
-      [
-        "Los Angeles Lakers",
-        "Lakers",
-        "LA Lakers",
-        "Los Angeles",
-        "LA"
-      ],
-      [
-        "Boston Celtics",
-        "Celtics",
-        "Boston"
-      ],
-      [
-        "Chicago Bulls",
-        "Bulls",
-        "Chicago"
-      ],
-      [
-        "Golden State Warriors",
-        "Warriors",
-        "Golden State",
-        "Dubs"
-      ],
-      [
-        "Miami Heat",
-        "Heat",
-        "Miami"
-      ],
-      [
-        "New York Knicks",
-        "Knicks",
-        "New York"
-      ],
-      [
-        "Brooklyn Nets",
-        "Nets",
-        "Brooklyn"
-      ],
-      [
-        "Philadelphia 76ers",
-        "76ers",
-        "Sixers",
-        "Philadelphia"
-      ],
-      [
-        "Toronto Raptors",
-        "Raptors",
-        "Toronto"
-      ],
-      [
-        "Milwaukee Bucks",
-        "Bucks",
-        "Milwaukee"
-      ],
-      [
-        "Cleveland Cavaliers",
-        "Cavaliers",
-        "Cavs",
-        "Cleveland"
-      ],
-      [
-        "Detroit Pistons",
-        "Pistons",
-        "Detroit"
-      ],
-      [
-        "Indiana Pacers",
-        "Pacers",
-        "Indiana"
-      ],
-      [
-        "Atlanta Hawks",
-        "Hawks",
-        "Atlanta"
-      ],
-      [
-        "Charlotte Hornets",
-        "Hornets",
-        "Charlotte"
-      ],
-      [
-        "Orlando Magic",
-        "Magic",
-        "Orlando"
-      ],
-      [
-        "Washington Wizards",
-        "Wizards",
-        "Washington"
-      ],
-      [
-        "Denver Nuggets",
-        "Nuggets",
-        "Denver"
-      ],
-      [
-        "Minnesota Timberwolves",
-        "Timberwolves",
-        "Wolves",
-        "Minnesota",
-        "T-Wolves"
-      ],
-      [
-        "Oklahoma City Thunder",
-        "Thunder",
-        "OKC",
-        "Oklahoma City"
-      ],
-      [
-        "Portland Trail Blazers",
-        "Trail Blazers",
-        "Blazers",
-        "Portland"
-      ],
-      [
-        "Utah Jazz",
-        "Jazz",
-        "Utah"
-      ],
-      [
-        "LA Clippers",
-        "Clippers",
-        "Los Angeles Clippers"
-      ],
-      [
-        "Phoenix Suns",
-        "Suns",
-        "Phoenix"
-      ],
-      [
-        "Sacramento Kings",
-        "Kings",
-        "Sacramento"
-      ],
-      [
-        "Dallas Mavericks",
-        "Mavericks",
-        "Mavs",
-        "Dallas"
-      ],
-      [
-        "Houston Rockets",
-        "Rockets",
-        "Houston"
-      ],
-      [
-        "Memphis Grizzlies",
-        "Grizzlies",
-        "Memphis"
-      ],
-      [
-        "New Orleans Pelicans",
-        "Pelicans",
-        "New Orleans"
-      ],
-      [
-        "San Antonio Spurs",
-        "San Antonio",
-        "Spurs"
-      ]
-    ],
-    "reject": [
-      "Harlem Globetrotters",
-      "Seattle SuperSonics",
-      "SuperSonics",
-      "Sonics",
-      "New Jersey Nets",
-      "Vancouver Grizzlies",
-      "Charlotte Bobcats",
-      "Bobcats",
-      "Seattle",
-      "Las Vegas",
-      "Patriots",
-      "Yankees",
-      "Dodgers",
-      "Cowboys",
-      "London Lions"
-    ],
-    "explanation": "30 teams, including the Lakers, Celtics, Bulls, Warriors, Knicks, Heat and Thunder.",
-    "source": "https://en.wikipedia.org/wiki/National_Basketball_Association",
-    "bankId": "open-team-in-the-nba",
-    "ease": 47.3
-  },
-  {
-    "id": "2026-12-29-r15",
-    "date": "2026-12-29",
-    "round": 15,
-    "difficulty": "hard",
     "category": "places",
     "question": "A country with a double letter in its name",
     "answers": [
@@ -2701,13 +2510,13 @@
     "explanation": "Russia, Greece, Morocco, the Philippines, Cameroon, Andorra and Sierra Leone all have one.",
     "source": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
     "bankId": "open-country-with-a-double-letter-in-its-name",
-    "ease": 42
+    "ease": 40
   },
   {
-    "id": "2026-12-29-r16",
+    "id": "2026-12-29-r15",
     "date": "2026-12-29",
-    "round": 16,
-    "difficulty": "brutal",
+    "round": 15,
+    "difficulty": "hard",
     "category": "engineering",
     "question": "A type of bridge",
     "answers": [
@@ -2882,12 +2691,12 @@
     "explanation": "Bridge types include suspension, arch, beam, cantilever, truss and cable-stayed bridges, plus moving ones like drawbridges, swing and bascule bridges (Tower Bridge is a bascule).",
     "source": "https://en.wikipedia.org/wiki/List_of_bridge_types",
     "bankId": "open-type-of-bridge",
-    "ease": 37.6
+    "ease": 35
   },
   {
-    "id": "2026-12-29-r17",
+    "id": "2026-12-29-r16",
     "date": "2026-12-29",
-    "round": 17,
+    "round": 16,
     "difficulty": "brutal",
     "category": "science & body",
     "question": "A strong acid",
@@ -2968,549 +2777,368 @@
     "explanation": "Hydrochloric, sulfuric and nitric acids are the GCSE strong acids; hydrofluoric acid is actually weak.",
     "source": "https://www.bbc.co.uk/bitesize/guides/z8x2sg8/revision/1",
     "bankId": "open-strong-acid",
-    "ease": 35
+    "ease": 30
+  },
+  {
+    "id": "2026-12-29-r17",
+    "date": "2026-12-29",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "numbers",
+    "question": "The name of a polygon with more than eight sides",
+    "answers": [
+      [
+        "nonagon",
+        "enneagon"
+      ],
+      "decagon",
+      [
+        "hendecagon",
+        "undecagon",
+        "endecagon"
+      ],
+      "dodecagon",
+      [
+        "tridecagon",
+        "triskaidecagon"
+      ],
+      [
+        "tetradecagon",
+        "tetrakaidecagon"
+      ],
+      [
+        "pentadecagon",
+        "pentakaidecagon"
+      ],
+      [
+        "hexadecagon",
+        "hexakaidecagon"
+      ],
+      "heptadecagon",
+      "octadecagon",
+      [
+        "enneadecagon",
+        "nonadecagon"
+      ],
+      "icosagon",
+      "triacontagon",
+      "tetracontagon",
+      "pentacontagon",
+      "hexacontagon",
+      "heptacontagon",
+      "octacontagon",
+      "enneacontagon",
+      "hectogon",
+      "chiliagon",
+      "myriagon",
+      "megagon",
+      "googolgon",
+      "apeirogon",
+      "icositetragon",
+      "icosihenagon",
+      "icosidigon",
+      "icosipentagon"
+    ],
+    "reject": [
+      "octagon",
+      "heptagon",
+      "hexagon",
+      "pentagon",
+      "septagon",
+      "polygon",
+      "circle"
+    ],
+    "explanation": "Nonagon (9), decagon (10), hendecagon (11), dodecagon (12), and on up to the icosagon (20), chiliagon (1,000) and myriagon (10,000).",
+    "source": "https://en.wikipedia.org/wiki/Polygon",
+    "bankId": "open-name-of-a-polygon-with-more-than-eight-sides",
+    "ease": 24
   },
   {
     "id": "2026-12-29-r18",
     "date": "2026-12-29",
     "round": 18,
     "difficulty": "brutal",
-    "category": "food & drink",
-    "question": "A kind of squash or pumpkin",
+    "category": "everyday",
+    "question": "A stock market index",
     "answers": [
       [
-        "Butternut",
-        "Butternut squash"
+        "FTSE 100",
+        "FTSE",
+        "Footsie"
       ],
       [
-        "Pumpkin",
-        "Jack-o'-lantern",
-        "Halloween pumpkin",
-        "Carving pumpkin"
+        "Dow Jones",
+        "Dow",
+        "Dow Jones Industrial Average",
+        "DJIA"
       ],
       [
-        "Courgette",
-        "Zucchini"
+        "S&P 500",
+        "S and P 500",
+        "SP500",
+        "S&P"
       ],
       [
-        "Marrow",
-        "Vegetable marrow"
+        "Nasdaq",
+        "Nasdaq Composite",
+        "Nasdaq 100"
       ],
       [
-        "Acorn",
-        "Acorn squash"
-      ],
-      "Spaghetti squash",
-      [
-        "Kabocha",
-        "Japanese pumpkin"
-      ],
-      "Delicata",
-      [
-        "Gem squash",
-        "Gem"
+        "Nikkei",
+        "Nikkei 225"
       ],
       [
-        "Patty pan",
-        "Pattypan",
-        "Scallop squash"
+        "DAX",
+        "DAX 40"
       ],
       [
-        "Crookneck",
-        "Yellow squash",
-        "Summer squash"
-      ],
-      "Winter squash",
-      "Hubbard",
-      [
-        "Turban",
-        "Turk's turban"
-      ],
-      "Onion squash",
-      [
-        "Red kuri",
-        "Uchiki kuri",
-        "Kuri"
-      ],
-      "Calabaza",
-      "Crown Prince",
-      "Harlequin",
-      "Sweet dumpling",
-      "Carnival",
-      "Buttercup",
-      "Banana squash",
-      "Cushaw",
-      "Atlantic Giant",
-      "Musquée de Provence",
-      [
-        "Rouge vif d'Étampes",
-        "Cinderella pumpkin"
-      ],
-      "Jarrahdale",
-      "Queensland Blue",
-      [
-        "Long Island Cheese",
-        "Cheese pumpkin"
-      ],
-      "Baby Bear",
-      [
-        "Jack Be Little",
-        "Mini pumpkin"
-      ],
-      "Munchkin",
-      [
-        "Sugar pumpkin",
-        "Pie pumpkin"
+        "CAC 40",
+        "CAC"
       ],
       [
-        "Lumina",
-        "White pumpkin"
-      ],
-      "Tromboncino",
-      [
-        "Round courgette",
-        "Eight ball"
-      ],
-      "Yellow courgette",
-      "Cocozelle",
-      [
-        "Chayote",
-        "Christophene",
-        "Cho cho"
+        "Hang Seng"
       ],
       [
-        "Gourd",
-        "Ornamental gourd"
+        "Euro Stoxx 50",
+        "Euro Stoxx",
+        "Stoxx 600"
       ],
       [
-        "Bottle gourd",
-        "Calabash",
-        "Lauki",
-        "Dudhi"
+        "Russell 2000",
+        "Russell"
       ],
       [
-        "Bitter gourd",
-        "Bitter melon",
-        "Karela"
+        "Sensex",
+        "BSE Sensex"
       ],
       [
-        "Luffa",
-        "Loofah"
+        "Nifty 50",
+        "Nifty"
       ],
-      "Snake gourd",
       [
-        "Ash gourd",
-        "Winter melon",
-        "Wax gourd"
+        "ASX 200",
+        "S&P/ASX 200",
+        "All Ordinaries"
       ],
-      "Fig-leaf gourd",
-      "Ambercup",
-      "Honeynut",
-      "Butterkin",
-      "Galeux d'Eysines",
-      "Blue Hubbard",
       [
-        "Hokkaido",
-        "Hokkaido pumpkin"
+        "TSX",
+        "S&P/TSX Composite"
       ],
-      "Golden nugget"
+      [
+        "IBEX 35",
+        "IBEX"
+      ],
+      [
+        "FTSE MIB"
+      ],
+      [
+        "KOSPI"
+      ],
+      [
+        "SMI",
+        "Swiss Market Index"
+      ],
+      [
+        "AEX"
+      ],
+      [
+        "Shanghai Composite",
+        "SSE Composite",
+        "CSI 300"
+      ],
+      [
+        "Bovespa",
+        "Ibovespa"
+      ],
+      [
+        "FTSE 250"
+      ],
+      [
+        "FTSE All-Share"
+      ],
+      [
+        "Wilshire 5000"
+      ],
+      [
+        "MSCI World"
+      ],
+      [
+        "Straits Times Index",
+        "STI"
+      ],
+      [
+        "TOPIX"
+      ],
+      [
+        "OMX",
+        "OMX Stockholm 30"
+      ],
+      [
+        "BEL 20"
+      ],
+      [
+        "PSI 20"
+      ],
+      [
+        "ATX"
+      ],
+      [
+        "Merval"
+      ],
+      [
+        "IPC",
+        "S&P/BMV IPC"
+      ],
+      [
+        "Tadawul",
+        "TASI"
+      ],
+      [
+        "NZX 50"
+      ],
+      [
+        "Taiex"
+      ],
+      [
+        "JSE Top 40"
+      ],
+      [
+        "VIX"
+      ]
     ],
     "reject": [
-      "Cucumber",
-      "Melon",
-      "Watermelon",
-      "Aubergine",
-      "Pepper",
-      "Sweet potato",
-      "Gherkin"
+      "Bitcoin",
+      "NYSE",
+      "LSE",
+      "London Stock Exchange",
+      "New York Stock Exchange",
+      "Wall Street",
+      "Bloomberg",
+      "Moody's"
     ],
-    "explanation": "Butternut, pumpkin, courgette and marrow; acorn, spaghetti squash, kabocha and gem squash are harder.",
-    "source": "https://en.wikipedia.org/wiki/Squash_(plant)",
-    "bankId": "open-kind-of-squash-or-pumpkin",
-    "ease": 30.3
+    "explanation": "FTSE 100, Dow Jones, S&P 500, Nasdaq, Nikkei 225, DAX, CAC 40, Hang Seng and many more. The NYSE and LSE are exchanges, not indices.",
+    "source": "https://en.wikipedia.org/wiki/List_of_stock_market_indices",
+    "bankId": "open-stock-market-index",
+    "ease": 19
   },
   {
     "id": "2026-12-29-r19",
     "date": "2026-12-29",
     "round": 19,
     "difficulty": "brutal",
-    "category": "games & internet",
-    "question": "A game on GamePigeon",
+    "category": "film, tv & music",
+    "question": "A tempo marking in music",
     "answers": [
-      [
-        "8-Ball",
-        "Eight Ball",
-        "Pool",
-        "8 Ball"
-      ],
-      [
-        "9-Ball",
-        "Nine Ball",
-        "9 Ball"
-      ],
-      [
-        "Mini Golf",
-        "Golf",
-        "Minigolf"
-      ],
-      "Basketball",
-      [
-        "Cup Pong",
-        "Beer Pong"
-      ],
-      "Archery",
-      "Darts",
-      "Tanks",
-      [
-        "Sea Battle",
-        "Battleship",
-        "Battleships"
-      ],
-      "Anagrams",
-      "Mancala",
-      "Knockout",
-      "Shuffleboard",
-      "Chess",
-      [
-        "Checkers",
-        "Draughts"
-      ],
-      [
-        "Four in a Row",
-        "Connect Four",
-        "Connect 4"
-      ],
-      "Gomoku",
-      [
-        "Reversi",
-        "Othello"
-      ],
-      [
-        "20 Questions",
-        "Twenty Questions"
-      ],
-      [
-        "Dots and Boxes",
-        "Dots & Boxes"
-      ],
-      "Word Hunt",
-      "Word Bites",
-      "Filler",
-      [
-        "Crazy 8",
-        "Crazy Eights"
-      ],
-      "Paintball",
-      "Poker"
+      "allegro",
+      "andante",
+      "adagio",
+      "presto",
+      "largo",
+      "lento",
+      "moderato",
+      "vivace",
+      "allegretto",
+      "andantino",
+      "larghetto",
+      "grave",
+      "prestissimo",
+      "adagietto",
+      "vivacissimo",
+      "allegrissimo",
+      "larghissimo",
+      "accelerando",
+      "ritardando",
+      "rallentando",
+      "a tempo",
+      "rubato",
+      "tempo giusto",
+      "molto allegro",
+      "allegro moderato",
+      "andante moderato",
+      "assai",
+      "maestoso",
+      "lentissimo",
+      "stringendo",
+      "ritenuto",
+      "accel",
+      "rit",
+      "rall",
+      "doppio movimento",
+      "l'istesso tempo",
+      "tempo primo",
+      "piu mosso",
+      "meno mosso",
+      "con moto",
+      "comodo",
+      "sostenuto",
+      "vivo",
+      "alla breve",
+      "agitato"
     ],
     "reject": [
-      "Wordle",
-      "Uno",
-      "Snake",
-      "Tic-tac-toe",
-      "Bowling",
-      "Scrabble",
-      "Monopoly",
-      "Words with Friends"
+      "forte",
+      "piano",
+      "crescendo",
+      "diminuendo",
+      "fortissimo",
+      "pianissimo",
+      "staccato",
+      "legato",
+      "fermata",
+      "mezzo forte",
+      "sforzando",
+      "pizzicato",
+      "BPM",
+      "crotchet",
+      "minim"
     ],
-    "explanation": "8-Ball, Cup Pong, Word Hunt, Mini Golf, Sea Battle, Anagrams, Darts, Archery and more in iMessage.",
-    "source": "https://apps.apple.com/gb/app/gamepigeon/id1124197642",
-    "bankId": "open-game-on-gamepigeon",
-    "ease": 24.3
+    "explanation": "Largo, adagio, andante, moderato, allegro, vivace, presto and more. Forte and piano are loudness, not speed.",
+    "source": "https://en.wikipedia.org/wiki/Tempo",
+    "bankId": "open-tempo-marking-in-music",
+    "ease": 14
   },
   {
     "id": "2026-12-29-r20",
     "date": "2026-12-29",
     "round": 20,
     "difficulty": "brutal",
-    "category": "film, tv & music",
-    "question": "A record label",
+    "category": "science & body",
+    "question": "A lanthanide element",
     "answers": [
-      [
-        "Sony Music",
-        "Sony"
-      ],
-      [
-        "Universal Music",
-        "Universal",
-        "UMG"
-      ],
-      [
-        "Warner Music",
-        "Warner",
-        "Warner Records",
-        "Warner Bros. Records"
-      ],
-      "EMI",
-      [
-        "Island Records",
-        "Island"
-      ],
-      "Def Jam",
-      [
-        "Atlantic Records",
-        "Atlantic"
-      ],
-      [
-        "Columbia Records",
-        "Columbia"
-      ],
-      [
-        "Capitol Records",
-        "Capitol"
-      ],
-      "Motown",
-      "Interscope",
-      [
-        "XL Recordings",
-        "XL"
-      ],
-      "Rough Trade",
-      "Domino",
-      "Parlophone",
-      [
-        "Virgin Records",
-        "Virgin"
-      ],
-      "Polydor",
-      "RCA",
-      [
-        "Epic Records",
-        "Epic"
-      ],
-      "Sub Pop",
-      "Roc-A-Fella",
-      "Death Row",
-      [
-        "Top Dawg",
-        "TDE"
-      ],
-      [
-        "OVO Sound",
-        "OVO"
-      ],
-      [
-        "Republic Records",
-        "Republic"
-      ],
-      "Big Machine",
-      "Syco",
-      [
-        "Factory Records",
-        "Factory"
-      ],
-      [
-        "Creation Records",
-        "Creation"
-      ],
-      "Stiff Records",
-      "Decca",
-      "Deutsche Grammophon",
-      "Elektra",
-      "Geffen",
-      "Arista",
-      "Def Jam Recordings",
-      "Bad Boy",
-      "Young Money",
-      "Cash Money",
-      "Aftermath",
-      "Shady Records",
-      "Roc Nation",
-      "Quality Control",
-      "Dreamville",
-      [
-        "GOOD Music",
-        "G.O.O.D. Music"
-      ],
-      "Maybach Music",
-      "Sire",
-      "Reprise",
-      "Chrysalis",
-      [
-        "A&M Records",
-        "A&M"
-      ],
-      "Mercury",
-      "Fiction",
-      "Heavenly",
-      "Mute",
-      "4AD",
-      "Warp",
-      "Ninja Tune",
-      "Hospital Records",
-      "Ministry of Sound",
-      "Defected",
-      "Positiva",
-      "Spinnin' Records",
-      "Monstercat",
-      "Owsla",
-      "Mad Decent",
-      "Big Beat",
-      "Fueled by Ramen",
-      "Epitaph",
-      "Fat Wreck Chords",
-      "Roadrunner",
-      "Nuclear Blast",
-      "Earache",
-      "Matador",
-      "Merge",
-      "Jagjaguwar",
-      "Secretly Canadian",
-      "Dead Oceans",
-      "Partisan",
-      "Transgressive",
-      "Dirty Hit",
-      "Communion",
-      "Wichita",
-      "Fierce Panda",
-      "Moshi Moshi",
-      "Ministry",
-      "Def Jam UK",
-      "Atlantic UK",
-      "Columbia UK",
-      "0207 Def Jam",
-      [
-        "#Merky Records",
-        "Merky"
-      ],
-      "Black Butter",
-      "Island UK",
-      "Relentless",
-      "Disturbing London",
-      "Asylum",
-      "Virgin EMI",
-      "EMI Records",
-      "Blue Note",
-      "Verve",
-      "Impulse!",
-      [
-        "Chess Records",
-        "Chess"
-      ],
-      [
-        "Sun Records",
-        "Sun"
-      ],
-      "Stax",
-      "Philadelphia International",
-      [
-        "Tamla Motown",
-        "Tamla"
-      ],
-      "Rawkus",
-      "Tommy Boy",
-      "Sugar Hill",
-      "Jive",
-      "Zomba",
-      "LaFace",
-      "So So Def",
-      "Ruthless",
-      "Interscope Geffen A&M",
-      "Hollywood Records",
-      [
-        "Walt Disney Records",
-        "Disney Music"
-      ],
-      [
-        "Big Hit Music",
-        "HYBE",
-        "Big Hit"
-      ],
-      [
-        "SM Entertainment",
-        "SM"
-      ],
-      [
-        "YG Entertainment",
-        "YG"
-      ],
-      [
-        "JYP Entertainment",
-        "JYP"
-      ],
-      "ADOR",
-      [
-        "Apple Records",
-        "Apple"
-      ],
-      "Swan Song",
-      "Charisma",
-      "Harvest",
-      "Immediate",
-      "Track Records",
-      "Brunswick",
-      "Pye",
-      "Fontana",
-      "Philips",
-      "Deram",
-      "Vertigo",
-      [
-        "Two-Tone",
-        "2 Tone"
-      ],
-      [
-        "Trojan Records",
-        "Trojan"
-      ],
-      "Greensleeves",
-      "VP Records",
-      "Kitsuné",
-      "Ed Banger",
-      "Because Music",
-      "BMG",
-      "Rhino",
-      "Concord",
-      "Nonesuch",
-      "Naxos",
-      "Hyperion",
-      "Anjunabeats",
-      "Armada",
-      "Toolroom",
-      "Glassnote",
-      "Bella Union",
-      [
-        "One Little Independent",
-        "One Little Indian"
-      ],
-      "Wall of Sound",
-      "Skint",
-      "Postcard",
-      "Go! Discs",
-      "Mo' Wax",
-      "Cherry Red",
-      [
-        "RAK",
-        "RAK Records"
-      ],
-      [
-        "Beggars Banquet",
-        "Beggars Group"
-      ],
-      "Cooking Vinyl",
-      [
-        "PIAS",
-        "[PIAS]"
-      ],
-      "Sanctuary",
-      "300 Entertainment"
+      "lanthanum",
+      "cerium",
+      "praseodymium",
+      "neodymium",
+      "promethium",
+      "samarium",
+      "europium",
+      "gadolinium",
+      "terbium",
+      "dysprosium",
+      "holmium",
+      "erbium",
+      "thulium",
+      "ytterbium",
+      "lutetium"
     ],
     "reject": [
-      "Spotify",
-      "Apple Music",
-      "YouTube",
-      "SoundCloud",
-      "Amazon Music",
-      "Tidal",
-      "Deezer",
-      "HMV",
-      "BBC Radio 1",
-      "Capital FM",
-      "Glastonbury",
-      "Brit Awards"
+      "uranium",
+      "plutonium",
+      "thorium",
+      "actinium",
+      "yttrium",
+      "scandium",
+      "radium",
+      "titanium",
+      "tungsten",
+      "lithium",
+      "iridium",
+      "osmium",
+      "rare earth"
     ],
-    "explanation": "Sony, Universal, Warner, EMI, Island, Def Jam, Motown, Atlantic, Columbia and XL are all record labels.",
-    "source": "https://en.wikipedia.org/wiki/List_of_record_labels",
-    "bankId": "open-record-label",
-    "ease": 21.8
+    "explanation": "Lanthanum, cerium, praseodymium, neodymium, promethium, samarium, europium, gadolinium, terbium, dysprosium, holmium, erbium, thulium, ytterbium and lutetium.",
+    "source": "https://en.wikipedia.org/wiki/Lanthanide",
+    "bankId": "open-lanthanide-element",
+    "ease": 10
   }
 ]

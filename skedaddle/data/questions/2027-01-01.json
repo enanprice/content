@@ -2582,395 +2582,6 @@
     "date": "2027-01-01",
     "round": 14,
     "difficulty": "hard",
-    "category": "brands",
-    "question": "A brand of cleaning product",
-    "answers": [
-      [
-        "Fairy",
-        "Fairy Liquid",
-        "Fairy Platinum"
-      ],
-      [
-        "Flash",
-        "Flash Speed Mop"
-      ],
-      "Dettol",
-      [
-        "Domestos",
-        "Domestos Zero"
-      ],
-      [
-        "Cif",
-        "Jif"
-      ],
-      [
-        "Mr Muscle",
-        "Mr. Muscle"
-      ],
-      [
-        "Persil",
-        "Persil Bio",
-        "Persil Non Bio"
-      ],
-      [
-        "Ariel",
-        "Ariel Pods"
-      ],
-      "Bold",
-      "Daz",
-      "Surf",
-      "Comfort",
-      "Lenor",
-      "Vanish",
-      "Zoflora",
-      "Febreze",
-      "Harpic",
-      [
-        "Toilet Duck",
-        "Duck"
-      ],
-      "Bloo",
-      "Pledge",
-      "Mr Sheen",
-      "Method",
-      "Ecover",
-      "Finish",
-      "Astonish",
-      "Elbow Grease",
-      [
-        "The Pink Stuff",
-        "Pink Stuff",
-        "Stardrops"
-      ],
-      [
-        "Jeyes Fluid",
-        "Jeyes"
-      ],
-      "Kilrock",
-      "Viakal",
-      "Windolene",
-      [
-        "Mr Proper",
-        "Mr Clean"
-      ],
-      "Lysol",
-      "Clorox",
-      "Ajax",
-      "Vileda",
-      "Marigold",
-      "Scotch-Brite",
-      [
-        "Brillo",
-        "Brillo Pad"
-      ],
-      "Spontex",
-      "Minky",
-      "E-Cloth",
-      "Oven Pride",
-      "Bar Keepers Friend",
-      "Dri-Pak",
-      "Glade",
-      "Air Wick",
-      "Calgon",
-      "Dylon",
-      "Bio-tex",
-      "Surcare",
-      "Smol",
-      [
-        "Cillit Bang",
-        "Cillit"
-      ],
-      [
-        "Easy-Off",
-        "Easy-Off Bam"
-      ],
-      "Sun",
-      "Parozone",
-      "Pride",
-      [
-        "Shake n' Vac",
-        "Shake n Vac"
-      ],
-      "Fabulosa",
-      "HG",
-      "Milton",
-      "Ecozone",
-      [
-        "1001",
-        "1001 Carpet Fresh"
-      ],
-      "Pine-Sol",
-      "Windex",
-      "Formula 409",
-      "Tide",
-      "Gain",
-      "Downy",
-      "OxiClean",
-      "Comet",
-      "Fiesta",
-      "Duzzit",
-      "Oust",
-      "Neat",
-      "Delphis Eco",
-      "Dr Beckmann",
-      "Swiffer",
-      "Wet Ones",
-      "Purdy & Figg"
-    ],
-    "reject": [
-      "Dyson",
-      "Henry",
-      "Hoover",
-      "Shark",
-      "Bleach",
-      "Vinegar",
-      "Soap",
-      "Dove",
-      "Lynx"
-    ],
-    "explanation": "UK cleaning brands include Fairy, Flash, Dettol, Domestos, Cif, Mr Muscle, Persil, Ariel, Comfort, Vanish, Zoflora, Febreze and Harpic.",
-    "source": "https://en.wikipedia.org/wiki/Reckitt",
-    "bankId": "open-brand-of-cleaning-product",
-    "ease": 46.3
-  },
-  {
-    "id": "2027-01-01-r15",
-    "date": "2027-01-01",
-    "round": 15,
-    "difficulty": "hard",
-    "category": "places",
-    "question": "A UK town or city ending in '-bury'",
-    "answers": [
-      "Amesbury",
-      "Aylesbury",
-      "Banbury",
-      "Bury",
-      "Charlbury",
-      "Chipping Sodbury",
-      "Dewsbury",
-      "Glastonbury",
-      "Ledbury",
-      "Malmesbury",
-      "Modbury",
-      "Newbury",
-      "Oldbury",
-      "Rothbury",
-      "Shaftesbury",
-      "Shrewsbury",
-      "Sudbury",
-      "Tetbury",
-      "Tewkesbury",
-      "Thornbury",
-      "Wednesbury",
-      "West Tilbury",
-      "Westbury",
-      "Barnsbury",
-      "Bloomsbury",
-      "Brondesbury",
-      "Canonbury",
-      "Finsbury",
-      "Gunnersbury",
-      "Highbury",
-      "Kingsbury",
-      "Norbury",
-      "Queensbury",
-      "Canterbury",
-      "Salisbury",
-      "Sunbury",
-      "Tilbury",
-      "Avebury",
-      "Woodbury",
-      "Bredbury",
-      "Prestbury",
-      "Badbury",
-      "Tisbury",
-      "Bibury",
-      "Duxbury",
-      "Hanbury",
-      "Bunbury",
-      "Alderbury",
-      "Cadbury",
-      "Didsbury",
-      "Pembury",
-      "Eastbury",
-      "Southbury",
-      "Sodbury",
-      "Horbury",
-      "Almondsbury",
-      "Abbotsbury"
-    ],
-    "reject": [
-      "Bury St Edmunds",
-      "Burnley",
-      "Burton",
-      "Burton upon Trent",
-      "Buxton",
-      "Bristol",
-      "Ilfracombe",
-      "Peterborough",
-      "Middlesbrough",
-      "Edinburgh",
-      "Scarborough",
-      "Loughborough",
-      "Bradford",
-      "Sainsbury",
-      "Sainsbury's",
-      "Salisbury Plain"
-    ],
-    "explanation": "Canterbury, Salisbury, Shrewsbury, Aylesbury, Glastonbury, Newbury, Banbury, Tewkesbury and plain Bury all end in -bury (Middlesbrough and Peterborough end in -borough).",
-    "source": "https://en.wikipedia.org/wiki/List_of_towns_in_England",
-    "bankId": "open-uk-town-or-city-ending-in-bury",
-    "ease": 41.5
-  },
-  {
-    "id": "2027-01-01-r16",
-    "date": "2027-01-01",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "games & internet",
-    "question": "A plant in the original Plants vs. Zombies",
-    "answers": [
-      "Peashooter",
-      "Sunflower",
-      "Cherry Bomb",
-      [
-        "Wall-nut",
-        "Walnut",
-        "Wallnut"
-      ],
-      "Potato Mine",
-      "Snow Pea",
-      "Chomper",
-      "Repeater",
-      [
-        "Puff-shroom",
-        "Puffshroom"
-      ],
-      [
-        "Sun-shroom",
-        "Sunshroom"
-      ],
-      [
-        "Fume-shroom",
-        "Fumeshroom"
-      ],
-      "Grave Buster",
-      [
-        "Hypno-shroom",
-        "Hypnoshroom"
-      ],
-      [
-        "Scaredy-shroom",
-        "Scaredyshroom"
-      ],
-      [
-        "Ice-shroom",
-        "Iceshroom"
-      ],
-      [
-        "Doom-shroom",
-        "Doomshroom"
-      ],
-      [
-        "Lily Pad",
-        "Lilypad"
-      ],
-      "Squash",
-      "Threepeater",
-      "Tangle Kelp",
-      [
-        "Jalapeño",
-        "Jalapeno"
-      ],
-      "Spikeweed",
-      "Torchwood",
-      [
-        "Tall-nut",
-        "Tallnut"
-      ],
-      [
-        "Sea-shroom",
-        "Seashroom"
-      ],
-      "Plantern",
-      "Cactus",
-      "Blover",
-      "Split Pea",
-      "Starfruit",
-      "Pumpkin",
-      [
-        "Magnet-shroom",
-        "Magnetshroom"
-      ],
-      [
-        "Cabbage-pult",
-        "Cabbage",
-        "Cabbage pult"
-      ],
-      "Flower Pot",
-      [
-        "Kernel-pult",
-        "Corn",
-        "Kernel pult"
-      ],
-      "Coffee Bean",
-      "Garlic",
-      "Umbrella Leaf",
-      "Marigold",
-      [
-        "Melon-pult",
-        "Melon",
-        "Melon pult"
-      ],
-      "Gatling Pea",
-      "Twin Sunflower",
-      [
-        "Gloom-shroom",
-        "Gloomshroom"
-      ],
-      "Cattail",
-      "Winter Melon",
-      "Gold Magnet",
-      "Spikerock",
-      "Cob Cannon",
-      [
-        "Imitater",
-        "Imitator"
-      ],
-      [
-        "Explode-o-nut",
-        "Explodonut"
-      ],
-      [
-        "Giant Wall-nut",
-        "Giant Wallnut"
-      ],
-      "Sprout"
-    ],
-    "reject": [
-      "Bonk Choy",
-      "Snapdragon",
-      "Coconut Cannon",
-      "Lightning Reed",
-      "Kernel Corn",
-      "Iceberg Lettuce",
-      "Pea Pod",
-      "Citron",
-      "Rose",
-      "Cactus Jack",
-      "Crazy Dave",
-      "Zombie"
-    ],
-    "explanation": "49 plants, from Peashooter, Sunflower, Wall-nut and Cherry Bomb to Chomper, Snow Pea and the Cob Cannon.",
-    "source": "https://en.wikipedia.org/wiki/Plants_vs._Zombies_(video_game)",
-    "bankId": "open-plant-in-the-original-plants-vs-zombies",
-    "ease": 39.8
-  },
-  {
-    "id": "2027-01-01-r17",
-    "date": "2027-01-01",
-    "round": 17,
-    "difficulty": "brutal",
     "category": "people & history",
     "question": "A real pirate or privateer from history",
     "answers": [
@@ -3167,272 +2778,13 @@
     "explanation": "Blackbeard, Captain Kidd, Henry Morgan, Anne Bonny, Mary Read and Calico Jack were real pirates; Francis Drake was a privateer.",
     "source": "https://en.wikipedia.org/wiki/List_of_pirates",
     "bankId": "open-real-pirate-or-privateer-from-history",
-    "ease": 36.3
+    "ease": 40
   },
   {
-    "id": "2027-01-01-r18",
+    "id": "2027-01-01-r15",
     "date": "2027-01-01",
-    "round": 18,
-    "difficulty": "brutal",
-    "category": "everyday life",
-    "question": "A UK government department (as of 2026)",
-    "answers": [
-      "Home Office",
-      [
-        "HM Treasury",
-        "Treasury",
-        "The Treasury",
-        "Exchequer"
-      ],
-      [
-        "Foreign, Commonwealth and Development Office",
-        "Foreign Office",
-        "FCDO",
-        "FCO",
-        "Foreign and Commonwealth Office",
-        "Department for International Development",
-        "DFID"
-      ],
-      [
-        "Ministry of Defence",
-        "MoD",
-        "Defence Ministry",
-        "Department of Defence"
-      ],
-      [
-        "Department for Education",
-        "DfE",
-        "Department of Education",
-        "Education Department",
-        "DCSF",
-        "Department for Education and Skills"
-      ],
-      [
-        "Department of Health and Social Care",
-        "Department of Health",
-        "DHSC",
-        "Health Department",
-        "DoH"
-      ],
-      [
-        "Department for Work and Pensions",
-        "DWP",
-        "Department of Work and Pensions",
-        "Department of Social Security",
-        "DSS"
-      ],
-      [
-        "Ministry of Justice",
-        "MoJ",
-        "Justice Ministry",
-        "Department of Justice"
-      ],
-      [
-        "Department for Transport",
-        "DfT",
-        "Department of Transport",
-        "Transport Department"
-      ],
-      [
-        "Department for Environment, Food and Rural Affairs",
-        "DEFRA",
-        "Department for Environment",
-        "Department of the Environment",
-        "MAFF",
-        "Ministry of Agriculture"
-      ],
-      [
-        "Department for Energy Security and Net Zero",
-        "DESNZ",
-        "Department of Energy",
-        "Energy Department",
-        "Department for Energy",
-        "DECC",
-        "Department of Energy and Climate Change"
-      ],
-      [
-        "Department for Business, Innovation, Science and Trade",
-        "Department for Business and Trade",
-        "DBT",
-        "Department for Science, Innovation and Technology",
-        "DSIT",
-        "Department for Business",
-        "Department of Trade",
-        "Department for Business, Energy and Industrial Strategy",
-        "BEIS",
-        "Department for International Trade",
-        "DIT",
-        "Board of Trade",
-        "Department of Business",
-        "Department for Science",
-        "DTI",
-        "Department of Trade and Industry"
-      ],
-      [
-        "Department for Digital, Culture, Media and Sport",
-        "Department for Culture, Media and Sport",
-        "DCMS",
-        "Department of Culture",
-        "Culture Department"
-      ],
-      [
-        "Ministry of Housing, Communities and Local Government",
-        "MHCLG",
-        "Department for Levelling Up, Housing and Communities",
-        "DLUHC",
-        "Housing Ministry",
-        "Department for Communities and Local Government",
-        "DCLG"
-      ],
-      "Cabinet Office",
-      [
-        "Prime Minister's Office",
-        "Number 10",
-        "No 10",
-        "Downing Street",
-        "10 Downing Street"
-      ],
-      [
-        "Attorney General's Office",
-        "Attorney General"
-      ],
-      "Northern Ireland Office",
-      [
-        "Scotland Office",
-        "Scottish Office",
-        "Office of the Secretary of State for Scotland"
-      ],
-      [
-        "Wales Office",
-        "Welsh Office",
-        "Office of the Secretary of State for Wales"
-      ],
-      "Office of the Advocate General for Scotland",
-      "Office of the Leader of the House of Commons",
-      "Office of the Leader of the House of Lords",
-      [
-        "UK Export Finance",
-        "UKEF"
-      ],
-      [
-        "HM Revenue and Customs",
-        "HMRC",
-        "Inland Revenue",
-        "Revenue and Customs"
-      ],
-      "Ofsted",
-      "Ofqual",
-      "Ofgem",
-      "Ofwat",
-      [
-        "Crown Prosecution Service",
-        "CPS"
-      ],
-      "Charity Commission",
-      [
-        "Competition and Markets Authority",
-        "CMA"
-      ],
-      [
-        "Food Standards Agency",
-        "FSA"
-      ],
-      "Forestry Commission",
-      "Government Actuary's Department",
-      "Government Legal Department",
-      [
-        "HM Land Registry",
-        "Land Registry"
-      ],
-      "National Archives",
-      [
-        "National Crime Agency",
-        "NCA"
-      ],
-      [
-        "National Savings and Investments",
-        "NS&I"
-      ],
-      [
-        "Office of Rail and Road",
-        "ORR"
-      ],
-      [
-        "Serious Fraud Office",
-        "SFO"
-      ],
-      "Supreme Court",
-      [
-        "UK Statistics Authority",
-        "Office for National Statistics",
-        "ONS"
-      ]
-    ],
-    "reject": [
-      "NHS",
-      "DVLA",
-      "Parliament",
-      "House of Commons",
-      "House of Lords",
-      "Bank of England",
-      "BBC",
-      "Police",
-      "Met Police",
-      "MI5",
-      "MI6",
-      "GCHQ",
-      "Royal Mail",
-      "Department of Homeland Security",
-      "Pentagon",
-      "Home Department",
-      "Ministry of Magic",
-      "Jobcentre"
-    ],
-    "explanation": "The Home Office, the Treasury, the Foreign Office, the Ministry of Defence, the Department for Education and the Department of Health all count.",
-    "source": "https://www.gov.uk/government/organisations",
-    "bankId": "open-uk-government-department-as-of-2026",
-    "ease": 30.8
-  },
-  {
-    "id": "2027-01-01-r19",
-    "date": "2027-01-01",
-    "round": 19,
-    "difficulty": "brutal",
-    "category": "maths & logic",
-    "question": "A three-digit square that's a palindrome",
-    "answers": [
-      [
-        "121",
-        "One hundred and twenty-one"
-      ],
-      [
-        "484",
-        "Four hundred and eighty-four"
-      ],
-      [
-        "676",
-        "Six hundred and seventy-six"
-      ]
-    ],
-    "reject": [
-      "101",
-      "111",
-      "131",
-      "144",
-      "169",
-      "202",
-      "441"
-    ],
-    "explanation": "121 (11²), 484 (22²) and 676 (26²).",
-    "source": "https://oeis.org/A002779",
-    "bankId": "open-three-digit-square-thats-a-palindrome",
-    "ease": 23.8
-  },
-  {
-    "id": "2027-01-01-r20",
-    "date": "2027-01-01",
-    "round": 20,
-    "difficulty": "brutal",
+    "round": 15,
+    "difficulty": "hard",
     "category": "animals & nature",
     "question": "A breed of rabbit",
     "answers": [
@@ -3637,6 +2989,281 @@
     "explanation": "Lop, Lionhead, Netherland Dwarf, Rex, Angora, Dutch and Flemish Giant are all rabbit breeds.",
     "source": "https://en.wikipedia.org/wiki/List_of_rabbit_breeds",
     "bankId": "open-breed-of-rabbit",
-    "ease": 20
+    "ease": 35
+  },
+  {
+    "id": "2027-01-01-r16",
+    "date": "2027-01-01",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "maths & logic",
+    "question": "A three-digit square that's a palindrome",
+    "answers": [
+      [
+        "121",
+        "One hundred and twenty-one"
+      ],
+      [
+        "484",
+        "Four hundred and eighty-four"
+      ],
+      [
+        "676",
+        "Six hundred and seventy-six"
+      ]
+    ],
+    "reject": [
+      "101",
+      "111",
+      "131",
+      "144",
+      "169",
+      "202",
+      "441"
+    ],
+    "explanation": "121 (11²), 484 (22²) and 676 (26²).",
+    "source": "https://oeis.org/A002779",
+    "bankId": "open-three-digit-square-thats-a-palindrome",
+    "ease": 30
+  },
+  {
+    "id": "2027-01-01-r17",
+    "date": "2027-01-01",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "film, tv & music",
+    "question": "A Best Picture Oscar winner from 2001 to 2026",
+    "answers": [
+      "Gladiator",
+      "A Beautiful Mind",
+      "Chicago",
+      [
+        "The Lord of the Rings: The Return of the King",
+        "Return of the King",
+        "Lord of the Rings"
+      ],
+      "Million Dollar Baby",
+      "Crash",
+      "The Departed",
+      "No Country for Old Men",
+      "Slumdog Millionaire",
+      "The Hurt Locker",
+      "The King's Speech",
+      "The Artist",
+      "Argo",
+      "12 Years a Slave",
+      "Birdman",
+      "Spotlight",
+      "Moonlight",
+      "The Shape of Water",
+      "Green Book",
+      "Parasite",
+      "Nomadland",
+      "CODA",
+      [
+        "Everything Everywhere All at Once",
+        "Everything Everywhere"
+      ],
+      "Oppenheimer",
+      "Anora",
+      "One Battle After Another"
+    ],
+    "reject": [
+      "La La Land",
+      "Titanic",
+      "Avatar",
+      "Barbie",
+      "Brokeback Mountain",
+      "The Social Network",
+      "Dune",
+      "Joker",
+      "Black Panther",
+      "Top Gun",
+      "Conclave",
+      "The Brutalist",
+      "Wicked"
+    ],
+    "explanation": "Gladiator (2001 ceremony) through Oppenheimer, Anora and One Battle After Another (2026). La La Land was famously announced by mistake; Moonlight won.",
+    "source": "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture",
+    "bankId": "open-best-picture-oscar-winner-from-2001-to-2026",
+    "ease": 24
+  },
+  {
+    "id": "2027-01-01-r18",
+    "date": "2027-01-01",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "places",
+    "question": "A national capital that isn't its country's biggest city",
+    "answers": [
+      "Canberra",
+      "Ottawa",
+      "Washington",
+      "Brasília",
+      "Ankara",
+      "Abuja",
+      "Bern",
+      "Wellington",
+      "Pretoria",
+      "Islamabad",
+      "Naypyidaw",
+      "Dodoma",
+      "Yamoussoukro",
+      "Rabat",
+      "Sucre",
+      "Astana",
+      "Hanoi",
+      "Beijing",
+      "Porto-Novo",
+      "Belmopan",
+      "Victoria",
+      "Valletta",
+      "Vaduz",
+      "Gitega",
+      "Ngerulmud",
+      "Putrajaya",
+      "Palikir",
+      "La Paz"
+    ],
+    "reject": [
+      "Sydney",
+      "Toronto",
+      "New York",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Istanbul",
+      "Lagos",
+      "Zurich",
+      "Auckland",
+      "Johannesburg",
+      "Karachi",
+      "London",
+      "Paris",
+      "Tokyo",
+      "Moscow",
+      "Mumbai"
+    ],
+    "explanation": "Canberra, Ottawa, Washington, Brasília, Ankara, Abuja, Bern, Wellington, Pretoria, Islamabad, Naypyidaw, Dodoma, Rabat, Astana and more.",
+    "source": "https://en.wikipedia.org/wiki/List_of_capital_cities_by_population",
+    "bankId": "open-national-capital-that-isnt-its-countrys-biggest-city",
+    "ease": 19
+  },
+  {
+    "id": "2027-01-01-r19",
+    "date": "2027-01-01",
+    "round": 19,
+    "difficulty": "brutal",
+    "category": "people & history",
+    "question": "One of the twelve Minor Prophets in the Bible",
+    "answers": [
+      "Hosea",
+      "Joel",
+      "Amos",
+      "Obadiah",
+      "Jonah",
+      "Micah",
+      "Nahum",
+      "Habakkuk",
+      "Zephaniah",
+      "Haggai",
+      "Zechariah",
+      "Malachi"
+    ],
+    "reject": [
+      "Isaiah",
+      "Jeremiah",
+      "Ezekiel",
+      "Daniel",
+      "Elijah",
+      "Elisha",
+      "Moses",
+      "Samuel",
+      "Noah",
+      "Abraham",
+      "John the Baptist",
+      "Job",
+      "Lamentations"
+    ],
+    "explanation": "Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah and Malachi. Isaiah, Jeremiah, Ezekiel and Daniel are the Major Prophets.",
+    "source": "https://en.wikipedia.org/wiki/Minor_prophet",
+    "bankId": "open-one-of-the-twelve-minor-prophets-in-the-bible",
+    "ease": 14
+  },
+  {
+    "id": "2027-01-01-r20",
+    "date": "2027-01-01",
+    "round": 20,
+    "difficulty": "brutal",
+    "category": "film, tv & music",
+    "question": "An opera by Giuseppe Verdi",
+    "answers": [
+      "Aida",
+      [
+        "La Traviata",
+        "Traviata"
+      ],
+      "Rigoletto",
+      "Nabucco",
+      "Otello",
+      "Falstaff",
+      [
+        "Il Trovatore",
+        "Trovatore"
+      ],
+      "Macbeth",
+      [
+        "Don Carlos",
+        "Don Carlo"
+      ],
+      [
+        "Un ballo in maschera",
+        "A Masked Ball"
+      ],
+      [
+        "La forza del destino",
+        "The Force of Destiny"
+      ],
+      "Simon Boccanegra",
+      "Ernani",
+      "Luisa Miller",
+      "I Lombardi",
+      "Attila",
+      "Stiffelio",
+      [
+        "Les vêpres siciliennes",
+        "I vespri siciliani",
+        "The Sicilian Vespers"
+      ],
+      "Oberto",
+      "Un giorno di regno",
+      "I due Foscari",
+      "Giovanna d'Arco",
+      "Alzira",
+      "I masnadieri",
+      "Il corsaro",
+      "La battaglia di Legnano",
+      "Aroldo",
+      "Jérusalem"
+    ],
+    "reject": [
+      "Carmen",
+      "La Bohème",
+      "Madama Butterfly",
+      "Tosca",
+      "Turandot",
+      "The Magic Flute",
+      "Don Giovanni",
+      "The Marriage of Figaro",
+      "The Barber of Seville",
+      "Pagliacci",
+      "Cavalleria rusticana",
+      "Fidelio",
+      "Tannhäuser",
+      "Requiem"
+    ],
+    "explanation": "Aida, La Traviata, Rigoletto, Nabucco, Otello, Falstaff, Il Trovatore, Macbeth, Don Carlos and more. Carmen is Bizet's; La Bohème, Tosca and Turandot are Puccini's.",
+    "source": "https://en.wikipedia.org/wiki/List_of_compositions_by_Giuseppe_Verdi",
+    "bankId": "open-opera-by-giuseppe-verdi",
+    "ease": 10
   }
 ]

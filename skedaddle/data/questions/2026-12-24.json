@@ -3707,229 +3707,13 @@
     "explanation": "Hanukkah, Passover, Yom Kippur, Rosh Hashanah, Purim, Sukkot and Shavuot are all Jewish festivals.",
     "source": "https://en.wikipedia.org/wiki/Jewish_holidays",
     "bankId": "open-jewish-festival-or-holy-day",
-    "ease": 47.8
+    "ease": 40
   },
   {
     "id": "2026-12-24-r15",
     "date": "2026-12-24",
     "round": 15,
     "difficulty": "hard",
-    "category": "brands & products",
-    "question": "A watch brand from Switzerland",
-    "answers": [
-      "Rolex",
-      "Swatch",
-      "Omega",
-      [
-        "TAG Heuer",
-        "Tag",
-        "Heuer"
-      ],
-      "Tissot",
-      "Patek Philippe",
-      [
-        "Audemars Piguet",
-        "AP"
-      ],
-      "Breitling",
-      "Longines",
-      "Hublot",
-      "Raymond Weil",
-      "Rado",
-      "Mido",
-      "Certina",
-      "Hamilton",
-      [
-        "Victorinox",
-        "Swiss Army"
-      ],
-      "Swiss Military",
-      "Oris",
-      "Tudor",
-      "Jaeger-LeCoultre",
-      "IWC",
-      "Panerai",
-      "Vacheron Constantin",
-      "Zenith",
-      "Chopard",
-      "Piaget",
-      "Baume & Mercier",
-      "Blancpain",
-      "Breguet",
-      "Ulysse Nardin",
-      "Frederique Constant",
-      "Maurice Lacroix",
-      "Movado",
-      "Ebel",
-      "Corum",
-      "Girard-Perregaux",
-      "Richard Mille",
-      "Roger Dubuis",
-      "Franck Muller",
-      "H. Moser & Cie",
-      "Jaquet Droz",
-      "Edox",
-      "Wenger",
-      "Alpina",
-      "Luminox",
-      "Mondaine",
-      "Flik Flak",
-      "Cartier",
-      "Glycine",
-      "Eterna",
-      "Fortis",
-      "Bovet",
-      "Parmigiani",
-      "De Bethune",
-      "MB&F",
-      "Urwerk",
-      "Greubel Forsey",
-      "Czapek",
-      "Louis Erard",
-      "Norqain",
-      "Universal Genève",
-      "Favre-Leuba",
-      "Doxa",
-      "Enicar",
-      "Bulgari",
-      "Carl F. Bucherer",
-      "Bucherer",
-      "Cyma",
-      "Graham",
-      "Perrelet",
-      "Hautlence",
-      "Rotary",
-      "Bell & Ross",
-      "Ball",
-      "Chronoswiss",
-      "Ernest Borel",
-      "Zodiac"
-    ],
-    "reject": [
-      "Seiko",
-      "Casio",
-      "Citizen",
-      "G-Shock",
-      "Orient",
-      "Bulova",
-      "Timex",
-      "Fossil",
-      "Michael Kors",
-      "Sekonda",
-      "Accurist",
-      "Ingersoll",
-      "Junghans",
-      "Glashütte",
-      "A. Lange & Söhne",
-      "Nomos",
-      "Sinn",
-      "Christopher Ward",
-      "Daniel Wellington",
-      "Apple Watch",
-      "Garmin",
-      "Fitbit",
-      "Lindt",
-      "Toblerone"
-    ],
-    "explanation": "Rolex, Swatch, Omega, TAG Heuer, Tissot, Patek Philippe, Breitling and Longines are Swiss; Seiko, Casio and Citizen are Japanese.",
-    "source": "https://en.wikipedia.org/wiki/List_of_watch_manufacturers",
-    "bankId": "open-watch-brand-from-switzerland",
-    "ease": 45.5
-  },
-  {
-    "id": "2026-12-24-r16",
-    "date": "2026-12-24",
-    "round": 16,
-    "difficulty": "brutal",
-    "category": "places",
-    "question": "A US state with a four-letter name",
-    "answers": [
-      "Iowa",
-      "Ohio",
-      "Utah"
-    ],
-    "reject": [
-      "Guam",
-      "Maine",
-      "Texas",
-      "Idaho"
-    ],
-    "explanation": "Just three: Iowa, Ohio and Utah.",
-    "source": "https://en.wikipedia.org/wiki/U.S._state",
-    "bankId": "open-us-state-with-a-four-letter-name",
-    "ease": 38.8
-  },
-  {
-    "id": "2026-12-24-r17",
-    "date": "2026-12-24",
-    "round": 17,
-    "difficulty": "brutal",
-    "category": "sport & games",
-    "question": "A way a batter can be out in cricket",
-    "answers": [
-      [
-        "Bowled",
-        "Clean bowled",
-        "Bowled out"
-      ],
-      [
-        "Caught",
-        "Caught behind",
-        "Caught and bowled",
-        "Caught out"
-      ],
-      [
-        "LBW",
-        "Leg before wicket",
-        "Leg before"
-      ],
-      [
-        "Run out",
-        "Mankad",
-        "Mankaded"
-      ],
-      [
-        "Stumped",
-        "Stumping"
-      ],
-      "Hit wicket",
-      [
-        "Obstructing the field",
-        "Obstruction"
-      ],
-      "Hit the ball twice",
-      "Timed out",
-      [
-        "Handled the ball",
-        "Handled ball"
-      ],
-      "Retired out"
-    ],
-    "reject": [
-      "Retired hurt",
-      "No ball",
-      "Wide",
-      "Bye",
-      "Leg bye",
-      "Duck",
-      "Golden duck",
-      "Strike out",
-      "Struck out",
-      "Foul",
-      "Six",
-      "Four",
-      "Over"
-    ],
-    "explanation": "The common ways are bowled, caught, LBW, run out and stumped; hit wicket, timed out and obstructing the field also count.",
-    "source": "https://en.wikipedia.org/wiki/Dismissal_(cricket)",
-    "bankId": "open-way-a-batter-can-be-out-in-cricket",
-    "ease": 36.5
-  },
-  {
-    "id": "2026-12-24-r18",
-    "date": "2026-12-24",
-    "round": 18,
-    "difficulty": "brutal",
     "category": "film, tv & music",
     "question": "A brand of guitar",
     "answers": [
@@ -4072,12 +3856,12 @@
     "explanation": "Fender, Gibson, Yamaha, Epiphone, Ibanez, Gretsch, Martin and Squier all make guitars.",
     "source": "https://en.wikipedia.org/wiki/List_of_guitar_manufacturers",
     "bankId": "open-brand-of-guitar",
-    "ease": 30.3
+    "ease": 35
   },
   {
-    "id": "2026-12-24-r19",
+    "id": "2026-12-24-r16",
     "date": "2026-12-24",
-    "round": 19,
+    "round": 16,
     "difficulty": "brutal",
     "category": "science & body",
     "question": "A simple machine",
@@ -4121,86 +3905,285 @@
     "explanation": "The six classic simple machines are the lever, pulley, wheel and axle, inclined plane, wedge and screw.",
     "source": "https://en.wikipedia.org/wiki/Simple_machine",
     "bankId": "open-simple-machine",
-    "ease": 26.8
+    "ease": 30
+  },
+  {
+    "id": "2026-12-24-r17",
+    "date": "2026-12-24",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "sport & games",
+    "question": "An event in the men's decathlon",
+    "answers": [
+      [
+        "100 metres",
+        "100m",
+        "100 m",
+        "100 metre sprint"
+      ],
+      "long jump",
+      [
+        "shot put",
+        "shot",
+        "shotput"
+      ],
+      "high jump",
+      [
+        "400 metres",
+        "400m",
+        "400 m"
+      ],
+      [
+        "110 metres hurdles",
+        "110m hurdles",
+        "hurdles",
+        "110 hurdles"
+      ],
+      [
+        "discus",
+        "discus throw"
+      ],
+      "pole vault",
+      [
+        "javelin",
+        "javelin throw"
+      ],
+      [
+        "1500 metres",
+        "1500m",
+        "1500 m",
+        "1,500 metres"
+      ]
+    ],
+    "reject": [
+      "triple jump",
+      "hammer",
+      "hammer throw",
+      "marathon",
+      "200 metres",
+      "200m",
+      "800 metres",
+      "800m",
+      "steeplechase",
+      "swimming",
+      "fencing",
+      "shooting",
+      "cycling"
+    ],
+    "explanation": "100m, long jump, shot put, high jump, 400m, 110m hurdles, discus, pole vault, javelin and 1500m.",
+    "source": "https://en.wikipedia.org/wiki/Decathlon",
+    "bankId": "open-event-in-the-mens-decathlon",
+    "ease": 24
+  },
+  {
+    "id": "2026-12-24-r18",
+    "date": "2026-12-24",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "places",
+    "question": "A currency used in Asia (not a dollar)",
+    "answers": [
+      "yen",
+      [
+        "yuan",
+        "renminbi",
+        "RMB"
+      ],
+      "won",
+      "rupee",
+      "baht",
+      "ringgit",
+      "rupiah",
+      "dong",
+      [
+        "peso",
+        "Philippine peso"
+      ],
+      "riyal",
+      "rial",
+      "dinar",
+      "dirham",
+      "taka",
+      "kyat",
+      "kip",
+      "riel",
+      "tenge",
+      "som",
+      "manat",
+      "lari",
+      "dram",
+      "afghani",
+      [
+        "tugrik",
+        "togrog"
+      ],
+      "ngultrum",
+      "rufiyaa",
+      [
+        "shekel",
+        "new shekel",
+        "sheqel"
+      ],
+      [
+        "lira",
+        "Turkish lira"
+      ],
+      "pataca",
+      [
+        "pound",
+        "Lebanese pound",
+        "Syrian pound"
+      ],
+      "somoni",
+      "sum",
+      "rouble",
+      "ruble"
+    ],
+    "reject": [
+      "dollar",
+      "euro",
+      "pound sterling",
+      "franc",
+      "krona",
+      "zloty",
+      "forint",
+      "bitcoin",
+      "sterling"
+    ],
+    "explanation": "Yen, yuan, won, rupee, baht, ringgit, rupiah, dong, riyal, dinar, dirham, taka, tenge and many more.",
+    "source": "https://en.wikipedia.org/wiki/List_of_circulating_currencies",
+    "bankId": "open-currency-used-in-asia-not-a-dollar",
+    "ease": 19
+  },
+  {
+    "id": "2026-12-24-r19",
+    "date": "2026-12-24",
+    "round": 19,
+    "difficulty": "brutal",
+    "category": "people & history",
+    "question": "A Secretary-General of the United Nations, up to 2026",
+    "answers": [
+      [
+        "Trygve Lie",
+        "Lie"
+      ],
+      [
+        "Dag Hammarskjöld",
+        "Hammarskjold",
+        "Hammarskjöld"
+      ],
+      [
+        "U Thant",
+        "Thant"
+      ],
+      [
+        "Kurt Waldheim",
+        "Waldheim"
+      ],
+      [
+        "Javier Pérez de Cuéllar",
+        "Perez de Cuellar",
+        "Pérez de Cuéllar"
+      ],
+      [
+        "Boutros Boutros-Ghali",
+        "Boutros-Ghali"
+      ],
+      [
+        "Kofi Annan",
+        "Annan"
+      ],
+      [
+        "Ban Ki-moon",
+        "Ban Ki moon",
+        "Ban"
+      ],
+      [
+        "António Guterres",
+        "Antonio Guterres",
+        "Guterres"
+      ]
+    ],
+    "reject": [
+      "Barack Obama",
+      "Tony Blair",
+      "Nelson Mandela",
+      "Jens Stoltenberg",
+      "Mark Rutte",
+      "Ursula von der Leyen",
+      "Christine Lagarde",
+      "Mikhail Gorbachev",
+      "Woodrow Wilson",
+      "Eleanor Roosevelt",
+      "Rebeca Grynspan",
+      "Michelle Bachelet"
+    ],
+    "explanation": "Trygve Lie, Dag Hammarskjöld, U Thant, Kurt Waldheim, Javier Pérez de Cuéllar, Boutros Boutros-Ghali, Kofi Annan, Ban Ki-moon and António Guterres.",
+    "source": "https://en.wikipedia.org/wiki/Secretary-General_of_the_United_Nations",
+    "bankId": "open-secretary-general-of-the-united-nations-up-to-2026",
+    "ease": 14
   },
   {
     "id": "2026-12-24-r20",
     "date": "2026-12-24",
     "round": 20,
     "difficulty": "brutal",
-    "category": "people & history",
-    "question": "A person with a statue in Parliament Square",
+    "category": "science & body",
+    "question": "An amino acid used to build proteins",
     "answers": [
+      "glycine",
+      "alanine",
+      "valine",
+      "leucine",
+      "isoleucine",
+      "proline",
+      "phenylalanine",
+      "tryptophan",
+      "methionine",
+      "serine",
+      "threonine",
+      "cysteine",
+      "tyrosine",
+      "asparagine",
+      "glutamine",
       [
-        "Winston Churchill",
-        "Churchill"
+        "aspartic acid",
+        "aspartate"
       ],
       [
-        "David Lloyd George",
-        "Lloyd George"
+        "glutamic acid",
+        "glutamate"
       ],
-      [
-        "Jan Smuts",
-        "Smuts"
-      ],
-      [
-        "Lord Palmerston",
-        "Palmerston"
-      ],
-      [
-        "Earl of Derby",
-        "Lord Derby",
-        "Edward Smith-Stanley",
-        "Derby"
-      ],
-      [
-        "Benjamin Disraeli",
-        "Disraeli"
-      ],
-      [
-        "Robert Peel",
-        "Peel"
-      ],
-      [
-        "George Canning",
-        "Canning"
-      ],
-      [
-        "Abraham Lincoln",
-        "Lincoln"
-      ],
-      [
-        "Nelson Mandela",
-        "Mandela"
-      ],
-      [
-        "Mahatma Gandhi",
-        "Gandhi"
-      ],
-      [
-        "Millicent Fawcett",
-        "Fawcett"
-      ]
+      "lysine",
+      "arginine",
+      "histidine",
+      "selenocysteine",
+      "pyrrolysine"
     ],
     "reject": [
-      "Emmeline Pankhurst",
-      "Pankhurst",
-      "Oliver Cromwell",
-      "Cromwell",
-      "Richard the Lionheart",
-      "Boudica",
-      "Boudicca",
-      "Horatio Nelson",
-      "Nelson",
-      "Margaret Thatcher",
-      "Queen Victoria",
-      "Clement Attlee",
-      "George V",
-      "Martin Luther King"
+      "creatine",
+      "taurine",
+      "carnitine",
+      "collagen",
+      "keratin",
+      "glucose",
+      "insulin",
+      "DNA",
+      "RNA",
+      "adenine",
+      "guanine",
+      "cytosine",
+      "thymine",
+      "uracil",
+      "lactic acid",
+      "citric acid",
+      "omega 3",
+      "melanin",
+      "caffeine"
     ],
-    "explanation": "Twelve statues stand there, including Churchill, Lincoln, Mandela, Gandhi and Millicent Fawcett, the only woman.",
-    "source": "https://en.wikipedia.org/wiki/Parliament_Square",
-    "bankId": "open-person-with-a-statue-in-parliament-square",
-    "ease": 18.8
+    "explanation": "There are 20 standard ones, including glycine, alanine, leucine, lysine, tryptophan, cysteine, glutamine and histidine, plus selenocysteine and pyrrolysine.",
+    "source": "https://en.wikipedia.org/wiki/Proteinogenic_amino_acid",
+    "bankId": "open-amino-acid-used-to-build-proteins",
+    "ease": 10
   }
 ]
