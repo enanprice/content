@@ -323,3 +323,9 @@ Checked against wrong answers: every day file's questions were fed 70,415 answer
 - Each day now keeps its three hardest existing late questions (rounds 14–16) and gets four new hand-written ones (rounds 17–20), such as a moon of Uranus, a Mughal emperor, a lanthanide or a heraldic tincture. The new set is `data/bank/open/hard.json`, made by `scripts/hard-batch.py`. 24 drafts were dropped because they repeated an earlier theme. Late-round ease is now an adult estimate: 40, 35, 30, 24, 19, 14, 10.
 - UK-only questions were taken out of rounds 1–5 (BBC channel, UK supermarket, UK house type, UK theme park) and one of 18 Dec's three UK-only mid-round questions (charity shops) was swapped.
 - 73 displaced questions were never played and are back in `open-unused.json` (153 unused).
+
+## 18i. Christmas edition (17 Dec 2026 to 1 Jan 2027)
+- `client/festive.js` dresses every zone while it's painted: snow settles on the top edge of everything (frost underground), the path is snow-covered, fir trees with baubles and stars line the route, a snowman in a red scarf and presents stand by the path, and fairy lights and wreaths hang in the temple, caves and mine.
+- Live in `scene.js`: falling snow (lighter underground, off with reduced motion) and Santa's sleigh with four reindeer crossing the sky in the outdoor zones.
+- Screens: snowdrifts and holly on the panels, a Santa hat on the logo, snowflakes either side of the map title.
+- It switches on by the player's date, 17 Dec to 1 Jan, and off by itself afterwards. `?festive` / `?nofestive` (or `data-festive="1"` on `<html>`) force it.

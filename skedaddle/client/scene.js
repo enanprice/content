@@ -11,6 +11,7 @@
 //
 // Every zone's scenery is pre-rendered into repeating tiles (zones.js), kept for the current and
 // next zone only, so a frame is a handful of drawImage calls plus the live parts.
+import { festive, sleigh } from "./festive.js";
 import { mulberry32, hashString } from "../shared/rng.js";
 import { createRunner, drawHat, HIP_H } from "./runner.js";
 import { createWorld } from "./world.js";
@@ -592,6 +593,37 @@ export function createScene(canvas, { reduced = false } = {}) {
     ctx.restore();
   }
 
+  // Falling snow over everything at Christmas (festive.js); lighter underground, none with reduced motion.
+  const flakes = [];
+  if (festive() && !reduced) for (let k = 0; k < 110; k++) flakes.push({ x: Math.random(), y: Math.random(), r: 0.5 + Math.random() * 1.6, p: Math.random() * TAU });
+  let snowT = null;
+  // Santa crosses the sky now and then, behind the trees, in the outdoor zones.
+  const santa = festive();
+  function drawSanta() {
+    if (!santa || zone().dark) return;
+    const span = W + 400 * u, period = reduced ? 1e9 : 14;
+    const k = (st.t % period) / period, x = -200 * u + k * span * 1.2;
+    if (x > W + 200 * u) return;
+    sleigh(ctx, x, H * 0.3 + Math.sin(st.t * 1.3) * 6 * u, u * 1.9);
+  }
+  function drawSnow() {
+    if (!flakes.length) return;
+    const dt = snowT === null ? 0 : clamp(st.t - snowT, 0, 0.1); snowT = st.t;
+    const dark = zone().dark, n = dark ? flakes.length / 3 : flakes.length, run = zone().speed * u;
+    ctx.fillStyle = dark ? "rgba(235,240,250,0.55)" : "rgba(255,255,255,0.9)";
+    ctx.beginPath();
+    for (let k = 0; k < n; k++) {
+      const f = flakes[k];
+      f.y += (16 + f.r * 14) * u * dt / H; f.p += dt * (0.8 + f.r * 0.3);
+      f.x += (Math.sin(f.p) * 6 * u - run * 0.12 * f.r) * dt / W;
+      if (f.y > 1.02) { f.y = -0.02; f.x = Math.random(); }
+      f.x = ((f.x % 1) + 1) % 1;
+      const x = f.x * W, y = f.y * H, r = f.r * u * 0.9;
+      ctx.moveTo(x + r, y); ctx.arc(x, y, r, 0, TAU);
+    }
+    ctx.fill();
+  }
+
   function drawParticles() {
     for (const p of parts) {
       const a = clamp(p.life, 0, 1);
@@ -692,6 +724,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (zoom > 1.0005) { const cx = hipX(), cy = floorY - rh * 0.7; ctx.translate(cx, cy); ctx.scale(zoom, zoom); ctx.translate(-cx, -cy); }
     A.layers.forEach((l, i) => {
       tiled(l.L, l.f);
+      if (i === 0) drawSanta();
       if (i === 1) drawWaterfall(A);
       for (const t of A.lights) if (t.layer === i && t.kind === "torch") for (const x of repeats(t.x, l.f)) flame(x, t.y, t.x * 0.01, 1);
       if (i === A.layers.length - 2) { clue.drawSky(ctx); hazards.drawSky(ctx); }
@@ -710,6 +743,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     drawParticles();
     drawLights(A);
     for (const l of A.fore) tiled(l.L, l.f);
+    drawSnow();
     ctx.restore();
 
     if (vignette) ctx.drawImage(vignette.c, 0, 0, W, H);

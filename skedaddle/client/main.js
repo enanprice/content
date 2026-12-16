@@ -9,6 +9,7 @@
 import { GAME_NAME, GAME_TAGLINE, CONFIG, TIP_URL } from "../shared/config.js";
 import { normalize } from "../shared/match.js";
 import { londonDate, addDays } from "../shared/date.js";
+import { festive } from "./festive.js";
 import { connect, practice as makePractice } from "./api.js";
 import { setupOwner } from "./owner.js";
 import { drawRoute, hangVines } from "./map.js";
@@ -28,6 +29,11 @@ const form = $("answer-form"), input = $("answer"), note = $("answer-note");
 const HINT = note.textContent;
 
 const audio = createAudio();
+// Christmas dressing: snow on the panels and a hat on the logo (the zones dress themselves).
+if (festive()) {
+  document.body.classList.add("festive");
+  for (const el of document.querySelectorAll(".plaque, .chart, .sheet")) el.insertAdjacentHTML("afterbegin", '<i class="snowcap" aria-hidden="true"></i>');
+}
 const scene = createScene($("scene"), { reduced: REDUCED });
 let state = S.LOADING;
 const game = {
