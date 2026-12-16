@@ -129,10 +129,12 @@ export function drawPlane(g, x, y, u, spin, part, t) {
   // Propeller: a hub and a blur disc, with a blade caught now and then.
   g.fillStyle = "#3a3632"; g.beginPath(); g.ellipse(X(90), Y(56), 3 * u, 5 * u, 0, 0, TAU); g.fill();
   g.fillStyle = "rgba(220,210,190,0.2)"; g.beginPath(); g.ellipse(X(92), Y(56), 3 * u, 34 * u, 0, 0, TAU); g.fill();
-  const a = spin * 3;
-  g.strokeStyle = "rgba(60,45,30,0.55)"; g.lineWidth = 3 * u;
+  // The blade's shadow turns slowly and steadily with time, not with distance, so it reads as a
+  // fast spin instead of flickering at random from frame to frame.
+  const a = t * 7;
+  g.strokeStyle = "rgba(60,45,30,0.35)"; g.lineWidth = 3 * u;
   g.beginPath(); g.moveTo(X(92), Y(56) - Math.sin(a) * 32 * u); g.lineTo(X(92), Y(56) + Math.sin(a) * 32 * u); g.stroke();
-  void t;
+  void spin;
 }
 
 export function drawVehicle(kind, g, x, y, u, spin, part, t) {

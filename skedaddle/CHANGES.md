@@ -329,3 +329,4 @@ Checked against wrong answers: every day file's questions were fed 70,415 answer
 - Live in `scene.js`: falling snow (lighter underground, off with reduced motion) and Santa's sleigh with four reindeer crossing the sky in the outdoor zones.
 - Screens: snowdrifts and holly on the panels, a Santa hat on the logo, snowflakes either side of the map title.
 - It switches on by the player's date, 17 Dec to 1 Jan, and off by itself afterwards. `?festive` / `?nofestive` (or `data-festive="1"` on `<html>`) force it.
+- Smoother take-off: the climb is now worked out every frame instead of on a 16 ms timer (which juddered on 90/120 Hz phones), follows a curve with no sudden stop at the top, and the propeller's blade no longer flickers at random. `?trace` exposes the scene state for checking it.

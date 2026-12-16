@@ -332,6 +332,15 @@ export function createScene(canvas, { reduced = false } = {}) {
 
     st.v = lerp(st.v, st.vT, Math.min(1, dt * st.vEase));
     st.x += st.v * dt;
+    if (st.takeoff) {
+      // Rolls, rotates, climbs, then keeps climbing ever more gently: no sudden stop at the top.
+      const T = st.takeoff, s = Math.max(0, (st.t - T.start) / T.dur), s2 = s * s;
+      // Slow roll-off, a steepening climb to the planned height at s = 1, then a gentle level-off
+      // that meets it with the same speed (no kink), settling 30% higher.
+      st.lift = T.top * (s < 1 ? (3 * s2 - s2 * s) / 2 : 1 + 0.3 * (1 - Math.exp(-5 * (s - 1))));
+      st.pitch = 0.16 * Math.sin(Math.min(1, s * 1.6) * Math.PI / 2) / (1 + 0.9 * s2);
+      st.escapeLight = Math.min(1, s);
+    }
 
     // Boulder.
     const b = st.b, prevX = boulderX();
@@ -764,10 +773,12 @@ export function createScene(canvas, { reduced = false } = {}) {
   function restBoulder() { const b = st.b; b.mode = "rest"; b.gap = gapFor(1); b.y = 0; b.vy = 0; b.landed = true; b.onPass = null; b.lastX = null; }
   function resetLook() {
     timers.length = 0; parts.length = 0; debris.length = 0; clue.clear(); hazards.clear(); st.b.hy = st.b.hvy = 0;
-    st.fade = st.fadeTo = 0; st.silhouette = 0; st.escapeLight = 0; st.lift = 0; st.pitch = 0; st.wrecked = false; st.wipe = null;
+    st.fade = st.fadeTo = 0; st.silhouette = 0; st.escapeLight = 0; st.lift = 0; st.pitch = 0; st.takeoff = null; st.wrecked = false; st.wipe = null;
     runner.reset();
   }
 
+  // ?trace: lets a test read the live state (used to check the take-off runs smoothly).
+  try { if (/[?&]trace\b/.test(location.search)) window.__scene = { st, hipX, zone }; } catch { /* no window */ }
   return {
     runner, hazards,
     get air() { return st.air; },
@@ -910,17 +921,11 @@ export function createScene(canvas, { reduced = false } = {}) {
       await wait(reduced ? 0.3 : 0.9);
       onEvent("daylight");
       if (zone().vehicle === "plane") {
-        const start = st.t, dur = reduced ? 0.8 : 2.4, top = Math.min(floorY - H * 0.42, rh * 2.4);
-        await new Promise(r => {
-          const tick = () => {
-            const p = clamp((st.t - start) / dur, 0, 1);
-            st.lift = easeIn(p) * top; st.pitch = Math.sin(Math.min(1, p * 2) * Math.PI / 2) * 0.16 * (1 - p * 0.5);
-            st.escapeLight = p;
-            if (p > 0.5) runner.setState("escape");
-            if (p < 1) after(0.016, tick); else r();
-          };
-          tick();
-        });
+        // The climb is worked out every frame in update(), so it's as smooth as the screen allows.
+        const dur = reduced ? 0.8 : 2.4;
+        st.takeoff = { start: st.t, dur, top: Math.min(floorY - H * 0.42, rh * 2.4) };
+        await wait(dur * 0.5); runner.setState("escape");
+        await wait(dur * 0.5);
       } else {
         runner.setState("escape"); st.escapeLight = 1;
       }
@@ -935,7 +940,7 @@ export function createScene(canvas, { reduced = false } = {}) {
         setZone(ZONES.length - 1); st.round = 20;
         st.b.mode = "away"; st.b.gap = gapOff();
         st.v = st.vT = speed() * 1.5;
-        st.lift = Math.min(floorY - H * 0.42, rh * 2.4); st.pitch = 0.08; runner.setState("escape");
+        st.lift = Math.min(floorY - H * 0.42, rh * 2.4) * 1.25; st.pitch = 0.05; runner.setState("escape");
         st.escapeLight = 1; st.fadeColor = [246, 222, 180]; st.fade = st.fadeTo = 0.35;
       } else {
         this.jumpTo(round);
