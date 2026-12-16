@@ -472,6 +472,8 @@ async function showResults(run) {
   if (tip) $("tip-link").href = TIP_URL;
   // A leaderboard needs the game server: the demo only knows this device's runs, so it shows none.
   $("board-block").hidden = practice || game.daily.mode === "demo";
+  $("poll").hidden = true;
+  if (!practice) loadPoll();
   $("practice").hidden = practice;
   practiceLabels();
   $("back-daily").hidden = !practice;
@@ -563,6 +565,48 @@ function renderBoard(b) {
     : yday ? `Final standings: ${plural(b.total, "runner")}. Ties go to the faster total time.`
     : `${plural(b.total, "runner")} so far today, updating as people finish. Ties go to the faster total time.`;
 }
+// End-of-run poll. Two buttons until you vote; after that, the split. The server only sends the
+// results to someone who has voted, so there's nothing to peek at before.
+async function loadPoll() {
+  const p = await game.daily.poll().catch(() => null);
+  if (p && !p.error && state === S.RESULTS && game.mode === "daily") renderPoll(p);
+}
+function renderPoll(p) {
+  const box = $("poll"), opts = $("poll-opts"), note = $("poll-note");
+  $("poll-q").textContent = p.question;
+  opts.innerHTML = "";
+  box.classList.toggle("voted", Boolean(p.voted));
+  for (const o of p.options) {
+    if (!p.voted) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "btn poll-btn";
+      b.textContent = o.label;
+      b.addEventListener("click", () => vote(o.id));
+      opts.append(b);
+      continue;
+    }
+    const n = p.results.counts[o.id] || 0, pct = p.results.total ? Math.round((100 * n) / p.results.total) : 0;
+    const row = document.createElement("div");
+    row.className = "poll-row" + (o.id === p.voted ? " mine" : "");
+    row.innerHTML = `<span class="poll-label"></span><span class="poll-pct">${pct}%</span><i style="width:${pct}%"></i>`;
+    row.querySelector(".poll-label").textContent = o.label + (o.id === p.voted ? " (your vote)" : "");
+    opts.append(row);
+  }
+  note.textContent = p.voted ? `${plural(p.results.total, "vote")} so far. Thanks for weighing in.` : "Vote to see what everyone else said.";
+  box.hidden = false;
+}
+async function vote(choice) {
+  for (const b of $("poll-opts").querySelectorAll("button")) b.disabled = true;
+  const p = await game.daily.vote(choice).catch(() => null);
+  if (!p || p.error) {
+    for (const b of $("poll-opts").querySelectorAll("button")) b.disabled = false;
+    $("poll-note").textContent = (p && p.message) || "Couldn't save your vote. Try again.";
+    return;
+  }
+  renderPoll(p);
+}
+
 // Naming your run: only once today's run is finished (the server checks too), only on today's board.
 const NAME_KEY = "skedaddle-name";
 const NAME_HINT = "Goes on today's board. 3 to 16 characters. Not your full real name.";

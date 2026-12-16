@@ -9,6 +9,7 @@ export function makeStore(file) {
     try { data = JSON.parse(readFileSync(file, "utf8")); } catch { data = { runs: {}, visits: {} }; }
   }
   if (!data.visits) data.visits = {};
+  if (!data.polls) data.polls = {};
   let timer = null;
   // Save at most 200 ms after the first unsaved change. (Pushing the save back on every change
   // would mean a steady stream of players never got written to disk.)
@@ -30,10 +31,14 @@ export function makeStore(file) {
     allRuns() { return Object.values(data.runs); },
     removePlayer(playerId) {
       let n = 0;
+      for (const votes of Object.values(data.polls)) delete votes[playerId];
       for (const table of [data.runs, data.visits]) for (const [k, v] of Object.entries(table)) if (v.playerId === playerId) { delete table[k]; n++; }
       save();
       return n;
     },
+    pollVote(poll, playerId) { return data.polls[poll]?.[playerId] || null; },
+    putVote(poll, playerId, choice) { (data.polls[poll] ||= {})[playerId] ??= choice; save(); },
+    pollCounts(poll) { const c = {}; for (const v of Object.values(data.polls[poll] || {})) c[v] = (c[v] || 0) + 1; return c; },
     /** Note that this player made a request today. */
     touch(date, playerId, now) {
       const k = this.key(date, playerId), v = data.visits[k];

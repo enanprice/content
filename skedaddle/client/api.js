@@ -51,6 +51,8 @@ function remote(base = "") {
     leaderboard: date => call("GET", "api/leaderboard" + (date ? `?date=${encodeURIComponent(date)}` : "")),
     stats: () => call("GET", "api/stats"),
     setName: name => call("POST", "api/name", { name }),
+    poll: () => call("GET", "api/poll"),
+    vote: choice => call("POST", "api/poll", { choice }),
     practicePool: async () => (await call("GET", "api/practice")).questions || []
   };
 }
@@ -73,6 +75,8 @@ function local(service, playerId, extra) {
     leaderboard: wrap(date => service.leaderboard(date || null, playerId)),
     stats: wrap(() => service.stats(playerId)),
     setName: wrap(name => service.setName(playerId, name)),
+    poll: wrap(() => service.poll(playerId)),
+    vote: wrap(choice => service.vote(playerId, choice)),
     ...extra
   };
 }
@@ -104,7 +108,11 @@ function demo({ DAYS, PRACTICE }) {
     get: (d, p) => runs[`${d}|${p}`] || null,
     put: r => { runs[`${r.date}|${r.playerId}`] = r; save(); return r; },
     forDate: d => Object.values(runs).filter(r => r.date === d),
-    forPlayer: p => Object.values(runs).filter(r => r.playerId === p)
+    forPlayer: p => Object.values(runs).filter(r => r.playerId === p),
+    // In the demo the only vote is this browser's own.
+    pollVote: (poll, p) => { try { return JSON.parse(localStorage.getItem("skedaddle-demo-poll") || "{}")[poll + "|" + p] || null; } catch { return null; } },
+    putVote: (poll, p, c) => { try { const v = JSON.parse(localStorage.getItem("skedaddle-demo-poll") || "{}"); v[poll + "|" + p] ??= c; localStorage.setItem("skedaddle-demo-poll", JSON.stringify(v)); } catch { /* private mode */ } },
+    pollCounts: poll => { const c = {}; try { for (const [k, v] of Object.entries(JSON.parse(localStorage.getItem("skedaddle-demo-poll") || "{}"))) if (k.startsWith(poll + "|")) c[v] = (c[v] || 0) + 1; } catch { /* ignore */ } return c; }
   };
   let id = null;
   try { id = localStorage.getItem("skedaddle-demo-player"); } catch { /* ignore */ }
@@ -156,6 +164,7 @@ export function practice(all) {
   const api = local(service, "practice-" + seed, { mode: "practice" });
   api.leaderboard = async () => null;
   api.stats = async () => null;
+  api.poll = async () => null;
   return api;
 }
 

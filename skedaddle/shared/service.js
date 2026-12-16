@@ -9,6 +9,12 @@ import { createRun, serveRound, settleTimeout, submitAnswer, publicView, compare
 // midnight, as long as the player is still at it; a run left untouched this long is over.
 const CARRY_OVER_MS = 10 * 60 * 1000;
 
+export const POLL = {
+  id: "niche-reward-1",
+  question: "Should niche answers be rewarded?",
+  options: [{ id: "keep", label: "Keep the same" }, { id: "reward", label: "Reward niche answers" }]
+};
+
 export function makeService({ store, questions, clock = Date.now }) {
   const today = () => londonDate(clock());
   const tag = id => "Runner " + String(id).slice(0, 4).toUpperCase();
@@ -28,6 +34,11 @@ export function makeService({ store, questions, clock = Date.now }) {
     return { date, run, qs: questions.forDate(run ? run.date : date) };
   }
   const view = (run, qs) => publicView(run, qs, clock());
+  const tally = () => {
+    const counts = store.pollCounts ? store.pollCounts(POLL.id) : {};
+    const total = POLL.options.reduce((n, o) => n + (counts[o.id] || 0), 0);
+    return { total, counts: Object.fromEntries(POLL.options.map(o => [o.id, counts[o.id] || 0])) };
+  };
 
   return {
     /** Everything the page needs on load: today's date, time to the next maze, and any run in progress. */
@@ -101,6 +112,19 @@ export function makeService({ store, questions, clock = Date.now }) {
       if (v.name) run.name = v.name; else delete run.name;
       store.put(run);
       return { ok: true, name: v.name };
+    },
+    /** The end-of-run poll. Results come back only once this player has voted. */
+    poll(playerId) {
+      const choice = store.pollVote ? store.pollVote(POLL.id, playerId) : null;
+      return { id: POLL.id, question: POLL.question, options: POLL.options, voted: choice || null, ...(choice ? { results: tally() } : {}) };
+    },
+    /** One vote per player; the first one stands. Only players who have finished today's run can vote. */
+    vote(playerId, choice) {
+      if (!POLL.options.some(o => o.id === choice)) return { error: "bad-choice", message: "Pick one of the two answers.", status: 400 };
+      const run = store.get(today(), playerId);
+      if (!run || !isOver(run)) return { error: "no-finished-run", message: "Finish today's run first.", status: 409 };
+      if (!store.pollVote(POLL.id, playerId)) store.putVote(POLL.id, playerId, choice);
+      return this.poll(playerId);
     },
     /** Delete every run this player has made. Their browser drops its ID afterwards, so nothing links back. */
     forget(playerId) {

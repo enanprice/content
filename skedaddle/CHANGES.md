@@ -333,3 +333,10 @@ Checked against wrong answers: every day file's questions were fed 70,415 answer
 
 ## 18j. Owner screens removed (16 Dec 2026)
 - The "Today's answers (password)" page (`answers.html`, `client/answers.js`) and the "Player stats (owner)" dialog (`client/owner.js`) are gone from the site, with their buttons. Players still see every answer on their results screen. The password-protected server endpoints behind them are left in place but unused.
+
+## 18k. End-of-run poll
+
+- After a daily run, the results screen asks "Should niche answers be rewarded?" with two buttons: Keep the same, Reward niche answers.
+- One vote per player (first vote stands), and only after finishing today's run. The server sends the split only to players who have voted.
+- Votes live in a new `polls` table on the game server and are deleted with the rest of a player's data. The privacy page says so.
+- Read the tally any time: `GET /api/poll` from a browser that has voted, or query the `polls` table.

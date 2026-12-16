@@ -68,6 +68,7 @@ export class Game extends DurableObject {
     this.sql = ctx.storage.sql;
     this.sql.exec(`CREATE TABLE IF NOT EXISTS runs (date TEXT NOT NULL, player TEXT NOT NULL, data TEXT NOT NULL, PRIMARY KEY (date, player)) WITHOUT ROWID`);
     this.sql.exec(`CREATE INDEX IF NOT EXISTS runs_player ON runs (player)`);
+    this.sql.exec(`CREATE TABLE IF NOT EXISTS polls (poll TEXT NOT NULL, player TEXT NOT NULL, choice TEXT NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (poll, player)) WITHOUT ROWID`);
     this.sql.exec(`CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL)`);
     let secret = this.sql.exec(`SELECT v FROM meta WHERE k = 'secret'`).toArray()[0]?.v;
     if (!secret) {
@@ -121,7 +122,11 @@ export class Game extends DurableObject {
         return [...day.values()];
       },
       forPlayer(player) { return parse(sql.exec(`SELECT date, player, data FROM runs WHERE player = ?`, player).toArray()); },
+      pollVote(poll, player) { return sql.exec(`SELECT choice FROM polls WHERE poll = ? AND player = ?`, poll, player).toArray()[0]?.choice || null; },
+      putVote(poll, player, choice) { sql.exec(`INSERT OR IGNORE INTO polls (poll, player, choice, at) VALUES (?, ?, ?, ?)`, poll, player, choice, Date.now()); },
+      pollCounts(poll) { return Object.fromEntries(sql.exec(`SELECT choice, COUNT(*) AS n FROM polls WHERE poll = ? GROUP BY choice`, poll).toArray().map(r => [r.choice, r.n])); },
       removePlayer(player) {
+        sql.exec(`DELETE FROM polls WHERE player = ?`, player);
         const n = sql.exec(`DELETE FROM runs WHERE player = ?`, player).rowsWritten;
         for (const k of [...live.keys()]) if (k.endsWith("|" + player)) live.delete(k);
         for (const day of days.values()) day.delete(player);
@@ -191,6 +196,8 @@ export class Game extends DurableObject {
     if (method === "GET" && path === "/api/leaderboard") return reply(s.leaderboard(url.searchParams.get("date"), player));
     if (method === "GET" && path === "/api/stats") return reply(s.stats(player));
     if (method === "POST" && path === "/api/forget") return reply(s.forget(player));
+    if (method === "GET" && path === "/api/poll") return reply(s.poll(player));
+    if (method === "POST" && path === "/api/poll") return reply(s.vote(player, (readBody() || {}).choice));
     if (method === "POST" && path === "/api/name") return reply(s.setName(player, (readBody() || {}).name));
     if (method === "POST" && path === "/api/run/start") return reply(s.start(player));
     if (method === "POST" && path === "/api/run/serve") return reply(s.serve(player));

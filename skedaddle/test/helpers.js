@@ -12,13 +12,16 @@ export const DAYS = loadAllDays(join(DATA, "questions"));
 export const PRACTICE = loadPractice(join(DATA, "practice.json"));
 
 export function memoryStore() {
-  const runs = {};
+  const runs = {}, polls = {};
   return {
+    pollVote: (poll, p) => polls[poll]?.[p] || null,
+    putVote: (poll, p, c) => { (polls[poll] ||= {})[p] ??= c; },
+    pollCounts: poll => { const c = {}; for (const v of Object.values(polls[poll] || {})) c[v] = (c[v] || 0) + 1; return c; },
     get: (d, p) => runs[`${d}|${p}`] || null,
     put: r => (runs[`${r.date}|${r.playerId}`] = r),
     forDate: d => Object.values(runs).filter(r => r.date === d),
     forPlayer: p => Object.values(runs).filter(r => r.playerId === p),
-    removePlayer: p => { let n = 0; for (const k of Object.keys(runs)) if (runs[k].playerId === p) { delete runs[k]; n++; } return n; }
+    removePlayer: p => { for (const v of Object.values(polls)) delete v[p]; let n = 0; for (const k of Object.keys(runs)) if (runs[k].playerId === p) { delete runs[k]; n++; } return n; }
   };
 }
 
