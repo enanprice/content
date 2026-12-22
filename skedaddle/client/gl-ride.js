@@ -1,0 +1,46 @@
+// What he travels in when he isn't on foot: the jeep, the mine cart, the plane. Wheels turn at road speed,
+// the body rides its springs, and he sits in it.
+import * as T from "./three.js";
+import { ASSETS } from "./gl-assets.js";
+import { heightAt } from "./gl-world.js";
+
+/** rear: metres of vehicle behind his hips (that's where the boulder hits). zoom: how much further back the camera sits.
+    lead: how far left of his usual spot he sits on screen, to leave room for what sticks out in front. */
+const RIDES = { jeep: { rear: 1.75, zoom: 1.5, lead: 0.12, bounce: 1 }, cart: { rear: 1.0, zoom: 1.2, lead: 0.05, bounce: 0.35 }, plane: { rear: 3.4, zoom: 2.0, lead: 0.12, bounce: 0.5 }, swim: { rear: 0.9, zoom: 0.92, lead: 0.17, bounce: 0 } };
+
+export function createRide(scene) {
+  const loaded = new Map(), body = new T.Group(), hip = new T.Vector3();
+  let now = null, spec = null, y = 0, pitch = 0, roll = 0, spin = 0, sitY = null;
+  scene.add(body);
+  const load = async name => {
+    if (!name || name === "swim" || loaded.has(name)) return;
+    const [g, all] = await Promise.all([ASSETS.glb(`vehicles/${name}.glb`), ASSETS.json("vehicles/vehicles.json")]);
+    g.scene.traverse(o => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; } });
+    const parts = []; g.scene.traverse(o => { if (/^wheel/.test(o.name) || o.name === "prop") parts.push(o); });
+    loaded.set(name, { g: g.scene, info: all[name], parts });
+  };
+  return {
+    load, get rear() { return spec ? spec.rear : 0.42; }, get zoom() { return spec ? spec.zoom : 1; }, get lead() { return spec ? spec.lead : 0; },
+    board(name, runner) {
+      body.clear(); spec = RIDES[name] || null; now = loaded.get(name) || null; sitY = null;
+      runner.mode = !name ? "foot" : name === "swim" ? "swim" : "seat";
+      if (now) body.add(now.g);
+    },
+    update(dt, v, t) {
+      if (!now) return;
+      spin += v * dt;
+      for (const p of now.parts) if (p.name === "prop") p.rotation.z += dt * (8 + v * 4); else p.rotation.x = spin / now.info.wheelRadius;
+      const k = Math.min(1, v / 8) * spec.bounce;
+      y = (Math.abs(Math.sin(t * 9.1)) * 0.03 + Math.sin(t * 23) * 0.008) * k; pitch = (Math.sin(t * 7.3) * 0.014 + Math.sin(t * 17) * 0.006) * k; roll = Math.sin(t * 5.1) * 0.012 * k;
+    },
+    /** Put the vehicle on the ground under him, and him in its seat. */
+    place(x, z, him, st) {
+      if (spec === RIDES.swim) { him.position.y += 0.03 + Math.sin(st.t * 2.1) * 0.03; him.rotation.x = -0.17; }   // chest up, head clear of the water
+      if (!now) return;
+      body.position.set(x, heightAt(x, z) + y + st.lift, z); body.rotation.set(pitch + (st.nose || 0), him.rotation.y, roll);
+      if (sitY === null) { him.updateMatrixWorld(true); him.getObjectByName("pelvis").getWorldPosition(hip); sitY = hip.y - him.position.y; }
+      hip.set(...now.info.seat); body.updateMatrixWorld(); body.localToWorld(hip);
+      him.position.set(hip.x, hip.y - sitY, hip.z); him.rotation.x = body.rotation.x; him.rotation.z = roll;
+    }
+  };
+}

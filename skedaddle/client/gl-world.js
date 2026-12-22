@@ -1,0 +1,121 @@
+// What every 3D zone is built from: one gently winding path, 56 m tiles laid end to end and leap-frogged ahead of
+// the explorer, layered photo-scanned ground, foliage that sways and lets sunlight through, instanced scenery.
+import * as T from "./three.js";
+import { ASSETS } from "./gl-assets.js";
+
+export const LEN = 56, TAU = Math.PI * 2;
+export const ss = (a, b, x) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+/** The path winds gently; it repeats every tile so the ends always meet. */
+export const pathX = z => 0.85 * Math.sin(z / LEN * TAU) + 0.35 * Math.sin(z / LEN * TAU * 2 + 1);
+export const wob = (x, z) => Math.sin(x * .9 + 2 * Math.sin(z / LEN * TAU * 3)) * .5 + Math.sin(z / LEN * TAU * 7 + x * 1.7) * .3 + Math.sin(z / LEN * TAU * 17 - x * 2.9) * .2;
+export const half = z => 2.35 + 0.35 * Math.sin(z / LEN * TAU * 5) + 0.2 * Math.sin(z / LEN * TAU * 11);
+/** The lie of the land in the zone he's in now; each zone may bring its own. */
+export const course = { height: verge };
+export const heightAt = (x, z) => course.height(x, z);
+export function verge(x, z) {
+  const d = Math.abs(x - pathX(z)), h = half(z);
+  return ss(h - .5, h + 2.2, d) * (0.34 + 0.18 * wob(x, z)) + ss(4, 15, d) * (x < pathX(z) ? .12 : 1) * (2.2 + wob(x * .4, z) * .7)
+    + 0.022 * wob(x * 2.3, z) - 0.035 * Math.exp(-Math.pow((d - .75) / .3, 2));
+}
+
+export const wind = { value: 0 };
+/** Where the boulder and the explorer touch the ground, so the path darkens under them. */
+export const touch = { ball: { value: new T.Vector4(0, 0, 0, 1) }, feet: { value: new T.Vector3() } };
+/** Sway in the wind, and glow when the sun is behind the leaf. */
+function foliage(m, { sway = 1, glow = 0.55, height = 1 } = {}) {
+  m.side = T.DoubleSide; m.transparent = false; m.alphaTest = m.alphaTest || 0.4; m.alphaToCoverage = true;
+  const vert = s => { s.uniforms.wind = wind; s.vertexShader = "uniform float wind;\n" + s.vertexShader.replace("#include <begin_vertex>", `#include <begin_vertex>
+    { vec3 o = vec3(0.); 
+      #ifdef USE_INSTANCING
+      o = instanceMatrix[3].xyz;
+      #endif
+      float k = clamp(position.y / ${height.toFixed(2)}, 0., 1.5), f = wind * 1.3 + o.x * .7 + o.z * .5; k *= k;
+      transformed.x += (sin(f) * .05 + sin(f * 3.1 + position.z * 3.) * .018) * k * ${sway.toFixed(2)};
+      transformed.z += (cos(f * .8) * .04 + sin(f * 4.3 + position.x * 5.) * .014) * k * ${sway.toFixed(2)}; }`); };
+  m.onBeforeCompile = s => { vert(s); s.fragmentShader = s.fragmentShader.replace("#include <lights_fragment_maps>", `
+    #if NUM_DIR_LIGHTS > 0
+    { vec3 L = directionalLights[0].direction; float back = max(0., -dot(geometryNormal, L)) * .7 + pow(max(0., -dot(geometryViewDir, L)), 4.) * .6;
+      float sh = 1.;
+      #if defined(USE_SHADOWMAP) && NUM_DIR_LIGHT_SHADOWS > 0
+      sh = receiveShadow ? getShadow(directionalShadowMap[0], directionalLightShadows[0].shadowMapSize, directionalLightShadows[0].shadowIntensity, directionalLightShadows[0].shadowBias, directionalLightShadows[0].shadowRadius, vDirectionalShadowCoord[0]) : 1.;
+      #endif
+      reflectedLight.directDiffuse += directionalLights[0].color * diffuseColor.rgb * vec3(.95, 1.15, .45) * back * sh * ${(glow / Math.PI).toFixed(3)}; }
+    #endif
+    #include <lights_fragment_maps>`); };
+  m.customProgramCacheKey = () => `leaf${sway}${glow}${height}`;
+  return m;
+}
+
+/** Two scanned surfaces blended along the path. `dir` holds {path,verge}_{albedo,normal,arm,height}.webp; `wet` lowers the roughness. */
+export async function ground(G, { dir = "jungle/ground/", height = verge, wet = 1, edge = 0 } = {}) {
+  const t = n => ASSETS.tex(`${dir}${n}.webp`, { srgb: n.endsWith("albedo"), aniso: 12 });
+  const [pa, pn, pr, ph, va, vn, vr, vh] = await Promise.all(["path_albedo", "path_normal", "path_arm", "path_height", "verge_albedo", "verge_normal", "verge_arm", "verge_height"].map(t));
+  const NX = 150, NZ = 160, WD = 44, geo = new T.PlaneGeometry(WD, LEN, NX, NZ).rotateX(-Math.PI / 2).translate(0, 0, LEN / 2);
+  const p = geo.attributes.position, mask = new Float32Array(p.count), uv = geo.attributes.uv;
+  for (let i = 0; i < p.count; i++) {
+    let x = p.getX(i); const z = p.getZ(i); x = Math.sign(x) * Math.pow(Math.abs(x) / 22, 1.7) * 22;   // finer near the path
+    p.setX(i, x); p.setY(i, height(x, z)); uv.setXY(i, x / 2.8, z / 2.8);
+    mask[i] = ss(half(z) + edge - .75, half(z) + edge + .7, Math.abs(x - pathX(z)) + wob(x * 3, z) * .35);
+  }
+  geo.setAttribute("mask", new T.BufferAttribute(mask, 1)); geo.computeVertexNormals();
+  const m = new T.MeshStandardMaterial({ map: pa, normalMap: pn, roughnessMap: pr, roughness: wet, metalness: 0 });
+  m.normalScale.setScalar(1.25);
+  m.onBeforeCompile = s => {
+    Object.assign(s.uniforms, { ball: touch.ball, feet: touch.feet, va: { value: va }, vn: { value: vn }, vr: { value: vr }, ph: { value: ph }, vh: { value: vh } });
+    s.vertexShader = "attribute float mask; varying float vMask; varying vec2 vG; varying vec3 vW;\n" + s.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvMask = mask; vG = uv; vW = (modelMatrix * vec4(transformed, 1.)).xyz;");
+    s.fragmentShader = "varying float vMask; varying vec2 vG; varying vec3 vW; uniform vec4 ball; uniform vec3 feet; uniform sampler2D va, vn, vr, ph, vh; float gK; vec3 gArm;\n" + s.fragmentShader
+      .replace("#include <map_fragment>", `
+        vec2 g2 = mat2(.8, -.6, .6, .8) * vG * .37 + .31;
+        float big = texture2D(ph, vG * .11).r, hp = texture2D(ph, vG).r, hv = texture2D(vh, vG).r;
+        gK = smoothstep(-.12, .12, (vMask - .5) * 1.5 + (hv - hp) * .55);
+        vec3 aP = mix(texture2D(map, vG).rgb, texture2D(map, g2).rgb, smoothstep(.35, .65, big) * .6), aV = mix(texture2D(va, vG).rgb, texture2D(va, g2).rgb, smoothstep(.4, .7, big) * .5);
+        diffuseColor.rgb *= mix(aP, aV, gK) * mix(.82, 1.12, texture2D(vh, vG * .043).r);
+        gArm = mix(texture2D(roughnessMap, vG).rgb, texture2D(vr, vG).rgb, gK);`)
+      .replace("#include <roughnessmap_fragment>", "float roughnessFactor = clamp(gArm.g * mix(.92, 1.05, big) * roughness, .06, 1.);")
+      .replace("#include <normal_fragment_maps>", `vec3 mapN = mix(texture2D(normalMap, vG).xyz, texture2D(vn, vG).xyz, gK) * 2. - 1.; mapN.xy *= normalScale; normal = normalize(tbn * mapN);`)
+      .replace("#include <aomap_fragment>", "vec3 tb = ball.xyz - vW; float d2 = dot(tb, tb), sky = 1. - clamp(normalize(tb).y, 0., 1.) * min(1., ball.w * ball.w / d2) * .97; vec2 tf = (feet.xz - vW.xz); sky *= 1. - .45 * exp(-dot(tf, tf) * 7.) * exp(-feet.y * 3.); float core = 1. - .8 * smoothstep(1.05, .15, length(tb.xz)) * step(ball.y, 3.); reflectedLight.directDiffuse *= core; reflectedLight.indirectDiffuse *= gArm.r * sky * core; reflectedLight.indirectSpecular *= gArm.r;");
+  };
+  G.forEach(g => { const mesh = new T.Mesh(geo, m); mesh.receiveShadow = true; g.add(mesh); });
+}
+
+/** The leaf canopy overhead, seen only through the light it lets past: it casts the dapple and the beams. */
+export function canopyShade(G, rnd) {
+  const c = document.createElement("canvas"); c.width = c.height = 1024; const x = c.getContext("2d");
+  const leaf = (px, py, s, a) => { x.save(); x.translate(px, py); x.rotate(a); x.beginPath(); x.moveTo(0, -s); x.quadraticCurveTo(s * .45, 0, 0, s); x.quadraticCurveTo(-s * .45, 0, 0, -s); x.fill(); x.restore(); };
+  x.fillStyle = "#000";
+  for (let i = 0; i < 330; i++) { const cx = rnd() * 1024, cy = rnd() * 1024; if (Math.sin(cx / 1024 * TAU * 2 + 1) + Math.sin(cy / 1024 * TAU * 3) + Math.sin((cx + cy) / 1024 * TAU) > .75) continue; const n = 8 + rnd() * 16, sp = 20 + rnd() * 44;
+    for (let j = 0; j < n; j++) { const a = rnd() * TAU, d = Math.sqrt(rnd()) * sp, s = 7 + rnd() * 13; for (const ox of [-1024, 0, 1024]) for (const oy of [-1024, 0, 1024]) leaf(cx + Math.cos(a) * d + ox, cy + Math.sin(a) * d + oy, s, a + j); } }
+  const t = new T.CanvasTexture(c); t.wrapS = t.wrapT = T.RepeatWrapping; t.repeat.set(4, 3);
+  const m = new T.MeshBasicMaterial({ map: t, alphaTest: .5, side: T.DoubleSide, colorWrite: false, depthWrite: false });
+  const geo = new T.PlaneGeometry(70, LEN).rotateX(-Math.PI / 2).translate(0, 12, LEN / 2);
+  G.forEach(g => { const mesh = new T.Mesh(geo, m); mesh.castShadow = true; g.add(mesh); });
+}
+
+/** Load named models from a kit folder; a missing one comes back null, so a zone still opens without it. */
+export const kit = (dir, names) => Promise.all(names.map(n => ASSETS.glb(`${dir}/${n}.glb`).catch(() => null)));
+/** Three tiles in one group, so a whole zone can be shown or hidden at once. */
+export function tiles(scene) {
+  const root = new T.Group(); scene.add(root);
+  const G = [0, 1, 2].map(() => { const g = new T.Group(); root.add(g); return g; });
+  return { root, G, place(z) { const m0 = Math.floor((z + 16) / LEN); G.forEach((g, i) => { const k = m0 - ((m0 - i) % 3 + 3) % 3; g.position.z = k * LEN; }); } };
+}
+
+/** Instance every mesh of a model at the given matrices, in all three tiles. */
+export function scatter(G, gltf, mats, { leafy = null, cast = true, receive = true } = {}) {
+  if (!mats.length) return;
+  gltf.scene.updateMatrixWorld(true);
+  gltf.scene.traverse(o => {
+    if (!o.isMesh) return;
+    if (leafy && !o.material.userData.leaf && (o.material.alphaTest || o.material.transparent || leafy.all)) { foliage(o.material, leafy); o.material.userData.leaf = 1; }
+    let shared = null;
+    for (const g of G) {
+      const im = new T.InstancedMesh(o.geometry, o.material, mats.length);
+      if (!shared) { mats.forEach((m, i) => im.setMatrixAt(i, m.clone().multiply(o.matrixWorld))); shared = im.instanceMatrix; } else im.instanceMatrix = shared;
+      im.castShadow = cast; im.receiveShadow = receive; im.computeBoundingSphere(); g.add(im);
+    }
+  });
+}
+export const mat = (x, y, z, ry, s, tilt = 0, sy = s) => new T.Matrix4().compose(new T.Vector3(x, y, z), new T.Quaternion().setFromEuler(new T.Euler(tilt, ry, tilt * .6)), new T.Vector3(s, sy, s));
+
+/** Pick one named piece out of a kit file. */
+export const piece = (g, n) => { const o = g && g.scene.getObjectByName(n); return o ? { scene: o } : null; };
