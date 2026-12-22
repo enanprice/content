@@ -5,8 +5,9 @@ import { ASSETS } from "./gl-assets.js";
 import { heightAt } from "./gl-world.js";
 
 /** rear: metres of vehicle behind his hips (that's where the boulder hits). zoom: how much further back the camera sits.
+    back: how far behind the middle he sits; raise: how far off the marked seat.
     lead: how far left of his usual spot he sits on screen, to leave room for what sticks out in front. */
-const RIDES = { jeep: { rear: 1.75, zoom: 1.5, lead: 0.12, bounce: 1 }, cart: { raise: 0.14, rear: 1.0, zoom: 1.2, lead: 0.05, bounce: 0.35 }, plane: { rear: 3.4, zoom: 2.0, lead: 0.12, bounce: 0.5 }, swim: { rear: 0.9, zoom: 0.92, lead: 0.17, bounce: 0 } };
+const RIDES = { jeep: { rear: 1.75, zoom: 1.5, lead: 0.12, bounce: 1 }, cart: { back: 0.5, raise: -0.24, rear: 0.5, zoom: 1.2, lead: 0.1, bounce: 0.35 }, plane: { rear: 3.4, zoom: 2.0, lead: 0.12, bounce: 0.5 }, swim: { rear: 0.9, zoom: 0.92, lead: 0.17, bounce: 0 } };
 
 export function createRide(scene) {
   const loaded = new Map(), body = new T.Group(), hip = new T.Vector3();
@@ -27,6 +28,7 @@ export function createRide(scene) {
       runner.mode = !name ? "foot" : name === "swim" ? "swim" : "seat";
       if (now) body.add(now.g);
     },
+    show(on) { body.visible = on; }, get flies() { return Boolean(now) && spec === RIDES.plane; },
     update(dt, v, t) {
       if (!now) return;
       spin += v * dt;
@@ -38,9 +40,9 @@ export function createRide(scene) {
     place(x, z, him, st) {
       if (spec === RIDES.swim) { him.position.y += 0.03 + Math.sin(st.t * 2.1) * 0.03; him.rotation.x = -0.17; }   // chest up, head clear of the water
       if (!now) return;
-      body.position.set(x, heightAt(x, z) + y + st.lift, z); body.rotation.set(pitch + (st.nose || 0), him.rotation.y, roll);
+      body.position.set(x, heightAt(x, z) + y + st.lift, z + (spec.back || 0)); body.rotation.set(pitch + (st.nose || 0), him.rotation.y, roll);
       if (sitY === null) { him.updateMatrixWorld(true); him.getObjectByName("pelvis").getWorldPosition(hip); sitY = hip.y - him.position.y; }
-      hip.set(...now.info.seat); hip.y += spec.raise || 0; body.updateMatrixWorld(); body.localToWorld(hip);
+      hip.set(...now.info.seat); hip.y += spec.raise || 0; hip.z -= spec.back || 0; body.updateMatrixWorld(); body.localToWorld(hip);
       him.position.set(hip.x, hip.y - sitY, hip.z); him.rotation.x = body.rotation.x; him.rotation.z = roll;
     }
   };

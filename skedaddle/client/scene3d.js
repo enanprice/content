@@ -134,10 +134,10 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (st.shake) { camPos.x += (Math.random() - .5) * st.shake * 0.07; camPos.y += (Math.random() - .5) * st.shake * 0.07; }
     camPos.y = Math.max(camPos.y, heightAt(camPos.x, camPos.z) + 0.45);
     camera.position.copy(camPos);
-    look.set(x, 1.12, st.z); camera.lookAt(look); camera.rotateZ(n(0.5, 2) * 0.007 * sh - st.danger * 0.03 * sh);
+    const follow = st.lift * 0.72; camera.position.y += follow; look.set(x, 1.12 + follow, st.z); camera.lookAt(look); camera.rotateZ(n(0.5, 2) * 0.007 * sh - st.danger * 0.03 * sh);
     // Slide the picture so the explorer's feet sit on the floor line, without tilting the view.
     camera.clearViewOffset(); camera.updateMatrixWorld();
-    tmp.set(x, 0, st.z).project(camera);
+    tmp.set(x, follow, st.z).project(camera);
     const dy = floorY - (1 - tmp.y) / 2 * H, dx = W * ((tall ? 0.76 : 0.64) - ride.lead) - (tmp.x + 1) / 2 * W;
     camera.setViewOffset(W, H, -dx, -dy, W, H);
 
@@ -178,6 +178,8 @@ export function createScene(canvas, { reduced = false } = {}) {
     st.fade += clamp(st.fadeTo - st.fade, -st.fadeSpeed * dt, st.fadeSpeed * dt);
     // Now and then he looks back at what's coming, and you hear him breathe.
     if (b.mode === "chase" && (st.glance = (st.glance ?? 2.5) - dt) <= 0) { st.glance = 4 + Math.random() * 3; if (!(log.obj && log.obj.visible)) runner.once("lookback"); onEvent("breath"); }
+    // Take-off: the nose comes up, the ground lets go, and the climb eases in.
+    if (st.fly) { st.climb = damp(st.climb, st.t - st.fly > 0.7 ? 3.4 : 0, 1.1, dt); st.lift += st.climb * dt; st.nose = damp(st.nose, -0.17, 1.6, dt); }
     updateLog(dt); runner.update(dt, st.v); dust.update(dt); chips.update(dt); ride.update(dt, st.v, st.t); world && world.update && world.update(dt, st, { dust, chips, boulder }); worlds.update(dt);
     creatures && world && world.look.animals && creatures.update(dt, st.z, st.v, st.b.mode === "chase", n => onEvent("animal", n));
   }
@@ -189,7 +191,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   }
 
   function restBoulder() { Object.assign(st.b, { gap: touchGap() + 4.2, mode: "hold", y: 0, vy: 0 }); }
-  function resetLook() { timers.length = 0; st.fade = st.fadeTo = 0; st.lift = 0; st.crane = st.craneT = 0; st.shake = 0; st.b.onPass = null; boulder.visible = true; runner.reset(); dust.clear(); creatures && creatures.clear(); if (log.obj) log.obj.visible = false; log.next = 3; }
+  function resetLook() { timers.length = 0; st.fade = st.fadeTo = 0; st.lift = st.nose = st.climb = st.fly = 0; ride.show(true); st.crane = st.craneT = 0; st.shake = 0; st.b.onPass = null; boulder.visible = true; runner.reset(); dust.clear(); creatures && creatures.clear(); if (log.obj) log.obj.visible = false; log.next = 3; }
   const fadeColour = (r, g, b) => post.final.uniforms.fadeCol.value.set(r, g, b);
 
   /** Go straight to a round's zone (resuming a run, or the preview). Shown as soon as it has loaded. */
@@ -244,21 +246,22 @@ export function createScene(canvas, { reduced = false } = {}) {
       await new Promise(r => { st.b.onPass = () => {
         onEvent("slam"); onHit(); runner.setState("crushed");
         if (!reduced) st.shake = 3;
-        dust.ring(boulder.position, 50); after(0.16, () => { runner.group.visible = false; });
+        dust.ring(boulder.position, 50); after(0.16, () => { runner.group.visible = false; ride.show(false); });
         fadeColour(0, 0, 0); st.fadeTo = 0.9; st.fadeSpeed = 2.4; r();
       }; });
       await wait(2.0);
     },
     async escape() {
       moveBoulder(AWAY + 10, 1.6, "in", "away"); runner.setState("sprint"); st.vT = RUN() * HURRY * 1.1; st.craneT = 1;
+      const flying = ride.flies && !reduced; if (flying) st.fly = st.t;
       await wait(reduced ? 0.3 : 1.8); onEvent("daylight");
-      st.vT = 0; st.vEase = 2; runner.setState("escape");
-      await wait(1.6); fadeColour(0.96, 0.87, 0.70); st.fadeTo = 0.35; st.fadeSpeed = 1.2; await wait(0.8);
+      if (!flying) { st.vT = 0; st.vEase = 2; } runner.setState("escape");
+      await wait(flying ? 2.6 : 1.6); fadeColour(0.96, 0.87, 0.70); st.fadeTo = 0.35; st.fadeSpeed = 1.2; await wait(0.8);
     },
     aftermath(status, round) {
       resetLook(); st.round = round; st.v = st.vT = 0; st.b.mode = "away"; st.b.gap = AWAY + 20;
       if (status === "escaped") { runner.setState("escape"); fadeColour(0.96, 0.87, 0.70); st.fade = st.fadeTo = 0.35; }
-      else { runner.group.visible = false; fadeColour(0, 0, 0); st.fade = st.fadeTo = 0.88; }
+      else { runner.group.visible = false; ride.show(false); fadeColour(0, 0, 0); st.fade = st.fadeTo = 0.88; }
     },
     clearFade() { resetLook(); st.v = st.vT = 0; restBoulder(); runner.setState("idle"); }
   };

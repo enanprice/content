@@ -1,0 +1,74 @@
+{
+ "pieces": [
+  {
+   "file": "river.glb",
+   "node": "bank_a",
+   "role": "river bank section, 4 m along X, water line at y=0, water side +Z",
+   "tris": 1800,
+   "size": [
+    4.19,
+    1.21,
+    2.39
+   ],
+   "min": [
+    -2.1,
+    -0.63,
+    -1.21
+   ],
+   "notes": ""
+  },
+  {
+   "file": "river.glb",
+   "node": "wet_rock_a",
+   "role": "mid-stream rock, wet below y=0.25",
+   "tris": 900,
+   "size": [
+    1.97,
+    1.31,
+    1.49
+   ],
+   "min": [
+    -1.06,
+    -0.34,
+    -0.73
+   ],
+   "notes": ""
+  },
+  {
+   "file": "river.glb",
+   "node": "wet_rock_b",
+   "role": "small mid-stream rock",
+   "tris": 500,
+   "size": [
+    1.32,
+    0.91,
+    1.21
+   ],
+   "min": [
+    -0.53,
+    -0.34,
+    -0.54
+   ],
+   "notes": ""
+  },
+  {
+   "file": "river.glb",
+   "node": "wet_rock_c",
+   "role": "long flat rock",
+   "tris": 900,
+   "size": [
+    2.74,
+    1.09,
+    1.61
+   ],
+   "min": [
+    -1.28,
+    -0.34,
+    -0.77
+   ],
+   "notes": ""
+  }
+ ],
+ "materials": {},
+ "general": "metres, Y up, feet at y=0, front faces +Z unless noted, node transforms are identity, single mesh per node per material: safe to instance. AO is in the ARM red channel (baked pieces) or COLOR_0 (props)."
+}

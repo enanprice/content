@@ -28,6 +28,7 @@ mkdirSync(join(OUT, "fonts"), { recursive: true });
 for (const f of readdirSync(join(ROOT, "fonts"))) copyFileSync(join(ROOT, "fonts", f), join(OUT, "fonts", f));
 // Models, textures and recordings for the 3D scene.
 cpSync(join(ROOT, "assets3d"), join(OUT, "assets3d"), { recursive: true });
+cpSync(join(ROOT, "assets3d", "CREDITS.md"), join(OUT, "credits.txt"));   // .txt so browsers show it instead of downloading it
 const apiTag = API ? `<meta name="skedaddle-api" content="${API}">\n` : "";
 for (const page of ["index.html", "about.html", "privacy.html"]) {
   const html = brand(readFileSync(join(ROOT, page), "utf8")).replace("<!--SITE-->", siteTags()).replaceAll("%SITE%", SITE);

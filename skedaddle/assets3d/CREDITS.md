@@ -58,3 +58,52 @@ All CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), licence read f
 ## Open country (open/)
 - plains: "Rustig Koppie", lake: "Qwantani Late Afternoon", valley: "Drakensberg Solitary Mountain", Poly Haven HDRIs, https://polyhaven.com , CC0. Changed: turned to match the game's sun, cropped, resized.
 - ground: "Red Mud Stones", "Dry Ground Rocks", "Gravelly Sand", Poly Haven, CC0. Changed: resized.
+
+## Environment kits: jungle/, stone/, open/open.glb, open/cliff.glb, river/
+
+Boulder, ruins, temple, cave, cliff, termite mound, river rocks, tree trunks, timber, rails, bridge, windsock, hut, rope, dry grass and acacia foliage are original geometry and art made for this game. They are surfaced with the scans below.
+
+- Forest Ground 04 by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/forest_ground_04, CC0. Changed: blended into the path and verge ground sets.
+- Forest Leaves 02 by Rob Tuytel, https://polyhaven.com/a/forest_leaves_02, CC0. Changed: blended into the path and verge ground sets.
+- Forest Leaves 03 by Rob Tuytel, Dimitrios Savva, https://polyhaven.com/a/forest_leaves_03, CC0. Changed: blended into the path and verge ground sets.
+- Forest Leaves 04 by Rob Tuytel, https://polyhaven.com/a/forest_leaves_04, CC0. Changed: blended into the path and verge ground sets.
+- Mud Forest by eye-candy.xyz, https://polyhaven.com/a/mud_forest, CC0. Changed: blended into the path and verge ground sets.
+- Roots by Dario Barresi, Dimitrios Savva, https://polyhaven.com/a/roots, CC0. Changed: blended into the path and verge ground sets.
+- Mossy Rock by Rob Tuytel, https://polyhaven.com/a/mossy_rock, CC0. Changed: regraded, projected onto original stone shapes and baked.
+- Rock Face 04 by Dimitrios Savva, https://polyhaven.com/a/rock_face_04, CC0. Changed: regraded, projected onto original stone shapes and baked.
+- Rock Wall 02 by Rob Tuytel, https://polyhaven.com/a/rock_wall_02, CC0. Changed: regraded, projected onto original stone shapes and baked.
+- Rock Pitted Mossy by Dimitrios Savva, Rico Cilliers, https://polyhaven.com/a/rock_pitted_mossy, CC0. Changed: regraded, projected onto original stone shapes and baked.
+- Rock Boulder Dry by Dimitrios Savva, Rico Cilliers, https://polyhaven.com/a/rock_boulder_dry, CC0. Changed: regraded, projected onto original stone shapes and baked.
+- Rock Face 03 by Dario Barresi, Rico Cilliers, https://polyhaven.com/a/rock_face_03, CC0. Changed: regraded, projected onto original stone shapes and baked.
+- Dark Rock 02 by Amal Kumar, https://polyhaven.com/a/dark_rock_02, CC0. Changed: regraded, projected onto original stone shapes and baked.
+- Cliff Side by James Ray Cock, Jenelle van Heerden, Dario Barresi, https://polyhaven.com/a/cliff_side, CC0. Changed: regraded, projected onto original stone shapes and baked.
+- Excavated Soil Wall by Amal Kumar, https://polyhaven.com/a/excavated_soil_wall, CC0. Changed: regraded, projected onto original stone shapes and baked.
+- Chinese Hackberry Bark by Charlotte Baglioni, https://polyhaven.com/a/chinese_hackberry_bark, CC0. Changed: regraded and blended as trunk bark.
+- Japanese Camphor Bark by Charlotte Baglioni, https://polyhaven.com/a/japanese_camphor_bark, CC0. Changed: regraded and blended as trunk bark.
+- Bark Willow 02 by Charlotte Baglioni, https://polyhaven.com/a/bark_willow_02, CC0. Changed: regraded and blended as trunk bark.
+- Monastery Stone Floor by Amal Kumar, https://polyhaven.com/a/monastery_stone_floor, CC0. Changed: regraded as the temple and cave floors, puddles added.
+- Rocky Trail 02 by Amal Kumar, https://polyhaven.com/a/rocky_trail_02, CC0. Changed: regraded as the temple and cave floors, puddles added.
+- Rough Wood by Rob Tuytel, https://polyhaven.com/a/rough_wood, CC0. Changed: resized and regraded for props.
+- Rusty Metal 03 by Amal Kumar, https://polyhaven.com/a/rusty_metal_03, CC0. Changed: resized and regraded for props.
+- Thatch Roof Angled by Rob Tuytel, Dimitrios Savva, https://polyhaven.com/a/thatch_roof_angled, CC0. Changed: resized and regraded for props.
+- Worn Corrugated Iron by Jenelle van Heerden, Dimitrios Savva, https://polyhaven.com/a/worn_corrugated_iron, CC0. Changed: resized and regraded for props.
+- Anthurium Botany 01 by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/anthurium_botany_01, CC0. Changed: leaf textures repacked into one atlas, plants rebuilt.
+- Calathea Orbifolia 01 by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/calathea_orbifolia_01, CC0. Changed: leaf textures repacked into one atlas, plants rebuilt.
+- Fern 02 by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/fern_02, CC0. Changed: leaf textures repacked into one atlas, plants rebuilt.
+- Pachira Aquatica 01 by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/pachira_aquatica_01, CC0. Changed: leaf textures repacked into one atlas, plants rebuilt.
+- Weed Plant 02 by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/weed_plant_02, CC0. Changed: leaf textures repacked into one atlas, plants rebuilt.
+- Nettle Plant by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/nettle_plant, CC0. Changed: leaf textures repacked into one atlas, plants rebuilt.
+- Rock Moss Set 02 by Kless Gyzen, https://polyhaven.com/a/rock_moss_set_02, CC0. Changed: simplified, moss added, rebaked.
+- Dead Tree Trunk by Rob Tuytel, https://polyhaven.com/a/dead_tree_trunk, CC0. Changed: simplified, moss added, rebaked.
+- Lantern 01 by Rajil Jose Macatangay, https://polyhaven.com/a/Lantern_01, CC0. Changed: simplified, textures resized, some darkened.
+- Picke Dirty 01 by Dennis Halbeck, https://polyhaven.com/a/picke_dirty_01, CC0. Changed: simplified, textures resized, some darkened.
+- Barrel 03 by Serhii Khromov, https://polyhaven.com/a/barrel_03, CC0. Changed: simplified, textures resized, some darkened.
+- Metal Jerrycan by Sean Buckley, https://polyhaven.com/a/metal_jerrycan, CC0. Changed: simplified, textures resized, some darkened.
+- Wooden Crate 01 by James Ray Cock, https://polyhaven.com/a/wooden_crate_01, CC0. Changed: simplified, textures resized, some darkened.
+- Namaqualand Boulder 02 by Greg Zaal, Rico Cilliers, https://polyhaven.com/a/namaqualand_boulder_02, CC0. Changed: simplified, textures resized, some darkened.
+- Namaqualand Boulder 03 by Jenelle van Heerden, Dario Barresi, https://polyhaven.com/a/namaqualand_boulder_03, CC0. Changed: simplified, textures resized, some darkened.
+- Sunny Vondelpark by Greg Zaal, https://polyhaven.com/a/sunny_vondelpark, CC0. Changed: resized, sun clipped.
+- Moss002 by Lennart Demes (ambientCG), https://ambientcg.com/view?id=Moss002, CC0. Changed: used as the moss layer on stone and bark.
+- LeafSet022 by Lennart Demes (ambientCG), https://ambientcg.com/view?id=LeafSet022, CC0. Changed: leaves repacked into the foliage atlas.
+- LeafSet023 by Lennart Demes (ambientCG), https://ambientcg.com/view?id=LeafSet023, CC0. Changed: leaves repacked into the foliage atlas.
+- Foliage008 by Lennart Demes (ambientCG), https://ambientcg.com/view?id=Foliage008, CC0. Changed: repacked into the foliage atlas.

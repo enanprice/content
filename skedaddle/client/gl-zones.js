@@ -6,7 +6,7 @@ import { course, verge, wind } from "./gl-world.js";
 import { buildJungle } from "./gl-jungle.js";
 import { buildRiver } from "./gl-river.js";
 import { buildTemple, buildCavern, buildMine } from "./gl-stone.js";
-import { buildPlains, buildAirstrip } from "./gl-open.js";
+import { buildPlains, buildAirstrip, buildGorge } from "./gl-open.js";
 
 /** sun: [direction, colour, strength]; haze: air colour; density: how thick the beams are. speed is m/s. */
 const DAY = { sun: [[0.24, 0.64, 0.58], [1, 0.80, 0.55], 17], bounce: [[0.95, 0.86, 0.66], 1.3], haze: [0.22, 0.36, 0.34], density: 0.0042, beams: 30, exposure: 0.92, env: 1.25, sky: "jungle/sky.hdr", skyGain: 0.55, skyBlur: 0.35, dust: [0.93, 0.735, 0.495], clods: 0x4a3423 };
@@ -19,6 +19,7 @@ export const LOOKS = {
   jungle: { ...DAY, build: buildJungle, animals: true, leaves: true, speed: 6.8 },
   river: { ...DAY, build: buildRiver, ride: "swim", leaves: true, speed: 2.7, dust: [1.5, 1.65, 1.6], clods: 0xcfdcd6, haze: [0.24, 0.38, 0.38] },
   jeep: { ...DAY, build: buildPlains, ride: "jeep", speed: 14, sky: "open/plains.hdr", sun: [[0.24, 0.42, 0.58], [1, 0.86, 0.66], 15], haze: [0.42, 0.55, 0.75], density: 0.0012, beams: 14, env: 0.8, bounce: [[1, 0.72, 0.5], 3.2], dust: [1.05, 0.62, 0.40], clods: 0x6b3a22 },
+  gorge: { ...DAY, build: buildGorge, speed: 6.8, sky: "open/valley.hdr", sun: [[0.24, 0.50, 0.58], [1, 0.86, 0.68], 15], haze: [0.38, 0.50, 0.68], density: 0.0022, beams: 14, env: 0.9, bounce: [[1, 0.8, 0.62], 2.2], dust: [0.9, 0.75, 0.58], clods: 0x6b4c30 },
   airstrip: { ...DAY, build: buildAirstrip, ride: "plane", speed: 15, sky: "open/lake.hdr", sun: [[0.24, 0.30, 0.58], [1, 0.78, 0.52], 15], haze: [0.60, 0.62, 0.62], density: 0.0014, beams: 16, env: 0.9, bounce: [[1, 0.8, 0.6], 3.0], dust: [1.15, 0.88, 0.62], clods: 0x7a5a3c }
 };
 export const lookFor = id => LOOKS[id] || LOOKS.jungle;
