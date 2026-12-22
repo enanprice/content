@@ -1,10 +1,17 @@
-// Sound. Every effect is a named hook: put a file URL in SOUND_FILES and it plays that,
-// otherwise it falls back to a small Web Audio synth. Muted until the first tap or key press
-// (browsers won't start audio before that anyway), and the mute button's choice is remembered.
+// Sound. Real recordings (assets3d/sfx, listed in sfx.json) with a small Web Audio synth as the fallback
+// until they've loaded. Muted until the first tap or key press (browsers won't start audio before that
+// anyway), and the mute button's choice is remembered.
 
-/** Drop real recordings in here, e.g. { crush: "client/sfx/crush.mp3" }. Loaded during preload. */
-export const SOUND_FILES = {
-  grind: null, step: null, crackle: null, chime: null, crush: null, fanfare: null, gate: null, tick: null, go: null, nope: null
+/** Which recordings each cue plays: all of them together, each a random take. */
+const CUES = {
+  step: ["step_dirt"], crackle: ["torch_crackle"], chime: ["cue_right"], crush: ["crush", "boulder_impact"], fanfare: ["cue_escape"],
+  gate: ["gate_slam", "stone_debris"], tick: ["cue_tick"], go: ["cue_go"], nope: ["cue_wrong"], retreat: ["stone_debris"],
+  smash: ["tree_fall", "stone_debris"], jump: ["grunt", "cloth"], breath: ["breath_run"], macaw: ["macaw", "wing_flap"], splash: ["splash"], bats: ["bat_squeak", "wing_flap"]
+};
+/** The bed of sound under each zone, and what he's running on. */
+const BEDS = {
+  temple: ["amb_cave", "stone"], cavern: ["amb_cave", "stone"], jungle: ["amb_jungle", "dirt"], river: ["river_loop", "dirt"],
+  jeep: ["jeep_loop", "dirt"], gorge: ["wind_loop", "wood"], mine: ["minecart_loop", "wood"], airstrip: ["plane_loop", "dirt"]
 };
 
 const MUTE_KEY = "skedaddle-muted";
@@ -33,8 +40,25 @@ export function createAudio() {
   const on = () => unlocked && wantOn && ctx;
   function applyGain() { if (master) master.gain.setTargetAtTime(unlocked && wantOn ? 0.8 : 0, ctx.currentTime, 0.03); }
 
-  function playFile(name, vol = 1, rate = 1) {
-    const b = buffers[name]; if (!b) return false;
+  const SFX = new URL("../assets3d/sfx/", import.meta.url);
+  let list = null, bed = null, surface = "dirt";
+  /** Fetch every take of these recordings (each only once). */
+  async function load(names) {
+    try { list ||= await (await fetch(new URL("sfx.json", SFX))).json(); } catch { return; }
+    const dec = ctx || new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, 1, 44100);
+    await Promise.all(names.filter(n => list[n] && !buffers[n]).map(async n => {
+      const takes = buffers[n] = [];
+      await Promise.all(list[n].files.map(async f => { try { takes.push(await dec.decodeAudioData(await (await fetch(new URL(f, SFX))).arrayBuffer())); } catch { /* synth fallback */ } }));
+    }));
+  }
+  function loop(name) {
+    const b = buffers[name] && buffers[name][0]; if (!b) return null;
+    const src = ctx.createBufferSource(), g = ctx.createGain(); src.buffer = b; src.loop = true; g.gain.value = 0; src.connect(g).connect(master); src.start();
+    return { src, g, vol: list[name].suggestedGain, stop() { g.gain.setTargetAtTime(0, ctx.currentTime, 0.3); setTimeout(() => { try { src.stop(); } catch { /* already */ } }, 1500); } };
+  }
+  function playFile(name, vol = 1, rate = 0.95 + Math.random() * 0.1) {
+    const takes = buffers[name]; if (!takes || !takes.length) return false;
+    const b = takes[Math.floor(Math.random() * takes.length)]; vol *= list[name].suggestedGain;
     const src = ctx.createBufferSource(), g = ctx.createGain();
     src.buffer = b; src.playbackRate.value = rate; g.gain.value = vol;
     src.connect(g).connect(master); src.start();
@@ -89,29 +113,32 @@ export function createAudio() {
       if (!unlocked) { unlocked = true; init(); if (ctx && ctx.state === "suspended") ctx.resume(); }
       store.set(MUTE_KEY, wantOn ? "0" : "1");
       applyGain();
-      if (!wantOn) this.grindStop();
+      if (!wantOn) { this.grindStop(); if (bed) { bed.stop(); bed = null; } }
       return wantOn;
     },
-    /** Fetch any real sound files. Failures fall back to the synth silently. */
-    async preload() {
-      const names = Object.keys(SOUND_FILES).filter(k => SOUND_FILES[k]);
-      if (!names.length) return;
-      const Ctx = window.AudioContext || window.webkitAudioContext; if (!Ctx) return;
-      const decoder = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, 1, 44100);
-      await Promise.all(names.map(async n => {
-        try { buffers[n] = await decoder.decodeAudioData(await (await fetch(SOUND_FILES[n])).arrayBuffer()); } catch { /* synth fallback */ }
-      }));
+    /** The takes every run needs; each zone's own sounds load when it comes up. */
+    preload() { return load([...new Set([...Object.values(CUES).flat(), "boulder_roll"])]); },
+    /** Cross-fade to a zone's ambience. */
+    async zone(id) {
+      const [name, floor] = BEDS[id] || BEDS.jungle; surface = floor;
+      if (!on() || (bed && bed.name === name)) return;
+      await load([name, "step_" + floor]);
+      if (!on() || (bed && bed.name === name)) return;
+      if (bed) bed.stop();
+      bed = loop(name); if (bed) { bed.name = name; bed.g.gain.setTargetAtTime(bed.vol, ctx.currentTime, 0.8); }
     },
     play(name, arg) {
       if (!on()) return;
-      if (playFile(name, 1)) return;
+      const takes = name === "step" ? ["step_" + surface] : CUES[name] || [];
+      if (takes.map(n => playFile(n, name === "step" ? arg || 1 : 1)).some(Boolean)) return;
       if (synth[name]) synth[name](arg);
     },
-    /** The grinding of the walls: a looped, filtered rumble whose pitch rises as they close. */
+    /** The boulder: a recorded stone roll that swells as it closes in. */
     grindStart() {
       if (!on() || grind) return;
+      const roll = loop("boulder_roll"); if (roll) { grind = { roll }; return; }
       const src = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain();
-      src.buffer = buffers.grind || noise; src.loop = true;
+      src.buffer = noise; src.loop = true;
       f.type = "bandpass"; f.Q.value = 4; f.frequency.value = 140;
       const hum = ctx.createOscillator(), hg = ctx.createGain();
       hum.type = "sawtooth"; hum.frequency.value = 38; hg.gain.value = 0.05;
@@ -126,19 +153,21 @@ export function createAudio() {
     grindSet(k, frantic) {
       if (!grind) return;
       const t = ctx.currentTime;
+      if (grind.roll) { grind.roll.g.gain.setTargetAtTime(grind.roll.vol * (0.22 + 1.1 * k * k), t, 0.08); grind.roll.src.playbackRate.setTargetAtTime(0.85 + k * 0.3, t, 0.1); return; }
       grind.f.frequency.setTargetAtTime(140 + k * k * (frantic ? 700 : 520), t, 0.05);
       grind.hum.frequency.setTargetAtTime(38 + k * (frantic ? 60 : 40), t, 0.05);
       if (grind.src.playbackRate) grind.src.playbackRate.setTargetAtTime(1 + k * 0.6, t, 0.05);
     },
     grindStop() {
       if (!grind) return;
-      const { src, g, hum } = grind; grind = null;
+      const { roll, src, g, hum } = grind; grind = null;
+      if (roll) return roll.stop();
       g.gain.setTargetAtTime(0, ctx.currentTime, 0.05);
       setTimeout(() => { try { src.stop(); hum.stop(); } catch { /* already stopped */ } }, 300);
     },
-    /** Called every frame: random crackle from the torches. */
+    /** Called every frame: torch crackle indoors. */
     ambient(dt) {
-      if (!on()) return;
+      if (!on() || surface !== "stone") return;
       crackleT -= dt;
       if (crackleT <= 0) { crackleT = 0.08 + Math.random() * 0.35; if (Math.random() < 0.6) this.play("crackle"); }
     }

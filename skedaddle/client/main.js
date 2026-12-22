@@ -11,7 +11,7 @@ import { normalize } from "../shared/match.js";
 import { londonDate, addDays } from "../shared/date.js";
 import { festive } from "./festive.js";
 import { connect, practice as makePractice } from "./api.js";
-import { drawRoute, hangVines } from "./map.js";
+import { drawRoute } from "./map.js";
 import { createScene as createFlat } from "./scene.js";
 import { createScene as createReal, supported as has3d } from "./scene3d.js";
 import { createAudio } from "./audio.js";
@@ -143,7 +143,6 @@ function toIntro(kind, round = 1) {
   $("intro").classList.toggle("slam", kind === "new");
   setChamber(round, round - 1);
   drawRoute($("route-map"), { reached: kind === "new" ? 0 : round });
-  hangVines($("chart"), [170, 0, 120]);
   $("chart-kicker").textContent = game.mode === "practice" ? "Practice route" : `Expedition map · ${CONFIG.ROUNDS} stages`;
   const start = $("start");
   start.disabled = false;
@@ -219,7 +218,7 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   const rem = Math.max(0, game.deadline - performance.now());
   scene.question(rem / game.limit, rem);
   scene.clue(q.clue || null);
-  audio.grindStart();
+  audio.grindStart(); audio.zone(scene.zoneFor(game.q.round).id);
   const seconds = Math.round(rem / 1000);
   say(`Stage ${q.round} of ${CONFIG.ROUNDS}. ${seconds} seconds. ${q.text}`);
   if (resumed) toast(`Back in stage ${q.round}. The boulder kept rolling.`, 3000);
@@ -445,7 +444,6 @@ async function showResults(run) {
   game.rank = null; $("r-rank").hidden = true;
   const endedAt = run.status === "escaped" ? CONFIG.ROUNDS : run.last ? run.last.round : run.round;
   drawRoute($("log-map"), { reached: endedAt, ended: run.status === "escaped" ? "escaped" : "crushed" });
-  hangVines(box.querySelector(".sheet"), [120, 60, 90]);
   $("r-avg").textContent = run.averageMs ? secs(run.averageMs) : "–";
   const fatalBox = $("fatal");
   if (run.last) {
@@ -837,7 +835,8 @@ scene.onEvent = (name, arg) => {
   else if (name === "slam") audio.play("crush");
   else if (name === "gate") audio.play("gate");
   else if (name === "retreat") audio.play("retreat");
-  else if (name === "daylight") audio.play("daylight");
+  else if (["daylight", "smash", "jump", "breath", "splash"].includes(name)) audio.play(name);
+  else if (name === "animal") audio.play(arg);
 };
 $("start").addEventListener("click", onStart);
 $("tour").addEventListener("click", tour);
@@ -886,8 +885,11 @@ async function boot() {
   $("intro").hidden = false;
   scene.resize(); measureStage();
   requestAnimationFrame(frame);
+  audio.preload();   // the synth covers any cue that hasn't arrived yet
+  // If the 3D world can't load on this device, start again with the drawn one.
+  const goFlat = e => { const u = new URL(location); if (u.searchParams.has("flat")) throw e; u.searchParams.set("flat", ""); location.replace(u); return new Promise(() => {}); };
   const fonts = document.fonts ? Promise.race([document.fonts.ready, sleep(2500)]) : Promise.resolve();
-  const [api] = await Promise.all([connect(), scene.prepare().then(measureStage), audio.preload(), fonts]);
+  const [api] = await Promise.all([connect(), scene.prepare().then(measureStage).catch(goFlat), fonts]);
   measureStage();
   if (!api) return fatal("Can't reach the game server. Check your connection and refresh.");
   game.daily = game.api = api;

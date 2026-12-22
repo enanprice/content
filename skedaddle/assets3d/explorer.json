@@ -1,148 +1,162 @@
 {
  "run": {
-  "duration": 0.6667,
-  "speed": 4.372,
+  "duration": 0.5,
+  "speed": 6.2,
   "loop": true,
+  "fps": 60,
   "strikes": [
    {
     "t": 0,
     "foot": "L"
    },
    {
-    "t": 0.341,
+    "t": 0.25,
     "foot": "R"
    }
   ],
-  "source": "CMU 16_45"
+  "source": "CMU 127_07, cadence and range exaggerated"
  },
  "sprint": {
-  "duration": 0.6,
-  "speed": 5.252,
+  "duration": 0.4333,
+  "speed": 7.6,
   "loop": true,
+  "fps": 60,
   "strikes": [
    {
     "t": 0,
     "foot": "L"
    },
    {
-    "t": 0.291,
+    "t": 0.217,
     "foot": "R"
    }
   ],
-  "source": "CMU 127_08 (1.07x)"
+  "source": "CMU 127_08, cadence and range exaggerated"
  },
  "lookback": {
-  "duration": 2.0667,
-  "speed": 4.231,
+  "duration": 2,
+  "speed": 6.2,
   "loop": true,
+  "fps": 60,
   "strikes": [
    {
     "t": 0,
     "foot": "L"
    },
    {
-    "t": 0.353,
+    "t": 0.25,
     "foot": "R"
    },
    {
-    "t": 0.689,
+    "t": 0.5,
     "foot": "L"
    },
    {
-    "t": 1.042,
+    "t": 0.75,
     "foot": "R"
    },
    {
-    "t": 1.378,
+    "t": 1,
     "foot": "L"
    },
    {
-    "t": 1.731,
+    "t": 1.25,
+    "foot": "R"
+   },
+   {
+    "t": 1.5,
+    "foot": "L"
+   },
+   {
+    "t": 1.75,
     "foot": "R"
    }
   ],
-  "source": "CMU 16_45 + authored head/torso turn"
+  "source": "run + authored head/torso turn"
  },
  "jump": {
-  "duration": 2.9667,
-  "speed": 3.514,
+  "duration": 2.35,
+  "speed": 4.581,
   "loop": false,
+  "fps": 60,
   "strikes": [
    {
-    "t": 0,
+    "t": 0.05,
     "foot": "L"
    },
    {
-    "t": 0.35,
+    "t": 0.267,
     "foot": "R"
    },
    {
-    "t": 0.667,
+    "t": 0.483,
     "foot": "L"
    },
    {
-    "t": 1.433,
+    "t": 1.133,
     "foot": "R"
    },
    {
-    "t": 1.45,
+    "t": 1.15,
     "foot": "L"
    },
    {
-    "t": 1.867,
+    "t": 1.5,
     "foot": "R"
    },
    {
-    "t": 2.283,
+    "t": 1.9,
     "foot": "L"
    },
    {
-    "t": 2.633,
+    "t": 2.117,
     "foot": "R"
    }
   ],
   "source": "CMU 127_25 joined to run"
  },
  "stumble": {
-  "duration": 2.0333,
-  "speed": 3.393,
+  "duration": 1.6333,
+  "speed": 4.845,
   "loop": false,
+  "fps": 60,
   "strikes": [
    {
-    "t": 0,
+    "t": 0.033,
     "foot": "L"
    },
    {
-    "t": 0.347,
+    "t": 0.25,
     "foot": "R"
    },
    {
-    "t": 0.612,
+    "t": 0.5,
     "foot": "L"
    },
    {
-    "t": 0.876,
+    "t": 0.7,
     "foot": "R"
    },
    {
-    "t": 1.058,
+    "t": 0.85,
     "foot": "L"
    },
    {
-    "t": 1.356,
+    "t": 1.167,
     "foot": "L"
    },
    {
-    "t": 1.703,
+    "t": 1.383,
     "foot": "R"
    }
   ],
-  "source": "CMU 104_13 (1.45x) joined to run"
+  "source": "CMU 104_13 (1.7x) joined to run"
  },
  "idle": {
   "duration": 5,
   "speed": 0,
   "loop": true,
+  "fps": 30,
   "strikes": [],
   "source": "CMU 77_02 + breathing"
  },
@@ -150,13 +164,15 @@
   "duration": 4.2,
   "speed": 0,
   "loop": true,
+  "fps": 30,
   "strikes": [],
   "source": "CMU 140_07 + breathing"
  },
  "fall": {
-  "duration": 2.1667,
-  "speed": 2.396,
+  "duration": 2.0333,
+  "speed": 2.43,
   "loop": false,
+  "fps": 30,
   "strikes": [],
   "source": "CMU 128_10 joined to run"
  },
@@ -164,6 +180,7 @@
   "duration": 2.0333,
   "speed": 0,
   "loop": true,
+  "fps": 30,
   "strikes": [],
   "source": "CMU 126_10 (origin = hips at water line)"
  },
@@ -171,6 +188,7 @@
   "duration": 2,
   "speed": 0,
   "loop": true,
+  "fps": 30,
   "strikes": [],
   "source": "CMU 143_18 seated pose + authored arms and road motion"
  },
@@ -178,6 +196,7 @@
   "duration": 0.8,
   "speed": 0,
   "loop": true,
+  "fps": 30,
   "strikes": [
    {
     "t": 0.5,

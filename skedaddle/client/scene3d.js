@@ -12,8 +12,8 @@ const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const smooth = k => k * k * (3 - 2 * k);
 const damp = (a, b, k, dt) => a + (b - a) * (1 - Math.exp(-k * dt));
 const R = 1.55;                       // boulder radius
-const TOUCH = R + 0.42, REACH = 5.6;   // gap between the centres when caught, and the extra at full time
-const RUN = 5.6, SPRINT = 7.6;
+const TOUCH = R + 0.42, REACH = 5.2;   // gap between the centres when caught, and the extra at full time
+const RUN = 6.8, SPRINT = 9;
 const STATE = { idle: "idle", ready: "ready", run: "run", sprint: "sprint", escape: "cheer", crushed: "fall" };
 
 export function supported() {
@@ -30,7 +30,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   const post = createPost(renderer, phone && !q.has("high") ? { samples: 2, steps: 12, aoSamples: 6, motion: !reduced } : { samples: 4, steps: 22, aoSamples: 12, motion: !reduced });
 
   // ---- light: one sun, ahead of him and a little beyond, so it lights his face, rims the boulder and rakes the ground ----
-  const SUN = new T.Vector3(0.62, 0.62, 0.38).normalize(), sunCol = new T.Color(1.0, 0.80, 0.55);
+  const SUN = new T.Vector3(0.24, 0.64, 0.58).normalize(), sunCol = new T.Color(1.0, 0.80, 0.55);
   const sun = new T.DirectionalLight(sunCol, 17);
   sun.castShadow = true; sun.shadow.mapSize.setScalar(phone && !q.has("high") ? 1536 : 3072);
   Object.assign(sun.shadow.camera, { left: -17, right: 17, top: 19, bottom: -19, near: 1, far: 70 });
@@ -53,7 +53,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   // ---- actors ----
   const boulder = new T.Group(); boulder.rotation.order = "YXZ"; scene.add(boulder);
   const runner = createRunner(scene, s => { onEvent("step", s); if (!reduced) for (let i = 0; i < 3; i++) { dust.puff(runner.group.position.x + (Math.random() - .5) * .25, 0.05, st.z - .1, 0.26, 0.7); chips.throwUp(runner.group.position.x, 0.03, st.z - .1, 2.2, .5); } });
-  const dust = createDust(scene), chips = createChips(scene);
+  const dust = createDust(scene), chips = createChips(scene), airborne = createAir(scene);
 
   async function prepare() {
     resize();
@@ -77,9 +77,9 @@ export function createScene(canvas, { reduced = false } = {}) {
     post.setSize(Math.round(W * dpr), Math.round(H * dpr));
     camera.aspect = W / H;
   }
-  function setStage({ floor, height }) { floorY = floor; rh = height * 1.12; }
+  function setStage({ floor, height }) { floorY = floor; rh = height * (W < H ? 0.98 : 1.05); }
 
-  const gapFor = frac => TOUCH + REACH * clamp(frac, 0, 1), AWAY = TOUCH + REACH + 9;
+  const gapFor = frac => TOUCH + REACH * (W < H ? 0.68 : 1) * clamp(frac, 0, 1), AWAY = TOUCH + REACH + 9;
   const moveBoulder = (to, dur, ease, then) => Object.assign(st.b, { mode: "move", from: st.b.gap, to, t: 0, dur, ease, then });
 
   const camPos = new T.Vector3(), look = new T.Vector3(), up = new T.Vector3(), right = new T.Vector3(), tmp = new T.Vector3();
@@ -93,7 +93,7 @@ export function createScene(canvas, { reduced = false } = {}) {
       log.obj.position.set(pathX(log.z), 0, log.z); log.obj.rotation.y = (Math.random() - .5) * .3;
     }
     if (log.obj.visible) {
-      if (!log.jumped && log.z - st.z < st.v * runner.jumpLead) { log.jumped = true; if (log.z > st.z) runner.once("jump"); }
+      if (!log.jumped && log.z - st.z < st.v * runner.jumpLead) { log.jumped = true; if (log.z > st.z) { runner.once("jump"); onEvent("jump"); } }
       const zb = st.z - st.b.gap;
       if (log.z < zb + R * .8) { log.obj.visible = false; log.next = 4 + Math.random() * 4; dust.ring(log.obj.position, 30); for (let i = 0; i < 26; i++) chips.throwUp(log.obj.position.x + (Math.random() - .5) * 3, .3, log.z, 7, 1.6); onEvent("smash"); }
       else if (log.z < st.z - 34) { log.obj.visible = false; log.next = 3; }
@@ -108,17 +108,18 @@ export function createScene(canvas, { reduced = false } = {}) {
     boulder.rotation.x = st.b.roll;
     jungle && jungle.place(st.z, st.t);
 
+    airborne.t.value = st.t; airborne.at.value.set(x, 0, st.z);
     touch.ball.value.set(boulder.position.x, boulder.position.y, zb, R); touch.feet.value.set(x, st.lift, st.z);
     post.compose.uniforms.ball.value.copy(touch.ball.value);
     const danger = st.b.mode === "chase" ? clamp(1 - (st.b.gap - TOUCH) / REACH, 0, 1) : 0; st.danger = damp(st.danger || 0, danger, 2, 1 / 60);
     // Camera: alongside, turned back enough to keep the boulder in shot. Distance is set so the explorer
     // fills the band the page layout left for them.
     const tall = W < H, fov = camera.fov = (tall ? 46 : 36) + st.fov * 5, tan = Math.tan(fov * Math.PI / 360);
-    const dist = 1.82 * H / (2 * tan * rh), yaw = (tall ? 0.66 : 0.98) - st.danger * 0.10 + st.crane * 0.15;
+    const dist = 1.82 * H / (2 * tan * rh), yaw = (tall ? 1.32 : 1.40) - st.danger * 0.12 + st.crane * 0.15;
     const n = (f, s) => Math.sin(st.t * f + s) * 0.6 + Math.sin(st.t * f * 2.3 + s * 3) * 0.4, sh = reduced ? 0 : 1;
     const run = clamp(st.v / RUN, 0, 1.4) * sh;
     camPos.set(x - Math.sin(yaw) * dist + n(0.7, 1) * 0.06 * sh, 0.98 - st.danger * 0.22 + st.crane * 2 + n(0.9, 4) * 0.05 * sh, st.z + Math.cos(yaw) * dist + n(0.55, 7) * 0.12 * run);
-    camPos.y += Math.abs(Math.sin(st.t * 8.6)) * 0.022 * run;    // the camera operator is running too
+    camPos.y += Math.abs(Math.sin(st.t * 12.6)) * 0.035 * run;    // the camera operator is running too
     if (st.shake) { camPos.x += (Math.random() - .5) * st.shake * 0.07; camPos.y += (Math.random() - .5) * st.shake * 0.07; }
     camPos.y = Math.max(camPos.y, heightAt(camPos.x, camPos.z) + 0.45);
     camera.position.copy(camPos);
@@ -126,13 +127,13 @@ export function createScene(canvas, { reduced = false } = {}) {
     // Slide the picture so the explorer's feet sit on the floor line, without tilting the view.
     camera.clearViewOffset(); camera.updateMatrixWorld();
     tmp.set(x, 0, st.z).project(camera);
-    const dy = floorY - (1 - tmp.y) / 2 * H, dx = W * (tall ? 0.72 : 0.62) - (tmp.x + 1) / 2 * W;
+    const dy = floorY - (1 - tmp.y) / 2 * H, dx = W * (tall ? 0.76 : 0.64) - (tmp.x + 1) / 2 * W;
     camera.setViewOffset(W, H, -dx, -dy, W, H);
 
     // Sun follows, snapped to whole shadow pixels so shadow edges don't crawl.
     const size = 38 / sun.shadow.mapSize.x;
     right.set(0, 1, 0).cross(SUN).normalize(); up.copy(SUN).cross(right);
-    tmp.set(x + 5, 0, st.z - 5);
+    tmp.set(x + 5, 0, st.z - 2);
     const a = tmp.dot(right), b = tmp.dot(up);
     tmp.addScaledVector(right, Math.round(a / size) * size - a).addScaledVector(up, Math.round(b / size) * size - b);
     sun.target.position.copy(tmp); sun.position.copy(tmp).addScaledVector(SUN, 40);
@@ -164,6 +165,8 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (st.shake < 0.003) st.shake = 0;
     st.fov = damp(st.fov, st.vT > RUN * 1.2 ? 1 : 0, 3, dt); st.crane = damp(st.crane, st.craneT, 1.2, dt);
     st.fade += clamp(st.fadeTo - st.fade, -st.fadeSpeed * dt, st.fadeSpeed * dt);
+    // Now and then he looks back at what's coming, and you hear him breathe.
+    if (b.mode === "chase" && (st.glance = (st.glance ?? 2.5) - dt) <= 0) { st.glance = 4 + Math.random() * 3; if (!(log.obj && log.obj.visible)) runner.once("lookback"); onEvent("breath"); }
     updateLog(dt); runner.update(dt, st.v); dust.update(dt); chips.update(dt); jungle && jungle.update(dt, st);
     creatures && creatures.update(dt, st.z, st.v, st.b.mode === "chase", n => onEvent("animal", n));
   }
@@ -261,25 +264,25 @@ function createRunner(scene, onStep) {
     if (cur) cur.fadeOut(fade); cur = a; curName = name; lastT = a.time;
   };
   return {
-    group, jumpLead: 0.4,
+    group, jumpLead: 0.5,
     async load() {
       const [g, meta] = await Promise.all([ASSETS.glb("explorer.glb"), ASSETS.json("explorer.json").catch(() => ({}))]);
       info = meta; group.add(g.scene);
       g.scene.traverse(o => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; o.frustumCulled = false; rim(o.material); } });
       mixer = new T.AnimationMixer(g.scene);
       for (const c of g.animations) actions[c.name] = mixer.clipAction(c);
-      for (const n of ["stumble", "jump", "fall"]) if (actions[n]) { actions[n].setLoop(T.LoopOnce); actions[n].clampWhenFinished = true; }
+      for (const n of ["stumble", "jump", "fall", "lookback"]) if (actions[n]) { actions[n].setLoop(T.LoopOnce); actions[n].clampWhenFinished = true; }
       play("idle", 0);
     },
     setState(s) { one = null; play(STATE[s] || "run", s === "crushed" ? 0.05 : 0.22); },
-    once(name) { if (!actions[name] || one || !/run|sprint/.test(curName)) return; const back = curName; play(name, 0.12); one = { back, left: actions[name].getClip().duration - 0.15 }; },
+    once(name) { if (!actions[name] || one || !/run|sprint/.test(curName)) return; const back = curName; play(name, 0.12); one = { back, end: actions[name].getClip().duration - 0.25 }; },
     reset() { group.visible = true; one = null; },
     update(dt, v) {
       if (!mixer) return;
       const m = info[curName];
-      if (cur && m && m.speed > 0.5) cur.timeScale = clamp(v / m.speed, 0.55, 1.5);
+      if (cur && m && m.speed > 0.5) cur.timeScale = clamp(v / m.speed, 0.55, 1.6);
       mixer.update(dt);
-      if (one && (one.left -= dt) <= 0) { const b = one.back; one = null; play(b, 0.18); }
+      if (one && cur.time >= one.end) { const b = one.back; one = null; play(b, 0.18); }
       if (cur && m && m.strikes && v > 1) {
         const t = cur.time;
         for (const { t: s } of m.strikes) if (t >= lastT ? s > lastT && s <= t : s > lastT || s <= t) onStep(curName === "sprint" ? 1.2 : 1);
@@ -287,6 +290,18 @@ function createRunner(scene, onStep) {
       }
     }
   };
+}
+
+/** Motes in the sunlight and leaves coming down: they drift past close to the lens. */
+function createAir(scene, N = 150) {
+  const geo = new T.BufferGeometry(), seed = new Float32Array(N * 3); for (let i = 0; i < N * 3; i++) seed[i] = Math.random();
+  geo.setAttribute("position", new T.BufferAttribute(seed, 3));
+  const mat = new T.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { t: { value: 0 }, at: { value: new T.Vector3() } },
+    vertexShader: `uniform float t; uniform vec3 at; varying float a, leaf, r; void main(){ vec3 box = vec3(13., 5., 16.); leaf = step(.86, position.x);
+      vec3 p = position * box; p.y -= t * mix(.05, .75, leaf); p.x += sin(t * .9 + position.z * 40.) * mix(.2, .7, leaf); p = mod(p - at, box) + at - box * vec3(.45, 0., .5); p.y = mod(position.y * 5. - t * mix(.05, .75, leaf), 5.);
+      vec4 m = viewMatrix * vec4(p, 1.); r = t * (1.5 + position.y * 3.) + position.x * 50.; a = smoothstep(.6, 2., -m.z) * smoothstep(11., 5., -m.z); gl_Position = projectionMatrix * m; gl_PointSize = projectionMatrix[1][1] * mix(1.7, 34., leaf) * (.6 + position.y) * 4. / -m.z; }`,
+    fragmentShader: `varying float a, leaf, r; void main(){ vec2 q = gl_PointCoord - .5; float c = cos(r), s = sin(r); vec2 k = mat2(c, -s, s, c) * q; k.x /= max(.18, abs(sin(r * .7))) * .5; float l = 1. - smoothstep(.40, .46, length(k)); float d = smoothstep(.5, .1, length(q)); gl_FragColor = leaf > .5 ? vec4(vec3(.42, .30, .08) * (1. + .8 * sin(r)), l * a) : vec4(vec3(3.2, 2.5, 1.5), d * a * .34); if (gl_FragColor.a < .01) discard; }` });
+  const pts = new T.Points(geo, mat); pts.frustumCulled = false; scene.add(pts); return mat.uniforms;
 }
 
 /** Soft dust: lit sprites that swell, drift and fade. */

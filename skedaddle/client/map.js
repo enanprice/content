@@ -1,5 +1,5 @@
-// The expedition map (start and results screens) and the hanging vines, drawn as inline SVG in
-// ink on parchment. Flat and still on purpose: the scene behind does the moving.
+// The expedition map (start and results screens), drawn as inline SVG in
+// fine light ink. Flat and still on purpose: the scene behind does the moving.
 import { ZONES } from "./zones.js";
 import { CONFIG } from "../shared/config.js";
 
@@ -77,40 +77,4 @@ export function drawRoute(svg, { reached = 0, ended = null } = {}) {
   el("circle", { r: 11 }, c);
   el("path", { d: COMPASS }, c);
   const nn = el("text", { y: -15, class: "map-n" }, c); nn.textContent = "N";
-}
-
-/** A vine hanging from the top edge: a wavy stem with leaves. `len` in px, `seed` picks its shape. */
-function vine(len, seed) {
-  const r = rng(seed), svg = el("svg", { class: "vine", viewBox: `-30 0 60 ${len}`, width: 60, height: len, "aria-hidden": "true" });
-  let d = "M0 0", x = 0;
-  const pts = [];
-  for (let y = 0; y < len; y += 18) {
-    const nx = Math.sin(y / 23 + seed) * 7 + (r() - 0.5) * 3;
-    d += `Q${(x + nx) / 2 + (r() - 0.5) * 6} ${y + 9} ${nx.toFixed(1)} ${y + 18}`;
-    x = nx; pts.push({ x: nx, y: y + 18 });
-  }
-  el("path", { d, class: "vine-stem" }, svg);
-  pts.forEach((p, i) => {
-    if (p.y > len - 6) return;
-    const side = i % 2 ? 1 : -1, size = 0.7 + r() * 0.5 - (p.y / len) * 0.3, rot = side * (35 + r() * 30);
-    el("path", { d: "M0 0c4-6 12-7 16-3-4 5-11 7-16 3z", class: i % 3 ? "vine-leaf" : "vine-leaf dark",
-      transform: `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${(side > 0 ? rot : 180 + rot).toFixed(0)}) scale(${size.toFixed(2)})` }, svg);
-  });
-  return svg;
-}
-
-/** Hang vines over a box's top corners (and a short one in between). Idempotent. */
-export function hangVines(box, lengths = [150, 70, 110]) {
-  if (!box || box.querySelector(":scope > .vines")) return;
-  const wrap = document.createElement("div");
-  wrap.className = "vines";
-  wrap.setAttribute("aria-hidden", "true");
-  const spots = ["left", "mid", "right"];
-  lengths.forEach((len, i) => {
-    if (!len) return;
-    const v = vine(len, 3 + i * 7);
-    v.classList.add(`vine-${spots[i]}`);
-    wrap.appendChild(v);
-  });
-  box.prepend(wrap);
 }

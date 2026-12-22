@@ -1,0 +1,386 @@
+{
+ "boulder_roll": {
+  "files": [
+   "boulder_roll.mp3"
+  ],
+  "loop": true,
+  "duration": 11.977,
+  "peakDb": -2.8,
+  "suggestedGain": 0.9,
+  "note": "Hook: grind. Large rock rolling downhill + rockslide rumble + slowed boulder sub. Raise gain and playbackRate (0.9-1.15) as it closes.",
+  "loopStart": 0.1,
+  "loopEnd": 11.87725
+ },
+ "boulder_impact": {
+  "files": [
+   "boulder_impact_1.mp3",
+   "boulder_impact_2.mp3"
+  ],
+  "loop": false,
+  "duration": 2.296,
+  "peakDb": -4.1,
+  "suggestedGain": 1,
+  "note": "Heavy stone dropped on stone, boulder boom under it, debris tail."
+ },
+ "crush": {
+  "files": [
+   "crush.mp3"
+  ],
+  "loop": false,
+  "duration": 3.363,
+  "peakDb": -2.9,
+  "suggestedGain": 1,
+  "note": "Hook: crush. The losing hit: two stone slams, boom, rubble settling. No body or gore sound."
+ },
+ "stone_debris": {
+  "files": [
+   "stone_debris_1.mp3",
+   "stone_debris_2.mp3",
+   "stone_debris_3.mp3"
+  ],
+  "loop": false,
+  "duration": 1.8,
+  "peakDb": -3.0,
+  "suggestedGain": 0.55,
+  "note": "Small rock and dirt fall. Hook: retreat can use it too."
+ },
+ "step_dirt": {
+  "files": [
+   "step_dirt_1.mp3",
+   "step_dirt_2.mp3",
+   "step_dirt_3.mp3",
+   "step_dirt_4.mp3",
+   "step_dirt_5.mp3",
+   "step_dirt_6.mp3"
+  ],
+  "loop": false,
+  "duration": 0.19,
+  "peakDb": -2.7,
+  "suggestedGain": 0.5,
+  "note": "Hook: step (jungle). Real running on dirt, each with a leaf crunch. Randomise file and rate 0.94-1.06."
+ },
+ "step_stone": {
+  "files": [
+   "step_stone_1.mp3",
+   "step_stone_2.mp3",
+   "step_stone_3.mp3",
+   "step_stone_4.mp3",
+   "step_stone_5.mp3",
+   "step_stone_6.mp3"
+  ],
+  "loop": false,
+  "duration": 0.28,
+  "peakDb": -2.7,
+  "suggestedGain": 0.45,
+  "note": "Hook: step (temple, cave). Hard-surface shoe steps, walked not run, trimmed short."
+ },
+ "step_wood": {
+  "files": [
+   "step_wood_1.mp3",
+   "step_wood_2.mp3",
+   "step_wood_3.mp3",
+   "step_wood_4.mp3"
+  ],
+  "loop": false,
+  "duration": 0.27,
+  "peakDb": -3.9,
+  "suggestedGain": 0.45,
+  "note": "Hook: step (bridge). Heavy boots on a wooden floor, walked not run."
+ },
+ "breath_run": {
+  "files": [
+   "breath_run_1.mp3",
+   "breath_run_2.mp3",
+   "breath_run_3.mp3",
+   "breath_run_4.mp3"
+  ],
+  "loop": false,
+  "duration": 1.66,
+  "peakDb": -7.0,
+  "suggestedGain": 0.35,
+  "note": "One in-and-out breath each. A real out-of-breath adult; the voice is male."
+ },
+ "breath_loop": {
+  "files": [
+   "breath_loop.mp3"
+  ],
+  "loop": true,
+  "duration": 4.05,
+  "peakDb": -7.4,
+  "suggestedGain": 0.3,
+  "note": "Same breaths joined, for steady running. Every breath starts and ends in silence.",
+  "loopStart": 0.1,
+  "loopEnd": 3.95
+ },
+ "grunt": {
+  "files": [
+   "grunt_1.mp3",
+   "grunt_2.mp3",
+   "grunt_3.mp3"
+  ],
+  "loop": false,
+  "duration": 0.3,
+  "peakDb": -2.9,
+  "suggestedGain": 0.5,
+  "note": "Short effort sounds for a stumble or jump. Male voice; mild, not pain."
+ },
+ "cloth": {
+  "files": [
+   "cloth_1.mp3",
+   "cloth_2.mp3",
+   "cloth_3.mp3"
+  ],
+  "loop": false,
+  "duration": 0.42,
+  "peakDb": -8.3,
+  "suggestedGain": 0.3,
+  "note": "Heavy fabric rustle for the satchel and jacket. Very quiet under the steps."
+ },
+ "amb_jungle": {
+  "files": [
+   "amb_jungle.mp3"
+  ],
+  "loop": true,
+  "duration": 16.2,
+  "peakDb": -10.9,
+  "suggestedGain": 0.35,
+  "note": "Jungle birds (two takes spread left and right), frogs and soft crickets.",
+  "loopStart": 0.1,
+  "loopEnd": 16.1
+ },
+ "amb_cave": {
+  "files": [
+   "amb_cave.mp3"
+  ],
+  "loop": true,
+  "duration": 14.2,
+  "peakDb": -6.2,
+  "suggestedGain": 0.4,
+  "note": "Real drips placed irregularly with a computed cave echo, over low outdoor wind as the air.",
+  "loopStart": 0.1,
+  "loopEnd": 14.1
+ },
+ "wind_loop": {
+  "files": [
+   "wind_loop.mp3"
+  ],
+  "loop": true,
+  "duration": 13.083,
+  "peakDb": -7.8,
+  "suggestedGain": 0.35,
+  "note": "Steady blowing wind with natural gusts.",
+  "loopStart": 0.1,
+  "loopEnd": 12.98325
+ },
+ "river_loop": {
+  "files": [
+   "river_loop.mp3"
+  ],
+  "loop": true,
+  "duration": 9.324,
+  "peakDb": -3.0,
+  "suggestedGain": 0.5,
+  "note": "Mountain stream + fast river.",
+  "loopStart": 0.1,
+  "loopEnd": 9.22425
+ },
+ "splash": {
+  "files": [
+   "splash_1.mp3",
+   "splash_2.mp3"
+  ],
+  "loop": false,
+  "duration": 1.65,
+  "peakDb": -2.8,
+  "suggestedGain": 0.7,
+  "note": "Man splashing + swimmer, slowed for weight. Built from smaller splashes, not one big plunge."
+ },
+ "swim_stroke": {
+  "files": [
+   "swim_stroke_1.mp3",
+   "swim_stroke_2.mp3",
+   "swim_stroke_3.mp3"
+  ],
+  "loop": false,
+  "duration": 0.95,
+  "peakDb": -5.0,
+  "suggestedGain": 0.5,
+  "note": "Single strokes of a person swimming."
+ },
+ "jeep_loop": {
+  "files": [
+   "jeep_loop.mp3"
+  ],
+  "loop": true,
+  "duration": 8.234,
+  "peakDb": -6.5,
+  "suggestedGain": 0.45,
+  "note": "Land Rover driving at about 35 mph. Vary playbackRate for revs.",
+  "loopStart": 0.1,
+  "loopEnd": 8.13387
+ },
+ "minecart_loop": {
+  "files": [
+   "minecart_loop.mp3"
+  ],
+  "loop": true,
+  "duration": 9.426,
+  "peakDb": -7.1,
+  "suggestedGain": 0.5,
+  "note": "Ore cart rolling + steady rail clicks.",
+  "loopStart": 0.1,
+  "loopEnd": 9.326
+ },
+ "plane_loop": {
+  "files": [
+   "plane_loop.mp3"
+  ],
+  "loop": true,
+  "duration": 10.993,
+  "peakDb": -8.0,
+  "suggestedGain": 0.45,
+  "note": "Biplane in steady flight.",
+  "loopStart": 0.1,
+  "loopEnd": 10.89262
+ },
+ "macaw": {
+  "files": [
+   "macaw_1.mp3",
+   "macaw_2.mp3",
+   "macaw_3.mp3"
+  ],
+  "loop": false,
+  "duration": 1.25,
+  "peakDb": -7.3,
+  "suggestedGain": 0.45,
+  "note": "1 = macaw scream, 2-3 = cockatoo screeches."
+ },
+ "monkey": {
+  "files": [
+   "monkey_1.mp3",
+   "monkey_2.mp3"
+  ],
+  "loop": false,
+  "duration": 2.7,
+  "peakDb": -10.3,
+  "suggestedGain": 0.4,
+  "note": "Excited small monkey."
+ },
+ "bat_squeak": {
+  "files": [
+   "bat_squeak_1.mp3",
+   "bat_squeak_2.mp3"
+  ],
+  "loop": false,
+  "duration": 1.107,
+  "peakDb": -11.4,
+  "suggestedGain": 0.3,
+  "note": "Archive label says bats; pitched up. A sound classifier heard bird, so please check."
+ },
+ "wing_flap": {
+  "files": [
+   "wing_flap_1.mp3",
+   "wing_flap_2.mp3",
+   "wing_flap_3.mp3"
+  ],
+  "loop": false,
+  "duration": 1.4,
+  "peakDb": -2.7,
+  "suggestedGain": 0.5,
+  "note": "Medium bird flapping fast. Use for bats and macaws taking off."
+ },
+ "tree_creak": {
+  "files": [
+   "tree_creak_1.mp3",
+   "tree_creak_2.mp3"
+  ],
+  "loop": false,
+  "duration": 2.05,
+  "peakDb": -4.4,
+  "suggestedGain": 0.5,
+  "note": "Big wood creaks."
+ },
+ "tree_fall": {
+  "files": [
+   "tree_fall.mp3"
+  ],
+  "loop": false,
+  "duration": 4.737,
+  "peakDb": -2.9,
+  "suggestedGain": 0.85,
+  "note": "Built from real wood creaks, splintering, branches and a heavy thud at 2.75 s. Not one recording of a tree."
+ },
+ "cue_right": {
+  "files": [
+   "cue_right.mp3"
+  ],
+  "loop": false,
+  "duration": 1.41,
+  "peakDb": -9.5,
+  "suggestedGain": 0.5,
+  "note": "Hook: chime. Glass bell struck twice, rising a fourth, with a wood tap."
+ },
+ "cue_wrong": {
+  "files": [
+   "cue_wrong.mp3"
+  ],
+  "loop": false,
+  "duration": 1.0,
+  "peakDb": -7.1,
+  "suggestedGain": 0.6,
+  "note": "Hook: nope. Two hollow wood thumps, falling, with a damped gong under them."
+ },
+ "cue_tick": {
+  "files": [
+   "cue_tick.mp3"
+  ],
+  "loop": false,
+  "duration": 0.128,
+  "peakDb": -2.7,
+  "suggestedGain": 0.35,
+  "note": "Hook: tick. One wooden gavel tap."
+ },
+ "cue_go": {
+  "files": [
+   "cue_go.mp3"
+  ],
+  "loop": false,
+  "duration": 0.7,
+  "peakDb": -2.7,
+  "suggestedGain": 0.5,
+  "note": "Hook: go. Deeper wood knock with a small bell."
+ },
+ "cue_escape": {
+  "files": [
+   "cue_escape.mp3"
+  ],
+  "loop": false,
+  "duration": 4.02,
+  "peakDb": -6.8,
+  "suggestedGain": 0.7,
+  "note": "Hook: fanfare. Bongo run-up into a gong hit and four rising bell notes."
+ },
+ "gate_slam": {
+  "files": [
+   "gate_slam.mp3"
+  ],
+  "loop": false,
+  "duration": 1.6,
+  "peakDb": -2.7,
+  "suggestedGain": 0.85,
+  "note": "Hook: gate. Battering ram on a heavy door + stone drop."
+ },
+ "torch_crackle": {
+  "files": [
+   "torch_crackle_1.mp3",
+   "torch_crackle_2.mp3",
+   "torch_crackle_3.mp3",
+   "torch_crackle_4.mp3"
+  ],
+  "loop": false,
+  "duration": 0.15,
+  "peakDb": -2.8,
+  "suggestedGain": 0.2,
+  "note": "Hook: crackle. Campfire pops."
+ }
+}
