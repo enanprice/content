@@ -40,7 +40,7 @@
   ],
   "loop": false,
   "duration": 1.8,
-  "peakDb": -3.0,
+  "peakDb": -3,
   "suggestedGain": 0.55,
   "note": "Small rock and dirt fall. Hook: retreat can use it too."
  },
@@ -96,7 +96,7 @@
   ],
   "loop": false,
   "duration": 1.66,
-  "peakDb": -7.0,
+  "peakDb": -7,
   "suggestedGain": 0.35,
   "note": "One in-and-out breath each. A real out-of-breath adult; the voice is male."
  },
@@ -123,18 +123,6 @@
   "peakDb": -2.9,
   "suggestedGain": 0.5,
   "note": "Short effort sounds for a stumble or jump. Male voice; mild, not pain."
- },
- "cloth": {
-  "files": [
-   "cloth_1.mp3",
-   "cloth_2.mp3",
-   "cloth_3.mp3"
-  ],
-  "loop": false,
-  "duration": 0.42,
-  "peakDb": -8.3,
-  "suggestedGain": 0.3,
-  "note": "Heavy fabric rustle for the satchel and jacket. Very quiet under the steps."
  },
  "amb_jungle": {
   "files": [
@@ -178,7 +166,7 @@
   ],
   "loop": true,
   "duration": 9.324,
-  "peakDb": -3.0,
+  "peakDb": -3,
   "suggestedGain": 0.5,
   "note": "Mountain stream + fast river.",
   "loopStart": 0.1,
@@ -203,7 +191,7 @@
   ],
   "loop": false,
   "duration": 0.95,
-  "peakDb": -5.0,
+  "peakDb": -5,
   "suggestedGain": 0.5,
   "note": "Single strokes of a person swimming."
  },
@@ -237,7 +225,7 @@
   ],
   "loop": true,
   "duration": 10.993,
-  "peakDb": -8.0,
+  "peakDb": -8,
   "suggestedGain": 0.45,
   "note": "Biplane in steady flight.",
   "loopStart": 0.1,
@@ -245,37 +233,13 @@
  },
  "macaw": {
   "files": [
-   "macaw_1.mp3",
-   "macaw_2.mp3",
-   "macaw_3.mp3"
+   "macaw_1.mp3"
   ],
   "loop": false,
   "duration": 1.25,
   "peakDb": -7.3,
   "suggestedGain": 0.45,
   "note": "1 = macaw scream, 2-3 = cockatoo screeches."
- },
- "monkey": {
-  "files": [
-   "monkey_1.mp3",
-   "monkey_2.mp3"
-  ],
-  "loop": false,
-  "duration": 2.7,
-  "peakDb": -10.3,
-  "suggestedGain": 0.4,
-  "note": "Excited small monkey."
- },
- "bat_squeak": {
-  "files": [
-   "bat_squeak_1.mp3",
-   "bat_squeak_2.mp3"
-  ],
-  "loop": false,
-  "duration": 1.107,
-  "peakDb": -11.4,
-  "suggestedGain": 0.3,
-  "note": "Archive label says bats; pitched up. A sound classifier heard bird, so please check."
  },
  "wing_flap": {
   "files": [
@@ -288,17 +252,6 @@
   "peakDb": -2.7,
   "suggestedGain": 0.5,
   "note": "Medium bird flapping fast. Use for bats and macaws taking off."
- },
- "tree_creak": {
-  "files": [
-   "tree_creak_1.mp3",
-   "tree_creak_2.mp3"
-  ],
-  "loop": false,
-  "duration": 2.05,
-  "peakDb": -4.4,
-  "suggestedGain": 0.5,
-  "note": "Big wood creaks."
  },
  "tree_fall": {
   "files": [
@@ -325,7 +278,7 @@
    "cue_wrong.mp3"
   ],
   "loop": false,
-  "duration": 1.0,
+  "duration": 1,
   "peakDb": -7.1,
   "suggestedGain": 0.6,
   "note": "Hook: nope. Two hollow wood thumps, falling, with a damped gong under them."

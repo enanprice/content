@@ -78,15 +78,18 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
 
   const compose = pass(`
     uniform sampler2D tColor, tAir, tDepth; uniform mat4 invProj, invView, prevVP; uniform vec2 airPx; uniform vec3 sunCol, hazeCol, hero, heroBox; uniform vec4 ball; uniform float blurAmt, focus; uniform vec2 size;
+    vec3 worldAt(vec2 uv){ vec4 p = invProj * vec4(vec3(uv, texture2D(tDepth, uv).x) * 2. - 1., 1.); return (invView * vec4(p.xyz / p.w, 1.)).xyz; }
+    /** 0 on the runner and the boulder, 1 on the passing world. */
+    float passing(vec3 W){ return smoothstep(.75, 1.5, length((W - hero) * heroBox)) * smoothstep(ball.w * 1.02, ball.w * 1.12, length(W - ball.xyz)); }
     void main(){
       float d = texture2D(tDepth, vUv).x; vec4 vp = invProj * vec4(vec3(vUv, d) * 2.0 - 1.0, 1.0); vp /= vp.w; float z = -vp.z;
       vec3 col = texture2D(tColor, vUv).rgb;
       #ifdef MOTION
       // Blur along the camera's movement, but leave the runner (who moves with the camera) sharp.
-      vec3 W = (invView * vp).xyz; vec3 h = W - hero; float keep = smoothstep(.75, 1.5, length(h * heroBox)) * smoothstep(ball.w * 1.02, ball.w * 1.12, length(W - ball.xyz));
+      vec3 W = (invView * vp).xyz; float keep = passing(W);
       vec4 pc = prevVP * vec4(W, 1.0); vec2 vel = (vUv - (pc.xy / pc.w * .5 + .5)) * blurAmt * keep;
-      float vl = length(vel); vel *= min(1.0, .035 / max(vl, 1e-5));
-      if (vl > .0008) { float j = ign(gl_FragCoord.xy) - .5; vec3 s = col; for (int i = 0; i < 6; i++) s += min(texture2D(tColor, vUv + vel * ((float(i) + j) / 6.0 - .5)).rgb, vec3(12.)); col = s / 7.0; }
+      float vl = length(vel); vel *= min(1.0, .022 / max(vl, 1e-5));
+      if (vl > .0008) { float j = ign(gl_FragCoord.xy) - .5; vec3 s = col; float k = 1.; for (int i = 0; i < 8; i++) { vec2 o = vUv + vel * ((float(i) + .5 + j) / 8.0 - .5); float f = passing(worldAt(o)); s += min(texture2D(tColor, o).rgb, vec3(12.)) * f; k += f; } col = s / k; }   // never smears him into the scenery
       #endif
       // A touch of lens blur on the far forest, so the explorer stands off it.
       float coc = smoothstep(focus * 1.7, focus * 4.5, z) * 3.2;
@@ -99,7 +102,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       col *= mix(a.g, 1.0, clamp(lum * .35, 0., .55));   // contact shade fades out of direct sun
       col = col * exp(-a.b) + hazeCol * (1.0 - exp(-a.b)) + sunCol * a.r;
       gl_FragColor = vec4(min(col, vec3(60.)), 1.0);
-    }`, { ...shared, tColor: u(main.texture), tAir: u(null), prevVP: u(new Matrix4()), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), heroBox: u(new Vector3(1, .55, .8)), ball: u(new Vector4()), blurAmt: u(0.6), focus: u(6) }, motion ? { MOTION: 1 } : {});
+    }`, { ...shared, tColor: u(main.texture), tAir: u(null), prevVP: u(new Matrix4()), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), heroBox: u(new Vector3(1, .55, .8)), ball: u(new Vector4()), blurAmt: u(0.34), focus: u(6) }, motion ? { MOTION: 1 } : {});
 
   const down = pass(`uniform sampler2D tMap; uniform vec2 px; uniform float first;
     void main(){ vec3 s = vec3(0.); for (int i = 0; i < 4; i++) { vec3 c = texture2D(tMap, vUv + (vec2(i & 1, i >> 1) * 2. - 1.) * px).rgb;
@@ -113,10 +116,16 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
     uniform sampler2D tMap, tBloom; uniform vec2 size; uniform float time, exposure, fade, bloom; uniform vec3 fadeCol;
     vec3 fit(vec3 v){ vec3 a = v * (v + .0245786) - .000090537, b = v * (.983729 * v + .4329510) + .238081; return a / b; }
     vec3 aces(vec3 c){ c = mat3(.59719,.07600,.02840,.35458,.90834,.13383,.04823,.01566,.83777) * c; c = fit(c); return clamp(mat3(1.60475,-.10208,-.00327,-.53108,1.10813,-.07276,-.07367,-.00605,1.07602) * c, 0., 1.); }
+    float lm(vec3 c){ return sqrt(dot(c / (1. + c), vec3(.3, .59, .11))); }
     void main(){
       vec2 q = vUv - .5; vec3 c = texture2D(tMap, vUv).rgb;
-      vec2 px = 1.0 / size; vec3 n = texture2D(tMap, vUv + vec2(px.x, 0.)).rgb + texture2D(tMap, vUv - vec2(px.x, 0.)).rgb + texture2D(tMap, vUv + vec2(0., px.y)).rgb + texture2D(tMap, vUv - vec2(0., px.y)).rgb;
-      c = max(vec3(0.), c + clamp((c - n * .25) * .35, -.12, .12));   // light sharpen
+      vec2 px = 1.0 / size;
+      // Smooth the stair-steps the blur passes leave on outlines (FXAA).
+      { float a = lm(texture2D(tMap, vUv + px * vec2(-1., 1.)).rgb), b = lm(texture2D(tMap, vUv + px).rgb), e = lm(texture2D(tMap, vUv - px).rgb), f = lm(texture2D(tMap, vUv + px * vec2(1., -1.)).rgb), m = lm(c);
+        float lo = min(m, min(min(a, b), min(e, f))), hi = max(m, max(max(a, b), max(e, f)));
+        if (hi - lo > max(.05, hi * .11)) { vec2 g = vec2(e + f - a - b, a + e - b - f); g = clamp(g / (min(abs(g.x), abs(g.y)) + max((a + b + e + f) * .03, .008)), -6., 6.) * px;
+          vec3 s1 = .5 * (texture2D(tMap, vUv - g / 6.).rgb + texture2D(tMap, vUv + g / 6.).rgb), s2 = .5 * s1 + .25 * (texture2D(tMap, vUv - g * .5).rgb + texture2D(tMap, vUv + g * .5).rgb); float t = lm(s2); c = t < lo || t > hi ? s1 : s2; } } vec3 n = texture2D(tMap, vUv + vec2(px.x, 0.)).rgb + texture2D(tMap, vUv - vec2(px.x, 0.)).rgb + texture2D(tMap, vUv + vec2(0., px.y)).rgb + texture2D(tMap, vUv - vec2(0., px.y)).rgb;
+      c = max(vec3(0.), c + clamp((c - n * .25) * .2, -.06, .06));   // light sharpen
       c += texture2D(tBloom, vUv).rgb * bloom;
       c = aces(c * exposure);
       float l = dot(c, vec3(.2126, .7152, .0722));

@@ -5,9 +5,10 @@ import { ASSETS } from "./gl-assets.js";
 import { heightAt } from "./gl-world.js";
 
 /** rear: metres of vehicle behind his hips (that's where the boulder hits). zoom: how much further back the camera sits.
+    tall: changes for a phone held upright (yaw turns the camera further round; reach shortens the boulder's lead).
     back: how far behind the middle he sits; raise: how far off the marked seat.
     lead: how far left of his usual spot he sits on screen, to leave room for what sticks out in front. */
-const RIDES = { jeep: { rear: 1.75, zoom: 1.5, lead: 0.12, bounce: 1 }, cart: { back: 0.5, raise: -0.24, rear: 0.5, zoom: 1.2, lead: 0.1, bounce: 0.35 }, plane: { rear: 3.4, zoom: 2.0, lead: 0.12, bounce: 0.5 }, swim: { rear: 0.9, zoom: 0.92, lead: 0.17, bounce: 0 } };
+const RIDES = { jeep: { rear: 1.75, zoom: 1.4, lead: 0.12, tall: { lead: 0.2, reach: 0.7 }, bounce: 1 }, cart: { back: 0.5, raise: -0.24, rear: 0.5, zoom: 1.2, lead: 0.1, bounce: 0.35 }, plane: { rear: 3.4, zoom: 2.0, lead: 0.12, tall: { lead: 0.26, reach: 0.6, yaw: -0.42 }, bounce: 0.5 }, swim: { rear: 0.9, zoom: 1.02, lead: 0.03, tall: { reach: 0.75, lead: 0.13 }, bounce: 0 } };
 
 export function createRide(scene) {
   const loaded = new Map(), body = new T.Group(), hip = new T.Vector3();
@@ -22,7 +23,7 @@ export function createRide(scene) {
   };
   return {
     load, get rear() { return spec ? spec.rear : 0.42; }, get zoom() { return spec ? spec.zoom : 1; }, /** The box that stays sharp while the world blurs past. */
-    get shield() { return !now ? [1, .55, .8] : spec === RIDES.plane ? [.3, .4, .19] : spec === RIDES.jeep ? [.6, .55, .32] : [.8, .55, .7]; }, get lead() { return spec ? spec.lead : 0; },
+    get shield() { return !now ? [1, .55, .8] : spec === RIDES.plane ? [.3, .4, .19] : spec === RIDES.jeep ? [.6, .55, .32] : [.8, .55, .7]; }, get lead() { return spec ? spec.lead : 0; }, get tall() { return spec && spec.tall || {}; },
     board(name, runner) {
       body.clear(); spec = RIDES[name] || null; now = loaded.get(name) || null; sitY = null;
       runner.mode = !name ? "foot" : name === "swim" ? "swim" : "seat";
@@ -38,7 +39,7 @@ export function createRide(scene) {
     },
     /** Put the vehicle on the ground under him, and him in its seat. */
     place(x, z, him, st) {
-      if (spec === RIDES.swim) { him.position.y += 0.03 + Math.sin(st.t * 2.1) * 0.03; him.rotation.x = -0.17; }   // chest up, head clear of the water
+      if (spec === RIDES.swim) { him.position.y += -0.13 + Math.sin(st.t * 2.1) * 0.03; him.rotation.x = -0.2; }   // chest up, head clear of the water
       if (!now) return;
       body.position.set(x, heightAt(x, z) + y + st.lift, z + (spec.back || 0)); body.rotation.set(pitch + (st.nose || 0), him.rotation.y, roll);
       if (sitY === null) { him.updateMatrixWorld(true); him.getObjectByName("pelvis").getWorldPosition(hip); sitY = hip.y - him.position.y; }

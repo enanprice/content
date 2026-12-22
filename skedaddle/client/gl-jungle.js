@@ -1,7 +1,7 @@
 // The jungle: rainforest path with what's left of a temple beside it. Every piece is a photo scan (assets3d/CREDITS.md).
 import * as T from "./three.js";
 import { mulberry32 } from "../shared/rng.js";
-import { LEN, TAU, pathX, half, verge, ground, canopyShade, scatter, mat, piece, kit, tiles } from "./gl-world.js";
+import { LEN, TAU, pathX, half, verge, ground, pebbles, canopyShade, scatter, mat, piece, kit, tiles } from "./gl-world.js";
 
 /** What's left of a temple beside the path: columns, a broken arch, a carved face, steps, all half swallowed. */
 function ruin(G, rnd, ruins) {
@@ -46,7 +46,7 @@ export function plant(G, rnd, { plants, trunks, rocks, log }, phone, { heightAt 
 
 export async function buildJungle(scene, { phone }) {
   const rnd = mulberry32(20261222), tile = tiles(scene), { G } = tile;
-  await ground(G); canopyShade(G, rnd);
+  await ground(G); canopyShade(G, rnd); pebbles(G, rnd, { colour: 0x4a4032, count: 500 });
   const [plants, trunks, ruins, rocks, logG] = await kit("jungle", ["plants", "trunks", "ruins", "rocks", "log"]);
   plant(G, rnd, { plants, trunks, rocks, log: logG }, phone);
   ruin(G, rnd, ruins);

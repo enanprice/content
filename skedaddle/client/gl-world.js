@@ -20,7 +20,7 @@ export function verge(x, z) {
 
 export const wind = { value: 0 };
 /** Where the boulder and the explorer touch the ground, so the path darkens under them. */
-export const touch = { ball: { value: new T.Vector4(0, 0, 0, 1) }, feet: { value: new T.Vector3() } };
+export const touch = { ball: { value: new T.Vector4(0, 0, 0, 1) }, feet: { value: new T.Vector3() }, lamp: { value: new T.Vector4(0, 1, 0, 0) } };   // lamp: the nearest fire, and how strongly it throws his shadow
 /** Sway in the wind, and glow when the sun is behind the leaf. */
 export function foliage(m, { sway = 1, glow = 0.55, height = 1 } = {}) {
   m.side = T.DoubleSide; m.transparent = false; m.alphaTest = m.alphaTest || 0.4; m.alphaToCoverage = true;
@@ -61,9 +61,9 @@ export async function ground(G, { dir = "jungle/ground/", names = ["path", "verg
   const m = new T.MeshStandardMaterial({ map: pa, normalMap: pn, roughnessMap: pr, roughness: wet, metalness: 0 });
   m.normalScale.setScalar(1.25);
   m.onBeforeCompile = s => {
-    Object.assign(s.uniforms, { ball: touch.ball, feet: touch.feet, va: { value: va }, vn: { value: vn }, vr: { value: vr }, ph: { value: ph }, vh: { value: vh } });
+    Object.assign(s.uniforms, { ball: touch.ball, feet: touch.feet, lamp: touch.lamp, va: { value: va }, vn: { value: vn }, vr: { value: vr }, ph: { value: ph }, vh: { value: vh } });
     s.vertexShader = "attribute float mask; varying float vMask; varying vec2 vG; varying vec3 vW;\n" + s.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvMask = mask; vG = uv; vW = (modelMatrix * vec4(transformed, 1.)).xyz;");
-    s.fragmentShader = "varying float vMask; varying vec2 vG; varying vec3 vW; uniform vec4 ball; uniform vec3 feet; uniform sampler2D va, vn, vr, ph, vh; float gK; vec3 gArm;\n" + s.fragmentShader
+    s.fragmentShader = "varying float vMask; varying vec2 vG; varying vec3 vW; uniform vec4 ball, lamp; uniform vec3 feet; uniform sampler2D va, vn, vr, ph, vh; float gK; vec3 gArm;\n" + s.fragmentShader
       .replace("#include <map_fragment>", `
         vec2 g2 = mat2(.8, -.6, .6, .8) * vG * .37 + .31;
         float big = texture2D(ph, vG * .11).r, hp = texture2D(ph, vG).r, hv = texture2D(vh, vG).r;
@@ -73,7 +73,7 @@ export async function ground(G, { dir = "jungle/ground/", names = ["path", "verg
         gArm = mix(texture2D(roughnessMap, vG).rgb, texture2D(vr, vG).rgb, gK);`)
       .replace("#include <roughnessmap_fragment>", "float roughnessFactor = clamp(gArm.g * mix(.92, 1.05, big) * roughness, .06, 1.);")
       .replace("#include <normal_fragment_maps>", `vec3 mapN = mix(texture2D(normalMap, vG).xyz, texture2D(vn, vG).xyz, gK) * 2. - 1.; mapN.xy *= normalScale; normal = normalize(tbn * mapN);`)
-      .replace("#include <aomap_fragment>", "vec3 tb = ball.xyz - vW; float d2 = dot(tb, tb), sky = 1. - clamp(normalize(tb).y, 0., 1.) * min(1., ball.w * ball.w / d2) * .97; vec2 tf = (feet.xz - vW.xz); sky *= 1. - .45 * exp(-dot(tf, tf) * 7.) * exp(-feet.y * 3.); float core = 1. - .8 * smoothstep(1.05, .15, length(tb.xz)) * step(ball.y, 3.); reflectedLight.directDiffuse *= core; reflectedLight.indirectDiffuse *= gArm.r * sky * core; reflectedLight.indirectSpecular *= gArm.r;");
+      .replace("#include <aomap_fragment>", "vec3 tb = ball.xyz - vW; float d2 = dot(tb, tb), sky = 1. - clamp(normalize(tb).y, 0., 1.) * min(1., ball.w * ball.w / d2) * .97; vec2 tf = (feet.xz - vW.xz); float near = exp(-feet.y * 3.); sky *= 1. - .7 * exp(-dot(tf, tf) * 6.) * near; if (lamp.w > 0.) { vec2 away = normalize(feet.xz - lamp.xz), r = -tf; float al = dot(r, away), side = abs(dot(r, vec2(-away.y, away.x))); float thrown = smoothstep(.16 + max(0., al) * .16, 0., side - .1) * smoothstep(-.25, .1, al) * exp(-max(0., al) * .55); reflectedLight.directDiffuse *= 1. - thrown * lamp.w * near; reflectedLight.indirectDiffuse *= 1. - thrown * lamp.w * .4 * near; } float core = 1. - .8 * smoothstep(1.05, .15, length(tb.xz)) * step(ball.y, 3.); reflectedLight.directDiffuse *= core; reflectedLight.indirectDiffuse *= gArm.r * sky * core; reflectedLight.indirectSpecular *= gArm.r;");
   };
   G.forEach(g => { const mesh = new T.Mesh(geo, m); mesh.receiveShadow = true; g.add(mesh); });
 }
@@ -119,3 +119,15 @@ export const mat = (x, y, z, ry, s, tilt = 0, sy = s) => new T.Matrix4().compose
 
 /** Pick one named piece out of a kit file. */
 export const piece = (g, n) => { const o = g && g.scene.getObjectByName(n); return o ? { scene: o } : null; };
+
+/** Loose stones along the way: small, half-buried, thickest at the edges of the path. */
+export function pebbles(G, rnd, { colour = 0x8a7a66, count = 700, height = verge, map = null } = {}) {
+  const v = new T.Vector3();
+  for (let kind = 0; kind < 3; kind++) {
+    const g = new T.SphereGeometry(1, 10, 7), p = g.attributes.position, a = rnd() * 9;
+    for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i); const k = 1 + .22 * Math.sin(v.x * 2.3 + a) + .16 * Math.sin(v.y * 3.1 - a + v.z * 2) + .06 * Math.sin(v.z * 7 + v.x * 5); p.setXYZ(i, v.x * k, v.y * k * .6, v.z * k * .8); }
+    g.computeVertexNormals();
+    const at = Array.from({ length: Math.round(count / 3) }, () => { const z = rnd() * LEN, side = rnd() < .5 ? -1 : 1, d = rnd() < .3 ? rnd() * 2 : 1.3 + Math.pow(rnd(), 1.6) * 4.2, x = pathX(z) + side * d, s = .012 + Math.pow(rnd(), 5) * .07; return mat(x, height(x, z) + s * .15, z, rnd() * TAU, s); });
+    scatter(G, { scene: new T.Mesh(g, new T.MeshStandardMaterial({ color: new T.Color(colour).multiplyScalar(.8 + kind * .2), roughness: .9, map })) }, at);
+  }
+}

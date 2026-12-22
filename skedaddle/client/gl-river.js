@@ -23,8 +23,8 @@ function water(G) {
       float foamAt(vec2 p){ vec2 b = p - ball.xz, f = p - feet.xz; float n = vn(p * 5. + vec2(0., t * 1.6)) * .6 + vn(p * 13. - t * 1.2) * .4;
         float k = smoothstep(1.0, .0, abs(length(b) - 1.35) - .05) * 1.1 + smoothstep(1.6, .0, abs(b.x)) * smoothstep(-6., -1., b.y) * step(b.y, 0.) * .75;
         k += exp(-dot(f, f) * 1.6) * .8 + smoothstep(.55, .0, abs(f.x)) * smoothstep(-3.6, -.2, f.y) * step(f.y, .1) * .7;
-        return smoothstep(.42, .8, n * k * 1.35); } float foam;\n` + s.fragmentShader
-      .replace("#include <map_fragment>", "foam = foamAt(vW.xz); diffuseColor.rgb = mix(diffuseColor.rgb * (.7 + .6 * vn(vW.xz * .35)), vec3(.46, .52, .49), foam * .9);")
+        return smoothstep(.36, .95, n * k * 1.25) * (.45 + .55 * vn(p * 31. + t)); } float foam;\n` + s.fragmentShader
+      .replace("#include <map_fragment>", "foam = foamAt(vW.xz); diffuseColor.rgb = mix(diffuseColor.rgb * (.7 + .6 * vn(vW.xz * .35)), vec3(.20, .235, .22) * (.55 + .75 * vn(vW.xz * 19. - t)), foam * .85);")
       .replace("#include <roughnessmap_fragment>", "float roughnessFactor = mix(roughness, .8, foam);")
       .replace("#include <normal_fragment_maps>", `{ vec2 e = vec2(.03, 0.); float far = exp(-length(vViewPosition) * .055), h = wave(vW.xz); vec3 n = normalize(vec3((h - wave(vW.xz + e.xy)) * .20 * far, e.x, (h - wave(vW.xz + e.yx)) * .20 * far)); normal = normalize((viewMatrix * vec4(n, 0.)).xyz); }`);
   };

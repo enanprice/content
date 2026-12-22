@@ -6,7 +6,7 @@
 const CUES = {
   step: ["step_dirt"], crackle: ["torch_crackle"], chime: ["cue_right"], crush: ["crush", "boulder_impact"], fanfare: ["cue_escape"],
   gate: ["gate_slam", "stone_debris"], tick: ["cue_tick"], go: ["cue_go"], nope: ["cue_wrong"], retreat: ["stone_debris"],
-  smash: ["tree_fall", "stone_debris"], jump: ["grunt", "cloth"], breath: ["breath_run"], macaw: ["macaw", "wing_flap"], splash: ["splash"], bats: ["bat_squeak", "wing_flap"]
+  smash: ["tree_fall", "stone_debris"], jump: ["grunt"], breath: ["breath_run"], macaw: ["macaw", "wing_flap"], splash: ["splash"], bats: ["wing_flap"]
 };
 /** The bed of sound under each zone, and what he's running on. */
 const BEDS = {

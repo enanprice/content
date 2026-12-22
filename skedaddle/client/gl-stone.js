@@ -2,7 +2,7 @@
 // with holes the sun falls through, and fires that light him as he passes. The near side is open, for the camera.
 import * as T from "./three.js";
 import { mulberry32 } from "../shared/rng.js";
-import { LEN, TAU, pathX, wob, wind, ground, scatter, mat, piece, kit, tiles } from "./gl-world.js";
+import { LEN, TAU, pathX, wob, wind, ground, pebbles, touch, scatter, mat, piece, kit, tiles } from "./gl-world.js";
 
 const H = Math.PI / 2, turn = z => Math.atan2(pathX(z + .5) - pathX(z - .5), 1);
 const floor = (x, z) => .02 * wob(x * 2.1, z);
@@ -36,7 +36,7 @@ function fires(tile, spots, { size = 1, colour = 0xffa868, power = 40 } = {}) {
   const lamps = [0, 1, 2].map(() => { const l = new T.PointLight(colour, power, 13, 2); tile.root.add(l); return l; });
   return z => {
     const near = []; for (let k = -1; k < 2; k++) for (const [x, y, sz] of spots) { const w = sz + (Math.floor(z / LEN) + k) * LEN; near.push([Math.abs(w - z - 1), x, y, w]); }
-    near.sort((a, b) => a[0] - b[0]);
+    near.sort((a, b) => a[0] - b[0]); touch.lamp.value.set(near[0][1], near[0][2], near[0][3], .75 * Math.max(0, 1 - near[0][0] / 9));
     lamps.forEach((l, i) => { const [, x, y, w] = near[i]; l.position.set(x - .25, y + .55 * size, w); l.intensity = power * (.86 + .14 * Math.sin(wind.value * 11 + w) * Math.sin(wind.value * 17.3 + w * 2)); });
   };
 }
@@ -47,10 +47,11 @@ async function hall(scene, { seed, floorTex, wet = 1 }) {
   const all = [temple, cave, mine], find = n => all.map(k => piece(k, n)).find(Boolean);
   /** d: metres to the far side of the path. */
   const put = (n, z, d, { y = 0, ry = -H, s = 1, tilt = 0, sy = s } = {}) => (lots[n] ||= []).push(mat(pathX(z) + d, y, z, ry + turn(z), s, tilt, sy));
+  pebbles(G, rnd, { colour: 0x4d463e, height: floor });
   return { rnd, tile, G, find, put, R: (a, b) => a + rnd() * (b - a), done() { for (const [n, m] of Object.entries(lots)) { const p = find(n); p && scatter(G, p, m); } } };
 }
 const stoneOf = (h, n) => { let m; const p = h.find(n); p && p.scene.traverse(o => { m ||= o.material; }); m = m ? m.clone() : new T.MeshStandardMaterial({ color: 0x4a4038 }); m.side = T.DoubleSide; return m; };
-const rubble = (h, n, from) => { for (let i = 0; i < n; i++) h.put(i % 3 ? "ore_pile" : "stalagmite_b", h.R(0, LEN), from + h.rnd() * 1.2, { s: h.R(.18, .55), ry: h.rnd() * TAU, y: -.02 }); };
+const rubble = (h, n, from, ore = true) => { for (let i = 0; i < n; i++) h.put(ore && i % 3 ? "ore_pile" : "stalagmite_b", h.R(0, LEN), from + h.rnd() * 1.2, { s: h.R(.18, .55), ry: h.rnd() * TAU, y: -.02 }); };
 
 export async function buildTemple(scene) {
   const h = await hall(scene, { seed: 11, floorTex: "temple_floor", wet: .85 }), spots = [];
@@ -67,15 +68,17 @@ export async function buildTemple(scene) {
 }
 
 export async function buildCavern(scene) {
-  const h = await hall(scene, { seed: 23, floorTex: "cave_floor", wet: .42 });
+  const h = await hall(scene, { seed: 23, floorTex: "cave_floor", wet: .6 }), spots = [];
   for (let i = 0; i < 12; i++) {
     const z = i * LEN / 12, a = i % 2 ? "cave_wall_a" : "cave_wall_b", b = i % 2 ? "cave_wall_b" : "cave_wall_a";
     h.put(a, z, 3.9 + h.R(-.3, .7), { s: h.R(.98, 1.1), ry: -H + h.R(-.16, .16) }); h.put(b, z + 2, 3.6 + h.R(0, .5), { y: 4.6, s: 1.08, ry: -H + h.R(-.1, .1), tilt: -.12 });
   }
   for (let i = 0; i < 30; i++) h.put(i % 3 ? "stalagmite_b" : "stalagmite_a", h.R(0, LEN), 2.15 + h.rnd() * 1.5, { s: h.R(.5, 1.5), ry: h.rnd() * TAU });
   for (let i = 0; i < 26; i++) h.put("stalactite_a", h.R(0, LEN), 1.6 + h.rnd() * 2.4, { y: h.R(4.6, 6.6), s: h.R(.6, 1.5), ry: h.rnd() * TAU });
-  rubble(h, 60, 1.9); roof(h.tile, 7, 6, 1.7, stoneOf(h, "cave_wall_a")); h.done();
-  return { ...h.tile, height: floor };
+  for (let i = 0; i < 6; i++) { const z = (i + .5) * LEN / 6 + 2; h.put("lantern_a", z, 2.75, { y: 2.55, s: 1.5 }); spots.push([pathX(z) + 2.75, 2.6, z]); }
+  rubble(h, 60, 1.9, false); roof(h.tile, 7, 6, 1.7, stoneOf(h, "cave_wall_a")); h.done();
+  const light = fires(h.tile, spots, { size: .16, power: 26, colour: 0xffb070 });
+  return { ...h.tile, height: floor, update: (dt, st) => light(st.z) };
 }
 
 export async function buildMine(scene) {

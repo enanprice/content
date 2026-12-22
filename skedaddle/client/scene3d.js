@@ -35,7 +35,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   const SUN = new T.Vector3(), sun = new T.DirectionalLight();
   sun.castShadow = true; sun.shadow.mapSize.setScalar(phone && !q.has("high") ? 1536 : 3072);
   Object.assign(sun.shadow.camera, { left: -17, right: 17, top: 19, bottom: -19, near: 1, far: 70 });
-  sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.025; sun.shadow.radius = 1.5;
+  sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.025; sun.shadow.radius = 2.4;
   scene.add(sun, sun.target);
   const bounce = new T.DirectionalLight();   // light coming back off the path, into faces
   scene.add(bounce, bounce.target);
@@ -43,7 +43,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   function enter(w) {
     const L = w.look, c = post.compose.uniforms;
     ride.board(L.ride || null, runner);
-    worlds.show(w); world = w;
+    worlds.show(w); world = w; touch.lamp.value.w = 0;
     SUN.set(...L.sun[0]).normalize(); sun.color.setRGB(...L.sun[1]); sun.intensity = L.sun[2];
     bounce.color.setRGB(...L.bounce[0]); bounce.intensity = L.bounce[1];
     post.air.uniforms.sunDir.value.copy(SUN); post.air.uniforms.density.value = L.density;
@@ -89,7 +89,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   }
   function setStage({ floor, height }) { floorY = floor; rh = height * (W < H ? 0.98 : 1.05); }
 
-  const gapFor = frac => touchGap() + REACH * (W < H ? 0.68 : 1) * clamp(frac, 0, 1), AWAY = TOUCH + REACH + 9;
+  const gapFor = frac => touchGap() + REACH * (W < H ? 0.68 * (ride.tall.reach ?? 1) : 1) * clamp(frac, 0, 1), AWAY = TOUCH + REACH + 9;
   const moveBoulder = (to, dur, ease, then) => Object.assign(st.b, { mode: "move", from: st.b.gap, to, t: 0, dur, ease, then });
 
   const camPos = new T.Vector3(), look = new T.Vector3(), up = new T.Vector3(), right = new T.Vector3(), tmp = new T.Vector3();
@@ -116,7 +116,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     runner.group.rotation.set(0, Math.atan2(pathX(st.z + 0.6) - pathX(st.z - 0.6), 1.2), 0);
     boulder.position.set(pathX(zb), R - 0.13 + (world && world.bed || 0) + st.b.y + Math.abs(Math.sin(st.b.roll * 2.3)) * 0.035, zb);
     boulder.rotation.x = st.b.roll;
-    if (world) { world.place(st.z); if (world.far) world.far.position.set(camera.position.x, 0, camera.position.z); }
+    if (world) world.place(st.z);
     ride.place(x, st.z, runner.group, st);
 
     airborne.t.value = st.t; airborne.at.value.set(x, 0, st.z);
@@ -126,7 +126,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     // Camera: alongside, turned back enough to keep the boulder in shot. Distance is set so the explorer
     // fills the band the page layout left for them.
     const tall = W < H, fov = camera.fov = (tall ? 46 : 36) + st.fov * 5, tan = Math.tan(fov * Math.PI / 360);
-    const dist = 1.82 * H / (2 * tan * rh) * ride.zoom, yaw = (tall ? 1.32 : 1.40) - st.danger * 0.12 + st.crane * 0.15;
+    const dist = 1.82 * H / (2 * tan * rh) * ride.zoom, yaw = (tall ? 1.32 + (ride.tall.yaw ?? 0) : 1.40) - st.danger * 0.12 + st.crane * 0.15;
     const n = (f, s) => Math.sin(st.t * f + s) * 0.6 + Math.sin(st.t * f * 2.3 + s * 3) * 0.4, sh = reduced ? 0 : 1;
     const run = clamp(st.v / RUN(), 0, 1.4) * sh;
     camPos.set(x - Math.sin(yaw) * dist + n(0.7, 1) * 0.06 * sh, 0.98 - st.danger * 0.22 + st.crane * 2 + n(0.9, 4) * 0.05 * sh, st.z + Math.cos(yaw) * dist + n(0.55, 7) * 0.12 * run);
@@ -134,11 +134,12 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (st.shake) { camPos.x += (Math.random() - .5) * st.shake * 0.07; camPos.y += (Math.random() - .5) * st.shake * 0.07; }
     camPos.y = Math.max(camPos.y, heightAt(camPos.x, camPos.z) + 0.45);
     camera.position.copy(camPos);
+    if (world && world.far) world.far.position.set(camPos.x, 0, camPos.z);
     const follow = st.lift * 0.72; camera.position.y += follow; look.set(x, 1.12 + follow, st.z); camera.lookAt(look); camera.rotateZ(n(0.5, 2) * 0.007 * sh - st.danger * 0.03 * sh);
     // Slide the picture so the explorer's feet sit on the floor line, without tilting the view.
     camera.clearViewOffset(); camera.updateMatrixWorld();
     tmp.set(x, follow, st.z).project(camera);
-    const dy = floorY - (1 - tmp.y) / 2 * H, dx = W * ((tall ? 0.76 : 0.64) - ride.lead) - (tmp.x + 1) / 2 * W;
+    const dy = floorY - (1 - tmp.y) / 2 * H, dx = W * ((tall ? 0.76 : 0.64) - (tall ? ride.tall.lead ?? ride.lead : ride.lead)) - (tmp.x + 1) / 2 * W;
     camera.setViewOffset(W, H, -dx, -dy, W, H);
 
     // Sun follows, snapped to whole shadow pixels so shadow edges don't crawl.

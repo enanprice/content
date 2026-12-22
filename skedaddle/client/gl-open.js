@@ -3,7 +3,7 @@
 import * as T from "./three.js";
 import { ASSETS } from "./gl-assets.js";
 import { mulberry32 } from "../shared/rng.js";
-import { LEN, TAU, pathX, half, ss, wob, ground, foliage, scatter, mat, piece, kit, tiles } from "./gl-world.js";
+import { LEN, TAU, pathX, half, ss, wob, ground, pebbles, foliage, scatter, mat, piece, kit, tiles } from "./gl-world.js";
 
 const flatland = (x, z) => { const d = Math.abs(x - pathX(z)), h = half(z); return ss(h - .3, h + 1.4, d) * (.10 + .09 * wob(x, z)) + ss(6, 40, d) * (x > 0 ? .5 + wob(x * .12, z) * .7 : 0) - .05 * Math.exp(-Math.pow((d - .62) / .2, 2)) + .015 * wob(x * 2.3, z); };
 
@@ -47,6 +47,7 @@ async function country(scene, { phone }, { seed, names, sky, gain, lift, edge, g
   for (let i = 0; i < nr; i++) { const z = R(0, LEN), s = Math.pow(rnd(), 3) * 1.3 + .12, x = pathX(z) + half(z) + edge + Math.pow(rnd(), 1.5) * 26 + s * .6; (stones["rock_" + "abc"[i % 3]] ||= []).push(mat(x, flatland(x, z) - .12 * s, z, rnd() * TAU, s, R(-.2, .2))); }
   for (let i = 0; i < 70; i++) { const z = R(0, LEN), x = pathX(z) + R(-1, 1) * half(z), s = R(.02, .07); (stones["rock_" + "abc"[i % 3]] ||= []).push(mat(x, flatland(x, z), z, rnd() * TAU, s)); }
   for (const [n, m] of Object.entries(stones)) { const p = piece(rocks, n); p && scatter(G, p, m); }
+  pebbles(G, rnd, { colour: 0x6e4e36, count: 900, height: flatland });
   const by = {}, put = (n, x, z, s = 1, ry = rnd() * TAU, dy = -.05) => (by[n] ||= []).push(mat(x, flatland(x, z) + dy, z, ry, s)), out = (z, d) => pathX(z) + half(z) + edge + d;
   for (const [n, count, from, to, a, b] of scenery) for (let i = 0; i < count; i++) { const z = (i + rnd()) * LEN / count; put(n, out(z, from + Math.pow(rnd(), 1.4) * (to - from)), z, R(a, b)); }
   for (const [n, z, d, s, ry] of sets) put(n, out(z, d), z, s, ry, 0);
@@ -79,17 +80,17 @@ function nearRopes(o) {
 
 /** The gorge: a rope bridge strung over a long drop, a wall of cliff beyond it and the mountains behind that. */
 export async function buildGorge(scene, { phone }) {
-  const rnd = mulberry32(1314), tile = tiles(scene), { G } = tile, R = (a, b) => a + rnd() * (b - a), by = {}, RIM = -3.6;
+  const rnd = mulberry32(1314), tile = tiles(scene), { G } = tile, R = (a, b) => a + rnd() * (b - a), by = {}, RIM = 1.2;
   const put = (n, x, y, z, s, ry, tilt = 0) => (by[n] ||= []).push(mat(x, y, z, ry, s, tilt));
   const [far, [open, cliff], albedo, normal] = await Promise.all([horizon(tile.root, "open/valley.webp", 1.4, 10), kit("open", ["open", "cliff"]), ASSETS.tex("open/ground/dry_albedo.webp", { srgb: true }), ASSETS.tex("open/ground/dry_normal.webp")]);
-  for (let i = 0; i < 4; i++) for (let r = 0; r < 3; r++) put("cliff_a", 15 + r * -.8 + R(-.6, .6), RIM - 13.8 - r * 13, (i + .5) * 14 + (r % 2) * 7 % 56, 1.78, -Math.PI / 2 + R(-.08, .08));
-  for (let i = 0; i < 3; i++) put("cliff_a", 40 + R(-4, 6), RIM - 7, (i + R(.2, .8)) * LEN / 3, R(1.5, 2.1), -Math.PI / 2 + R(-.4, .4));
-  const top = new T.PlaneGeometry(70, LEN, 40, 40).rotateX(-Math.PI / 2).translate(49.5, 0, LEN / 2), p = top.attributes.position, uv = top.attributes.uv;
+  for (let i = 0; i < 4; i++) for (let r = 0; r < 3; r++) put("cliff_a", 21 + r * -.8 + R(-.6, .6), RIM - 13.8 - r * 13, (i + .5) * 14 + (r % 2) * 7 % 56, 1.78, -Math.PI / 2 + R(-.08, .08));
+  for (let i = 0; i < 3; i++) put("cliff_a", 52 + R(-4, 6), RIM - 7, (i + R(.2, .8)) * LEN / 3, R(1.5, 2.1), -Math.PI / 2 + R(-.4, .4));
+  const top = new T.PlaneGeometry(70, LEN, 40, 40).rotateX(-Math.PI / 2).translate(55.5, 0, LEN / 2), p = top.attributes.position, uv = top.attributes.uv;
   const rise = (x, z) => RIM + .3 * wob(x * .5, z) + ss(18, 45, x) * 2.5;
   for (let i = 0; i < p.count; i++) { p.setY(i, rise(p.getX(i), p.getZ(i))); uv.setXY(i, p.getX(i) / 4, p.getZ(i) / 4); } top.computeVertexNormals();
   scatter(G, { scene: new T.Mesh(top, new T.MeshStandardMaterial({ map: albedo, normalMap: normal, roughness: .95 })) }, [new T.Matrix4()]);
   for (const [n, c, a, b] of [["acacia_a", 4, 1, 1.5], ["acacia_b", 6, .9, 1.5], ["scrub_a", 22, .7, 1.4], ["scrub_b", 22, .7, 1.4], ["dry_grass_a", phone ? 40 : 90, .8, 1.6], ["dry_grass_b", phone ? 40 : 90, .8, 1.6], ["rock_dry_a", 8, .5, 1.4]])
-    for (let i = 0; i < c; i++) { const z = R(0, LEN), x = 15.6 + Math.pow(rnd(), 1.8) * 30; put(n, x, rise(x, z) - .1, z, R(a, b), rnd() * TAU); }
+    for (let i = 0; i < c; i++) { const z = R(0, LEN), x = 21.6 + Math.pow(rnd(), 1.8) * 30; put(n, x, rise(x, z) - .1, z, R(a, b), rnd() * TAU); }
   // The deck is wide enough for the boulder, which is the bad news.
   const deck = piece(open, "bridge_section_a"), N = 14, wide = new T.Matrix4().makeScale(1.75, 1, 1.02);
   if (deck) nearRopes(deck.scene);

@@ -107,3 +107,7 @@ Boulder, ruins, temple, cave, cliff, termite mound, river rocks, tree trunks, ti
 - LeafSet022 by Lennart Demes (ambientCG), https://ambientcg.com/view?id=LeafSet022, CC0. Changed: leaves repacked into the foliage atlas.
 - LeafSet023 by Lennart Demes (ambientCG), https://ambientcg.com/view?id=LeafSet023, CC0. Changed: leaves repacked into the foliage atlas.
 - Foliage008 by Lennart Demes (ambientCG), https://ambientcg.com/view?id=Foliage008, CC0. Changed: repacked into the foliage atlas.
+
+## Explorer, second version (updates the Explorer section above)
+- Shirt and trousers are now based on `male_casualsuit01`, MakeHuman system assets (https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html), CC0. Changed: split into shirt and trousers, sleeves cut and rolled, cloth re-simulated, recoloured, dirt/sweat/pockets added, re-baked. It replaces the Elvaerwyn shirt and the Mindfront trousers, which are no longer used.
+- Motion: CMU trial 127_07 added (run) and 16_45 no longer used. CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu . Changed: retargeted, joint ranges exaggerated, sped up, looped; swim kick and sit arms/legs are hand-authored.
