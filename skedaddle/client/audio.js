@@ -53,7 +53,7 @@ export function createAudio() {
   }
   function loop(name) {
     const b = buffers[name] && buffers[name][0]; if (!b) return null;
-    const src = ctx.createBufferSource(), g = ctx.createGain(); src.buffer = b; src.loop = true; g.gain.value = 0; src.connect(g).connect(master); src.start();
+    const src = ctx.createBufferSource(), g = ctx.createGain(); src.buffer = b; src.loop = true; src.loopStart = list[name].loopStart || 0; src.loopEnd = list[name].loopEnd || 0; g.gain.value = 0; src.connect(g).connect(master); src.start();
     return { src, g, vol: list[name].suggestedGain, stop() { g.gain.setTargetAtTime(0, ctx.currentTime, 0.3); setTimeout(() => { try { src.stop(); } catch { /* already */ } }, 1500); } };
   }
   function playFile(name, vol = 1, rate = 0.95 + Math.random() * 0.1) {
