@@ -1,0 +1,193 @@
+{
+ "run": {
+  "duration": 0.6667,
+  "speed": 4.372,
+  "loop": true,
+  "strikes": [
+   {
+    "t": 0,
+    "foot": "L"
+   },
+   {
+    "t": 0.341,
+    "foot": "R"
+   }
+  ],
+  "source": "CMU 16_45"
+ },
+ "sprint": {
+  "duration": 0.6,
+  "speed": 5.252,
+  "loop": true,
+  "strikes": [
+   {
+    "t": 0,
+    "foot": "L"
+   },
+   {
+    "t": 0.291,
+    "foot": "R"
+   }
+  ],
+  "source": "CMU 127_08 (1.07x)"
+ },
+ "lookback": {
+  "duration": 2.0667,
+  "speed": 4.231,
+  "loop": true,
+  "strikes": [
+   {
+    "t": 0,
+    "foot": "L"
+   },
+   {
+    "t": 0.353,
+    "foot": "R"
+   },
+   {
+    "t": 0.689,
+    "foot": "L"
+   },
+   {
+    "t": 1.042,
+    "foot": "R"
+   },
+   {
+    "t": 1.378,
+    "foot": "L"
+   },
+   {
+    "t": 1.731,
+    "foot": "R"
+   }
+  ],
+  "source": "CMU 16_45 + authored head/torso turn"
+ },
+ "jump": {
+  "duration": 2.9667,
+  "speed": 3.514,
+  "loop": false,
+  "strikes": [
+   {
+    "t": 0,
+    "foot": "L"
+   },
+   {
+    "t": 0.35,
+    "foot": "R"
+   },
+   {
+    "t": 0.667,
+    "foot": "L"
+   },
+   {
+    "t": 1.433,
+    "foot": "R"
+   },
+   {
+    "t": 1.45,
+    "foot": "L"
+   },
+   {
+    "t": 1.867,
+    "foot": "R"
+   },
+   {
+    "t": 2.283,
+    "foot": "L"
+   },
+   {
+    "t": 2.633,
+    "foot": "R"
+   }
+  ],
+  "source": "CMU 127_25 joined to run"
+ },
+ "stumble": {
+  "duration": 2.0333,
+  "speed": 3.393,
+  "loop": false,
+  "strikes": [
+   {
+    "t": 0,
+    "foot": "L"
+   },
+   {
+    "t": 0.347,
+    "foot": "R"
+   },
+   {
+    "t": 0.612,
+    "foot": "L"
+   },
+   {
+    "t": 0.876,
+    "foot": "R"
+   },
+   {
+    "t": 1.058,
+    "foot": "L"
+   },
+   {
+    "t": 1.356,
+    "foot": "L"
+   },
+   {
+    "t": 1.703,
+    "foot": "R"
+   }
+  ],
+  "source": "CMU 104_13 (1.45x) joined to run"
+ },
+ "idle": {
+  "duration": 5,
+  "speed": 0,
+  "loop": true,
+  "strikes": [],
+  "source": "CMU 77_02 + breathing"
+ },
+ "ready": {
+  "duration": 4.2,
+  "speed": 0,
+  "loop": true,
+  "strikes": [],
+  "source": "CMU 140_07 + breathing"
+ },
+ "fall": {
+  "duration": 2.1667,
+  "speed": 2.396,
+  "loop": false,
+  "strikes": [],
+  "source": "CMU 128_10 joined to run"
+ },
+ "swim": {
+  "duration": 2.0333,
+  "speed": 0,
+  "loop": true,
+  "strikes": [],
+  "source": "CMU 126_10 (origin = hips at water line)"
+ },
+ "sit": {
+  "duration": 2,
+  "speed": 0,
+  "loop": true,
+  "strikes": [],
+  "source": "CMU 143_18 seated pose + authored arms and road motion"
+ },
+ "cheer": {
+  "duration": 0.8,
+  "speed": 0,
+  "loop": true,
+  "strikes": [
+   {
+    "t": 0.5,
+    "foot": "L"
+   },
+   {
+    "t": 0.5,
+    "foot": "R"
+   }
+  ],
+  "source": "CMU 49_02 + authored raised arms"
+ }
+}

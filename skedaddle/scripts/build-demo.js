@@ -4,7 +4,7 @@
 //   npm run build-demo: a server-free demo (dist/demo/). It bundles the questions and their answers into
 //     the page and runs the same rules in the browser, so it is labelled as a demo and is NOT cheat-proof.
 // The Node server never serves dist/, so the answers can't leak from a normal deployment.
-import { mkdirSync, rmSync, readdirSync, copyFileSync, writeFileSync, readFileSync } from "node:fs";
+import { cpSync, mkdirSync, rmSync, readdirSync, copyFileSync, writeFileSync, readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -26,6 +26,8 @@ copyFileSync(join(ROOT, "favicon.svg"), join(OUT, "favicon.svg"));
 // Fonts are self-hosted (scripts/self-host-fonts.py) so players' browsers never contact Google.
 mkdirSync(join(OUT, "fonts"), { recursive: true });
 for (const f of readdirSync(join(ROOT, "fonts"))) copyFileSync(join(ROOT, "fonts", f), join(OUT, "fonts", f));
+// Models, textures and recordings for the 3D scene.
+cpSync(join(ROOT, "assets3d"), join(OUT, "assets3d"), { recursive: true });
 const apiTag = API ? `<meta name="skedaddle-api" content="${API}">\n` : "";
 for (const page of ["index.html", "about.html", "privacy.html"]) {
   const html = brand(readFileSync(join(ROOT, page), "utf8")).replace("<!--SITE-->", siteTags()).replaceAll("%SITE%", SITE);

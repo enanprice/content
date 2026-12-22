@@ -12,7 +12,8 @@ import { londonDate, addDays } from "../shared/date.js";
 import { festive } from "./festive.js";
 import { connect, practice as makePractice } from "./api.js";
 import { drawRoute, hangVines } from "./map.js";
-import { createScene } from "./scene.js";
+import { createScene as createFlat } from "./scene.js";
+import { createScene as createReal, supported as has3d } from "./scene3d.js";
 import { createAudio } from "./audio.js";
 
 export const S = Object.freeze({
@@ -33,7 +34,8 @@ if (festive()) {
   document.body.classList.add("festive");
   for (const el of document.querySelectorAll(".plaque, .chart, .sheet")) el.insertAdjacentHTML("afterbegin", '<i class="snowcap" aria-hidden="true"></i>');
 }
-const scene = createScene($("scene"), { reduced: REDUCED });
+// Real 3D wherever WebGL2 works; the painted 2D chase is the fallback (?flat forces it).
+const scene = (has3d() && !/[?&]flat\b/.test(location.search) ? createReal : createFlat)($("scene"), { reduced: REDUCED });
 let state = S.LOADING;
 const game = {
   daily: null, api: null, mode: "daily", session: null, run: null, q: null,
