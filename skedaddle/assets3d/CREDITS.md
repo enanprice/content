@@ -54,3 +54,7 @@ All CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), licence read f
 - cue_escape.mp3: "R18-17-Fast Bongo Drum", https://archive.org/details/Red_Library_Music; "R28-55-Thumps on Large Hollow Wooden Surface", https://archive.org/details/Red_Library_Impacts; "R05-02-Gong Hit", https://archive.org/details/Red_Library_Music; "BELLHand_Glass bell; medium size_CS_USC", https://archive.org/details/SSE_Library_BELLS. Changed: re-pitched, layered.
 - gate_slam.mp3: "WOODImpt_Battering ram bangs against heavy door_CS_USC", https://archive.org/details/SSE_Library_WOOD; "ROCKCrsh_Heavy stone falling onto stone_CS_USC", https://archive.org/details/SSE_Library_ROCKS; "DIRTMvmt_Falling rock & dirt debris_CS_USC", https://archive.org/details/SSE_Library_DIRT_SAND. Changed: slowed, layered.
 - torch_crackle_1.mp3, torch_crackle_2.mp3, torch_crackle_3.mp3, torch_crackle_4.mp3: "R09-73-Campfire Crackle", https://archive.org/details/Red_Library_Fire. Changed: trimmed.
+
+## Open country (open/)
+- plains: "Rustig Koppie", lake: "Qwantani Late Afternoon", valley: "Drakensberg Solitary Mountain", Poly Haven HDRIs, https://polyhaven.com , CC0. Changed: turned to match the game's sun, cropped, resized.
+- ground: "Red Mud Stones", "Dry Ground Rocks", "Gravelly Sand", Poly Haven, CC0. Changed: resized.

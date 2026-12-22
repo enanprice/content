@@ -77,13 +77,13 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       gl_FragColor = vec4(s / w, c.a); }`, { tMap: u(null), dir: u(new Vector2()) });
 
   const compose = pass(`
-    uniform sampler2D tColor, tAir, tDepth; uniform mat4 invProj, invView, prevVP; uniform vec2 airPx; uniform vec3 sunCol, hazeCol, hero; uniform vec4 ball; uniform float blurAmt, focus; uniform vec2 size;
+    uniform sampler2D tColor, tAir, tDepth; uniform mat4 invProj, invView, prevVP; uniform vec2 airPx; uniform vec3 sunCol, hazeCol, hero, heroBox; uniform vec4 ball; uniform float blurAmt, focus; uniform vec2 size;
     void main(){
       float d = texture2D(tDepth, vUv).x; vec4 vp = invProj * vec4(vec3(vUv, d) * 2.0 - 1.0, 1.0); vp /= vp.w; float z = -vp.z;
       vec3 col = texture2D(tColor, vUv).rgb;
       #ifdef MOTION
       // Blur along the camera's movement, but leave the runner (who moves with the camera) sharp.
-      vec3 W = (invView * vp).xyz; vec3 h = W - hero; float keep = smoothstep(.75, 1.5, length(h * vec3(1., .55, .8))) * smoothstep(ball.w * 1.02, ball.w * 1.12, length(W - ball.xyz));
+      vec3 W = (invView * vp).xyz; vec3 h = W - hero; float keep = smoothstep(.75, 1.5, length(h * heroBox)) * smoothstep(ball.w * 1.02, ball.w * 1.12, length(W - ball.xyz));
       vec4 pc = prevVP * vec4(W, 1.0); vec2 vel = (vUv - (pc.xy / pc.w * .5 + .5)) * blurAmt * keep;
       float vl = length(vel); vel *= min(1.0, .035 / max(vl, 1e-5));
       if (vl > .0008) { float j = ign(gl_FragCoord.xy) - .5; vec3 s = col; for (int i = 0; i < 6; i++) s += min(texture2D(tColor, vUv + vel * ((float(i) + j) / 6.0 - .5)).rgb, vec3(12.)); col = s / 7.0; }
@@ -99,7 +99,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       col *= mix(a.g, 1.0, clamp(lum * .35, 0., .55));   // contact shade fades out of direct sun
       col = col * exp(-a.b) + hazeCol * (1.0 - exp(-a.b)) + sunCol * a.r;
       gl_FragColor = vec4(min(col, vec3(60.)), 1.0);
-    }`, { ...shared, tColor: u(main.texture), tAir: u(null), prevVP: u(new Matrix4()), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), ball: u(new Vector4()), blurAmt: u(0.6), focus: u(6) }, motion ? { MOTION: 1 } : {});
+    }`, { ...shared, tColor: u(main.texture), tAir: u(null), prevVP: u(new Matrix4()), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), heroBox: u(new Vector3(1, .55, .8)), ball: u(new Vector4()), blurAmt: u(0.6), focus: u(6) }, motion ? { MOTION: 1 } : {});
 
   const down = pass(`uniform sampler2D tMap; uniform vec2 px; uniform float first;
     void main(){ vec3 s = vec3(0.); for (int i = 0; i < 4; i++) { vec3 c = texture2D(tMap, vUv + (vec2(i & 1, i >> 1) * 2. - 1.) * px).rgb;

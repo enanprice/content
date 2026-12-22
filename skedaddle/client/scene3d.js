@@ -42,16 +42,16 @@ export function createScene(canvas, { reduced = false } = {}) {
   /** Step into a zone that has loaded: its light, air and footing. */
   function enter(w) {
     const L = w.look, c = post.compose.uniforms;
+    ride.board(L.ride || null, runner);
     worlds.show(w); world = w;
     SUN.set(...L.sun[0]).normalize(); sun.color.setRGB(...L.sun[1]); sun.intensity = L.sun[2];
     bounce.color.setRGB(...L.bounce[0]); bounce.intensity = L.bounce[1];
     post.air.uniforms.sunDir.value.copy(SUN); post.air.uniforms.density.value = L.density;
     c.sunCol.value.copy(sun.color).multiplyScalar(L.beams); c.hazeCol.value.setRGB(...L.haze); post.final.uniforms.exposure.value = L.exposure;
     scene.environment = w.env; scene.environmentIntensity = L.env; scene.background = w.sky; scene.backgroundIntensity = L.skyGain ?? 1; scene.backgroundBlurriness = L.skyBlur ?? 0;
-    dust.colour(...L.dust); chips.colour(L.clods); airborne.leaves.value = L.leaves ? 1 : 0;
+    dust.colour(...L.dust); chips.colour(L.clods); rimGain.value = L.rim ?? 1; post.compose.uniforms.heroBox.value.set(...ride.shield); airborne.leaves.value = L.leaves ? 1 : 0;
     if (log.obj) { scene.remove(log.obj); log.obj = null; } log.next = 3; creatures && creatures.clear();
     if (w.mirror) { w.mirror.envMap = w.env; w.mirror.envMapIntensity = 2.6; }
-    ride.board(L.ride || null, runner);
   }
   let W = 390, H = 664, floorY = 520, rh = 190, dpr = 1, maxDpr = q.has("dpr") ? +q.get("dpr") : phone ? 1.5 : 1.5;
   let onEvent = () => {}, world = null, creatures = null, ready = false, contextLost = false;
@@ -116,7 +116,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     runner.group.rotation.set(0, Math.atan2(pathX(st.z + 0.6) - pathX(st.z - 0.6), 1.2), 0);
     boulder.position.set(pathX(zb), R - 0.13 + (world && world.bed || 0) + st.b.y + Math.abs(Math.sin(st.b.roll * 2.3)) * 0.035, zb);
     boulder.rotation.x = st.b.roll;
-    world && world.place(st.z, st.t);
+    if (world) { world.place(st.z); if (world.far) world.far.position.set(camera.position.x, 0, camera.position.z); }
     ride.place(x, st.z, runner.group, st);
 
     airborne.t.value = st.t; airborne.at.value.set(x, 0, st.z);
@@ -196,7 +196,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   async function travel(round) {
     st.round = round; const id = ZONES[zoneIndex(round)].id;
     if (!ready || worlds.is(id)) return;
-    try { const [w] = await Promise.all([worlds.load(id), ride.load(lookFor(id).ride)]); if (st.round === round) { enter(w); ahead(); } } catch { /* stay in the zone we have */ }
+    try { const [w] = await Promise.all([worlds.load(id), ride.load(lookFor(id).ride)]); if (st.round === round) { enter(w); ahead(); } } catch (e) { console.error(e); }   // stay in the zone we have
   }
   /** Fetch the next zone while this one plays. */
   function ahead() { const n = ZONES[zoneIndex(st.round) + 1]; if (n) { worlds.load(n.id).catch(() => {}); ride.load(lookFor(n.id).ride).catch(() => {}); } }
@@ -267,9 +267,10 @@ export function createScene(canvas, { reduced = false } = {}) {
 }
 
 /** A warm edge where the sun wraps round him, so he stands off the forest. */
+const rimGain = { value: 1 };
 function rim(m) {
-  m.onBeforeCompile = s => { s.fragmentShader = s.fragmentShader.replace("#include <opaque_fragment>", `
-    { float f = pow(1. - max(0., dot(normal, normalize(vViewPosition))), 3.2); vec3 L = directionalLights[0].direction; outgoingLight += diffuseColor.rgb * directionalLights[0].color * f * (.03 + .13 * max(0., dot(normal, L) * .6 + .4)); }
+  m.onBeforeCompile = s => { s.uniforms.rimGain = rimGain; s.fragmentShader = "uniform float rimGain;\n" + s.fragmentShader; s.fragmentShader = s.fragmentShader.replace("#include <opaque_fragment>", `
+    { float f = pow(1. - max(0., dot(normal, normalize(vViewPosition))), 3.2); vec3 L = directionalLights[0].direction; outgoingLight += diffuseColor.rgb * directionalLights[0].color * rimGain * f * (.03 + .13 * max(0., dot(normal, L) * .6 + .4)); }
     #include <opaque_fragment>`); };
 }
 

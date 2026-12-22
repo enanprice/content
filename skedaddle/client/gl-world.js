@@ -22,7 +22,7 @@ export const wind = { value: 0 };
 /** Where the boulder and the explorer touch the ground, so the path darkens under them. */
 export const touch = { ball: { value: new T.Vector4(0, 0, 0, 1) }, feet: { value: new T.Vector3() } };
 /** Sway in the wind, and glow when the sun is behind the leaf. */
-function foliage(m, { sway = 1, glow = 0.55, height = 1 } = {}) {
+export function foliage(m, { sway = 1, glow = 0.55, height = 1 } = {}) {
   m.side = T.DoubleSide; m.transparent = false; m.alphaTest = m.alphaTest || 0.4; m.alphaToCoverage = true;
   const vert = s => { s.uniforms.wind = wind; s.vertexShader = "uniform float wind;\n" + s.vertexShader.replace("#include <begin_vertex>", `#include <begin_vertex>
     { vec3 o = vec3(0.); 
@@ -47,14 +47,14 @@ function foliage(m, { sway = 1, glow = 0.55, height = 1 } = {}) {
 }
 
 /** Two scanned surfaces blended along the path. `dir` holds {path,verge}_{albedo,normal,arm,height}.webp; `wet` lowers the roughness. */
-export async function ground(G, { dir = "jungle/ground/", height = verge, wet = 1, edge = 0 } = {}) {
+export async function ground(G, { dir = "jungle/ground/", names = ["path", "verge"], height = verge, wet = 1, edge = 0, reach = 22, flat = 1.7, heights = true, scale = 2.8 } = {}) {
   const t = n => ASSETS.tex(`${dir}${n}.webp`, { srgb: n.endsWith("albedo"), aniso: 12 });
-  const [pa, pn, pr, ph, va, vn, vr, vh] = await Promise.all(["path_albedo", "path_normal", "path_arm", "path_height", "verge_albedo", "verge_normal", "verge_arm", "verge_height"].map(t));
+  const [pa, pn, pr, ph, va, vn, vr, vh] = await Promise.all(names.flatMap(n => ["albedo", "normal", "arm", "height"].map(k => t(`${n}_${heights || k !== "height" ? k : "arm"}`))));
   const NX = 150, NZ = 160, WD = 44, geo = new T.PlaneGeometry(WD, LEN, NX, NZ).rotateX(-Math.PI / 2).translate(0, 0, LEN / 2);
   const p = geo.attributes.position, mask = new Float32Array(p.count), uv = geo.attributes.uv;
   for (let i = 0; i < p.count; i++) {
-    let x = p.getX(i); const z = p.getZ(i); x = Math.sign(x) * Math.pow(Math.abs(x) / 22, 1.7) * 22;   // finer near the path
-    p.setX(i, x); p.setY(i, height(x, z)); uv.setXY(i, x / 2.8, z / 2.8);
+    let x = p.getX(i); const z = p.getZ(i); x = Math.sign(x) * Math.pow(Math.abs(x) / 22, flat) * reach;   // finer near the path
+    p.setX(i, x); p.setY(i, height(x, z)); uv.setXY(i, x / scale, z / scale);
     mask[i] = ss(half(z) + edge - .75, half(z) + edge + .7, Math.abs(x - pathX(z)) + wob(x * 3, z) * .35);
   }
   geo.setAttribute("mask", new T.BufferAttribute(mask, 1)); geo.computeVertexNormals();
@@ -95,7 +95,7 @@ export function canopyShade(G, rnd) {
 export const kit = (dir, names) => Promise.all(names.map(n => ASSETS.glb(`${dir}/${n}.glb`).catch(() => null)));
 /** Three tiles in one group, so a whole zone can be shown or hidden at once. */
 export function tiles(scene) {
-  const root = new T.Group(); scene.add(root);
+  const root = new T.Group(); root.visible = false; scene.add(root);   // stays hidden while it's being built
   const G = [0, 1, 2].map(() => { const g = new T.Group(); root.add(g); return g; });
   return { root, G, place(z) { const m0 = Math.floor((z + 16) / LEN); G.forEach((g, i) => { const k = m0 - ((m0 - i) % 3 + 3) % 3; g.position.z = k * LEN; }); } };
 }

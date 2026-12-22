@@ -5,12 +5,21 @@ import { ASSETS } from "./gl-assets.js";
 import { course, verge, wind } from "./gl-world.js";
 import { buildJungle } from "./gl-jungle.js";
 import { buildRiver } from "./gl-river.js";
+import { buildTemple, buildCavern, buildMine } from "./gl-stone.js";
+import { buildPlains, buildAirstrip } from "./gl-open.js";
 
 /** sun: [direction, colour, strength]; haze: air colour; density: how thick the beams are. speed is m/s. */
 const DAY = { sun: [[0.24, 0.64, 0.58], [1, 0.80, 0.55], 17], bounce: [[0.95, 0.86, 0.66], 1.3], haze: [0.22, 0.36, 0.34], density: 0.0042, beams: 30, exposure: 0.92, env: 1.25, sky: "jungle/sky.hdr", skyGain: 0.55, skyBlur: 0.35, dust: [0.93, 0.735, 0.495], clods: 0x4a3423 };
+/** Indoors: daylight only where the roof has gone, firelight for the rest. room: [light from above, light from below]. */
+const INDOORS = { ...DAY, sky: null, skyGain: 1, skyBlur: 0, bounce: [[1, 0.62, 0.34], 0.55], env: 1, density: 0.012, exposure: 1.1, rim: 0.12 };
 export const LOOKS = {
+  temple: { ...INDOORS, build: buildTemple, speed: 6.8, sun: [DAY.sun[0], [1, 0.82, 0.58], 26], beams: 26, haze: [0.13, 0.10, 0.07], room: [[0.42, 0.40, 0.38], [0.30, 0.20, 0.13]], dust: [0.7, 0.55, 0.4], clods: 0x5b4a38 },
+  cavern: { ...INDOORS, build: buildCavern, speed: 6.8, sun: [DAY.sun[0], [0.72, 0.90, 1], 24], beams: 24, haze: [0.06, 0.10, 0.12], room: [[0.42, 0.56, 0.64], [0.24, 0.25, 0.25]], bounce: [[0.7, 0.85, 1], 0.6], dust: [0.5, 0.55, 0.58], clods: 0x43413e },
+  mine: { ...INDOORS, build: buildMine, ride: "cart", speed: 11, sun: [DAY.sun[0], [1, 0.84, 0.62], 20], beams: 20, haze: [0.09, 0.065, 0.045], room: [[0.62, 0.55, 0.50], [0.52, 0.36, 0.22]], dust: [0.6, 0.48, 0.36], clods: 0x3a332c },
   jungle: { ...DAY, build: buildJungle, animals: true, leaves: true, speed: 6.8 },
-  river: { ...DAY, build: buildRiver, ride: "swim", leaves: true, speed: 2.7, dust: [1.5, 1.65, 1.6], clods: 0xcfdcd6, haze: [0.24, 0.38, 0.38] }
+  river: { ...DAY, build: buildRiver, ride: "swim", leaves: true, speed: 2.7, dust: [1.5, 1.65, 1.6], clods: 0xcfdcd6, haze: [0.24, 0.38, 0.38] },
+  jeep: { ...DAY, build: buildPlains, ride: "jeep", speed: 14, sky: "open/plains.hdr", sun: [[0.24, 0.42, 0.58], [1, 0.86, 0.66], 15], haze: [0.42, 0.55, 0.75], density: 0.0012, beams: 14, env: 0.8, bounce: [[1, 0.72, 0.5], 3.2], dust: [1.05, 0.62, 0.40], clods: 0x6b3a22 },
+  airstrip: { ...DAY, build: buildAirstrip, ride: "plane", speed: 15, sky: "open/lake.hdr", sun: [[0.24, 0.30, 0.58], [1, 0.78, 0.52], 15], haze: [0.60, 0.62, 0.62], density: 0.0014, beams: 16, env: 0.9, bounce: [[1, 0.8, 0.6], 3.0], dust: [1.15, 0.88, 0.62], clods: 0x7a5a3c }
 };
 export const lookFor = id => LOOKS[id] || LOOKS.jungle;
 
@@ -25,14 +34,14 @@ export function createWorlds(renderer, scene, opts) {
       const room = new T.Scene(), geo = new T.SphereGeometry(10, 24, 16), c = new Float32Array(geo.attributes.position.count * 3), [up, down] = L.room;
       for (let i = 0; i < c.length / 3; i++) { const k = geo.attributes.position.getY(i) / 20 + 0.5; for (let j = 0; j < 3; j++) c[i * 3 + j] = down[j] + (up[j] - down[j]) * k; }
       geo.setAttribute("color", new T.BufferAttribute(c, 3)); room.add(new T.Mesh(geo, new T.MeshBasicMaterial({ vertexColors: true, side: T.BackSide, toneMapped: false })));
-      e = { env: pm.fromScene(room, 0.04).texture, sky: new T.Color(...L.haze) };
+      e = { env: pm.fromScene(room, 0.04).texture, sky: new T.Color(...L.haze).multiplyScalar(.5) };
     }
     envs.set(k, e); return e;
   }
   const key = id => LOOKS[id] ? id : "jungle";
   const load = id => {
     id = key(id);
-    if (!built.has(id)) built.set(id, (async () => { const L = LOOKS[id], [e, w] = await Promise.all([light(L), L.build(scene, opts)]); w.root.visible = false; return Object.assign(w, e, { id, look: L, height: w.height || verge }); })());
+    if (!built.has(id)) built.set(id, (async () => { const L = LOOKS[id], [e, w] = await Promise.all([light(L), L.build(scene, opts)]); return Object.assign(w, e, { id, look: L, height: w.height || verge }); })());
     built.get(id).catch(() => built.delete(id));   // a dropped download can be tried again
     return built.get(id);
   };
