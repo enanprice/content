@@ -1,7 +1,7 @@
 // The river: he swims for it, and the boulder comes rolling along the bed behind him with the water piling up in front.
 import * as T from "./three.js";
 import { mulberry32 } from "../shared/rng.js";
-import { LEN, pathX, half, ss, wob, wind, touch, ground, canopyShade, kit, tiles } from "./gl-world.js";
+import { LEN, pathX, half, ss, wob, wind, touch, ground, canopyShade, forestWall, kit, tiles } from "./gl-world.js";
 import { plant } from "./gl-jungle.js";
 
 const BANK = 4.2, BED = -0.95;
@@ -38,7 +38,7 @@ export async function buildRiver(scene, { phone }) {
   await ground(G, { height, edge: 5.2, wet: .7 }); canopyShade(G, rnd); const mirror = water(G);
   const [plants, trunks, rocks, log] = await kit("jungle", ["plants", "trunks", "rocks", "log"]);
   plant(G, rnd, { plants, trunks, rocks, log }, phone, { heightAt: height, bank: BANK - .4 });
-  return { ...tile, height, bed: BED, mirror,
+  return { ...tile, far: await forestWall(tile.root), height, bed: BED, mirror,
     /** Spray off the front of the boulder and from his arms. */
     update(dt, st, { dust, chips, boulder }) {
       const b = boulder.position; if (st.v < .5) return;

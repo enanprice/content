@@ -57,14 +57,14 @@
    "role": "grey-green scrub",
    "tris": 240,
    "size": [
-    2.56,
-    1.4,
-    2.99
+    1.71,
+    1.7,
+    1.97
    ],
    "min": [
-    -1.44,
-    -0.26,
-    -1.73
+    -0.85,
+    -0.23,
+    -0.85
    ],
    "notes": ""
   },
@@ -72,16 +72,16 @@
    "file": "open.glb",
    "node": "scrub_b",
    "role": "leafy scrub",
-   "tris": 216,
+   "tris": 200,
    "size": [
-    2.38,
-    1.06,
-    2.03
+    1.54,
+    1.36,
+    1.76
    ],
    "min": [
-    -1.21,
-    -0.17,
-    -1.11
+    -0.78,
+    -0.05,
+    -0.91
    ],
    "notes": ""
   },
@@ -89,16 +89,16 @@
    "file": "open.glb",
    "node": "thorn_a",
    "role": "small thorn bush",
-   "tris": 144,
+   "tris": 136,
    "size": [
-    1.51,
-    0.92,
-    1.9
+    1.26,
+    0.94,
+    1.22
    ],
    "min": [
-    -0.58,
-    -0.26,
-    -1.01
+    -0.68,
+    -0.1,
+    -0.64
    ],
    "notes": ""
   },
@@ -106,16 +106,16 @@
    "file": "open.glb",
    "node": "acacia_a",
    "role": "umbrella acacia, 6.4 m",
-   "tris": 2048,
+   "tris": 4024,
    "size": [
-    9.73,
-    6.53,
-    9
+    9.79,
+    6.97,
+    9.38
    ],
    "min": [
-    -5.54,
+    -5.52,
     -0.15,
-    -4.67
+    -4.78
    ],
    "notes": ""
   },
@@ -123,16 +123,16 @@
    "file": "open.glb",
    "node": "acacia_b",
    "role": "young acacia, 4.6 m",
-   "tris": 1688,
+   "tris": 3344,
    "size": [
-    6.28,
-    4.78,
-    6.82
+    6.52,
+    5.28,
+    6.57
    ],
    "min": [
-    -2.83,
+    -2.86,
     -0.15,
-    -3.77
+    -3.62
    ],
    "notes": ""
   },
@@ -292,17 +292,17 @@
   {
    "file": "cliff.glb",
    "node": "cliff_a",
-   "role": "gorge wall section, repeat every 7.8 m along X, flat top at y=8.1",
-   "tris": 6000,
+   "role": "gorge wall section with ragged ends, repeat every 7 m along X",
+   "tris": 5998,
    "size": [
-    8.06,
-    8.41,
-    2.22
+    9.01,
+    8.73,
+    2.13
    ],
    "min": [
-    -4.03,
+    -4.29,
     -0.3,
-    -1.57
+    -1.58
    ],
    "notes": ""
   },
@@ -320,6 +320,40 @@
     -0.94,
     -0.12,
     -0.95
+   ],
+   "notes": ""
+  },
+  {
+   "file": "cliff.glb",
+   "node": "mesa_a",
+   "role": "free-standing double butte with talus skirt",
+   "tris": 4184,
+   "size": [
+    17.23,
+    7.59,
+    11.24
+   ],
+   "min": [
+    -8.6,
+    -0.3,
+    -5.64
+   ],
+   "notes": ""
+  },
+  {
+   "file": "cliff.glb",
+   "node": "mesa_b",
+   "role": "tall free-standing butte with talus skirt",
+   "tris": 2984,
+   "size": [
+    12.45,
+    9.09,
+    10
+   ],
+   "min": [
+    -6.2,
+    -0.3,
+    -5.01
    ],
    "notes": ""
   }

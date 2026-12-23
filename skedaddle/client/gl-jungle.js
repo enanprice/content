@@ -1,7 +1,7 @@
 // The jungle: rainforest path with what's left of a temple beside it. Every piece is a photo scan (assets3d/CREDITS.md).
 import * as T from "./three.js";
 import { mulberry32 } from "../shared/rng.js";
-import { LEN, TAU, pathX, half, verge, ground, pebbles, canopyShade, scatter, mat, piece, kit, tiles } from "./gl-world.js";
+import { LEN, TAU, pathX, half, verge, ground, pebbles, canopyShade, forestWall, scatter, mat, piece, kit, tiles } from "./gl-world.js";
 
 /** What's left of a temple beside the path: columns, a broken arch, a carved face, steps, all half swallowed. */
 function ruin(G, rnd, ruins) {
@@ -50,5 +50,5 @@ export async function buildJungle(scene, { phone }) {
   const [plants, trunks, ruins, rocks, logG] = await kit("jungle", ["plants", "trunks", "ruins", "rocks", "log"]);
   plant(G, rnd, { plants, trunks, rocks, log: logG }, phone);
   ruin(G, rnd, ruins);
-  return { ...tile, log: logG && (() => { const g = new T.Group(); g.add(logG.scene.clone(true)); g.scale.setScalar(1.05); g.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); return g; }) };
+  return { ...tile, far: await forestWall(tile.root), log: logG && (() => { const g = new T.Group(); g.add(logG.scene.clone(true)); g.scale.setScalar(1.05); g.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); return g; }) };
 }

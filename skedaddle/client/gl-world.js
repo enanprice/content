@@ -131,3 +131,10 @@ export function pebbles(G, rnd, { colour = 0x8a7a66, count = 700, height = verge
     scatter(G, { scene: new T.Mesh(g, new T.MeshStandardMaterial({ color: new T.Color(colour).multiplyScalar(.8 + kind * .2), roughness: .9, map })) }, at);
   }
 }
+
+/** The forest beyond the forest: a soft, out-of-focus wall that moves with the camera, so no gap shows empty air. */
+export async function forestWall(root) {
+  const map = await ASSETS.tex("jungle/backdrop.webp", { srgb: true }); map.repeat.set(1.5, 1);
+  const geo = new T.CylinderGeometry(48, 48, 30, 40, 1, true, 0, Math.PI), m = new T.Mesh(geo, new T.MeshBasicMaterial({ map, side: T.BackSide }));
+  m.position.y = 12; m.frustumCulled = false; const g = new T.Group(); g.add(m); root.add(g); return g;
+}

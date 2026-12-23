@@ -119,3 +119,4 @@ Licences as recorded in the Objaverse 1.0 metadata for each Sketchfab page. CC B
 - plane.glb: "Boeing Stearman PT.17" by helijah, https://sketchfab.com/3d-models/3ccea297db744ba4aee10ef3f5289bf2 , CC BY 4.0. Changed: insignia, gauges and glass removed, wingspan shortened, decimated, re-unwrapped, repainted and weathered.
 - Rust, mud and wood detail: "Rusty Metal 02", "Rust Coarse 01", "Brown Mud Dry", "Weathered Planks", Poly Haven, https://polyhaven.com , CC0.
 - Later edits to the same sources: face, brows, lips and eyes repainted; boots and trouser hems reshaped; clips sit_jeep, sit_cart and sit_plane authored on CMU 143_18; swim re-posed on CMU 126_10.
+- Mossy Forest by Greg Zaal, https://polyhaven.com/a/mossy_forest, CC0. Changed: cropped, blurred and regraded as jungle/backdrop.webp.

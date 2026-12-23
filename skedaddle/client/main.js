@@ -795,7 +795,7 @@ function frame(now) {
   const dt = Math.min(0.05, raw);
   last = now;
   // If the device can't keep up (a third of frames dropped), render the scene at a lower scale.
-  if (document.visibilityState === "visible" && raw < 0.2) { frames++; if (raw > 0.021) slow++; }
+  if (document.visibilityState === "visible" && raw < 1) { frames++; if (raw > 0.021) slow++; }
   if (frames >= 120) { if (slow > 40 && scene.degrade()) measureStage(); frames = slow = 0; }
   if (state === S.QUESTION_ACTIVE || state === S.ANSWER_PENDING) {
     const rem = Math.max(0, game.deadline - now);

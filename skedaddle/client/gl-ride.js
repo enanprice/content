@@ -8,7 +8,7 @@ import { heightAt } from "./gl-world.js";
     tall: changes for a phone held upright (yaw turns the camera further round; reach shortens the boulder's lead).
     back: how far behind the middle he sits; raise: how far off the marked seat.
     lead: how far left of his usual spot he sits on screen, to leave room for what sticks out in front. */
-const RIDES = { jeep: { rear: 1.75, zoom: 1.4, lead: 0.12, tall: { lead: 0.2, reach: 0.7 }, bounce: 1 }, cart: { back: 0.5, raise: -0.24, rear: 0.5, zoom: 1.2, lead: 0.1, bounce: 0.35 }, plane: { raise: -0.05, rear: 3.4, zoom: 2.0, lead: 0.12, tall: { lead: 0.26, reach: 0.6, yaw: -0.42 }, bounce: 0.5 }, swim: { rear: 0.9, zoom: 1.02, lead: 0.03, tall: { reach: 0.75, lead: 0.13 }, bounce: 0 } };
+const RIDES = { jeep: { rear: 1.75, zoom: 1.4, lead: 0.12, tall: { lead: 0.2, reach: 0.7 }, bounce: 1 }, cart: { back: 0.5, raise: -0.24, rear: 0.5, zoom: 1.2, lead: 0.1, tall: { lead: 0.26, reach: 0.8 }, bounce: 0.35 }, plane: { raise: -0.05, rear: 3.4, zoom: 2.0, lead: 0.12, tall: { lead: 0.26, reach: 0.6, yaw: -0.42 }, bounce: 0.5 }, swim: { rear: 0.9, zoom: 1.02, lead: 0.03, tall: { reach: 0.75, lead: 0.13 }, bounce: 0 } };
 
 export function createRide(scene) {
   const loaded = new Map(), body = new T.Group(), hip = new T.Vector3();

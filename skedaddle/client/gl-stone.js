@@ -73,6 +73,7 @@ export async function buildCavern(scene) {
     const z = i * LEN / 12, a = i % 2 ? "cave_wall_a" : "cave_wall_b", b = i % 2 ? "cave_wall_b" : "cave_wall_a";
     h.put(a, z, 3.9 + h.R(-.3, .7), { s: h.R(.98, 1.1), ry: -H + h.R(-.16, .16) }); h.put(b, z + 2, 3.6 + h.R(0, .5), { y: 4.6, s: 1.08, ry: -H + h.R(-.1, .1), tilt: -.12 });
   }
+  for (let i = 0; i < 20; i++) h.put(i % 2 ? "cave_wall_a" : "cave_wall_b", (i >> 1) * LEN / 10 + 2.6, 5.1, { y: i % 2 ? 4.4 : -.1, s: 1.12 });   // rock behind the joins
   for (let i = 0; i < 30; i++) h.put(i % 3 ? "stalagmite_b" : "stalagmite_a", h.R(0, LEN), 2.15 + h.rnd() * 1.5, { s: h.R(.5, 1.5), ry: h.rnd() * TAU });
   for (let i = 0; i < 26; i++) h.put("stalactite_a", h.R(0, LEN), 1.6 + h.rnd() * 2.4, { y: h.R(4.6, 6.6), s: h.R(.6, 1.5), ry: h.rnd() * TAU });
   for (let i = 0; i < 6; i++) { const z = (i + .5) * LEN / 6 + 2; h.put("lantern_a", z, 2.75, { y: 2.55, s: 1.5 }); spots.push([pathX(z) + 2.75, 2.6, z]); }
