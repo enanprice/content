@@ -37,7 +37,7 @@ function fires(tile, spots, { size = 1, colour = 0xffa868, power = 40 } = {}) {
   return z => {
     const near = []; for (let k = -1; k < 2; k++) for (const [x, y, sz] of spots) { const w = sz + (Math.floor(z / LEN) + k) * LEN; near.push([Math.abs(w - z - 1), x, y, w]); }
     near.sort((a, b) => a[0] - b[0]); touch.lamp.value.set(near[0][1], near[0][2], near[0][3], .75 * Math.max(0, 1 - near[0][0] / 9));
-    lamps.forEach((l, i) => { const [, x, y, w] = near[i]; l.position.set(x - .25, y + .55 * size, w); l.intensity = power * (.86 + .14 * Math.sin(wind.value * 11 + w) * Math.sin(wind.value * 17.3 + w * 2)); });
+    lamps.forEach((l, i) => { const [, x, y, w] = near[i]; l.position.set(x - .25 - .5 * (size < 1 ? 1 : 0), y + .55 * size, w); l.intensity = power * (.86 + .14 * Math.sin(wind.value * 11 + w) * Math.sin(wind.value * 17.3 + w * 2)); });
   };
 }
 
@@ -47,7 +47,7 @@ async function hall(scene, { seed, floorTex, wet = 1 }) {
   const all = [temple, cave, mine], find = n => all.map(k => piece(k, n)).find(Boolean);
   /** d: metres to the far side of the path. */
   const put = (n, z, d, { y = 0, ry = -H, s = 1, tilt = 0, sy = s } = {}) => (lots[n] ||= []).push(mat(pathX(z) + d, y, z, ry + turn(z), s, tilt, sy));
-  pebbles(G, rnd, { colour: 0x4d463e, height: floor });
+  pebbles(G, rnd, { colour: 0x7a7064, height: floor });
   return { rnd, tile, G, find, put, R: (a, b) => a + rnd() * (b - a), done() { for (const [n, m] of Object.entries(lots)) { const p = find(n); p && scatter(G, p, m); } } };
 }
 const stoneOf = (h, n) => { let m; const p = h.find(n); p && p.scene.traverse(o => { m ||= o.material; }); m = m ? m.clone() : new T.MeshStandardMaterial({ color: 0x4a4038 }); m.side = T.DoubleSide; return m; };
@@ -68,7 +68,7 @@ export async function buildTemple(scene) {
 }
 
 export async function buildCavern(scene) {
-  const h = await hall(scene, { seed: 23, floorTex: "cave_floor", wet: .6 }), spots = [];
+  const h = await hall(scene, { seed: 23, floorTex: "cave_floor", wet: .6 }), spots = [], hung = [];
   for (let i = 0; i < 12; i++) {
     const z = i * LEN / 12, a = i % 2 ? "cave_wall_a" : "cave_wall_b", b = i % 2 ? "cave_wall_b" : "cave_wall_a";
     h.put(a, z, 3.9 + h.R(-.3, .7), { s: h.R(.98, 1.1), ry: -H + h.R(-.16, .16) }); h.put(b, z + 2, 3.6 + h.R(0, .5), { y: 4.6, s: 1.08, ry: -H + h.R(-.1, .1), tilt: -.12 });
@@ -76,7 +76,8 @@ export async function buildCavern(scene) {
   for (let i = 0; i < 20; i++) h.put(i % 2 ? "cave_wall_a" : "cave_wall_b", (i >> 1) * LEN / 10 + 2.6, 5.1, { y: i % 2 ? 4.4 : -.1, s: 1.12 });   // rock behind the joins
   for (let i = 0; i < 30; i++) h.put(i % 3 ? "stalagmite_b" : "stalagmite_a", h.R(0, LEN), 2.15 + h.rnd() * 1.5, { s: h.R(.5, 1.5), ry: h.rnd() * TAU });
   for (let i = 0; i < 26; i++) h.put("stalactite_a", h.R(0, LEN), 1.6 + h.rnd() * 2.4, { y: h.R(4.6, 6.6), s: h.R(.6, 1.5), ry: h.rnd() * TAU });
-  for (let i = 0; i < 6; i++) { const z = (i + .5) * LEN / 6 + 2; h.put("lantern_a", z, 2.75, { y: 2.55, s: 1.5 }); spots.push([pathX(z) + 2.75, 2.6, z]); }
+  for (let i = 0; i < 6; i++) { const z = (i + .5) * LEN / 6 + 2; h.put("lantern_a", z, 2.75, { y: 2.55, s: 1.5 }); hung.push(mat(pathX(z) + 2.75, 3.0, z, 0, 1)); spots.push([pathX(z) + 2.75, 2.6, z]); }
+  scatter(h.G, { scene: new T.Mesh(new T.CylinderGeometry(.012, .012, 5, 5).translate(0, 2.5, 0), new T.MeshStandardMaterial({ color: 0x2a2420, roughness: .7 })) }, hung);   // the lanterns hang from the roof
   rubble(h, 60, 1.9, false); roof(h.tile, 7, 6, 1.7, stoneOf(h, "cave_wall_a")); h.done();
   const light = fires(h.tile, spots, { size: .16, power: 26, colour: 0xffb070 });
   return { ...h.tile, height: floor, update: (dt, st) => light(st.z) };
@@ -95,6 +96,6 @@ export async function buildMine(scene) {
   for (let i = 0; i < 16; i++) h.put("rail_track_a", (i + .5) * LEN / 16, 0, { ry: 0, s: .97 });
   for (let i = 0; i < 16; i++) h.put("ore_pile", h.R(0, LEN), 3 + h.rnd() * 1.4, { s: h.R(.6, 1.5), ry: h.rnd() * TAU });
   rubble(h, 40, 1.9); roof(h.tile, 6.4, 5, 1.1, stoneOf(h, "cave_wall_a")); h.done();
-  const light = fires(h.tile, spots, { size: .16, power: 34, colour: 0xffb478 });
+  const light = fires(h.tile, spots, { size: .16, power: 24, colour: 0xffb478 });
   return { ...h.tile, height: floor, update: (dt, st) => light(st.z) };
 }

@@ -77,10 +77,10 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       gl_FragColor = vec4(s / w, c.a); }`, { tMap: u(null), dir: u(new Vector2()) });
 
   const compose = pass(`
-    uniform sampler2D tColor, tAir, tDepth; uniform mat4 invProj, invView, prevVP; uniform vec2 airPx; uniform vec3 sunCol, hazeCol, hero, heroBox; uniform vec4 ball; uniform float blurAmt, focus; uniform vec2 size;
+    uniform sampler2D tColor, tAir, tDepth; uniform mat4 invProj, invView, prevVP; uniform vec2 airPx; uniform vec3 sunCol, hazeCol, hero, heroBox; uniform vec4 ball; uniform float blurAmt, focus, road; uniform vec2 size;
     vec3 worldAt(vec2 uv){ vec4 p = invProj * vec4(vec3(uv, texture2D(tDepth, uv).x) * 2. - 1., 1.); return (invView * vec4(p.xyz / p.w, 1.)).xyz; }
     /** 0 on the runner and the boulder, 1 on the passing world. */
-    float passing(vec3 W){ return smoothstep(.75, 1.5, length((W - hero) * heroBox)) * smoothstep(ball.w * 1.02, ball.w * 1.12, length(W - ball.xyz)); }
+    float passing(vec3 W){ return max(road * (1. - smoothstep(.02, .12, W.y)), smoothstep(.75, 1.5, length((W - hero) * heroBox)) * smoothstep(ball.w * 1.02, ball.w * 1.12, length(W - ball.xyz))); }   // road: under wheels the ground streaks past right up to the tyres
     void main(){
       float d = texture2D(tDepth, vUv).x; vec4 vp = invProj * vec4(vec3(vUv, d) * 2.0 - 1.0, 1.0); vp /= vp.w; float z = -vp.z;
       vec3 col = texture2D(tColor, vUv).rgb;
@@ -93,7 +93,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       #endif
       // A touch of lens blur on the far forest, so the explorer stands off it.
       float coc = smoothstep(focus * 1.7, focus * 4.5, z) * 3.2;
-      if (coc > .4) { vec3 s = col; float k = 1.; for (int i = 0; i < 12; i++) { float a = float(i) * 2.39996 + ign(gl_FragCoord.xy) * 6.28; vec2 o = vec2(cos(a), sin(a)) * sqrt((float(i) + .5) / 12.) * coc / size * (size.y / 720.);
+      if (coc > .4) { vec3 s = col; float k = 1.; for (int i = 0; i < 16; i++) { float a = float(i) * 2.39996 + ign(gl_FragCoord.xy) * 6.28; vec2 o = vec2(cos(a), sin(a)) * sqrt((float(i) + .5) / 16.) * coc / size * (size.y / 720.);
         float od = texture2D(tDepth, vUv + o).x; vec4 q = invProj * vec4(vec3(vUv + o, od) * 2. - 1., 1.); float f = step(focus * 1.5, -q.z / q.w); s += min(texture2D(tColor, vUv + o).rgb, vec3(20.)) * f; k += f; } col = s / k; }
       vec3 a = vec3(0.); float w = 0.;
       for (int i = 0; i < 4; i++) { vec2 o = (vec2(i & 1, i >> 1) - .5) * airPx; vec4 t = texture2D(tAir, vUv + o); float k = 1.0 / (.02 + abs(t.a - z) / max(1., z * .1)); a += t.rgb * k; w += k; }
@@ -102,7 +102,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       col *= mix(a.g, 1.0, clamp(lum * .35, 0., .55));   // contact shade fades out of direct sun
       col = col * exp(-a.b) + hazeCol * (1.0 - exp(-a.b)) + sunCol * a.r;
       gl_FragColor = vec4(min(col, vec3(60.)), 1.0);
-    }`, { ...shared, tColor: u(main.texture), tAir: u(null), prevVP: u(new Matrix4()), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), heroBox: u(new Vector3(1, .55, .8)), ball: u(new Vector4()), blurAmt: u(0.34), focus: u(6) }, motion ? { MOTION: 1 } : {});
+    }`, { ...shared, tColor: u(main.texture), tAir: u(null), prevVP: u(new Matrix4()), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), heroBox: u(new Vector3(1, .55, .8)), ball: u(new Vector4()), blurAmt: u(0.34), focus: u(6), road: u(0) }, motion ? { MOTION: 1 } : {});
 
   const down = pass(`uniform sampler2D tMap; uniform vec2 px; uniform float first;
     void main(){ vec3 s = vec3(0.); for (int i = 0; i < 4; i++) { vec3 c = texture2D(tMap, vUv + (vec2(i & 1, i >> 1) * 2. - 1.) * px).rgb;
@@ -132,7 +132,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       c = mix(vec3(l), c, 1.1); c = mix(c, c * c * (3. - 2. * c), .28); c = mix(c, c * vec3(.94, 1.0, 1.06), (1. - l) * .35); c = mix(c, c * vec3(1.05, 1.0, .93), l * .5);
       c *= 1.0 - .34 * smoothstep(.25, .95, dot(q, q) * 2.2);
       c = mix(12.92 * c, 1.055 * pow(max(c, 0.), vec3(1. / 2.4)) - .055, step(.0031308, c));
-      c += (ign(gl_FragCoord.xy + fract(time) * 61.) - .5) * .022;
+      c += (fract(sin(dot(gl_FragCoord.xy + fract(time) * 61., vec2(12.9898, 78.233))) * 43758.5453) - .5) * .014;
       gl_FragColor = vec4(mix(c, fadeCol, fade), 1.);
     }`, { tMap: u(comp.texture), tBloom: u(blooms[0].texture), size: shared.size, time: air.uniforms.time, exposure: u(1), fade: u(0), bloom: u(0.5), fadeCol: u(new Vector3()) });
 

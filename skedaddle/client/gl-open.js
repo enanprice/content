@@ -56,7 +56,7 @@ async function country(scene, { phone }, { seed, names, sky, gain, lift, edge, g
     /** The trail his back wheels throw up. */
     update(dt, st, { dust, chips }) {
       if (st.v < 4) return;
-      for (let i = 0; i < 3; i++) if (Math.random() < dt * 26) dust.puff(pathX(st.z - rear) + (Math.random() < .5 ? -.6 : .6) + (Math.random() - .5) * .3, .15, st.z - rear - Math.random() * .4, .7 + Math.random() * .5, 1.5);
+      for (let i = 0; i < 3; i++) if (Math.random() < dt * 40) dust.puff(pathX(st.z - rear) + (Math.random() < .5 ? -.6 : .6) + (Math.random() - .5) * .3, .15, st.z - rear - Math.random() * .4, 1 + Math.random() * .8, 1.9);
       if (Math.random() < dt * 24) chips.throwUp(pathX(st.z - rear) + (Math.random() < .5 ? -.6 : .6), .05, st.z - rear, 3, .5);
     } } };
 }

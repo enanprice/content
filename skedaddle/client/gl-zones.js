@@ -13,14 +13,14 @@ const DAY = { sun: [[0.24, 0.64, 0.58], [1, 0.80, 0.55], 17], bounce: [[0.95, 0.
 /** Indoors: daylight only where the roof has gone, firelight for the rest. room: [light from above, light from below]. */
 const INDOORS = { ...DAY, sky: null, skyGain: 1, skyBlur: 0, bounce: [[1, 0.66, 0.40], 1.3], env: 1, density: 0.012, exposure: 1.12, rim: 0.5 };
 export const LOOKS = {
-  temple: { ...INDOORS, build: buildTemple, speed: 6.8, sun: [DAY.sun[0], [1, 0.82, 0.58], 26], beams: 26, haze: [0.13, 0.10, 0.07], room: [[0.42, 0.40, 0.38], [0.30, 0.20, 0.13]], dust: [0.7, 0.55, 0.4], clods: 0x5b4a38 },
+  temple: { ...INDOORS, build: buildTemple, speed: 6.8, sun: [DAY.sun[0], [1, 0.80, 0.54], 17], beams: 46, haze: [0.13, 0.10, 0.07], room: [[0.42, 0.40, 0.38], [0.30, 0.20, 0.13]], dust: [0.7, 0.55, 0.4], clods: 0x5b4a38 },
   cavern: { ...INDOORS, build: buildCavern, speed: 6.8, sun: [DAY.sun[0], [0.78, 0.92, 1], 13], beams: 26, haze: [0.06, 0.10, 0.12], room: [[0.50, 0.66, 0.78], [0.20, 0.21, 0.22]], bounce: [[0.8, 0.9, 1], 1.5], rim: 1, dust: [0.5, 0.55, 0.58], clods: 0x43413e },
   mine: { ...INDOORS, build: buildMine, ride: "cart", speed: 11, sun: [DAY.sun[0], [1, 0.84, 0.62], 20], beams: 20, haze: [0.09, 0.065, 0.045], room: [[0.62, 0.55, 0.50], [0.52, 0.36, 0.22]], dust: [0.6, 0.48, 0.36], clods: 0x3a332c },
   jungle: { ...DAY, back: [0.13, 0.19, 0.08], build: buildJungle, animals: true, leaves: true, speed: 6.8 },
   river: { ...DAY, back: [0.13, 0.19, 0.08], build: buildRiver, ride: "swim", leaves: true, speed: 2.7, dust: [1.5, 1.65, 1.6], clods: 0xcfdcd6, haze: [0.24, 0.38, 0.38] },
-  jeep: { ...DAY, build: buildPlains, ride: "jeep", speed: 14, sky: "open/plains.hdr", sun: [[0.24, 0.42, 0.58], [1, 0.86, 0.66], 15], haze: [0.42, 0.55, 0.75], density: 0.0012, beams: 14, env: 0.8, bounce: [[1, 0.72, 0.5], 3.2], dust: [1.05, 0.62, 0.40], clods: 0x6b3a22 },
-  gorge: { ...DAY, build: buildGorge, speed: 6.8, sky: "open/valley.hdr", sun: [[0.24, 0.50, 0.58], [1, 0.86, 0.68], 15], haze: [0.38, 0.50, 0.68], density: 0.0022, beams: 14, env: 0.9, bounce: [[1, 0.8, 0.62], 2.2], dust: [0.9, 0.75, 0.58], clods: 0x6b4c30 },
-  airstrip: { ...DAY, build: buildAirstrip, ride: "plane", speed: 15, sky: "open/lake.hdr", sun: [[0.24, 0.30, 0.58], [1, 0.78, 0.52], 15], haze: [0.60, 0.62, 0.62], density: 0.0014, beams: 16, env: 0.9, bounce: [[1, 0.8, 0.6], 3.0], dust: [1.15, 0.88, 0.62], clods: 0x7a5a3c }
+  jeep: { ...DAY, motes: 0, build: buildPlains, ride: "jeep", speed: 14, sky: "open/plains.hdr", sun: [[0.24, 0.42, 0.58], [1, 0.86, 0.66], 15], haze: [0.42, 0.55, 0.75], density: 0.0012, beams: 14, env: 1.1, bounce: [[1, 0.72, 0.5], 3.2], dust: [1.05, 0.62, 0.40], clods: 0x6b3a22 },
+  gorge: { ...DAY, motes: 0, build: buildGorge, speed: 6.8, sky: "open/valley.hdr", sun: [[0.24, 0.50, 0.58], [1, 0.86, 0.68], 15], haze: [0.38, 0.50, 0.68], density: 0.0022, beams: 14, env: 0.9, bounce: [[1, 0.8, 0.62], 2.2], dust: [0.9, 0.75, 0.58], clods: 0x6b4c30 },
+  airstrip: { ...DAY, motes: 0, build: buildAirstrip, ride: "plane", speed: 15, sky: "open/lake.hdr", sun: [[0.24, 0.30, 0.58], [1, 0.78, 0.52], 15], haze: [0.60, 0.62, 0.62], density: 0.0014, beams: 16, env: 0.9, bounce: [[1, 0.8, 0.6], 3.0], dust: [1.15, 0.88, 0.62], clods: 0x7a5a3c }
 };
 export const lookFor = id => LOOKS[id] || LOOKS.jungle;
 

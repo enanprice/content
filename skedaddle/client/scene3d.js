@@ -49,7 +49,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     post.air.uniforms.sunDir.value.copy(SUN); post.air.uniforms.density.value = L.density;
     c.sunCol.value.copy(sun.color).multiplyScalar(L.beams); c.hazeCol.value.setRGB(...L.haze); post.final.uniforms.exposure.value = L.exposure;
     scene.environment = w.env; scene.environmentIntensity = L.env; scene.background = w.sky; scene.backgroundIntensity = L.skyGain ?? 1; scene.backgroundBlurriness = L.skyBlur ?? 0;
-    dust.colour(...L.dust); chips.colour(L.clods); rimGain.value = L.rim ?? 1; post.compose.uniforms.heroBox.value.set(...ride.shield); airborne.leaves.value = L.leaves ? 1 : 0;
+    dust.colour(...L.dust); chips.colour(L.clods); rimGain.value = L.rim ?? 1; post.compose.uniforms.heroBox.value.set(...ride.shield); airborne.leaves.value = L.leaves ? 1 : 0; airborne.motes.value = L.motes ?? 1; post.compose.uniforms.road.value = ride.wheels ? 1 : 0;
     if (log.obj) { scene.remove(log.obj); log.obj = null; } log.next = 3; creatures && creatures.clear();
     if (w.mirror) { w.mirror.envMap = w.env; w.mirror.envMapIntensity = 2.6; }
   }
@@ -274,7 +274,7 @@ export function createScene(canvas, { reduced = false } = {}) {
 const rimGain = { value: 1 };
 function rim(m) {
   m.onBeforeCompile = s => { s.uniforms.rimGain = rimGain; s.fragmentShader = "uniform float rimGain;\n" + s.fragmentShader; s.fragmentShader = s.fragmentShader.replace("#include <opaque_fragment>", `
-    { float f = pow(1. - max(0., dot(normal, normalize(vViewPosition))), 3.2); vec3 L = directionalLights[0].direction; outgoingLight += diffuseColor.rgb * directionalLights[0].color * rimGain * f * (.03 + .13 * max(0., dot(normal, L) * .6 + .4)); }
+    { float f = pow(1. - max(.2, dot(normal, normalize(vViewPosition))), 3.2); vec3 L = directionalLights[0].direction; outgoingLight += diffuseColor.rgb * directionalLights[0].color * rimGain * f * (.03 + .13 * max(0., dot(normal, L) * .6 + .4)); }
     #include <opaque_fragment>`); };
 }
 
@@ -326,11 +326,11 @@ function createRunner(scene, onStep) {
 function createAir(scene, N = 150) {
   const geo = new T.BufferGeometry(), seed = new Float32Array(N * 3); for (let i = 0; i < N * 3; i++) seed[i] = Math.random();
   geo.setAttribute("position", new T.BufferAttribute(seed, 3));
-  const mat = new T.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { leaves: { value: 1 }, t: { value: 0 }, at: { value: new T.Vector3() } },
-    vertexShader: `uniform float t, leaves; uniform vec3 at; varying float a, leaf, r; void main(){ vec3 box = vec3(13., 5., 16.); leaf = step(.86, position.x) * leaves;
+  const mat = new T.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { leaves: { value: 1 }, motes: { value: 1 }, t: { value: 0 }, at: { value: new T.Vector3() } },
+    vertexShader: `uniform float t, leaves, motes; uniform vec3 at; varying float a, leaf, r; void main(){ vec3 box = vec3(13., 5., 16.); leaf = step(.86, position.x) * leaves;
       vec3 p = position * box; p.y -= t * mix(.05, .75, leaf); p.x += sin(t * .9 + position.z * 40.) * mix(.2, .7, leaf); p = mod(p - at, box) + at - box * vec3(.45, 0., .5); p.y = mod(position.y * 5. - t * mix(.05, .75, leaf), 5.);
-      vec4 m = viewMatrix * vec4(p, 1.); r = t * (1.5 + position.y * 3.) + position.x * 50.; a = smoothstep(.6, 2., -m.z) * smoothstep(11., 5., -m.z); gl_Position = projectionMatrix * m; gl_PointSize = projectionMatrix[1][1] * mix(1.7, 34., leaf) * (.6 + position.y) * 4. / -m.z; }`,
-    fragmentShader: `varying float a, leaf, r; void main(){ vec2 q = gl_PointCoord - .5; float c = cos(r), s = sin(r); vec2 k = mat2(c, -s, s, c) * q; k.x /= max(.18, abs(sin(r * .7))) * .5; float l = 1. - smoothstep(.40, .46, length(k)); float d = smoothstep(.5, .1, length(q)); gl_FragColor = leaf > .5 ? vec4(vec3(.42, .30, .08) * (1. + .8 * sin(r)), l * a) : vec4(vec3(3.2, 2.5, 1.5), d * a * .34); if (gl_FragColor.a < .01) discard; }` });
+      vec4 m = viewMatrix * vec4(p, 1.); r = t * (1.5 + position.y * 3.) + position.x * 50.; a = smoothstep(.6, 2., -m.z) * smoothstep(11., 5., -m.z) * mix(motes, 1., leaf); gl_Position = projectionMatrix * m; gl_PointSize = projectionMatrix[1][1] * mix(1.7, 34., leaf) * (.6 + position.y) * 4. / -m.z; }`,
+    fragmentShader: `varying float a, leaf, r; void main(){ vec2 q = gl_PointCoord - .5; float c = cos(r), s = sin(r); vec2 k = mat2(c, -s, s, c) * q; k.x /= max(.18, abs(sin(r * .7))) * .5; float l = 1. - smoothstep(.40, .46, length(k)); float d = smoothstep(.5, .1, length(q)); gl_FragColor = leaf > .5 ? vec4(vec3(.42, .30, .08) * (1. + .8 * sin(r)), l * a) : vec4(vec3(1.7, 1.35, .85), d * a * .3); if (gl_FragColor.a < .01) discard; }` });
   const pts = new T.Points(geo, mat); pts.frustumCulled = false; scene.add(pts); return mat.uniforms;
 }
 
