@@ -9,6 +9,8 @@ import { createWorlds, lookFor } from "./gl-zones.js";
 import { createRide } from "./gl-ride.js";
 import { ZONES, WIPES, zoneIndex } from "./zones.js";
 import { ASSETS } from "./gl-assets.js";
+import { createClue } from "./gl-clue.js";
+import { festive } from "./festive.js";
 
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const smooth = k => k * k * (3 - 2 * k);
@@ -24,7 +26,7 @@ export function supported() {
 
 export function createScene(canvas, { reduced = false } = {}) {
   const q = new URLSearchParams(location.search);
-  const phone = matchMedia("(pointer: coarse)").matches;
+  const phone = matchMedia("(pointer: coarse)").matches, xmas = festive();
   const renderer = new T.WebGLRenderer({ canvas, antialias: false, powerPreference: "high-performance" });
   renderer.toneMapping = T.NoToneMapping; renderer.outputColorSpace = T.LinearSRGBColorSpace;
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFShadowMap;
@@ -63,8 +65,8 @@ export function createScene(canvas, { reduced = false } = {}) {
   // ---- actors ----
   const boulder = new T.Group(); boulder.rotation.order = "YXZ"; scene.add(boulder);
   const runner = createRunner(scene, s => { onEvent("step", s); if (!reduced) for (let i = 0; i < 3; i++) { dust.puff(runner.group.position.x + (Math.random() - .5) * .25, 0.05, st.z - .1, 0.26, 0.7); chips.throwUp(runner.group.position.x, 0.03, st.z - .1, 2.2, .5); } });
-  const dust = createDust(scene), chips = createChips(scene), airborne = createAir(scene), ride = createRide(scene);
-  const worlds = createWorlds(renderer, scene, { phone });
+  const dust = createDust(scene), chips = createChips(scene), airborne = createAir(scene), snow = xmas && !reduced ? createSnow(scene) : null, clue = createClue(scene), ride = createRide(scene);
+  const worlds = createWorlds(renderer, scene, { phone, festive: xmas });
   const RUN = () => world ? world.look.speed : 6.8, touchGap = () => R + ride.rear;   // rear: how far what he's in sticks out behind him
 
   async function prepare() {
@@ -119,7 +121,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (world) world.place(st.z);
     ride.place(x, st.z, runner.group, st);
 
-    airborne.t.value = st.t; airborne.at.value.set(x, 0, st.z);
+    airborne.t.value = st.t; airborne.at.value.set(x, 0, st.z); if (snow) { snow.t.value = st.t; snow.at.value.set(x, 0, st.z); snow.amount.value = world && !world.look.sky ? .25 : 1; }
     touch.ball.value.set(boulder.position.x, boulder.position.y, zb, R); touch.feet.value.set(x, st.lift, st.z);
     post.compose.uniforms.ball.value.copy(touch.ball.value);
     const danger = st.b.mode === "chase" ? clamp(1 - (st.b.gap - touchGap()) / REACH, 0, 1) : 0; st.danger = damp(st.danger || 0, danger, 2, 1 / 60);
@@ -181,7 +183,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (b.mode === "chase" && (st.glance = (st.glance ?? 2.5) - dt) <= 0) { st.glance = 4 + Math.random() * 3; if (!(log.obj && log.obj.visible)) runner.once("lookback"); onEvent("breath"); }
     // Take-off: the nose comes up, the ground lets go, and the climb eases in.
     if (st.fly) { st.climb = damp(st.climb, st.t - st.fly > 0.7 ? 3.4 : 0, 1.1, dt); st.lift += st.climb * dt; st.nose = damp(st.nose, -0.17, 1.6, dt); }
-    updateLog(dt); runner.update(dt, st.v); dust.update(dt); chips.update(dt); ride.update(dt, st.v, st.t); world && world.update && world.update(dt, st, { dust, chips, boulder }); worlds.update(dt);
+    updateLog(dt); if (world) clue.update(st, world.id, world.height); runner.update(dt, st.v); dust.update(dt); chips.update(dt); ride.update(dt, st.v, st.t); world && world.update && world.update(dt, st, { dust, chips, boulder }); worlds.update(dt);
     creatures && world && world.look.animals && creatures.update(dt, st.z, st.v, st.b.mode === "chase", n => onEvent("animal", n));
   }
   function draw() {
@@ -207,12 +209,12 @@ export function createScene(canvas, { reduced = false } = {}) {
   const api = {
     runner, hazards: null,
     get air() { return false; },
-    clue() {}, get clueText() { return null; },
+    clue(text) { if (text) clue.arm(text, st.t); else clue.cancel(); }, get clueText() { return clue.text; },
     set onEvent(fn) { onEvent = fn; },
     resize, setStage, get ready() { return ready; },
     zoneFor: round => ZONES[zoneIndex(round)],
     prepare,
-    jumpTo(round) { travel(round); st.v = st.vT = 0; restBoulder(); },
+    jumpTo(round) { clue.clear(); travel(round); st.v = st.vT = 0; restBoulder(); },
     degrade() { const next = [1.25, 1, 0.8, 0.66].find(s => s < Math.min(maxDpr, dpr) - 0.01); if (!next) return false; maxDpr = next; resize(); return true; },
     setRound(round) { if (!worlds.is(ZONES[zoneIndex(round)].id)) travel(round); st.round = round; },
     update, draw,
@@ -229,7 +231,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     setTimer(frac) { st.frac = frac; if (st.b.mode === "move" && st.b.then === "chase") st.b.to = gapFor(frac); },
     jolt() { if (!reduced) st.shake = 0.6; runner.once("stumble"); },
     hold() {},
-    async correct(nextRound) {
+    async correct(nextRound) { clue.cancel();
       onEvent("retreat"); runner.setState("sprint"); st.vT = RUN() * HURRY; st.vEase = 4;
       moveBoulder(AWAY, 1.1, "in", "away");
       await wait(0.85);
@@ -241,7 +243,7 @@ export function createScene(canvas, { reduced = false } = {}) {
       await wait(0.1);
     },
     /** Out of time: the boulder reaches the explorer, then fills the lens. */
-    async crush(onHit = () => {}) {
+    async crush(onHit = () => {}) { clue.cancel();
       st.vT = 0; st.vEase = 5;
       moveBoulder(-12, reduced ? 0.5 : 1.0, "in", "away");
       await new Promise(r => { st.b.onPass = () => {
@@ -323,6 +325,18 @@ function createRunner(scene, onStep) {
 }
 
 /** Motes in the sunlight and leaves coming down: they drift past close to the lens. */
+/** Falling snow: a box of flakes that travels with him and wraps round, each drifting its own way. */
+function createSnow(scene, N = 1100) {
+  const geo = new T.BufferGeometry(), seed = new Float32Array(N * 3); for (let i = 0; i < N * 3; i++) seed[i] = Math.random();
+  geo.setAttribute("position", new T.BufferAttribute(seed, 3));
+  const mat = new T.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { t: { value: 0 }, amount: { value: 1 }, at: { value: new T.Vector3() } },
+    vertexShader: `uniform float t, amount; uniform vec3 at; varying float a; void main(){ vec3 box = vec3(20., 9., 24.), p = position * box; float own = fract(position.x * 57.3 + position.z * 31.7);
+      p.x += sin(t * (.5 + own) + own * 40.) * .5; p.z -= t * .7; p = mod(p - at, box) + at - box * vec3(.4, 0., .5); p.y = mod(position.y * 9. - t * (.7 + own * .7), 9.) - .3;
+      vec4 m = viewMatrix * vec4(p, 1.); a = smoothstep(1.2, 2.6, -m.z) * step(own, amount); gl_Position = projectionMatrix * m; gl_PointSize = max(3., projectionMatrix[1][1] * (4. + 8. * own * own) * 2.4 / -m.z); }`,
+    fragmentShader: `varying float a; void main(){ float d = smoothstep(.5, .12, length(gl_PointCoord - .5)); gl_FragColor = vec4(vec3(1.5, 1.6, 1.75), d * a * .8); if (gl_FragColor.a < .01) discard; }` });
+  const pts = new T.Points(geo, mat); pts.frustumCulled = false; scene.add(pts); return mat.uniforms;
+}
+
 function createAir(scene, N = 150) {
   const geo = new T.BufferGeometry(), seed = new Float32Array(N * 3); for (let i = 0; i < N * 3; i++) seed[i] = Math.random();
   geo.setAttribute("position", new T.BufferAttribute(seed, 3));

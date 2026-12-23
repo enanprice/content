@@ -3,6 +3,7 @@
 import * as T from "./three.js";
 import { ASSETS } from "./gl-assets.js";
 import { course, verge, wind } from "./gl-world.js";
+import { dress } from "./gl-festive.js";
 import { buildJungle } from "./gl-jungle.js";
 import { buildRiver } from "./gl-river.js";
 import { buildTemple, buildCavern, buildMine } from "./gl-stone.js";
@@ -42,7 +43,7 @@ export function createWorlds(renderer, scene, opts) {
   const key = id => LOOKS[id] ? id : "jungle";
   const load = id => {
     id = key(id);
-    if (!built.has(id)) built.set(id, (async () => { const L = LOOKS[id], [e, w] = await Promise.all([light(L), L.build(scene, opts)]); return Object.assign(w, e, { id, look: L, height: w.height || verge }); })());
+    if (!built.has(id)) built.set(id, (async () => { const L = LOOKS[id], [e, w] = await Promise.all([light(L), L.build(scene, opts)]); w.height ||= verge; if (opts.festive) dress(id, w); return Object.assign(w, e, { id, look: L }); })());
     built.get(id).catch(() => built.delete(id));   // a dropped download can be tried again
     return built.get(id);
   };
