@@ -5,14 +5,14 @@ import { half, pathX } from "./gl-world.js";
 
 const DELAY = 2.4, W = 1024, H = 300;   // seconds, so the question gets read first
 /** How far beyond the path, and how high, the board hangs in places without a verge to stand on. */
-const SPOT = { river: [4.6, 1.5], gorge: [-.55, .75], temple: [.55, 1.75], cavern: [.5, 1.7], mine: [.9, 1.9] };
+const SPOT = { river: [4.6, 1.5], gorge: [-.55, .75], temple: [.55, 1.75], cavern: [.5, 1.7], mine: [.9, 1.9], airstrip: [3.2, 3.5] };
 
 export function createClue(scene) {
   const canvas = document.createElement("canvas"); canvas.width = W; canvas.height = H;
   const map = new T.CanvasTexture(canvas); map.colorSpace = T.SRGBColorSpace; map.anisotropy = 8;
   const face = new T.MeshStandardMaterial({ map, roughness: .88 }), post = new T.MeshStandardMaterial({ color: 0x4a3420, roughness: .9 });
   const root = new T.Group(), board = new T.Mesh(new T.BoxGeometry(.06, .56, 1.9), face); root.add(board);
-  for (const z of [-.72, .72]) { const p = new T.Mesh(new T.CylinderGeometry(.045, .055, 2.4, 8), post); p.position.set(.07, -1, z); root.add(p); }
+  for (const z of [-.72, .72]) { const p = new T.Mesh(new T.CylinderGeometry(.045, .055, 4, 8), post); p.position.set(.07, -1.8, z); root.add(p); }
   root.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); root.rotation.set(0, 0, .03); root.visible = false; scene.add(root);
   let pending = null, shown = null;
 
@@ -36,7 +36,7 @@ export function createClue(scene) {
       if (pending && st.t >= pending.at) {
         const z = st.z + 13, [d, y] = SPOT[zone] || [.9, 0], x = pathX(z) + half(z) + d; shown = pending.text; pending = null;
         paint(shown, zone === "temple"); root.position.set(x, y || height(x, z) + 1.6, z); root.visible = true;
-        root.children.forEach((c, i) => { if (i) c.visible = !y || zone === "river"; });
+        root.children.forEach((c, i) => { if (i) c.visible = !y || /river|airstrip/.test(zone); });
       }
       if (shown && st.z > root.position.z + 16) this.clear();
     }
