@@ -8,11 +8,24 @@ import { LEN, TAU, pathX, half, ss, wob, ground, pebbles, foliage, scatter, mat,
 const flatland = (x, z) => { const d = Math.abs(x - pathX(z)), h = half(z); return ss(h - .3, h + 1.4, d) * (.10 + .09 * wob(x, z)) + ss(6, 40, d) * (x > 0 ? .5 + wob(x * .12, z) * .7 : 0) - .05 * Math.exp(-Math.pow((d - .62) / .2, 2)) + .015 * wob(x * 2.3, z); };
 
 /** The photographed horizon: a piece of sphere across the path that travels with the camera. */
-export async function horizon(root, file, gain, lift = 8) {
+export async function horizon(root, file, gain, lift = 8, cloud = .7) {
   const map = await ASSETS.tex(file, { srgb: true, repeat: false }), D = Math.PI / 180;
   const geo = new T.SphereGeometry(140, 60, 24, Math.PI - 85 * D, 170 * D, 40 * D, 62 * D), uv = geo.attributes.uv;
   for (let i = 0; i < uv.count; i++) uv.setX(i, 1 - uv.getX(i));
   const m = new T.Mesh(geo, new T.MeshBasicMaterial({ map, side: T.BackSide })); m.material.color.setScalar(gain);
+  // High, wind-combed cloud over a photographed sky that happened to be empty.
+  m.material.onBeforeCompile = s => {
+    s.vertexShader = "varying vec3 vP;\n" + s.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvP = normalize(position);");
+    s.fragmentShader = `varying vec3 vP;
+      float ch(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
+      float cn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(ch(i), ch(i+vec2(1,0)), f.x), mix(ch(i+vec2(0,1)), ch(i+vec2(1,1)), f.x), f.y); }
+      float fb(vec2 p){ float a = .5, s = 0.; for (int i = 0; i < 6; i++) { s += a * cn(p); p = mat2(1.6, 1.2, -1.2, 1.6) * p; a *= .52; } return s; }\n` + s.fragmentShader.replace("#include <opaque_fragment>", `
+      if (vP.y > .03) { vec2 p = vP.xz / (vP.y + .16); p = mat2(.86, .5, -.5, .86) * p; vec2 w = vec2(fb(p * .9), fb(p * .9 + 4.7));
+        float wisp = fb(p * vec2(.55, 2.1) + w * 1.6), puff = fb(p * 1.15 + w * .8 + 9.);
+        float k = smoothstep(.50, .86, wisp) * .55 + smoothstep(.53, .78, puff) * .75; k *= smoothstep(.03, .14, vP.y) * ${cloud.toFixed(2)};
+        float lum = dot(outgoingLight, vec3(.3, .6, .1)); outgoingLight = mix(outgoingLight, vec3(1.05, 1., .94) * (lum * 1.1 + .42 * ${gain.toFixed(2)}) * mix(1., .8, smoothstep(.7, .95, puff)), min(k, .85)); }
+      #include <opaque_fragment>`);
+  };
   m.frustumCulled = false; const g = new T.Group(); m.position.y = lift; g.add(m); root.add(g); return g;
 }
 
@@ -37,8 +50,8 @@ async function country(scene, { phone }, { seed, names, sky, gain, lift, edge, g
   let [far, [rocks], [open, cliff]] = await Promise.all([horizon(tile.root, sky, gain, lift), kit("jungle", ["rocks"]), kit("open", ["open", "cliff"]), ground(G, { dir: "open/ground/", names, height: flatland, edge, reach: 95, flat: 2.6 })]);
   const lots = [[], [], []], dens = phone ? .5 : 1;
   for (let i = 0; i < grass * dens; i++) {
-    const z = R(0, LEN), sd = rnd() < .84 ? 1 : -1, d = edge + (sd > 0 ? Math.pow(rnd(), 2) * 30 : rnd() * 1.6), x = pathX(z) + sd * (half(z) + d); if (wob(x * .8, z) < -.35) continue;
-    lots[i % 3].push(mat(x, flatland(x, z) - .02, z, rnd() * TAU, (sd > 0 ? R(.7, 1.5) * (1 + d * .03) : R(.35, .6))));
+    const z = R(0, LEN), sd = rnd() < .8 ? 1 : -1, d = edge + (sd > 0 ? Math.pow(rnd(), 2) * 30 : rnd() * 3.2), x = pathX(z) + sd * (half(z) + d); if (wob(x * .8, z) < -.35) continue;
+    lots[i % 3].push(mat(x, flatland(x, z) - .02, z, rnd() * TAU, (sd > 0 ? R(.7, 1.5) * (1 + d * .03) : R(.35, .7))));
   }
   lots.forEach((m, i) => scatter(G, tussock(rnd, [34, 26, 44][i], [.55, .42, .7][i]), m, { cast: i === 2 }));
   // The same scanned rocks, sun-baked: the moss goes brown.

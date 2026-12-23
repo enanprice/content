@@ -49,7 +49,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     post.air.uniforms.sunDir.value.copy(SUN); post.air.uniforms.density.value = L.density;
     c.sunCol.value.copy(sun.color).multiplyScalar(L.beams); c.hazeCol.value.setRGB(...L.haze); post.final.uniforms.exposure.value = L.exposure;
     scene.environment = w.env; scene.environmentIntensity = L.env; scene.background = w.sky; scene.backgroundIntensity = L.skyGain ?? 1; scene.backgroundBlurriness = L.skyBlur ?? 0;
-    dust.colour(...L.dust); chips.colour(L.clods); rimGain.value = L.rim ?? 1; post.compose.uniforms.heroBox.value.set(...ride.shield); airborne.leaves.value = L.leaves ? 1 : 0; airborne.motes.value = L.motes ?? 1; post.compose.uniforms.road.value = ride.wheels ? 1 : 0;
+    dust.colour(...L.dust); chips.colour(L.clods); rimGain.value = L.rim ?? 1; post.compose.uniforms.heroBox.value.set(...ride.shield); airborne.leaves.value = L.leaves ? 1 : 0; airborne.motes.value = L.motes ?? 1; post.compose.uniforms.ripple.value = L.ripple ?? .015; post.compose.uniforms.road.value = ride.wheels ? 1 : 0;
     if (log.obj) { scene.remove(log.obj); log.obj = null; } log.next = 3; creatures && creatures.clear();
     if (w.mirror) { w.mirror.envMap = w.env; w.mirror.envMapIntensity = 2.6; }
   }

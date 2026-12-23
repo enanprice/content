@@ -25,7 +25,7 @@ export function createRide(scene) {
       prop.traverse(o => { if (o.isMesh) { o.material = o.material.clone(); o.material.transparent = true; o.material.opacity = .3; o.castShadow = false; } });
       const disc = new T.Mesh(new T.PlaneGeometry(2.7, 2.7), new T.ShaderMaterial({ transparent: true, depthWrite: false, side: T.DoubleSide,
         vertexShader: "varying vec2 q; void main(){ q = uv * 2. - 1.; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }",
-        fragmentShader: "varying vec2 q; void main(){ float r = length(q), a = atan(q.y, q.x); float k = (.10 + .10 * pow(abs(cos(a)), 6.)) * smoothstep(1., .93, r) * smoothstep(.08, .3, r) + .16 * smoothstep(.05, 0., abs(r - .93)); gl_FragColor = vec4(mix(vec3(.30, .20, .12), vec3(.9, .7, .3), smoothstep(.88, .93, r)), k); }" }));
+        fragmentShader: "varying vec2 q; void main(){ float r = length(q), a = atan(q.y, q.x); float k = (.10 + .10 * pow(abs(cos(a)), 6.)) * smoothstep(1., .93, r) * smoothstep(.08, .3, r) + .04 * smoothstep(.05, 0., abs(r - .93)); gl_FragColor = vec4(mix(vec3(.30, .20, .12), vec3(.9, .7, .3), smoothstep(.88, .93, r)), k); }" }));
       disc.position.z = .03; prop.add(disc);
     }
     loaded.set(name, { g: g.scene, info: all[name], parts });

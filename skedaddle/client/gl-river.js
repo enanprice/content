@@ -26,7 +26,8 @@ function water(G) {
         return smoothstep(.36, .95, n * k * 1.25) * (.45 + .55 * vn(p * 31. + t)); } float foam;\n` + s.fragmentShader
       .replace("#include <map_fragment>", "foam = foamAt(vW.xz); diffuseColor.rgb = mix(diffuseColor.rgb * (.7 + .6 * vn(vW.xz * .35)), vec3(.20, .235, .22) * (.55 + .75 * vn(vW.xz * 19. - t)), foam * .85);")
       .replace("#include <roughnessmap_fragment>", "float roughnessFactor = mix(roughness, .8, foam);")
-      .replace("#include <normal_fragment_maps>", `{ vec2 e = vec2(.03, 0.); float far = exp(-length(vViewPosition) * .055), h = wave(vW.xz); vec3 n = normalize(vec3((h - wave(vW.xz + e.xy)) * .20 * far, e.x, (h - wave(vW.xz + e.yx)) * .20 * far)); normal = normalize((viewMatrix * vec4(n, 0.)).xyz); }`);
+      .replace("#include <normal_fragment_maps>", `{ vec2 e = vec2(.03, 0.); float far = exp(-length(vViewPosition) * .055), h = wave(vW.xz); vec3 n = normalize(vec3((h - wave(vW.xz + e.xy)) * .20 * far, e.x, (h - wave(vW.xz + e.yx)) * .20 * far)); normal = normalize((viewMatrix * vec4(n, 0.)).xyz); }`)
+      .replace("#include <opaque_fragment>", "#include <opaque_fragment>\ngl_FragColor.a = clamp(foam, 0., 1.);");   // the clear water mirrors
   };
   const geo = new T.PlaneGeometry(26, LEN).rotateX(-Math.PI / 2).translate(-3, 0, LEN / 2);
   G.forEach(g => { const w = new T.Mesh(geo, m); w.receiveShadow = true; g.add(w); });

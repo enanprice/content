@@ -47,7 +47,7 @@ export function foliage(m, { sway = 1, glow = 0.55, height = 1 } = {}) {
 }
 
 /** Two scanned surfaces blended along the path. `dir` holds {path,verge}_{albedo,normal,arm,height}.webp; `wet` lowers the roughness. */
-export async function ground(G, { dir = "jungle/ground/", names = ["path", "verge"], height = verge, wet = 1, edge = 0, reach = 22, flat = 1.7, heights = true, scale = 2.8 } = {}) {
+export async function ground(G, { dir = "jungle/ground/", names = ["path", "verge"], height = verge, wet = 1, edge = 0, reach = 22, flat = 1.7, heights = true, scale = 2.8, shine = 0 } = {}) {
   const t = n => ASSETS.tex(`${dir}${n}.webp`, { srgb: n.endsWith("albedo"), aniso: 12 });
   const [pa, pn, pr, ph, va, vn, vr, vh] = await Promise.all(names.flatMap(n => ["albedo", "normal", "arm", "height"].map(k => t(`${n}_${heights || k !== "height" ? k : "arm"}`))));
   const NX = 150, NZ = 160, WD = 44, geo = new T.PlaneGeometry(WD, LEN, NX, NZ).rotateX(-Math.PI / 2).translate(0, 0, LEN / 2);
@@ -61,9 +61,9 @@ export async function ground(G, { dir = "jungle/ground/", names = ["path", "verg
   const m = new T.MeshStandardMaterial({ map: pa, normalMap: pn, roughnessMap: pr, roughness: wet, metalness: 0 });
   m.normalScale.setScalar(1.25);
   m.onBeforeCompile = s => {
-    Object.assign(s.uniforms, { ball: touch.ball, feet: touch.feet, lamp: touch.lamp, va: { value: va }, vn: { value: vn }, vr: { value: vr }, ph: { value: ph }, vh: { value: vh } });
+    Object.assign(s.uniforms, { ball: touch.ball, feet: touch.feet, lamp: touch.lamp, shine: { value: shine }, va: { value: va }, vn: { value: vn }, vr: { value: vr }, ph: { value: ph }, vh: { value: vh } });
     s.vertexShader = "attribute float mask; varying float vMask; varying vec2 vG; varying vec3 vW;\n" + s.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvMask = mask; vG = uv; vW = (modelMatrix * vec4(transformed, 1.)).xyz;");
-    s.fragmentShader = "varying float vMask; varying vec2 vG; varying vec3 vW; uniform vec4 ball, lamp; uniform vec3 feet; uniform sampler2D va, vn, vr, ph, vh; float gK; vec3 gArm;\n" + s.fragmentShader
+    s.fragmentShader = "varying float vMask; varying vec2 vG; varying vec3 vW; uniform vec4 ball, lamp; uniform float shine; uniform vec3 feet; uniform sampler2D va, vn, vr, ph, vh; float gK; vec3 gArm;\n" + s.fragmentShader
       .replace("#include <map_fragment>", `
         vec2 g2 = mat2(.8, -.6, .6, .8) * vG * .37 + .31;
         float big = texture2D(ph, vG * .11).r, hp = texture2D(ph, vG).r, hv = texture2D(vh, vG).r;
@@ -73,7 +73,8 @@ export async function ground(G, { dir = "jungle/ground/", names = ["path", "verg
         gArm = mix(texture2D(roughnessMap, vG).rgb, texture2D(vr, vG).rgb, gK);`)
       .replace("#include <roughnessmap_fragment>", "float roughnessFactor = clamp(gArm.g * mix(.92, 1.05, big) * roughness, .06, 1.);")
       .replace("#include <normal_fragment_maps>", `vec3 mapN = mix(texture2D(normalMap, vG).xyz, texture2D(vn, vG).xyz, gK) * 2. - 1.; mapN.xy *= normalScale; normal = normalize(tbn * mapN);`)
-      .replace("#include <aomap_fragment>", "vec3 tb = ball.xyz - vW; float d2 = dot(tb, tb), sky = 1. - clamp(normalize(tb).y, 0., 1.) * min(1., ball.w * ball.w / d2) * .97; vec2 tf = (feet.xz - vW.xz); float near = exp(-feet.y * 3.); sky *= 1. - .7 * exp(-dot(tf, tf) * 6.) * near; if (lamp.w > 0.) { vec2 away = normalize(feet.xz - lamp.xz), r = -tf; float al = dot(r, away), side = abs(dot(r, vec2(-away.y, away.x))); float thrown = smoothstep(.16 + max(0., al) * .16, 0., side - .1) * smoothstep(-.25, .1, al) * exp(-max(0., al) * .55); reflectedLight.directDiffuse *= 1. - thrown * lamp.w * near; reflectedLight.indirectDiffuse *= 1. - thrown * lamp.w * .4 * near; } float core = 1. - .8 * smoothstep(1.05, .15, length(tb.xz)) * step(ball.y, 3.); reflectedLight.directDiffuse *= core; reflectedLight.indirectDiffuse *= gArm.r * sky * core; reflectedLight.indirectSpecular *= gArm.r;");
+      .replace("#include <aomap_fragment>", "vec3 tb = ball.xyz - vW; float d2 = dot(tb, tb), sky = 1. - clamp(normalize(tb).y, 0., 1.) * min(1., ball.w * ball.w / d2) * .97; vec2 tf = (feet.xz - vW.xz); float near = exp(-feet.y * 3.); sky *= 1. - .7 * exp(-dot(tf, tf) * 6.) * near; if (lamp.w > 0.) { vec2 away = normalize(feet.xz - lamp.xz), r = -tf; float al = dot(r, away), side = abs(dot(r, vec2(-away.y, away.x))); float thrown = smoothstep(.16 + max(0., al) * .16, 0., side - .1) * smoothstep(-.25, .1, al) * exp(-max(0., al) * .55); reflectedLight.directDiffuse *= 1. - thrown * lamp.w * near; reflectedLight.indirectDiffuse *= 1. - thrown * lamp.w * .4 * near; } float core = 1. - .8 * smoothstep(1.05, .15, length(tb.xz)) * step(ball.y, 3.); reflectedLight.directDiffuse *= core; reflectedLight.indirectDiffuse *= gArm.r * sky * core; reflectedLight.indirectSpecular *= gArm.r * (1. - .8 * shine * smoothstep(.42, .16, roughnessFactor));")
+      .replace("#include <opaque_fragment>", "#include <opaque_fragment>\ngl_FragColor.a = 1. - smoothstep(.42, .16, roughnessFactor) * shine;");
   };
   G.forEach(g => { const mesh = new T.Mesh(geo, m); mesh.receiveShadow = true; g.add(mesh); });
 }

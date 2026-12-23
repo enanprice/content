@@ -77,13 +77,31 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       gl_FragColor = vec4(s / w, c.a); }`, { tMap: u(null), dir: u(new Vector2()) });
 
   const compose = pass(`
-    uniform sampler2D tColor, tAir, tDepth; uniform mat4 invProj, invView, prevVP; uniform vec2 airPx; uniform vec3 sunCol, hazeCol, hero, heroBox; uniform vec4 ball; uniform float blurAmt, focus, road; uniform vec2 size;
+    uniform sampler2D tColor, tAir, tDepth; uniform mat4 invProj, invView, prevVP, viewProj; uniform vec2 airPx; uniform float time, ripple; uniform vec3 camPos, sunCol, hazeCol, hero, heroBox; uniform vec4 ball; uniform float blurAmt, focus, road; uniform vec2 size;
     vec3 worldAt(vec2 uv){ vec4 p = invProj * vec4(vec3(uv, texture2D(tDepth, uv).x) * 2. - 1., 1.); return (invView * vec4(p.xyz / p.w, 1.)).xyz; }
     /** 0 on the runner and the boulder, 1 on the passing world. */
     float passing(vec3 W){ return max(road * (1. - smoothstep(.02, .12, W.y)), smoothstep(.75, 1.5, length((W - hero) * heroBox)) * smoothstep(ball.w * 1.02, ball.w * 1.12, length(W - ball.xyz))); }   // road: under wheels the ground streaks past right up to the tyres
+    float zAt(vec2 uv){ vec4 p = invProj * vec4(0., 0., texture2D(tDepth, uv).x * 2. - 1., 1.); return -p.z / p.w; }
+    float h2(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+    float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h2(i), h2(i+vec2(1,0)), f.x), mix(h2(i+vec2(0,1)), h2(i+vec2(1,1)), f.x), f.y) - .5; }
+    /** What a wet patch mirrors: the picture itself, found by following the bounced ray through the depth buffer. a = how sure. */
+    vec4 mirrored(vec3 W, vec3 D, vec3 n){
+      vec3 R = reflect(D, n); float t = .12, was = 0.;
+      for (int i = 0; i < 18; i++) {
+        vec4 c = viewProj * vec4(W + R * t, 1.); vec2 uv = c.xy / c.w * .5 + .5; if (c.w < .1 || uv.x < 0. || uv.x > 1. || uv.y < 0. || uv.y > 1.) break;
+        float gap = c.w - zAt(uv);
+        if (gap > 0. && gap < (t - was) * 1.5 + .5) {
+          float a = was, b = t; for (int k = 0; k < 4; k++) { float m = (a + b) * .5; c = viewProj * vec4(W + R * m, 1.); if (c.w > zAt(c.xy / c.w * .5 + .5)) b = m; else a = m; }
+          c = viewProj * vec4(W + R * b, 1.); uv = c.xy / c.w * .5 + .5; vec2 e = smoothstep(0., .08, uv) * smoothstep(0., .08, 1. - uv);
+          return vec4(min(texture2D(tColor, uv).rgb, vec3(12.)), e.x * e.y);
+        }
+        was = t; t *= 1.34;
+      }
+      return vec4(0.);
+    }
     void main(){
       float d = texture2D(tDepth, vUv).x; vec4 vp = invProj * vec4(vec3(vUv, d) * 2.0 - 1.0, 1.0); vp /= vp.w; float z = -vp.z;
-      vec3 col = texture2D(tColor, vUv).rgb;
+      vec4 px0 = texture2D(tColor, vUv); vec3 col = px0.rgb; float wetness = 1. - px0.a;   // wet ground leaves its shine in alpha
       #ifdef MOTION
       // Blur along the camera's movement, but leave the runner (who moves with the camera) sharp.
       vec3 W = (invView * vp).xyz; float keep = passing(W);
@@ -91,6 +109,11 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       float vl = length(vel); vel *= min(1.0, .022 / max(vl, 1e-5));
       if (vl > .0008) { float j = ign(gl_FragCoord.xy) - .5; vec3 s = col; float k = 1.; for (int i = 0; i < 8; i++) { vec2 o = vUv + vel * ((float(i) + .5 + j) / 8.0 - .5); float f = passing(worldAt(o)); s += min(texture2D(tColor, o).rgb, vec3(12.)) * f; k += f; } col = s / k; }   // never smears him into the scenery
       #endif
+      if (wetness > .04) {
+        vec3 P = (invView * vp).xyz, D = normalize(P - camPos); vec2 q = P.xz * vec2(5., 2.6);
+        vec3 n = normalize(vec3((vn(q + time * 1.1) + vn(q * 2.7 - time * 1.7) * .5) * ripple, 1., (vn(q + 7.3 - time) + vn(q * 2.7 + 3.1 + time * 1.5) * .5) * ripple));
+        vec4 m = mirrored(P, D, n); col = mix(col, m.rgb, m.a * min(1., wetness) * (.05 + .95 * pow(1. - max(0., dot(-D, n)), 4.)));
+      }
       // A touch of lens blur on the far forest, so the explorer stands off it.
       float coc = smoothstep(focus * 1.7, focus * 4.5, z) * 3.2;
       if (coc > .4) { vec3 s = col; float k = 1.; for (int i = 0; i < 16; i++) { float a = float(i) * 2.39996 + ign(gl_FragCoord.xy) * 6.28; vec2 o = vec2(cos(a), sin(a)) * sqrt((float(i) + .5) / 16.) * coc / size * (size.y / 720.);
@@ -102,7 +125,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       col *= mix(a.g, 1.0, clamp(lum * .35, 0., .55));   // contact shade fades out of direct sun
       col = col * exp(-a.b) + hazeCol * (1.0 - exp(-a.b)) + sunCol * a.r;
       gl_FragColor = vec4(min(col, vec3(60.)), 1.0);
-    }`, { ...shared, tColor: u(main.texture), tAir: u(null), prevVP: u(new Matrix4()), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), heroBox: u(new Vector3(1, .55, .8)), ball: u(new Vector4()), blurAmt: u(0.34), focus: u(6), road: u(0) }, motion ? { MOTION: 1 } : {});
+    }`, { ...shared, tColor: u(main.texture), tAir: u(null), prevVP: u(new Matrix4()), viewProj: u(new Matrix4()), time: air.uniforms.time, ripple: u(.02), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), heroBox: u(new Vector3(1, .55, .8)), ball: u(new Vector4()), blurAmt: u(0.34), focus: u(6), road: u(0) }, motion ? { MOTION: 1 } : {});
 
   const down = pass(`uniform sampler2D tMap; uniform vec2 px; uniform float first;
     void main(){ vec3 s = vec3(0.); for (int i = 0; i < 4; i++) { vec3 c = texture2D(tMap, vUv + (vec2(i & 1, i >> 1) * 2. - 1.) * px).rgb;
@@ -153,6 +176,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       shared.invProj.value.copy(camera.projectionMatrixInverse); shared.proj.value.copy(camera.projectionMatrix);
       shared.invView.value.copy(camera.matrixWorld); shared.camPos.value.setFromMatrixPosition(camera.matrixWorld);
       vp.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse);
+      compose.uniforms.viewProj.value.copy(vp);
       if (first) compose.uniforms.prevVP.value.copy(vp);
       air.uniforms.time.value = time; air.uniforms.tShadow.value = light.shadow.map.depthTexture; air.uniforms.shadowMat.value.copy(light.shadow.matrix);
       run(air, airA);

@@ -41,9 +41,9 @@ function fires(tile, spots, { size = 1, colour = 0xffa868, power = 40 } = {}) {
   };
 }
 
-async function hall(scene, { seed, floorTex, wet = 1 }) {
+async function hall(scene, { seed, floorTex, wet = 1, shine = 1 }) {
   const rnd = mulberry32(seed), tile = tiles(scene), { G } = tile, lots = {};
-  const [[temple, cave, mine]] = await Promise.all([kit("stone", ["temple", "cave", "mine"]), ground(G, { dir: "stone/ground/", names: [floorTex, floorTex], heights: false, height: floor, wet, scale: 3.2 })]);
+  const [[temple, cave, mine]] = await Promise.all([kit("stone", ["temple", "cave", "mine"]), ground(G, { dir: "stone/ground/", names: [floorTex, floorTex], heights: false, height: floor, wet, shine, scale: 3.2 })]);
   const all = [temple, cave, mine], find = n => all.map(k => piece(k, n)).find(Boolean);
   /** d: metres to the far side of the path. */
   const put = (n, z, d, { y = 0, ry = -H, s = 1, tilt = 0, sy = s } = {}) => (lots[n] ||= []).push(mat(pathX(z) + d, y, z, ry + turn(z), s, tilt, sy));
