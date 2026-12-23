@@ -33,7 +33,7 @@ export function plant(G, rnd, { plants, trunks, rocks, log }, phone, { heightAt 
   for (let i = 0; i < 16; i++) { const z = R(0, LEN); tree("trunk_c", edge(z, -1, R(9, 18)), z, R(.9, 1.3)); }
   for (let i = 0; i < 120 * dens; i++) { const z = R(0, LEN), x = pathX(z) + bank * .6 + R(4, 24); (lots[pick(["canopy_a", "canopy_b", "canopy_c", "palmcrown_a"])] ||= []).push(mat(x, Math.max(R(4.6, 11), 9.5 - (x - pathX(z)) * .45), z, rnd() * TAU, R(1, 1.9), R(-.3, .3))); }
   for (let i = 0; i < 12; i++) { const z = R(0, LEN), x = pathX(z) + R(5, 15); (lots[pick(["vine_a", "vine_curtain_a"])] ||= []).push(mat(x, R(5, 9), z, rnd() * TAU, R(.9, 1.4))); }
-  for (let i = 0; i < 6; i++) { const z = (i + R(0, .8)) * LEN / 6, x = pathX(z) + bank + R(4, 12); (T3.liana_a ||= []).push(mat(x, R(6.6, 8.4), z, R(-.6, .6) + Math.PI / 2, R(1.4, 1.9))); }
+  for (let i = 0; i < 6; i++) { const z = (i + R(0, .8)) * LEN / 6, x = pathX(z) + bank + R(4, 12); (T3.liana_a ||= []).push(mat(x, R(8.6, 10), z, R(-.6, .6) + Math.PI / 2, R(2.3, 2.8))); }
   const stones = {};
   for (let i = 0; i < 46; i++) { const z = R(0, LEN), s = R(.35, 1.25), sd = i % 5 || bank ? 1 : -1; (stones[pick(["rock_a", "rock_b", "rock_c"])] ||= []).push(((x) => mat(x, heightAt(x, z) - .1 * s, z, rnd() * TAU, sd > 0 ? s : s * .45, R(-.15, .15)))(edge(z, sd, R(.6, sd > 0 ? 9 : 2)))); }
   if (!bank) for (let i = 0; i < 60; i++) { const z = R(0, LEN), s = R(.05, .16), x = pathX(z) + R(-1, 1) * half(z); (stones[pick(["rock_a", "rock_b", "rock_c"])] ||= []).push(mat(x, heightAt(x, z) - .02, z, rnd() * TAU, s)); }   // pebbles on the path

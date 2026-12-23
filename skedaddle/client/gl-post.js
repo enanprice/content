@@ -93,7 +93,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
         if (gap > 0. && gap < (t - was) * 1.5 + .5) {
           float a = was, b = t; for (int k = 0; k < 4; k++) { float m = (a + b) * .5; c = viewProj * vec4(W + R * m, 1.); if (c.w > zAt(c.xy / c.w * .5 + .5)) b = m; else a = m; }
           c = viewProj * vec4(W + R * b, 1.); uv = c.xy / c.w * .5 + .5; vec2 e = smoothstep(0., .08, uv) * smoothstep(0., .08, 1. - uv);
-          return vec4(min(texture2D(tColor, uv).rgb, vec3(12.)), e.x * e.y);
+          return vec4(min(texture2D(tColor, uv).rgb, vec3(2.2)), e.x * e.y);
         }
         was = t; t *= 1.34;
       }
@@ -112,6 +112,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       if (wetness > .04) {
         vec3 P = (invView * vp).xyz, D = normalize(P - camPos); vec2 q = P.xz * vec2(5., 2.6);
         vec3 n = normalize(vec3((vn(q + time * 1.1) + vn(q * 2.7 - time * 1.7) * .5) * ripple, 1., (vn(q + 7.3 - time) + vn(q * 2.7 + 3.1 + time * 1.5) * .5) * ripple));
+        n = normalize(mix(vec3(0., 1., 0.), n, 1. / (1. + z * z * .012)));   // far ripples are finer than a pixel: let them settle
         vec4 m = mirrored(P, D, n); col = mix(col, m.rgb, m.a * min(1., wetness) * (.05 + .95 * pow(1. - max(0., dot(-D, n)), 4.)));
       }
       // A touch of lens blur on the far forest, so the explorer stands off it.

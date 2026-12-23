@@ -125,6 +125,7 @@ export function createScene(canvas, { reduced = false } = {}) {
 
     airborne.t.value = st.t; airborne.at.value.set(x, 0, st.z); if (snow) { snow.t.value = st.t; snow.at.value.set(x, 0, st.z); snow.amount.value = world && !world.look.sky ? .25 : 1; }
     touch.ball.value.set(boulder.position.x, boulder.position.y, zb, R); touch.feet.value.set(x, st.lift, st.z);
+    for (const [i, n] of ["ball_l", "ball_r"].entries()) { const b = world && !world.look.ride && runner.bone(n), s = touch.soles.value[i]; if (b) { b.getWorldPosition(s); s.y -= .05; } else s.y = 9; }
     post.compose.uniforms.ball.value.copy(touch.ball.value);
     const danger = st.b.mode === "chase" ? clamp(1 - (st.b.gap - touchGap()) / REACH, 0, 1) : 0; st.danger = damp(st.danger || 0, danger, 2, 1 / 60);
     // Camera: alongside, turned back enough to keep the boulder in shot. Distance is set so the explorer

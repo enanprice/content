@@ -35,7 +35,10 @@ if (festive()) {
   for (const el of document.querySelectorAll(".plaque, .chart, .sheet")) el.insertAdjacentHTML("afterbegin", '<i class="snowcap" aria-hidden="true"></i>');
 }
 // Real 3D wherever WebGL2 works; the painted 2D chase is the fallback (?flat forces it).
-const scene = (has3d() && !/[?&]flat\b/.test(location.search) ? createReal : createFlat)($("scene"), { reduced: REDUCED });
+const FLAT_KEY = "skedaddle-drawn";   // set on a device that can't keep up with the 3D world, even at its lowest scale
+const wasSlow = () => { try { return localStorage.getItem(FLAT_KEY) === "1"; } catch { return false; } };
+const flat = !has3d() || /[?&]flat\b/.test(location.search) || wasSlow();
+const scene = (!flat ? createReal : createFlat)($("scene"), { reduced: REDUCED });
 let state = S.LOADING;
 const game = {
   daily: null, api: null, mode: "daily", session: null, run: null, q: null,
@@ -789,14 +792,24 @@ async function loadSession() {
 }
 
 // ---------- frame loop ----------
-let last = performance.now(), nextTick = 0, slow = 0, frames = 0;
+let last = performance.now(), nextTick = 0, slow = 0, crawl = 0, crawled = 0, frames = 0;
+const watchSpeed = !/[?&]trace\b/.test(location.search);   // the render tools run without a graphics card
 function frame(now) {
   const raw = (now - last) / 1000;
   const dt = Math.min(0.05, raw);
   last = now;
   // If the device can't keep up (a third of frames dropped), render the scene at a lower scale.
-  if (document.visibilityState === "visible" && raw < 1) { frames++; if (raw > 0.021) slow++; }
-  if (frames >= 120) { if (slow > 40 && scene.degrade()) measureStage(); frames = slow = 0; }
+  if (document.visibilityState === "visible" && raw < 3 && state !== S.LOADING) { frames++; if (raw > 0.021) slow++; if (raw > 0.05) { crawl++; crawled += raw; } }
+  const crawling = crawl >= 12 && crawled > 2;   // two whole seconds under 20 frames a second
+  if (frames >= 120 || crawling) {
+    if (slow > 40 || crawling) {
+      if (scene.degrade()) measureStage();
+      else if (crawling && !flat && watchSpeed) {   // at the lowest scale and still crawling: the drawn version from now on
+        try { localStorage.setItem(FLAT_KEY, "1"); if (state === S.INTRO) location.reload(); } catch { /* private mode: stay in 3D */ }
+      }
+    }
+    frames = slow = crawl = crawled = 0;
+  }
   if (state === S.QUESTION_ACTIVE || state === S.ANSWER_PENDING) {
     const rem = Math.max(0, game.deadline - now);
     const frac = rem / game.limit;
