@@ -9,6 +9,7 @@ import { createWorlds, lookFor } from "./gl-zones.js";
 import { createRide } from "./gl-ride.js";
 import { ZONES, WIPES, zoneIndex } from "./zones.js";
 import { ASSETS } from "./gl-assets.js";
+import { createSleigh } from "./gl-sleigh.js";
 import { createClue } from "./gl-clue.js";
 import { festive } from "./festive.js";
 
@@ -67,7 +68,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   // ---- actors ----
   const boulder = new T.Group(); boulder.rotation.order = "YXZ"; scene.add(boulder);
   const runner = createRunner(scene, s => { onEvent("step", s); if (!reduced) for (let i = 0; i < 3; i++) { dust.puff(runner.group.position.x + (Math.random() - .5) * .25, 0.05, st.z - .1, 0.26, 0.7); chips.throwUp(runner.group.position.x, 0.03, st.z - .1, 2.2, .5); } });
-  const dust = createDust(scene), chips = createChips(scene), airborne = createAir(scene), snow = xmas && !reduced ? createSnow(scene) : null, clue = createClue(scene), ride = createRide(scene);
+  const dust = createDust(scene), chips = createChips(scene), airborne = createAir(scene), snow = xmas && !reduced ? createSnow(scene) : null, santa = xmas && !reduced ? createSleigh(scene) : null, clue = createClue(scene), ride = createRide(scene);
   const worlds = createWorlds(renderer, scene, { phone, festive: xmas });
   const RUN = () => world ? world.look.speed : 6.8, touchGap = () => R + ride.rear;   // rear: how far what he's in sticks out behind him
 
@@ -186,7 +187,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (b.mode === "chase" && (st.glance = (st.glance ?? 2.5) - dt) <= 0) { st.glance = 4 + Math.random() * 3; if (!(log.obj && log.obj.visible)) runner.once("lookback"); onEvent("breath"); }
     // Take-off: the nose comes up, the ground lets go, and the climb eases in.
     if (st.fly) { st.climb = damp(st.climb, st.t - st.fly > 0.7 ? 3.4 : 0, 1.1, dt); st.lift += st.climb * dt; st.nose = damp(st.nose, -0.17, 1.6, dt); }
-    updateLog(dt); if (world) clue.update(st, world.id, world.height); runner.update(dt, st.v); dust.update(dt); chips.update(dt); ride.update(dt, st.v, st.t); world && world.update && world.update(dt, st, { dust, chips, boulder }); worlds.update(dt);
+    updateLog(dt); if (world) clue.update(st, world.id, world.height); runner.update(dt, st.v); dust.update(dt); chips.update(dt); santa && santa.update(st, world && world.look.sky, W < H); ride.update(dt, st.v, st.t); world && world.update && world.update(dt, st, { dust, chips, boulder }); worlds.update(dt);
     creatures && world && world.look.animals && creatures.update(dt, st.z, st.v, st.b.mode === "chase", n => onEvent("animal", n));
   }
   function draw() {
@@ -287,7 +288,7 @@ function rim(m) {
 function createRunner(scene, onStep) {
   const group = new T.Group(); scene.add(group);
   let mixer = null, info = {}, actions = {}, cur = null, curName = "", lastT = 0, one = null;
-  let mode = "foot", seat = "";
+  let mode = "foot", seat = ""; const elbows = [];
   const play = (name, fade = 0.22) => {
     if (mode === "seat") name = actions["sit_" + seat] ? "sit_" + seat : "sit"; else if (mode === "swim" && name !== "fall") name = "swim";
     const a = actions[name] || actions.run; if (!a || a === cur) return;
@@ -304,7 +305,7 @@ function createRunner(scene, onStep) {
       const [g, meta] = await Promise.all([ASSETS.glb("explorer.glb"), ASSETS.json("explorer.json").catch(() => ({}))]);
       info = meta; group.add(g.scene);
       g.scene.traverse(o => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; o.frustumCulled = false; rim(o.material); } });
-      mixer = new T.AnimationMixer(g.scene);
+      mixer = new T.AnimationMixer(g.scene); for (const n of ["lowerarm_l", "lowerarm_r"]) { const b = g.scene.getObjectByName(n); elbows.push([b, b.quaternion.clone()]); }
       for (const c of g.animations) actions[c.name] = mixer.clipAction(c);
       for (const n of ["stumble", "jump", "fall", "lookback"]) if (actions[n]) { actions[n].setLoop(T.LoopOnce); actions[n].clampWhenFinished = true; }
       play("idle", 0);
@@ -317,6 +318,7 @@ function createRunner(scene, onStep) {
       const m = info[curName];
       if (cur && m && m.speed > 0.5) cur.timeScale = clamp(v / m.speed, 0.55, 1.6); else if (mode === "swim") cur.timeScale = 0.6 + v * 0.35;
       mixer.update(dt);
+      if (mode === "swim" && curName === "swim" && dt) for (const [b, q] of elbows) b.quaternion.slerp(q, .7);   // a long, straight reach: a folded arm hides his face
       if (one && cur.time >= one.end) { const b = one.back; one = null; play(b, 0.18); }
       if (cur && m && m.strikes && v > 1) {
         const t = cur.time;

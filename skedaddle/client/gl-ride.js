@@ -48,7 +48,7 @@ export function createRide(scene) {
     },
     /** Put the vehicle on the ground under him, and him in its seat. */
     place(x, z, him, st) {
-      if (spec === RIDES.swim) { him.position.y += -0.13 + Math.sin(st.t * 2.1) * 0.03; him.rotation.x = -0.2; }   // chest up, legs under
+      if (spec === RIDES.swim) { him.position.y += -0.10 + Math.sin(st.t * 2.1) * 0.03; him.rotation.x = -0.2; }   // chest up, legs under
       if (!now) return;
       body.position.set(x, heightAt(x, z) + (spec.deck || 0) + y + st.lift, z + (spec.back || 0)); body.rotation.set(pitch + (st.nose || 0), him.rotation.y, roll);
       if (sitY === null) { him.updateMatrixWorld(true); him.getObjectByName("pelvis").getWorldPosition(hip); sitY = hip.y - him.position.y; }
