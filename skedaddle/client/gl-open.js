@@ -83,8 +83,8 @@ export async function buildGorge(scene, { phone }) {
   const rnd = mulberry32(1314), tile = tiles(scene), { G } = tile, R = (a, b) => a + rnd() * (b - a), by = {}, RIM = 1.2;
   const put = (n, x, y, z, s, ry, tilt = 0) => (by[n] ||= []).push(mat(x, y, z, ry, s, tilt));
   const [far, [open, cliff], albedo, normal] = await Promise.all([horizon(tile.root, "open/valley.webp", 1.4, 10), kit("open", ["open", "cliff"]), ASSETS.tex("open/ground/dry_albedo.webp", { srgb: true }), ASSETS.tex("open/ground/dry_normal.webp")]);
-  for (let i = 0; i < 4; i++) for (let r = 0; r < 3; r++) put("cliff_a", 21 + r * -.8 + R(-.6, .6), RIM - 13.8 - r * 13, (i + .5) * 14 + (r % 2) * 7 % 56, 1.78, -Math.PI / 2 + R(-.08, .08));
-  for (let i = 0; i < 3; i++) put("cliff_a", 52 + R(-4, 6), RIM - 7, (i + R(.2, .8)) * LEN / 3, R(1.5, 2.1), -Math.PI / 2 + R(-.4, .4));
+  for (let i = 0; i < 5; i++) for (let r = 0; r < 3; r++) put("cliff_a", 21 + r * -.8 + R(-.6, .6), RIM - 13.8 - r * 13, (i + .5 + (r % 2) * .5) * LEN / 5, 1.78, -Math.PI / 2 + R(-.08, .08));
+  for (const [n, x, z, s] of [["mesa_a", 58, 12, 1.5], ["mesa_b", 50, 40, 1.25]]) put(n, x, RIM + 1.6, z, s, R(0, TAU));
   const top = new T.PlaneGeometry(70, LEN, 40, 40).rotateX(-Math.PI / 2).translate(55.5, 0, LEN / 2), p = top.attributes.position, uv = top.attributes.uv;
   const rise = (x, z) => RIM + .3 * wob(x * .5, z) + ss(18, 45, x) * 2.5;
   for (let i = 0; i < p.count; i++) { p.setY(i, rise(p.getX(i), p.getZ(i))); uv.setXY(i, p.getX(i) / 4, p.getZ(i) / 4); } top.computeVertexNormals();

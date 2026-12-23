@@ -75,13 +75,13 @@
   "source": "run + authored head/torso turn"
  },
  "jump": {
-  "duration": 2.35,
-  "speed": 4.581,
+  "duration": 2.3333,
+  "speed": 4.59,
   "loop": false,
   "fps": 60,
   "strikes": [
    {
-    "t": 0.05,
+    "t": 0,
     "foot": "L"
    },
    {
@@ -89,27 +89,27 @@
     "foot": "R"
    },
    {
-    "t": 0.483,
+    "t": 0.467,
     "foot": "L"
+   },
+   {
+    "t": 1.117,
+    "foot": "R"
    },
    {
     "t": 1.133,
-    "foot": "R"
-   },
-   {
-    "t": 1.15,
     "foot": "L"
    },
    {
-    "t": 1.5,
+    "t": 1.483,
     "foot": "R"
    },
    {
-    "t": 1.9,
+    "t": 1.833,
     "foot": "L"
    },
    {
-    "t": 2.117,
+    "t": 2.1,
     "foot": "R"
    }
   ],
@@ -122,7 +122,7 @@
   "fps": 60,
   "strikes": [
    {
-    "t": 0.033,
+    "t": 0,
     "foot": "L"
    },
    {
@@ -142,7 +142,7 @@
     "foot": "L"
    },
    {
-    "t": 1.167,
+    "t": 1.133,
     "foot": "L"
    },
    {
@@ -184,13 +184,37 @@
   "strikes": [],
   "source": "CMU 126_10 arms sped up, authored kick and trunk lift (origin = hips at water line)"
  },
+ "sit_jeep": {
+  "duration": 2,
+  "speed": 0,
+  "loop": true,
+  "fps": 30,
+  "strikes": [],
+  "source": "CMU 143_18 seated pose + authored arms, legs and road motion; hands on the wheel"
+ },
  "sit": {
   "duration": 2,
   "speed": 0,
   "loop": true,
   "fps": 30,
   "strikes": [],
-  "source": "CMU 143_18 seated pose + authored arms and road motion"
+  "source": "CMU 143_18 seated pose + authored arms, legs and road motion"
+ },
+ "sit_cart": {
+  "duration": 2,
+  "speed": 0,
+  "loop": true,
+  "fps": 30,
+  "strikes": [],
+  "source": "CMU 143_18 seated pose + authored arms, legs and road motion; hands braced on the side rims"
+ },
+ "sit_plane": {
+  "duration": 2,
+  "speed": 0,
+  "loop": true,
+  "fps": 30,
+  "strikes": [],
+  "source": "CMU 143_18 seated pose + authored arms, legs and road motion; right hand on the stick, left on the throttle"
  },
  "cheer": {
   "duration": 0.8,

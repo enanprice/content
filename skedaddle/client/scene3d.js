@@ -282,9 +282,9 @@ function rim(m) {
 function createRunner(scene, onStep) {
   const group = new T.Group(); scene.add(group);
   let mixer = null, info = {}, actions = {}, cur = null, curName = "", lastT = 0, one = null;
-  let mode = "foot";
+  let mode = "foot", seat = "";
   const play = (name, fade = 0.22) => {
-    if (mode === "seat") name = "sit"; else if (mode === "swim" && name !== "fall") name = "swim";
+    if (mode === "seat") name = actions["sit_" + seat] ? "sit_" + seat : "sit"; else if (mode === "swim" && name !== "fall") name = "swim";
     const a = actions[name] || actions.run; if (!a || a === cur) return;
     a.reset().setEffectiveWeight(1).fadeIn(fade).play();
     // Keep the feet in step between run and sprint.
@@ -293,7 +293,8 @@ function createRunner(scene, onStep) {
   };
   return {
     group, jumpLead: 0.5, info: () => info, bone: n => group.getObjectByName(n),
-    set mode(m) { if (m === mode) return; mode = m; one = null; play("run", 0); mixer && mixer.update(0); }, get mode() { return mode; },
+    /** Which vehicle he sits in: each has its own grip. */
+    set seat(name) { seat = name; }, set mode(m) { if (m === mode) return; mode = m; one = null; play("run", 0); mixer && mixer.update(0); }, get mode() { return mode; },
     async load() {
       const [g, meta] = await Promise.all([ASSETS.glb("explorer.glb"), ASSETS.json("explorer.json").catch(() => ({}))]);
       info = meta; group.add(g.scene);

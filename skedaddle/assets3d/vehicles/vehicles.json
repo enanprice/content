@@ -1,1 +1,33 @@
-{"jeep":{"wheelRadius":0.38,"seat":[0,0.82,0]},"cart":{"wheelRadius":0.17,"seat":[0,0.9,0]},"plane":{"wheelRadius":0.29,"seat":[0,1.6,0]}}
+{
+ "jeep": {
+  "file": "jeep.glb",
+  "wheelRadius": 0.376,
+  "seat": [
+   0,
+   0.815,
+   0
+  ],
+  "length": 3.5
+ },
+ "cart": {
+  "file": "cart.glb",
+  "wheelRadius": 0.17,
+  "seat": [
+   0,
+   0.9,
+   0
+  ],
+  "length": 1.98
+ },
+ "plane": {
+  "file": "plane.glb",
+  "wheelRadius": 0.286,
+  "seat": [
+   0,
+   1.65,
+   0
+  ],
+  "length": 7.23,
+  "tailWheelRadius": 0.116
+ }
+}

@@ -111,3 +111,11 @@ Boulder, ruins, temple, cave, cliff, termite mound, river rocks, tree trunks, ti
 ## Explorer, second version (updates the Explorer section above)
 - Shirt and trousers are now based on `male_casualsuit01`, MakeHuman system assets (https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html), CC0. Changed: split into shirt and trousers, sleeves cut and rolled, cloth re-simulated, recoloured, dirt/sweat/pockets added, re-baked. It replaces the Elvaerwyn shirt and the Mindfront trousers, which are no longer used.
 - Motion: CMU trial 127_07 added (run) and 16_45 no longer used. CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu . Changed: retargeted, joint ranges exaggerated, sped up, looped; swim kick and sit arms/legs are hand-authored.
+
+## Vehicles (vehicles/*.glb)
+Licences as recorded in the Objaverse 1.0 metadata for each Sketchfab page. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+- jeep.glb: "Willy Jeep" by AnilkumarG, https://sketchfab.com/3d-models/b635f6d5a7a045cf9bae3cc71952cd23 , CC BY 4.0. Changed: markings, lettering and glass removed, seat, steering wheel and windscreen moved, decimated, re-unwrapped, repainted and weathered.
+- cart.glb: "Medieval Mine Cart" by BartoszWWW, https://sketchfab.com/3d-models/7bc42d73fed7479a805d06d0a50af5f7 , CC BY 4.0. Changed: tub lowered, wheels replaced with original flanged spoked wheels, grab rail and bench added, re-unwrapped, re-textured and weathered.
+- plane.glb: "Boeing Stearman PT.17" by helijah, https://sketchfab.com/3d-models/3ccea297db744ba4aee10ef3f5289bf2 , CC BY 4.0. Changed: insignia, gauges and glass removed, wingspan shortened, decimated, re-unwrapped, repainted and weathered.
+- Rust, mud and wood detail: "Rusty Metal 02", "Rust Coarse 01", "Brown Mud Dry", "Weathered Planks", Poly Haven, https://polyhaven.com , CC0.
+- Later edits to the same sources: face, brows, lips and eyes repainted; boots and trouser hems reshaped; clips sit_jeep, sit_cart and sit_plane authored on CMU 143_18; swim re-posed on CMU 126_10.
