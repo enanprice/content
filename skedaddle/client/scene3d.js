@@ -21,6 +21,8 @@ const HURRY = 1.32;                   // how much faster he goes right after a c
 const STATE = { idle: "idle", ready: "ready", run: "run", sprint: "sprint", escape: "cheer", crushed: "fall" };
 
 export function supported() {
+  // Data saver on, or a connection too slow for the models: the drawn version is a fraction of the size.
+  const net = navigator.connection; if (net && (net.saveData || /2g|3g/.test(net.effectiveType || ""))) return false;
   try { return Boolean(document.createElement("canvas").getContext("webgl2")); } catch { return false; }
 }
 
@@ -73,11 +75,11 @@ export function createScene(canvas, { reduced = false } = {}) {
     resize();
     const [w, rock] = await Promise.all([worlds.load(ZONES[zoneIndex(st.round)].id), ASSETS.glb("jungle/boulder.glb"), runner.load()]);
     rock.scene.scale.setScalar(R); rock.scene.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); boulder.add(rock.scene);
-    if (!reduced) creatures = await createCreatures(scene, { pathX, heightAt });
     await ride.load(w.look.ride); enter(w);
     update(0); placeAll();
     renderer.compile(scene, camera);
     ready = true; ahead();
+    if (!reduced) createCreatures(scene, { pathX, heightAt }).then(c => { creatures = c; }).catch(() => {});   // the animals can turn up late
   }
   canvas.addEventListener("webglcontextlost", e => { e.preventDefault(); contextLost = true; });
   canvas.addEventListener("webglcontextrestored", () => { contextLost = false; });

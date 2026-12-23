@@ -41,10 +41,10 @@ function fires(tile, spots, { size = 1, colour = 0xffa868, power = 40 } = {}) {
   };
 }
 
-async function hall(scene, { seed, floorTex, wet = 1, shine = 1 }) {
+async function hall(scene, { seed, floorTex, wet = 1, shine = 1, kits = ["cave", "mine"] }) {
   const rnd = mulberry32(seed), tile = tiles(scene), { G } = tile, lots = {};
-  const [[temple, cave, mine]] = await Promise.all([kit("stone", ["temple", "cave", "mine"]), ground(G, { dir: "stone/ground/", names: [floorTex, floorTex], heights: false, height: floor, wet, shine, scale: 3.2 })]);
-  const all = [temple, cave, mine], find = n => all.map(k => piece(k, n)).find(Boolean);
+  const [all] = await Promise.all([kit("stone", kits), ground(G, { dir: "stone/ground/", names: [floorTex, floorTex], heights: false, height: floor, wet, shine, scale: 3.2 })]);
+  const find = n => all.map(k => piece(k, n)).find(Boolean);
   /** d: metres to the far side of the path. */
   const put = (n, z, d, { y = 0, ry = -H, s = 1, tilt = 0, sy = s } = {}) => (lots[n] ||= []).push(mat(pathX(z) + d, y, z, ry + turn(z), s, tilt, sy));
   pebbles(G, rnd, { colour: 0x7a7064, height: floor });
@@ -54,7 +54,7 @@ const stoneOf = (h, n) => { let m; const p = h.find(n); p && p.scene.traverse(o 
 const rubble = (h, n, from, ore = true) => { for (let i = 0; i < n; i++) h.put(ore && i % 3 ? "ore_pile" : "stalagmite_b", h.R(0, LEN), from + h.rnd() * 1.2, { s: h.R(.18, .55), ry: h.rnd() * TAU, y: -.02 }); };
 
 export async function buildTemple(scene) {
-  const h = await hall(scene, { seed: 11, floorTex: "temple_floor", wet: .85 }), spots = [];
+  const h = await hall(scene, { seed: 11, floorTex: "temple_floor", wet: .85, kits: ["temple"] }), spots = [];
   for (let i = 0; i < 14; i++) {   // fourteen 4 m bays: wall, wall, arch, wall..., a column between each
     const z = i * 4 + 2, arch = i % 7 === 3;
     if (arch) { h.put("temple_arch", z, 3.5, { s: .92 }); h.put("temple_wall", z, 8.5, { s: 1.4 }); } else h.put("temple_wall", z, 3.5, { ry: -H });

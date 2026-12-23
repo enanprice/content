@@ -889,7 +889,7 @@ async function boot() {
   // If the 3D world can't load on this device, start again with the drawn one.
   const goFlat = e => { const u = new URL(location); if (u.searchParams.has("flat")) throw e; u.searchParams.set("flat", ""); location.replace(u); return new Promise(() => {}); };
   const fonts = document.fonts ? Promise.race([document.fonts.ready, sleep(2500)]) : Promise.resolve();
-  const [api] = await Promise.all([connect(), scene.prepare().then(measureStage).catch(goFlat), fonts]);
+  const [api] = await Promise.all([connect(), Promise.race([scene.prepare(), sleep(40000).then(() => { throw new Error("slow connection"); })]).then(measureStage).catch(goFlat), fonts]);
   measureStage();
   if (!api) return fatal("Can't reach the game server. Check your connection and refresh.");
   game.daily = game.api = api;
