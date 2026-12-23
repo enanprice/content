@@ -35,7 +35,7 @@ if (festive()) {
   for (const el of document.querySelectorAll(".plaque, .chart, .sheet")) el.insertAdjacentHTML("afterbegin", '<i class="snowcap" aria-hidden="true"></i>');
 }
 // Real 3D wherever WebGL2 works; the painted 2D chase is the fallback (?flat forces it).
-const FLAT_KEY = "skedaddle-drawn";   // set on a device that can't keep up with the 3D world, even at its lowest scale
+const FLAT_KEY = "skedaddle-drawn-2";   // set on a device that can't keep up with the 3D world, even at its lowest scale
 const wasSlow = () => { try { return localStorage.getItem(FLAT_KEY) === "1"; } catch { return false; } };
 const flat = !has3d() || /[?&]flat\b/.test(location.search) || wasSlow();
 const scene = (!flat ? createReal : createFlat)($("scene"), { reduced: REDUCED });
@@ -112,8 +112,8 @@ function setChamber(round, done, animate = false) {
 
 // ---------- stage measurement: the canvas puts the runner where the layout left room ----------
 function measureStage() {
-  const r = $("runner-space").getBoundingClientRect();
-  scene.setStage({ floor: r.bottom - 6, height: Math.min(r.height * 0.78, 190) });
+  const r = $("runner-space").getBoundingClientRect(), top = $("scene").getBoundingClientRect().top;
+  scene.setStage({ floor: r.bottom - top - 6, height: Math.min(r.height * 0.78, 190) });
 }
 function onResize() { scene.resize(); measureStage(); }
 
@@ -792,23 +792,23 @@ async function loadSession() {
 }
 
 // ---------- frame loop ----------
-let last = performance.now(), nextTick = 0, slow = 0, crawl = 0, crawled = 0, frames = 0;
+let last = performance.now(), nextTick = 0, slow = 0, crawl = 0, crawled = 0, frames = 0, spent = 0;
 const watchSpeed = !/[?&]trace\b/.test(location.search);   // the render tools run without a graphics card
 function frame(now) {
   const raw = (now - last) / 1000;
   const dt = Math.min(0.05, raw);
   last = now;
   // If the device can't keep up (a third of frames dropped), render the scene at a lower scale.
-  if (document.visibilityState === "visible" && raw < 3 && state !== S.LOADING) { frames++; if (raw > 0.021) slow++; if (raw > 0.05) { crawl++; crawled += raw; } }
+  if (document.visibilityState === "visible" && raw < 3 && state !== S.LOADING) { frames++; spent += raw; if (raw > 0.021) slow++; if (raw > 0.05) { crawl++; crawled += raw; } }
   const crawling = crawl >= 12 && crawled > 2;   // two whole seconds under 20 frames a second
   if (frames >= 120 || crawling) {
     if (slow > 40 || crawling) {
-      if (scene.degrade()) measureStage();
+      if (scene.degrade(spent / frames)) measureStage();
       else if (crawling && !flat && watchSpeed) {   // at the lowest scale and still crawling: the drawn version from now on
         try { localStorage.setItem(FLAT_KEY, "1"); if (state === S.INTRO) location.reload(); } catch { /* private mode: stay in 3D */ }
       }
     }
-    frames = slow = crawl = crawled = 0;
+    frames = slow = crawl = crawled = spent = 0;
   }
   if (state === S.QUESTION_ACTIVE || state === S.ANSWER_PENDING) {
     const rem = Math.max(0, game.deadline - now);
@@ -836,7 +836,9 @@ function frame(now) {
     if (left > 0) $("next").innerHTML = `Next run in <b>${hms(left)}</b>`;
     else { $("next").textContent = "The next run is open."; $("new-day").hidden = false; }
   }
-  scene.update(dt);
+  fitViewport();
+  // Keep to the real clock however slow the drawing is, or every change of scene stretches with the lag.
+  for (let left = Math.min(0.5, raw); left > 0.001; left -= 0.05) scene.update(Math.min(0.05, left));
   scene.draw();
   audio.ambient(state === S.RESULTS ? 0 : dt);
   requestAnimationFrame(frame);
@@ -880,12 +882,20 @@ document.addEventListener("visibilitychange", () => {
 window.addEventListener("online", () => { if (game.offline) toast("Back online. Reconnecting…"); });
 addEventListener("resize", onResize);
 // Keep the answer box above the on-screen keyboard: size the page to the visible area.
+// iOS slides that area over a full-height page and doesn't always say so, hence the check every frame (see frame()).
+const seen = { h: 0, top: 0, keys: false };
 function fitViewport() {
-  const vv = window.visualViewport; if (!vv) return;
+  const vv = window.visualViewport; if (!vv || vv.scale > 1.05 || (vv.height === seen.h && vv.offsetTop === seen.top)) return;
   const root = document.documentElement.style;
   root.setProperty("--app-h", vv.height + "px");
   root.setProperty("--app-top", vv.offsetTop + "px");
   document.body.classList.toggle("tight", vv.height < 600);
+  // With the keyboard up the picture fills only what's left, so the chase is framed in it, not behind the keys.
+  const keys = document.documentElement.clientHeight - vv.height > 120, sized = keys !== seen.keys || (keys && vv.height !== seen.h);
+  Object.assign(seen, { h: vv.height, top: vv.offsetTop, keys });
+  document.body.classList.toggle("keys", keys);
+  if (sized) scene.resize();
+  measureStage();
 }
 if (window.visualViewport) { visualViewport.addEventListener("resize", fitViewport); visualViewport.addEventListener("scroll", fitViewport); fitViewport(); }
 if (window.ResizeObserver) new ResizeObserver(measureStage).observe($("runner-space"));

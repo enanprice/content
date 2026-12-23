@@ -24,7 +24,7 @@ function fir(rnd) {
   const g = new T.Group(); g.add(new T.Mesh(merged(p, c), new T.MeshStandardMaterial({ vertexColors: true, roughness: .75, side: T.DoubleSide })));
   const trunk = new T.Mesh(new T.CylinderGeometry(.02, .07, 2.9, 7).translate(0, 1.45, 0), new T.MeshStandardMaterial({ color: 0x2e1d11, roughness: 1 })); g.add(trunk);
   const balls = [[0xb01018, .25], [0xd9a02c, .15], [0x1d4fa0, .2]];
-  for (let i = 0; i < 30; i++) { const y = .5 + i / 30 * 2.2, a = i * 2.4, r = (3.05 - y) * .37, [col, rough] = balls[i % 3]; const b = new T.Mesh(new T.SphereGeometry(.042, 12, 9).translate(Math.cos(a) * r, y - .3 * r, Math.sin(a) * r), new T.MeshStandardMaterial({ color: col, roughness: rough, metalness: .6 })); g.add(b); }
+  for (let i = 0; i < 30; i++) { const y = .5 + i / 30 * 2.2, a = i * 2.4, r = (3.05 - y) * .37, [col, rough] = balls[i % 3]; const b = new T.Mesh(new T.SphereGeometry(.042, 9, 6).translate(Math.cos(a) * r, y - .3 * r, Math.sin(a) * r), new T.MeshStandardMaterial({ color: col, roughness: rough, metalness: .6 })); g.add(b); }
   const star = new T.Mesh(new T.SphereGeometry(.07, 5, 4).translate(0, 3.05, 0), new T.MeshStandardMaterial({ color: 0xffc040, emissive: 0xff9a20, emissiveIntensity: 2.5 })); g.add(star);
   return { scene: g };
 }
@@ -50,6 +50,20 @@ function present(col, ribbon) {
   return { scene: g };
 }
 
+/** One mesh per finish instead of one per part: thirty baubles are one thing to draw, not thirty. */
+function bake({ scene }) {
+  const by = {}, out = new T.Group(); scene.updateMatrixWorld(true);
+  scene.traverse(o => {
+    if (!o.isMesh) return;
+    let g = o.geometry.clone().applyMatrix4(o.matrixWorld); if (g.index) g = g.toNonIndexed();
+    const m = o.material, l = by[`${m.metalness}${m.emissiveIntensity}`] ||= { m, p: [], n: [], c: [] }, own = g.attributes.color, N = g.attributes.position.count;
+    l.p.push(g.attributes.position.array); l.n.push(g.attributes.normal.array); l.c.push(own ? own.array : Float32Array.from({ length: N * 3 }, (_, i) => m.color.toArray()[i % 3]));
+  });
+  const join = a => { const f = new Float32Array(a.reduce((n, x) => n + x.length, 0)); let k = 0; for (const x of a) { f.set(x, k); k += x.length; } return new T.BufferAttribute(f, 3); };
+  for (const l of Object.values(by)) { const g = new T.BufferGeometry(), m = l.m.clone(); g.setAttribute("position", join(l.p)); g.setAttribute("normal", join(l.n)); g.setAttribute("color", join(l.c)); m.color.set(0xffffff); m.vertexColors = true; out.add(new T.Mesh(g, m)); }
+  return { scene: out };
+}
+
 /** Snow lies on whatever faces the sky, lit like everything else. Water, and anything see-through, stays clear. */
 function settle(root) {
   root.traverse(o => o.isMesh && [].concat(o.material).forEach(m => {
@@ -73,13 +87,13 @@ export function dress(id, w) {
     for (let s = 0; s < 14; s++) for (let i = 0; i < 16; i++) { const k = i / 16, z = (s + k) * LEN / 14; at[i % 4].push(mat(pathX(z) + x0, top - Math.sin(k * Math.PI) * .55, z, 0, 1)); }
     const line = []; for (let s = 0; s <= 224; s++) { const z = s / 16 * LEN / 14; line.push(V(pathX(z) + x0, top - Math.sin(s / 16 % 1 * Math.PI) * .55 + .03, z)); }
     scatter(w.G, { scene: new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(line), 448, .008, 4), new T.MeshStandardMaterial({ color: 0x10180f })) }, [new T.Matrix4()], { cast: false });
-    [[1, .07, .04], [1, .62, .12], [.08, .8, .2], [.12, .35, 1]].forEach((c, i) => scatter(w.G, { scene: new T.Mesh(new T.SphereGeometry(.034, 9, 7).scale(1, 1.4, 1), new T.MeshBasicMaterial({ color: new T.Color(...c).multiplyScalar(4.5) })) }, at[i], { cast: false, receive: false }));
-    if (id !== "mine") { const z = 30; scatter(w.G, fir(rnd), [mat(pathX(z) + 2.75, 0, z, 0, .85)]); }
+    [[1, .07, .04], [1, .62, .12], [.08, .8, .2], [.12, .35, 1]].forEach((c, i) => scatter(w.G, { scene: new T.Mesh(new T.SphereGeometry(.034, 7, 5).scale(1, 1.4, 1), new T.MeshBasicMaterial({ color: new T.Color(...c).multiplyScalar(4.5) })) }, at[i], { cast: false, receive: false }));
+    if (id !== "mine") { const z = 30; scatter(w.G, bake(fir(rnd)), [mat(pathX(z) + 2.75, 0, z, 0, .85)]); }
     return;
   }
   settle(w.root);
   const far = { river: 5.2, gorge: 20.5, airstrip: 3.4 }[id] || 1.5, spot = (z, d) => { const x = id === "gorge" ? 22 + d * 2 : pathX(z) + half(z) + far + d; return [x, y(x, z) - .04, z]; };
-  scatter(w.G, fir(rnd), Array.from({ length: 11 }, (_, i) => mat(...spot((i + R(.1, .9)) * LEN / 11, R(.4, 7)), rnd() * TAU, R(.85, 1.6))));
-  const men = [[9, .1], [37, .5]]; scatter(w.G, snowman(rnd), men.map(([z, d]) => mat(...spot(z, d), R(-.3, .3), id === "gorge" ? 2 : 1.05)));
-  [[0xa3121a, 0xe8c25a], [0x14603a, 0xd8dde2], [0x1c3f86, 0xe8c25a]].forEach((c, i) => scatter(w.G, present(...c), men.map(([z]) => mat(...spot(z + .8 + i * .42, .1 + i % 2 * .4), rnd() * TAU, R(.8, 1.2)))));
+  scatter(w.G, bake(fir(rnd)), Array.from({ length: 11 }, (_, i) => mat(...spot((i + R(.1, .9)) * LEN / 11, R(.4, 7)), rnd() * TAU, R(.85, 1.6))));
+  const men = [[9, .1], [37, .5]]; scatter(w.G, bake(snowman(rnd)), men.map(([z, d]) => mat(...spot(z, d), R(-.3, .3), id === "gorge" ? 2 : 1.05)));
+  [[0xa3121a, 0xe8c25a], [0x14603a, 0xd8dde2], [0x1c3f86, 0xe8c25a]].forEach((c, i) => scatter(w.G, bake(present(...c)), men.map(([z]) => mat(...spot(z + .8 + i * .42, .1 + i % 2 * .4), rnd() * TAU, R(.8, 1.2)))));
 }

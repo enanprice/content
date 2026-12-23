@@ -31,7 +31,7 @@ export function createRide(scene) {
     loaded.set(name, { g: g.scene, info: all[name], parts });
   };
   return {
-    load, get rear() { return spec ? spec.rear : 0.42; }, get zoom() { return spec ? spec.zoom : 1; }, /** The box that stays sharp while the world blurs past. */
+    load, /** The vehicle itself, if it's loaded and he isn't in it. */ model: name => { const l = loaded.get(name); return l && l !== now ? l.g : null; }, get rear() { return spec ? spec.rear : 0.42; }, get zoom() { return spec ? spec.zoom : 1; }, /** The box that stays sharp while the world blurs past. */
     get shield() { return !now ? [1, .55, .8] : spec === RIDES.plane ? [.2, .3, .15] : spec === RIDES.jeep ? [.6, .55, .32] : [.8, .55, .7]; }, get lead() { return spec ? spec.lead : 0; }, get tall() { return spec && spec.tall || {}; },
     board(name, runner) {
       body.clear(); spec = RIDES[name] || null; now = loaded.get(name) || null; sitY = null;

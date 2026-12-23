@@ -59,7 +59,7 @@ export async function ground(G, { dir = "jungle/ground/", names = ["path", "verg
   }
   geo.setAttribute("mask", new T.BufferAttribute(mask, 1)); geo.computeVertexNormals();
   const m = new T.MeshStandardMaterial({ map: pa, normalMap: pn, roughnessMap: pr, roughness: wet, metalness: 0 });
-  m.normalScale.setScalar(1.25);
+  m.normalScale.setScalar(1.25); m.userData.maps = [va, vn, vr, ph, vh];
   m.onBeforeCompile = s => {
     Object.assign(s.uniforms, { ball: touch.ball, feet: touch.feet, soles: touch.soles, lamp: touch.lamp, shine: { value: shine }, va: { value: va }, vn: { value: vn }, vr: { value: vr }, ph: { value: ph }, vh: { value: vh } });
     s.vertexShader = "attribute float mask; varying float vMask; varying vec2 vG; varying vec3 vW;\n" + s.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvMask = mask; vG = uv; vW = (modelMatrix * vec4(transformed, 1.)).xyz;");
@@ -94,26 +94,49 @@ export function canopyShade(G, rnd) {
 
 /** Load named models from a kit folder; a missing one comes back null, so a zone still opens without it. */
 export const kit = (dir, names) => Promise.all(names.map(n => ASSETS.glb(`${dir}/${n}.glb`).catch(() => null)));
-/** Three tiles in one group, so a whole zone can be shown or hidden at once. */
+/** Three tiles in one group, so a whole zone can be shown or hidden at once. G.lots: what is scattered over them. */
 export function tiles(scene) {
   const root = new T.Group(); root.visible = false; scene.add(root);   // stays hidden while it's being built
   const G = [0, 1, 2].map(() => { const g = new T.Group(); root.add(g); return g; });
-  return { root, G, place(z) { const m0 = Math.floor((z + 16) / LEN); G.forEach((g, i) => { const k = m0 - ((m0 - i) % 3 + 3) % 3; g.position.z = k * LEN; }); } };
+  G.root = root; G.lots = [];
+  return { root, G, cull: (camera, sun) => cull(G.lots, camera, sun), place(z) { const m0 = Math.floor((z + 16) / LEN); G.forEach((g, i) => { const k = m0 - ((m0 - i) % 3 + 3) % 3; g.position.z = k * LEN; }); } };
 }
 
-/** Instance every mesh of a model at the given matrices, in all three tiles. */
+/** Send the graphics card only the copies that are in the picture, or whose shadow falls into it. Most of a zone never is. */
+const view = new T.Matrix4(), MARGIN = 3.4;   // metres of slack at the sides: a lot is only looked at again once he has run on a bit
+function cull(lots, camera, sun) {
+  const e = view.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse).elements, c = camera.position, P = [];
+  for (const s of [1, -1]) { const x = e[3] + s * e[0], y = e[7] + s * e[4], z = e[11] + s * e[8], k = 1 / Math.hypot(x, y, z); P.push(x * k, y * k, z * k, (e[15] + s * e[12]) * k); }   // left and right edges of the picture
+  const seen = (x, y, z, r) => P[0] * x + P[1] * y + P[2] * z + P[3] > -r && P[4] * x + P[5] * y + P[6] * z + P[7] > -r;
+  lots.forEach((l, n) => {
+    if (Math.abs(c.z - l.z) < 1.2 + n % 6 * .2 && Math.abs(P[0] - l.a) + Math.abs(P[4] - l.b) < .04) return;   // staggered, so they don't all come due in one frame
+    l.z = c.z; l.a = P[0]; l.b = P[4]; const to = l.im.instanceMatrix.array, m0 = Math.floor(c.z / LEN); let k = 0;
+    for (let i = 0; i < l.ball.length; i += 4) {
+      const x = l.ball[i], y = l.ball[i + 1], r = l.ball[i + 3];
+      for (let m = m0 - 1; m <= m0 + 1; m++) {
+        const z = l.ball[i + 2] + m * LEN; if (r < .0018 * Math.hypot(x - c.x, y - c.y, z - c.z)) continue;   // under a pixel
+        let ok = seen(x, y, z, r + MARGIN);
+        if (!ok && l.im.castShadow && y > 0) for (const h of [.5, 1]) { const t = h * y / sun.y; ok ||= seen(x - sun.x * t, y - h * y, z - sun.z * t, r + MARGIN); }
+        if (!ok) continue;
+        to.set(l.at.subarray(i * 4, i * 4 + 16), k * 16); to[k++ * 16 + 14] += m * LEN;
+      }
+    }
+    l.im.count = k; l.im.instanceMatrix.clearUpdateRanges(); l.im.instanceMatrix.addUpdateRange(0, k * 16); l.im.instanceMatrix.needsUpdate = true;
+  });
+}
+
+/** Lay a model out at the given matrices, repeating every tile. cull() decides which copies are drawn. */
 export function scatter(G, gltf, mats, { leafy = null, cast = true, receive = true } = {}) {
   if (!mats.length) return;
   gltf.scene.updateMatrixWorld(true);
   gltf.scene.traverse(o => {
     if (!o.isMesh) return;
     if (leafy && !o.material.userData.leaf && (o.material.alphaTest || o.material.transparent || leafy.all)) { foliage(o.material, leafy); o.material.userData.leaf = 1; }
-    let shared = null;
-    for (const g of G) {
-      const im = new T.InstancedMesh(o.geometry, o.material, mats.length);
-      if (!shared) { mats.forEach((m, i) => im.setMatrixAt(i, m.clone().multiply(o.matrixWorld))); shared = im.instanceMatrix; } else im.instanceMatrix = shared;
-      im.castShadow = cast; im.receiveShadow = receive; im.computeBoundingSphere(); g.add(im);
-    }
+    const im = new T.InstancedMesh(o.geometry, o.material, mats.length * 3), at = new Float32Array(mats.length * 16), ball = new Float32Array(mats.length * 4), m4 = new T.Matrix4(), v = new T.Vector3();
+    if (!o.geometry.boundingSphere) o.geometry.computeBoundingSphere();
+    const { center, radius } = o.geometry.boundingSphere;
+    mats.forEach((m, i) => { m4.multiplyMatrices(m, o.matrixWorld).toArray(at, i * 16); v.copy(center).applyMatrix4(m4).toArray(ball, i * 4); ball[i * 4 + 3] = radius * m4.getMaxScaleOnAxis(); });
+    im.instanceMatrix.setUsage(T.DynamicDrawUsage); im.castShadow = cast; im.receiveShadow = receive; im.frustumCulled = false; im.count = 0; G.root.add(im); G.lots.push({ im, at, ball, z: NaN });
   });
 }
 export const mat = (x, y, z, ry, s, tilt = 0, sy = s) => new T.Matrix4().compose(new T.Vector3(x, y, z), new T.Quaternion().setFromEuler(new T.Euler(tilt, ry, tilt * .6)), new T.Vector3(s, sy, s));
@@ -125,7 +148,7 @@ export const piece = (g, n) => { const o = g && g.scene.getObjectByName(n); retu
 export function pebbles(G, rnd, { colour = 0x8a7a66, count = 700, height = verge, map = null } = {}) {
   const v = new T.Vector3();
   for (let kind = 0; kind < 3; kind++) {
-    const g = new T.SphereGeometry(1, 10, 7), p = g.attributes.position, a = rnd() * 9;
+    const g = new T.SphereGeometry(1, 7, 5), p = g.attributes.position, a = rnd() * 9;
     for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i); const k = 1 + .22 * Math.sin(v.x * 2.3 + a) + .16 * Math.sin(v.y * 3.1 - a + v.z * 2) + .06 * Math.sin(v.z * 7 + v.x * 5); p.setXYZ(i, v.x * k, v.y * k * .6, v.z * k * .8); }
     g.computeVertexNormals();
     const at = Array.from({ length: Math.round(count / 3) }, () => { const z = rnd() * LEN, side = rnd() < .5 ? -1 : 1, d = rnd() < .3 ? rnd() * 2 : 1.3 + Math.pow(rnd(), 1.6) * 4.2, x = pathX(z) + side * d, s = .012 + Math.pow(rnd(), 5) * .07; return mat(x, height(x, z) + s * .15, z, rnd() * TAU, s); });

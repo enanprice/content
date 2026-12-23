@@ -11,7 +11,7 @@ precision highp float; precision highp sampler2D; precision highp sampler2DShado
 varying vec2 vUv;
 float ign(vec2 p){ return fract(52.9829189 * fract(dot(p, vec2(0.06711056, 0.00583715)))); }`;
 
-export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, half = 2, motion = true } = {}) {
+export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, taps = 8, lens = 16, half = 2, motion = true } = {}) {
   const cam = new OrthographicCamera(-1, 1, 1, -1, 0, 1);
   const quad = new Mesh(new PlaneGeometry(2, 2)); quad.frustumCulled = false;
   const pass = (fragmentShader, uniforms, defines = {}) => new ShaderMaterial({ vertexShader: VERT, fragmentShader: COMMON + fragmentShader, uniforms, defines, depthTest: false, depthWrite: false });
@@ -109,7 +109,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       vec3 W = (invView * vp).xyz; float keep = passing(W);
       vec4 pc = prevVP * vec4(W, 1.0); vec2 vel = (vUv - (pc.xy / pc.w * .5 + .5)) * blurAmt * keep;
       float vl = length(vel); vel *= min(1.0, .022 / max(vl, 1e-5));
-      if (vl > .0008) { float j = ign(gl_FragCoord.xy) - .5; vec3 s = col; float k = 1.; for (int i = 0; i < 8; i++) { vec2 o = vUv + vel * ((float(i) + .5 + j) / 8.0 - .5); float f = passing(worldAt(o)); s += min(texture2D(tColor, o).rgb, vec3(12.)) * f; k += f; } col = s / k; }   // never smears him into the scenery
+      if (vl > .0008) { float j = ign(gl_FragCoord.xy) - .5; vec3 s = col; float k = 1.; for (int i = 0; i < TAPS; i++) { vec2 o = vUv + vel * ((float(i) + .5 + j) / float(TAPS) - .5); float f = passing(worldAt(o)); s += min(texture2D(tColor, o).rgb, vec3(12.)) * f; k += f; } col = s / k; }   // never smears him into the scenery
       #endif
       if (wetness > .04) {
         vec3 P = (invView * vp).xyz, D = normalize(P - camPos); vec2 q = P.xz * vec2(5., 2.6);
@@ -119,7 +119,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       }
       // A touch of lens blur on the far forest, so the explorer stands off it.
       float coc = smoothstep(focus * 1.7, focus * 4.5, z) * 3.2;
-      if (coc > .4) { vec3 s = col; float k = 1.; for (int i = 0; i < 16; i++) { float a = float(i) * 2.39996 + ign(gl_FragCoord.xy) * 6.28; vec2 o = vec2(cos(a), sin(a)) * sqrt((float(i) + .5) / 16.) * coc / size * (size.y / 720.);
+      if (coc > .4) { vec3 s = col; float k = 1.; for (int i = 0; i < LENS; i++) { float a = float(i) * 2.39996 + ign(gl_FragCoord.xy) * 6.28; vec2 o = vec2(cos(a), sin(a)) * sqrt((float(i) + .5) / float(LENS)) * coc / size * (size.y / 720.);
         float od = texture2D(tDepth, vUv + o).x; vec4 q = invProj * vec4(vec3(vUv + o, od) * 2. - 1., 1.); float f = step(focus * 1.5, -q.z / q.w); s += min(texture2D(tColor, vUv + o).rgb, vec3(20.)) * f; k += f; } col = s / k; }
       vec3 a = vec3(0.); float w = 0.;
       for (int i = 0; i < 4; i++) { vec2 o = (vec2(i & 1, i >> 1) - .5) * airPx; vec4 t = texture2D(tAir, vUv + o); float k = 1.0 / (.02 + abs(t.a - z) / max(1., z * .1)); a += t.rgb * k; w += k; }
@@ -128,7 +128,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       col *= mix(a.g, 1.0, clamp(lum * .35, 0., .55));   // contact shade fades out of direct sun
       col = col * exp(-a.b) + hazeCol * (1.0 - exp(-a.b)) + sunCol * a.r;
       gl_FragColor = vec4(min(col, vec3(60.)), 1.0);
-    }`, { ...shared, tColor: u(main.texture), tAir: u(null), prevVP: u(new Matrix4()), viewProj: u(new Matrix4()), time: air.uniforms.time, ripple: u(.02), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), heroBox: u(new Vector3(1, .55, .8)), ball: u(new Vector4()), blurAmt: u(0.34), focus: u(6), road: u(0) }, motion ? { MOTION: 1 } : {});
+    }`, { ...shared, tColor: u(main.texture), tAir: u(null), prevVP: u(new Matrix4()), viewProj: u(new Matrix4()), time: air.uniforms.time, ripple: u(.02), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), heroBox: u(new Vector3(1, .55, .8)), ball: u(new Vector4()), blurAmt: u(0.34), focus: u(6), road: u(0) }, { TAPS: taps, LENS: lens, ...(motion && { MOTION: 1 }) });
 
   const down = pass(`uniform sampler2D tMap; uniform vec2 px; uniform float first;
     void main(){ vec3 s = vec3(0.); for (int i = 0; i < 4; i++) { vec3 c = texture2D(tMap, vUv + (vec2(i & 1, i >> 1) * 2. - 1.) * px).rgb;
@@ -166,6 +166,8 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
   const vp = new Matrix4(); let first = true;
   return {
     air, compose, final,
+    /** A thumbnail of the buffer the scene is drawn into: same format, so what is warmed up against it is ready for the real one. */
+    thumb() { const t = target({ samples, depthBuffer: true }); t.depthTexture = new DepthTexture(4, 4, UnsignedIntType); return t; },
     setSize(w, h) {
       main.setSize(w, h); comp.setSize(w, h); shared.size.value.set(w, h);
       const hw = Math.ceil(w / half), hh = Math.ceil(h / half);

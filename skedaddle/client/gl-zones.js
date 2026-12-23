@@ -1,7 +1,8 @@
 // The eight stretches of the route in 3D. Each zone supplies ground, scenery, light and how he travels; the path,
-// the boulder and the physics are the same everywhere. Zones load one ahead, and the ones behind are let go.
+// the boulder and the physics are the same everywhere. The next zone is built and warmed up while this one plays, a sliver
+// per frame, so stepping into it costs nothing; the one behind is let go.
 import * as T from "./three.js";
-import { ASSETS } from "./gl-assets.js";
+import { ASSETS, used } from "./gl-assets.js";
 import { course, verge, wind } from "./gl-world.js";
 import { dress } from "./gl-festive.js";
 import { buildJungle } from "./gl-jungle.js";
@@ -25,8 +26,12 @@ export const LOOKS = {
 };
 export const lookFor = id => LOOKS[id] || LOOKS.jungle;
 
+/** The big files of each zone, fetched two zones ahead so a quick player never outruns the download. */
+const FILES = { jungle: ["jungle/plants.glb", "jungle/trunks.glb", "jungle/ruins.glb", "jungle/rocks.glb", "jungle/log.glb"], jeep: ["open/open.glb", "open/cliff.glb", "vehicles/jeep.glb"], mine: ["stone/mine.glb", "stone/cave.glb", "vehicles/cart.glb"], airstrip: ["vehicles/plane.glb"] };
+/** opts: phone, festive, sun and bounce (the lights), target (a tiny copy of the buffer the scene is drawn into), ride,
+    actors() (resolves to who else is lit by the zone), live() (is he already running?). */
 export function createWorlds(renderer, scene, opts) {
-  const built = new Map(), pm = new T.PMREMGenerator(renderer), envs = new Map();
+  const built = new Map(), warmed = new Map(), pm = new T.PMREMGenerator(renderer), envs = new Map();
   /** Light from every direction: a sky photo outdoors, a dim warm-over-cool room underground. */
   async function light(L) {
     const k = (L.sky || String(L.room)) + (L.back || ""); if (envs.has(k)) return envs.get(k);
@@ -41,25 +46,55 @@ export function createWorlds(renderer, scene, opts) {
     envs.set(k, e); return e;
   }
   const key = id => LOOKS[id] ? id : "jungle";
+  // ---- the wings: a zone waits here, lit as it will be on stage, until its turn ----
+  const wings = new T.Scene(), eye = new T.PerspectiveCamera(), lit = opts.sun.clone(); lit.shadow.mapSize.setScalar(64); wings.add(lit, lit.target, opts.bounce.clone());
+  /** After a few milliseconds' work, let a frame through, and any typing with it. */
+  let since = 0; const rest = () => opts.live() && performance.now() - since > 5 ? new Promise(r => requestAnimationFrame(() => setTimeout(() => { since = performance.now(); r(); }))) : null;
+  const sent = new WeakSet(); let queue = Promise.resolve();
+  const small = f => { renderer.setRenderTarget(opts.target); try { f(); } finally { renderer.setRenderTarget(null); } };
+  /** Do now, bit by bit, what the graphics card would otherwise do in one long freeze the first time the zone is drawn. */
+  async function warm(w) {
+    const things = [], actors = [...await opts.actors(), opts.ride.model(w.look.ride)].filter(Boolean), jobs = [];
+    w.root.traverse(o => { if (o.isMesh) things.push(o); });
+    for (const t of used([w.root, ...actors])) if (t.isTexture && t.image && !sent.has(t)) { sent.add(t); t.addEventListener("dispose", () => sent.delete(t)); renderer.initTexture(t); await rest(); }
+    const light = () => { wings.environment = w.env; wings.environmentIntensity = w.look.env; }, done = new Set(); w.root.visible = true;
+    for (const o of [...things, ...actors]) { const k = o.material ? o.material.uuid + o.receiveShadow + Boolean(o.isInstancedMesh) : o.uuid; if (done.has(k)) continue; done.add(k); small(() => { light(); jobs.push(renderer.compileAsync(o, eye, wings)); }); await rest(); }
+    await Promise.race([Promise.all(jobs), new Promise(r => setTimeout(r, 8000))]);
+    things.forEach(o => { o.visible = false; });
+    const draw = o => {   // whatever the camera would skip is drawn too, off to the side
+      const c = o.count, was = []; o.traverse(m => { was.push([m, m.visible, m.frustumCulled]); m.visible = true; m.frustumCulled = false; }); if (o.isInstancedMesh) o.count = Math.max(1, c);
+      small(() => { light(); renderer.render(wings, eye); }); was.forEach(([m, v, f]) => { m.visible = v; m.frustumCulled = f; }); if (o.isInstancedMesh) o.count = c;
+    };
+    for (const o of things) { draw(o); await rest(); }
+    for (const o of actors) { const home = o.parent; wings.add(o); draw(o); o.removeFromParent(); home && home.add(o); await rest(); }
+    things.forEach(o => { o.visible = true; }); w.root.visible = false;
+  }
   const load = id => {
-    id = key(id);
-    if (!built.has(id)) built.set(id, (async () => { const L = LOOKS[id], [e, w] = await Promise.all([light(L), L.build(scene, opts)]); w.height ||= verge; if (opts.festive) dress(id, w); return Object.assign(w, e, { id, look: L }); })());
+    wanted = id = key(id);
+    if (!built.has(id)) built.set(id, (async () => { const L = LOOKS[id], [e, w] = await Promise.all([light(L), L.build(wings, opts), opts.ride.load(L.ride)]);
+      w.height ||= verge; await rest(); if (opts.festive) dress(id, w); Object.assign(w, e, { id, look: L });
+      await (queue = queue.catch(() => {}).then(() => warm(w))); warmed.set(id, w); return w; })());
     built.get(id).catch(() => built.delete(id));   // a dropped download can be tried again
     return built.get(id);
   };
-  let now = null;
+  let now = null, wanted = "";
   return {
-    get now() { return now; }, load, is: id => now && now.id === key(id),
-    /** Show a zone that has loaded, and let go of any that aren't it or the one before. */
+    get now() { return now; }, load, /** The zone, if it can be stepped into this instant. */ ready: id => warmed.get(key(id)),
+    async fetchAhead(id) { for (const f of FILES[id] || []) await fetch(ASSETS.url(f), { priority: "low" }).then(r => r.blob()).catch(() => {}); }, is: id => now && now.id === key(id),
+    /** Show a zone that has loaded, and let go of any but it and the next. */
     show(w) {
-      const last = now; if (last === w) return; now = w;
-      for (const [id, p] of built) p.then(o => { if (now !== o) o.root.visible = false; if (o !== now && o === last) free(id, o); }).catch(() => {});
-      w.root.visible = true; course.height = w.height;
+      if (now) now.root.visible = false; now = w;
+      scene.add(w.root); w.root.visible = true; course.height = w.height;
+      setTimeout(() => { for (const o of [...warmed.values()]) if (o !== now && o.id !== wanted) free(o); }, 1500);   // once he's running again
     },
     update(dt) { wind.value += dt; }
   };
-  /** Give the graphics memory back; the files stay cached, so coming back is quick. */
-  function free(id, w) {
-    if (opts.phone && id !== "jungle") { built.delete(id); scene.remove(w.root); w.root.traverse(o => { if (o.isInstancedMesh) o.dispose(); }); }
+  /** Give the memory back: everything the zones still standing don't share. */
+  function free(w) {
+    built.delete(w.id); warmed.delete(w.id); w.root.removeFromParent();
+    const keep = used([...warmed.values()].map(o => o.root));
+    for (const x of used([w.root])) if (!keep.has(x)) x.dispose();
+    w.root.traverse(o => { if (o.isInstancedMesh) o.dispose(); });
+    if (built.size === warmed.size) ASSETS.sweep(keep);   // not while a zone is half built
   }
 }
