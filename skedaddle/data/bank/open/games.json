@@ -2283,7 +2283,6 @@
         "Google Checkout",
         "Checkout"
       ],
-      "iGoogle",
       [
         "Google Latitude",
         "Latitude"
@@ -2307,10 +2306,6 @@
       [
         "Google Chart API",
         "Chart API"
-      ],
-      [
-        "Google Apps",
-        "Apps"
       ],
       [
         "Google Refine",
@@ -8842,7 +8837,7 @@
     "completeness": "complete: the four animatronics of the 2014 game plus the bare endoskeleton; the cupcake is accepted because it is an animatronic in the 2023 film. Later-game characters are rejected."
   },
   {
-    "prompt": "A Legend of Zelda game",
+    "prompt": "A Legend of Zelda game, by its subtitle",
     "category": "games & internet",
     "answers": [
       [
@@ -8906,12 +8901,6 @@
       ],
       "Echoes of Wisdom",
       [
-        "The Legend of Zelda",
-        "Zelda",
-        "Zelda 1",
-        "Legend of Zelda"
-      ],
-      [
         "The Adventure of Link",
         "Zelda II",
         "Zelda 2",
@@ -8960,6 +8949,10 @@
       "Zelda Game & Watch"
     ],
     "reject": [
+      "The Legend of Zelda",
+      "Zelda",
+      "Zelda 1",
+      "Legend of Zelda",
       "Zelda film",
       "Skyrim",
       "Elden Ring",

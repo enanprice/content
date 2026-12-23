@@ -547,10 +547,9 @@
     "completeness": "near-complete: covers all common Western and many world plucked/bowed instruments. Piano rejected because its strings are struck by hammers."
   },
   {
-    "prompt": "A character in the Super Mario games or films",
+    "prompt": "A Super Mario character, besides Mario",
     "category": "film, tv & music",
     "answers": [
-      "Mario",
       "Luigi",
       [
         "Princess Peach",
@@ -748,6 +747,7 @@
       ]
     ],
     "reject": [
+      "Mario",
       "Sonic",
       "Link",
       "Zelda",
@@ -3446,15 +3446,9 @@
     "completeness": "near-complete: all main characters and villains across Despicable Me 1–4, Minions and Minions: The Rise of Gru. Minions 3 (2027) not yet out. Generic 'Minion' accepted."
   },
   {
-    "prompt": "A character in Winnie-the-Pooh",
+    "prompt": "A character in Winnie-the-Pooh, besides Pooh",
     "category": "film, tv & music",
     "answers": [
-      [
-        "Winnie-the-Pooh",
-        "Pooh",
-        "Pooh Bear",
-        "Winnie"
-      ],
       "Piglet",
       "Tigger",
       "Eeyore",
@@ -3506,6 +3500,10 @@
       ]
     ],
     "reject": [
+      "Winnie-the-Pooh",
+      "Pooh",
+      "Pooh Bear",
+      "Winnie",
       "Paddington",
       "Peter Rabbit",
       "Bambi",

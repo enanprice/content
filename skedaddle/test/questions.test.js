@@ -60,12 +60,12 @@ test("today's questions come from today's file, in round order", () => {
 });
 
 test("a date with no file falls back to the same 20 questions for everyone, with the right difficulty curve", () => {
-  const a = questionsForDate("2027-01-15", DAYS, PRACTICE), b = questionsForDate("2027-01-15", DAYS, PRACTICE);
+  const a = questionsForDate("2099-01-15", DAYS, PRACTICE), b = questionsForDate("2099-01-15", DAYS, PRACTICE);
   assert.deepEqual(a.map(q => q.id), b.map(q => q.id));
   assert.equal(a.length, 20);
   assert.equal(new Set(a.map(q => q.id)).size, 20);
   assert.deepEqual(a.map(q => q.difficulty), DAYS["2026-12-03"].map(q => q.difficulty));
-  assert.notDeepEqual(questionsForDate("2027-01-16", DAYS, PRACTICE).map(q => q.id), a.map(q => q.id));
+  assert.notDeepEqual(questionsForDate("2099-01-16", DAYS, PRACTICE).map(q => q.id), a.map(q => q.id));
 });
 
 test("a missing day's stand-in never borrows a question from that day or a later one", () => {

@@ -1,0 +1,2609 @@
+[
+  {
+    "id": "2027-01-06-r01",
+    "date": "2027-01-06",
+    "round": 1,
+    "difficulty": "easy",
+    "category": "everyday life",
+    "question": "A unit of time",
+    "answers": [
+      [
+        "second",
+        "sec"
+      ],
+      [
+        "minute",
+        "min"
+      ],
+      [
+        "hour",
+        "hr"
+      ],
+      "day",
+      "week",
+      "fortnight",
+      "month",
+      "year",
+      "decade",
+      "century",
+      "millennium",
+      "millisecond",
+      "nanosecond",
+      "leap year",
+      "microsecond",
+      "season",
+      "light year",
+      "quarter",
+      "era",
+      [
+        "eon",
+        "aeon"
+      ],
+      "epoch",
+      "score",
+      "picosecond",
+      "jiffy",
+      "moment",
+      "femtosecond",
+      "planck time",
+      "weekend",
+      [
+        "half hour",
+        "half an hour"
+      ],
+      "quarter of an hour",
+      "half term",
+      "term",
+      "semester",
+      "olympiad",
+      "generation",
+      "age"
+    ],
+    "reject": [
+      "clock",
+      "watch",
+      "metre",
+      "speed",
+      "morning",
+      "january",
+      "monday"
+    ],
+    "explanation": "Answers include second, minute, hour, day, week, fortnight and month.",
+    "source": "https://en.wikipedia.org/wiki/Unit_of_time",
+    "bankId": "open-unit-of-time",
+    "ease": 95
+  },
+  {
+    "id": "2027-01-06-r02",
+    "date": "2027-01-06",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "science & body",
+    "question": "A kind of fuel",
+    "answers": [
+      [
+        "petrol",
+        "gasoline",
+        "unleaded"
+      ],
+      "diesel",
+      "coal",
+      [
+        "oil",
+        "crude oil",
+        "heating oil"
+      ],
+      [
+        "gas",
+        "natural gas"
+      ],
+      [
+        "wood",
+        "logs",
+        "firewood"
+      ],
+      "hydrogen",
+      [
+        "nuclear",
+        "uranium",
+        "nuclear fuel",
+        "plutonium"
+      ],
+      "charcoal",
+      [
+        "kerosene",
+        "paraffin"
+      ],
+      [
+        "jet fuel",
+        "aviation fuel"
+      ],
+      [
+        "biofuel",
+        "biodiesel"
+      ],
+      [
+        "ethanol",
+        "bioethanol"
+      ],
+      [
+        "propane",
+        "lpg"
+      ],
+      "butane",
+      "methane",
+      "peat",
+      "biomass",
+      [
+        "rocket fuel",
+        "liquid hydrogen"
+      ],
+      "e10",
+      "methanol",
+      "biogas",
+      "coke",
+      [
+        "wood pellets",
+        "pellets"
+      ],
+      [
+        "fossil fuel",
+        "fossil"
+      ],
+      "food",
+      "dung",
+      "vegetable oil",
+      "acetylene",
+      "hydrazine",
+      "deuterium",
+      "turf",
+      "alcohol",
+      "wax",
+      "e5",
+      "thorium",
+      "shale gas",
+      "liquid oxygen",
+      "red diesel"
+    ],
+    "reject": [
+      "water",
+      "solar",
+      "wind",
+      "electricity",
+      "fire",
+      "battery",
+      "steam"
+    ],
+    "explanation": "Answers include petrol, diesel, coal, oil, gas, wood and hydrogen.",
+    "source": "https://en.wikipedia.org/wiki/Fuel",
+    "bankId": "open-kind-of-fuel",
+    "ease": 88
+  },
+  {
+    "id": "2027-01-06-r03",
+    "date": "2027-01-06",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "food & drink",
+    "question": "An oil used in cooking",
+    "answers": [
+      [
+        "olive",
+        "olive oil",
+        "extra virgin olive oil"
+      ],
+      [
+        "vegetable",
+        "vegetable oil"
+      ],
+      [
+        "sunflower",
+        "sunflower oil"
+      ],
+      [
+        "coconut",
+        "coconut oil"
+      ],
+      [
+        "rapeseed",
+        "canola",
+        "rapeseed oil"
+      ],
+      [
+        "sesame",
+        "sesame oil"
+      ],
+      [
+        "peanut",
+        "groundnut",
+        "peanut oil"
+      ],
+      [
+        "avocado",
+        "avocado oil"
+      ],
+      [
+        "corn",
+        "corn oil"
+      ],
+      [
+        "palm",
+        "palm oil"
+      ],
+      [
+        "chilli",
+        "chilli oil"
+      ],
+      [
+        "walnut",
+        "walnut oil"
+      ],
+      [
+        "soybean",
+        "soya",
+        "soya bean oil",
+        "soybean oil"
+      ],
+      [
+        "truffle",
+        "truffle oil"
+      ],
+      [
+        "garlic",
+        "garlic oil"
+      ],
+      [
+        "grapeseed",
+        "grape seed"
+      ],
+      [
+        "flaxseed",
+        "linseed"
+      ],
+      "almond",
+      "hazelnut",
+      "rice bran",
+      [
+        "fry light",
+        "spray oil"
+      ],
+      "safflower",
+      "cottonseed",
+      "mustard",
+      "argan",
+      "hemp",
+      "pumpkin seed",
+      "macadamia",
+      "fish oil"
+    ],
+    "reject": [
+      "engine",
+      "butter",
+      "baby",
+      "vinegar",
+      "petrol",
+      "lard",
+      "motor",
+      "crude"
+    ],
+    "explanation": "Answers include olive, vegetable, sunflower, coconut, rapeseed, sesame and peanut.",
+    "source": "https://en.wikipedia.org/wiki/Cooking_oil",
+    "bankId": "open-oil-used-in-cooking",
+    "ease": 83
+  },
+  {
+    "id": "2027-01-06-r04",
+    "date": "2027-01-06",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "words",
+    "question": "A word starting with a silent K",
+    "answers": [
+      [
+        "knife",
+        "knives"
+      ],
+      [
+        "know",
+        "knows",
+        "known",
+        "knew"
+      ],
+      [
+        "knee",
+        "knees"
+      ],
+      "knight",
+      "knock",
+      "knot",
+      [
+        "knit",
+        "knitting",
+        "knitted",
+        "knitwear"
+      ],
+      "knob",
+      [
+        "knuckle",
+        "knuckles"
+      ],
+      [
+        "kneel",
+        "kneeling",
+        "knelt"
+      ],
+      "knowledge",
+      "knickers",
+      "knack",
+      "knead",
+      "knackered",
+      "knave",
+      "knapsack",
+      "knell",
+      "knoll",
+      [
+        "knickknack",
+        "knick-knack"
+      ],
+      "kneecap",
+      "knotty",
+      [
+        "knobbly",
+        "knobby"
+      ],
+      "knightly",
+      "knighthood",
+      "knowing",
+      "knowingly",
+      "know-how",
+      "knacker",
+      [
+        "knockout",
+        "knock-out"
+      ],
+      "knavish",
+      "knur",
+      "knotted",
+      "knotweed",
+      "knightsbridge",
+      "knocker",
+      "knowledgeable",
+      "knuckleduster",
+      "knickerbocker",
+      "knish",
+      "knucklehead"
+    ],
+    "reject": [
+      "king",
+      "kite",
+      "key",
+      "kick",
+      "gnome",
+      "night",
+      "pneumonia",
+      "kitchen",
+      "write",
+      "gnat"
+    ],
+    "explanation": "Answers include knife, know, knee, knight, knock, knot and knit.",
+    "source": "https://en.wikipedia.org/wiki/Silent_k_and_g",
+    "bankId": "open-word-starting-with-a-silent-k",
+    "ease": 76
+  },
+  {
+    "id": "2027-01-06-r05",
+    "date": "2027-01-06",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "film, tv & music",
+    "question": "A character in The Lion King",
+    "answers": [
+      "Simba",
+      "Mufasa",
+      "Scar",
+      "Nala",
+      "Timon",
+      [
+        "Pumbaa",
+        "Pumba"
+      ],
+      "Rafiki",
+      "Zazu",
+      "Sarabi",
+      "Shenzi",
+      "Banzai",
+      "Ed",
+      "Kiara",
+      "Kovu",
+      "Sarafina",
+      "Zira",
+      "Vitani",
+      "Nuka",
+      "Kion",
+      "Taka",
+      "Kiros"
+    ],
+    "reject": [
+      "Baloo",
+      "Bagheera",
+      "Aslan",
+      "Shere Khan",
+      "Bambi",
+      "Mowgli",
+      "Alex"
+    ],
+    "explanation": "Answers include Simba, Mufasa, Scar, Nala, Timon, Pumbaa and Rafiki.",
+    "source": "https://en.wikipedia.org/wiki/List_of_The_Lion_King_characters",
+    "bankId": "open-character-in-the-lion-king",
+    "ease": 75
+  },
+  {
+    "id": "2027-01-06-r06",
+    "date": "2027-01-06",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "food",
+    "question": "A kind or brand of tea",
+    "answers": [
+      [
+        "English Breakfast",
+        "Breakfast tea",
+        "Builder's tea",
+        "Builder's",
+        "Black tea",
+        "Normal tea",
+        "Regular tea",
+        "Ordinary tea",
+        "Everyday tea"
+      ],
+      "Earl Grey",
+      "Lady Grey",
+      "Green tea",
+      [
+        "Sencha",
+        "Gyokuro",
+        "Genmaicha",
+        "Hojicha",
+        "Gunpowder",
+        "Longjing",
+        "Dragon Well"
+      ],
+      "Matcha",
+      [
+        "White tea",
+        "Silver Needle",
+        "White peony",
+        "Bai Mudan"
+      ],
+      "Oolong",
+      [
+        "Pu-erh",
+        "Puer",
+        "Pu'er"
+      ],
+      "Darjeeling",
+      "Assam",
+      "Ceylon",
+      [
+        "Lapsang souchong",
+        "Lapsang"
+      ],
+      "Keemun",
+      [
+        "Jasmine",
+        "Jasmine tea"
+      ],
+      [
+        "Chai",
+        "Masala chai",
+        "Chai latte"
+      ],
+      [
+        "Rooibos",
+        "Redbush",
+        "Red bush"
+      ],
+      [
+        "Peppermint",
+        "Mint tea",
+        "Mint",
+        "Peppermint tea"
+      ],
+      [
+        "Chamomile",
+        "Camomile"
+      ],
+      [
+        "Fruit tea",
+        "Berry tea",
+        "Fruit infusion",
+        "Blackcurrant tea",
+        "Spiced apple"
+      ],
+      [
+        "Herbal tea",
+        "Infusion",
+        "Tisane"
+      ],
+      [
+        "Lemon tea",
+        "Lemon and ginger",
+        "Ginger tea",
+        "Ginger"
+      ],
+      "Hibiscus",
+      "Rosehip",
+      "Nettle",
+      [
+        "Fennel tea",
+        "Lemongrass",
+        "Liquorice tea",
+        "Echinacea",
+        "Turmeric tea",
+        "Lavender tea",
+        "Rose tea",
+        "Barley tea"
+      ],
+      [
+        "Iced tea",
+        "Ice tea"
+      ],
+      [
+        "Bubble tea",
+        "Boba",
+        "Boba tea",
+        "Pearl milk tea"
+      ],
+      [
+        "Milk tea",
+        "Thai tea",
+        "Hong Kong milk tea",
+        "Teh tarik"
+      ],
+      [
+        "Yerba mate",
+        "Mate",
+        "Maté"
+      ],
+      [
+        "Decaf",
+        "Decaffeinated tea"
+      ],
+      "Russian Caravan",
+      "Irish Breakfast",
+      "Scottish Breakfast",
+      "Nilgiri",
+      "Kenyan tea",
+      "Yunnan",
+      "Kombucha",
+      "Sweet tea",
+      "London Fog",
+      [
+        "Kashmiri chai",
+        "Pink tea",
+        "Noon chai"
+      ],
+      "Butter tea",
+      "Yorkshire Tea",
+      "PG Tips",
+      "Tetley",
+      "Typhoo",
+      "Twinings",
+      "Clipper",
+      "Pukka",
+      "Teapigs",
+      "Lipton",
+      "Brooke Bond",
+      [
+        "Taylors",
+        "Taylors of Harrogate"
+      ],
+      "Dilmah",
+      "Ahmad",
+      "Barry's",
+      "Lyons",
+      "Punjana",
+      "Whittard",
+      [
+        "Fortnum & Mason",
+        "Fortnum's"
+      ],
+      "Jacksons",
+      "Celestial Seasonings",
+      [
+        "Bird & Blend",
+        "Bird and Blend"
+      ],
+      "Yogi",
+      "Heath & Heather",
+      "Higher Living",
+      "London Fruit & Herb",
+      "Good Earth",
+      "Tazo",
+      "Red Rose",
+      "Glengettie",
+      "Scottish Blend",
+      "T2",
+      "Tea Huggers",
+      "Bigelow",
+      "Tea India",
+      "Brew Tea Co",
+      "Ringtons",
+      "Nambarrie",
+      "Thompson's",
+      "Lancashire Tea",
+      "Novus",
+      "Harney & Sons",
+      "Mariage Frères",
+      "TWG",
+      "Yorkshire Gold",
+      "Brooke Bond PG"
+    ],
+    "reject": [
+      "Coffee",
+      "Hot chocolate",
+      "Afternoon tea",
+      "Cream tea",
+      "High tea",
+      "Kenco",
+      "Nescafé"
+    ],
+    "explanation": "Teas include English Breakfast, Earl Grey, green, peppermint, chamomile, rooibos, chai and Darjeeling, and UK brands like Yorkshire Tea, PG Tips, Tetley, Typhoo and Twinings.",
+    "source": "https://en.wikipedia.org/wiki/Tea_in_the_United_Kingdom",
+    "bankId": "open-kind-or-brand-of-tea",
+    "ease": 67
+  },
+  {
+    "id": "2027-01-06-r07",
+    "date": "2027-01-06",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "animals & nature",
+    "question": "An extinct animal that wasn't a dinosaur",
+    "answers": [
+      "dodo",
+      [
+        "woolly mammoth",
+        "mammoth"
+      ],
+      [
+        "sabre-toothed tiger",
+        "sabre tooth tiger",
+        "saber-toothed cat",
+        "smilodon",
+        "sabre tooth"
+      ],
+      [
+        "tasmanian tiger",
+        "thylacine"
+      ],
+      "great auk",
+      "passenger pigeon",
+      "quagga",
+      [
+        "woolly rhino",
+        "woolly rhinoceros"
+      ],
+      "mastodon",
+      "megalodon",
+      [
+        "pterodactyl",
+        "pterosaur",
+        "pteranodon"
+      ],
+      [
+        "ground sloth",
+        "giant sloth",
+        "megatherium"
+      ],
+      "moa",
+      "elephant bird",
+      "irish elk",
+      "trilobite",
+      "ammonite",
+      [
+        "steller's sea cow",
+        "stellers sea cow"
+      ],
+      "cave bear",
+      "aurochs",
+      "dire wolf",
+      "plesiosaur",
+      "ichthyosaur",
+      "mosasaur",
+      "neanderthal",
+      "dimetrodon",
+      "golden toad",
+      "caspian tiger",
+      "carolina parakeet",
+      "titanoboa",
+      "glyptodon",
+      "giant beaver",
+      "cave lion",
+      "haast's eagle",
+      "baiji",
+      "pyrenean ibex",
+      "terror bird",
+      "bluebuck",
+      "caribbean monk seal",
+      "atlas bear",
+      "laughing owl",
+      "gigantopithecus",
+      "dunkleosteus"
+    ],
+    "reject": [
+      "t-rex",
+      "tyrannosaurus",
+      "triceratops",
+      "stegosaurus",
+      "velociraptor",
+      "diplodocus",
+      "panda",
+      "tiger",
+      "unicorn",
+      "crocodile"
+    ],
+    "explanation": "Answers include dodo, woolly mammoth, sabre-toothed tiger, tasmanian tiger, great auk, passenger pigeon and quagga.",
+    "source": "https://en.wikipedia.org/wiki/Extinction",
+    "bankId": "open-extinct-animal-that-wasnt-a-dinosaur",
+    "ease": 66
+  },
+  {
+    "id": "2027-01-06-r08",
+    "date": "2027-01-06",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "sport & games",
+    "question": "A shot in tennis",
+    "answers": [
+      [
+        "Forehand",
+        "Forehand drive"
+      ],
+      [
+        "Backhand",
+        "Two-handed backhand",
+        "One-handed backhand"
+      ],
+      [
+        "Serve",
+        "Service",
+        "First serve",
+        "Second serve",
+        "Flat serve",
+        "Kick serve",
+        "Slice serve",
+        "Topspin serve",
+        "Underarm serve"
+      ],
+      "Volley",
+      "Half-volley",
+      "Lob",
+      [
+        "Smash",
+        "Overhead smash",
+        "Overhead",
+        "Jump smash"
+      ],
+      [
+        "Drop shot",
+        "Drop"
+      ],
+      [
+        "Slice",
+        "Backhand slice",
+        "Sliced backhand"
+      ],
+      "Topspin",
+      "Passing shot",
+      [
+        "Return",
+        "Return of serve"
+      ],
+      "Ace",
+      "Approach shot",
+      "Groundstroke",
+      "Chip",
+      [
+        "Tweener",
+        "Between the legs",
+        "Hot dog"
+      ],
+      "Moonball",
+      "Drive",
+      "Swinging volley",
+      "Drop volley",
+      "Lob volley",
+      "Squash shot",
+      [
+        "Inside-out forehand",
+        "Inside out"
+      ],
+      "Down the line",
+      [
+        "Cross-court",
+        "Crosscourt"
+      ],
+      "Chip and charge",
+      "Backspin",
+      "Bounce smash",
+      "Sneak attack",
+      [
+        "Angle",
+        "Short angle"
+      ]
+    ],
+    "reject": [
+      "Deuce",
+      "Love",
+      "Let",
+      "Fault",
+      "Double fault",
+      "Rally",
+      "Spike",
+      "Clear",
+      "Dink",
+      "Bunt",
+      "Putt"
+    ],
+    "explanation": "Forehand, backhand, serve, volley, lob, smash, slice and drop shot are all tennis shots.",
+    "source": "https://en.wikipedia.org/wiki/Glossary_of_tennis_terms",
+    "bankId": "open-shot-in-tennis",
+    "ease": 64
+  },
+  {
+    "id": "2027-01-06-r09",
+    "date": "2027-01-06",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "everyday life",
+    "question": "A UK charity with shops on the high street",
+    "answers": [
+      "Oxfam",
+      [
+        "British Heart Foundation",
+        "BHF"
+      ],
+      [
+        "Cancer Research UK",
+        "Cancer Research",
+        "CRUK"
+      ],
+      [
+        "Barnardo's",
+        "Barnardos"
+      ],
+      "Sue Ryder",
+      "Scope",
+      [
+        "Age UK",
+        "Help the Aged",
+        "Age Concern"
+      ],
+      "Marie Curie",
+      [
+        "British Red Cross",
+        "Red Cross"
+      ],
+      "Mind",
+      [
+        "Salvation Army",
+        "Sally Army",
+        "SA Trading"
+      ],
+      "Shelter",
+      "Cats Protection",
+      "Blue Cross",
+      "RSPCA",
+      "PDSA",
+      "Dogs Trust",
+      "Save the Children",
+      [
+        "Air Ambulance",
+        "Air Ambulance Service"
+      ],
+      "YMCA",
+      "Sense",
+      "Emmaus",
+      [
+        "St Vincent de Paul",
+        "Vincent's",
+        "SVP"
+      ],
+      "TRAID",
+      "FARA",
+      "Mencap",
+      [
+        "Macmillan",
+        "Macmillan Cancer Support"
+      ],
+      "DEBRA",
+      "NSPCC",
+      [
+        "Royal British Legion",
+        "British Legion",
+        "Poppy shop"
+      ],
+      "Crisis",
+      [
+        "Children's Society",
+        "The Children's Society"
+      ],
+      "Action for Children",
+      [
+        "Tenovus",
+        "Tenovus Cancer Care"
+      ],
+      [
+        "Chest Heart & Stroke Scotland",
+        "CHSS"
+      ],
+      "Bernardo's",
+      [
+        "Hospice",
+        "Local hospice",
+        "Hospice shop"
+      ],
+      "St Christopher's Hospice",
+      "St Luke's Hospice",
+      "St Ann's Hospice",
+      "St Catherine's Hospice",
+      "St Peter's Hospice",
+      "St Michael's Hospice",
+      "St Barnabas Hospice",
+      "St Wilfrid's Hospice",
+      "Martin House",
+      "Demelza",
+      "Acorns",
+      "Naomi House",
+      "Shooting Star",
+      "Helen & Douglas House",
+      "Keech Hospice",
+      "Rennie Grove",
+      "Princess Alice Hospice",
+      "Pilgrims Hospice",
+      "Ellenor",
+      "Severn Hospice",
+      "Ashgate Hospice",
+      "Rowcroft",
+      "Thames Hospice",
+      "Prospect Hospice",
+      "Hospiscare",
+      "Julia's House",
+      "Children's Hospice South West",
+      [
+        "Great Ormond Street",
+        "GOSH"
+      ],
+      "Teenage Cancer Trust",
+      "Animal Welfare Trust",
+      "Wood Green",
+      [
+        "Battersea",
+        "Battersea Dogs & Cats Home"
+      ],
+      "Woodgreen",
+      "Alzheimer's Society",
+      "Leonard Cheshire",
+      "Whizz-Kidz",
+      "Action Cancer",
+      "Sightsavers",
+      "Guide Dogs",
+      "RNIB",
+      "RNLI",
+      "Christian Aid",
+      "CAFOD",
+      "Tearfund",
+      "Islamic Relief",
+      "Muslim Aid",
+      "Shaw Trust",
+      "Heart Research UK",
+      "Bliss",
+      [
+        "British Lung Foundation",
+        "Asthma + Lung UK"
+      ],
+      "Kidney Care UK",
+      "Prostate Cancer UK",
+      "Breast Cancer Now",
+      "Cancer Research Wales",
+      "Little Havens",
+      "Havens Hospices",
+      [
+        "EACH",
+        "East Anglia's Children's Hospices"
+      ],
+      "Rainbows",
+      "Claire House",
+      "Zoe's Place",
+      "Francis House",
+      "Bluebell Wood",
+      "Derian House"
+    ],
+    "reject": [
+      "Cash Converters",
+      "CEX",
+      "CeX",
+      "Poundland",
+      "TK Maxx",
+      "Children in Need",
+      "Comic Relief",
+      "Red Nose Day",
+      "UNICEF",
+      "WWF",
+      "Greenpeace",
+      "Amnesty"
+    ],
+    "explanation": "Oxfam, British Heart Foundation, Cancer Research UK, Barnardo's, Sue Ryder, Scope, Age UK and the Red Cross all run high-street shops.",
+    "source": "https://www.charityretail.org.uk/",
+    "bankId": "open-uk-charity-with-shops-on-the-high-street",
+    "ease": 62
+  },
+  {
+    "id": "2027-01-06-r10",
+    "date": "2027-01-06",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "places",
+    "question": "A city in the Netherlands",
+    "answers": [
+      "Amsterdam",
+      "Rotterdam",
+      [
+        "The Hague",
+        "Den Haag",
+        "Hague"
+      ],
+      "Utrecht",
+      "Eindhoven",
+      "Groningen",
+      "Maastricht",
+      "Haarlem",
+      "Delft",
+      "Leiden",
+      "Arnhem",
+      "Nijmegen",
+      "Breda",
+      "Tilburg",
+      "Alkmaar",
+      "Almere",
+      "Enschede",
+      [
+        "Den Bosch",
+        "'s-Hertogenbosch"
+      ],
+      "Gouda",
+      "Zwolle",
+      "Leeuwarden",
+      "Venlo",
+      "Hilversum",
+      "Dordrecht",
+      "Apeldoorn",
+      "Amersfoort",
+      "Deventer",
+      "Heerenveen",
+      "Zaandam",
+      "Hoorn",
+      "Middelburg",
+      "Edam",
+      "Roermond",
+      "Roosendaal",
+      [
+        "Vlissingen",
+        "Flushing"
+      ],
+      "Helmond",
+      "Assen",
+      "Emmen",
+      "Zoetermeer",
+      "Heerlen",
+      "Lelystad",
+      "Sittard",
+      "Oss",
+      "Den Helder",
+      "Schiedam"
+    ],
+    "reject": [
+      "Brussels",
+      "Bruges",
+      "Antwerp",
+      "Copenhagen",
+      "Hamburg",
+      "Holland",
+      "Ghent",
+      "Cologne",
+      "Luxembourg"
+    ],
+    "explanation": "Answers include Amsterdam, Rotterdam, The Hague, Utrecht, Eindhoven, Groningen and Maastricht.",
+    "source": "https://en.wikipedia.org/wiki/List_of_cities_in_the_Netherlands_by_province",
+    "bankId": "open-city-in-the-netherlands",
+    "ease": 56
+  },
+  {
+    "id": "2027-01-06-r11",
+    "date": "2027-01-06",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "film, tv & music",
+    "question": "One of the Spice Girls, by stage name or real name",
+    "answers": [
+      [
+        "Baby Spice",
+        "Baby",
+        "Emma Bunton",
+        "Emma"
+      ],
+      [
+        "Scary Spice",
+        "Scary",
+        "Mel B",
+        "Melanie B",
+        "Melanie Brown"
+      ],
+      [
+        "Sporty Spice",
+        "Sporty",
+        "Mel C",
+        "Melanie C",
+        "Melanie Chisholm"
+      ],
+      [
+        "Ginger Spice",
+        "Ginger",
+        "Geri Halliwell",
+        "Geri Horner",
+        "Geri"
+      ],
+      [
+        "Posh Spice",
+        "Posh",
+        "Victoria Beckham",
+        "Victoria Adams",
+        "Victoria"
+      ]
+    ],
+    "reject": [
+      "Cheryl",
+      "Old Spice",
+      "Sexy Spice",
+      "Kerry Katona",
+      "Happy Spice",
+      "Kimberley",
+      "Shania",
+      "Nadine",
+      "Pumpkin Spice"
+    ],
+    "explanation": "Baby Spice, Scary Spice, Sporty Spice, Ginger Spice and Posh Spice.",
+    "source": "https://en.wikipedia.org/wiki/Spice_Girls",
+    "bankId": "open-one-of-the-spice-girls-by-stage-name-or-real-name",
+    "ease": 47
+  },
+  {
+    "id": "2027-01-06-r12",
+    "date": "2027-01-06",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "brands & products",
+    "question": "A watch brand from Switzerland",
+    "answers": [
+      "Rolex",
+      "Swatch",
+      "Omega",
+      [
+        "TAG Heuer",
+        "Tag",
+        "Heuer"
+      ],
+      "Tissot",
+      "Patek Philippe",
+      [
+        "Audemars Piguet",
+        "AP"
+      ],
+      "Breitling",
+      "Longines",
+      "Hublot",
+      "Raymond Weil",
+      "Rado",
+      "Mido",
+      "Certina",
+      "Hamilton",
+      [
+        "Victorinox",
+        "Swiss Army"
+      ],
+      "Swiss Military",
+      "Oris",
+      "Tudor",
+      "Jaeger-LeCoultre",
+      "IWC",
+      "Panerai",
+      "Vacheron Constantin",
+      "Zenith",
+      "Chopard",
+      "Piaget",
+      "Baume & Mercier",
+      "Blancpain",
+      "Breguet",
+      "Ulysse Nardin",
+      "Frederique Constant",
+      "Maurice Lacroix",
+      "Movado",
+      "Ebel",
+      "Corum",
+      "Girard-Perregaux",
+      "Richard Mille",
+      "Roger Dubuis",
+      "Franck Muller",
+      "H. Moser & Cie",
+      "Jaquet Droz",
+      "Edox",
+      "Wenger",
+      "Alpina",
+      "Luminox",
+      "Mondaine",
+      "Flik Flak",
+      "Cartier",
+      "Glycine",
+      "Eterna",
+      "Fortis",
+      "Bovet",
+      "Parmigiani",
+      "De Bethune",
+      "MB&F",
+      "Urwerk",
+      "Greubel Forsey",
+      "Czapek",
+      "Louis Erard",
+      "Norqain",
+      "Universal Genève",
+      "Favre-Leuba",
+      "Doxa",
+      "Enicar",
+      "Bulgari",
+      "Carl F. Bucherer",
+      "Bucherer",
+      "Cyma",
+      "Graham",
+      "Perrelet",
+      "Hautlence",
+      "Rotary",
+      "Bell & Ross",
+      "Ball",
+      "Chronoswiss",
+      "Ernest Borel",
+      "Zodiac"
+    ],
+    "reject": [
+      "Seiko",
+      "Casio",
+      "Citizen",
+      "G-Shock",
+      "Orient",
+      "Bulova",
+      "Timex",
+      "Fossil",
+      "Michael Kors",
+      "Sekonda",
+      "Accurist",
+      "Ingersoll",
+      "Junghans",
+      "Glashütte",
+      "A. Lange & Söhne",
+      "Nomos",
+      "Sinn",
+      "Christopher Ward",
+      "Daniel Wellington",
+      "Apple Watch",
+      "Garmin",
+      "Fitbit",
+      "Lindt",
+      "Toblerone"
+    ],
+    "explanation": "Rolex, Swatch, Omega, TAG Heuer, Tissot, Patek Philippe, Breitling and Longines are Swiss; Seiko, Casio and Citizen are Japanese.",
+    "source": "https://en.wikipedia.org/wiki/List_of_watch_manufacturers",
+    "bankId": "open-watch-brand-from-switzerland",
+    "ease": 46
+  },
+  {
+    "id": "2027-01-06-r13",
+    "date": "2027-01-06",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "food & drink",
+    "question": "A Thai dish",
+    "answers": [
+      [
+        "Pad thai",
+        "Phad thai"
+      ],
+      [
+        "Green curry",
+        "Thai green curry",
+        "Gaeng keow wan"
+      ],
+      [
+        "Red curry",
+        "Thai red curry",
+        "Gaeng phet"
+      ],
+      [
+        "Massaman",
+        "Massaman curry",
+        "Mussaman"
+      ],
+      [
+        "Panang",
+        "Panang curry",
+        "Penang curry"
+      ],
+      "Yellow curry",
+      "Jungle curry",
+      [
+        "Tom yum",
+        "Tom yum goong",
+        "Tom yam"
+      ],
+      [
+        "Tom kha",
+        "Tom kha gai"
+      ],
+      [
+        "Satay",
+        "Chicken satay"
+      ],
+      [
+        "Som tam",
+        "Papaya salad",
+        "Green papaya salad"
+      ],
+      [
+        "Pad see ew",
+        "Pad see eew"
+      ],
+      [
+        "Pad kee mao",
+        "Drunken noodles"
+      ],
+      [
+        "Pad kra pao",
+        "Pad krapow",
+        "Holy basil stir-fry",
+        "Kra pao"
+      ],
+      [
+        "Khao pad",
+        "Thai fried rice"
+      ],
+      "Khao soi",
+      [
+        "Larb",
+        "Laab",
+        "Larb gai"
+      ],
+      [
+        "Sticky rice",
+        "Khao niao"
+      ],
+      [
+        "Mango sticky rice",
+        "Khao niao mamuang"
+      ],
+      [
+        "Thai fish cakes",
+        "Tod mun pla",
+        "Tod mun"
+      ],
+      [
+        "Thai spring rolls",
+        "Por pia",
+        "Spring rolls"
+      ],
+      "Pad prik khing",
+      [
+        "Gai yang",
+        "Grilled chicken"
+      ],
+      "Moo ping",
+      "Moo dang",
+      "Khao man gai",
+      [
+        "Boat noodles",
+        "Kuay teow reua"
+      ],
+      [
+        "Kuay teow",
+        "Guay tiew",
+        "Noodle soup"
+      ],
+      "Rad na",
+      "Pad woon sen",
+      [
+        "Yum woon sen",
+        "Glass noodle salad"
+      ],
+      [
+        "Yam",
+        "Thai salad",
+        "Yum"
+      ],
+      "Nam tok",
+      [
+        "Crying tiger",
+        "Suea rong hai"
+      ],
+      [
+        "Gaeng som",
+        "Sour curry"
+      ],
+      "Gaeng hang lay",
+      "Khanom jeen",
+      [
+        "Pad pak boong",
+        "Morning glory"
+      ],
+      "Pad thai gai",
+      [
+        "Cashew chicken",
+        "Gai pad med mamuang"
+      ],
+      [
+        "Thai omelette",
+        "Kai jeow"
+      ],
+      [
+        "Khao tom",
+        "Rice soup"
+      ],
+      [
+        "Jok",
+        "Thai congee"
+      ],
+      [
+        "Roti",
+        "Thai roti",
+        "Banana roti"
+      ],
+      "Khanom krok",
+      [
+        "Thai tea",
+        "Cha yen"
+      ],
+      "Bua loy",
+      "Tub tim krob",
+      "Luk chup",
+      "Sai ua",
+      "Naem",
+      [
+        "Nam prik",
+        "Nam prik pao"
+      ],
+      "Pla rad prik",
+      "Pla pao",
+      "Hor mok",
+      "Miang kham",
+      "Mee krob",
+      "Gaeng massaman",
+      "Kai jiao",
+      "Tom saap",
+      "Thai basil chicken",
+      [
+        "Satay sauce",
+        "Peanut sauce"
+      ],
+      "Sweet chilli sauce",
+      [
+        "Fish sauce",
+        "Nam pla"
+      ],
+      [
+        "Pad pong karee",
+        "Curry crab"
+      ],
+      [
+        "Gai tod",
+        "Thai fried chicken"
+      ],
+      "Khao kha moo",
+      "Kanom jeen nam ngiao",
+      "Thai curry"
+    ],
+    "reject": [
+      "Pho",
+      "Ramen",
+      "Sushi",
+      "Bibimbap",
+      "Chow mein",
+      "Korma",
+      "Laksa",
+      "Nasi goreng"
+    ],
+    "explanation": "Pad thai, green curry, red curry, massaman, tom yum and satay; som tam, pad see ew and khao soi are harder.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Thai_dishes",
+    "bankId": "open-thai-dish",
+    "ease": 43
+  },
+  {
+    "id": "2027-01-06-r14",
+    "date": "2027-01-06",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "places",
+    "question": "An Indian state",
+    "answers": [
+      "Kerala",
+      "Goa",
+      "Punjab",
+      "Rajasthan",
+      "Gujarat",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Karnataka",
+      "West Bengal",
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Andhra Pradesh",
+      "Himachal Pradesh",
+      "Arunachal Pradesh",
+      "Assam",
+      "Bihar",
+      [
+        "Odisha",
+        "Orissa"
+      ],
+      "Haryana",
+      "Telangana",
+      "Jharkhand",
+      "Chhattisgarh",
+      "Uttarakhand",
+      "Sikkim",
+      "Nagaland",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Tripura"
+    ],
+    "reject": [
+      "Mumbai",
+      "Delhi",
+      "Kolkata",
+      "Chennai",
+      "Bengal",
+      "Kashmir",
+      "Bangalore",
+      "Sindh",
+      "Hyderabad",
+      "Jaipur",
+      "Pondicherry"
+    ],
+    "explanation": "Answers include Kerala, Goa, Punjab, Rajasthan, Gujarat, Maharashtra and Tamil Nadu.",
+    "source": "https://en.wikipedia.org/wiki/States_and_union_territories_of_India",
+    "bankId": "open-indian-state",
+    "ease": 40
+  },
+  {
+    "id": "2027-01-06-r15",
+    "date": "2027-01-06",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "sport & games",
+    "question": "A sword used in the sport of fencing",
+    "answers": [
+      "foil",
+      [
+        "epee",
+        "épée"
+      ],
+      [
+        "sabre",
+        "saber"
+      ]
+    ],
+    "reject": [
+      "rapier",
+      "katana",
+      "cutlass",
+      "scimitar",
+      "broadsword",
+      "lance",
+      "claymore",
+      "dagger",
+      "longsword"
+    ],
+    "explanation": "Foil, epee and sabre.",
+    "source": "https://en.wikipedia.org/wiki/Fencing",
+    "bankId": "open-sword-used-in-the-sport-of-fencing",
+    "ease": 35
+  },
+  {
+    "id": "2027-01-06-r16",
+    "date": "2027-01-06",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "everyday things",
+    "question": "A type of window",
+    "answers": [
+      [
+        "Bay window",
+        "Bay"
+      ],
+      [
+        "Bow window",
+        "Bow"
+      ],
+      [
+        "Sash window",
+        "Sash",
+        "Box sash",
+        "Double-hung",
+        "Double-hung window",
+        "Single-hung",
+        "Sliding sash",
+        "Yorkshire sash",
+        "Horizontal sliding sash"
+      ],
+      [
+        "Casement window",
+        "Casement"
+      ],
+      [
+        "French window",
+        "French doors"
+      ],
+      [
+        "Skylight",
+        "Rooflight",
+        "Roof light",
+        "Roof window",
+        "Velux"
+      ],
+      [
+        "Dormer window",
+        "Dormer"
+      ],
+      [
+        "Stained glass window",
+        "Stained glass"
+      ],
+      "Rose window",
+      [
+        "Lancet window",
+        "Lancet"
+      ],
+      [
+        "Oriel window",
+        "Oriel"
+      ],
+      "Picture window",
+      [
+        "Fixed window",
+        "Fixed light"
+      ],
+      [
+        "Awning window",
+        "Awning"
+      ],
+      [
+        "Hopper window",
+        "Hopper"
+      ],
+      [
+        "Pivot window",
+        "Pivot"
+      ],
+      [
+        "Tilt and turn",
+        "Tilt-and-turn window",
+        "Tilt and turn window"
+      ],
+      [
+        "Louvre window",
+        "Louvred window",
+        "Louvered window",
+        "Jalousie",
+        "Louvre"
+      ],
+      [
+        "Transom window",
+        "Transom"
+      ],
+      "Fanlight",
+      [
+        "Clerestory window",
+        "Clerestory"
+      ],
+      "Porthole",
+      [
+        "Roof lantern",
+        "Lantern"
+      ],
+      "Lunette",
+      [
+        "Oculus",
+        "Oeil-de-boeuf",
+        "Bullseye window",
+        "Round window",
+        "Circular window"
+      ],
+      [
+        "Palladian window",
+        "Venetian window",
+        "Serliana"
+      ],
+      [
+        "Shop window",
+        "Display window",
+        "Storefront"
+      ],
+      [
+        "Double glazing",
+        "Double-glazed window",
+        "Triple glazing",
+        "Secondary glazing"
+      ],
+      [
+        "Sliding window",
+        "Slider"
+      ],
+      [
+        "Egress window",
+        "Fire escape window",
+        "Emergency exit window"
+      ],
+      [
+        "Arched window",
+        "Arch window",
+        "Gothic window"
+      ],
+      [
+        "Leaded window",
+        "Leaded light",
+        "Leadlight"
+      ],
+      [
+        "Mullioned window",
+        "Mullion window",
+        "Cross window"
+      ],
+      "Sidelight",
+      [
+        "Thermal window",
+        "Diocletian window"
+      ],
+      [
+        "Frosted window",
+        "Frosted glass",
+        "Obscured glass"
+      ],
+      "Tinted window",
+      "Witch window",
+      "Eyebrow window",
+      "Garden window",
+      "Glass block window",
+      "Serving hatch",
+      "Hatch",
+      "Loophole",
+      "Arrow slit",
+      "Bullseye",
+      "Cottage window",
+      "Box window",
+      "Corner window",
+      "Ribbon window",
+      "Strip window",
+      "Juliet balcony",
+      "Patio doors"
+    ],
+    "reject": [
+      "Windows 11",
+      "Windows 10",
+      "Microsoft Windows",
+      "Windscreen",
+      "Curtain",
+      "Blinds"
+    ],
+    "explanation": "Window types include bay, bow, sash, casement, French windows, skylights, dormers, stained glass, rose and oriel windows.",
+    "source": "https://en.wikipedia.org/wiki/Window",
+    "bankId": "open-type-of-window",
+    "ease": 30
+  },
+  {
+    "id": "2027-01-06-r17",
+    "date": "2027-01-06",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "games & internet",
+    "question": "A Kong in Donkey Kong games, besides Donkey Kong",
+    "answers": [
+      [
+        "Diddy Kong",
+        "Diddy"
+      ],
+      [
+        "Dixie Kong",
+        "Dixie"
+      ],
+      [
+        "Cranky Kong",
+        "Cranky"
+      ],
+      [
+        "Funky Kong",
+        "Funky"
+      ],
+      [
+        "Candy Kong",
+        "Candy"
+      ],
+      [
+        "Wrinkly Kong",
+        "Wrinkly"
+      ],
+      [
+        "Kiddy Kong",
+        "Kiddy"
+      ],
+      [
+        "Lanky Kong",
+        "Lanky"
+      ],
+      [
+        "Tiny Kong",
+        "Tiny"
+      ],
+      [
+        "Chunky Kong",
+        "Chunky"
+      ],
+      [
+        "Swanky Kong",
+        "Swanky"
+      ],
+      [
+        "Donkey Kong Jr.",
+        "DK Jr",
+        "Donkey Kong Junior",
+        "Junior"
+      ],
+      [
+        "Baby Donkey Kong",
+        "Baby DK"
+      ],
+      "Void Kong",
+      "Bluster Kong"
+    ],
+    "reject": [
+      "Donkey Kong",
+      "DK",
+      "King K. Rool",
+      "King Kong",
+      "Pauline",
+      "Squawks",
+      "Rambi",
+      "Enguarde",
+      "Kremling"
+    ],
+    "explanation": "Diddy, Dixie, Cranky, Funky, Candy, Lanky, Tiny, Chunky and Kiddy Kong.",
+    "source": "https://en.wikipedia.org/wiki/Donkey_Kong_(character)",
+    "bankId": "open-kong-in-donkey-kong-games-besides-donkey-kong",
+    "ease": 24
+  },
+  {
+    "id": "2027-01-06-r18",
+    "date": "2027-01-06",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "science & body",
+    "question": "A named star (not the Sun, Sirius or the North Star)",
+    "answers": [
+      "Betelgeuse",
+      "Proxima Centauri",
+      [
+        "Alpha Centauri",
+        "Rigil Kentaurus"
+      ],
+      "Vega",
+      "Rigel",
+      "Antares",
+      "Aldebaran",
+      "Arcturus",
+      "Canopus",
+      "Procyon",
+      "Capella",
+      "Deneb",
+      "Altair",
+      "Bellatrix",
+      "Castor",
+      "Pollux",
+      "Regulus",
+      "Spica",
+      "Achernar",
+      "Fomalhaut",
+      "Algol",
+      [
+        "Barnard's Star",
+        "Barnards Star"
+      ],
+      "Alnitak",
+      "Alnilam",
+      "Mintaka",
+      "Saiph",
+      "Mira",
+      "Stephenson 2-18",
+      "UY Scuti",
+      "VY Canis Majoris",
+      "TRAPPIST-1",
+      "Mizar",
+      "Alcor",
+      "Dubhe",
+      "Merak",
+      "Acrux",
+      "Mimosa",
+      "Hadar",
+      "Shaula",
+      "Tau Ceti",
+      "Epsilon Eridani",
+      "Eta Carinae",
+      "Wolf 359",
+      "Zeta Reticuli",
+      "Denebola",
+      "Alkaid",
+      "Alioth",
+      "Thuban",
+      "Schedar",
+      "Alpheratz",
+      "Mirach",
+      "Almach",
+      "Markab",
+      "Enif",
+      "Hamal",
+      "Elnath",
+      "Adhara",
+      "Gacrux",
+      "Avior",
+      "Mu Cephei",
+      "Kochab",
+      "Rasalhague",
+      "Beta Pictoris",
+      [
+        "Tabby's Star",
+        "Boyajian's Star"
+      ],
+      "Albireo",
+      "Merope",
+      "Alcyone",
+      "Electra",
+      "Maia",
+      "Atlas",
+      "Zubenelgenubi"
+    ],
+    "reject": [
+      "Sirius",
+      "Dog Star",
+      "Polaris",
+      "North Star",
+      "Pole Star",
+      "Venus",
+      "Orion",
+      "Andromeda",
+      "Jupiter",
+      "Milky Way",
+      "Plough",
+      "Cassiopeia",
+      "Halley's Comet",
+      "Pleiades",
+      "Death Star",
+      "Pluto"
+    ],
+    "explanation": "Answers include Betelgeuse, Proxima Centauri, Alpha Centauri, Vega, Rigel, Antares and Aldebaran.",
+    "source": "https://en.wikipedia.org/wiki/List_of_proper_names_of_stars",
+    "bankId": "open-named-star-not-the-sun-sirius-or-the-north-star",
+    "ease": 19
+  },
+  {
+    "id": "2027-01-06-r19",
+    "date": "2027-01-06",
+    "round": 19,
+    "difficulty": "brutal",
+    "category": "people & history",
+    "question": "A prime minister of Canada, up to 2025 (not a Trudeau)",
+    "answers": [
+      [
+        "Mark Carney",
+        "Carney"
+      ],
+      [
+        "Stephen Harper",
+        "Harper"
+      ],
+      [
+        "Jean Chretien",
+        "Chretien"
+      ],
+      [
+        "Paul Martin",
+        "Martin"
+      ],
+      [
+        "Brian Mulroney",
+        "Mulroney"
+      ],
+      [
+        "Kim Campbell",
+        "Campbell"
+      ],
+      [
+        "Joe Clark",
+        "Clark"
+      ],
+      [
+        "John Turner",
+        "Turner"
+      ],
+      [
+        "Lester Pearson",
+        "Lester B. Pearson",
+        "Pearson"
+      ],
+      [
+        "John Diefenbaker",
+        "Diefenbaker"
+      ],
+      [
+        "Louis St. Laurent",
+        "Louis St Laurent",
+        "St Laurent"
+      ],
+      [
+        "William Lyon Mackenzie King",
+        "Mackenzie King",
+        "King"
+      ],
+      [
+        "R. B. Bennett",
+        "Bennett"
+      ],
+      [
+        "Arthur Meighen",
+        "Meighen"
+      ],
+      [
+        "Robert Borden",
+        "Borden"
+      ],
+      [
+        "Wilfrid Laurier",
+        "Laurier"
+      ],
+      [
+        "John A. Macdonald",
+        "John A Macdonald",
+        "Macdonald"
+      ],
+      [
+        "Alexander Mackenzie",
+        "Mackenzie"
+      ],
+      [
+        "Charles Tupper",
+        "Tupper"
+      ],
+      [
+        "Mackenzie Bowell",
+        "Bowell"
+      ],
+      [
+        "John Thompson",
+        "Thompson"
+      ],
+      [
+        "John Abbott",
+        "Abbott"
+      ]
+    ],
+    "reject": [
+      "Justin Trudeau",
+      "Pierre Trudeau",
+      "Trudeau",
+      "Pierre Poilievre",
+      "Boris Johnson",
+      "Jacinda Ardern",
+      "Ryan Reynolds",
+      "Tony Abbott",
+      "Scott Morrison",
+      "Doug Ford"
+    ],
+    "explanation": "Answers include Mark Carney, Stephen Harper, Jean Chretien, Paul Martin, Brian Mulroney, Kim Campbell and Joe Clark.",
+    "source": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Canada",
+    "bankId": "open-prime-minister-of-canada-up-to-2025-not-a-trudeau",
+    "ease": 14
+  },
+  {
+    "id": "2027-01-06-r20",
+    "date": "2027-01-06",
+    "round": 20,
+    "difficulty": "brutal",
+    "category": "animals & nature",
+    "question": "A breed of sheep",
+    "answers": [
+      "Merino",
+      "Suffolk",
+      "Texel",
+      "Jacob",
+      "Herdwick",
+      "Swaledale",
+      [
+        "Cheviot",
+        "North Country Cheviot"
+      ],
+      [
+        "Scottish Blackface",
+        "Blackface",
+        "Blackie",
+        "Black-faced sheep"
+      ],
+      [
+        "Welsh Mountain",
+        "Black Welsh Mountain"
+      ],
+      "Shetland",
+      "Soay",
+      "Wensleydale",
+      [
+        "Bluefaced Leicester",
+        "Border Leicester",
+        "Leicester Longwool",
+        "Leicester"
+      ],
+      [
+        "Lincoln Longwool",
+        "Lincoln"
+      ],
+      [
+        "Romney",
+        "Romney Marsh",
+        "Kent"
+      ],
+      [
+        "Dorset Horn",
+        "Poll Dorset",
+        "Dorset Down",
+        "Dorset"
+      ],
+      "Finn Dorset",
+      [
+        "Hampshire Down",
+        "Hampshire"
+      ],
+      "Southdown",
+      "Shropshire",
+      "Oxford Down",
+      "Lleyn",
+      [
+        "Badger Face",
+        "Badger Faced Welsh Mountain",
+        "Torddu",
+        "Torwen"
+      ],
+      [
+        "Manx Loaghtan",
+        "Loaghtan"
+      ],
+      "Zwartbles",
+      "Valais Blacknose",
+      "Dorper",
+      "Rough Fell",
+      "Dalesbred",
+      [
+        "Beulah",
+        "Beulah Speckled Face"
+      ],
+      "Kerry Hill",
+      "Ryeland",
+      "Hebridean",
+      "North Ronaldsay",
+      "Portland",
+      "Norfolk Horn",
+      "Charollais",
+      [
+        "Rouge",
+        "Rouge de l'Ouest"
+      ],
+      [
+        "Mule",
+        "North of England Mule",
+        "Welsh Mule",
+        "Scotch Mule"
+      ],
+      "Masham",
+      "Karakul",
+      "Awassi",
+      "Romanov",
+      "Icelandic",
+      "Clun Forest",
+      "Exmoor Horn",
+      "Whitefaced Woodland",
+      [
+        "Derbyshire Gritstone",
+        "Gritstone"
+      ],
+      "Lonk",
+      "Cotswold",
+      "Wiltshire Horn",
+      "Devon Closewool",
+      [
+        "Greyface Dartmoor",
+        "Dartmoor"
+      ],
+      "Teeswater",
+      "Boreray",
+      "Castlemilk Moorit",
+      "Hill Radnor",
+      "Llanwenog",
+      "Balwen",
+      "South Wales Mountain",
+      "Corriedale",
+      "Polwarth",
+      "Rambouillet",
+      "Lacaune",
+      [
+        "East Friesian",
+        "Friesland"
+      ],
+      [
+        "Finnsheep",
+        "Finnish Landrace"
+      ],
+      "Acıpayam",
+      "Adal",
+      "Afghan Arabi",
+      "Africana",
+      "Afrikaner",
+      "Afrino",
+      "Alai",
+      "Alcarreña",
+      "Algarve Churro",
+      "Algerian sheep",
+      "Alpines Steinschaf",
+      "Altay",
+      "American Blackbelly",
+      "Ancon",
+      "Appenninica",
+      "Arabi",
+      "Arapawa",
+      "Arkhar-Merino",
+      "Armenian Semicoarsewool",
+      "Askanian",
+      "Assaf",
+      "Aussiedown",
+      "Australian White",
+      "Balkhi",
+      "Baluchi",
+      [
+        "Barbados Blackbelly sheep",
+        "Barbados Blackbelly"
+      ],
+      "Bardoka",
+      "Basco-Béarnais",
+      "Bellary",
+      "Beltex",
+      "Bentheimer Landschaf",
+      "Bergamasca",
+      "Berichon du Cher",
+      "Bibrik",
+      "Biellese",
+      "Bizet",
+      "Blackhead Persian",
+      "Blackheaded Somali",
+      "Bleu du Maine",
+      "Blue Texel",
+      "Bond",
+      "Boreray sheep",
+      "Bovec sheep",
+      "Braunes Bergschaf",
+      "Brazilian Somali",
+      "Brianzola",
+      "British Milksheep",
+      "Bündner Oberland",
+      "California Red",
+      "California Variegated Mutant",
+      "Cambridge",
+      "Cameroon",
+      "Campanian Barbary",
+      "Canadian Arcott",
+      "Cărăbaşă",
+      "Charmoise",
+      "Border Cheviot",
+      "Brecknock Hill Cheviot",
+      "Chios",
+      "Cholistani",
+      "Churra",
+      "Cigaja",
+      "Cikta",
+      "Çine Çaparı",
+      "Coburger Fuchsschaf",
+      "Columbia",
+      "Comeback",
+      "Comisana",
+      "Coolalee",
+      "Coopworth",
+      "Cormo",
+      "Criollo",
+      "Dala Fur sheep",
+      "Dagliç",
+      "Damani",
+      "Damara",
+      "Danish Landrace",
+      "Debouillet",
+      "Deutsches Bergschaf",
+      "Devon Longwoolled",
+      "Dohne Merino",
+      "Drenth Heath Sheep",
+      "Drysdale",
+      "Easycare",
+      "Edilbay",
+      "Elliottdale",
+      "English Leicester",
+      "Estonian Ruhnu",
+      "Farmers Weekly",
+      "Fabrianese",
+      "Faroe",
+      "Fat-tailed sheep",
+      "Flanders Milk sheep",
+      "Forystufé",
+      "French Alpine sheep",
+      "Friesian Milk sheep",
+      "Fuglestad",
+      "Gaddi",
+      "Galician",
+      "Galway",
+      "Gansu Alpine Fine-wool",
+      "Gentile di Puglia",
+      "German Whiteheaded Mutton",
+      "Gotland",
+      "Gökçeada",
+      "Greenlandic sheep",
+      "Grey Troender",
+      "Gromark",
+      "Gulf Coast Native",
+      "Guligas",
+      "Guirra",
+      "Gute",
+      "Han",
+      "Langzhou Large-tail Han",
+      "Small-tail Han",
+      "Hanzhong",
+      "Harnai",
+      "Hasht Nagri",
+      "Hazaragie",
+      "Heidschnucke",
+      "Graue gehörnte Heidschnucke",
+      "Moorschnucke",
+      "Weiße gehörnte Heidschnucke",
+      "Herik",
+      "Hog Island",
+      "Icelandic sheep",
+      "Inner Mongolian wool",
+      "Île-de-France",
+      "Istrian milk",
+      "Jezersko–Solčava sheep",
+      "Juraschaf",
+      "Kachhi",
+      "Kajli",
+      "Kamakuyruk",
+      "Karacabey Merino",
+      "Karayaka",
+      "Kärntner Brillenschaf",
+      "Katahdin",
+      "Kempen Heath",
+      "Kihnu Native",
+      "Kıvırcık",
+      "Kooka",
+      "Kashmir Merino",
+      "Karagouniko",
+      "Ladoum",
+      "Landais",
+      "Langhe",
+      "Lati",
+      "Latxa",
+      "Leccese",
+      "Leineschaf",
+      "Lithuanian Black-headed",
+      "Lohi",
+      "Luzein sheep",
+      "Magra sheep",
+      "Maltese",
+      "Manchega",
+      "Manech",
+      "Marwari",
+      "Masai",
+      "Massese sheep",
+      "Meatmaster",
+      "Mehraban",
+      "Merinizzata Italiana",
+      "Argentine Merino",
+      "Arles Merino",
+      "Booroola Merino",
+      "Delaine Merino",
+      "East Merino sheep",
+      "Medium-wool Merino",
+      "Merinofleischschaf",
+      "Merinolandschaf",
+      "Merino Longwool",
+      "Poll Merino",
+      "South African Merino",
+      "South African Meat Merino",
+      "Strong Wool Merino",
+      "Transylvanian Merino",
+      "Ming Black",
+      "Moghani",
+      "Montadale",
+      "Morada Nova",
+      "Moles",
+      "Najdi",
+      "Namaqua Afrikaner",
+      "Nali",
+      [
+        "Navajo-Churro sheep",
+        "Navajo-Churro"
+      ],
+      "Nederlandse Bonte Schaap",
+      "Nellore",
+      "Newfoundland",
+      "Nilgiri",
+      "Noire du Velay",
+      "Nolana sheep",
+      "Northern European short-tailed sheep",
+      "Norwegian Fur",
+      "Orkhon",
+      "Ossimi",
+      "Ouessant",
+      "Oula",
+      "Oxford",
+      "Pag Island",
+      "Pagliarola",
+      "Panama",
+      "Pedi sheep",
+      "Pelibüey",
+      "Perendale",
+      "Pinzirita",
+      "Pitt Island",
+      "Polypay",
+      "Pramenka",
+      "Priangan",
+      "Polish Heath",
+      "Polled Dorset",
+      "Pomeranian Coarsewool Sheep",
+      "Qashqai",
+      "Qiaoke",
+      "Qinghai Black Tibetan",
+      "Qinghai Semifinewool",
+      "Quadrella",
+      "Quanglin Large-Tail",
+      "Rabo Largo",
+      "Racka",
+      "Rahmany sheep",
+      "Rasa Aragonesa",
+      "Red Engadine",
+      "Red Karaman",
+      "Red Maasai",
+      "Rhoen sheep",
+      "Rideau Arcott",
+      "Romney sheep",
+      "Roslag",
+      "Rouge du Roussillon",
+      "Roux du Valais",
+      "Ruda",
+      "Rya",
+      "Rygja",
+      "Sahel-type",
+      "Sakiz",
+      "Saraja",
+      "Santa Cruz",
+      "Santa Inês",
+      "Sardinian",
+      "Sardi (Moroccan sheep)",
+      "Schoonebeker",
+      "Schwarzköpfiges Fleischschaf",
+      "Schwarzes Bergschaf",
+      "Scottish Dunface",
+      "Serrai",
+      "Sicilian Barbary",
+      "Skudde",
+      "Somali Arab",
+      "Sopravissana",
+      "South Devon",
+      "South Dorset",
+      "South Hampshire",
+      "Spælsau",
+      "Spiegel",
+      "St. Croix",
+      "Steigar",
+      "Steinschaf",
+      "Sumavska",
+      "Swedish Fur",
+      "Swifter",
+      "Schweizer Schwarzbraunes Bergschaf",
+      "Schweizer Alpenschaf",
+      "Såne",
+      "Taleshi",
+      "Targhee",
+      "Tautra",
+      "TEFRom",
+      "Thalli",
+      "Ţigaie",
+      "Tiroler Steinschaf",
+      "Touabire",
+      "Ţsurcană",
+      "Tukidale",
+      "Tunis",
+      "Tuj",
+      "Türkgeldi",
+      "Uda",
+      "Valachian sheep",
+      "Valachian Improved sheep",
+      "Van Rooy",
+      "Vendéen",
+      "Waldschaf",
+      "Waziri",
+      "Weißes Bergschaf",
+      "Welsh Hill Speckled Face",
+      "Welsh Mountain sheep",
+      "Badger Face Welsh Mountain",
+      "Balwen Welsh Mountain sheep",
+      "Black Welsh Mountain sheep",
+      "West African Dwarf",
+      "White Horned Heath",
+      "White Karaman",
+      "White Suffolk",
+      "Whiteface Dartmoor",
+      "Wiltipoll",
+      "Xalda",
+      "Xaxi Ardia",
+      "Xinjiang Finewool",
+      "Yellow sheep",
+      "Yemen White",
+      "Yiecheng",
+      "Yoroo",
+      "Yunnan Semifinewool",
+      "Zackel",
+      "Zaghawa",
+      "Zaian",
+      "Zaïre Long-Legged",
+      "Zakynthos",
+      "Zeeland Milk",
+      "Zel",
+      "Zelazna",
+      "Zemmour",
+      "Zeta Yellow",
+      "Zlatusha",
+      "Zoulay",
+      "Zulu sheep",
+      [
+        "Devon and Cornwall Longwool",
+        "Devon & Cornwall Longwool"
+      ]
+    ],
+    "reject": [
+      "Lamb",
+      "Ram",
+      "Ewe",
+      "Tup",
+      "Goat",
+      "Llama",
+      "Alpaca",
+      "Mouflon",
+      "Bighorn",
+      "Dall sheep",
+      "Argali",
+      "Shaun",
+      "Dolly",
+      "Mutton",
+      "Wool",
+      "Cashmere"
+    ],
+    "explanation": "Merino, Suffolk, Texel, Jacob, Herdwick, Swaledale, Cheviot and Wensleydale are all sheep breeds.",
+    "source": "https://en.wikipedia.org/wiki/List_of_sheep_breeds",
+    "bankId": "open-breed-of-sheep",
+    "ease": 10
+  }
+]

@@ -6404,7 +6404,6 @@
         "Trinidad Scorpion",
         "Scorpion"
       ],
-      "Pepper X",
       "Padrón",
       "Anaheim",
       "Guajillo",
@@ -6562,21 +6561,9 @@
     "completeness": "near-complete against Wikipedia's List of Capsicum cultivars and the Scoville scale's named superhots (Carolina Reaper, Pepper X, Dragon's Breath). Chipotle (smoked jalapeño) and ancho (dried poblano) accepted. Sweet peppers, paprika and Sichuan pepper rejected."
   },
   {
-    "prompt": "A vegetable in the cabbage family",
+    "prompt": "A vegetable in the cabbage family, besides cabbage",
     "category": "food & drink",
     "answers": [
-      [
-        "Cabbage",
-        "Red cabbage",
-        "White cabbage",
-        "Green cabbage",
-        "Savoy cabbage",
-        "Savoy",
-        "Pointed cabbage",
-        "Hispi",
-        "Sweetheart cabbage",
-        "January King"
-      ],
       [
         "Broccoli",
         "Tenderstem",
@@ -6694,6 +6681,16 @@
       ]
     ],
     "reject": [
+      "Cabbage",
+      "Red cabbage",
+      "White cabbage",
+      "Green cabbage",
+      "Savoy cabbage",
+      "Savoy",
+      "Pointed cabbage",
+      "Hispi",
+      "Sweetheart cabbage",
+      "January King",
       "Lettuce",
       "Spinach",
       "Celery",
@@ -7853,18 +7850,12 @@
     "completeness": "near-complete against Wikipedia's List of Thai dishes; English menu names accepted alongside Thai ones."
   },
   {
-    "prompt": "A kind of squash or pumpkin",
+    "prompt": "A kind of squash, besides a pumpkin",
     "category": "food & drink",
     "answers": [
       [
         "Butternut",
         "Butternut squash"
-      ],
-      [
-        "Pumpkin",
-        "Jack-o'-lantern",
-        "Halloween pumpkin",
-        "Carving pumpkin"
       ],
       [
         "Courgette",
@@ -7994,6 +7985,10 @@
       "Golden nugget"
     ],
     "reject": [
+      "Pumpkin",
+      "Jack-o'-lantern",
+      "Halloween pumpkin",
+      "Carving pumpkin",
       "Cucumber",
       "Melon",
       "Watermelon",
@@ -8411,18 +8406,9 @@
     "completeness": "near-complete against Wikipedia's List of foods named after people (~320 entries; the famous and plausible ones are listed, plus Victoria sponge and Bircher muesli). Disputed origins (Wellington, Napoleon, Charlotte, madeleine, Kaiserschmarrn) accepted. Alcoholic drinks left out; brands and place-named foods (frankfurter, hamburger, bolognese) rejected."
   },
   {
-    "prompt": "A vegetable in the onion family",
+    "prompt": "A vegetable in the onion family, besides onions",
     "category": "food & drink",
     "answers": [
-      [
-        "Onion",
-        "Red onion",
-        "White onion",
-        "Brown onion",
-        "Yellow onion",
-        "Spanish onion",
-        "Sweet onion"
-      ],
       [
         "Garlic",
         "Elephant garlic",
@@ -8506,6 +8492,13 @@
       "Leek tops"
     ],
     "reject": [
+      "Onion",
+      "Red onion",
+      "White onion",
+      "Brown onion",
+      "Yellow onion",
+      "Spanish onion",
+      "Sweet onion",
       "Leek and potato",
       "Chicory",
       "Celery",

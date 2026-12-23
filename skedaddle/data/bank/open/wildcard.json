@@ -1326,7 +1326,7 @@
   "completeness": "broad"
  },
  {
-  "prompt": "Something you'd keep in a pencil case",
+  "prompt": "Something you'd keep in a pencil case, besides a pencil",
   "category": "school",
   "answers": [
    [
@@ -1364,16 +1364,6 @@
     "Dry wipe pen",
     "Dry-wipe marker",
     "Board pen"
-   ],
-   [
-    "Pencil",
-    "Graphite pencil",
-    "HB pencil",
-    "Mechanical pencil",
-    "Propelling pencil",
-    "Clutch pencil",
-    "Lead pencil",
-    "Drawing pencil"
    ],
    [
     "Pencil lead",
@@ -1517,6 +1507,14 @@
    "Dice"
   ],
   "reject": [
+   "Pencil",
+   "Graphite pencil",
+   "HB pencil",
+   "Mechanical pencil",
+   "Propelling pencil",
+   "Clutch pencil",
+   "Lead pencil",
+   "Drawing pencil",
    "Book",
    "Exercise book",
    "Bag",
@@ -6785,7 +6783,6 @@
    "Ozone Coffee",
    "Taylor St Baristas",
    "Workshop Coffee",
-   "Coffee Island",
    [
     "% Arabica",
     "Arabica"
@@ -6797,31 +6794,17 @@
    "Second Cup",
    "Krispy Kreme",
    "Cafe Rouge",
-   [
-    "Pod"
-   ],
-   [
-    "Starbucks Reserve"
-   ],
-   [
-    "Caffè Artigiano"
-   ],
-   [
-    "Le Pain Quotidien"
-   ],
-   [
-    "Bewley's"
-   ],
+   "Pod",
+   "Starbucks Reserve",
+   "Caffè Artigiano",
+   "Le Pain Quotidien",
+   "Bewley's",
    [
     "Watch House",
     "WatchHouse"
    ],
-   [
-    "Origin Coffee"
-   ],
-   [
-    "Butlers Chocolate Cafe"
-   ]
+   "Origin Coffee",
+   "Butlers Chocolate Cafe"
   ],
   "reject": [
    "Nescafé",
@@ -6908,7 +6891,6 @@
    "TuneIn",
    "Beats Music",
    "Slacker",
-   "Musi",
    "Audius",
    "Resso",
    "TikTok Music",
