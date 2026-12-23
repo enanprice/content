@@ -16,17 +16,17 @@ edit("client/gl-assets.js", s => s.replace("hdr.loadAsync(url(p))", 'hdr.loadAsy
 edit("client/scene3d.js", s => s.replace('q.has("trace")', "true"));
 edit("index.html", s => s.replace(/<title>[^<]*<\/title>/, '<title>Skedaddle 3D test</title>\n<meta name="claude:search" content="A private test of a trivia game in real 3D. Play a full run, or tour the eight places the chase goes through and read the frame rate on this device.">')
   .replace(/<link rel="canonical"[^>]*>\n?|<meta property="og:[^>]*>\n?|<script type="application\/ld\+json">.*?<\/script>\n?/gs, "").replace("</body>", `<style>
-#tour{position:fixed;left:max(8px,env(safe-area-inset-left));bottom:max(8px,env(safe-area-inset-bottom));z-index:99;display:flex;gap:6px;align-items:center;font:600 14px/1 system-ui,sans-serif;color:#fff}
-#tour button{min-height:44px;padding:0 14px;border:0;border-radius:8px;background:#000b;color:#fff;font:inherit}#tour output{padding:8px 10px;border-radius:8px;background:#000b;font-variant-numeric:tabular-nums}
-body.touring>*:not(#scene):not(:has(#scene)):not(#tour){display:none!important}body.touring #scene{opacity:1!important;filter:none!important}</style>
-<div id="tour"><button id="tour-go">Tour the places</button><button id="tour-end" hidden>Back to game</button><output id="tour-fps">...</output></div>
+#probe{position:fixed;left:max(8px,env(safe-area-inset-left));bottom:max(8px,env(safe-area-inset-bottom));z-index:99;display:flex;gap:6px;align-items:center;font:600 14px/1 system-ui,sans-serif;color:#fff}
+#probe button{min-height:44px;padding:0 14px;border:0;border-radius:8px;background:#000b;color:#fff;font:inherit}#probe output{padding:8px 10px;border-radius:8px;background:#000b;font-variant-numeric:tabular-nums}
+body.touring>*:not(#scene):not(:has(#scene)):not(#probe){display:none!important}body.touring #scene{opacity:1!important;filter:none!important}</style>
+<div id="probe"><button id="tour-go">Tour the places</button><button id="tour-end" hidden>Back to game</button><output id="tour-fps">...</output></div>
 <script type="module">
 const go = document.getElementById("tour-go"), end = document.getElementById("tour-end"), out = document.getElementById("tour-fps"), rounds = [1, 4, 6, 8, 10, 13, 15, 18];
 let i = -1, n = 0, t0 = performance.now(), worst = 0, last = t0, k = 0;
 addEventListener("error", e => { out.textContent = "Error: " + e.message; });
 (function tick(now) { n++; worst = Math.max(worst, now - last); last = now;
   if (now - t0 > 1000) { const s = window.__scene; out.textContent = (s && s.api.ready ? "" : "loading... ") + Math.round(n * 1000 / (now - t0)) + " fps, slowest " + Math.round(worst) + " ms" + (s ? ", " + s.renderer.domElement.width + " x " + s.renderer.domElement.height : ", flat version"); n = worst = 0; t0 = now; }
-  if (i >= 0 && window.__scene) { k += 1 / 900; window.__scene.api.setTimer(.55 + .4 * Math.cos(k * 6)); }
+  if (i >= 0 && window.__scene) { k += 1 / 900; window.__scene.api.setTimer(.5 - .4 * Math.sin(k * 6)); }
   requestAnimationFrame(tick); })(t0);
 go.onclick = async () => { const s = window.__scene; if (!s || !s.api.ready) return; i = (i + 1) % rounds.length; document.body.classList.add("touring"); end.hidden = false; const z = s.api.zoneFor(rounds[i]);
   go.textContent = "Loading " + z.name; go.disabled = true; s.api.resize(); const p = innerWidth < innerHeight; s.api.setStage(p ? { floor: innerHeight * .79, height: innerHeight * .29 } : { floor: innerHeight * .86, height: innerHeight * .5 });
