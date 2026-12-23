@@ -6,9 +6,9 @@ import { heightAt } from "./gl-world.js";
 
 /** rear: metres of vehicle behind his hips (that's where the boulder hits). zoom: how much further back the camera sits.
     tall: changes for a phone held upright (yaw turns the camera further round; reach shortens the boulder's lead).
-    back: how far behind the middle he sits; raise: how far off the marked seat.
+    back: how far behind the middle he sits; deck: how high the rails stand; raise: how far off the marked seat.
     lead: how far left of his usual spot he sits on screen, to leave room for what sticks out in front. */
-const RIDES = { jeep: { rear: 1.75, zoom: 1.4, lead: 0.12, tall: { lead: 0.17, reach: 0.45 }, bounce: 1 }, cart: { back: 0.5, raise: -0.24, rear: 0.5, zoom: 1.2, lead: 0.1, tall: { lead: 0.24, reach: 0.5 }, bounce: 0.35 }, plane: { raise: -0.05, rear: 3.4, zoom: 2.0, lead: 0.12, tall: { lead: 0.26, reach: 0.6, yaw: -0.42 }, bounce: 0.5 }, swim: { rear: 0.9, zoom: 1.02, lead: 0.03, tall: { reach: 0.6, lead: 0.11 }, bounce: 0 } };
+const RIDES = { jeep: { rear: 1.75, zoom: 1.4, lead: 0.12, tall: { lead: 0.17, reach: 0.45 }, bounce: 1 }, cart: { deck: 0.204, back: 0.5, raise: -0.24, rear: 0.5, zoom: 1.2, lead: 0.1, tall: { lead: 0.24, reach: 0.5 }, bounce: 0.35 }, plane: { raise: -0.05, rear: 3.4, zoom: 2.0, lead: 0.12, tall: { lead: 0.26, reach: 0.6, yaw: -0.42 }, bounce: 0.5 }, swim: { rear: 0.9, zoom: 1.02, lead: 0.03, tall: { reach: 0.6, lead: 0.11 }, bounce: 0 } };
 
 export function createRide(scene) {
   const loaded = new Map(), body = new T.Group(), hip = new T.Vector3();
@@ -50,7 +50,7 @@ export function createRide(scene) {
     place(x, z, him, st) {
       if (spec === RIDES.swim) { him.position.y += -0.13 + Math.sin(st.t * 2.1) * 0.03; him.rotation.x = -0.2; }   // chest up, legs under
       if (!now) return;
-      body.position.set(x, heightAt(x, z) + y + st.lift, z + (spec.back || 0)); body.rotation.set(pitch + (st.nose || 0), him.rotation.y, roll);
+      body.position.set(x, heightAt(x, z) + (spec.deck || 0) + y + st.lift, z + (spec.back || 0)); body.rotation.set(pitch + (st.nose || 0), him.rotation.y, roll);
       if (sitY === null) { him.updateMatrixWorld(true); him.getObjectByName("pelvis").getWorldPosition(hip); sitY = hip.y - him.position.y; }
       hip.set(...now.info.seat); hip.y += spec.raise || 0; hip.z -= spec.back || 0; body.updateMatrixWorld(); body.localToWorld(hip);
       him.position.set(hip.x, hip.y - sitY, hip.z); him.rotation.x = body.rotation.x; him.rotation.z = roll;

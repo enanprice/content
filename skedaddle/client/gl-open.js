@@ -62,7 +62,7 @@ async function country(scene, { phone }, { seed, names, sky, gain, lift, edge, g
   for (const [n, m] of Object.entries(stones)) { const p = piece(rocks, n); p && scatter(G, p, m); }
   pebbles(G, rnd, { colour: 0x6e4e36, count: 900, height: flatland });
   const by = {}, put = (n, x, z, s = 1, ry = rnd() * TAU, dy = -.05) => (by[n] ||= []).push(mat(x, flatland(x, z) + dy, z, ry, s)), out = (z, d) => pathX(z) + half(z) + edge + d;
-  for (const [n, count, from, to, a, b] of scenery) for (let i = 0; i < count; i++) { const z = (i + rnd()) * LEN / count; put(n, out(z, from + Math.pow(rnd(), 1.4) * (to - from)), z, R(a, b)); }
+  for (const [n, count, from, to, a, b] of scenery) for (let i = 0; i < (/grass/.test(n) ? count * dens * 2 : count); i++) { const z = (i + rnd()) * LEN / count % LEN; put(n, out(z, from + Math.pow(rnd(), 1.4) * (to - from)), z, R(a, b)); }
   for (const [n, z, d, s, ry] of sets) put(n, out(z, d), z, s, ry, 0);
   for (const [n, m] of Object.entries(by)) { const p = piece(open, n) || piece(cliff, n); p && scatter(G, p, m, /acacia|scrub|thorn|grass/.test(n) ? { leafy: { sway: .5, height: 3, glow: .3 } } : {}); }
   return { tile: { ...tile, far, height: flatland,
@@ -74,10 +74,10 @@ async function country(scene, { phone }, { seed, names, sky, gain, lift, edge, g
     } } };
 }
 
-export const buildPlains = async (scene, o) => (await country(scene, o, { seed: 1012, names: ["red", "dry"], sky: "open/plains.webp", gain: 1.5, lift: 15, edge: 0, grass: 1500, rocks: 40, rear: .8,
-  scenery: [["acacia_a", 7, 5, 40, .9, 1.4], ["acacia_b", 8, 4, 46, .8, 1.5], ["scrub_a", 26, .8, 30, .6, 1.2], ["scrub_b", 26, .6, 34, .6, 1.3], ["thorn_a", 26, .3, 12, .6, 1.3], ["termite_a", 5, 2.5, 18, .6, 1.2], ["rock_dry_a", 7, 2, 24, .5, 1.6], ["rock_dry_b", 9, .8, 14, .4, 1.2]] })).tile;
-export const buildAirstrip = async (scene, o) => (await country(scene, o, { seed: 1820, names: ["sand", "dry"], sky: "open/lake.webp", gain: 1.4, edge: 2.2, grass: 1300, rocks: 12, rear: -1.6,
-  scenery: [["acacia_b", 4, 14, 50, .8, 1.4], ["scrub_b", 14, 5, 36, .5, 1.1], ["thorn_a", 14, 3, 20, .5, 1.1], ["rock_dry_b", 5, 4, 20, .4, 1]],
+export const buildPlains = async (scene, o) => (await country(scene, o, { seed: 1012, names: ["red", "dry"], sky: "open/plains.webp", gain: 1.5, lift: 15, edge: 0, grass: 800, rocks: 40, rear: .8,
+  scenery: [["acacia_a", 5, 5, 40, .9, 1.4], ["acacia_b", 5, 4, 46, .8, 1.5], ["acacia_c", 4, 6, 40, .8, 1.3], ["tree_dead_a", 3, 4, 26, .8, 1.3], ["grass_clump_a", 70, .3, 16, .8, 1.5], ["grass_clump_b", 110, .1, 14, .8, 1.4], ["grass_clump_c", 60, .1, 12, .8, 1.3], ["grass_clump_d", 60, .2, 14, .8, 1.4], ["scrub_a", 26, .8, 30, .6, 1.2], ["scrub_b", 26, .6, 34, .6, 1.3], ["thorn_a", 26, .3, 12, .6, 1.3], ["termite_a", 5, 2.5, 18, .6, 1.2], ["rock_dry_a", 7, 2, 24, .5, 1.6], ["rock_dry_b", 9, .8, 14, .4, 1.2]] })).tile;
+export const buildAirstrip = async (scene, o) => (await country(scene, o, { seed: 1820, names: ["sand", "dry"], sky: "open/lake.webp", gain: 1.4, edge: 2.2, grass: 700, rocks: 12, rear: -1.6,
+  scenery: [["acacia_b", 2, 14, 50, .8, 1.4], ["acacia_c", 2, 16, 50, .8, 1.3], ["tree_dead_a", 2, 10, 34, .8, 1.2], ["grass_clump_a", 70, .3, 16, .8, 1.5], ["grass_clump_b", 110, .1, 14, .8, 1.4], ["grass_clump_c", 60, .1, 12, .8, 1.3], ["grass_clump_d", 60, .2, 14, .8, 1.4], ["scrub_b", 14, 5, 36, .5, 1.1], ["thorn_a", 14, 3, 20, .5, 1.1], ["rock_dry_b", 5, 4, 20, .4, 1]],
   sets: [["hut_a", 14, 9, 1, -Math.PI / 2 + .2], ["windsock_a", 24, 6, 1, 0], ["fuel_drum_a", 18.2, 5, 1, 0], ["fuel_drum_a", 19, 5.3, 1, 2], ["fuel_drum_a", 18.5, 5.9, 1, 4], ["crate_a", 20.4, 5.2, 1.3, .4], ["crate_a", 20.5, 5.9, 1.3, 1.2], ["jerrycan_a", 19.8, 4.7, 1, .5]] })).tile;
 
 /** Take the near handrail off the bridge, so no rope crosses him while you're reading a question. */
@@ -102,7 +102,7 @@ export async function buildGorge(scene, { phone }) {
   const rise = (x, z) => RIM + .3 * wob(x * .5, z) + ss(18, 45, x) * 2.5;
   for (let i = 0; i < p.count; i++) { p.setY(i, rise(p.getX(i), p.getZ(i))); uv.setXY(i, p.getX(i) / 4, p.getZ(i) / 4); } top.computeVertexNormals();
   scatter(G, { scene: new T.Mesh(top, new T.MeshStandardMaterial({ map: albedo, normalMap: normal, roughness: .95 })) }, [new T.Matrix4()]);
-  for (const [n, c, a, b] of [["acacia_a", 4, 1, 1.5], ["acacia_b", 6, .9, 1.5], ["scrub_a", 22, .7, 1.4], ["scrub_b", 22, .7, 1.4], ["dry_grass_a", phone ? 40 : 90, .8, 1.6], ["dry_grass_b", phone ? 40 : 90, .8, 1.6], ["rock_dry_a", 8, .5, 1.4]])
+  for (const [n, c, a, b] of [["acacia_a", 3, 1, 1.5], ["acacia_b", 4, .9, 1.5], ["acacia_c", 3, .9, 1.4], ["tree_dead_a", 2, .8, 1.3], ["grass_clump_a", 40, .8, 1.5], ["grass_clump_b", 40, .8, 1.5], ["scrub_a", 22, .7, 1.4], ["scrub_b", 22, .7, 1.4], ["dry_grass_a", phone ? 40 : 90, .8, 1.6], ["dry_grass_b", phone ? 40 : 90, .8, 1.6], ["rock_dry_a", 8, .5, 1.4]])
     for (let i = 0; i < c; i++) { const z = R(0, LEN), x = 21.6 + Math.pow(rnd(), 1.8) * 30; put(n, x, rise(x, z) - .1, z, R(a, b), rnd() * TAU); }
   // The deck is wide enough for the boulder, which is the bad news.
   const deck = piece(open, "bridge_section_a"), N = 14, wide = new T.Matrix4().makeScale(1.75, 1, 1.02);

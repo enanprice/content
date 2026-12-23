@@ -120,3 +120,8 @@ Licences as recorded in the Objaverse 1.0 metadata for each Sketchfab page. CC B
 - Rust, mud and wood detail: "Rusty Metal 02", "Rust Coarse 01", "Brown Mud Dry", "Weathered Planks", Poly Haven, https://polyhaven.com , CC0.
 - Later edits to the same sources: face, brows, lips and eyes repainted; boots and trouser hems reshaped; clips sit_jeep, sit_cart and sit_plane authored on CMU 143_18; swim re-posed on CMU 126_10.
 - Mossy Forest by Greg Zaal, https://polyhaven.com/a/mossy_forest, CC0. Changed: cropped, blurred and regraded as jungle/backdrop.webp.
+
+## Mine cart, track, savanna trees and grass, second version (updates the Vehicles and Environment kits sections above)
+- cart.glb is now original geometry made for this game; the "Medieval Mine Cart" by BartoszWWW is no longer used. Surfaced with Poly Haven scans, CC0: "Rough Wood" https://polyhaven.com/a/rough_wood , "Rusty Metal 02" https://polyhaven.com/a/rusty_metal_02 , "Rust Coarse 01" https://polyhaven.com/a/rust_coarse_01 , "Brown Mud Dry" https://polyhaven.com/a/brown_mud_dry . Changed: regraded, projected, weathered and baked.
+- stone/mine.glb rail_track_a: original geometry. Ballast: "Dry River Pebbles", Poly Haven, https://polyhaven.com/a/dry_river_pebbles , CC0. Rail: "Rusty Metal 02" and "Rust Coarse 01" as above. Changed: regraded, resized.
+- open/open.glb acacia leaves: leaf scan from "Jacaranda Tree", Poly Haven, https://polyhaven.com/a/jacaranda_tree , CC0. Changed: single fronds cut out, narrowed, recoloured and collaged into sprays. Acacias, dead tree and grass clumps are original geometry and art.
