@@ -57,7 +57,7 @@ export function foliage(m, { sway = 1, glow = 0.55, height = 1 } = {}) {
 export async function ground(G, { dir = "jungle/ground/", names = ["path", "verge"], height = verge, wet = 1, edge = 0, reach = 22, flat = 1.7, heights = true, scale = 2.8, shine = 0 } = {}) {
   const t = n => ASSETS.tex(`${dir}${n}.webp`, { srgb: n.endsWith("albedo"), aniso: lean ? 2 : 12 });
   const [pa, pn, pr, ph, va, vn, vr, vh] = await Promise.all(names.flatMap(n => ["albedo", "normal", "arm", "height"].map(k => t(`${n}_${heights || k !== "height" ? k : "arm"}`))));
-  const NX = 150, NZ = 160, WD = 44, geo = new T.PlaneGeometry(WD, LEN, NX, NZ).rotateX(-Math.PI / 2).translate(0, 0, LEN / 2);
+  const NX = lean ? 90 : 150, NZ = lean ? 112 : 160, WD = 44, geo = new T.PlaneGeometry(WD, LEN, NX, NZ).rotateX(-Math.PI / 2).translate(0, 0, LEN / 2);
   const p = geo.attributes.position, mask = new Float32Array(p.count), uv = geo.attributes.uv;
   for (let i = 0; i < p.count; i++) {
     let x = p.getX(i); const z = p.getZ(i); x = Math.sign(x) * Math.pow(Math.abs(x) / 22, flat) * reach;   // finer near the path
@@ -143,7 +143,8 @@ export function scatter(G, gltf, mats, { leafy = null, cast = true, receive = tr
     if (!o.geometry.boundingSphere) o.geometry.computeBoundingSphere();
     const { center, radius } = o.geometry.boundingSphere;
     mats.forEach((m, i) => { m4.multiplyMatrices(m, o.matrixWorld).toArray(at, i * 16); v.copy(center).applyMatrix4(m4).toArray(ball, i * 4); ball[i * 4 + 3] = radius * m4.getMaxScaleOnAxis(); });
-    im.instanceMatrix.setUsage(T.DynamicDrawUsage); im.castShadow = cast; im.receiveShadow = receive; im.frustumCulled = false; im.count = 0; im.renderOrder = leafy ? 1 : 0;   // solid things first: they hide leaves that then cost nothing
+    im.instanceMatrix.setUsage(T.DynamicDrawUsage); im.castShadow = cast && (!lean || !!G.roofed);   // outdoors on a phone only he, his ride and the boulder cast: scenery shadows are a third of a jungle frame
+    im.receiveShadow = receive; im.frustumCulled = false; im.count = 0; im.renderOrder = leafy ? 1 : 0;   // solid things first: they hide leaves that then cost nothing
     G.root.add(im); G.lots.push({ im, at, ball, z: NaN });
   });
 }

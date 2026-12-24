@@ -3,7 +3,7 @@
 // per frame, so stepping into it costs nothing; the one behind is let go.
 import * as T from "./three.js";
 import { ASSETS, used } from "./gl-assets.js";
-import { course, verge, wind } from "./gl-world.js";
+import { course, lean, verge, wind } from "./gl-world.js";
 import { dress } from "./gl-festive.js";
 import { buildJungle } from "./gl-jungle.js";
 import { buildRiver } from "./gl-river.js";
@@ -56,7 +56,10 @@ export function createWorlds(renderer, scene, opts) {
   async function warm(w) {
     const things = [], actors = [...await opts.actors(), opts.ride.model(w.look.ride)].filter(Boolean), jobs = [];
     w.root.traverse(o => { if (o.isMesh) things.push(o); });
-    for (const t of used([w.root, ...actors])) if (t.isTexture && t.image && !sent.has(t)) { sent.add(t); t.addEventListener("dispose", () => sent.delete(t)); renderer.initTexture(t); await rest(); }
+    for (const t of used([w.root, ...actors])) if (t.isTexture && t.image && !sent.has(t)) { sent.add(t); t.addEventListener("dispose", () => sent.delete(t));
+      // A phone shows these a few hundred pixels wide: a quarter of the picture, shrunk off the main thread, uploads without a hitch.
+      if (lean && t.image.width > 1024 && window.ImageBitmap && t.image instanceof ImageBitmap) { const big = t.image, s = 1024 / big.width; await createImageBitmap(big, { resizeWidth: 1024, resizeHeight: Math.round(big.height * s), resizeQuality: "high" }).then(b => { t.image = b; t.needsUpdate = true; big.close(); }, () => {}); }
+      renderer.initTexture(t); await rest(); }
     const light = () => { wings.environment = w.env; wings.environmentIntensity = w.look.env; }, done = new Set(); w.root.visible = true;
     for (const o of [...things, ...actors]) { const k = o.material ? o.material.uuid + o.receiveShadow + Boolean(o.isInstancedMesh) : o.uuid; if (done.has(k)) continue; done.add(k); small(() => { light(); jobs.push(renderer.compileAsync(o, eye, wings)); }); await rest(); }
     await Promise.race([Promise.all(jobs), new Promise(r => setTimeout(r, 8000))]);

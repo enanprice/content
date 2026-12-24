@@ -58,8 +58,8 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (log.obj) { scene.remove(log.obj); log.obj = null; } log.next = 3; creatures && creatures.clear();
     if (w.mirror) { w.mirror.envMap = w.env; w.mirror.envMapIntensity = 2.6; }
   }
-  let W = 390, H = 664, floorY = 520, rh = 190, dpr = 1, maxDpr = q.has("dpr") ? +q.get("dpr") : 1.5, room = 0;
-  const BUDGET = phone ? 0.6e6 : 2.2e6;   // most pixels to draw per frame, however big the screen
+  let W = 390, H = 664, floorY = 520, rh = 190, dpr = 1, maxDpr = q.has("dpr") ? +q.get("dpr") : phone ? 1.25 : 1.5, room = 0;
+  const BUDGET = phone ? 0.5e6 : 2.2e6;   // most pixels to draw per frame, however big the screen
   let onEvent = () => {}, world = null, creatures = null, ready = false, contextLost = false, stopped = false;
   const st = { t: 0, z: 0, v: 0, vT: 0, vEase: 3, round: 1, frac: 1, b: { gap: TOUCH + REACH, mode: "hold", y: 0, vy: 0, roll: 0 }, impulse: 0, shake: 0, fade: 0, fadeTo: 0, fadeSpeed: 2, lift: 0, crane: 0, craneT: 0, fov: 0, jump: 0 };
   const timers = [];
@@ -95,12 +95,13 @@ export function createScene(canvas, { reduced = false } = {}) {
   function setStage({ floor, height }) { floorY = floor; room = height; }
   /** Where he stands across the screen (0 to 1), and how tall he is on it: small enough that the boulder is in the picture too. */
   const upright = () => W < H || W < 600, stand = () => upright() ? 0.76 - (ride.tall.lead ?? ride.lead) : 0.64 - ride.lead;
-  const NEAR = 2.2, half = R * 0.4;   // at full time the boulder is at least this much further off than touching, and this much of it past its middle is in shot
+  const NEAR = 2, half = -R * 0.6;   // at full time the boulder is at least this much further off than touching, and most of it is in shot
   const perMetre = () => rh / 1.82 / ride.zoom, shot = () => W * stand() / perMetre() + half;
-  function fit() { rh = room * (upright() ? 0.98 : 1.05); rh *= clamp((W * stand() / (NEAR + touchGap() - half)) / perMetre(), 0.78, 1); }
+  function fit() { rh = room * (upright() ? 0.98 : 1.05); rh *= clamp((W * stand() / (NEAR + touchGap() - half)) / perMetre(), 0.62, 1); }
 
   const gapFor = frac => touchGap() + clamp(shot() - touchGap(), NEAR, REACH) * clamp(frac, 0, 1), AWAY = TOUCH + REACH + 9;
-  const moveBoulder = (to, dur, ease, then) => Object.assign(st.b, { mode: "move", from: st.b.gap, to, t: 0, dur, ease, then });
+  const moveBoulder = (to, dur, ease, then, free = false) =>   // free: the boulder does the moving, not him
+    Object.assign(st.b, { mode: "move", from: st.b.gap, to, t: 0, dur, ease, then, free });
 
   const camPos = new T.Vector3(), look = new T.Vector3(), up = new T.Vector3(), right = new T.Vector3(), tmp = new T.Vector3();
   // ---- a fallen log across the path: the explorer hurdles it, the boulder smashes it to splinters ----
@@ -138,18 +139,20 @@ export function createScene(canvas, { reduced = false } = {}) {
     // fills the band the page layout left for them.
     fit(); const tall = upright(), fov = camera.fov = (tall ? 46 : 36) + st.fov * 5, tan = Math.tan(fov * Math.PI / 360);
     const dist = 1.82 * H / (2 * tan * rh) * ride.zoom, yaw = (tall ? 1.32 + (ride.tall.yaw ?? 0) : 1.40) - st.danger * 0.12 + st.crane * 0.15;
+    // The camera keeps pace with the boulder, not with him, so you see him pull ahead and get reeled in.
+    const full = gapFor(1), az = st.z + clamp(full - st.b.gap, 0, full - touchGap()), ax = pathX(az);
     const n = (f, s) => Math.sin(st.t * f + s) * 0.6 + Math.sin(st.t * f * 2.3 + s * 3) * 0.4, sh = reduced ? 0 : 1;
     const run = clamp(st.v / RUN(), 0, 1.4) * sh;
-    camPos.set(x - Math.sin(yaw) * dist + n(0.7, 1) * 0.06 * sh, 0.98 - st.danger * 0.22 + st.crane * 2 + n(0.9, 4) * 0.05 * sh, st.z + Math.cos(yaw) * dist + n(0.55, 7) * 0.12 * run);
+    camPos.set(ax - Math.sin(yaw) * dist + n(0.7, 1) * 0.06 * sh, 0.98 - st.danger * 0.22 + st.crane * 2 + n(0.9, 4) * 0.05 * sh, az + Math.cos(yaw) * dist + n(0.55, 7) * 0.12 * run);
     camPos.y += Math.abs(Math.sin(st.t * 12.6)) * 0.035 * run;    // the camera operator is running too
     if (st.shake) { camPos.x += (Math.random() - .5) * st.shake * 0.07; camPos.y += (Math.random() - .5) * st.shake * 0.07; }
     camPos.y = Math.max(camPos.y, heightAt(camPos.x, camPos.z) + 0.45);
     camera.position.copy(camPos);
     if (world && world.far) world.far.position.set(camPos.x, 0, camPos.z);
-    const follow = st.lift * 0.72; camera.position.y += follow; look.set(x, 1.12 + follow, st.z); camera.lookAt(look); camera.rotateZ(n(0.5, 2) * 0.007 * sh - st.danger * 0.03 * sh);
+    const follow = st.lift * 0.72; camera.position.y += follow; look.set(ax, 1.12 + follow, az); camera.lookAt(look); camera.rotateZ(n(0.5, 2) * 0.007 * sh - st.danger * 0.03 * sh);
     // Slide the picture so the explorer's feet sit on the floor line, without tilting the view.
     camera.clearViewOffset(); camera.updateMatrixWorld();
-    tmp.set(x, follow, st.z).project(camera);
+    tmp.set(ax, follow, az).project(camera);
     const dy = floorY - (1 - tmp.y) / 2 * H, dx = W * stand() - (tmp.x + 1) / 2 * W;
     camera.setViewOffset(W, H, -dx, -dy, W, H);
     if (world) world.cull(camera, SUN);
@@ -157,7 +160,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     // Sun follows, snapped to whole shadow pixels so shadow edges don't crawl.
     const size = 38 / sun.shadow.mapSize.x;
     right.set(0, 1, 0).cross(SUN).normalize(); up.copy(SUN).cross(right);
-    tmp.set(x + 5, 0, st.z - 2);
+    tmp.set(ax + 5, 0, az - 2);
     const a = tmp.dot(right), b = tmp.dot(up);
     tmp.addScaledVector(right, Math.round(a / size) * size - a).addScaledVector(up, Math.round(b / size) * size - b);
     sun.target.position.copy(tmp); sun.position.copy(tmp).addScaledVector(SUN, 40);
@@ -169,10 +172,11 @@ export function createScene(canvas, { reduced = false } = {}) {
     dt = Math.min(dt, 0.05); st.t += dt;
     for (let i = timers.length - 1; i >= 0; i--) if (timers[i].at <= st.t) timers.splice(i, 1)[0].fn();
     const b = st.b, before = st.z - b.gap;   // where the boulder is on the ground, before anything moves this frame
-    st.v = damp(st.v, st.vT, st.vEase, dt); st.z += st.v * dt;
+    const lead = b.gap;
+    st.v = damp(st.v, st.vT, st.vEase, dt);
     if (b.mode === "chase") b.gap = damp(b.gap, gapFor(st.frac), 10, dt);
     else if (b.mode === "move") {
-      b.t += dt; const k = clamp(b.t / b.dur, 0, 1), e = b.ease === "in" ? k * k : 1 - (1 - k) * (1 - k);
+      b.t += dt; const k = clamp(b.t / b.dur, 0, 1), e = b.ease === "smooth" ? smooth(k) : b.ease === "in" ? k * k : 1 - (1 - k) * (1 - k);
       b.gap = b.from + (b.to - b.from) * e;
       if (b.onPass && b.gap < touchGap()) { const f = b.onPass; b.onPass = null; f(); }
       if (k >= 1) b.mode = b.then;
@@ -180,12 +184,14 @@ export function createScene(canvas, { reduced = false } = {}) {
       b.vy -= 14 * dt; b.y += b.vy * dt;
       if (b.y < 0) { b.y = 0; if (b.vy < -2) { onEvent("gate"); st.shake = reduced ? 0 : 1.4; dust.ring(boulder.position, 34); } b.vy = b.vy < -2 ? -b.vy * 0.12 : 0; if (!b.vy) b.mode = "hold"; }
     }
+    // The boulder rolls at one steady speed; he is the one who sprints clear and tires. Only once he's caught, or away for good, does it do its own thing.
+    const run = Math.max(0, st.v * dt + (b.free ? 0 : b.gap - lead)); st.z += run; st.pace = damp(st.pace || 0, dt ? run / dt : 0, 12, dt);
     const moved = (st.z - b.gap) - before;
     b.roll += moved / R;   // it turns exactly as far as it travels
     if (!b.y && Math.abs(moved) > 0.02) { b.y = 0; 
       const near = moved / dt; for (let i = 0; i < 2; i++) if (Math.random() < dt * 34) dust.puff(boulder.position.x + (Math.random() - .5) * 2.2, 0.12, boulder.position.z - 0.3 + Math.random() * 1.2, 0.75 + Math.random() * .7, 1.7);
       if (Math.random() < dt * 30) chips.throwUp(boulder.position.x + (Math.random() - .5) * 1.8, 0.05, boulder.position.z + 0.5, near); }
-    st.shake = damp(st.shake, 0, 5, dt) + (moved > 0.02 && !reduced ? clamp(1.1 - (b.gap - touchGap()) / 8, 0, 1) * dt * .8 : 0);
+    st.shake = damp(st.shake, 0, 5, dt);
     if (st.shake < 0.003) st.shake = 0;
     st.fov = damp(st.fov, st.vT > RUN() * 1.2 ? 1 : 0, 3, dt); st.crane = damp(st.crane, st.craneT, 1.2, dt);
     st.fade += clamp(st.fadeTo - st.fade, -st.fadeSpeed * dt, st.fadeSpeed * dt);
@@ -193,7 +199,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (b.mode === "chase" && (st.glance = (st.glance ?? 2.5) - dt) <= 0) { st.glance = 4 + Math.random() * 3; if (!(log.obj && log.obj.visible)) runner.once("lookback"); onEvent("breath"); }
     // Take-off: the nose comes up, the ground lets go, and the climb eases in.
     if (st.fly) { st.climb = damp(st.climb, st.t - st.fly > 0.7 ? 3.4 : 0, 1.1, dt); st.lift += st.climb * dt; st.nose = damp(st.nose, -0.17, 1.6, dt); }
-    updateLog(dt); if (world) clue.update(st, world.id, world.height); runner.update(dt, st.v); dust.update(dt); chips.update(dt); santa && santa.update(st, world && world.look.sky, W < H); ride.update(dt, st.v, st.t); world && world.update && world.update(dt, st, { dust, chips, boulder }); worlds.update(dt);
+    updateLog(dt); if (world) clue.update(st, world.id, world.height); runner.update(dt, st.pace); dust.update(dt); chips.update(dt); santa && santa.update(st, world && world.look.sky, W < H); ride.update(dt, st.pace, st.t); world && world.update && world.update(dt, st, { dust, chips, boulder }); worlds.update(dt);
     creatures && world && world.look.animals && creatures.update(dt, st.z, st.v, st.b.mode === "chase", n => onEvent("animal", n));
   }
   function draw() {
@@ -203,7 +209,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     post.render(scene, camera, sun, st.t);
   }
 
-  function restBoulder() { Object.assign(st.b, { gap: touchGap() + 4.2, mode: "hold", y: 0, vy: 0 }); }
+  function restBoulder() { Object.assign(st.b, { gap: gapFor(1), mode: "hold", y: 0, vy: 0, free: false }); }
   function resetLook() { timers.length = 0; st.fade = st.fadeTo = 0; st.lift = st.nose = st.climb = st.fly = 0; ride.show(true); st.crane = st.craneT = 0; st.shake = 0; st.b.onPass = null; boulder.visible = true; runner.reset(); dust.clear(); creatures && creatures.clear(); if (log.obj) log.obj.visible = false; log.next = 3; }
   const fadeColour = (r, g, b) => post.final.uniforms.fadeCol.value.set(r, g, b);
 
@@ -237,27 +243,27 @@ export function createScene(canvas, { reduced = false } = {}) {
     question(frac, remainingMs) {
       st.frac = frac;
       st.vT = RUN(); st.vEase = 2.6; runner.setState("run");
-      if (st.b.mode !== "chase") { st.b.y = 0; moveBoulder(gapFor(frac), 0.8, "out", "chase"); }
+      if (st.b.mode !== "chase") { st.b.y = 0; moveBoulder(gapFor(frac), 0.8, "smooth", "chase"); }
     },
     setTimer(frac) { st.frac = frac; if (st.b.mode === "move" && st.b.then === "chase") st.b.to = gapFor(frac); },
     jolt() { if (!reduced) st.shake = 0.6; runner.once("stumble"); },
     hold() {},
     async correct(nextRound) { clue.cancel();
-      onEvent("retreat"); runner.setState("sprint"); st.vT = RUN() * HURRY; st.vEase = 4;
-      moveBoulder(AWAY, 1.1, "in", "away");
+      onEvent("retreat"); runner.setState("sprint");
+      moveBoulder(gapFor(1), 0.95, "smooth", "away");
       await wait(0.85);
       // A new zone comes up through a flash of its own light (or dark), never a hard cut.
       // Never wait for one: if it isn't ready he runs on through this zone, and setRound() steps in the moment it is.
       const id = ZONES[zoneIndex(nextRound)].id, fresh = !worlds.is(id) && worlds.ready(id);
       if (fresh) { const w = WIPES[id] ? WIPES[id].color : [0, 0, 0]; fadeColour(...w.map(v => (v / 255) ** 2.2)); st.fadeTo = 1; st.fadeSpeed = 5; await wait(0.24); }
-      st.round = nextRound; if (fresh) { enter(fresh); st.fadeTo = 0; st.fadeSpeed = 2.2; }
+      st.round = nextRound; if (fresh) { enter(fresh); fit(); Object.assign(st.b, { gap: gapFor(1), mode: "away" }); st.v = RUN(); st.fadeTo = 0; st.fadeSpeed = 2.2; }
       st.vT = RUN(); st.vEase = 2; runner.setState("run"); ahead();
       await wait(0.1);
     },
     /** Out of time: the boulder reaches the explorer, then fills the lens. */
     async crush(onHit = () => {}) { clue.cancel();
       st.vT = 0; st.vEase = 5;
-      moveBoulder(-12, reduced ? 0.5 : 1.0, "in", "away");
+      moveBoulder(-12, reduced ? 0.5 : 1.0, "in", "away", true);
       await new Promise(r => { st.b.onPass = () => {
         onEvent("slam"); onHit(); runner.setState("crushed");
         if (!reduced) st.shake = 3;
@@ -267,7 +273,8 @@ export function createScene(canvas, { reduced = false } = {}) {
       await wait(2.0);
     },
     async escape() {
-      moveBoulder(AWAY + 10, 1.6, "in", "away"); runner.setState("sprint"); st.vT = RUN() * HURRY * 1.1; st.craneT = 1;
+      moveBoulder(st.b.gap + RUN() * HURRY * .72, 1.6, "in", "away", true);   // it slows to a stop behind him
+      runner.setState("sprint"); st.vT = RUN() * HURRY * 1.1; st.craneT = 1;
       const flying = ride.flies && !reduced; if (flying) st.fly = st.t;
       await wait(reduced ? 0.3 : 1.8); onEvent("daylight");
       if (!flying) { st.vT = 0; st.vEase = 2; } runner.setState("escape");

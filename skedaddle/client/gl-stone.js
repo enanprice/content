@@ -42,7 +42,7 @@ function fires(tile, spots, { size = 1, colour = 0xffa868, power = 40 } = {}) {
 }
 
 async function hall(scene, { seed, floorTex, wet = 1, shine = 1, kits = ["cave", "mine"] }) {
-  const rnd = mulberry32(seed), tile = tiles(scene), { G } = tile, lots = {};
+  const rnd = mulberry32(seed), tile = tiles(scene), { G } = tile, lots = {}; G.roofed = true;   // here the walls and roof are what keep the sun out
   const [all] = await Promise.all([kit("stone", kits), ground(G, { dir: "stone/ground/", names: [floorTex, floorTex], heights: false, height: floor, wet, shine, scale: 3.2 })]);
   const find = n => all.map(k => piece(k, n)).find(Boolean);
   /** d: metres to the far side of the path. */

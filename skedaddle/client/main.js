@@ -822,7 +822,7 @@ function frame(now) {
     const rem = Math.max(0, game.deadline - now);
     const frac = rem / game.limit;
     scene.setTimer(frac, rem);
-    $("timer").style.setProperty("--f", frac.toFixed(3));
+    $("timer").style.setProperty("--f", frac.toFixed(2));
     const shown = Math.ceil(rem / 1000);
     const num = $("timer-num");
     if (num.textContent !== String(shown)) {
