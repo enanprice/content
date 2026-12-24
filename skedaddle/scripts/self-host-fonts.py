@@ -6,8 +6,7 @@ named after Google's file, and each is downloaded once.
 """
 import os, re, subprocess
 
-FAMILIES = "family=IM+Fell+English+SC&family=Special+Elite&family=Alegreya:wght@500;700;800" \
-           "&family=Alegreya+Sans:wght@400;500;700;800&family=Cinzel:wght@700;900&display=swap"
+FAMILIES = "family=Bowlby+One&family=Archivo:wght@500;600;700;800&display=swap"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
 css = subprocess.run(["curl", "-sf", "-A", UA, "https://fonts.googleapis.com/css2?" + FAMILIES],

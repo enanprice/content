@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <title>%GAME_NAME% Daily Trivia – Free Quiz Game, New Every Day</title>
-<meta name="description" content="%GAME_NAME% is a free daily trivia game. 20 questions, one run a day: type any right answer before the boulder catches you. A new set every day, from easy to niche.">
+<meta name="description" content="%GAME_NAME% is a free daily trivia game. 20 questions, one run a day: type any right answer before the globe flattens you. A new set every day, from easy to niche.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="%GAME_NAME%">
 <meta property="og:title" content="%GAME_NAME% Daily Trivia – Free Quiz Game, New Every Day">
-<meta property="og:description" content="20 questions, one run a day. Type any right answer before the boulder catches you.">
+<meta property="og:description" content="20 questions, one run a day. Type any right answer before the globe flattens you.">
 <meta name="twitter:card" content="summary_large_image">
 <!--SITE-->
-<meta name="theme-color" content="#0b0908">
+<meta name="theme-color" content="#141a2c">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="client/style.css">
@@ -22,7 +22,7 @@
 <div class="app" id="app">
   <header class="hud">
     <div class="map" id="map" aria-label="Stage 1 of 20">
-      <span class="map-label" id="map-label">Temple</span>
+      <span class="map-label" id="map-label">Dinosaur Hall</span>
       <span class="map-count"><b id="chamber">1</b><span class="map-of">/20</span></span>
       <svg class="trail" id="trail" viewBox="0 0 120 18" aria-hidden="true"></svg>
     </div>
@@ -60,39 +60,15 @@
 
     <section class="intro" id="intro" hidden aria-labelledby="logo">
       <div class="intro-top chart" id="chart">
-        <p class="chart-kicker" id="chart-kicker">Expedition map</p>
-        <h1 class="logo" id="logo"><span class="logo-word">%GAME_NAME%</span><svg class="logo-chase" viewBox="0 0 184 46" aria-hidden="true" focusable="false">
-          <defs>
-           <pattern id="lc-hatch" width="2.6" height="2.6" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V2.6" stroke="#2a1a0b" stroke-width="1"/></pattern>
-           <mask id="lc-shade"><rect width="60" height="46" fill="#fff"/><circle cx="25.4" cy="21" r="13.2" fill="#000"/></mask>
-           <linearGradient id="lc-fadeline" x1="0" x2="184" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8c2714" stop-opacity="0"/><stop offset=".16" stop-color="#8c2714"/><stop offset=".84" stop-color="#8c2714"/><stop offset="1" stop-color="#8c2714" stop-opacity="0"/></linearGradient>
-          </defs>
-          <path class="lc-ground" d="M2 40.6H182"/><path class="lc-ground thin" d="M2 44H182"/>
-          <g class="lc-dust"><circle cx="57" cy="36.4" r="3.1"/><circle cx="51.6" cy="33.2" r="2"/><circle cx="60.8" cy="31.4" r="1.6"/><path d="M56 16q3.5-6 10-8.6M51.5 25q1.6-5 6-7.4"/></g>
-          <g class="lc-steps"><ellipse cx="100" cy="38.8" rx="1.7" ry=".8"/></g>
-          <g class="lc-boulder"><g transform="translate(45.2 -6) scale(1.16)">
-          <circle class="lc-stone" cx="30" cy="25.6" r="14.6"/>
-          <circle cx="30" cy="25.6" r="14.6" fill="url(#lc-hatch)" mask="url(#lc-shade)"/>
-          <path class="lc-rune" d="M30 25.6h2.6v2.6h-5.2v-5.2h7.8v7.8h-10.4v-10.4M21.8 17.4h16.4v16.4h-16.4zM38.4 13.6l-1.5 3.4 2.2 2M19.6 31.6l3.4 1.6.6 3"/>
-          <circle class="lc-outline" cx="30" cy="25.6" r="14.6"/>
-          </g></g>
-          <g class="lc-runner" transform="translate(104 4)">
-          <path class="lc-scarf" d="M19 10.2C14.5 8 10.5 10.6 4.5 8.4"/><path class="lc-scarf thin" d="M18.6 10.8C14.4 11.2 11 13.6 6.5 12.6"/>
-          <path class="lc-limb back" d="M18 12.2L13.4 16.4L9.4 13.6M15 21L10 26.6L4.2 25.4"/>
-          <path class="lc-body" d="M15 21L19.2 11.2"/>
-          <path class="lc-limb" d="M15 21L21.6 26.2L23.6 34.4L27.4 35.2M19.4 12L24.6 15.4L27.8 10.8"/>
-          <circle class="lc-ink" cx="21.6" cy="7.6" r="3.2"/>
-          <path class="lc-ink" d="M17.4 6.4a4.3 4 0 0 1 8.6 0z"/><path class="lc-brim" d="M15.8 6.6H28"/>
-          <path class="lc-sweat" d="M28.6 2.4l2-1.6M30 5.6l2.6-.4"/>
-        </g>
-        </svg></h1>
+        <p class="chart-kicker" id="chart-kicker">Floor plan</p>
+        <h1 class="logo" id="logo"><span class="logo-word">%GAME_NAME%</span><svg class="logo-art" aria-hidden="true" focusable="false" viewBox="-470 -240 7450 1130"><g stroke="#12151f" stroke-width="30" stroke-linecap="round"><path d="M-330 110H-210M-450 300H-320M-430 520H-320M-330 720H-190"/></g><g class="lg-globe"><g transform="translate(190 420) scale(1.42)"><circle r="330" fill="#1c4f86"/><g fill="none" stroke="#e9b949" stroke-width="13"><ellipse rx="150" ry="330" transform="rotate(20)"/><ellipse rx="330" ry="120" transform="rotate(20)"/><path d="M-113 310 113-310"/></g><path fill="#f3e9d2" d="M-190-190q70-90 170-70l30 60-60 50 40 60-90 30-20 80-90-20-60-90zM20 10l110-40 120 60-20 120-110 90-50-10-20-120zM120-220l110 60 40 100-90-20-80-60z"/><circle r="330" fill="none" stroke="#12151f" stroke-width="22"/></g></g><g class="lg-word"><path transform="translate(430 800) rotate(-3 362 -400) scale(1 1.32)" d="M30 -202L289 -206Q298 -206 305 -189Q312 -173 318 -163Q333 -140 368 -140Q403 -140 424 -156Q446 -172 446 -198Q446 -224 433 -234Q419 -243 404 -252Q388 -261 358 -266Q327 -271 324 -272L325 -272L297 -279Q271 -284 252 -290Q136 -321 84 -369Q32 -416 32 -496Q32 -554 53 -601Q75 -647 109 -676Q209 -761 386 -761Q526 -761 606 -710L605 -710Q657 -673 676 -637Q695 -601 700 -548L687 -536Q559 -531 459 -531Q430 -531 424 -548Q421 -556 418 -563Q412 -581 375 -581L373 -581Q344 -581 323 -567Q303 -554 302 -541Q302 -528 308 -520Q313 -512 320 -507Q326 -502 339 -497Q353 -492 359 -490Q366 -488 380 -484L397 -480Q407 -477 457 -465Q506 -454 540 -443L540 -443Q644 -408 681 -356Q719 -303 719 -233Q719 -47 497 8Q433 24 359 31Q270 31 182 4Q94 -22 64 -82Q44 -110 37 -135Q30 -159 26 -202Q27 -202 30 -202Z"/><path transform="translate(1141 786) rotate(2 402 -400) scale(1 1.32)" d="M56 -664L55 -706Q55 -733 60 -739Q73 -740 110 -740Q147 -740 174 -739L243 -738Q262 -740 298 -740Q334 -740 344 -730Q341 -611 341 -447L358 -444Q366 -463 385 -501Q404 -539 407 -545L413 -557Q415 -562 430 -595Q446 -628 463 -670Q479 -712 499 -736Q533 -736 582 -736Q631 -736 696 -735Q762 -733 794 -733Q655 -481 597 -385L608 -367Q628 -342 695 -225Q763 -107 793 -58L805 -39Q826 -3 826 1Q826 6 823 10L820 10Q793 9 776 9Q759 9 732 10L513 10Q438 -130 356 -295Q353 -256 345 -110L345 -104L346 7Q340 16 294 16L284 15L258 15L120 16L75 16Q61 16 55 6L54 4L54 -70L55 -146L55 -422Z"/><path transform="translate(1930 808) rotate(-2 319 -400) scale(1 1.32)" d="M56 -604L53 -733Q54 -733 57 -731Q428 -738 616 -738Q618 -737 619 -735L619 -598Q619 -578 618 -565Q615 -557 589 -557L585 -557Q467 -557 339 -561Q339 -557 338 -545Q337 -534 336 -529L334 -511Q332 -492 331 -446L482 -450Q521 -451 539 -451L546 -451Q576 -451 585 -449Q595 -447 595 -439L594 -435L594 -423L597 -298L596 -297L596 -298Q448 -291 359 -291L336 -291L336 -172L601 -181Q623 -181 629 -174Q628 -162 628 -138L632 -5Q632 7 621 9L459 7Q411 7 269 11L188 13Q104 16 63 16L61 15L62 15Q57 10 52 5L52 -12L55 -534Z"/><path transform="translate(2554 790) rotate(3 402 -400) scale(1 1.32)" d="M251 -738L342 -740Q581 -740 678 -661Q698 -646 723 -610Q793 -507 793 -382Q793 -160 641 -54Q549 10 431 11L429 13L417 13L287 12Q198 12 65 16Q56 -1 56 -25L57 -43L57 -119L58 -228L58 -406Q57 -468 57 -498L57 -578L57 -589L57 -729Q57 -733 110 -736Q164 -738 195 -738ZM458 -569Q430 -589 396 -592Q385 -592 365 -593Q344 -593 335 -594Q326 -581 323 -574L314 -556L314 -529Q314 -444 318 -300L321 -159Q324 -144 341 -141Q391 -142 418 -147Q515 -182 515 -381Q515 -529 458 -569Z"/><path transform="translate(3345 804) rotate(-3 400 -400) scale(1 1.32)" d="M829 5Q828 12 802 12L757 12L727 12L697 12L649 13Q579 13 532 9Q530 9 528 3L526 -7Q521 -57 503 -104L294 -102Q292 -94 281 -53Q271 -12 265 9Q260 14 219 14L207 14L178 14L51 17L37 17L23 17L-11 17Q-15 14 -19 8Q30 -161 114 -411L125 -445L125 -445L138 -486Q144 -505 174 -594Q204 -683 212 -709Q219 -735 221 -736L302 -736L475 -738L522 -736L561 -738Q590 -738 590 -727Q639 -590 720 -334Q802 -79 812 -47L819 -22Q822 -9 829 5ZM345 -261L365 -261L482 -261Q475 -319 471 -347L452 -430Q423 -560 422 -562Q421 -564 420 -567Q419 -569 419 -570Q418 -570 418 -572Q417 -574 416 -575Q416 -576 415 -577Q411 -583 400 -587Q387 -584 322 -293L316 -261Z"/><path transform="translate(4131 800) rotate(0 402 -400) scale(1 1.32)" d="M251 -738L342 -740Q581 -740 678 -661Q698 -646 723 -610Q793 -507 793 -382Q793 -160 641 -54Q549 10 431 11L429 13L417 13L287 12Q198 12 65 16Q56 -1 56 -25L57 -43L57 -119L58 -228L58 -406Q57 -468 57 -498L57 -578L57 -589L57 -729Q57 -733 110 -736Q164 -738 195 -738ZM458 -569Q430 -589 396 -592Q385 -592 365 -593Q344 -593 335 -594Q326 -581 323 -574L314 -556L314 -529Q314 -444 318 -300L321 -159Q324 -144 341 -141Q391 -142 418 -147Q515 -182 515 -381Q515 -529 458 -569Z"/><path transform="translate(4922 800) rotate(0 402 -400) scale(1 1.32)" d="M251 -738L342 -740Q581 -740 678 -661Q698 -646 723 -610Q793 -507 793 -382Q793 -160 641 -54Q549 10 431 11L429 13L417 13L287 12Q198 12 65 16Q56 -1 56 -25L57 -43L57 -119L58 -228L58 -406Q57 -468 57 -498L57 -578L57 -589L57 -729Q57 -733 110 -736Q164 -738 195 -738ZM458 -569Q430 -589 396 -592Q385 -592 365 -593Q344 -593 335 -594Q326 -581 323 -574L314 -556L314 -529Q314 -444 318 -300L321 -159Q324 -144 341 -141Q391 -142 418 -147Q515 -182 515 -381Q515 -529 458 -569Z"/><path transform="translate(5712 810) rotate(2 309 -400) scale(1 1.32)" d="M620 -188Q617 -174 617 -158L617 -147Q617 -121 620 -110Q620 -36 620 4Q617 17 138 17Q116 17 65 16Q57 1 57 -33L58 -64L58 -175L59 -268L59 -360L59 -508Q59 -549 58 -585L58 -590L57 -661Q57 -723 67 -741Q77 -741 94 -741L117 -741L199 -742Q339 -742 354 -724L350 -554L348 -411L348 -405L346 -202L365 -190Q454 -196 536 -196Q619 -196 620 -188Z"/><path transform="translate(6316 794) rotate(-2 319 -400) scale(1 1.32)" d="M56 -604L53 -733Q54 -733 57 -731Q428 -738 616 -738Q618 -737 619 -735L619 -598Q619 -578 618 -565Q615 -557 589 -557L585 -557Q467 -557 339 -561Q339 -557 338 -545Q337 -534 336 -529L334 -511Q332 -492 331 -446L482 -450Q521 -451 539 -451L546 -451Q576 -451 585 -449Q595 -447 595 -439L594 -435L594 -423L597 -298L596 -297L596 -298Q448 -291 359 -291L336 -291L336 -172L601 -181Q623 -181 629 -174Q628 -162 628 -138L632 -5Q632 7 621 9L459 7Q411 7 269 11L188 13Q104 16 63 16L61 15L62 15Q57 10 52 5L52 -12L55 -534Z"/></g><path fill="#12151f" d="M4203 215 Q4533 95 4928 215 Q5323 95 5653 215 Q5673 440 5513 575 Q5233 690 4928 500 Q4623 690 4343 575 Q4183 440 4203 215Z"/><ellipse cx="4533" cy="400" rx="205" ry="150" fill="#fff"/><g class="lg-pupil"><circle cx="4435" cy="410" r="88" fill="#12151f"/><circle cx="4405" cy="374" r="27" fill="#fff"/></g><ellipse cx="5324" cy="400" rx="205" ry="150" fill="#fff"/><g class="lg-pupil"><circle cx="5226" cy="410" r="88" fill="#12151f"/><circle cx="5196" cy="374" r="27" fill="#fff"/></g></svg></h1>
         <p class="tagline">%GAME_TAGLINE%</p>
-        <svg class="route-map" id="route-map" role="img" aria-label="The route: temple, caves, jungle, river, jeep, rope bridge, mine and airstrip, twenty stages in all."></svg>
-        <p class="intro-sub" id="intro-sub">Answer to stay ahead of the boulder. Guess as often as you like. Wrong guesses are free; the clock isn't.</p>
+        <svg class="route-map" id="route-map" role="img" aria-label="Floor plan: Dinosaur Hall, Egyptian Gallery, Sculpture Court, Aquarium, Space Hall, Armoury, stores and rooftop, twenty stages in all."></svg>
+        <p class="intro-sub" id="intro-sub">You've robbed a museum and its giant globe is loose. Each answer keeps you ahead of it. Wrong guesses are free; the clock isn't.</p>
         <p class="rules" id="rules"></p>
       </div>
       <div class="intro-bottom">
-        <p class="intro-note" id="intro-note" role="status">Lighting the torches…</p>
+        <p class="intro-note" id="intro-note" role="status">Picking the lock…</p>
         <p class="intro-yday" id="intro-yday" hidden></p>
         <form class="name-form" id="name-form" hidden autocomplete="off">
           <label for="name-input">Leaderboard name</label>
@@ -100,7 +76,7 @@
           <p class="name-hint" id="name-hint" role="status"></p>
         </form>
         <button class="btn primary" id="start" type="button" disabled>Start</button>
-        <button class="btn" id="tour" type="button" hidden>Preview the whole route</button>
+        <button class="btn" id="tour" type="button" hidden>Preview the whole museum</button>
         <button class="linkish" id="practice-start" type="button" hidden>Practice run (doesn't count)</button>
         <a class="linkish" href="about.html">How to play</a>
         <a class="linkish privacy-link" href="privacy.html">Privacy</a>
@@ -139,7 +115,7 @@
         <p class="next" id="next" role="timer" aria-live="off"></p>
         <p class="tip" id="tip" hidden>
           <span>Enjoyed today's run?</span>
-          <a class="tip-link" id="tip-link" href="#" target="_blank" rel="noopener">Buy the explorer a coffee</a>
+          <a class="tip-link" id="tip-link" href="#" target="_blank" rel="noopener">Buy the burglar a coffee</a>
         </p>
         <button class="btn" id="new-day" type="button" hidden>Start the new run</button>
         <section class="stats" id="stats-block" aria-labelledby="stats-h">
@@ -182,7 +158,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="sr-only" id="live" aria-live="polite" aria-atomic="true"></div>
 <div class="sr-only" id="alert" aria-live="assertive" aria-atomic="true"></div>
-<section class="sr-only" aria-label="About %GAME_NAME%"><h2>%GAME_NAME%: a free daily trivia game</h2><p>%GAME_NAME% is a free daily trivia game you play in your browser. Every day there are 20 new questions and you get one run. Each prompt has many right answers, such as a country that borders Germany or a member of Coldplay, and you type any one of them before the boulder catches you. You run from it through a temple, caves, jungle and river, then by jeep, rope bridge, mine cart and plane. Wrong guesses are free, but the clock is not. The questions get harder as you go, from things everyone knows to things only some people will get. A new set arrives every day and it is the same for everyone. No sign-up and no download. <a href="about.html">How to play %GAME_NAME%</a>.</p></section>
+<section class="sr-only" aria-label="About %GAME_NAME%"><h2>%GAME_NAME%: a free daily trivia game</h2><p>%GAME_NAME% is a free daily trivia game you play in your browser. Every day there are 20 new questions and you get one run. Each prompt has many right answers, such as a country that borders Germany or a member of Coldplay, and you type any one of them before the globe flattens you. You're a burglar on the run through a museum at night: past dinosaurs, mummies and statues, through the aquarium, then by moon buggy, runaway trolley and a flying machine off the roof. Wrong guesses are free, but the clock is not. The questions get harder as you go, from things everyone knows to things only some people will get. A new set arrives every day and it is the same for everyone. No sign-up and no download. <a href="about.html">How to play %GAME_NAME%</a>.</p></section>
 <noscript><p class="noscript">%GAME_NAME% needs JavaScript to run.</p></noscript>
 <script type="module" src="client/main.js"></script>
 </body>

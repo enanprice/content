@@ -1,38 +1,34 @@
-// The eight stretches of the route in 3D. Each zone supplies ground, scenery, light and how he travels; the path,
+// The eight galleries of the museum in 3D. Each supplies ground, scenery, light and how he travels; the path,
 // the boulder and the physics are the same everywhere. The next zone is built and warmed up while this one plays, a sliver
 // per frame, so stepping into it costs nothing; the one behind is let go.
 import * as T from "./three.js";
 import { ASSETS, used } from "./gl-assets.js";
 import { course, lean, verge, wind } from "./gl-world.js";
 import { dress } from "./gl-festive.js";
-import { buildJungle } from "./gl-jungle.js";
-import { buildRiver } from "./gl-river.js";
-import { buildTemple, buildCavern, buildMine } from "./gl-stone.js";
-import { buildPlains, buildAirstrip, buildGorge } from "./gl-open.js";
+import { buildDino, buildEgypt, buildStatues, buildAquarium, buildSpace, buildArmoury, buildStores, buildRoof } from "./gl-museum.js";
 
 /** sun: [direction, colour, strength]; haze: air colour; density: how thick the beams are. speed is m/s. */
-const DAY = { sun: [[0.24, 0.64, 0.58], [1, 0.80, 0.55], 17], bounce: [[0.95, 0.86, 0.66], 1.3], haze: [0.17, 0.27, 0.23], density: 0.003, beams: 30, exposure: 0.92, env: 1.25, sky: "jungle/sky.hdr", skyGain: 0.55, skyBlur: 0.35, dust: [0.93, 0.735, 0.495], clods: 0x4a3423 };
-/** Indoors: daylight only where the roof has gone, firelight for the rest. room: [light from above, light from below]. */
-const INDOORS = { ...DAY, sky: null, skyGain: 1, skyBlur: 0, bounce: [[1, 0.66, 0.40], 1.3], env: 1, density: 0.012, exposure: 1.12, rim: 0.5 };
+/** The museum at night: moonlight through the skylights, lamps for the rest. room: [light from above, light from below]. */
+const NIGHT = { sun: [[0.24, 0.64, 0.58], [0.60, 0.78, 1], 15], bounce: [[1, 0.78, 0.55], 1.7], haze: [0.05, 0.065, 0.09], density: 0.010, beams: 26, exposure: 1.15, env: 1, sky: null, skyGain: 1, skyBlur: 0, rim: 0.7, motes: 0.6, dust: [0.55, 0.55, 0.56], clods: 0x8d8a84, room: [[0.40, 0.44, 0.54], [0.34, 0.27, 0.21]] };
 export const LOOKS = {
-  temple: { ...INDOORS, build: buildTemple, speed: 6.8, sun: [DAY.sun[0], [1, 0.80, 0.54], 17], beams: 46, haze: [0.13, 0.10, 0.07], room: [[0.42, 0.40, 0.38], [0.30, 0.20, 0.13]], dust: [0.7, 0.55, 0.4], clods: 0x5b4a38 },
-  cavern: { ...INDOORS, build: buildCavern, speed: 6.8, sun: [DAY.sun[0], [0.78, 0.92, 1], 13], beams: 26, haze: [0.06, 0.10, 0.12], room: [[0.50, 0.66, 0.78], [0.20, 0.21, 0.22]], bounce: [[1, 0.80, 0.60], 1.9], rim: 1, dust: [0.5, 0.55, 0.58], clods: 0x43413e },
-  mine: { ...INDOORS, build: buildMine, ride: "cart", speed: 11, sun: [DAY.sun[0], [1, 0.84, 0.62], 20], beams: 20, haze: [0.09, 0.065, 0.045], room: [[0.62, 0.55, 0.50], [0.52, 0.36, 0.22]], dust: [0.6, 0.48, 0.36], clods: 0x3a332c },
-  jungle: { ...DAY, back: [0.13, 0.19, 0.08], build: buildJungle, animals: true, leaves: true, speed: 6.8 },
-  river: { ...DAY, back: [0.13, 0.19, 0.08], build: buildRiver, ride: "swim", ripple: .16, leaves: true, speed: 2.7, dust: [1.5, 1.65, 1.6], clods: 0xcfdcd6, haze: [0.24, 0.38, 0.38] },
-  jeep: { ...DAY, motes: 0, build: buildPlains, ride: "jeep", speed: 14, sky: "open/plains.hdr", sun: [[0.24, 0.42, 0.58], [1, 0.86, 0.66], 15], haze: [0.42, 0.55, 0.75], density: 0.0012, beams: 14, env: 1.1, bounce: [[1, 0.72, 0.5], 3.2], dust: [1.05, 0.62, 0.40], clods: 0x6b3a22 },
-  gorge: { ...DAY, motes: 0, build: buildGorge, speed: 6.8, sky: "open/valley.hdr", sun: [[0.24, 0.50, 0.58], [1, 0.86, 0.68], 15], haze: [0.38, 0.50, 0.68], density: 0.0022, beams: 14, env: 0.9, bounce: [[1, 0.8, 0.62], 2.2], dust: [0.9, 0.75, 0.58], clods: 0x6b4c30 },
-  airstrip: { ...DAY, motes: 0, build: buildAirstrip, ride: "plane", speed: 15, sky: "open/lake.hdr", sun: [[0.24, 0.30, 0.58], [1, 0.78, 0.52], 15], haze: [0.60, 0.62, 0.62], density: 0.0014, beams: 16, env: 0.9, bounce: [[1, 0.8, 0.6], 3.0], dust: [1.15, 0.88, 0.62], clods: 0x7a5a3c }
+  dino: { ...NIGHT, build: buildDino, speed: 6.8, clods: 0x9a7a5c },
+  egypt: { ...NIGHT, build: buildEgypt, speed: 6.8, sun: [NIGHT.sun[0], [0.62, 0.78, 1], 12], haze: [0.075, 0.055, 0.04], room: [[0.40, 0.38, 0.40], [0.36, 0.24, 0.14]], clods: 0x7a5c40 },
+  statues: { ...NIGHT, build: buildStatues, speed: 6.8, sun: [NIGHT.sun[0], [0.62, 0.80, 1], 19], haze: [0.06, 0.08, 0.11], room: [[0.46, 0.54, 0.64], [0.34, 0.33, 0.32]], clods: 0xb9b2a4 },
+  aquarium: { ...NIGHT, build: buildAquarium, ride: "swim", speed: 2.7, sun: [[0.20, 0.86, 0.36], [0.62, 1, 0.94], 9], bounce: [[0.55, 0.95, 0.90], 2.6], haze: [0.004, 0.050, 0.075], density: 0.016, beams: 5, exposure: 1.0, room: [[0.16, 0.50, 0.60], [0.05, 0.16, 0.18]], rim: 1, motes: 1.4, dust: [0.42, 0.55, 0.50], clods: 0x9a8a66, water: true },
+  space: { ...NIGHT, build: buildSpace, ride: "buggy", speed: 14, sun: [[0.24, 0.50, 0.58], [1, 0.97, 0.90], 13], bounce: [[0.62, 0.74, 1], 2.0], haze: [0.03, 0.035, 0.05], density: 0.0016, beams: 6, exposure: 1.05, room: [[0.16, 0.18, 0.24], [0.26, 0.25, 0.24]], rim: 1, motes: 0, dust: [0.62, 0.60, 0.57], clods: 0x6c6963 },
+  armoury: { ...NIGHT, build: buildArmoury, speed: 6.8, sun: [NIGHT.sun[0], [0.62, 0.78, 1], 13], haze: [0.075, 0.055, 0.045], room: [[0.42, 0.36, 0.34], [0.36, 0.22, 0.14]], clods: 0x6a4426 },
+  stores: { ...NIGHT, build: buildStores, ride: "trolley", speed: 11, sun: [NIGHT.sun[0], [0.70, 0.84, 1], 12], haze: [0.055, 0.07, 0.065], room: [[0.46, 0.52, 0.50], [0.30, 0.29, 0.27]], bounce: [[0.85, 1, 0.90], 1.8], clods: 0x77756f },
+  roof: { ...NIGHT, build: buildRoof, ride: "flyer", speed: 15, sky: "museum/dawn.hdr", skyBlur: 0.3, sun: [[0.24, 0.24, 0.58], [1, 0.62, 0.32], 19], haze: [0.70, 0.46, 0.34], density: 0.0014, beams: 14, exposure: 1.0, env: 0.9, bounce: [[1, 0.82, 0.70], 2.8], motes: 0, dust: [0.95, 0.78, 0.62], clods: 0x5a5650 }
 };
-export const lookFor = id => LOOKS[id] || LOOKS.jungle;
+export const lookFor = id => LOOKS[id] || LOOKS.dino;
 
 /** The big files of each zone, fetched two zones ahead so a quick player never outruns the download. */
-const FILES = { jungle: ["jungle/plants.glb", "jungle/trunks.glb", "jungle/ruins.glb", "jungle/rocks.glb", "jungle/log.glb"], jeep: ["open/open.glb", "open/cliff.glb", "vehicles/jeep.glb"], mine: ["stone/mine.glb", "stone/cave.glb", "vehicles/cart.glb"], airstrip: ["vehicles/plane.glb"] };
+const FILES = Object.fromEntries(Object.entries({ egypt: ["egypt"], statues: ["statues"], aquarium: ["sea"], space: ["space", "buggy"], armoury: ["armoury"], stores: ["stores", "trolley"], roof: ["rooftop", "flyer"] }).map(([k, l]) => [k, l.map(n => `${/buggy|trolley|flyer/.test(n) ? "vehicles" : "museum"}/${n}.glb`)]));
 /** opts: phone, festive, sun and bounce (the lights), target (a tiny copy of the buffer the scene is drawn into), ride,
     actors() (resolves to who else is lit by the zone), live() (is it on show yet?), stopped() (given up on). */
 export function createWorlds(renderer, scene, opts) {
   const built = new Map(), warmed = new Map(), pm = new T.PMREMGenerator(renderer), envs = new Map();
-  /** Light from every direction: a sky photo outdoors, a dim warm-over-cool room underground. */
+  /** Light from every direction: a sky photo outdoors, a dim warm-over-cool room . */
   async function light(L) {
     const k = (L.sky || String(L.room)) + (L.back || ""); if (envs.has(k)) return envs.get(k);
     let e;
@@ -45,7 +41,7 @@ export function createWorlds(renderer, scene, opts) {
     }
     envs.set(k, e); return e;
   }
-  const key = id => LOOKS[id] ? id : "jungle";
+  const key = id => LOOKS[id] ? id : "dino";
   // ---- the wings: a zone waits here, lit as it will be on stage, until its turn ----
   const wings = new T.Scene(), eye = new T.PerspectiveCamera(), lit = opts.sun.clone(); lit.shadow.mapSize.setScalar(64); wings.add(lit, lit.target, opts.bounce.clone());
   /** After a few milliseconds' work, let a frame through, and any typing with it. */

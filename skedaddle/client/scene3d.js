@@ -3,7 +3,6 @@
 // Units are metres. The explorer runs towards +z; scenery tiles are re-laid ahead as they go.
 import * as T from "./three.js";
 import { createPost } from "./gl-post.js";
-import { createCreatures } from "./gl-creatures.js";
 import { pathX, heightAt, touch } from "./gl-world.js";
 import { createWorlds } from "./gl-zones.js";
 import { createRide } from "./gl-ride.js";
@@ -55,12 +54,12 @@ export function createScene(canvas, { reduced = false } = {}) {
     c.sunCol.value.copy(sun.color).multiplyScalar(L.beams); c.hazeCol.value.setRGB(...L.haze); post.final.uniforms.exposure.value = L.exposure;
     scene.environment = w.env; scene.environmentIntensity = L.env; scene.background = w.sky; scene.backgroundIntensity = L.skyGain ?? 1; scene.backgroundBlurriness = L.skyBlur ?? 0;
     dust.colour(...L.dust); chips.colour(L.clods); rimGain.value = L.rim ?? 1; post.compose.uniforms.heroBox.value.set(...ride.shield); airborne.leaves.value = L.leaves ? 1 : 0; airborne.motes.value = L.motes ?? 1; post.compose.uniforms.ripple.value = L.ripple ?? .015; post.compose.uniforms.road.value = ride.wheels ? 1 : 0;
-    if (log.obj) { scene.remove(log.obj); log.obj = null; } log.next = 3; creatures && creatures.clear();
+    if (log.obj) { scene.remove(log.obj); log.obj = null; } log.next = 3;
     if (w.mirror) { w.mirror.envMap = w.env; w.mirror.envMapIntensity = 2.6; }
   }
   let W = 390, H = 664, floorY = 520, rh = 190, dpr = 1, maxDpr = q.has("dpr") ? +q.get("dpr") : phone ? 1.25 : 1.5, room = 0;
   const BUDGET = phone ? 0.5e6 : 2.2e6;   // most pixels to draw per frame, however big the screen
-  let onEvent = () => {}, world = null, creatures = null, ready = false, contextLost = false, stopped = false;
+  let onEvent = () => {}, world = null, ready = false, contextLost = false, stopped = false;
   const st = { t: 0, z: 0, v: 0, vT: 0, vEase: 3, round: 1, frac: 1, b: { gap: TOUCH + REACH, mode: "hold", y: 0, vy: 0, roll: 0 }, impulse: 0, shake: 0, fade: 0, fadeTo: 0, fadeSpeed: 2, lift: 0, crane: 0, craneT: 0, fov: 0, jump: 0 };
   const timers = [];
   const after = (sec, fn) => timers.push({ at: st.t + sec, fn });
@@ -76,11 +75,10 @@ export function createScene(canvas, { reduced = false } = {}) {
 
   async function prepare() {
     resize();
-    cast = Promise.all([ASSETS.glb("jungle/boulder.glb"), runner.load()]).then(([rock]) => { rock.scene.scale.setScalar(R); rock.scene.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); boulder.add(rock.scene); });
+    cast = Promise.all([globe(), runner.load()]).then(([rock]) => { boulder.add(rock); });
     const [w] = await Promise.all([worlds.load(ZONES[zoneIndex(st.round)].id), cast, post.warm()]); if (stopped || contextLost) throw new Error("stopped");
     enter(w); update(0); draw();   // the first picture is the slow one: get it over with behind the loading note
     ready = true; if (worlds.is(ZONES[zoneIndex(st.round)].id)) ahead(); else travel(st.round);   // a run being resumed may have moved on meanwhile
-    if (!reduced) createCreatures(scene, { pathX, heightAt }).then(c => { creatures = c; }).catch(() => {});   // the animals can turn up late
   }
   canvas.addEventListener("webglcontextlost", e => { e.preventDefault(); contextLost = true; if (!stopped) onEvent("lost"); });
   canvas.addEventListener("webglcontextrestored", () => { contextLost = false; });
@@ -125,7 +123,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     const x = pathX(st.z), zb = st.z - st.b.gap;
     runner.group.position.set(x, st.lift, st.z);
     runner.group.rotation.set(0, Math.atan2(pathX(st.z + 0.6) - pathX(st.z - 0.6), 1.2), 0);
-    boulder.position.set(pathX(zb), R - 0.13 + (world && world.bed || 0) + st.b.y + Math.abs(Math.sin(st.b.roll * 2.3)) * 0.05, zb);   // it isn't quite round, so it lumps along
+    boulder.position.set(pathX(zb), R + (world && world.bed || 0) + st.b.y , zb);
     boulder.rotation.set(st.b.roll, Math.atan2(pathX(zb + .6) - pathX(zb - .6), 1.2), 0);
     if (world) world.place(st.z);
     ride.place(x, st.z, runner.group, st);
@@ -200,7 +198,6 @@ export function createScene(canvas, { reduced = false } = {}) {
     // Take-off: the nose comes up, the ground lets go, and the climb eases in.
     if (st.fly) { st.climb = damp(st.climb, st.t - st.fly > 0.7 ? 3.4 : 0, 1.1, dt); st.lift += st.climb * dt; st.nose = damp(st.nose, -0.17, 1.6, dt); }
     updateLog(dt); if (world) clue.update(st, world.id, world.height); runner.update(dt, st.pace); dust.update(dt); chips.update(dt); santa && santa.update(st, world && world.look.sky, W < H); ride.update(dt, st.pace, st.t); world && world.update && world.update(dt, st, { dust, chips, boulder }); worlds.update(dt);
-    creatures && world && world.look.animals && creatures.update(dt, st.z, st.v, st.b.mode === "chase", n => onEvent("animal", n));
   }
   function draw() {
     if (contextLost || !world) return;
@@ -210,7 +207,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   }
 
   function restBoulder() { Object.assign(st.b, { gap: gapFor(1), mode: "hold", y: 0, vy: 0, free: false }); }
-  function resetLook() { timers.length = 0; st.fade = st.fadeTo = 0; st.lift = st.nose = st.climb = st.fly = 0; ride.show(true); st.crane = st.craneT = 0; st.shake = 0; st.b.onPass = null; boulder.visible = true; runner.reset(); dust.clear(); creatures && creatures.clear(); if (log.obj) log.obj.visible = false; log.next = 3; }
+  function resetLook() { timers.length = 0; st.fade = st.fadeTo = 0; st.lift = st.nose = st.climb = st.fly = 0; ride.show(true); st.crane = st.craneT = 0; st.shake = 0; st.b.onPass = null; boulder.visible = true; runner.reset(); dust.clear(); if (log.obj) log.obj.visible = false; log.next = 3; }
   const fadeColour = (r, g, b) => post.final.uniforms.fadeCol.value.set(r, g, b);
 
   /** Go straight to a round's zone (resuming a run, or the preview). Shown as soon as it has loaded. */
@@ -287,7 +284,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     },
     clearFade() { resetLook(); st.v = st.vT = 0; restBoulder(); runner.setState("idle"); }
   };
-  if (q.has("trace")) window.__scene = { st, api, camera, scene, renderer, post, sun, runner, T, get world() { return world; }, worlds, enter, get creatures() { return creatures; }, log };
+  if (q.has("trace")) window.__scene = { st, api, camera, scene, renderer, post, sun, runner, T, get world() { return world; }, worlds, enter, log };
   return api;
 }
 
@@ -299,7 +296,14 @@ function rim(m) {
     #include <opaque_fragment>`); };
 }
 
-/** The explorer: a skinned, motion-captured human. States cross-fade; footsteps fire on the real foot strikes. */
+/** The great stone globe out of the entrance hall: granite seas, raised sandstone continents, brass let into the grid lines. */
+async function globe() {
+  const t = (n, srgb) => ASSETS.tex(`museum/globe_${n}.webp`, { srgb, aniso: 8 }), [map, normalMap, arm] = await Promise.all([t("col", true), t("nrm"), t("arm")]);
+  const m = new T.Mesh(new T.SphereGeometry(R, 72, 48).rotateZ(1.15), new T.MeshStandardMaterial({ map, normalMap, roughnessMap: arm, metalnessMap: arm, aoMap: arm, metalness: 1, roughness: 1 }));
+  m.castShadow = m.receiveShadow = true; return m;
+}
+
+/** The burglar: a skinned, motion-captured human. States cross-fade; footsteps fire on the real foot strikes. */
 function createRunner(scene, onStep) {
   const group = new T.Group(); scene.add(group);
   let want = "idle", mixer = null, info = {}, actions = {}, cur = null, curName = "", lastT = 0, one = null;
@@ -317,7 +321,7 @@ function createRunner(scene, onStep) {
     /** Which vehicle he sits in: each has its own grip. */
     set seat(name) { seat = name; }, set mode(m) { if (m === mode) return; mode = m; one = null; play("run", 0); mixer && mixer.update(0); }, get mode() { return mode; },
     async load() {
-      const [g, meta] = await Promise.all([ASSETS.glb("explorer.glb"), ASSETS.json("explorer.json").catch(() => ({}))]);
+      const [g, meta] = await Promise.all([ASSETS.glb("burglar.glb"), ASSETS.json("burglar.json").catch(() => ({}))]);
       info = meta; group.add(g.scene);
       g.scene.traverse(o => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; o.frustumCulled = false; rim(o.material); } });
       mixer = new T.AnimationMixer(g.scene); for (const n of ["lowerarm_l", "lowerarm_r"]) { const b = g.scene.getObjectByName(n); elbows.push([b, b.quaternion.clone()]); }

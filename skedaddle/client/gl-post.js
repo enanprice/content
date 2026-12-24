@@ -117,7 +117,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
         n = normalize(mix(vec3(0., 1., 0.), n, 1. / (1. + z * z * .012)));   // far ripples are finer than a pixel: let them settle
         vec4 m = mirrored(P, D, normalize(mix(vec3(0., 1., 0.), n, ripple > .05 ? .22 : 1.))); col = mix(col, m.rgb, m.a * min(1., wetness) * (.05 + .95 * pow(1. - max(0., dot(-D, n)), 4.)));
       }
-      // A touch of lens blur on the far forest, so the explorer stands off it.
+      // A touch of lens blur on the far wall, so he stands off it.
       float coc = smoothstep(focus * 1.7, focus * 4.5, z) * 3.2;
       if (coc > .4) { vec3 s = col; float k = 1.; for (int i = 0; i < LENS; i++) { float a = float(i) * 2.39996 + ign(gl_FragCoord.xy) * 6.28; vec2 o = vec2(cos(a), sin(a)) * sqrt((float(i) + .5) / float(LENS)) * coc / size * (size.y / 720.);
         float od = texture2D(tDepth, vUv + o).x; vec4 q = invProj * vec4(vec3(vUv + o, od) * 2. - 1., 1.); float f = step(focus * 1.5, -q.z / q.w); s += min(texture2D(tColor, vUv + o).rgb, vec3(20.)) * f; k += f; } col = s / k; }
@@ -128,7 +128,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       col *= mix(a.g, 1.0, clamp(lum * .35, 0., .55));   // contact shade fades out of direct sun
       col = col * exp(-a.b) + hazeCol * (1.0 - exp(-a.b)) + sunCol * a.r;
       gl_FragColor = vec4(min(col, vec3(60.)), 1.0);
-    }`, { ...shared, tColor: u(main.texture), tAir: u(null), prevVP: u(new Matrix4()), viewProj: u(new Matrix4()), time: air.uniforms.time, ripple: u(.02), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), heroBox: u(new Vector3(1, .55, .8)), ball: u(new Vector4()), blurAmt: u(0.34), focus: u(6), road: u(0) }, { TAPS: taps, LENS: lens, ...(motion && { MOTION: 1 }) });
+    }`, { ...shared, tColor: u(main.texture), tAir: u(null), prevVP: u(new Matrix4()), viewProj: u(new Matrix4()), time: air.uniforms.time, ripple: u(.02), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), heroBox: u(new Vector3(1, .55, .8)), ball: u(new Vector4()), blurAmt: u(0.20), focus: u(6), road: u(0) }, { TAPS: taps, LENS: lens, ...(motion && { MOTION: 1 }) });
 
   const down = pass(`uniform sampler2D tMap; uniform vec2 px; uniform float first;
     void main(){ vec3 s = vec3(0.); for (int i = 0; i < 4; i++) { vec3 c = texture2D(tMap, vUv + (vec2(i & 1, i >> 1) * 2. - 1.) * px).rgb;

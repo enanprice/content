@@ -1,5 +1,4 @@
-// The expedition map (start and results screens), drawn as inline SVG in
-// fine light ink. Flat and still on purpose: the scene behind does the moving.
+// The museum floor plan (start and results screens), as inline SVG: eight rooms, and the way out through them.
 import { ZONES } from "./zones.js";
 import { CONFIG } from "../shared/config.js";
 
@@ -10,71 +9,40 @@ const el = (name, attrs = {}, parent) => {
   if (parent) parent.appendChild(e);
   return e;
 };
-// A fixed wobble, so the map is hand-drawn but the same every time.
-const rng = seed => () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-
-const W = 340, H = 152;
-/** Where stage n (1-20) sits on the route: a winding line from the temple (left) to the airstrip (right). */
+const W = 340, H = 132, CW = 83, RH = 62, X0 = 4, Y0 = 4;
+const SHORT = { dino: "Dinosaurs", egypt: "Egypt", statues: "Sculpture", aquarium: "Aquarium", space: "Space", armoury: "Armoury", stores: "Stores", roof: "Rooftop" };
+/** Top row left to right, then back along the bottom row. */
+const room = i => ({ x: X0 + (i < 4 ? i : 7 - i) * CW, y: Y0 + (i < 4 ? 0 : RH), back: i > 3 });
+/** Where stage n (1-20) sits: spread along its room's width, in the running direction. */
 function stop(n) {
-  const t = (n - 1) / (CONFIG.ROUNDS - 1);
-  const x = 22 + t * (W - 44);
-  // Kept inside the middle of the box, so the pictures and names above and below always fit.
-  const y = H * 0.5 + Math.sin(t * Math.PI * 2.6 + 0.4) * H * 0.15 + Math.sin(t * 17) * 2.5;
-  return { x, y };
+  const i = ZONES.findIndex(z => n >= z.from && n <= z.to), z = ZONES[i], r = room(i), k = (n - z.from + 1) / (z.to - z.from + 2);
+  return { x: r.x + CW * (r.back ? 1 - k : k), y: r.y + 40 };
 }
 
-// Little ink pictures for each zone, drawn around (0, 0), about 22 wide.
-const GLYPHS = {
-  temple: "M-11 6h22M-9 6v-4h18v4M-7 2v-4h14v4M-5-2v-4h10v4M-2-6v-3h4v3",
-  cavern: "M-12 7c0-10 5-15 12-15s12 5 12 15M-6 7c0-6 3-9 6-9s6 3 6 9",
-  jungle: "M0 8V-5M0-5c-4-4-9-3-11 0M0-5c4-4 9-3 11 0M0-5c-2-4-1-7 2-8M0-5c-5-1-8 2-8 5M0-5c5-1 8 2 8 5",
-  river: "M-12-2c3-3 5 3 8 0s5 3 8 0 5 3 8 0M-12 4c3-3 5 3 8 0s5 3 8 0 5 3 8 0",
-  jeep: "M-11 3h22v-5h-6l-3-4h-8l-2 4h-3zM-6 6a2.5 2.5 0 1 0 .1 0M6 6a2.5 2.5 0 1 0 .1 0",
-  gorge: "M-12-4c6 6 18 6 24 0M-12 0c6 6 18 6 24 0M-8 1v-3M-4 3v-4M0 4v-4M4 3v-4M8 1v-3M-12-6v10M12-6v10",
-  mine: "M-10 7l20-14M-12-5c4-4 10-4 12 1M4 7h-8l-2-6h12z",
-  airstrip: "M-12 0h24M-2-8l3 8-3 8M6-3l2 3-2 3M-9-2l-3-2M-9 2l-3 2",
-};
-const COMPASS = "M0-13l3 10 10 3-10 3-3 10-3-10-10-3 10-3z";
-
-/**
- * Draw the route into an <svg>. `reached`: the stage the run got to (0 = not started);
- * `ended`: "escaped" | "crushed" | null.
- */
+/** Draw the plan into an <svg>. `reached`: the stage the run got to (0 = not started); `ended`: "escaped" | "crushed" | null. */
 export function drawRoute(svg, { reached = 0, ended = null } = {}) {
   svg.replaceChildren();
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
-  const r = rng(11);
-  // Faint grid lines, as on a survey map.
-  const grid = el("g", { class: "map-grid" }, svg);
-  for (let x = 40; x < W; x += 40) el("path", { d: `M${x} 4V${H - 4}` }, grid);
-  for (let y = 26; y < H; y += 26) el("path", { d: `M4 ${y}H${W - 4}` }, grid);
-  // The route: dashed ink through every stop; the part already run is solid.
-  const pts = Array.from({ length: CONFIG.ROUNDS }, (_, i) => stop(i + 1));
-  const line = (a, b) => pts.slice(a, b).map((p, i) => `${i ? "L" : "M"}${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join("");
-  el("path", { d: line(0, pts.length), class: "map-route" }, svg);
-  if (reached > 1) el("path", { d: line(0, Math.min(reached, pts.length)), class: "map-route done" }, svg);
-  // Zone pictures and names, alternating above and below the line.
   ZONES.forEach((z, i) => {
-    const mid = stop((z.from + z.to) / 2), up = i % 2 === 0;
-    const gy = mid.y + (up ? -26 : 26) + (r() - 0.5) * 4;
-    el("path", { d: GLYPHS[z.id] || "", class: "map-glyph", transform: `translate(${mid.x.toFixed(1)} ${gy.toFixed(1)})` }, svg);
-    const t = el("text", { x: mid.x.toFixed(1), y: (gy + (up ? -12 : 19)).toFixed(1), class: "map-name" }, svg);
-    t.textContent = z.name;
+    const r = room(i);
+    el("rect", { x: r.x, y: r.y, width: CW, height: RH, class: reached >= z.from ? "map-room done" : "map-room" }, svg);
   });
-  // The stops.
+  ZONES.forEach((z, i) => {   // the names, then a doorway to the next room
+    const r = room(i), t = el("text", { x: r.x + CW / 2, y: r.y + 20, class: "map-name" }, svg); t.textContent = SHORT[z.id];
+    if (i === 7) return;
+    const d = i === 3 ? `M${r.x + CW / 2 - 9} ${r.y + RH}h18` : `M${r.back ? r.x : r.x + CW} ${r.y + 31}v18`;
+    el("path", { d, stroke: "#fff", "stroke-width": 3.4 }, svg);
+  });
+  const pts = Array.from({ length: CONFIG.ROUNDS }, (_, i) => stop(i + 1));
+  const line = n => pts.slice(0, n).map((p, i) => `${i ? "L" : "M"}${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join("").replace(/L([\d.]+) 106(?:\.0)?/, `L${X0 + CW * 3.5} 44L${X0 + CW * 3.5} 106L$1 106`);
+  el("path", { d: line(pts.length), class: "map-route" }, svg);
+  if (reached > 1) el("path", { d: line(Math.min(reached, pts.length)), class: "map-route done" }, svg);
   pts.forEach((p, i) => {
     const n = i + 1, passed = n < reached || (ended === "escaped" && n <= reached);
-    el("circle", { cx: p.x.toFixed(1), cy: p.y.toFixed(1), r: n === 1 || n === CONFIG.ROUNDS ? 3.6 : 2.4, class: passed ? "map-stop done" : "map-stop" }, svg);
+    el("circle", { cx: p.x.toFixed(1), cy: p.y, r: 3.4, class: passed ? "map-stop done" : "map-stop" }, svg);
   });
-  // Where the run ended: an X where the boulder caught you, a star if you got out.
-  if (ended && reached) {
-    const p = stop(Math.min(reached, CONFIG.ROUNDS));
-    if (ended === "escaped") el("path", { d: COMPASS, class: "map-star", transform: `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) scale(.7)` }, svg);
-    else el("path", { d: `M${p.x - 6} ${p.y - 6}l12 12M${p.x + 6} ${p.y - 6}l-12 12`, class: "map-x" }, svg);
-  }
-  // A compass rose in the corner.
-  const c = el("g", { class: "map-compass", transform: `translate(${W - 22} 22)` }, svg);
-  el("circle", { r: 11 }, c);
-  el("path", { d: COMPASS }, c);
-  const nn = el("text", { y: -15, class: "map-n" }, c); nn.textContent = "N";
+  if (!ended || !reached) return;   // a star if you got out, a cross where the globe got you
+  const p = stop(Math.min(reached, CONFIG.ROUNDS));
+  if (ended === "escaped") el("path", { d: "M0-9l2.6 6 6.4.6-4.8 4.3 1.4 6.4L0 5l-5.6 3.3 1.4-6.4L-9-2.4l6.4-.6z", class: "map-star", transform: `translate(${p.x.toFixed(1)} ${p.y})` }, svg);
+  else el("path", { d: `M${p.x - 6} ${p.y - 6}l12 12M${p.x + 6} ${p.y - 6}l-12 12`, class: "map-x" }, svg);
 }

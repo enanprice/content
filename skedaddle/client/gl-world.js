@@ -54,7 +54,7 @@ export function foliage(m, { sway = 1, glow = 0.55, height = 1 } = {}) {
 }
 
 /** Two scanned surfaces blended along the path. `dir` holds {path,verge}_{albedo,normal,arm,height}.webp; `wet` lowers the roughness. */
-export async function ground(G, { dir = "jungle/ground/", names = ["path", "verge"], height = verge, wet = 1, edge = 0, reach = 22, flat = 1.7, heights = true, scale = 2.8, shine = 0 } = {}) {
+export async function ground(G, { dir = "jungle/ground/", names = ["path", "verge"], height = verge, wet = 1, edge = 0, reach = 22, flat = 1.7, heights = true, scale = 2.8, shine = 0, colour = 0xffffff, carpet = null } = {}) {
   const t = n => ASSETS.tex(`${dir}${n}.webp`, { srgb: n.endsWith("albedo"), aniso: lean ? 2 : 12 });
   const [pa, pn, pr, ph, va, vn, vr, vh] = await Promise.all(names.flatMap(n => ["albedo", "normal", "arm", "height"].map(k => t(`${n}_${heights || k !== "height" ? k : "arm"}`))));
   const NX = lean ? 90 : 150, NZ = lean ? 112 : 160, WD = 44, geo = new T.PlaneGeometry(WD, LEN, NX, NZ).rotateX(-Math.PI / 2).translate(0, 0, LEN / 2);
@@ -62,11 +62,11 @@ export async function ground(G, { dir = "jungle/ground/", names = ["path", "verg
   for (let i = 0; i < p.count; i++) {
     let x = p.getX(i); const z = p.getZ(i); x = Math.sign(x) * Math.pow(Math.abs(x) / 22, flat) * reach;   // finer near the path
     p.setX(i, x); p.setY(i, height(x, z)); uv.setXY(i, x / scale, z / scale);
-    mask[i] = ss(half(z) + edge - .75, half(z) + edge + .7, Math.abs(x - pathX(z)) + wob(x * 3, z) * .35);
+    mask[i] = carpet ? x - pathX(z) : ss(half(z) + edge - .75, half(z) + edge + .7, Math.abs(x - pathX(z)) + wob(x * 3, z) * .35);
   }
   geo.setAttribute("mask", new T.BufferAttribute(mask, 1)); geo.computeVertexNormals();
-  const m = new T.MeshStandardMaterial({ map: pa, normalMap: pn, roughnessMap: pr, roughness: wet, metalness: 0 });
-  m.normalScale.setScalar(1.25); m.userData.maps = [va, vn, vr, ph, vh];
+  const m = new T.MeshStandardMaterial({ map: pa, normalMap: pn, roughnessMap: pr, roughness: wet, metalness: 0, color: colour });
+  m.customProgramCacheKey = () => "ground" + carpet + wet; m.normalScale.setScalar(1.25); m.userData.maps = [va, vn, vr, ph, vh];
   m.onBeforeCompile = s => {
     Object.assign(s.uniforms, { ball: touch.ball, feet: touch.feet, soles: touch.soles, lamp: touch.lamp, shine: { value: shine }, va: { value: va }, vn: { value: vn }, vr: { value: vr }, ph: { value: ph }, vh: { value: vh } });
     s.vertexShader = "attribute float mask; varying float vMask; varying vec2 vG; varying vec3 vW;\n" + s.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvMask = mask; vG = uv; vW = (modelMatrix * vec4(transformed, 1.)).xyz;");
@@ -74,10 +74,12 @@ export async function ground(G, { dir = "jungle/ground/", names = ["path", "verg
       .replace("#include <map_fragment>", `
         vec2 g2 = mat2(.8, -.6, .6, .8) * vG * .37 + .31;
         float big = texture2D(ph, vG * .11).r, hp = texture2D(ph, vG).r, hv = texture2D(vh, vG).r;
-        gK = smoothstep(-.12, .12, (vMask - .5) * 1.5 + (hv - hp) * .55);
+        gK = ${carpet ? "0." : "smoothstep(-.12, .12, (vMask - .5) * 1.5 + (hv - hp) * .55)"};
         vec3 aP = ${lean ? "texture2D(map, vG).rgb, aV = texture2D(va, vG).rgb" : "mix(texture2D(map, vG).rgb, texture2D(map, g2).rgb, smoothstep(.35, .65, big) * .6), aV = mix(texture2D(va, vG).rgb, texture2D(va, g2).rgb, smoothstep(.4, .7, big) * .5)"};
         diffuseColor.rgb *= mix(aP, aV, gK) * mix(.82, 1.12, texture2D(vh, vG * .043).r);
-        gArm = mix(texture2D(roughnessMap, vG).rgb, texture2D(vr, vG).rgb, gK);`)
+        gArm = mix(texture2D(roughnessMap, vG).rgb, texture2D(vr, vG).rgb, gK);${carpet ? `
+        float cd = abs(vMask), ck = smoothstep(${carpet[0].toFixed(2)} + .008, ${carpet[0].toFixed(2)} - .008, cd), weave = .8 + .4 * fract(sin(dot(floor(vW.xz * 90.), vec2(12.9898, 78.233))) * 43758.5453);
+        diffuseColor.rgb = mix(diffuseColor.rgb, mix(vec3(${carpet.slice(1).join(", ")}), vec3(.42, .25, .06), smoothstep(.022, .014, abs(cd - ${(carpet[0] - .12).toFixed(2)}))) * weave, ck); gArm = mix(gArm, vec3(1., ${(1 / wet).toFixed(2)}, 0.), ck);` : ""}`)
       .replace("#include <roughnessmap_fragment>", "float roughnessFactor = clamp(gArm.g * mix(.92, 1.05, big) * roughness, .06, 1.);")
       .replace("#include <normal_fragment_maps>", `vec3 mapN = mix(texture2D(normalMap, vG).xyz, texture2D(vn, vG).xyz, gK) * 2. - 1.; mapN.xy *= normalScale; normal = normalize(tbn * mapN);`)
       .replace("#include <aomap_fragment>", "vec3 tb = ball.xyz - vW; float d2 = dot(tb, tb), sky = 1. - clamp(normalize(tb).y, 0., 1.) * min(1., ball.w * ball.w / d2) * .97; vec2 tf = (feet.xz - vW.xz); float near = exp(-feet.y * 3.); sky *= 1. - .7 * exp(-dot(tf, tf) * 6.) * near; if (lamp.w > 0.) { vec2 away = normalize(feet.xz - lamp.xz), r = -tf; float al = dot(r, away), side = abs(dot(r, vec2(-away.y, away.x))); float thrown = smoothstep(.16 + max(0., al) * .16, 0., side - .1) * smoothstep(-.25, .1, al) * exp(-max(0., al) * .55); reflectedLight.directDiffuse *= 1. - thrown * lamp.w * near; reflectedLight.indirectDiffuse *= 1. - thrown * lamp.w * .4 * near; } float core = 1. - .8 * smoothstep(1.05, .15, length(tb.xz)) * step(ball.y, 3.); for (int i = 0; i < 2; i++) { vec2 s = (vW.xz - soles[i].xz) * vec2(1.5, 1.); core *= 1. - .72 * exp(-dot(s, s) * 26.) * exp(-max(0., soles[i].y - vW.y - .08) * 7.); } reflectedLight.directDiffuse *= core; reflectedLight.indirectDiffuse *= gArm.r * sky * core; reflectedLight.indirectSpecular *= gArm.r * (1. - .8 * shine * smoothstep(.42, .16, roughnessFactor));")

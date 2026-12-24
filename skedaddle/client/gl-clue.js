@@ -5,7 +5,7 @@ import { half, pathX } from "./gl-world.js";
 
 const DELAY = 2.4, W = 1024, H = 300;   // seconds, so the question gets read first
 /** How far beyond the path, and how high, the board hangs in places without a verge to stand on. */
-const SPOT = { river: [4.6, 1.5], gorge: [-.55, .75], temple: [.55, 1.75], cavern: [.5, 1.7], mine: [.9, 1.9], airstrip: [3.2, 3.5] };
+const SPOT = { aquarium: [1.4, .7], roof: [.4, 1.7] };
 
 export function createClue(scene) {
   const canvas = document.createElement("canvas"); canvas.width = W; canvas.height = H;
@@ -35,8 +35,8 @@ export function createClue(scene) {
     update(st, zone, height) {
       if (pending && st.t >= pending.at) {
         const z = st.z + 13, [d, y] = SPOT[zone] || [.9, 0], x = pathX(z) + half(z) + d; shown = pending.text; pending = null;
-        paint(shown, zone === "temple"); root.position.set(x, y || height(x, z) + 1.6, z); root.visible = true;
-        root.children.forEach((c, i) => { if (i) c.visible = !y || /river|airstrip/.test(zone); });
+        paint(shown, false); root.position.set(x, y || height(x, z) + 1.6, z); root.visible = true;
+        root.children.forEach((c, i) => { if (i) c.visible = !y || /aquarium/.test(zone); });
       }
       if (shown && st.z > root.position.z + 16) this.clear();
     }

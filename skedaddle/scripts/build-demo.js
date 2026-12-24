@@ -51,7 +51,7 @@ function siteTags() {
     alternateName: ["SKEDADDLE", "Skedaddle trivia", "Skedaddle daily trivia game"],
     url: SITE,
     image: SITE + "og.png",
-    description: "A free daily trivia game: 20 questions, one run a day. Type any right answer before the boulder catches you.",
+    description: "A free daily trivia game: 20 questions, one run a day. Type any right answer before the globe flattens you.",
     genre: ["Trivia", "Quiz", "Puzzle"],
     gamePlatform: "Web browser",
     applicationCategory: "GameApplication",

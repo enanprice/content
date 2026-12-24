@@ -1,0 +1,236 @@
+{
+ "run": {
+  "duration": 0.5,
+  "speed": 6.2,
+  "loop": true,
+  "fps": 60,
+  "strikes": [
+   {
+    "t": 0,
+    "foot": "L"
+   },
+   {
+    "t": 0.25,
+    "foot": "R"
+   }
+  ],
+  "source": "CMU 127_07, cadence and range exaggerated"
+ },
+ "sprint": {
+  "duration": 0.4333,
+  "speed": 7.6,
+  "loop": true,
+  "fps": 60,
+  "strikes": [
+   {
+    "t": 0,
+    "foot": "L"
+   },
+   {
+    "t": 0.217,
+    "foot": "R"
+   }
+  ],
+  "source": "CMU 127_08, cadence and range exaggerated"
+ },
+ "lookback": {
+  "duration": 2,
+  "speed": 6.2,
+  "loop": true,
+  "fps": 60,
+  "strikes": [
+   {
+    "t": 0,
+    "foot": "L"
+   },
+   {
+    "t": 0.25,
+    "foot": "R"
+   },
+   {
+    "t": 0.5,
+    "foot": "L"
+   },
+   {
+    "t": 0.75,
+    "foot": "R"
+   },
+   {
+    "t": 1,
+    "foot": "L"
+   },
+   {
+    "t": 1.25,
+    "foot": "R"
+   },
+   {
+    "t": 1.5,
+    "foot": "L"
+   },
+   {
+    "t": 1.75,
+    "foot": "R"
+   }
+  ],
+  "source": "run + authored head/torso turn"
+ },
+ "jump": {
+  "duration": 2.3333,
+  "speed": 4.59,
+  "loop": false,
+  "fps": 60,
+  "strikes": [
+   {
+    "t": 0,
+    "foot": "L"
+   },
+   {
+    "t": 0.267,
+    "foot": "R"
+   },
+   {
+    "t": 0.467,
+    "foot": "L"
+   },
+   {
+    "t": 1.117,
+    "foot": "R"
+   },
+   {
+    "t": 1.133,
+    "foot": "L"
+   },
+   {
+    "t": 1.483,
+    "foot": "R"
+   },
+   {
+    "t": 1.833,
+    "foot": "L"
+   },
+   {
+    "t": 2.1,
+    "foot": "R"
+   }
+  ],
+  "source": "CMU 127_25 joined to run"
+ },
+ "stumble": {
+  "duration": 1.6333,
+  "speed": 4.845,
+  "loop": false,
+  "fps": 60,
+  "strikes": [
+   {
+    "t": 0,
+    "foot": "L"
+   },
+   {
+    "t": 0.25,
+    "foot": "R"
+   },
+   {
+    "t": 0.5,
+    "foot": "L"
+   },
+   {
+    "t": 0.7,
+    "foot": "R"
+   },
+   {
+    "t": 0.85,
+    "foot": "L"
+   },
+   {
+    "t": 1.133,
+    "foot": "L"
+   },
+   {
+    "t": 1.383,
+    "foot": "R"
+   }
+  ],
+  "source": "CMU 104_13 (1.7x) joined to run"
+ },
+ "idle": {
+  "duration": 5,
+  "speed": 0,
+  "loop": true,
+  "fps": 30,
+  "strikes": [],
+  "source": "CMU 77_02 + breathing"
+ },
+ "ready": {
+  "duration": 4.2,
+  "speed": 0,
+  "loop": true,
+  "fps": 30,
+  "strikes": [],
+  "source": "CMU 140_07 + breathing"
+ },
+ "fall": {
+  "duration": 2.0333,
+  "speed": 2.43,
+  "loop": false,
+  "fps": 30,
+  "strikes": [],
+  "source": "CMU 128_10 joined to run"
+ },
+ "swim": {
+  "duration": 1.2,
+  "speed": 0,
+  "loop": true,
+  "fps": 60,
+  "strikes": [],
+  "source": "CMU 126_10 arms sped up, authored kick and trunk lift (origin = hips at water line)"
+ },
+ "sit_jeep": {
+  "duration": 2,
+  "speed": 0,
+  "loop": true,
+  "fps": 30,
+  "strikes": [],
+  "source": "CMU 143_18 seated pose + authored arms, legs and road motion; hands on the wheel"
+ },
+ "sit": {
+  "duration": 2,
+  "speed": 0,
+  "loop": true,
+  "fps": 30,
+  "strikes": [],
+  "source": "CMU 143_18 seated pose + authored arms, legs and road motion"
+ },
+ "sit_cart": {
+  "duration": 2,
+  "speed": 0,
+  "loop": true,
+  "fps": 30,
+  "strikes": [],
+  "source": "CMU 143_18 seated pose + authored arms, legs and road motion; hands braced on the side rims"
+ },
+ "sit_plane": {
+  "duration": 2,
+  "speed": 0,
+  "loop": true,
+  "fps": 30,
+  "strikes": [],
+  "source": "CMU 143_18 seated pose + authored arms, legs and road motion; right hand on the stick, left on the throttle"
+ },
+ "cheer": {
+  "duration": 0.8,
+  "speed": 0,
+  "loop": true,
+  "fps": 30,
+  "strikes": [
+   {
+    "t": 0.5,
+    "foot": "L"
+   },
+   {
+    "t": 0.5,
+    "foot": "R"
+   }
+  ],
+  "source": "CMU 49_02 + authored raised arms"
+ }
+}

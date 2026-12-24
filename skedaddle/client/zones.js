@@ -7,27 +7,19 @@ import { TAU, lerp, rgb, mix, css, layer, wrap, grain, texture, blob, rock, leaf
 
 /** mode: how the explorer moves. foot | swim | seat. vehicle: what they sit in. dark: lit by a light map. */
 export const ZONES = [
-  { id: "temple", name: "Temple", from: 1, to: 3, mode: "foot", dark: 0.48, speed: 150 },
-  { id: "cavern", name: "Caves", from: 4, to: 5, mode: "foot", dark: 0.42, speed: 150 },
-  { id: "jungle", name: "Jungle", from: 6, to: 7, mode: "foot", speed: 160 },
-  { id: "river", name: "River", from: 8, to: 9, mode: "swim", speed: 90 },
-  { id: "jeep", name: "Jeep", from: 10, to: 12, mode: "seat", vehicle: "jeep", speed: 330 },
-  { id: "gorge", name: "Rope bridge", from: 13, to: 14, mode: "foot", speed: 160 },
-  { id: "mine", name: "Mine", from: 15, to: 17, mode: "seat", vehicle: "cart", dark: 0.5, speed: 280 },
-  { id: "airstrip", name: "Airstrip", from: 18, to: 20, mode: "seat", vehicle: "plane", speed: 260 }
+  { id: "dino", name: "Dinosaur Hall", from: 1, to: 3 },
+  { id: "egypt", name: "Egyptian Gallery", from: 4, to: 5 },
+  { id: "statues", name: "Sculpture Court", from: 6, to: 7 },
+  { id: "aquarium", name: "Aquarium", from: 8, to: 9, mode: "swim" },
+  { id: "space", name: "Space Hall", from: 10, to: 12, mode: "seat" },
+  { id: "armoury", name: "Armoury", from: 13, to: 14 },
+  { id: "stores", name: "Museum Stores", from: 15, to: 17, mode: "seat" },
+  { id: "roof", name: "Rooftop", from: 18, to: 20, mode: "seat" }
 ];
 export const zoneIndex = round => { const i = ZONES.findIndex(z => round >= z.from && round <= z.to); return i < 0 ? (round > 20 ? ZONES.length - 1 : 0) : i; };
 export const zoneFor = round => ZONES[zoneIndex(round)];
 /** How the screen wipes from one zone into the next. */
-export const WIPES = {
-  cavern: { color: [40, 34, 28], kind: "dust" },
-  jungle: { color: [255, 246, 220], kind: "light" },
-  river: { color: [200, 232, 236], kind: "splash" },
-  jeep: { color: [52, 84, 36], kind: "leaves" },
-  gorge: { color: [214, 182, 138], kind: "dust" },
-  mine: { color: [6, 5, 4], kind: "dark" },
-  airstrip: { color: [255, 226, 170], kind: "light" }
-};
+export const WIPES = { statues: { color: [190, 205, 220] }, aquarium: { color: [120, 205, 212] }, armoury: { color: [22, 12, 8] }, roof: { color: [255, 214, 160] } };
 
 /**
  * Paint a zone. `o` = { W, H, TW, floorY, rh, u, scale }. Returns

@@ -1,14 +1,14 @@
-// Christmas in the 3D world, 17 December to 1 January (festive.js decides): firs with baubles, snowmen and presents by the
-// path, strings of lights underground. The falling snow is in scene3d.js.
+// Christmas in the 3D world, 17 December to 1 January (festive.js decides): trees, presents and strings of lights in
+// the galleries, Santa hats on the exhibits, snow and snowmen on the roof. The falling snow is in scene3d.js.
 import * as T from "./three.js";
 import { mulberry32, hashString } from "../shared/rng.js";
-import { LEN, TAU, half, mat, pathX, scatter } from "./gl-world.js";
+import { LEN, TAU, mat, pathX, scatter } from "./gl-world.js";
 
 const V = (...a) => new T.Vector3(...a);
 const merged = (tris, colours) => { const g = new T.BufferGeometry(); g.setAttribute("position", new T.Float32BufferAttribute(tris, 3)); g.setAttribute("color", new T.Float32BufferAttribute(colours, 3)); g.computeVertexNormals(); return g; };
 
-/** A fir, needle by needle: drooping branches in whorls, shorter towards the top, snow along their upper sides. */
-function fir(rnd) {
+/** A fir, needle by needle: drooping branches in whorls, shorter towards the top, snow along their upper sides if it's outdoors. */
+function fir(rnd, snowy) {
   const p = [], c = [], tri = (a, b, d, k) => { p.push(...a.toArray(), ...b.toArray(), ...d.toArray()); for (let i = 0; i < 3; i++) c.push(...k); };
   for (let y = .35; y < 2.95; y += .075) {
     const reach = (3.05 - y) * .40, n = 9;
@@ -16,7 +16,7 @@ function fir(rnd) {
       const a = i / n * TAU + y * 9 + rnd() * .5, L = reach * (.8 + rnd() * .35), dir = V(Math.cos(a), -.28 - rnd() * .12, Math.sin(a)), side = V(-Math.sin(a), 0, Math.cos(a)), steps = 5 + Math.round(L * 9);
       for (let s = 1; s <= steps; s++) {
         const k = s / steps, at = V(0, y, 0).addScaledVector(dir, L * k); at.y += k * k * .1 * L;
-        const len = .14 * (1.15 - k * .5), snow = rnd() < .3, tone = .6 + rnd() * .6;
+        const len = .14 * (1.15 - k * .5), snow = snowy && rnd() < .3, tone = .6 + rnd() * .6;
         for (const sd of [-1, 1]) tri(at, at.clone().addScaledVector(dir, .075), at.clone().addScaledVector(side, sd * len).addScaledVector(dir, len * .75).add(V(0, .02, 0)), snow ? [.8, .86, .95] : [.025 * tone, .085 * tone, .035 * tone]);
       }
     }
@@ -79,21 +79,45 @@ function settle(root) {
   }));
 }
 
-/** Dress a zone that has just been built. */
+/** A Santa hat, brim at the origin, for a head about 20 cm across. */
+function hat() {
+  const g = new T.Group(), p = [], red = new T.MeshStandardMaterial({ color: 0xa80f18, roughness: .9, side: T.DoubleSide }), fur = new T.MeshStandardMaterial({ color: 0xe9ebef, roughness: 1 });
+  const at = k => V(0, .06 + .24 * Math.sin(k * 1.9) , .20 * k * k), r = k => .125 * (1 - k) + .012, N = 14;
+  for (let i = 0; i < 10; i++) for (let j = 0; j < N; j++) { const v = (k, a) => { const c = at(k); return [Math.cos(a) * r(k), c.y + Math.sin(a) * r(k) * -.6 * k, c.z + Math.sin(a) * r(k)]; }, k0 = i / 10, k1 = (i + 1) / 10, a0 = j / N * TAU, a1 = (j + 1) / N * TAU; p.push(...v(k0, a0), ...v(k1, a0), ...v(k1, a1), ...v(k0, a0), ...v(k1, a1), ...v(k0, a1)); }
+  const cone = new T.BufferGeometry(); cone.setAttribute("position", new T.Float32BufferAttribute(p, 3)); cone.computeVertexNormals();
+  const end = at(1), band = []; for (let i = 0; i <= 24; i++) { const a = i / 24 * TAU; band.push(V(Math.cos(a) * .128, .045, Math.sin(a) * .128)); }
+  g.add(new T.Mesh(cone, red), new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(band), 24, .034, 8), fur), new T.Mesh(new T.SphereGeometry(.045, 12, 9).translate(end.x, end.y, end.z), fur)); return { scene: g };
+}
+/** The top of an exhibit's head, in its own space. `end`: only look at one end of it. */
+function crown(root, end) {
+  const v = V(), best = V(0, -9, 0); root.updateMatrixWorld(true); const inv = new T.Matrix4().copy(root.matrixWorld).invert();
+  root.traverse(o => { if (!o.isMesh) return; const p = o.geometry.attributes.position; for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i).applyMatrix4(o.matrixWorld).applyMatrix4(inv); if (v.y > best.y && (!end || v.x < end)) best.copy(v); } }); return best;
+}
+const HATS = { dino: [["trex", 2.2, -4.0], ["marble_bust_01", 1]], statues: [["portrait", 1.05], ["marble_bust_01", 1]], armoury: [["knight", 1.15]], space: [["suit", 1.6]], egypt: [["cat", .8]], stores: [["colossus", 1.1]] };
+/** Where the trees stand: [how far along, how far from the path]. */
+const TREES = { dino: [[19, 3.5], [49, 3.7]], egypt: [[32.8, 3.8]], statues: [[12, 3.7], [48.2, 3.7]], armoury: [[24.4, 3.6]], stores: [[33.6, 3.5]] };
+/** Lights strung along the far wall: [distance, height]. */
+const STRINGS = { dino: [6.9, 4.4], egypt: [5.3, 4.1], statues: [5.0, 4.2], armoury: [5.1, 2.55], stores: [5.0, 3.3], roof: [6.7, 2.35] };
+const BOXES = [[0xa3121a, 0xe8c25a], [0x14603a, 0xd8dde2], [0x1c3f86, 0xe8c25a]];
+
+/** Dress a gallery that has just been built. */
 export function dress(id, w) {
-  const rnd = mulberry32(hashString("festive:" + id)), R = (a, b) => a + rnd() * (b - a), y = (x, z) => id === "gorge" ? 1.3 : w.height(x, z);
-  if (/temple|cavern|mine/.test(id)) {
-    const at = [[], [], [], []], wire = [], x0 = id === "mine" ? 3.7 : 2.75, top = id === "temple" ? 3.5 : 3.1;
-    for (let s = 0; s < 14; s++) for (let i = 0; i < 16; i++) { const k = i / 16, z = (s + k) * LEN / 14; at[i % 4].push(mat(pathX(z) + x0, top - Math.sin(k * Math.PI) * .55, z, 0, 1)); }
-    const line = []; for (let s = 0; s <= 224; s++) { const z = s / 16 * LEN / 14; line.push(V(pathX(z) + x0, top - Math.sin(s / 16 % 1 * Math.PI) * .55 + .03, z)); }
-    scatter(w.G, { scene: new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(line), 448, .008, 4), new T.MeshStandardMaterial({ color: 0x10180f })) }, [new T.Matrix4()], { cast: false });
-    [[1, .07, .04], [1, .62, .12], [.08, .8, .2], [.12, .35, 1]].forEach((c, i) => scatter(w.G, { scene: new T.Mesh(new T.SphereGeometry(.034, 7, 5).scale(1, 1.4, 1), new T.MeshBasicMaterial({ color: new T.Color(...c).multiplyScalar(4.5) })) }, at[i], { cast: false, receive: false }));
-    if (id !== "mine") { const z = 30; scatter(w.G, bake(fir(rnd)), [mat(pathX(z) + 2.75, 0, z, 0, .85)]); }
-    return;
+  const rnd = mulberry32(hashString("festive:" + id)), R = (a, b) => a + rnd() * (b - a);
+  if (id === "roof") {
+    settle(w.root);
+    scatter(w.G, bake(fir(rnd, true)), [4.4, 13, 21.6, 30.2, 38.4, 53].map(z => mat(pathX(z) + R(3.6, 5), 0, z, rnd() * TAU, R(.8, 1))));
+    scatter(w.G, bake(snowman(rnd)), [[10.8, 3.5], [35, 3.8]].map(([z, d]) => mat(pathX(z) + d, -.03, z, R(-.3, .3), 1.05)));
+    BOXES.forEach((c, i) => scatter(w.G, bake(present(...c)), [11.8, 28].map(z => mat(pathX(z + i * .45) + 3.4 + i % 2 * .4, 0, z + i * .45, rnd() * TAU, R(.8, 1.2)))));
   }
-  settle(w.root);
-  const far = { river: 5.2, gorge: 20.5, airstrip: 3.4 }[id] || 1.5, spot = (z, d) => { const x = id === "gorge" ? 22 + d * 2 : pathX(z) + half(z) + far + d; return [x, y(x, z) - .04, z]; };
-  scatter(w.G, bake(fir(rnd)), Array.from({ length: 11 }, (_, i) => mat(...spot((i + R(.1, .9)) * LEN / 11, R(.4, 7)), rnd() * TAU, R(.85, 1.6))));
-  const men = [[9, .1], [37, .5]]; scatter(w.G, bake(snowman(rnd)), men.map(([z, d]) => mat(...spot(z, d), R(-.3, .3), id === "gorge" ? 2 : 1.05)));
-  [[0xa3121a, 0xe8c25a], [0x14603a, 0xd8dde2], [0x1c3f86, 0xe8c25a]].forEach((c, i) => scatter(w.G, bake(present(...c)), men.map(([z]) => mat(...spot(z + .8 + i * .42, .1 + i % 2 * .4), rnd() * TAU, R(.8, 1.2)))));
+  for (const [n, s, end] of HATS[id] || []) { const p = w.find && w.find(n), at = w.lots && w.lots[n]; if (!p || !at) continue; const c = crown(p.scene, end); c.y -= .05 * s;
+    scatter(w.G, hat(), at.filter((_, i) => i % 3 === 0).map(m => { const v = c.clone().applyMatrix4(m), k = m.getMaxScaleOnAxis(); return mat(v.x, v.y, v.z, R(-.6, .6), s * k); })); }
+  const T0 = TREES[id] || [];
+  if (T0.length) { scatter(w.G, bake(fir(rnd, false)), T0.map(([z, d]) => mat(pathX(z) + d, 0, z, 0, 1)));
+    BOXES.forEach((c, i) => scatter(w.G, bake(present(...c)), T0.flatMap(([z, d]) => [mat(pathX(z) + d - .9 + i * .1, 0, z - .5 + i * .5, rnd() * TAU, R(.8, 1.1))]))); }
+  if (!STRINGS[id]) return;
+  const [x0, top] = STRINGS[id], at = [[], [], [], []], line = [];
+  for (let s = 0; s < 14; s++) for (let i = 0; i < 16; i++) { const k = i / 16, z = (s + k) * LEN / 14; at[i % 4].push(mat(pathX(z) + x0, top - Math.sin(k * Math.PI) * .55, z, 0, 1)); }
+  for (let s = 0; s <= 224; s++) { const z = s / 16 * LEN / 14; line.push(V(pathX(z) + x0, top - Math.sin(s / 16 % 1 * Math.PI) * .55 + .03, z)); }
+  scatter(w.G, { scene: new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(line), 448, .008, 4), new T.MeshStandardMaterial({ color: 0x10180f })) }, [new T.Matrix4()], { cast: false });
+  [[1, .07, .04], [1, .62, .12], [.08, .8, .2], [.12, .35, 1]].forEach((c, i) => scatter(w.G, { scene: new T.Mesh(new T.SphereGeometry(.034, 7, 5).scale(1, 1.4, 1), new T.MeshBasicMaterial({ color: new T.Color(...c).multiplyScalar(4.5) })) }, at[i], { cast: false, receive: false }));
 }

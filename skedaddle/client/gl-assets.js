@@ -26,7 +26,7 @@ export const ASSETS = {
   /** Forget scenery that nothing in `keep` uses, so its pictures leave memory. The browser still has the files. */
   sweep(keep) {
     for (const [k, p] of cache) {
-      if (!/^(jungle|river|stone|open)\/.*\.(glb|webp)$/.test(k) || k === "jungle/boulder.glb" || !p.value) continue;
+      if (!/^(museum|jungle)\/.*\.(glb|webp)$/.test(k) || k.startsWith("museum/globe") || !p.value) continue;
       const parts = p.value.isTexture ? [p.value] : [...used([p.value.scene])]; if (parts.some(x => keep.has(x))) continue;
       parts.forEach(x => x.dispose()); cache.delete(k);
     }

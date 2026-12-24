@@ -89,7 +89,7 @@ function setMute() {
   $("mute").setAttribute("aria-label", on ? "Sound is on. Mute (M)" : "Sound is off. Turn sound on (M)");
 }
 
-// ---------- the torn map in the corner ----------
+// ---------- the floor tag in the corner ----------
 function drawTrail(round, doneCount) {
   const svg = $("trail");
   const pts = Array.from({ length: CONFIG.ROUNDS }, (_, i) => [4 + i * 5.9, 9 + Math.sin(i * 1.3) * 4.5]);
@@ -146,7 +146,7 @@ function toIntro(kind, round = 1) {
   $("intro").classList.toggle("slam", kind === "new");
   setChamber(round, round - 1);
   drawRoute($("route-map"), { reached: kind === "new" ? 0 : round });
-  $("chart-kicker").textContent = game.mode === "practice" ? "Practice route" : `Expedition map · ${CONFIG.ROUNDS} stages`;
+  $("chart-kicker").textContent = game.mode === "practice" ? "Practice run" : `Floor plan · ${CONFIG.ROUNDS} stages`;
   const start = $("start");
   start.disabled = false;
   if (kind === "new") {
@@ -230,7 +230,7 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   audio.grindStart(); audio.zone(scene.zoneFor(game.q.round).id);
   const seconds = Math.round(rem / 1000);
   say(`Stage ${q.round} of ${CONFIG.ROUNDS}. ${seconds} seconds. ${q.text}`);
-  if (resumed) toast(`Back in stage ${q.round}. The boulder kept rolling.`, 3000);
+  if (resumed) toast(`Back in stage ${q.round}. The globe kept rolling.`, 3000);
   if (resumed && run.tries && run.tries.length) note.textContent = `Already tried: ${run.tries.join(", ")}`;
   if (document.activeElement !== input) input.focus({ preventScroll: true });
 }
@@ -266,7 +266,7 @@ async function submit() {
   return onCrushed(res);
 }
 
-/** A wrong guess costs nothing but time: the boulder keeps coming and you go again. */
+/** A wrong guess costs nothing but time: the globe keeps coming and you go again. */
 function onWrongGuess(res, text) {
   game.tried.add(normalize(text));
   setState(S.QUESTION_ACTIVE);
@@ -330,10 +330,10 @@ async function onCrushed(res) {
   const timedOut = res.outcome === "late" || (last && (last.reason === "timeout" || last.reason === "late"));
   const reveal = many ? `${answer} would have done` : `It was ${answer}`;
   note.textContent = "";
-  // The verdict lands with the boulder, not before it: nobody should read "out of time" while it's still rolling.
+  // The verdict lands with the globe, not before it: nobody should read "out of time" while it's still rolling.
   await scene.crush(() => {
     verdict("wrong", timedOut ? `✗ Caught. ${reveal}` : `✗ ${reveal}`);
-    say(`The boulder caught you. ${many ? `One answer was ${answer}` : `The answer was ${answer}`}.`, true);
+    say(`The globe got you. ${many ? `One answer was ${answer}` : `The answer was ${answer}`}.`, true);
   });
   showResults(res.run);
 }
@@ -401,7 +401,7 @@ function route(run) {
 async function connectionLost() {
   if (game.offline) return;
   game.offline = true;
-  toast("Lost the connection. The boulder doesn't wait, so reconnect quickly.", 4000);
+  toast("Lost the connection. The globe doesn't wait, so reconnect quickly.", 4000);
   for (let i = 0; i < 60; i++) {
     await sleep(2000);
     try {
@@ -423,7 +423,7 @@ function fatal(msg) {
 function shareText(run) {
   const squares = Array.from({ length: CONFIG.ROUNDS }, (_, i) => {
     const r = run.results[i];
-    // Green: first guess. Yellow: got there after wrong guesses. Red: the walls won.
+    // Green: first guess. Yellow: got there after wrong guesses. Red: the globe won.
     return !r ? "⬛" : !r.correct ? "🟥" : r.misses ? "🟨" : "🟩";
   }).join("");
   const lines = [`${GAME_NAME} ${run.date}`, `${run.score}/${CONFIG.ROUNDS} ${squares}`];
@@ -446,7 +446,7 @@ async function showResults(run) {
   $("r-kicker").textContent = practice ? "Practice run" : `Run of ${niceDate(run.date)}`;
   const reason = run.last && run.last.reason;
   $("r-title").textContent = run.status === "escaped" ? `You escaped ${GAME_NAME}`
-    : reason === "timeout" || reason === "late" ? `The boulder caught you in stage ${run.last.round}`
+    : reason === "timeout" || reason === "late" ? `The globe got you in stage ${run.last.round}`
     : reason === "abandoned" ? `You stopped running in stage ${run.round}`
     : `Caught in stage ${run.last ? run.last.round : run.round}`;
   $("r-score").textContent = run.score;
@@ -675,9 +675,9 @@ function copyShare() {
 // Only in builds that ask for it (?preview in the address, or data-preview on <html>).
 const PREVIEW = /[?&#]preview\b/.test(location.href) || document.documentElement.dataset.preview === "1";
 const TOUR_STOPS = [
-  [1, "Stages 1–3: out of the temple"], [4, "Stages 4–5: through the caves"], [6, "Stages 6–7: into the jungle"],
-  [8, "Stages 8–9: across the river"], [10, "Stages 10–12: in the jeep"], [13, "Stages 13–14: over the rope bridge"],
-  [15, "Stages 15–17: down the mine in a cart"], [18, "Stages 18–20: to the plane"], [20, "Get stage 20 right and you take off"]
+  [1, "Stages 1–3: Dinosaur Hall"], [4, "Stages 4–5: Egyptian Gallery"], [6, "Stages 6–7: Sculpture Court"],
+  [8, "Stages 8–9: through the Aquarium"], [10, "Stages 10–12: Space Hall, by moon buggy"], [13, "Stages 13–14: the Armoury"],
+  [15, "Stages 15–17: the stores, by runaway trolley"], [18, "Stages 18–20: the rooftop"], [20, "Get stage 20 right and you take off"]
 ];
 async function tour() {
   if (state !== S.INTRO) return;
@@ -692,7 +692,7 @@ async function tour() {
     $("q-text").textContent = text; $("play").classList.remove("away");
     say(text);
   };
-  // The boulder closes in from the start of the clock to `to` (1 = far, 0 = caught) over `ms`.
+  // The globe closes in from the start of the clock to `to` (1 = far, 0 = caught) over `ms`.
   const chase = async (r, ms, to) => {
     scene.setRound(r); scene.question(1, ms);
     $("timer").classList.add("show");
@@ -709,7 +709,7 @@ async function tour() {
   for (let i = 0; i < TOUR_STOPS.length; i++) {
     const [r, text] = TOUR_STOPS[i];
     show(r, text);
-    // Two stops show what a daily clue looks like: carved in the temple, towed over the river.
+    // Two stops show what a daily clue looks like: on a museum sign, and towed through the Aquarium.
     const egg = i === 0 || i === 3;
     if (egg) scene.clue("Easter egg");
     await chase(r, egg ? 6000 : 2800, 0.4);
