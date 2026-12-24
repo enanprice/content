@@ -29,7 +29,7 @@ export const lookFor = id => LOOKS[id] || LOOKS.jungle;
 /** The big files of each zone, fetched two zones ahead so a quick player never outruns the download. */
 const FILES = { jungle: ["jungle/plants.glb", "jungle/trunks.glb", "jungle/ruins.glb", "jungle/rocks.glb", "jungle/log.glb"], jeep: ["open/open.glb", "open/cliff.glb", "vehicles/jeep.glb"], mine: ["stone/mine.glb", "stone/cave.glb", "vehicles/cart.glb"], airstrip: ["vehicles/plane.glb"] };
 /** opts: phone, festive, sun and bounce (the lights), target (a tiny copy of the buffer the scene is drawn into), ride,
-    actors() (resolves to who else is lit by the zone), live() (is he already running?). */
+    actors() (resolves to who else is lit by the zone), live() (is it on show yet?), stopped() (given up on). */
 export function createWorlds(renderer, scene, opts) {
   const built = new Map(), warmed = new Map(), pm = new T.PMREMGenerator(renderer), envs = new Map();
   /** Light from every direction: a sky photo outdoors, a dim warm-over-cool room underground. */
@@ -49,7 +49,7 @@ export function createWorlds(renderer, scene, opts) {
   // ---- the wings: a zone waits here, lit as it will be on stage, until its turn ----
   const wings = new T.Scene(), eye = new T.PerspectiveCamera(), lit = opts.sun.clone(); lit.shadow.mapSize.setScalar(64); wings.add(lit, lit.target, opts.bounce.clone());
   /** After a few milliseconds' work, let a frame through, and any typing with it. */
-  let since = 0; const rest = () => opts.live() && performance.now() - since > 5 ? new Promise(r => requestAnimationFrame(() => setTimeout(() => { since = performance.now(); r(); }))) : null;
+  let since = 0; const rest = () => { if (opts.stopped()) throw new Error("stopped"); return performance.now() - since > (opts.live() ? 5 : 14) ? new Promise(r => requestAnimationFrame(() => setTimeout(() => { since = performance.now(); r(); }))) : null; };
   const sent = new WeakSet(); let queue = Promise.resolve();
   const small = f => { renderer.setRenderTarget(opts.target); try { f(); } finally { renderer.setRenderTarget(null); } };
   /** Do now, bit by bit, what the graphics card would otherwise do in one long freeze the first time the zone is drawn. */

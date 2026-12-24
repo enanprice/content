@@ -37,8 +37,8 @@ if (festive()) {
 // Real 3D wherever WebGL2 works; the painted 2D chase is the fallback (?flat forces it).
 const FLAT_KEY = "skedaddle-drawn-2";   // set on a device that can't keep up with the 3D world, even at its lowest scale
 const wasSlow = () => { try { return localStorage.getItem(FLAT_KEY) === "1"; } catch { return false; } };
-const flat = !has3d() || /[?&]flat\b/.test(location.search) || wasSlow();
-const scene = (!flat ? createReal : createFlat)($("scene"), { reduced: REDUCED });
+let flat = !has3d() || /[?&]flat\b/.test(location.search) || wasSlow();
+let scene = (!flat ? createReal : createFlat)($("scene"), { reduced: REDUCED });
 let state = S.LOADING;
 const game = {
   daily: null, api: null, mode: "daily", session: null, run: null, q: null,
@@ -46,7 +46,7 @@ const game = {
 };
 
 // Exposed for tests and debugging (read-only view of the machine).
-window.__skedaddle = { get state() { return state; }, get game() { return game; }, scene };
+window.__skedaddle = { get state() { return state; }, get game() { return game; }, get scene() { return scene; } };
 
 function setState(next) {
   state = next;
@@ -170,6 +170,7 @@ async function onStart() {
   showPlay(true); resetAnswer(); lockAnswer();
   input.placeholder = "Get ready…";
   input.focus({ preventScroll: true });
+  if (!isLit) { await Promise.race([lit, sleep(4000)]); if (!isLit) await goDrawn(); }   // never keep him waiting on the 3D
   let r;
   try { r = await game.api.start(); } catch { return connectionLost(); }
   if (!r.run) return fatal("The run didn't start. Refresh to try again.");
@@ -806,13 +807,13 @@ function frame(now) {
   const dt = Math.min(0.05, raw);
   last = now;
   // If the device can't keep up (a third of frames dropped), render the scene at a lower scale.
-  if (document.visibilityState === "visible" && raw < 3 && state !== S.LOADING) { frames++; spent += raw; if (raw > 0.021) slow++; if (raw > 0.05) { crawl++; crawled += raw; } }
+  if (document.visibilityState === "visible" && raw < 3 && isLit) { frames++; spent += raw; if (raw > 0.021) slow++; if (raw > 0.05) { crawl++; crawled += raw; } }
   const crawling = crawl >= 12 && crawled > 2;   // two whole seconds under 20 frames a second
   if (frames >= 45 || crawling) {
     if (slow > 15 || crawling) {
       if (scene.degrade(spent / frames)) measureStage();
       else if (crawling && !flat && watchSpeed) {   // at the lowest scale and still crawling: the drawn version from now on
-        try { localStorage.setItem(FLAT_KEY, "1"); if (state === S.INTRO) location.reload(); } catch { /* private mode: stay in 3D */ }
+        try { localStorage.setItem(FLAT_KEY, "1"); if (state === S.INTRO) goDrawn(); } catch { /* private mode: stay in 3D */ }
       }
     }
     frames = slow = crawl = crawled = spent = 0;
@@ -845,7 +846,7 @@ function frame(now) {
   }
   fitViewport();
   // Keep to the real clock however slow the drawing is, or every change of scene stretches with the lag.
-  for (let left = Math.min(0.5, raw); left > 0.001; left -= 0.05) scene.update(Math.min(0.05, left));
+  for (let left = Math.min(0.5, raw); left > 0.001; left -= 0.05) { scene.update(Math.min(0.05, left)); former && former.update(Math.min(0.05, left)); }   // the former scene may still owe someone the end of a move
   scene.draw();
   audio.ambient(state === S.RESULTS ? 0 : dt);
   if (meter) measure(raw, performance.now() - now);
@@ -853,7 +854,8 @@ function frame(now) {
 }
 
 // ---------- events ----------
-scene.onEvent = (name, arg) => {
+const onEvent = scene.onEvent = (name, arg) => {
+  if (name === "lost") return goDrawn();
   if (name === "step") audio.play("step", arg);
   else if (name === "slam") audio.play("crush");
   else if (name === "gate") audio.play("gate");
@@ -908,7 +910,25 @@ function fitViewport() {
 if (window.visualViewport) { visualViewport.addEventListener("resize", fitViewport); visualViewport.addEventListener("scroll", fitViewport); fitViewport(); }
 if (window.ResizeObserver) new ResizeObserver(measureStage).observe($("runner-space"));
 
-// ---------- boot: nothing is clickable until the scene, sounds and fonts are ready ----------
+// ---------- boot: a still of the scene shows at once, Start works as soon as the game server answers, and the 3D comes up behind ----------
+let isLit = false, lit = null, drawn = null, former = null;
+const show = () => { isLit = true; measureStage(); document.body.classList.add("lit"); audio.preload(); };   // sounds after the scene; the synth covers any cue that hasn't arrived yet
+async function light() {
+  const mine = scene;
+  try { await Promise.race([mine.prepare(), sleep(watchSpeed ? 25000 : 1e6).then(() => { throw new Error("slow"); })]); if (scene === mine) show(); }
+  catch (e) { if (scene === mine) { console.warn("3D scene:", e.message); await goDrawn(); } }
+}
+/** The 3D isn't going to make it on this device or connection: carry on, from wherever he is, in the drawn version. */
+function goDrawn() {
+  return drawn ||= (async () => {
+    former = scene; const old = $("scene"), canvas = old.cloneNode(); if (scene.stop) scene.stop();
+    old.replaceWith(canvas); flat = true; scene = createFlat(canvas, { reduced: REDUCED }); scene.onEvent = onEvent;
+    scene.resize(); measureStage(); const round = game.q ? game.q.round : game.run ? game.run.round || 1 : 1; scene.jumpTo(round);
+    await scene.prepare(); show();
+    if (state === S.QUESTION_ACTIVE || state === S.ANSWER_PENDING) { const rem = Math.max(0, game.deadline - performance.now()); scene.setRound(game.q.round); scene.question(rem / game.limit, rem); }
+    else if (state === S.INTRO) scene.intro({ slam: false });
+  })();
+}
 async function boot() {
   applyBranding();
   setMute();
@@ -916,11 +936,9 @@ async function boot() {
   $("intro").hidden = false;
   scene.resize(); measureStage();
   requestAnimationFrame(frame);
-  audio.preload();   // the synth covers any cue that hasn't arrived yet
-  // If the 3D world can't load on this device, start again with the drawn one.
-  const goFlat = e => { const u = new URL(location); if (u.searchParams.has("flat")) throw e; u.searchParams.set("flat", ""); location.replace(u); return new Promise(() => {}); };
+  lit = light();
   const fonts = document.fonts ? Promise.race([document.fonts.ready, sleep(2500)]) : Promise.resolve();
-  const [api] = await Promise.all([connect(), Promise.race([scene.prepare(), sleep(40000).then(() => { throw new Error("slow connection"); })]).then(measureStage).catch(goFlat), fonts]);
+  const [api] = await Promise.all([connect(), fonts]);
   measureStage();
   if (!api) return fatal("Can't reach the game server. Check your connection and refresh.");
   game.daily = game.api = api;

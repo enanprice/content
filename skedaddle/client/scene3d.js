@@ -60,7 +60,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   }
   let W = 390, H = 664, floorY = 520, rh = 190, dpr = 1, maxDpr = q.has("dpr") ? +q.get("dpr") : 1.5, room = 0;
   const BUDGET = phone ? 0.6e6 : 2.2e6;   // most pixels to draw per frame, however big the screen
-  let onEvent = () => {}, world = null, creatures = null, ready = false, contextLost = false;
+  let onEvent = () => {}, world = null, creatures = null, ready = false, contextLost = false, stopped = false;
   const st = { t: 0, z: 0, v: 0, vT: 0, vEase: 3, round: 1, frac: 1, b: { gap: TOUCH + REACH, mode: "hold", y: 0, vy: 0, roll: 0 }, impulse: 0, shake: 0, fade: 0, fadeTo: 0, fadeSpeed: 2, lift: 0, crane: 0, craneT: 0, fov: 0, jump: 0 };
   const timers = [];
   const after = (sec, fn) => timers.push({ at: st.t + sec, fn });
@@ -71,18 +71,18 @@ export function createScene(canvas, { reduced = false } = {}) {
   const runner = createRunner(scene, s => { onEvent("step", s); if (!reduced) for (let i = 0; i < 3; i++) { dust.puff(runner.group.position.x + (Math.random() - .5) * .25, 0.05, st.z - .1, 0.26, 0.7); chips.throwUp(runner.group.position.x, 0.03, st.z - .1, 2.2, .5); } });
   const dust = createDust(scene), chips = createChips(scene), airborne = createAir(scene), snow = xmas && !reduced ? createSnow(scene) : null, santa = xmas && !reduced ? createSleigh(scene) : null, clue = createClue(scene), ride = createRide(scene);
   let cast = null;
-  const worlds = createWorlds(renderer, scene, { phone, festive: xmas, sun, bounce, ride, target: post.thumb(), live: () => ready, actors: async () => { await cast; return scene.children.filter(o => !o.isLight && !o.isPoints && !(world && o === world.root)); } });
+  const worlds = createWorlds(renderer, scene, { phone, festive: xmas, sun, bounce, ride, target: post.thumb(), live: () => ready, stopped: () => stopped, actors: async () => { await cast; return scene.children.filter(o => !o.isLight && !o.isPoints && !(world && o === world.root)); } });
   const RUN = () => world ? world.look.speed : 6.8, touchGap = () => R + ride.rear;   // rear: how far what he's in sticks out behind him
 
   async function prepare() {
     resize();
     cast = Promise.all([ASSETS.glb("jungle/boulder.glb"), runner.load()]).then(([rock]) => { rock.scene.scale.setScalar(R); rock.scene.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); boulder.add(rock.scene); });
-    const [w] = await Promise.all([worlds.load(ZONES[zoneIndex(st.round)].id), cast]);
+    const [w] = await Promise.all([worlds.load(ZONES[zoneIndex(st.round)].id), cast, post.warm()]); if (stopped || contextLost) throw new Error("stopped");
     enter(w); update(0); draw();   // the first picture is the slow one: get it over with behind the loading note
-    ready = true; ahead();
+    ready = true; if (worlds.is(ZONES[zoneIndex(st.round)].id)) ahead(); else travel(st.round);   // a run being resumed may have moved on meanwhile
     if (!reduced) createCreatures(scene, { pathX, heightAt }).then(c => { creatures = c; }).catch(() => {});   // the animals can turn up late
   }
-  canvas.addEventListener("webglcontextlost", e => { e.preventDefault(); contextLost = true; });
+  canvas.addEventListener("webglcontextlost", e => { e.preventDefault(); contextLost = true; if (!stopped) onEvent("lost"); });
   canvas.addEventListener("webglcontextrestored", () => { contextLost = false; });
 
   function resize() {
@@ -223,7 +223,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     set onEvent(fn) { onEvent = fn; },
     resize, setStage, get ready() { return ready; },
     zoneFor: round => ZONES[zoneIndex(round)],
-    prepare,
+    prepare, stop() { stopped = true; },
     jumpTo(round) { clue.clear(); travel(round); st.v = st.vT = 0; restBoulder(); },
     /** Too slow: draw fewer pixels, by as much as it's running over. False when there's no further to go. */
     degrade(sec = 0.025) { const least = Math.min(0.66, dpr), next = Math.max(least, dpr * clamp(Math.sqrt(0.016 / sec), 0.6, 0.88)); if (dpr <= least + 0.01) return false; maxDpr = next; resize(); return true; },
@@ -295,11 +295,11 @@ function rim(m) {
 /** The explorer: a skinned, motion-captured human. States cross-fade; footsteps fire on the real foot strikes. */
 function createRunner(scene, onStep) {
   const group = new T.Group(); scene.add(group);
-  let mixer = null, info = {}, actions = {}, cur = null, curName = "", lastT = 0, one = null;
+  let want = "idle", mixer = null, info = {}, actions = {}, cur = null, curName = "", lastT = 0, one = null;
   let mode = "foot", seat = ""; const elbows = [];
   const play = (name, fade = 0.22) => {
     if (mode === "seat") name = actions["sit_" + seat] ? "sit_" + seat : "sit"; else if (mode === "swim" && name !== "fall") name = "swim";
-    const a = actions[name] || actions.run; if (!a || a === cur) return;
+    want = name; const a = actions[name] || actions.run; if (!a || a === cur) return;
     a.reset().setEffectiveWeight(1).fadeIn(fade).play();
     // Keep the feet in step between run and sprint.
     if (cur && /run|sprint/.test(name) && /run|sprint/.test(curName)) a.time = (cur.time / cur.getClip().duration) * a.getClip().duration;
@@ -316,7 +316,7 @@ function createRunner(scene, onStep) {
       mixer = new T.AnimationMixer(g.scene); for (const n of ["lowerarm_l", "lowerarm_r"]) { const b = g.scene.getObjectByName(n); elbows.push([b, b.quaternion.clone()]); }
       for (const c of g.animations) actions[c.name] = mixer.clipAction(c);
       for (const n of ["stumble", "jump", "fall", "lookback"]) if (actions[n]) { actions[n].setLoop(T.LoopOnce); actions[n].clampWhenFinished = true; }
-      play("idle", 0);
+      play(want, 0);
     },
     setState(s) { one = null; play(STATE[s] || "run", s === "crushed" ? 0.05 : 0.22); },
     once(name) { if (!actions[name] || one || !/run|sprint/.test(curName)) return; const back = curName; play(name, 0.12); one = { back, end: actions[name].getClip().duration - 0.25 }; },

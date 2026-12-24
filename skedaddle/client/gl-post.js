@@ -167,6 +167,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
   return {
     air, compose, final,
     /** A thumbnail of the buffer the scene is drawn into: same format, so what is warmed up against it is ready for the real one. */
+    warm: () => Promise.all([air, blur, compose, down, up, final].map(m => { quad.material = m; return renderer.compileAsync(quad, cam); })),
     thumb() { const t = target({ samples, depthBuffer: true }); t.depthTexture = new DepthTexture(4, 4, UnsignedIntType); return t; },
     setSize(w, h) {
       main.setSize(w, h); comp.setSize(w, h); shared.size.value.set(w, h);
