@@ -30,7 +30,7 @@ export function drawRoute(svg, { reached = 0, ended = null } = {}) {
   ZONES.forEach((z, i) => {   // the names, then a doorway to the next room
     const r = room(i), t = el("text", { x: r.x + CW / 2, y: r.y + 20, class: "map-name" }, svg); t.textContent = SHORT[z.id];
     if (i === 7) return;
-    const d = i === 3 ? `M${DOWN - 7} ${r.y + RH}h14` : `M${r.back ? r.x : r.x + CW} ${r.y + 31}v18`;
+    const d = i === 3 ? `M${DOWN - 7} ${r.y + RH}h15.6` : `M${r.back ? r.x : r.x + CW} ${r.y + 31}v18`;
     el("path", { d, stroke: "#fff", "stroke-width": 3.4 }, svg);
   });
   const pts = Array.from({ length: CONFIG.ROUNDS }, (_, i) => stop(i + 1));

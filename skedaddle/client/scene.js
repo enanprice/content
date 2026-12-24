@@ -58,7 +58,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     const shadow = (x, r) => { g.fillStyle = "rgba(0,0,0,.35)"; g.beginPath(); g.ellipse(x, floorY, r, r * .16, 0, 0, 7); g.fill(); };
     const hx = sx - st.gap * m, head = pic("../heads/" + figureFor(londonDate()).id), s = SPAN * m;
     if (hx > -s && hx < W + s) {
-      if (st.up) { g.fillStyle = "#8d949c"; g.fillRect(hx - m * 1.3, floorY - st.up * m, m * 2.6, st.up * m); g.fillStyle = "#c79a45"; g.fillRect(hx - m * .8, floorY - st.up * m * .6, m * 1.6, m * .3); } else shadow(hx, HEAD * m);
+      if (st.up) { g.fillStyle = "#2c2a2b"; g.fillRect(hx - m * 1.3, floorY - st.up * m, m * 2.6, st.up * m); g.fillStyle = "#c79a45"; g.fillRect(hx - m * .8, floorY - st.up * m * .6, m * 1.6, m * .3); } else shadow(hx, HEAD * m);
       const bob = Math.abs(Math.sin(st.roll)) * .16;
       if (head.complete && head.naturalWidth) { g.save(); g.translate(hx, floorY - (HEAD + st.up + (st.up ? 0 : bob)) * m); g.rotate(st.roll); g.drawImage(head, -s / 2, -s / 2, s, s); g.restore(); }
     }
