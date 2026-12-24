@@ -5,7 +5,28 @@ import * as T from "./three.js";
 import { ASSETS } from "./gl-assets.js";
 import { mulberry32 } from "../shared/rng.js";
 import { LEN, TAU, pathX, ss, wob, wind, foliage, ground, touch, scatter, mat, piece, kit, tiles } from "./gl-world.js";
-import { horizon } from "./gl-open.js";
+
+/** The photographed horizon: a piece of sphere across the path that travels with the camera. */
+export async function horizon(root, file, gain, lift = 8, cloud = .7) {
+  const map = await ASSETS.tex(file, { srgb: true, repeat: false }), D = Math.PI / 180;
+  const geo = new T.SphereGeometry(140, 60, 24, Math.PI - 85 * D, 170 * D, 40 * D, 62 * D), uv = geo.attributes.uv;
+  for (let i = 0; i < uv.count; i++) uv.setX(i, 1 - uv.getX(i));
+  const m = new T.Mesh(geo, new T.MeshBasicMaterial({ map, side: T.BackSide })); m.material.color.setScalar(gain);
+  // High, wind-combed cloud over a photographed sky that happened to be empty.
+  m.material.onBeforeCompile = s => {
+    s.vertexShader = "varying vec3 vP;\n" + s.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvP = normalize(position);");
+    s.fragmentShader = `varying vec3 vP;
+      float ch(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
+      float cn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(ch(i), ch(i+vec2(1,0)), f.x), mix(ch(i+vec2(0,1)), ch(i+vec2(1,1)), f.x), f.y); }
+      float fb(vec2 p){ float a = .5, s = 0.; for (int i = 0; i < 6; i++) { s += a * cn(p); p = mat2(1.6, 1.2, -1.2, 1.6) * p; a *= .52; } return s; }\n` + s.fragmentShader.replace("#include <opaque_fragment>", `
+      if (vP.y > .03) { vec2 p = vP.xz / (vP.y + .16); p = mat2(.86, .5, -.5, .86) * p; vec2 w = vec2(fb(p * .9), fb(p * .9 + 4.7));
+        float wisp = fb(p * vec2(.55, 2.1) + w * 1.6), puff = fb(p * 1.15 + w * .8 + 9.);
+        float k = smoothstep(.50, .86, wisp) * .55 + smoothstep(.53, .78, puff) * .75; k *= smoothstep(.03, .14, vP.y) * ${cloud.toFixed(2)};
+        float lum = dot(outgoingLight, vec3(.3, .6, .1)); outgoingLight = mix(outgoingLight, vec3(1.05, 1., .94) * (lum * 1.1 + .42 * ${gain.toFixed(2)}) * mix(1., .8, smoothstep(.7, .95, puff)), min(k, .85)); }
+      #include <opaque_fragment>`);
+  };
+  m.frustumCulled = false; const g = new T.Group(); m.position.y = lift; g.add(m); root.add(g); return g;
+}
 
 export const H = Math.PI / 2, turn = z => Math.atan2(pathX(z + .5) - pathX(z - .5), 1), flat = () => 0, one = [new T.Matrix4()];
 const LIGHT = [.24, .64, .58];   // which way the moon comes in; the same in every gallery, so a skylight can be placed for its patch of floor
@@ -109,7 +130,7 @@ async function hall(scene, { seed, floor, kits, wet = .55, shine = 1, colour = 0
 }
 const finish = (h, o) => { h.done(); const light = lamps(h.tile, h.spots, o); return { ...h.tile, height: flat, log: bench, update: (dt, st) => light(st.z) }; };
 
-/** A gallery bench, left across the way: he hurdles it, the globe makes matchwood of it. */
+/** A gallery bench, left across the way: he hurdles it, the head makes matchwood of it. */
 export function bench() {
   const g = new T.Group(), wood = paint(0x4a2a16, .5), pad = paint(0x6e1019, .8);
   g.add(new T.Mesh(merge([block(1.9, .07, .46, 0, .36), ...[-.78, .78].flatMap(x => [-.17, .17].map(z => block(.07, .36, .07, x, 0, z))), block(1.6, .05, .04, 0, .14)]), wood), new T.Mesh(block(1.84, .07, .42, 0, .43), pad));
@@ -126,7 +147,7 @@ async function pictures(h, d, list) {
 }
 
 export async function buildDino(scene) {
-  const h = await hall(scene, { seed: 11, floor: "terrazzo", kits: ["dino", "statues"], colour: 0xb8a690, scale: 4, wet: .5 }), stone = await surface("stone", { color: 0xe0b98c, s: 2.6 }), dark = await surface("stone", { color: 0x8a6a4a, s: 2.6 });
+  const h = await hall(scene, { seed: 11, floor: "terrazzo", kits: ["dino", "statues"], colour: 0xb8a690, scale: 4, wet: .8 }), stone = await surface("stone", { color: 0xd8c4a8, s: 2.6 }), dark = await surface("stone", { color: 0x8a6a4a, s: 2.6 });
   const W = 7.4, Y = 8;
   // Round-headed arches between tall piers, buff terracotta, like the great Victorian halls.
   const bay = new T.Shape([[-2, 0], [2, 0], [2, Y], [-2, Y]].map(p => new T.Vector2(...p))), hole = new T.Path(); hole.moveTo(-1.25, .9); hole.lineTo(1.25, .9); hole.lineTo(1.25, 4.2); hole.absarc(0, 4.2, 1.25, 0, Math.PI, false); hole.lineTo(-1.25, .9); bay.holes.push(hole);
@@ -292,7 +313,7 @@ const lunar = (x, z) => { const d = Math.abs(x - pathX(z)); let y = ss(2, 5, d) 
   if (x > pathX(z)) for (const [cz, cd, r] of CRATERS) { let dz = Math.abs(z - cz); dz = Math.min(dz, LEN - dz); const q = Math.hypot(dz, x - cd) / r; if (q < 1.7) y += (q < 1 ? (q * q - .75) * .42 : .105 * Math.exp(-Math.pow((q - 1) * 2.6, 2))) * r * .5; } return y; };
 export async function buildSpace(scene) {
   const tile = tiles(scene), { G } = tile, rnd = mulberry32(1969), R = (a, b) => a + rnd() * (b - a);
-  const [[g], [rocks], earthMap] = await Promise.all([kit("museum", ["space"]), kit("jungle", ["rocks"]), ASSETS.tex("museum/earth.webp", { srgb: true }), ground(G, { dir: "museum/tex/", names: ["moon", "moon"], heights: false, height: lunar, scale: 3.2, colour: 0xb9b6b0, reach: 60, flat: 2.2, wet: 1.1 })]);
+  const [[g], [rocks], earthMap] = await Promise.all([kit("museum", ["space"]), kit("museum", ["rocks"]), ASSETS.tex("museum/earth.webp", { srgb: true }), ground(G, { dir: "museum/tex/", names: ["moon", "moon"], heights: false, height: lunar, scale: 3.2, colour: 0xb9b6b0, reach: 60, flat: 2.2, wet: 1.1 })]);
   const lots = tile.lots = {}, put = (n, z, d, { y = 0, ry = -H, s = 1, tilt = 0 } = {}) => { const x = pathX(z) + d; (lots[n] ||= []).push(mat(x, lunar(x, z) + y, z, ry, s, tilt)); }, own = {}, frame = paint(0x3a4046, .4, .7);
   put("capsule", 9, 5.0, { y: -.05, ry: .6, s: 1.15 }); put("suit", 17.2, 3.4, { ry: -H + .3 }); put("suit", 22.4, 4.2, { ry: -H - .5 }); put("sputnik", 33, 4.6, { y: 1.5, ry: .4, s: .9 }); put("capsule", 47, 6.6, { y: -.05, ry: 2.4, s: 1.15 }); put("suit", 41, 3.6, { ry: -H + .1 });
   tile.find = n => piece(g, n);

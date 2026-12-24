@@ -1976,92 +1976,29 @@
     "date": "2026-12-29",
     "round": 10,
     "difficulty": "medium",
-    "category": "everyday life",
-    "question": "A gift in 'The Twelve Days of Christmas'",
+    "category": "words",
+    "question": "A month named after a Roman god or ruler",
     "answers": [
-      [
-        "Partridge in a pear tree",
-        "Partridge",
-        "Pear tree"
-      ],
-      [
-        "Turtle doves",
-        "Turtle dove",
-        "Doves",
-        "Two turtle doves"
-      ],
-      [
-        "French hens",
-        "Hens",
-        "Three French hens"
-      ],
-      [
-        "Calling birds",
-        "Colly birds",
-        "Collie birds",
-        "Four calling birds",
-        "Four colly birds"
-      ],
-      [
-        "Gold rings",
-        "Golden rings",
-        "Five gold rings",
-        "Rings"
-      ],
-      [
-        "Geese a-laying",
-        "Geese",
-        "Geese laying",
-        "Six geese a-laying"
-      ],
-      [
-        "Swans a-swimming",
-        "Swans",
-        "Swans swimming",
-        "Seven swans a-swimming",
-        "Seven swans"
-      ],
-      [
-        "Maids a-milking",
-        "Maids",
-        "Milkmaids",
-        "Maids milking",
-        "Eight maids a-milking"
-      ],
-      [
-        "Ladies dancing",
-        "Ladies",
-        "Nine ladies dancing"
-      ],
-      [
-        "Lords a-leaping",
-        "Lords",
-        "Lords leaping",
-        "Ten lords a-leaping"
-      ],
-      [
-        "Pipers piping",
-        "Pipers",
-        "Eleven pipers piping"
-      ],
-      [
-        "Drummers drumming",
-        "Drummers",
-        "Twelve drummers drumming"
-      ]
+      "January",
+      "March",
+      "May",
+      "June",
+      "July",
+      "August"
     ],
     "reject": [
-      "Reindeer",
-      "Elves",
-      "Snowmen",
-      "Bells",
-      "Angels",
-      "Wise men"
+      "April",
+      "September",
+      "October",
+      "November",
+      "December",
+      "February"
     ],
-    "explanation": "From a partridge in a pear tree, two turtle doves and five gold rings up to twelve drummers drumming.",
-    "source": "https://en.wikipedia.org/wiki/The_Twelve_Days_of_Christmas_(song)",
-    "bankId": "open-gift-in-the-twelve-days-of-christmas",
-    "ease": 59.5
+    "explanation": "January (Janus), March (Mars), May (Maia), June (Juno), July (Julius Caesar) and August (Augustus).",
+    "source": "https://en.wikipedia.org/wiki/Month",
+    "bankId": "open-a-month-named-after-a-roman-god-or-ruler",
+    "ease": 59.5,
+    "figure": "caesar"
   },
   {
     "id": "2026-12-29-r11",

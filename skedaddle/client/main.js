@@ -12,6 +12,7 @@ import { londonDate, addDays } from "../shared/date.js";
 import { festive } from "./festive.js";
 import { connect, practice as makePractice } from "./api.js";
 import { drawRoute } from "./map.js";
+import { figureFor } from "../shared/figures.js";
 import { createScene as createFlat } from "./scene.js";
 import { createScene as createReal, supported as has3d } from "./scene3d.js";
 import { createAudio } from "./audio.js";
@@ -69,6 +70,8 @@ function hms(ms) {
   const s = Math.max(0, Math.ceil(ms / 1000)), h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60;
   return [h, m, s % 60].map(v => String(v).padStart(2, "0")).join(":");
 }
+/** Whose head is loose today. */
+const FIGURE = figureFor(londonDate());
 function niceDate(iso) {
   const [y, m, d] = iso.split("-").map(Number);
   return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -79,6 +82,7 @@ function applyBranding() {
   document.title = GAME_NAME;
   for (const el of document.querySelectorAll(".logo-word, .fatal-screen h2")) el.textContent = GAME_NAME;
   document.querySelector(".tagline").textContent = GAME_TAGLINE;
+  $("figure").textContent = FIGURE.name;
   $("rules").textContent = `Stages 1–${CONFIG.LATE_ROUND_START - 1}: ${CONFIG.TIMER_EARLY} seconds each. ` +
     `${CONFIG.LATE_ROUND_START}–${CONFIG.ROUNDS}: ${CONFIG.TIMER_LATE}. Every prompt has lots of right answers ("A country that borders Germany"): type any one. Wrong guesses are free, so keep guessing; only the clock kills you.`;
 }
@@ -146,7 +150,7 @@ function toIntro(kind, round = 1) {
   $("intro").classList.toggle("slam", kind === "new");
   setChamber(round, round - 1);
   drawRoute($("route-map"), { reached: kind === "new" ? 0 : round });
-  $("chart-kicker").textContent = game.mode === "practice" ? "Practice run" : `Floor plan · ${CONFIG.ROUNDS} stages`;
+  $("chart-kicker").textContent = (game.mode === "practice" ? "Practice: " : "Today's statue: ") + FIGURE.name;
   const start = $("start");
   start.disabled = false;
   if (kind === "new") {
@@ -190,7 +194,7 @@ async function onStart() {
   for (const n of ["3", "2", "1"]) {
     cd.textContent = n; cd.classList.remove("pop"); void cd.offsetWidth; cd.classList.add("pop");
     say(n); audio.play("tick");
-    await sleep(REDUCED ? 500 : 720);
+    await sleep(1000);
   }
   cd.textContent = ""; audio.play("go");
   await serveNext();
@@ -230,7 +234,7 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   audio.grindStart(); audio.zone(scene.zoneFor(game.q.round).id);
   const seconds = Math.round(rem / 1000);
   say(`Stage ${q.round} of ${CONFIG.ROUNDS}. ${seconds} seconds. ${q.text}`);
-  if (resumed) toast(`Back in stage ${q.round}. The globe kept rolling.`, 3000);
+  if (resumed) toast(`Back in stage ${q.round}. ${FIGURE.possessive} head kept rolling.`, 3000);
   if (resumed && run.tries && run.tries.length) note.textContent = `Already tried: ${run.tries.join(", ")}`;
   if (document.activeElement !== input) input.focus({ preventScroll: true });
 }
@@ -266,7 +270,7 @@ async function submit() {
   return onCrushed(res);
 }
 
-/** A wrong guess costs nothing but time: the globe keeps coming and you go again. */
+/** A wrong guess costs nothing but time: the head keeps coming and you go again. */
 function onWrongGuess(res, text) {
   game.tried.add(normalize(text));
   setState(S.QUESTION_ACTIVE);
@@ -330,10 +334,10 @@ async function onCrushed(res) {
   const timedOut = res.outcome === "late" || (last && (last.reason === "timeout" || last.reason === "late"));
   const reveal = many ? `${answer} would have done` : `It was ${answer}`;
   note.textContent = "";
-  // The verdict lands with the globe, not before it: nobody should read "out of time" while it's still rolling.
+  // The verdict lands with the head, not before it: nobody should read "out of time" while it's still rolling.
   await scene.crush(() => {
     verdict("wrong", timedOut ? `✗ Caught. ${reveal}` : `✗ ${reveal}`);
-    say(`The globe got you. ${many ? `One answer was ${answer}` : `The answer was ${answer}`}.`, true);
+    say(`${FIGURE.possessive} head got you. ${many ? `One answer was ${answer}` : `The answer was ${answer}`}.`, true);
   });
   showResults(res.run);
 }
@@ -401,7 +405,7 @@ function route(run) {
 async function connectionLost() {
   if (game.offline) return;
   game.offline = true;
-  toast("Lost the connection. The globe doesn't wait, so reconnect quickly.", 4000);
+  toast(`Lost the connection. ${FIGURE.possessive} head doesn't wait, so reconnect quickly.`, 4000);
   for (let i = 0; i < 60; i++) {
     await sleep(2000);
     try {
@@ -423,11 +427,11 @@ function fatal(msg) {
 function shareText(run) {
   const squares = Array.from({ length: CONFIG.ROUNDS }, (_, i) => {
     const r = run.results[i];
-    // Green: first guess. Yellow: got there after wrong guesses. Red: the globe won.
+    // Green: first guess. Yellow: got there after wrong guesses. Red: the head won.
     return !r ? "⬛" : !r.correct ? "🟥" : r.misses ? "🟨" : "🟩";
   }).join("");
   const lines = [`${GAME_NAME} ${run.date}`, `${run.score}/${CONFIG.ROUNDS} ${squares}`];
-  lines.push(run.status === "escaped" ? `Escaped. ${secs(run.totalMs)} total` : run.averageMs ? `${secs(run.averageMs)} average answer` : "Caught in the first stage");
+  lines.push(run.status === "escaped" ? `Escaped ${FIGURE.possessive} head in ${secs(run.totalMs)}` : run.averageMs ? `${secs(run.averageMs)} average answer` : "Caught in the first stage");
   if (game.rank && game.rank.date === run.date && game.rank.beat != null) lines.push(`Ahead of ${game.rank.beat}% of today's runners`);
   lines.push(playLink());
   return lines.join("\n");
@@ -446,7 +450,7 @@ async function showResults(run) {
   $("r-kicker").textContent = practice ? "Practice run" : `Run of ${niceDate(run.date)}`;
   const reason = run.last && run.last.reason;
   $("r-title").textContent = run.status === "escaped" ? `You escaped ${GAME_NAME}`
-    : reason === "timeout" || reason === "late" ? `The globe got you in stage ${run.last.round}`
+    : reason === "timeout" || reason === "late" ? `${FIGURE.name} got you in stage\u00a0${run.last.round}`
     : reason === "abandoned" ? `You stopped running in stage ${run.round}`
     : `Caught in stage ${run.last ? run.last.round : run.round}`;
   $("r-score").textContent = run.score;
@@ -692,7 +696,7 @@ async function tour() {
     $("q-text").textContent = text; $("play").classList.remove("away");
     say(text);
   };
-  // The globe closes in from the start of the clock to `to` (1 = far, 0 = caught) over `ms`.
+  // The head closes in from the start of the clock to `to` (1 = far, 0 = caught) over `ms`.
   const chase = async (r, ms, to) => {
     scene.setRound(r); scene.question(1, ms);
     $("timer").classList.add("show");
@@ -835,7 +839,6 @@ function frame(now) {
   // Keep to the real clock however slow the drawing is, or every change of scene stretches with the lag.
   for (let left = Math.min(0.5, raw); left > 0.001; left -= 0.05) { scene.update(Math.min(0.05, left)); former && former.update(Math.min(0.05, left)); }   // the former scene may still owe someone the end of a move
   scene.draw();
-  audio.ambient(state === S.RESULTS ? 0 : dt);
   if (meter) measure(raw, performance.now() - now);
   requestAnimationFrame(frame);
 }
@@ -847,8 +850,8 @@ const onEvent = scene.onEvent = (name, arg) => {
   else if (name === "slam") audio.play("crush");
   else if (name === "gate") audio.play("gate");
   else if (name === "retreat") audio.play("retreat");
+  else if (name === "thud") audio.play("thud", arg);
   else if (["daylight", "smash", "jump", "breath", "splash"].includes(name)) audio.play(name);
-  else if (name === "animal") audio.play(arg);
 };
 $("start").addEventListener("click", onStart);
 $("tour").addEventListener("click", tour);

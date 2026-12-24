@@ -124,18 +124,6 @@
   "suggestedGain": 0.5,
   "note": "Short effort sounds for a stumble or jump. Male voice; mild, not pain."
  },
- "amb_jungle": {
-  "files": [
-   "amb_jungle.mp3"
-  ],
-  "loop": true,
-  "duration": 16.2,
-  "peakDb": -10.9,
-  "suggestedGain": 0.35,
-  "note": "Jungle birds (two takes spread left and right), frogs and soft crickets.",
-  "loopStart": 0.1,
-  "loopEnd": 16.1
- },
  "amb_cave": {
   "files": [
    "amb_cave.mp3"
@@ -231,28 +219,6 @@
   "loopStart": 0.1,
   "loopEnd": 10.89262
  },
- "macaw": {
-  "files": [
-   "macaw_1.mp3"
-  ],
-  "loop": false,
-  "duration": 1.25,
-  "peakDb": -7.3,
-  "suggestedGain": 0.45,
-  "note": "1 = macaw scream, 2-3 = cockatoo screeches."
- },
- "wing_flap": {
-  "files": [
-   "wing_flap_1.mp3",
-   "wing_flap_2.mp3",
-   "wing_flap_3.mp3"
-  ],
-  "loop": false,
-  "duration": 1.4,
-  "peakDb": -2.7,
-  "suggestedGain": 0.5,
-  "note": "Medium bird flapping fast. Use for bats and macaws taking off."
- },
  "tree_fall": {
   "files": [
    "tree_fall.mp3"
@@ -322,18 +288,5 @@
   "peakDb": -2.7,
   "suggestedGain": 0.85,
   "note": "Hook: gate. Battering ram on a heavy door + stone drop."
- },
- "torch_crackle": {
-  "files": [
-   "torch_crackle_1.mp3",
-   "torch_crackle_2.mp3",
-   "torch_crackle_3.mp3",
-   "torch_crackle_4.mp3"
-  ],
-  "loop": false,
-  "duration": 0.15,
-  "peakDb": -2.8,
-  "suggestedGain": 0.2,
-  "note": "Hook: crackle. Campfire pops."
  }
 }

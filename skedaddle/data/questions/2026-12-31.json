@@ -2119,142 +2119,66 @@
     "date": "2026-12-31",
     "round": 12,
     "difficulty": "hard",
-    "category": "brands",
-    "question": "A car brand from the USA",
+    "category": "people & history",
+    "question": "A person whose face is on a US banknote, besides Benjamin Franklin",
     "answers": [
-      "Ford",
-      "Tesla",
       [
-        "Chevrolet",
-        "Chevy"
-      ],
-      "Jeep",
-      "Cadillac",
-      "Dodge",
-      "Chrysler",
-      "Lincoln",
-      "Buick",
-      "GMC",
-      [
-        "Ram",
-        "Ram Trucks"
-      ],
-      "Rivian",
-      [
-        "Lucid",
-        "Lucid Motors"
+        "George Washington",
+        "Washington"
       ],
       [
-        "Hummer",
-        "GMC Hummer"
-      ],
-      "Pontiac",
-      "Oldsmobile",
-      "Plymouth",
-      "Mercury",
-      "Saturn",
-      [
-        "DeLorean",
-        "DMC",
-        "DeLorean Motor Company"
+        "Thomas Jefferson",
+        "Jefferson"
       ],
       [
-        "Fisker",
-        "Fisker Automotive"
+        "Abraham Lincoln",
+        "Lincoln"
       ],
       [
-        "Shelby",
-        "Shelby American"
-      ],
-      "SSC",
-      "Saleen",
-      "Hennessey",
-      "Panoz",
-      "Karma",
-      "Czinger",
-      "Packard",
-      "Studebaker",
-      "Duesenberg",
-      [
-        "AMC",
-        "American Motors"
-      ],
-      "Nash",
-      "Hudson",
-      "Willys",
-      "Edsel",
-      "DeSoto",
-      "Imperial",
-      "Geo",
-      "Eagle",
-      "Tucker",
-      "Cord",
-      "Auburn",
-      "Checker",
-      "Kaiser",
-      "Mosler",
-      "Vector",
-      "Rossion",
-      "Rezvani",
-      "Canoo",
-      "Bollinger",
-      [
-        "Faraday Future",
-        "Faraday"
-      ],
-      "Aptera",
-      [
-        "Slate",
-        "Slate Auto"
+        "Alexander Hamilton",
+        "Hamilton"
       ],
       [
-        "Scout",
-        "Scout Motors"
+        "Andrew Jackson",
+        "Jackson"
       ],
       [
-        "General Motors",
-        "GM"
+        "Ulysses S. Grant",
+        "Grant",
+        "Ulysses Grant"
       ],
-      "Scion",
-      "LaSalle",
-      "Rambler",
-      "Hupmobile",
-      "Marmon",
-      "Stutz",
-      "Pierce-Arrow",
-      "Detroit Electric",
-      "Crosley",
-      "Frazer",
-      "Merkur",
-      "Callaway",
-      "Anteros",
-      "Drako",
-      "Elio",
-      "Equus",
-      "Lyons",
-      "Zimmer",
-      "Local Motors",
-      "AM General",
-      "International Harvester"
+      [
+        "William McKinley",
+        "McKinley"
+      ],
+      [
+        "Grover Cleveland",
+        "Cleveland"
+      ],
+      [
+        "James Madison",
+        "Madison"
+      ],
+      [
+        "Salmon P. Chase",
+        "Chase"
+      ],
+      [
+        "Woodrow Wilson",
+        "Wilson"
+      ]
     ],
     "reject": [
-      "Mustang",
-      "Corvette",
-      "Camaro",
-      "Model T",
-      "Model S",
-      "Model 3",
-      "Harley-Davidson",
-      "Vauxhall",
-      "Opel",
-      "Mini",
-      "Toyota",
-      "Kia"
+      "John F. Kennedy",
+      "Donald Trump",
+      "Theodore Roosevelt",
+      "Barack Obama"
     ],
-    "explanation": "American car brands include Ford, Tesla, Chevrolet, Jeep, Cadillac, Dodge, Chrysler, Lincoln, Buick and GMC – Mustang and Corvette are models, not brands.",
-    "source": "https://en.wikipedia.org/wiki/List_of_car_brands",
-    "bankId": "open-car-brand-from-the-usa",
-    "ease": 51.2
+    "explanation": "Washington is on the $1, Jefferson the $2, Lincoln the $5, Hamilton the $10, Jackson the $20, Grant the $50 and Franklin the $100. Old notes up to $100,000 had others.",
+    "source": "https://en.wikipedia.org/wiki/Federal_Reserve_Note",
+    "bankId": "open-a-person-whose-face-is-on-a-us-banknote-besides-benjamin-fra",
+    "ease": 51,
+    "figure": "franklin"
   },
   {
     "id": "2026-12-31-r13",

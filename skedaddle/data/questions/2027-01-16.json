@@ -2688,57 +2688,35 @@
     "date": "2027-01-16",
     "round": 19,
     "difficulty": "brutal",
-    "category": "sport & games",
-    "question": "A jump in figure skating",
+    "category": "people & history",
+    "question": "One of Rome's 'Five Good Emperors', besides Marcus Aurelius",
     "answers": [
       [
-        "axel",
-        "triple axel",
-        "double axel"
-      ],
-      "lutz",
-      "salchow",
-      [
-        "toe loop",
-        "toeloop",
-        "toe-loop"
+        "Nerva"
       ],
       [
-        "loop",
-        "rittberger"
-      ],
-      "flip",
-      [
-        "euler",
-        "half loop"
+        "Trajan"
       ],
       [
-        "waltz jump",
-        "waltz"
+        "Hadrian"
       ],
-      "split jump",
-      "walley",
-      "mazurka",
-      "falling leaf",
-      "bunny hop",
-      "butterfly jump"
+      [
+        "Antoninus Pius",
+        "Antoninus"
+      ]
     ],
     "reject": [
-      "camel",
-      "spin",
-      "pirouette",
-      "arabesque",
-      "pike",
-      "tuck",
-      "death spiral",
-      "somersault",
-      "ollie",
-      "biellmann"
+      "Augustus",
+      "Nero",
+      "Caligula",
+      "Commodus",
+      "Marcus Aurelius"
     ],
-    "explanation": "Answers include axel, lutz, salchow, toe loop, loop, flip and euler.",
-    "source": "https://en.wikipedia.org/wiki/Figure_skating_jumps",
-    "bankId": "open-jump-in-figure-skating",
-    "ease": 14
+    "explanation": "Nerva, Trajan, Hadrian, Antoninus Pius and Marcus Aurelius ruled one after another from 96 to 180.",
+    "source": "https://en.wikipedia.org/wiki/Five_Good_Emperors",
+    "bankId": "open-one-of-rome-s-five-good-emperors-besides-marcus-aurelius",
+    "ease": 14,
+    "figure": "aurelius"
   },
   {
     "id": "2027-01-16-r20",

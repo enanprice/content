@@ -3051,170 +3051,36 @@
     "date": "2026-12-25",
     "round": 13,
     "difficulty": "hard",
-    "category": "everyday life",
-    "question": "A tax or duty in the UK today",
+    "category": "people & history",
+    "question": "A US president who was assassinated, besides Lincoln",
     "answers": [
       [
-        "Income tax",
-        "PAYE"
+        "John F. Kennedy",
+        "JFK",
+        "Kennedy",
+        "John Kennedy"
       ],
       [
-        "VAT",
-        "Value added tax"
+        "James A. Garfield",
+        "Garfield",
+        "James Garfield"
       ],
       [
-        "National Insurance",
-        "NI",
-        "National Insurance contributions",
-        "NICs",
-        "Employer's National Insurance"
-      ],
-      "Council tax",
-      [
-        "Inheritance tax",
-        "Death duty",
-        "Death duties",
-        "IHT"
-      ],
-      [
-        "Capital gains tax",
-        "CGT"
-      ],
-      "Corporation tax",
-      [
-        "Stamp duty",
-        "Stamp duty land tax",
-        "SDLT",
-        "Land and buildings transaction tax",
-        "LBTT",
-        "Land transaction tax"
-      ],
-      "Stamp duty reserve tax",
-      [
-        "Fuel duty",
-        "Petrol tax",
-        "Petrol duty",
-        "Hydrocarbon oil duty"
-      ],
-      [
-        "Alcohol duty",
-        "Beer duty",
-        "Wine duty",
-        "Spirits duty",
-        "Cider duty"
-      ],
-      [
-        "Tobacco duty",
-        "Cigarette tax"
-      ],
-      [
-        "Air passenger duty",
-        "APD"
-      ],
-      [
-        "Vehicle excise duty",
-        "Road tax",
-        "Car tax",
-        "VED"
-      ],
-      [
-        "Business rates",
-        "Rates",
-        "Non-domestic rates"
-      ],
-      [
-        "Sugar tax",
-        "Soft Drinks Industry Levy",
-        "Soft drinks levy"
-      ],
-      "Landfill tax",
-      [
-        "Insurance premium tax",
-        "IPT"
-      ],
-      "Apprenticeship levy",
-      [
-        "Bank levy",
-        "Bank surcharge"
-      ],
-      "Digital services tax",
-      "Climate change levy",
-      [
-        "Gambling duty",
-        "Betting duty",
-        "General betting duty",
-        "Gaming duty",
-        "Remote gaming duty",
-        "Machine games duty",
-        "Bingo duty",
-        "Lottery duty"
-      ],
-      [
-        "Plastic packaging tax",
-        "Plastic tax"
-      ],
-      [
-        "Energy Profits Levy",
-        "Windfall tax"
-      ],
-      [
-        "Annual tax on enveloped dwellings",
-        "ATED"
-      ],
-      "Aggregates levy",
-      [
-        "Customs duty",
-        "Import duty",
-        "Tariff",
-        "Tariffs"
-      ],
-      "Electricity generator levy",
-      "Economic crime levy",
-      "Residential property developer tax",
-      [
-        "Vaping products duty",
-        "Vape tax",
-        "Vaping duty"
-      ],
-      [
-        "Tourist tax",
-        "Visitor levy",
-        "Tourism tax"
-      ],
-      [
-        "TV licence",
-        "Licence fee",
-        "TV licence fee"
-      ],
-      "Excise duty",
-      "Diverted profits tax",
-      "Petroleum revenue tax",
-      [
-        "Pillar Two",
-        "Multinational top-up tax",
-        "Domestic top-up tax"
-      ],
-      "High income child benefit charge",
-      "Dividend tax",
-      "Tonnage tax"
+        "William McKinley",
+        "McKinley"
+      ]
     ],
     "reject": [
-      "Poll tax",
-      "Community charge",
-      "Window tax",
-      "Bedroom tax",
-      "Tithe",
-      "Ship money",
-      "Hat tax",
-      "Sales tax",
-      "Mansion tax",
-      "Wealth tax",
-      "Fine"
+      "Abraham Lincoln",
+      "Ronald Reagan",
+      "Theodore Roosevelt",
+      "George Washington"
     ],
-    "explanation": "Income tax, VAT, National Insurance, council tax, stamp duty, fuel duty, road tax and the sugar tax all count.",
-    "source": "https://www.gov.uk/browse/tax",
-    "bankId": "open-tax-or-duty-in-the-uk-today",
-    "ease": 53
+    "explanation": "Four US presidents have been assassinated: Lincoln (1865), Garfield (1881), McKinley (1901) and Kennedy (1963).",
+    "source": "https://en.wikipedia.org/wiki/List_of_United_States_presidential_assassination_attempts_and_plots",
+    "bankId": "open-a-us-president-who-was-assassinated-besides-lincoln",
+    "ease": 53,
+    "figure": "lincoln"
   },
   {
     "id": "2026-12-25-r14",

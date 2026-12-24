@@ -4,14 +4,14 @@
 
 /** Which recordings each cue plays: all of them together, each a random take. */
 const CUES = {
-  step: ["step_dirt"], crackle: ["torch_crackle"], chime: ["cue_right"], crush: ["crush", "boulder_impact"], fanfare: ["cue_escape"],
+  step: ["step_stone"], chime: ["cue_right"], crush: ["crush", "boulder_impact"], fanfare: ["cue_escape"],
   gate: ["gate_slam", "stone_debris"], tick: ["cue_tick"], go: ["cue_go"], nope: ["cue_wrong"], retreat: ["stone_debris"],
-  smash: ["tree_fall", "stone_debris"], jump: ["grunt"], breath: ["breath_run"], macaw: ["macaw", "wing_flap"], splash: ["splash"], bats: ["wing_flap"]
+  smash: ["tree_fall", "stone_debris"], jump: ["grunt"], breath: ["breath_run"], splash: ["splash"], thud: ["boulder_impact"]
 };
 /** The bed of sound under each zone, and what he's running on. */
 const BEDS = {
-  temple: ["amb_cave", "stone"], cavern: ["amb_cave", "stone"], jungle: ["amb_jungle", "dirt"], river: ["river_loop", "dirt"],
-  jeep: ["jeep_loop", "dirt"], gorge: ["wind_loop", "wood"], mine: ["minecart_loop", "wood"], airstrip: ["plane_loop", "dirt"]
+  dino: ["amb_cave", "stone"], egypt: ["amb_cave", "stone"], statues: ["amb_cave", "stone"], aquarium: ["river_loop", "stone"],
+  space: ["jeep_loop", "dirt"], armoury: ["amb_cave", "wood"], stores: ["minecart_loop", "stone"], roof: ["plane_loop", "stone"]
 };
 
 const MUTE_KEY = "skedaddle-muted";
@@ -24,7 +24,7 @@ export function createAudio() {
   let ctx = null, master = null, unlocked = false;
   let wantOn = store.get(MUTE_KEY) !== "1";
   const buffers = {};
-  let noise = null, grind = null, crackleT = 0;
+  let noise = null, grind = null;
 
   function init() {
     if (ctx) return ctx;
@@ -81,7 +81,6 @@ export function createAudio() {
 
   const synth = {
     step(s = 1) { burst(0.07, 0.18 * s, "lowpass", 380); tone(85, 0.08, "sine", 0.16 * s); },
-    crackle() { burst(0.02 + Math.random() * 0.03, 0.05, "highpass", 2500 + Math.random() * 2500); },
     chime() { tone(880, 0.5, "sine", 0.16); tone(1320, 0.6, "sine", 0.1, 0.07); tone(1760, 0.7, "sine", 0.05, 0.14); },
     crush() {
       tone(160, 0.25, "square", 0.12, 0, 60); tone(52, 0.9, "sine", 0.45, 0, 30);
@@ -120,7 +119,7 @@ export function createAudio() {
     preload() { return load([...new Set([...Object.values(CUES).flat(), "boulder_roll"])]); },
     /** Cross-fade to a zone's ambience. */
     async zone(id) {
-      const [name, floor] = BEDS[id] || BEDS.jungle; surface = floor;
+      const [name, floor] = BEDS[id] || BEDS.dino; surface = floor;
       if (!on() || (bed && bed.name === name)) return;
       await load([name, "step_" + floor]);
       if (!on() || (bed && bed.name === name)) return;
@@ -130,10 +129,10 @@ export function createAudio() {
     play(name, arg) {
       if (!on()) return;
       const takes = name === "step" ? ["step_" + surface] : CUES[name] || [];
-      if (takes.map(n => playFile(n, name === "step" ? arg || 1 : 1)).some(Boolean)) return;
+      if (takes.map(n => playFile(n, name === "step" ? arg || 1 : name === "thud" ? .12 + arg * .5 : 1)).some(Boolean)) return;
       if (synth[name]) synth[name](arg);
     },
-    /** The boulder: a recorded stone roll that swells as it closes in. */
+    /** The head: a recorded stone roll that swells as it closes in. */
     grindStart() {
       if (!on() || grind) return;
       const roll = loop("boulder_roll"); if (roll) { grind = { roll }; return; }
@@ -164,12 +163,6 @@ export function createAudio() {
       if (roll) return roll.stop();
       g.gain.setTargetAtTime(0, ctx.currentTime, 0.05);
       setTimeout(() => { try { src.stop(); hum.stop(); } catch { /* already stopped */ } }, 300);
-    },
-    /** Called every frame: torch crackle indoors. */
-    ambient(dt) {
-      if (!on() || surface !== "stone") return;
-      crackleT -= dt;
-      if (crackleT <= 0) { crackleT = 0.08 + Math.random() * 0.35; if (Math.random() < 0.6) this.play("crackle"); }
     }
   };
 }

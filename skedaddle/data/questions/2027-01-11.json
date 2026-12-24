@@ -679,41 +679,35 @@
     "date": "2027-01-11",
     "round": 7,
     "difficulty": "medium",
-    "category": "science & body",
-    "question": "A chemical element that's a gas at room temperature",
+    "category": "film, tv & music",
+    "question": "An instrument in a string quartet",
     "answers": [
-      "hydrogen",
-      "helium",
       [
-        "oxygen",
-        "ozone"
+        "Violin",
+        "Fiddle",
+        "First violin",
+        "Second violin"
       ],
-      "nitrogen",
-      "neon",
-      "argon",
-      "krypton",
-      "xenon",
-      "radon",
-      "fluorine",
-      "chlorine",
-      "oganesson"
+      [
+        "Viola"
+      ],
+      [
+        "Cello",
+        "Violoncello"
+      ]
     ],
     "reject": [
-      "carbon dioxide",
-      "methane",
-      "iron",
-      "mercury",
-      "carbon",
-      "bromine",
-      "sulphur",
-      "iodine",
-      "water",
-      "air"
+      "Double bass",
+      "Piano",
+      "Harp",
+      "Guitar",
+      "Flute"
     ],
-    "explanation": "Answers include hydrogen, helium, oxygen, nitrogen, neon, argon and krypton.",
-    "source": "https://en.wikipedia.org/wiki/Gas",
-    "bankId": "open-chemical-element-thats-a-gas-at-room-temperature",
-    "ease": 73.5
+    "explanation": "Two violins, a viola and a cello. Haydn wrote 68 of them, which is why he gets called the father of the string quartet.",
+    "source": "https://en.wikipedia.org/wiki/String_quartet",
+    "bankId": "open-an-instrument-in-a-string-quartet",
+    "ease": 72,
+    "figure": "haydn"
   },
   {
     "id": "2027-01-11-r08",

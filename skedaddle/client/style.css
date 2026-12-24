@@ -541,17 +541,17 @@ body.tight .plaque .q-meta { margin-bottom: 4px; }
 .r-rank span { white-space: nowrap; }
 .r-rank b { font: 400 15px var(--font-display); color: var(--red-ink); }
 
-/* ---- the logo: cut-paper letters bolting from the globe, two of them in a burglar's mask ---- */
+/* ---- the logo: cut-paper letters bolting from a stone head, two of them in a burglar's mask ---- */
 .logo::after { content: none; }
 .logo { line-height: 0; text-shadow: none; }
 .logo-word { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .logo-art { display: block; width: 100%; height: auto; overflow: visible; }
 .logo-art .lg-word { fill: var(--red-ink); }
 @media (prefers-reduced-motion: no-preference) {
-  .intro.slam .lg-globe { animation: lg-roll .9s cubic-bezier(.25,.8,.3,1) 1s both; }
+  .intro.slam .lg-head { animation: lg-roll .9s cubic-bezier(.25,.8,.3,1) 1s both; }
   .lg-pupil { animation: lg-look 5s steps(1) 3s infinite; }
 }
-.lg-globe { transform-box: fill-box; transform-origin: center; }
+.lg-head { transform-box: fill-box; transform-origin: center; }
 @keyframes lg-roll { from { transform: translateX(-900px) rotate(-200deg); opacity: 0; } 20% { opacity: 1; } to { transform: none; } }
 @keyframes lg-look { 0% { transform: none; } 80% { transform: translateX(196px); } 92% { transform: none; } }
 

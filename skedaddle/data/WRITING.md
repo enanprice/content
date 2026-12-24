@@ -15,6 +15,9 @@ The subject must always be famous. Late chambers get hard because the *answers* 
 
 If nobody could reason or remember their way to any answer, the question doesn't belong, even in chamber 20.
 
+## The figure of the day
+Each day the head of a different statue does the chasing (`shared/figures.js`). Exactly one question that day is about that person or their world, marked `"figure": "<id>"`. It replaces a question of about the same difficulty, so the day still climbs. The prompt must not hang on knowing the name on the plaque, and it may name the figure only as an exception ("A US president, besides Lincoln"). `npm test` checks that every scheduled day has one.
+
 ## The bank
 
 The daily questions come from a bank of about a thousand, in `data/bank.json`. Two scripts make it:

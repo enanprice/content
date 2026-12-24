@@ -1,23 +1,78 @@
+# What the game is made of
 
-## Explorer (explorer.glb)
-- Base body, face, rig, eyes, teeth, tongue, eyebrow012, eyelashes01, short02 hair, face-unit targets: MakeHuman Community / MPFB 2.0.18, https://static.makehumancommunity.org , CC0. Changed: original face/body mix, expression baked, decimated, textures re-baked to atlases.
-- Skin colour "jartur69 middleage slavic male" by jartur69 and skin normal "aksel skin" by Mindfront (MakeHuman skins02 pack), CC0. Changed: regraded, dirt added, face/hands only.
-- Shirt "elvs_male_shirt_untucked_bd1" by Elvaerwyn (MakeHuman shirts02 pack), CC-BY 4.0. Changed: cut, cloth-simulated, re-textured.
-- Trousers "male_trousers_2", boots "shoes_biker_boots_male" by Mindfront (Sweden) (pants02, shoes03 packs), CC BY 4.0. Changed: recut, recoloured, decimated.
-- Pith helmet "pith_helmet" by DredNicolson (hats04 pack), CC-BY. Changed: recoloured, decimated.
-- Satchel body from "handbag01" by punkduck (equipment03 pack), CC BY 4.0. Changed: strap removed and remodelled, mirrored, recoloured.
-- Leather detail: "Brown Leather", Poly Haven, https://polyhaven.com/a/brown_leather , CC0.
-- Motion: CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu (BVH conversion by Bruce Hahne, cgspeed; mirror github.com/una-dinosauria/cmu-mocap). Free for research and commercial use. Trials 16_45, 127_08, 127_25, 104_13, 77_02, 140_07, 128_10, 126_10, 143_18, 49_02. Changed: retargeted, cleaned, looped, blended. "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217."
-- Scarf, belt, buckle, strap, cuffs: original geometry.
+Everything below was changed for the game: decimated, re-baked, recoloured, cut or combined. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . CC0: https://creativecommons.org/publicdomain/zero/1.0/
 
-## Animals (animals/*.glb)
-All licences checked on the source pages. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
-- macaw.glb: "Ara modra" (museum scan of a Spix's macaw) by Fundacja Collect (wirtualnemuzeawroclawia), https://sketchfab.com/3d-models/ara-modra-4fb6ada0be3542db826dd5d38d0cf5af , CC BY 4.0. Changed: perch and feet removed, decimated, re-baked, repainted as a scarlet macaw, rigged and animated.
-- lemur.glb: "Lemur" by Fundacja Collect (wirtualnemuzeawroclawia), https://sketchfab.com/3d-models/lemur-08306520d01d4f41aaf5537067e525b0 , CC BY 4.0. Changed: decimated, re-baked, regraded, fur detail added, rigged and animated.
-- thylacine.glb: "Wilkowór tasmański" by Fundacja Collect (wirtualnemuzeawroclawia), https://sketchfab.com/3d-models/wilkowor-tasmanski-50add671100043a897204daabe3538db , CC BY 4.0. Changed: decimated, re-baked, regraded, fur detail added, rigged and animated.
-- monkey.glb: "Japanese Monkey" by seirogan, https://sketchfab.com/3d-models/japanese-monkey-6805de96391f4ad7b1933c041d756d27 , CC BY 4.0. Changed: decimated, re-baked, regraded, fur detail and eyes added, rigged and animated.
-- snake.glb: "CC0 Japanese Pit Viper" by ffish.asia / floraZia.com, https://sketchfab.com/3d-models/cc0-japanese-pit-viper-6c0a89fdbce44ebc933a04f27326bf98 , CC0. Changed: decimated, re-baked, scaled up, rigged and animated.
-- bat.glb: "Bat" by ice9 (Dzimge), https://sketchfab.com/3d-models/bat-8719886cf8f645ca9d53d766976baf9c , CC BY 4.0. Changed: decimated, wings smoothed, materials adjusted, rescaled, author's flap clip resampled.
+## The heads (heads/)
+Each is a scan or sculpt of a bust, cut at the neck, given a broken edge and re-surfaced in marble, granite or bronze.
+- Abraham Lincoln: "Abraham Lincoln Bust" by dbshort, https://sketchfab.com/3d-models/9de8ac4a7ee546ee92a3b6f6b9b123d9 , CC BY 4.0.
+- Charles Darwin: "Darwin bust" by crazymanuel, https://sketchfab.com/3d-models/f684af09099449978b2aa0e677a5db04 , CC BY 4.0.
+- Queen Victoria: "Queen Victoria Bust" by digitalheritageaustralia, https://sketchfab.com/3d-models/559dc1a402274bc9ac09f7c34cf8c503 , CC BY 4.0.
+- William Shakespeare: "Shakespeare Bust" by rjh41, https://sketchfab.com/3d-models/82c3a8c2c84842449f80754761ee9f89 , CC BY 4.0.
+- Julius Caesar: "Bust of Julius Caesar" by fitzwilliammuseum, https://sketchfab.com/3d-models/16eea6a1895948cdb2f610e72a6d6e9c , CC BY 4.0.
+- Homer: "Bust of Homer" by cachgill, https://sketchfab.com/3d-models/9bad2335b5dc45f0969acbbef0f7e5bd , CC BY 4.0.
+- Benjamin Franklin: "Bust of Benjamin Franklin" by wesfolio, https://sketchfab.com/3d-models/f5cf2007e6f04cf9b48bc43319239301 , CC BY 4.0.
+- Leonardo da Vinci: "Da Vinci Bust" by MrStocco, https://sketchfab.com/3d-models/e0b7ecf8a49b4eaeb8df289ca486848c , CC BY 4.0.
+- Napoleon Bonaparte: "The bust of Napoleon Bonaparte" by WirtualneMuzeaMalopolski, https://sketchfab.com/3d-models/a177bf0e121641bea6cf1d58ad3efc5b , CC BY 4.0.
+- Alexander the Great: "Alexander the Great" by micropasts, https://sketchfab.com/3d-models/1750a0cb994c4ff28f6f0a1981485dec , CC BY 4.0.
+- Emperor Hadrian: "Head from a bust of Hadrian" by danielpett, https://sketchfab.com/3d-models/7c73485399154dc68dc2e2c04d32f1f3 , CC BY 4.0.
+- Sigmund Freud: "bust of Sigmund Freud Free 3D print model" by spartankaKst, https://sketchfab.com/3d-models/00c11ca1905f4e8389cbdac873d425c0 , CC BY 4.0.
+- George Washington: "George Washington Bust" by Smithsonian, https://sketchfab.com/3d-models/23630d35f855409e9c00c810b1416c71 , CC0.
+- Wolfgang Amadeus Mozart: "Mozart Bust" by pixelsound, https://sketchfab.com/3d-models/0357e51daabf4a16a31268473e6757e2 , CC BY 4.0.
+- Ramesses the Great: "Colossal Bust Ramesses II - Livestream Tutorial" by nebulousflynn, https://sketchfab.com/3d-models/62ffe231f1664b84ae8c263a77b83e15 , CC BY 4.0.
+- Ludwig van Beethoven: "Beethoven - Photocatch" by moshecaine, https://sketchfab.com/3d-models/4cb7eab775954d2081a3fc0d955c71e8 , CC BY 4.0.
+- Joseph Haydn: "Josef Haydn" by www.noe-3d.at, https://sketchfab.com/3d-models/327cead266374a81bf68504d452f523e , CC BY 4.0.
+- Emperor Caligula: "The Getty Caligula" by cosmowenman, https://sketchfab.com/3d-models/6bd927a5779d479e83303635c79f81ac , CC BY 4.0.
+- Constantine the Great: "Emperor Constantine the Great" by MPonceE, https://sketchfab.com/3d-models/4069bb1f212b404c90d434646de73bf0 , CC BY 4.0.
+- Plato: "Plato" by fitzwilliammuseum, https://sketchfab.com/3d-models/1df8376b55e347fb9bb4cf49375d6e5a , CC BY 4.0.
+- Queen Nefertiti: "Nefertiti's bust" by cyamahat, https://sketchfab.com/3d-models/0de77041bfb74f259b313cf9ed81fbaa , CC BY 4.0.
+- Marcus Aurelius: "Bust of Marcus Aurelius" by fitzwilliammuseum, https://sketchfab.com/3d-models/dba064e7f177442c9e20f755042bf662 , CC BY 4.0.
+- Emperor Trajan: "Busto Trajano 3DPRINT" by juanbrualla, https://sketchfab.com/3d-models/864229d87d99495697afc1d329011466 , CC BY 4.0.
+- Emperor Vespasian: "Vespasian Bust - British Museum" by .arthur, https://sketchfab.com/3d-models/65cfc2c4432642e3b623bae9c74d0925 , CC BY 4.0.
+- Emperor Tiberius: "Tiberius Head" by kemcclin, https://sketchfab.com/3d-models/89c1aba6bfb84dce876332905539ca02 , CC BY 4.0.
+- Euripides: "Euripides" by fitzwilliammuseum, https://sketchfab.com/3d-models/29afa6a32c9a4f3389f1229a26b89e0d , CC BY 4.0.
+- Amenhotep III: "1952.513 Head of Amenhotep III" by clevelandart, https://sketchfab.com/3d-models/ff3dd192a81944a0a93a54beb8a7a27f , CC0.
+- bust.glb, the shoulders left behind: from the same George Washington bust.
+
+## The museum (museum/, vehicles/)
+- "Tyrannosaurus Rex skeleton" by Rigsters, https://sketchfab.com/3d-models/77e21c4e5d65468bbe11780ae0557b95 , CC BY 4.0.
+- "Statue of Ramesses III" by Abby Gancz, https://sketchfab.com/3d-models/dec51e9168814cd38982e9f0d165de80 , CC BY 4.0.
+- "Goddess Sekhmet, 1320-656 BCE" by Minneapolis Institute of Art, https://sketchfab.com/3d-models/160b5a18fa994fcdb4bef96e5c1f1c4a , CC0.
+- "Colossal Bust Ramesses II - Livestream Tutorial" by Thomas Flynn, https://sketchfab.com/3d-models/62ffe231f1664b84ae8c263a77b83e15 , CC BY 4.0.
+- "Sarcophagus of Hapmen (664-525 BC)" by nate_siddle, https://sketchfab.com/3d-models/b991224b8b83438cbc96abe60f419558 , CC BY 4.0.
+- "Aset-iri-khet-es mummy sarcophagus & cartonnage" by Virtual Museums of Małopolska, https://sketchfab.com/3d-models/9ad64e4cc1de4b719a669ef7caf6e329 , CC0.
+- "Sandstone Sphinx Statue" by artfletch, https://sketchfab.com/3d-models/0047be934a22442fa9ed9cc0a119acd2 , CC BY 4.0.
+- "Egyptian Cat Statue" by Ankledot, https://sketchfab.com/3d-models/02b0456362f9442da46d39fb34b3ee5b , CC BY 4.0.
+- "Winged Victory of Samothrace" by CosmoWenman, https://sketchfab.com/3d-models/4edd6459f2834e7ab0b395e71cee2513 , CC BY 4.0.
+- "Mercure monté sur Pégase - Louvre Museum" by Benjamin Bardou, https://sketchfab.com/3d-models/b1cd021ccf804ffc902aa3bcdd6b8079 , CC BY 4.0.
+- "Sarcophagus" by Fitzwilliam Museum, https://sketchfab.com/3d-models/6ae90150f27240d09ce2c171569128d9 , CC BY 4.0.
+- "Sphinx" by noe-3d.at, https://sketchfab.com/3d-models/d94a2dfbf413465395fde1bd17981b85 , CC0.
+- "1964.88 Armor for Man and Horse" by Cleveland Museum of Art, https://sketchfab.com/3d-models/faca2ad557f64809b598c3a646a8804f , CC0.
+- "Lowpoly PBR Knight Armour" by soidev, https://sketchfab.com/3d-models/7e8485a272784e6cb3b5bda68ff319fa , CC BY 4.0.
+- "The Parade Shield of King Erik XIV of Sweden" by The Royal Armoury (Livrustkammaren), https://sketchfab.com/3d-models/ef735474305b4d3593c9d47ebd823f13 , CC BY 4.0.
+- "Jousting Helmet" by The Royal Armoury (Livrustkammaren), https://sketchfab.com/3d-models/a4eea31d9d9441af9434a7da5ae46b54 , CC BY 4.0.
+- "Lunar Rover Toy/Model" by Cameron-Main, https://sketchfab.com/3d-models/eae9a5b20d324fe6855fd3c4b37f41b6 , CC BY 4.0.
+- "Model 9A - Blacktip Shark" by DigitalLife3D, https://sketchfab.com/3d-models/3bdfcf9c47134d4b9dc9888963622be9 , CC BY 4.0.
+- "Model 73A - Great Hammerhead Shark" by DigitalLife3D, https://sketchfab.com/3d-models/77d52f2b0e084fe7bcefbc86b920f080 , CC BY 4.0.
+- "Model 46A - Green sea turtle with shark bite" by DigitalLife3D, https://sketchfab.com/3d-models/79d10dc4aa45412ca40f7cf6f099230c , CC BY 4.0.
+- "Blue Whale - Textured" by Bohdan Lvov, https://sketchfab.com/3d-models/d24d19021c724c3a9134eebcb76b0e0f , CC BY 4.0.
+- "Space suit" by IgorSholopov, https://sketchfab.com/3d-models/bdc42075279746dab4c8b54784276a20 , CC BY 4.0.
+- "Sputnik 1" by uperesito, https://sketchfab.com/3d-models/a9ae7f57c7cf4c0ca9119cf3b6ef4c2f , CC BY 4.0.
+- "Simple Platform Trolley" by Artem P, https://sketchfab.com/3d-models/6f1e3be806074833a31cf34aa18b4d73 , CC BY 4.0.
+- "female portrait statue" by Geoffrey Marchal, https://sketchfab.com/3d-models/43ac8972cc0045f181d8601650f2b811 , CC BY 4.0.
+- Triceratops, woolly mammoth, Bell X-1, Apollo 11 command module, 1903 Wright Flyer: Smithsonian Institution, https://3d.si.edu , CC0.
+- Paintings: Cleveland Museum of Art Open Access, https://www.clevelandart.org/open-access , CC0.
+- Earth: Natural Earth, https://www.naturalearthdata.com , public domain.
+- Floors, walls, stone, wood, metal, rocks and the dawn sky: Poly Haven, https://polyhaven.com , CC0.
+
+## The burglar (burglar.glb)
+- Base body, face and rig: MakeHuman Community / MPFB, https://static.makehumancommunity.org , CC0. Clothes from the MakeHuman "toigo" and system packs, CC0, refitted and re-surfaced. Mask, cap, gloves and swag bag: original geometry.
+- Motion: CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu . "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217." Changed: retargeted, cleaned, looped, blended; some clips authored by hand.
+
+## Pictures of the above (lite/, heads/*.webp, still-*.webp)
+Taken in the game itself.
+
+## Lettering (fonts/)
+- Bowlby One by Vernon Adams and Archivo by Omnibus-Type, SIL Open Font License 1.1.
 
 ## Sounds (sfx/*.mp3)
 All CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), licence read from each archive.org item. Author: USC Cinema / Sunset Editorial sound effects collection, digitised by Craig Smith (USC); individual recordists not named. All files trimmed, filtered, level-matched and encoded to MP3, plus the edits listed.
@@ -32,7 +87,6 @@ All CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), licence read f
 - breath_loop.mp3: "R15-33-Man Out of Breath", https://archive.org/details/Red_Library_Voices_Men_1. Changed: breaths joined into a loop.
 - grunt_1.mp3, grunt_2.mp3, grunt_3.mp3: "VOXEfrt_Man Grunts_CS_USC", https://archive.org/details/SSE_Library_VOICES; "R19-16-Male Grunts", https://archive.org/details/Red_Library_Voices_Men_2. Changed: trimmed, denoised.
 - cloth_1.mp3, cloth_2.mp3, cloth_3.mp3: "R21-42-Heavy Fabric Rustling", https://archive.org/details/Red_Library_Foley_Props_2. Changed: trimmed, denoised.
-- amb_jungle.mp3: "AMBTrop_Jungle background 2_CS_USC", https://archive.org/details/SSE_Library_AMBIENCE; "R25-01-Big Jungle Ambience", https://archive.org/details/Red_Library_Ambience_3; "R01-45-Far Away Crickets", https://archive.org/details/Red_Library_Animals_Misc. Changed: layered in stereo, looped.
 - amb_cave.mp3: "G53-16-Water Drip", https://archive.org/details/GOLD_TAPE_53_54_Water; "G56-31-Light Outdoor Wind", https://archive.org/details/GOLD_TAPE_55_56_Weather-Wind. Changed: drips rearranged, computed echo added, looped.
 - wind_loop.mp3: "G56-26-Steady Blowing Wind", https://archive.org/details/GOLD_TAPE_55_56_Weather-Wind. Changed: filtered, looped.
 - river_loop.mp3: "WATRFlow_Mountain stream gurgling and splashing_CS_USC", https://archive.org/details/SSE_Library_WATER; "WATRFlow_River running fast; steady_CS_USC", https://archive.org/details/SSE_Library_WATER. Changed: layered, looped.
@@ -41,10 +95,6 @@ All CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), licence read f
 - jeep_loop.mp3: "VEHTruck_Land Rover starts drives 35 mph over grassy_CS_USC", https://archive.org/details/SSE_Library_VEHICLES. Changed: evened out, looped.
 - minecart_loop.mp3: "R29-11-Large Cart or Ore Car Roll By", https://archive.org/details/Red_Library_Carts; "TRNMisc-RAILS_Interior rail clicks steady_CS_USC", https://archive.org/details/SSE_Library_TRAINS. Changed: layered, evened out, looped.
 - plane_loop.mp3: "G02-07a-Biplane Steady Flight", https://archive.org/details/GOLD_TAPE_01_02_Aircraft-Biplanes. Changed: evened out, looped.
-- macaw_1.mp3, macaw_2.mp3, macaw_3.mp3: "BIRDTrop_McCaw parrot screams_CS_USC", https://archive.org/details/SSE_Library_BIRDS; "BIRDTrop_Cockatoo screeches_CS_USC", https://archive.org/details/SSE_Library_BIRDS. Changed: trimmed.
-- monkey_1.mp3, monkey_2.mp3: "R02-01-Excited Monkey", https://archive.org/details/Red_Library_Animals_Misc. Changed: trimmed, denoised.
-- bat_squeak_1.mp3, bat_squeak_2.mp3: "G12-02-Bats Chirping", https://archive.org/details/GOLD_TAPE_12_Animals. Changed: trimmed, denoised, pitched up.
-- wing_flap_1.mp3, wing_flap_2.mp3, wing_flap_3.mp3: "BIRDMisc-WINGS_Bird wings flapping quickly; medium size_CS_USC", https://archive.org/details/SSE_Library_BELLS. Changed: trimmed.
 - tree_creak_1.mp3, tree_creak_2.mp3: "R22-45-Big Wood Creaks", https://archive.org/details/Red_Library_Foley_Props_3. Changed: trimmed, denoised, layered.
 - tree_fall.mp3: "R22-45-Big Wood Creaks", https://archive.org/details/Red_Library_Foley_Props_3; "R27-16-Wood Splinters and Creaks", https://archive.org/details/Red_Library_Creaks; "R10-44-Footsteps in Leaves", https://archive.org/details/Red_Library_Footsteps_2; "WOODImpt_Battering ram bangs against heavy door_CS_USC", https://archive.org/details/SSE_Library_WOOD; "G24-09-Falling on Wooden or Dirt Floor with Splinters", https://archive.org/details/GOLD_TAPE_24_Body_Falls; "R22-38-Crush Leaves and Twigs", https://archive.org/details/Red_Library_Foley_Props_3. Changed: layered, slowed.
 - cue_right.mp3: "BELLHand_Glass bell; medium size_CS_USC", https://archive.org/details/SSE_Library_BELLS; "TOOLMisc_Gavel tapping & hitting_CS_USC", https://archive.org/details/SSE_Library_TOOLS. Changed: re-pitched, layered.
@@ -53,75 +103,3 @@ All CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), licence read f
 - cue_go.mp3: "TOOLMisc_Gavel tapping & hitting_CS_USC", https://archive.org/details/SSE_Library_TOOLS; "R28-55-Thumps on Large Hollow Wooden Surface", https://archive.org/details/Red_Library_Impacts; "BELLHand_Glass bell; medium size_CS_USC", https://archive.org/details/SSE_Library_BELLS. Changed: re-pitched, layered.
 - cue_escape.mp3: "R18-17-Fast Bongo Drum", https://archive.org/details/Red_Library_Music; "R28-55-Thumps on Large Hollow Wooden Surface", https://archive.org/details/Red_Library_Impacts; "R05-02-Gong Hit", https://archive.org/details/Red_Library_Music; "BELLHand_Glass bell; medium size_CS_USC", https://archive.org/details/SSE_Library_BELLS. Changed: re-pitched, layered.
 - gate_slam.mp3: "WOODImpt_Battering ram bangs against heavy door_CS_USC", https://archive.org/details/SSE_Library_WOOD; "ROCKCrsh_Heavy stone falling onto stone_CS_USC", https://archive.org/details/SSE_Library_ROCKS; "DIRTMvmt_Falling rock & dirt debris_CS_USC", https://archive.org/details/SSE_Library_DIRT_SAND. Changed: slowed, layered.
-- torch_crackle_1.mp3, torch_crackle_2.mp3, torch_crackle_3.mp3, torch_crackle_4.mp3: "R09-73-Campfire Crackle", https://archive.org/details/Red_Library_Fire. Changed: trimmed.
-
-## Open country (open/)
-- plains: "Rustig Koppie", lake: "Qwantani Late Afternoon", valley: "Drakensberg Solitary Mountain", Poly Haven HDRIs, https://polyhaven.com , CC0. Changed: turned to match the game's sun, cropped, resized.
-- ground: "Red Mud Stones", "Dry Ground Rocks", "Gravelly Sand", Poly Haven, CC0. Changed: resized.
-
-## Environment kits: jungle/, stone/, open/open.glb, open/cliff.glb, river/
-
-Boulder, ruins, temple, cave, cliff, termite mound, river rocks, tree trunks, timber, rails, bridge, windsock, hut, rope, dry grass and acacia foliage are original geometry and art made for this game. They are surfaced with the scans below.
-
-- Forest Ground 04 by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/forest_ground_04, CC0. Changed: blended into the path and verge ground sets.
-- Forest Leaves 02 by Rob Tuytel, https://polyhaven.com/a/forest_leaves_02, CC0. Changed: blended into the path and verge ground sets.
-- Forest Leaves 03 by Rob Tuytel, Dimitrios Savva, https://polyhaven.com/a/forest_leaves_03, CC0. Changed: blended into the path and verge ground sets.
-- Forest Leaves 04 by Rob Tuytel, https://polyhaven.com/a/forest_leaves_04, CC0. Changed: blended into the path and verge ground sets.
-- Mud Forest by eye-candy.xyz, https://polyhaven.com/a/mud_forest, CC0. Changed: blended into the path and verge ground sets.
-- Roots by Dario Barresi, Dimitrios Savva, https://polyhaven.com/a/roots, CC0. Changed: blended into the path and verge ground sets.
-- Mossy Rock by Rob Tuytel, https://polyhaven.com/a/mossy_rock, CC0. Changed: regraded, projected onto original stone shapes and baked.
-- Rock Face 04 by Dimitrios Savva, https://polyhaven.com/a/rock_face_04, CC0. Changed: regraded, projected onto original stone shapes and baked.
-- Rock Wall 02 by Rob Tuytel, https://polyhaven.com/a/rock_wall_02, CC0. Changed: regraded, projected onto original stone shapes and baked.
-- Rock Pitted Mossy by Dimitrios Savva, Rico Cilliers, https://polyhaven.com/a/rock_pitted_mossy, CC0. Changed: regraded, projected onto original stone shapes and baked.
-- Rock Boulder Dry by Dimitrios Savva, Rico Cilliers, https://polyhaven.com/a/rock_boulder_dry, CC0. Changed: regraded, projected onto original stone shapes and baked.
-- Rock Face 03 by Dario Barresi, Rico Cilliers, https://polyhaven.com/a/rock_face_03, CC0. Changed: regraded, projected onto original stone shapes and baked.
-- Dark Rock 02 by Amal Kumar, https://polyhaven.com/a/dark_rock_02, CC0. Changed: regraded, projected onto original stone shapes and baked.
-- Cliff Side by James Ray Cock, Jenelle van Heerden, Dario Barresi, https://polyhaven.com/a/cliff_side, CC0. Changed: regraded, projected onto original stone shapes and baked.
-- Excavated Soil Wall by Amal Kumar, https://polyhaven.com/a/excavated_soil_wall, CC0. Changed: regraded, projected onto original stone shapes and baked.
-- Chinese Hackberry Bark by Charlotte Baglioni, https://polyhaven.com/a/chinese_hackberry_bark, CC0. Changed: regraded and blended as trunk bark.
-- Japanese Camphor Bark by Charlotte Baglioni, https://polyhaven.com/a/japanese_camphor_bark, CC0. Changed: regraded and blended as trunk bark.
-- Bark Willow 02 by Charlotte Baglioni, https://polyhaven.com/a/bark_willow_02, CC0. Changed: regraded and blended as trunk bark.
-- Monastery Stone Floor by Amal Kumar, https://polyhaven.com/a/monastery_stone_floor, CC0. Changed: regraded as the temple and cave floors, puddles added.
-- Rocky Trail 02 by Amal Kumar, https://polyhaven.com/a/rocky_trail_02, CC0. Changed: regraded as the temple and cave floors, puddles added.
-- Rough Wood by Rob Tuytel, https://polyhaven.com/a/rough_wood, CC0. Changed: resized and regraded for props.
-- Rusty Metal 03 by Amal Kumar, https://polyhaven.com/a/rusty_metal_03, CC0. Changed: resized and regraded for props.
-- Thatch Roof Angled by Rob Tuytel, Dimitrios Savva, https://polyhaven.com/a/thatch_roof_angled, CC0. Changed: resized and regraded for props.
-- Worn Corrugated Iron by Jenelle van Heerden, Dimitrios Savva, https://polyhaven.com/a/worn_corrugated_iron, CC0. Changed: resized and regraded for props.
-- Anthurium Botany 01 by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/anthurium_botany_01, CC0. Changed: leaf textures repacked into one atlas, plants rebuilt.
-- Calathea Orbifolia 01 by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/calathea_orbifolia_01, CC0. Changed: leaf textures repacked into one atlas, plants rebuilt.
-- Fern 02 by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/fern_02, CC0. Changed: leaf textures repacked into one atlas, plants rebuilt.
-- Pachira Aquatica 01 by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/pachira_aquatica_01, CC0. Changed: leaf textures repacked into one atlas, plants rebuilt.
-- Weed Plant 02 by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/weed_plant_02, CC0. Changed: leaf textures repacked into one atlas, plants rebuilt.
-- Nettle Plant by Rob Tuytel, Rico Cilliers, https://polyhaven.com/a/nettle_plant, CC0. Changed: leaf textures repacked into one atlas, plants rebuilt.
-- Rock Moss Set 02 by Kless Gyzen, https://polyhaven.com/a/rock_moss_set_02, CC0. Changed: simplified, moss added, rebaked.
-- Dead Tree Trunk by Rob Tuytel, https://polyhaven.com/a/dead_tree_trunk, CC0. Changed: simplified, moss added, rebaked.
-- Lantern 01 by Rajil Jose Macatangay, https://polyhaven.com/a/Lantern_01, CC0. Changed: simplified, textures resized, some darkened.
-- Picke Dirty 01 by Dennis Halbeck, https://polyhaven.com/a/picke_dirty_01, CC0. Changed: simplified, textures resized, some darkened.
-- Barrel 03 by Serhii Khromov, https://polyhaven.com/a/barrel_03, CC0. Changed: simplified, textures resized, some darkened.
-- Metal Jerrycan by Sean Buckley, https://polyhaven.com/a/metal_jerrycan, CC0. Changed: simplified, textures resized, some darkened.
-- Wooden Crate 01 by James Ray Cock, https://polyhaven.com/a/wooden_crate_01, CC0. Changed: simplified, textures resized, some darkened.
-- Namaqualand Boulder 02 by Greg Zaal, Rico Cilliers, https://polyhaven.com/a/namaqualand_boulder_02, CC0. Changed: simplified, textures resized, some darkened.
-- Namaqualand Boulder 03 by Jenelle van Heerden, Dario Barresi, https://polyhaven.com/a/namaqualand_boulder_03, CC0. Changed: simplified, textures resized, some darkened.
-- Sunny Vondelpark by Greg Zaal, https://polyhaven.com/a/sunny_vondelpark, CC0. Changed: resized, sun clipped.
-- Moss002 by Lennart Demes (ambientCG), https://ambientcg.com/view?id=Moss002, CC0. Changed: used as the moss layer on stone and bark.
-- LeafSet022 by Lennart Demes (ambientCG), https://ambientcg.com/view?id=LeafSet022, CC0. Changed: leaves repacked into the foliage atlas.
-- LeafSet023 by Lennart Demes (ambientCG), https://ambientcg.com/view?id=LeafSet023, CC0. Changed: leaves repacked into the foliage atlas.
-- Foliage008 by Lennart Demes (ambientCG), https://ambientcg.com/view?id=Foliage008, CC0. Changed: repacked into the foliage atlas.
-
-## Explorer, second version (updates the Explorer section above)
-- Shirt and trousers are now based on `male_casualsuit01`, MakeHuman system assets (https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html), CC0. Changed: split into shirt and trousers, sleeves cut and rolled, cloth re-simulated, recoloured, dirt/sweat/pockets added, re-baked. It replaces the Elvaerwyn shirt and the Mindfront trousers, which are no longer used.
-- Motion: CMU trial 127_07 added (run) and 16_45 no longer used. CMU Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu . Changed: retargeted, joint ranges exaggerated, sped up, looped; swim kick and sit arms/legs are hand-authored.
-
-## Vehicles (vehicles/*.glb)
-Licences as recorded in the Objaverse 1.0 metadata for each Sketchfab page. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
-- jeep.glb: "Willy Jeep" by AnilkumarG, https://sketchfab.com/3d-models/b635f6d5a7a045cf9bae3cc71952cd23 , CC BY 4.0. Changed: markings, lettering and glass removed, seat, steering wheel and windscreen moved, decimated, re-unwrapped, repainted and weathered.
-- cart.glb: "Medieval Mine Cart" by BartoszWWW, https://sketchfab.com/3d-models/7bc42d73fed7479a805d06d0a50af5f7 , CC BY 4.0. Changed: tub lowered, wheels replaced with original flanged spoked wheels, grab rail and bench added, re-unwrapped, re-textured and weathered.
-- plane.glb: "Boeing Stearman PT.17" by helijah, https://sketchfab.com/3d-models/3ccea297db744ba4aee10ef3f5289bf2 , CC BY 4.0. Changed: insignia, gauges and glass removed, wingspan shortened, decimated, re-unwrapped, repainted and weathered.
-- Rust, mud and wood detail: "Rusty Metal 02", "Rust Coarse 01", "Brown Mud Dry", "Weathered Planks", Poly Haven, https://polyhaven.com , CC0.
-- Later edits to the same sources: face, brows, lips and eyes repainted; boots and trouser hems reshaped; clips sit_jeep, sit_cart and sit_plane authored on CMU 143_18; swim re-posed on CMU 126_10.
-- Mossy Forest by Greg Zaal, https://polyhaven.com/a/mossy_forest, CC0. Changed: cropped, blurred and regraded as jungle/backdrop.webp.
-
-## Mine cart, track, savanna trees and grass, second version (updates the Vehicles and Environment kits sections above)
-- cart.glb is now original geometry made for this game; the "Medieval Mine Cart" by BartoszWWW is no longer used. Surfaced with Poly Haven scans, CC0: "Rough Wood" https://polyhaven.com/a/rough_wood , "Rusty Metal 02" https://polyhaven.com/a/rusty_metal_02 , "Rust Coarse 01" https://polyhaven.com/a/rust_coarse_01 , "Brown Mud Dry" https://polyhaven.com/a/brown_mud_dry . Changed: regraded, projected, weathered and baked.
-- stone/mine.glb rail_track_a: original geometry. Ballast: "Dry River Pebbles", Poly Haven, https://polyhaven.com/a/dry_river_pebbles , CC0. Rail: "Rusty Metal 02" and "Rust Coarse 01" as above. Changed: regraded, resized.
-- open/open.glb acacia leaves: leaf scan from "Jacaranda Tree", Poly Haven, https://polyhaven.com/a/jacaranda_tree , CC0. Changed: single fronds cut out, narrowed, recoloured and collaged into sprays. Acacias, dead tree and grass clumps are original geometry and art.

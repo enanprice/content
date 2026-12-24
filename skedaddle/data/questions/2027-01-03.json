@@ -1276,35 +1276,209 @@
     "date": "2027-01-03",
     "round": 11,
     "difficulty": "hard",
-    "category": "science & body",
-    "question": "A metal in Group 1 of the periodic table",
+    "category": "nature",
+    "question": "A poisonous plant (it was hemlock that killed Socrates)",
     "answers": [
-      "lithium",
-      "sodium",
-      "potassium",
-      "rubidium",
       [
-        "caesium",
-        "cesium"
+        "Deadly nightshade",
+        "Belladonna",
+        "Nightshade"
       ],
-      "francium"
+      [
+        "Foxglove",
+        "Digitalis"
+      ],
+      [
+        "Oleander"
+      ],
+      [
+        "Castor bean",
+        "Castor oil plant",
+        "Castor",
+        "Ricin plant"
+      ],
+      [
+        "Yew"
+      ],
+      [
+        "Wolfsbane",
+        "Monkshood",
+        "Aconite"
+      ],
+      [
+        "Lily of the valley"
+      ],
+      [
+        "Daffodil",
+        "Narcissus"
+      ],
+      [
+        "Poison ivy"
+      ],
+      [
+        "Poison oak"
+      ],
+      [
+        "Poison sumac"
+      ],
+      [
+        "Laburnum"
+      ],
+      [
+        "Hydrangea"
+      ],
+      [
+        "Rhododendron"
+      ],
+      [
+        "Azalea"
+      ],
+      [
+        "Holly"
+      ],
+      [
+        "Ivy",
+        "English ivy"
+      ],
+      [
+        "Mistletoe"
+      ],
+      [
+        "Rhubarb",
+        "Rhubarb leaves"
+      ],
+      [
+        "Giant hogweed",
+        "Hogweed"
+      ],
+      [
+        "Ragwort"
+      ],
+      [
+        "Angel's trumpet",
+        "Brugmansia"
+      ],
+      [
+        "Datura",
+        "Jimsonweed",
+        "Thornapple",
+        "Jimson weed"
+      ],
+      [
+        "Autumn crocus",
+        "Colchicum"
+      ],
+      [
+        "Hyacinth"
+      ],
+      [
+        "Dieffenbachia",
+        "Dumb cane"
+      ],
+      [
+        "Philodendron"
+      ],
+      [
+        "Manchineel"
+      ],
+      [
+        "Rosary pea",
+        "Jequirity"
+      ],
+      [
+        "Suicide tree",
+        "Cerbera odollam"
+      ],
+      [
+        "Cuckoo pint",
+        "Lords and ladies",
+        "Arum"
+      ],
+      [
+        "Henbane"
+      ],
+      [
+        "Mandrake"
+      ],
+      [
+        "Larkspur",
+        "Delphinium"
+      ],
+      [
+        "Buttercup"
+      ],
+      [
+        "Bluebell"
+      ],
+      [
+        "Lily",
+        "Peace lily"
+      ],
+      [
+        "Tobacco"
+      ],
+      [
+        "Cassava"
+      ],
+      [
+        "Privet"
+      ],
+      [
+        "Hellebore"
+      ],
+      [
+        "Snowdrop"
+      ],
+      [
+        "Bittersweet nightshade",
+        "Bittersweet"
+      ],
+      [
+        "White snakeroot",
+        "Snakeroot"
+      ],
+      [
+        "Pokeweed"
+      ],
+      [
+        "Cherry laurel",
+        "Laurel"
+      ],
+      [
+        "Euphorbia",
+        "Spurge"
+      ],
+      [
+        "Iris"
+      ],
+      [
+        "Tulip"
+      ],
+      [
+        "Wisteria"
+      ],
+      [
+        "Lantana"
+      ],
+      [
+        "Sago palm",
+        "Cycad"
+      ]
     ],
     "reject": [
-      "calcium",
-      "magnesium",
-      "iron",
-      "hydrogen",
-      "helium",
-      "aluminium",
-      "copper",
-      "zinc",
-      "barium",
-      "beryllium"
+      "Hemlock",
+      "Venus flytrap",
+      "Cactus",
+      "Rose",
+      "Sunflower",
+      "Lavender",
+      "Dandelion"
     ],
-    "explanation": "Lithium, sodium, potassium, rubidium, caesium and francium.",
-    "source": "https://en.wikipedia.org/wiki/Alkali_metal",
-    "bankId": "open-metal-in-group-1-of-the-periodic-table",
-    "ease": 48
+    "explanation": "Deadly nightshade, foxglove, oleander, yew, daffodils and lily of the valley are all poisonous. Socrates was sentenced to drink hemlock in 399 BC.",
+    "source": "https://en.wikipedia.org/wiki/List_of_poisonous_plants",
+    "bankId": "open-a-poisonous-plant",
+    "ease": 52,
+    "figure": "socrates"
   },
   {
     "id": "2027-01-03-r12",

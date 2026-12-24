@@ -1,5 +1,5 @@
 // What every 3D zone is built from: one gently winding path, 56 m tiles laid end to end and leap-frogged ahead of
-// the explorer, layered photo-scanned ground, foliage that sways and lets sunlight through, instanced scenery.
+// the burglar, layered photo-scanned ground, foliage that sways and lets sunlight through, instanced scenery.
 import * as T from "./three.js";
 import { ASSETS } from "./gl-assets.js";
 
@@ -54,7 +54,7 @@ export function foliage(m, { sway = 1, glow = 0.55, height = 1 } = {}) {
 }
 
 /** Two scanned surfaces blended along the path. `dir` holds {path,verge}_{albedo,normal,arm,height}.webp; `wet` lowers the roughness. */
-export async function ground(G, { dir = "jungle/ground/", names = ["path", "verge"], height = verge, wet = 1, edge = 0, reach = 22, flat = 1.7, heights = true, scale = 2.8, shine = 0, colour = 0xffffff, carpet = null } = {}) {
+export async function ground(G, { dir, names = ["path", "verge"], height = verge, wet = 1, edge = 0, reach = 22, flat = 1.7, heights = true, scale = 2.8, shine = 0, colour = 0xffffff, carpet = null } = {}) {
   const t = n => ASSETS.tex(`${dir}${n}.webp`, { srgb: n.endsWith("albedo"), aniso: lean ? 2 : 12 });
   const [pa, pn, pr, ph, va, vn, vr, vh] = await Promise.all(names.flatMap(n => ["albedo", "normal", "arm", "height"].map(k => t(`${n}_${heights || k !== "height" ? k : "arm"}`))));
   const NX = lean ? 90 : 150, NZ = lean ? 112 : 160, WD = 44, geo = new T.PlaneGeometry(WD, LEN, NX, NZ).rotateX(-Math.PI / 2).translate(0, 0, LEN / 2);
@@ -86,19 +86,6 @@ export async function ground(G, { dir = "jungle/ground/", names = ["path", "verg
       .replace("#include <opaque_fragment>", "#include <opaque_fragment>\ngl_FragColor.a = 1. - smoothstep(.42, .16, roughnessFactor) * shine;");
   };
   G.forEach(g => { const mesh = new T.Mesh(geo, m); mesh.receiveShadow = true; g.add(mesh); });
-}
-
-/** The leaf canopy overhead, seen only through the light it lets past: it casts the dapple and the beams. */
-export function canopyShade(G, rnd) {
-  const c = document.createElement("canvas"); c.width = c.height = 1024; const x = c.getContext("2d");
-  const leaf = (px, py, s, a) => { x.save(); x.translate(px, py); x.rotate(a); x.beginPath(); x.moveTo(0, -s); x.quadraticCurveTo(s * .45, 0, 0, s); x.quadraticCurveTo(-s * .45, 0, 0, -s); x.fill(); x.restore(); };
-  x.fillStyle = "#000";
-  for (let i = 0; i < 330; i++) { const cx = rnd() * 1024, cy = rnd() * 1024; if (Math.sin(cx / 1024 * TAU * 2 + 1) + Math.sin(cy / 1024 * TAU * 3) + Math.sin((cx + cy) / 1024 * TAU) > .75) continue; const n = 8 + rnd() * 16, sp = 20 + rnd() * 44;
-    for (let j = 0; j < n; j++) { const a = rnd() * TAU, d = Math.sqrt(rnd()) * sp, s = 7 + rnd() * 13; for (const ox of [-1024, 0, 1024]) for (const oy of [-1024, 0, 1024]) leaf(cx + Math.cos(a) * d + ox, cy + Math.sin(a) * d + oy, s, a + j); } }
-  const t = new T.CanvasTexture(c); t.wrapS = t.wrapT = T.RepeatWrapping; t.repeat.set(4, 3);
-  const m = new T.MeshBasicMaterial({ map: t, alphaTest: .5, side: T.DoubleSide, colorWrite: false, depthWrite: false });
-  const geo = new T.PlaneGeometry(70, LEN).rotateX(-Math.PI / 2).translate(0, 12, LEN / 2);
-  G.forEach(g => { const mesh = new T.Mesh(geo, m); mesh.castShadow = true; g.add(mesh); });
 }
 
 /** Load named models from a kit folder; a missing one comes back null, so a zone still opens without it. */
@@ -155,21 +142,3 @@ export const mat = (x, y, z, ry, s, tilt = 0, sy = s) => new T.Matrix4().compose
 /** Pick one named piece out of a kit file. */
 export const piece = (g, n) => { const o = g && g.scene.getObjectByName(n); return o ? { scene: o } : null; };
 
-/** Loose stones along the way: small, half-buried, thickest at the edges of the path. */
-export function pebbles(G, rnd, { colour = 0x8a7a66, count = 700, height = verge, map = null } = {}) {
-  const v = new T.Vector3();
-  for (let kind = 0; kind < 3; kind++) {
-    const g = new T.SphereGeometry(1, 7, 5), p = g.attributes.position, a = rnd() * 9;
-    for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i); const k = 1 + .22 * Math.sin(v.x * 2.3 + a) + .16 * Math.sin(v.y * 3.1 - a + v.z * 2) + .06 * Math.sin(v.z * 7 + v.x * 5); p.setXYZ(i, v.x * k, v.y * k * .6, v.z * k * .8); }
-    g.computeVertexNormals();
-    const at = Array.from({ length: Math.round(count / 3) }, () => { const z = rnd() * LEN, side = rnd() < .5 ? -1 : 1, d = rnd() < .3 ? rnd() * 2 : 1.3 + Math.pow(rnd(), 1.6) * 4.2, x = pathX(z) + side * d, s = .012 + Math.pow(rnd(), 5) * .07; return mat(x, height(x, z) + s * .15, z, rnd() * TAU, s); });
-    scatter(G, { scene: new T.Mesh(g, new T.MeshStandardMaterial({ color: new T.Color(colour).multiplyScalar(.8 + kind * .2), roughness: .9, map })) }, at);
-  }
-}
-
-/** The forest beyond the forest: a soft, out-of-focus wall that moves with the camera, so no gap shows empty air. */
-export async function forestWall(root) {
-  const map = await ASSETS.tex("jungle/backdrop.webp", { srgb: true }); map.repeat.set(1.5, 1);
-  const geo = new T.CylinderGeometry(48, 48, 30, 40, 1, true, 0, Math.PI), m = new T.Mesh(geo, new T.MeshBasicMaterial({ map, side: T.BackSide }));
-  m.position.y = 12; m.frustumCulled = false; const g = new T.Group(); g.add(m); root.add(g); return g;
-}

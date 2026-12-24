@@ -1586,34 +1586,34 @@
     "date": "2027-01-06",
     "round": 15,
     "difficulty": "hard",
-    "category": "sport & games",
-    "question": "A sword used in the sport of fencing",
+    "category": "ideas & mind",
+    "question": "One of the three parts of the mind in Freud's theory",
     "answers": [
-      "foil",
       [
-        "epee",
-        "épée"
+        "Id",
+        "The id"
       ],
       [
-        "sabre",
-        "saber"
+        "Ego",
+        "The ego"
+      ],
+      [
+        "Superego",
+        "Super-ego",
+        "The superego"
       ]
     ],
     "reject": [
-      "rapier",
-      "katana",
-      "cutlass",
-      "scimitar",
-      "broadsword",
-      "lance",
-      "claymore",
-      "dagger",
-      "longsword"
+      "Unconscious",
+      "Conscious",
+      "Libido",
+      "Alter ego"
     ],
-    "explanation": "Foil, epee and sabre.",
-    "source": "https://en.wikipedia.org/wiki/Fencing",
-    "bankId": "open-sword-used-in-the-sport-of-fencing",
-    "ease": 35
+    "explanation": "The id wants it now, the superego says you mustn't, and the ego has to sort it out.",
+    "source": "https://en.wikipedia.org/wiki/Id,_ego_and_superego",
+    "bankId": "open-one-of-the-three-parts-of-the-mind-in-freud-s-theory",
+    "ease": 35,
+    "figure": "freud"
   },
   {
     "id": "2027-01-06-r16",
