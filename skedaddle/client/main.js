@@ -156,6 +156,7 @@ function toIntro(kind, round = 1) {
     start.textContent = `Continue: stage ${round}`;
     $("intro-note").textContent = "Your run is still going. The clock starts when the next stage begins.";
   }
+  nameForm(kind === "new" && game.mode === "daily");
   $("practice-start").hidden = game.mode !== "daily";
   practiceLabels();
   start.focus({ preventScroll: true });
@@ -163,8 +164,10 @@ function toIntro(kind, round = 1) {
 
 // ---------- the run ----------
 async function onStart() {
-  if (state !== S.INTRO) return;
+  if (state !== S.INTRO || $("start").disabled) return;
   audio.unlock(); setMute();
+  const name = $("name-form").hidden ? undefined : $("name-input").value.trim();
+  if (name !== undefined && name.length < 3) return nameHint(name ? "At least 3 characters." : "Put a name in first.");
   $("start").disabled = true;
   // Focus the answer box inside the tap itself: phones only open the keyboard for a user gesture.
   showPlay(true); resetAnswer(); lockAnswer();
@@ -172,7 +175,9 @@ async function onStart() {
   input.focus({ preventScroll: true });
   if (!isLit) { await Promise.race([lit, sleep(4000)]); if (!isLit) await goDrawn(); }   // never keep him waiting on the 3D
   let r;
-  try { r = await game.api.start(); } catch { return connectionLost(); }
+  try { r = await game.api.start(name); } catch { return connectionLost(); }
+  if (r.error === "bad-name" || r.error === "name-taken") { showPlay(false); $("start").disabled = false; return nameHint(r.message); }
+  if (name) try { localStorage.setItem(NAME_KEY, name); } catch { /* private mode */ }
   if (!r.run) return fatal("The run didn't start. Refresh to try again.");
   game.run = r.run;
   if (r.run.status === "crushed" || r.run.status === "escaped") return route(r.run);
@@ -537,7 +542,6 @@ function renderBoard(b) {
     list.append(li);
   }
 
-  nameForm(yday ? null : b.you);
 
   const spread = $("spread");
   spread.hidden = !b.total;
@@ -611,37 +615,20 @@ async function vote(choice) {
   renderPoll(p);
 }
 
-// Naming your run: only once today's run is finished (the server checks too), only on today's board.
-const NAME_KEY = "skedaddle-name";
-const NAME_HINT = "Goes on today's board. 3 to 16 characters. Not your full real name.";
-function nameForm(you) {
-  const form = $("name-form"), input = $("name-input");
-  form.hidden = !(you && game.mode === "daily" && game.daily.mode !== "demo");
-  if (form.hidden || document.activeElement === input || form.dataset.date === todayDate()) return;
-  form.dataset.date = todayDate();
-  let saved = "";
-  try { saved = localStorage.getItem(NAME_KEY) || ""; } catch { /* private mode */ }
-  input.value = you.named ? you.name : saved;
+// Your name goes in before the run, so everyone on the board has one. The server has the last word, and refuses before the run counts.
+const NAME_KEY = "skedaddle-name", NAME_HINT = "Not your full real name";
+function nameForm(show) {
+  $("name-form").hidden = !show;
+  if (!show) return;
+  nameHint();
+  try { $("name-input").value ||= localStorage.getItem(NAME_KEY) || ""; } catch { /* private mode */ }
 }
-$("name-form").addEventListener("submit", async e => {
-  e.preventDefault();
-  const input = $("name-input"), hint = $("name-hint"), btn = $("name-save");
-  btn.disabled = true;
-  const out = await game.daily.setName(input.value).catch(() => null);
-  btn.disabled = false;
-  if (!out || out.error) {
-    hint.textContent = (out && out.message) || "Couldn't save that. Try again.";
-    hint.classList.add("bad");
-    return;
-  }
-  hint.textContent = NAME_HINT;
-  hint.classList.remove("bad");
-  input.value = out.name || "";
-  try { out.name ? localStorage.setItem(NAME_KEY, out.name) : localStorage.removeItem(NAME_KEY); } catch { /* private mode */ }
-  toast(out.name ? `Saved. You're "${out.name}" on today's board.` : "Name cleared.");
-  input.blur();
-  loadBoard("today");
-});
+function nameHint(problem) {
+  $("name-hint").textContent = problem || NAME_HINT;
+  $("name-hint").classList.toggle("bad", Boolean(problem));
+  if (problem) $("name-input").focus();
+}
+$("name-form").addEventListener("submit", e => { e.preventDefault(); onStart(); });
 
 setInterval(() => {
   if (state === S.RESULTS && game.mode === "daily" && boardView.day === "today" && game.daily.mode === "remote" && document.visibilityState === "visible") loadBoard("today");

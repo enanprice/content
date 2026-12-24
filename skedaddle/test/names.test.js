@@ -44,6 +44,17 @@ test("a name can only go on a finished run, and then shows on the leaderboard", 
   assert.notEqual(you.name, "Enan");
 });
 
+test("a run starts under its name, and a refused name doesn't use up the day's run", () => {
+  const { service, clock } = testService();
+  assert.equal(service.start("a", "fuck").error, "bad-name");
+  assert.equal(service.state("a").run, null, "no run was used up");
+  assert.ok(service.start("a", "Enan").run);
+  assert.equal(service.start("b", "enan").error, "name-taken", "even while the first runner is still going");
+  assert.equal(service.state("b").run, null);
+  service.serve("a"); clock.t += CONFIG.TIMER_EARLY * 1000 + 5000; service.serve("a");
+  assert.equal(service.leaderboard(null, "a").you.name, "Enan");
+});
+
 test("forgetting a player deletes every one of their runs and only theirs", () => {
   const { service, clock } = testService();
   for (const P of ["a", "b"]) { service.start(P); service.serve(P); }

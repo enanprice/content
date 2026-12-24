@@ -94,6 +94,11 @@
       <div class="intro-bottom">
         <p class="intro-note" id="intro-note" role="status">Lighting the torches…</p>
         <p class="intro-yday" id="intro-yday" hidden></p>
+        <form class="name-form" id="name-form" hidden autocomplete="off">
+          <label for="name-input">Leaderboard name</label>
+          <input id="name-input" name="nick" minlength="3" maxlength="16" spellcheck="false" autocapitalize="off" enterkeyhint="go" placeholder="Pick a nickname" aria-describedby="name-hint">
+          <p class="name-hint" id="name-hint" role="status"></p>
+        </form>
         <button class="btn primary" id="start" type="button" disabled>Start</button>
         <button class="btn" id="tour" type="button" hidden>Preview the whole route</button>
         <button class="linkish" id="practice-start" type="button" hidden>Practice run (doesn't count)</button>
@@ -149,14 +154,6 @@
               <button type="button" id="board-yday" aria-pressed="false">Yesterday</button>
             </div>
           </div>
-          <form class="name-form" id="name-form" hidden autocomplete="off">
-            <label for="name-input">Put a name on your run</label>
-            <div class="name-row">
-              <input id="name-input" name="name" maxlength="16" spellcheck="false" autocapitalize="off" placeholder="Anonymous runner">
-              <button type="submit" id="name-save">Save</button>
-            </div>
-            <p class="name-hint" id="name-hint">Goes on today's board. 3 to 16 characters. Not your full real name.</p>
-          </form>
           <ol class="board-list" id="board"></ol>
           <figure class="spread" id="spread" hidden>
             <p class="beat" id="beat"></p>

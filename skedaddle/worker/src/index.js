@@ -199,7 +199,7 @@ export class Game extends DurableObject {
     if (method === "GET" && path === "/api/poll") return reply(s.poll(player));
     if (method === "POST" && path === "/api/poll") return reply(s.vote(player, (readBody() || {}).choice));
     if (method === "POST" && path === "/api/name") return reply(s.setName(player, (readBody() || {}).name));
-    if (method === "POST" && path === "/api/run/start") return reply(s.start(player));
+    if (method === "POST" && path === "/api/run/start") return reply(s.start(player, (readBody() || {}).name));
     if (method === "POST" && path === "/api/run/serve") return reply(s.serve(player));
     if (method === "POST" && path === "/api/run/answer") {
       if (!this.answerLimit(player)) return send(429, { error: "slow-down" }, headers);

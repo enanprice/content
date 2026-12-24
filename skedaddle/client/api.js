@@ -44,13 +44,12 @@ function remote(base = "") {
     mode: "remote",
     answersPage: Boolean(base),
     session: () => call("GET", "api/session"),
-    start: () => call("POST", "api/run/start", {}),
+    start: name => call("POST", "api/run/start", { name }),
     serve: () => call("POST", "api/run/serve", {}),
     answer: body => call("POST", "api/run/answer", body),
     state: () => call("GET", "api/run/state"),
     leaderboard: date => call("GET", "api/leaderboard" + (date ? `?date=${encodeURIComponent(date)}` : "")),
     stats: () => call("GET", "api/stats"),
-    setName: name => call("POST", "api/name", { name }),
     poll: () => call("GET", "api/poll"),
     vote: choice => call("POST", "api/poll", { choice }),
     practicePool: async () => (await call("GET", "api/practice")).questions || []
@@ -68,13 +67,12 @@ function local(service, playerId, extra) {
   const wrap = fn => async (...a) => clone(fn(...a));
   return {
     session: wrap(() => service.session(playerId)),
-    start: wrap(() => service.start(playerId)),
+    start: wrap(name => service.start(playerId, name)),
     serve: wrap(() => service.serve(playerId)),
     answer: wrap(body => service.answer(playerId, body)),
     state: wrap(() => service.state(playerId)),
     leaderboard: wrap(date => service.leaderboard(date || null, playerId)),
     stats: wrap(() => service.stats(playerId)),
-    setName: wrap(name => service.setName(playerId, name)),
     poll: wrap(() => service.poll(playerId)),
     vote: wrap(choice => service.vote(playerId, choice)),
     ...extra
