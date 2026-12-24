@@ -17,7 +17,7 @@ function ruin(G, rnd, ruins) {
 /** `bank` pushes the far side back (for a river); then nothing grows on the near side either. */
 export function plant(G, rnd, { plants, trunks, rocks, log }, phone, { heightAt = verge, bank = 0 } = {}) {
   if (!plants) return;
-  const lots = {}, dens = phone ? .6 : 1;
+  const lots = {}, dens = phone ? .45 : 1;
   const near = (x, z) => bank && x < pathX(z);
   const put = (n, x, z, s, tilt = 0, dy = 0) => near(x, z) || (lots[n] ||= []).push(mat(x, heightAt(x, z) + dy, z, rnd() * TAU, s, tilt));
   const pick = a => a[Math.floor(rnd() * a.length)], R = (a, b) => a + rnd() * (b - a);

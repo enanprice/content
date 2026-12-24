@@ -794,6 +794,13 @@ async function loadSession() {
 // ---------- frame loop ----------
 let last = performance.now(), nextTick = 0, slow = 0, crawl = 0, crawled = 0, frames = 0, spent = 0;
 const watchSpeed = !/[?&]trace\b/.test(location.search);   // the render tools run without a graphics card
+// ?fps shows how fast this device is drawing, for tracking down lag on phones we can't test.
+const meter = /[?&]fps\b/.test(location.search) && Object.assign(document.body.appendChild(document.createElement("pre")), { style: "position:fixed;left:8px;top:45%;z-index:99;margin:0;padding:6px;background:#000c;color:#7f7;font:12px monospace;pointer-events:none", n: 0, t: 0, worst: 0, js: 0 });
+function measure(raw, js) {
+  const m = meter; m.n++; m.t += raw; m.js += js; m.worst = Math.max(m.worst, raw); if (m.t < 1) return;
+  m.textContent = `${Math.round(m.n / m.t)} fps\nworst ${Math.round(m.worst * 1000)} ms\ncode ${(m.js / m.n).toFixed(1)} ms\n${$("scene").width}x${$("scene").height} ${flat ? "drawn" : "3D"}\n${scene.zoneFor(game.q ? game.q.round : 1).id}`;
+  m.n = m.t = m.worst = m.js = 0;
+}
 function frame(now) {
   const raw = (now - last) / 1000;
   const dt = Math.min(0.05, raw);
@@ -801,8 +808,8 @@ function frame(now) {
   // If the device can't keep up (a third of frames dropped), render the scene at a lower scale.
   if (document.visibilityState === "visible" && raw < 3 && state !== S.LOADING) { frames++; spent += raw; if (raw > 0.021) slow++; if (raw > 0.05) { crawl++; crawled += raw; } }
   const crawling = crawl >= 12 && crawled > 2;   // two whole seconds under 20 frames a second
-  if (frames >= 120 || crawling) {
-    if (slow > 40 || crawling) {
+  if (frames >= 45 || crawling) {
+    if (slow > 15 || crawling) {
       if (scene.degrade(spent / frames)) measureStage();
       else if (crawling && !flat && watchSpeed) {   // at the lowest scale and still crawling: the drawn version from now on
         try { localStorage.setItem(FLAT_KEY, "1"); if (state === S.INTRO) location.reload(); } catch { /* private mode: stay in 3D */ }
@@ -841,6 +848,7 @@ function frame(now) {
   for (let left = Math.min(0.5, raw); left > 0.001; left -= 0.05) scene.update(Math.min(0.05, left));
   scene.draw();
   audio.ambient(state === S.RESULTS ? 0 : dt);
+  if (meter) measure(raw, performance.now() - now);
   requestAnimationFrame(frame);
 }
 

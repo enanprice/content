@@ -34,7 +34,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   renderer.toneMapping = T.NoToneMapping; renderer.outputColorSpace = T.LinearSRGBColorSpace;
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFShadowMap;
   const scene = new T.Scene(), camera = new T.PerspectiveCamera(38, 1, 0.15, 160);
-  const post = createPost(renderer, phone && !q.has("high") ? { samples: 2, steps: 10, aoSamples: 6, taps: 5, lens: 8, motion: !reduced } : { samples: 4, steps: 22, aoSamples: 12, motion: !reduced });
+  const post = createPost(renderer, phone && !q.has("high") ? { samples: 0, steps: 10, aoSamples: 6, taps: 5, lens: 8, motion: !reduced } : { samples: 4, steps: 22, aoSamples: 12, motion: !reduced });
 
   // ---- light: one sun, ahead of him and a little beyond, so it lights his face, rims the boulder and rakes the ground ----
   const SUN = new T.Vector3(), sun = new T.DirectionalLight();
@@ -59,7 +59,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (w.mirror) { w.mirror.envMap = w.env; w.mirror.envMapIntensity = 2.6; }
   }
   let W = 390, H = 664, floorY = 520, rh = 190, dpr = 1, maxDpr = q.has("dpr") ? +q.get("dpr") : 1.5, room = 0;
-  const BUDGET = phone ? 0.8e6 : 2.2e6;   // most pixels to draw per frame, however big the screen
+  const BUDGET = phone ? 0.6e6 : 2.2e6;   // most pixels to draw per frame, however big the screen
   let onEvent = () => {}, world = null, creatures = null, ready = false, contextLost = false;
   const st = { t: 0, z: 0, v: 0, vT: 0, vEase: 3, round: 1, frac: 1, b: { gap: TOUCH + REACH, mode: "hold", y: 0, vy: 0, roll: 0 }, impulse: 0, shake: 0, fade: 0, fadeTo: 0, fadeSpeed: 2, lift: 0, crane: 0, craneT: 0, fov: 0, jump: 0 };
   const timers = [];
@@ -78,7 +78,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     resize();
     cast = Promise.all([ASSETS.glb("jungle/boulder.glb"), runner.load()]).then(([rock]) => { rock.scene.scale.setScalar(R); rock.scene.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); boulder.add(rock.scene); });
     const [w] = await Promise.all([worlds.load(ZONES[zoneIndex(st.round)].id), cast]);
-    enter(w); update(0);
+    enter(w); update(0); draw();   // the first picture is the slow one: get it over with behind the loading note
     ready = true; ahead();
     if (!reduced) createCreatures(scene, { pathX, heightAt }).then(c => { creatures = c; }).catch(() => {});   // the animals can turn up late
   }

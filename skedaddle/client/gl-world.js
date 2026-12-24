@@ -3,6 +3,13 @@
 import * as T from "./three.js";
 import { ASSETS } from "./gl-assets.js";
 
+/** Phones and tablets: the same picture with fewer texture reads per pixel, which is where nearly all of their frame goes. */
+export const lean = matchMedia("(pointer: coarse)").matches;
+if (lean) {   // one soft-edged shadow read instead of five
+  const k = "shadowmap_pars_fragment", five = /shadow = \(\s*texture\( shadowMap, vec3\( shadowCoord\.xy \+ vogelDiskSample\( 0, 5[\s\S]*?\) \* 0\.2;/;
+  T.ShaderChunk[k] = T.ShaderChunk[k].replace(five, "shadow = texture( shadowMap, shadowCoord.xyz );");
+}
+
 export const LEN = 56, TAU = Math.PI * 2;
 export const ss = (a, b, x) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
 /** The path winds gently; it repeats every tile so the ends always meet. */
@@ -23,7 +30,7 @@ export const wind = { value: 0 };
 export const touch = { ball: { value: new T.Vector4(0, 0, 0, 1) }, feet: { value: new T.Vector3() }, soles: { value: [new T.Vector3(0, 9), new T.Vector3(0, 9)] }, lamp: { value: new T.Vector4(0, 1, 0, 0) } };   // lamp: the nearest fire, and how strongly it throws his shadow
 /** Sway in the wind, and glow when the sun is behind the leaf. */
 export function foliage(m, { sway = 1, glow = 0.55, height = 1 } = {}) {
-  m.side = T.DoubleSide; m.transparent = false; m.alphaTest = m.alphaTest || 0.4; m.alphaToCoverage = true;
+  m.side = T.DoubleSide; m.transparent = false; m.alphaTest = m.alphaTest || 0.4; m.alphaToCoverage = !lean;
   const vert = s => { s.uniforms.wind = wind; s.vertexShader = "uniform float wind;\n" + s.vertexShader.replace("#include <begin_vertex>", `#include <begin_vertex>
     { vec3 o = vec3(0.); 
       #ifdef USE_INSTANCING
@@ -48,7 +55,7 @@ export function foliage(m, { sway = 1, glow = 0.55, height = 1 } = {}) {
 
 /** Two scanned surfaces blended along the path. `dir` holds {path,verge}_{albedo,normal,arm,height}.webp; `wet` lowers the roughness. */
 export async function ground(G, { dir = "jungle/ground/", names = ["path", "verge"], height = verge, wet = 1, edge = 0, reach = 22, flat = 1.7, heights = true, scale = 2.8, shine = 0 } = {}) {
-  const t = n => ASSETS.tex(`${dir}${n}.webp`, { srgb: n.endsWith("albedo"), aniso: 12 });
+  const t = n => ASSETS.tex(`${dir}${n}.webp`, { srgb: n.endsWith("albedo"), aniso: lean ? 2 : 12 });
   const [pa, pn, pr, ph, va, vn, vr, vh] = await Promise.all(names.flatMap(n => ["albedo", "normal", "arm", "height"].map(k => t(`${n}_${heights || k !== "height" ? k : "arm"}`))));
   const NX = 150, NZ = 160, WD = 44, geo = new T.PlaneGeometry(WD, LEN, NX, NZ).rotateX(-Math.PI / 2).translate(0, 0, LEN / 2);
   const p = geo.attributes.position, mask = new Float32Array(p.count), uv = geo.attributes.uv;
@@ -68,7 +75,7 @@ export async function ground(G, { dir = "jungle/ground/", names = ["path", "verg
         vec2 g2 = mat2(.8, -.6, .6, .8) * vG * .37 + .31;
         float big = texture2D(ph, vG * .11).r, hp = texture2D(ph, vG).r, hv = texture2D(vh, vG).r;
         gK = smoothstep(-.12, .12, (vMask - .5) * 1.5 + (hv - hp) * .55);
-        vec3 aP = mix(texture2D(map, vG).rgb, texture2D(map, g2).rgb, smoothstep(.35, .65, big) * .6), aV = mix(texture2D(va, vG).rgb, texture2D(va, g2).rgb, smoothstep(.4, .7, big) * .5);
+        vec3 aP = ${lean ? "texture2D(map, vG).rgb, aV = texture2D(va, vG).rgb" : "mix(texture2D(map, vG).rgb, texture2D(map, g2).rgb, smoothstep(.35, .65, big) * .6), aV = mix(texture2D(va, vG).rgb, texture2D(va, g2).rgb, smoothstep(.4, .7, big) * .5)"};
         diffuseColor.rgb *= mix(aP, aV, gK) * mix(.82, 1.12, texture2D(vh, vG * .043).r);
         gArm = mix(texture2D(roughnessMap, vG).rgb, texture2D(vr, vG).rgb, gK);`)
       .replace("#include <roughnessmap_fragment>", "float roughnessFactor = clamp(gArm.g * mix(.92, 1.05, big) * roughness, .06, 1.);")
@@ -136,7 +143,8 @@ export function scatter(G, gltf, mats, { leafy = null, cast = true, receive = tr
     if (!o.geometry.boundingSphere) o.geometry.computeBoundingSphere();
     const { center, radius } = o.geometry.boundingSphere;
     mats.forEach((m, i) => { m4.multiplyMatrices(m, o.matrixWorld).toArray(at, i * 16); v.copy(center).applyMatrix4(m4).toArray(ball, i * 4); ball[i * 4 + 3] = radius * m4.getMaxScaleOnAxis(); });
-    im.instanceMatrix.setUsage(T.DynamicDrawUsage); im.castShadow = cast; im.receiveShadow = receive; im.frustumCulled = false; im.count = 0; G.root.add(im); G.lots.push({ im, at, ball, z: NaN });
+    im.instanceMatrix.setUsage(T.DynamicDrawUsage); im.castShadow = cast; im.receiveShadow = receive; im.frustumCulled = false; im.count = 0; im.renderOrder = leafy ? 1 : 0;   // solid things first: they hide leaves that then cost nothing
+    G.root.add(im); G.lots.push({ im, at, ball, z: NaN });
   });
 }
 export const mat = (x, y, z, ry, s, tilt = 0, sy = s) => new T.Matrix4().compose(new T.Vector3(x, y, z), new T.Quaternion().setFromEuler(new T.Euler(tilt, ry, tilt * .6)), new T.Vector3(s, sy, s));
