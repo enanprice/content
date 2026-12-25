@@ -9,16 +9,16 @@ import { buildDino, buildEgypt, buildStatues, buildAquarium, buildSpace, buildAr
 
 /** sun: [direction, colour, strength]; haze: air colour; density: how thick the beams are. speed is m/s. */
 /** The museum at night: moonlight through the skylights, lamps for the rest. room: [light from above, light from below]. */
-const NIGHT = { sun: [[0.24, 0.64, 0.58], [0.60, 0.78, 1], 15], bounce: [[1, 0.78, 0.55], 1.7], haze: [0.05, 0.065, 0.09], density: 0.010, beams: 26, exposure: 1.15, env: 1, sky: null, skyGain: 1, skyBlur: 0, rim: 0.7, motes: 0.6, dust: [0.55, 0.55, 0.56], clods: 0x8d8a84, room: [[0.40, 0.44, 0.54], [0.34, 0.27, 0.21]] };
+const NIGHT = { sun: [[0.24, 0.64, 0.58], [0.60, 0.78, 1], 15], bounce: [[1, 0.78, 0.55], 1.7], haze: [0.026, 0.034, 0.05], density: 0.0062, beams: 27, exposure: 1.22, env: .86, sky: null, skyGain: 1, skyBlur: 0, rim: 0.7, motes: 0.6, dust: [0.55, 0.55, 0.56], clods: 0x8d8a84, room: [[0.40, 0.44, 0.54], [0.34, 0.27, 0.21]] };
 export const LOOKS = {
   dino: { ...NIGHT, build: buildDino, speed: 6.8, clods: 0x9a7a5c },
-  egypt: { ...NIGHT, build: buildEgypt, speed: 6.8, sun: [NIGHT.sun[0], [0.62, 0.78, 1], 12], haze: [0.075, 0.055, 0.04], room: [[0.40, 0.38, 0.40], [0.36, 0.24, 0.14]], clods: 0x7a5c40 },
-  statues: { ...NIGHT, build: buildStatues, speed: 6.8, sun: [NIGHT.sun[0], [0.62, 0.80, 1], 19], haze: [0.06, 0.08, 0.11], room: [[0.46, 0.54, 0.64], [0.34, 0.33, 0.32]], clods: 0xb9b2a4 },
-  aquarium: { ...NIGHT, build: buildAquarium, ride: "swim", speed: 2.7, sun: [[0.20, 0.86, 0.36], [0.62, 1, 0.94], 9], bounce: [[0.55, 0.95, 0.90], 2.6], haze: [0.004, 0.050, 0.075], density: 0.016, beams: 5, exposure: 1.0, room: [[0.16, 0.50, 0.60], [0.05, 0.16, 0.18]], rim: 1, motes: 1.4, dust: [0.42, 0.55, 0.50], clods: 0x9a8a66, water: true },
+  egypt: { ...NIGHT, build: buildEgypt, speed: 6.8, sun: [NIGHT.sun[0], [0.62, 0.78, 1], 12], haze: [0.04, 0.028, 0.02], room: [[0.40, 0.38, 0.40], [0.36, 0.24, 0.14]], clods: 0x7a5c40 },
+  statues: { ...NIGHT, build: buildStatues, speed: 6.8, sun: [NIGHT.sun[0], [0.62, 0.80, 1], 14], haze: [0.03, 0.04, 0.058], room: [[0.46, 0.54, 0.64], [0.34, 0.33, 0.32]], clods: 0xb9b2a4 },
+  aquarium: { ...NIGHT, build: buildAquarium, ride: "swim", speed: 2.7, sun: [[0.20, 0.86, 0.36], [0.62, 1, 0.94], 9], bounce: [[0.55, 0.95, 0.90], 2.6], haze: [0.003, 0.034, 0.055], density: 0.0105, beams: 5.5, exposure: 1.0, room: [[0.16, 0.50, 0.60], [0.05, 0.16, 0.18]], rim: 1, motes: 1.4, dust: [0.42, 0.55, 0.50], clods: 0x9a8a66, water: true },
   space: { ...NIGHT, build: buildSpace, ride: "buggy", speed: 14, sun: [[0.24, 0.50, 0.58], [1, 0.97, 0.90], 13], bounce: [[0.62, 0.74, 1], 2.0], haze: [0.03, 0.035, 0.05], density: 0.0016, beams: 6, exposure: 1.05, room: [[0.16, 0.18, 0.24], [0.26, 0.25, 0.24]], rim: 1, motes: 0, dust: [0.62, 0.60, 0.57], clods: 0x6c6963 },
-  armoury: { ...NIGHT, build: buildArmoury, speed: 6.8, sun: [NIGHT.sun[0], [0.62, 0.78, 1], 13], haze: [0.075, 0.055, 0.045], room: [[0.42, 0.36, 0.34], [0.36, 0.22, 0.14]], clods: 0x6a4426 },
-  stores: { ...NIGHT, build: buildStores, ride: "trolley", speed: 11, sun: [NIGHT.sun[0], [0.70, 0.84, 1], 12], haze: [0.055, 0.07, 0.065], room: [[0.46, 0.52, 0.50], [0.30, 0.29, 0.27]], bounce: [[0.85, 1, 0.90], 1.8], clods: 0x77756f },
-  roof: { ...NIGHT, build: buildRoof, ride: "flyer", speed: 15, sky: "museum/dawn.hdr", skyBlur: 0.3, sun: [[0.24, 0.24, 0.58], [1, 0.62, 0.32], 19], haze: [0.70, 0.46, 0.34], density: 0.0014, beams: 14, exposure: 1.0, env: 0.9, bounce: [[1, 0.82, 0.70], 2.8], motes: 0, dust: [0.95, 0.78, 0.62], clods: 0x5a5650 }
+  armoury: { ...NIGHT, build: buildArmoury, speed: 6.8, sun: [NIGHT.sun[0], [0.62, 0.78, 1], 13], haze: [0.04, 0.028, 0.022], room: [[0.42, 0.36, 0.34], [0.36, 0.22, 0.14]], clods: 0x6a4426 },
+  stores: { ...NIGHT, build: buildStores, ride: "trolley", speed: 11, sun: [NIGHT.sun[0], [0.70, 0.84, 1], 12], haze: [0.028, 0.036, 0.033], room: [[0.46, 0.52, 0.50], [0.30, 0.29, 0.27]], bounce: [[0.85, 1, 0.90], 1.8], clods: 0x77756f },
+  roof: { ...NIGHT, build: buildRoof, ride: "flyer", speed: 15, sky: "museum/dawn.hdr", skyBlur: 0.3, sun: [[0.24, 0.24, 0.58], [1, 0.66, 0.40], 12], haze: [0.70, 0.46, 0.34], density: 0.0010, beams: 7, exposure: .96, env: 0.85, rim: 1.3, bounce: [[1, 0.86, 0.76], 2.6], motes: 0, dust: [0.95, 0.78, 0.62], clods: 0x5a5650 }
 };
 export const lookFor = id => LOOKS[id] || LOOKS.dino;
 

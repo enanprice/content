@@ -46,11 +46,8 @@ body.keys #scene { top: var(--app-top, 0px); bottom: auto; height: var(--app-h, 
 .map-label { font: 800 11px var(--font-display); letter-spacing: .14em; text-transform: uppercase; opacity: .8; }
 .map-count { font: 900 22px/1 var(--font-display); }
 .map-of { font-size: 14px; opacity: .75; }
-.trail { grid-column: 1 / -1; width: 120px; height: 18px; margin-top: 2px; }
-.trail circle { fill: none; stroke: var(--ink); stroke-width: 1.2; opacity: .55; }
-.trail circle.done { fill: var(--ink); opacity: .85; }
-.trail path.route { fill: none; stroke: var(--ink); stroke-width: .8; stroke-dasharray: 2 2; opacity: .5; }
-.trail .x { stroke: #a2241a; stroke-width: 2; stroke-linecap: round; }
+.trail { grid-column: 1 / -1; width: 120px; height: 8px; margin-top: 5px; }
+.trail rect { fill: rgba(20,26,44,.16); } .trail .done { fill: var(--brass-lo); } .trail .here { fill: var(--red-ink); }
 .map.advance { animation: tear .55s cubic-bezier(.2,.8,.3,1.3); }
 @keyframes tear { 0% { transform: rotate(-1.5deg); } 30% { transform: rotate(3deg) translateY(-3px) scale(1.06); } 100% { transform: rotate(-1.5deg); } }
 
@@ -494,7 +491,7 @@ body.late .plaque::before { box-shadow: 0 0 0 1.5px rgba(255,123,97,.8), 0 0 34p
 .map { clip-path: none; transform: none; filter: none; border-radius: 6px; margin: 4px 0 0; background: var(--paper-bg); box-shadow: var(--frame); }
 @keyframes tear { 0% { transform: none; } 30% { transform: translateY(-3px) scale(1.06); } 100% { transform: none; } }
 
-/* The answer bar: a wooden tray holding a sunken slot and a bronze Go plate. */
+/* The answer bar: a tray holding a sunken slot and the red Go sign. */
 .answer-row { padding: 7px; gap: 7px; border-radius: 8px; background: var(--paper-bg); box-shadow: var(--frame); }
 .answer-input { border: 1px solid rgba(20,26,44,.35); border-radius: 5px; color: var(--ink); background: #fff; box-shadow: none; }
 .answer-input::placeholder { color: #6b6d7a; }
@@ -592,3 +589,63 @@ body.keys .intro-top { display: none; }
   .intro .tagline, .intro .chart-kicker, .intro-note, .intro-yday { display: none; }
   .intro .logo { margin: 0; } .intro-top { width: min(300px, 50%); margin: 0 auto; } .intro-bottom { margin-top: 6px; }
 }
+
+/* ======================================================================================
+   Museum fittings: everything you touch is an enamel sign in a brass frame, everything you
+   read is a label held on by four brass screws. All drawn in CSS, so it stays sharp.
+   ====================================================================================== */
+:root {
+  --rim: linear-gradient(145deg, #f6dc98 0%, #c2923a 22%, #8a6122 48%, #e4bd68 72%, #7a5520 100%);
+  --screw: radial-gradient(circle at 38% 32%, #fff3cf 0 12%, #d9ae58 34%, #8a6122 68%, rgba(60,38,8,.55) 78%, transparent 84%);
+  --card-shade: 0 0 0 1px rgba(92,66,24,.55), 0 1px 0 1px #fff8e6 inset, 0 2px 0 1px rgba(72,50,18,.55), 0 14px 30px rgba(0,0,0,.42);
+  --press: .09s cubic-bezier(.3,0,.2,1);
+}
+/* Labels */
+.plaque::before, .chart::before, .sheet::before { border-radius: 5px; box-shadow: var(--card-shade), inset 0 0 0 5px rgba(255,255,255,.35), inset 0 0 0 6px rgba(122,85,32,.28);
+  background: var(--screw) 10px 10px / 8px 8px no-repeat, var(--screw) calc(100% - 10px) 10px / 8px 8px no-repeat, var(--screw) 10px calc(100% - 10px) / 8px 8px no-repeat, var(--screw) calc(100% - 10px) calc(100% - 10px) / 8px 8px no-repeat, linear-gradient(178deg, #fdfaf1, #f3ecdb 55%, #ebe2cd); }
+.map, .answer-row, .intro-bottom > .name-form { border-radius: 7px; background: linear-gradient(178deg, #fdfaf1, #ebe2cd); box-shadow: var(--card-shade); }
+.q-text { letter-spacing: -.005em; text-wrap: balance; }
+.plaque .q-meta::after { content: ""; display: block; width: 34px; height: 2px; margin: 6px auto 0; border-radius: 1px; background: var(--rim); }
+body.tight .plaque .q-meta::after { display: none; }
+
+/* Slots you type into: cut into the card */
+.answer-input, .name-form input { border: 1px solid #a99a78; border-radius: 5px; background: linear-gradient(180deg, #f3eee1, #fffefa 9px); box-shadow: inset 0 2px 3px rgba(70,50,20,.28), 0 1px 0 #fff; transition: box-shadow .15s, border-color .15s; }
+.answer-input:focus, .name-form input:focus { border-color: #7a5520; box-shadow: inset 0 2px 3px rgba(70,50,20,.2), 0 0 0 2px #d9ae58, 0 0 0 3px rgba(72,50,18,.6); }
+
+/* Red enamel: the one thing to press */
+.answer-go, .btn.primary { position: relative; border: 3px solid transparent; border-radius: 9px; text-shadow: 0 -1px 0 rgba(90,8,0,.55), 0 1px 0 rgba(255,255,255,.12);
+  background: radial-gradient(120% 70% at 50% 0%, rgba(255,214,190,.42), transparent 60%) padding-box, linear-gradient(180deg, #dc3a26, #c02616 58%, #a31b0d) padding-box, var(--rim) border-box;
+  box-shadow: inset 0 0 0 1px rgba(80,8,0,.55), inset 0 -3px 5px rgba(80,6,0,.35), 0 0 0 1px rgba(52,34,8,.75), 0 4px 0 #5d4016, 0 5px 0 1px rgba(40,26,6,.8), 0 13px 20px rgba(0,0,0,.4);
+  transition: transform var(--press), box-shadow var(--press), filter .15s; touch-action: manipulation; }
+.answer-go:active, .btn.primary:active:not(:disabled) { transform: translateY(4px); box-shadow: inset 0 0 0 1px rgba(80,8,0,.6), inset 0 3px 7px rgba(70,4,0,.5), 0 0 0 1px rgba(52,34,8,.75), 0 1px 0 #5d4016, 0 3px 7px rgba(0,0,0,.4); }
+.answer-go { min-height: 52px; margin-bottom: 4px; } .answer-input { min-height: 54px; }
+.btn.primary { min-height: 62px; }
+#start:focus-visible { outline: 2px solid rgba(255,233,168,.6); outline-offset: 2px; border-radius: 9px; }
+.btn:focus-visible:not(#start), .answer-go:focus-visible, .linkish:focus-visible, .icon-btn:focus-visible { outline: 3px solid #ffe9a8; outline-offset: 3px; }
+
+/* Navy enamel: everything else */
+.btn:not(.primary), .intro-bottom .linkish, .results .linkish { border: 2px solid transparent; border-radius: 8px; color: #f8f1df; text-shadow: 0 1px 0 rgba(0,0,0,.5);
+  background: radial-gradient(130% 80% at 50% 0%, rgba(150,175,230,.24), transparent 62%) padding-box, linear-gradient(180deg, #24305a, #161f3b) padding-box, var(--rim) border-box;
+  box-shadow: inset 0 0 0 1px rgba(4,8,22,.6), 0 0 0 1px rgba(40,26,6,.7), 0 3px 0 rgba(58,40,14,.95), 0 7px 12px rgba(0,0,0,.35); transition: transform var(--press), box-shadow var(--press); touch-action: manipulation; }
+.btn:not(.primary):active:not(:disabled), .intro-bottom .linkish:active, .results .linkish:active { transform: translateY(2px); box-shadow: inset 0 2px 5px rgba(0,0,0,.5), 0 0 0 1px rgba(40,26,6,.7), 0 1px 0 rgba(58,40,14,.95); }
+.intro-bottom .linkish { min-height: 44px; gap: 8px; }
+.intro-bottom .linkish::before { content: ""; flex: none; width: 17px; height: 17px; background: #e4bd68; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+#practice-start { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 12a8 8 0 1 1-2.6-5.9M20 3v5h-5'/%3E%3C/svg%3E"); }
+.intro-bottom a[href="about.html"] { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 9a4 4 0 1 1 5.5 3.7c-1 .5-1.5 1.200-1.500 2.300M12 19.500v.1'/%3E%3C/svg%3E"); }
+.intro-bottom .privacy-link { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 11h12v9H6zM8.500 11V7.500a3.500 3.500 0 0 1 7 0V11'/%3E%3C/svg%3E"); }
+
+/* The clock and the sound switch: ivory faces in turned brass */
+.timer, .icon-btn { border: 4px solid transparent; background: radial-gradient(circle at 50% 30%, #fffdf6, #ece3ce 78%) padding-box, var(--rim) border-box;
+  box-shadow: inset 0 0 0 1px rgba(80,56,18,.55), inset 0 3px 5px rgba(80,56,18,.25), 0 0 0 1px rgba(40,26,6,.75), 0 5px 12px rgba(0,0,0,.45); }
+.timer { width: 72px; height: 72px; }
+.timer::before { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: repeating-conic-gradient(from -1.5deg, rgba(20,26,44,.55) 0 3deg, transparent 3deg 30deg); -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px)); mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px)); }
+.timer-ring { inset: 1px; }
+.timer span { font-size: 27px; margin-top: 7px; } .timer small { font-size: 8px; font-weight: 700; margin-top: -7px; }
+.icon-btn { border-width: 3px; transition: transform var(--press); touch-action: manipulation; } .icon-btn:active { transform: scale(.93); }
+.badge { border: 1.5px solid transparent; border-radius: 6px; background: linear-gradient(180deg, #8f2c1a, #6d1c0e) padding-box, var(--rim) border-box; box-shadow: 0 2px 5px rgba(0,0,0,.4); }
+
+/* Results: the tallies are set into the card */
+.r-score > div { border: 1px solid rgba(122,85,32,.4); border-radius: 6px; background: linear-gradient(180deg, #e6dcc4, #f4eddc 10px); box-shadow: inset 0 2px 3px rgba(70,50,20,.2), 0 1px 0 #fff; }
+.board-tabs { border-radius: 7px; box-shadow: inset 0 1px 3px rgba(70,50,20,.3); } .board-tabs button { border-radius: 5px; }
+.board-list li, .poll, .poll-row, .spread, .sharebox, .tip-link { border-radius: 6px; }
+.route-map { filter: drop-shadow(0 1px 0 #fff); }

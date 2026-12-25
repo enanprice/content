@@ -11,6 +11,7 @@ import { ZONES, WIPES, zoneIndex } from "./zones.js";
 import { ASSETS } from "./gl-assets.js";
 import { createSleigh } from "./gl-sleigh.js";
 import { createClue } from "./gl-clue.js";
+import { rollHead, spring } from "./motion.js";
 import { festive } from "./festive.js";
 import { londonDate } from "../shared/date.js";
 import { figureFor } from "../shared/figures.js";
@@ -19,9 +20,10 @@ const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const smooth = k => k * k * (3 - 2 * k);
 const damp = (a, b, k, dt) => a + (b - a) * (1 - Math.exp(-k * dt));
 const R = 1.6;                        // the head: half its size, on average. How it really rolls comes from its outline (see head())
-const G = 12, STAND = 1.4, EDGE = .8, BASE = .45;    // gravity for it; how high the neck is, half its depth, and the height of the base
+const STAND = 1.4, EDGE = .8, BASE = .45;    // how high the neck is, half its depth, and the height of the base
 const TOUCH = R + 0.42, REACH = 5.2;   // gap between the centres when caught, and the extra at full time
 const HURRY = 1.32;                   // how much faster he goes right after a correct answer
+const SPARE_KEY = "skedaddle-detail";   // how many pixels this device draws comfortably, as a share of the usual
 const STATE = { idle: "idle", ready: "ready", run: "run", sprint: "sprint", escape: "cheer", crushed: "fall" };
 
 export function supported() {
@@ -38,7 +40,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   renderer.toneMapping = T.NoToneMapping; renderer.outputColorSpace = T.LinearSRGBColorSpace;
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFShadowMap;
   const scene = new T.Scene(), camera = new T.PerspectiveCamera(38, 1, 0.15, 160);
-  const post = createPost(renderer, phone && !q.has("high") ? { samples: 0, steps: 10, aoSamples: 6, taps: 5, lens: 8, motion: !reduced } : { samples: 4, steps: 22, aoSamples: 12, motion: !reduced });
+  const post = createPost(renderer, phone && !q.has("high") ? { samples: 0, steps: 10, aoSamples: 6, taps: 6, lens: 8, hops: 13, motion: !reduced } : { samples: 4, steps: 22, aoSamples: 12, motion: !reduced });
 
   // ---- light: one sun, ahead of him and a little beyond, so it lights his face, rims the boulder and rakes the ground ----
   const SUN = new T.Vector3(), sun = new T.DirectionalLight();
@@ -63,9 +65,12 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (w.mirror) { w.mirror.envMap = w.env; w.mirror.envMapIntensity = 2.6; }
   }
   let W = 390, H = 664, floorY = 520, rh = 190, dpr = 1, maxDpr = q.has("dpr") ? +q.get("dpr") : phone ? 1.25 : 1.5, room = 0;
-  const BUDGET = phone ? 0.5e6 : 2.2e6;   // most pixels to draw per frame, however big the screen
+  const BUDGET = phone ? 0.5e6 : 2.2e6;   // most pixels to draw per frame, however big the screen, until this device has shown what it can do
+  const first = phone ? .85 : 1;   // a phone starts a touch light and earns sharpness by keeping up
+  let spare = first, was = first; try { spare = clamp(+localStorage.getItem(SPARE_KEY) || first, .4, phone ? 1.7 : 1); } catch { /* private mode */ }
+  const keep = v => { spare = clamp(v, .4, phone ? 1.7 : 1); try { localStorage.setItem(SPARE_KEY, spare.toFixed(2)); } catch { /* private mode */ } };
   let onEvent = () => {}, world = null, ready = false, contextLost = false, stopped = false;
-  const st = { t: 0, z: 0, v: 0, vT: 0, vEase: 3, round: 1, frac: 1, b: { gap: TOUCH + REACH, mode: "hold", c: R, vy: 0, roll: 0, rest: R, on: null }, impulse: 0, shake: 0, fade: 0, fadeTo: 0, fadeSpeed: 2, lift: 0, crane: 0, craneT: 0, turn: 0, turnTo: 0, wide: 0, fov: 0, jump: 0 };
+  const st = { t: 0, z: 0, v: 0, vT: 0, vEase: 3, round: 1, frac: 1, b: { gap: TOUCH + REACH, mode: "hold", c: R, vy: 0, roll: 0, rest: R, on: null, w: 0, tilt: 0, tv: 0, air: false }, knock: { y: 0, v: 0 }, danger: 0, fade: 0, fadeTo: 0, fadeSpeed: 2, lift: 0, crane: 0, craneT: 0, turn: 0, turnTo: 0, wide: 0, fov: 0, jump: 0 };
   const timers = [];
   const after = (sec, fn) => timers.push({ at: st.t + sec, fn });
   const wait = sec => new Promise(r => after(sec, r));
@@ -92,7 +97,7 @@ export function createScene(canvas, { reduced = false } = {}) {
 
   function resize() {
     W = canvas.clientWidth || innerWidth; H = canvas.clientHeight || innerHeight;
-    dpr = Math.min(maxDpr, devicePixelRatio || 1, Math.sqrt(BUDGET / (W * H))); if (q.has("dpr")) dpr = +q.get("dpr");
+    dpr = Math.min(maxDpr * Math.max(1, Math.sqrt(spare)), devicePixelRatio || 1, Math.sqrt(BUDGET * spare / (W * H))); if (q.has("dpr")) dpr = +q.get("dpr");
     renderer.setPixelRatio(dpr); renderer.setSize(W, H, false);
     post.setSize(Math.round(W * dpr), Math.round(H * dpr));
     camera.aspect = W / H;
@@ -132,7 +137,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     runner.group.rotation.set(0, Math.atan2(pathX(st.z + 0.6) - pathX(st.z - 0.6), 1.2) + st.turn, 0);
     boulder.position.set(pathX(zb), st.b.c + (world && world.bed || 0), zb);
     // It never quite runs true: it sways a little as it goes over.
-    const sway = reduced || st.b.on !== null ? 0 : 1; boulder.rotation.set(st.b.roll, Math.atan2(pathX(zb + .6) - pathX(zb - .6), 1.2) + Math.sin(st.b.roll * .37) * .13 * sway, Math.sin(st.b.roll * .61 + 1) * .07 * sway);
+    const sway = reduced || st.b.on !== null ? 0 : 1; boulder.rotation.set(st.b.roll, Math.atan2(pathX(zb + .6) - pathX(zb - .6), 1.2) + Math.sin(st.b.roll * .37) * .13 * sway, Math.sin(st.b.roll * .61 + 1) * .07 * sway + (reduced ? 0 : st.b.tilt));
     if (world) world.place(st.z);
     ride.place(x, st.z, runner.group, st);
 
@@ -140,7 +145,6 @@ export function createScene(canvas, { reduced = false } = {}) {
     touch.ball.value.set(boulder.position.x, boulder.position.y, zb, R); touch.feet.value.set(x, st.lift, st.z);
     for (const [i, n] of ["ball_l", "ball_r"].entries()) { const b = world && !world.look.ride && runner.bone(n), s = touch.soles.value[i]; if (b) { b.getWorldPosition(s); s.y -= .05; } else s.y = 9; }
     post.compose.uniforms.ball.value.copy(touch.ball.value);
-    const danger = st.b.mode === "chase" ? clamp(1 - (st.b.gap - touchGap()) / REACH, 0, 1) : 0; st.danger = damp(st.danger || 0, danger, 2, 1 / 60);
     // Camera: alongside, turned back enough to keep the boulder in shot. Distance is set so the explorer
     // fills the band the page layout left for them.
     fit(); const tall = upright(), fov = camera.fov = (tall ? 46 : 36) + st.fov * 5, tan = Math.tan(fov * Math.PI / 360);
@@ -150,12 +154,11 @@ export function createScene(canvas, { reduced = false } = {}) {
     const n = (f, s) => Math.sin(st.t * f + s) * 0.6 + Math.sin(st.t * f * 2.3 + s * 3) * 0.4, sh = reduced ? 0 : 1;
     const run = clamp(st.v / RUN(), 0, 1.4) * sh;
     camPos.set(ax - Math.sin(yaw) * dist + n(0.7, 1) * 0.06 * sh, 0.98 - st.danger * 0.22 + st.crane * 2 + n(0.9, 4) * 0.05 * sh, az + Math.cos(yaw) * dist + n(0.55, 7) * 0.12 * run);
-    camPos.y += Math.abs(Math.sin(st.t * 12.6)) * 0.035 * run;    // the camera operator is running too
-    if (st.shake) { camPos.x += (Math.random() - .5) * st.shake * 0.07; camPos.y += (Math.random() - .5) * st.shake * 0.07; }
+    camPos.y += (.5 - .5 * Math.cos(st.t * 12.6)) * 0.014 * run + st.knock.y;    // the camera operator is running too, and feels the head land
     camPos.y = Math.max(camPos.y, heightAt(camPos.x, camPos.z) + 0.45);
     camera.position.copy(camPos);
     if (world && world.far) world.far.position.set(camPos.x, 0, camPos.z);
-    const follow = st.lift * 0.72; camera.position.y += follow; look.set(ax, 1.12 + follow, az); camera.lookAt(look); camera.rotateZ(n(0.5, 2) * 0.007 * sh - st.danger * 0.03 * sh);
+    const follow = st.lift * 0.72; camera.position.y += follow; look.set(ax, 1.12 + follow, az); camera.lookAt(look); camera.rotateZ(n(0.5, 2) * 0.007 * sh - st.danger * 0.03 * sh + st.knock.y * .06);
     // Slide the picture so the explorer's feet sit on the floor line, without tilting the view.
     camera.clearViewOffset(); camera.updateMatrixWorld();
     tmp.set(ax, follow, az).project(camera);
@@ -196,16 +199,12 @@ export function createScene(canvas, { reduced = false } = {}) {
     const moved = (st.z - b.gap) - before;
     // It isn't round, so it turns by however far it is from its middle to the floor just then: it rides up over the chin,
     // leaves the ground for a moment if it goes over fast enough, and comes down hard.
-    b.roll += moved / (b.air ? R : reach(b.roll));
     if (b.on !== null && st.z - b.gap > b.on + EDGE) b.on = null;
-    const rest = reach(b.roll) + (b.on === null ? 0 : STAND), rise = dt && Math.abs(rest - b.rest) < .5 ? (rest - b.rest) / dt : 0; b.rest = rest;
-    b.vy -= G * dt; b.c += b.vy * dt; b.air = b.c > rest + .01;
-    if (b.c <= rest) { const hit = rise - b.vy; b.c = rest; b.vy = clamp(rise, 0, 2); if (hit > 1.6 && moved) thump(hit); }
+    const hit = rollHead(b, moved, dt, reach, b.on === null ? 0 : STAND); if (hit > 1.6) thump(hit);
     if (!b.air && Math.abs(moved) > 0.02) {
       const near = moved / dt; for (let i = 0; i < 2; i++) if (Math.random() < dt * 34) dust.puff(boulder.position.x + (Math.random() - .5) * 2.2, 0.12, boulder.position.z - 0.3 + Math.random() * 1.2, 0.75 + Math.random() * .7, 1.7);
       if (Math.random() < dt * 30) chips.throwUp(boulder.position.x + (Math.random() - .5) * 1.8, 0.05, boulder.position.z + 0.5, near); }
-    st.shake = damp(st.shake, 0, 5, dt);
-    if (st.shake < 0.003) st.shake = 0;
+    spring(st.knock, dt); st.danger = damp(st.danger, b.mode === "chase" ? clamp(1 - (b.gap - touchGap()) / REACH, 0, 1) : 0, 2, dt);
     st.fov = damp(st.fov, st.vT > RUN() * 1.2 ? 1 : 0, 3, dt); st.crane = damp(st.crane, st.craneT, 1.2, dt); st.turn = damp(st.turn, st.turnTo, 9, dt); if (b.on === null || b.mode === "topple" && b.t > 1) st.wide = damp(st.wide, 0, 1.6, dt);
     st.fade += clamp(st.fadeTo - st.fade, -st.fadeSpeed * dt, st.fadeSpeed * dt);
     // Now and then he looks back at what's coming, and you hear him breathe.
@@ -217,7 +216,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   /** It lands: a jolt, dust and grit, all by how hard. */
   function thump(hit) {
     const k = clamp((hit - 1.4) / 5, 0, 1); if (hit > 4.5) { onEvent("gate"); dust.ring(boulder.position, 34); } else onEvent("thud", k);
-    if (!reduced) st.shake = Math.max(st.shake, .12 + k * 1.6);
+    if (!reduced) st.knock.v -= .25 + k * 2.2;
     for (let i = 0; i < 3 + k * 8; i++) { dust.puff(boulder.position.x + (Math.random() - .5) * 2, .1, boulder.position.z + .4 + Math.random() * .6, .7 + Math.random() * .6, 1.6); chips.throwUp(boulder.position.x + (Math.random() - .5) * 1.6, .05, boulder.position.z + .5, 3); }
   }
   function draw() {
@@ -227,8 +226,8 @@ export function createScene(canvas, { reduced = false } = {}) {
     post.render(scene, camera, sun, st.t);
   }
 
-  function restBoulder() { st.wide = 0; Object.assign(st.b, { gap: gapFor(1), mode: "hold", c: reach(st.b.roll), rest: reach(st.b.roll), vy: 0, on: null, air: false, free: false }); plinth.visible = false; }
-  function resetLook() { timers.length = 0; st.turn = st.turnTo = st.wide = 0; st.fade = st.fadeTo = 0; st.lift = st.nose = st.climb = st.fly = 0; ride.show(true); st.crane = st.craneT = 0; st.shake = 0; st.b.onPass = null; boulder.visible = true; runner.reset(); dust.clear(); if (log.obj) log.obj.visible = false; log.next = 3; }
+  function restBoulder() { st.wide = 0; Object.assign(st.b, { gap: gapFor(1), mode: "hold", c: reach(st.b.roll), rest: reach(st.b.roll), vy: 0, w: 0, tilt: 0, tv: 0, on: null, air: false, free: false }); plinth.visible = false; }
+  function resetLook() { timers.length = 0; st.turn = st.turnTo = st.wide = 0; st.fade = st.fadeTo = 0; st.lift = st.nose = st.climb = st.fly = 0; ride.show(true); st.crane = st.craneT = 0; st.knock.y = st.knock.v = 0; st.b.onPass = null; boulder.visible = true; runner.reset(); dust.clear(); if (log.obj) log.obj.visible = false; log.next = 3; }
   const fadeColour = (r, g, b) => post.final.uniforms.fadeCol.value.set(r, g, b);
 
   /** Go straight to a round's zone (resuming a run, or the preview). Shown as soon as it has loaded. */
@@ -250,7 +249,9 @@ export function createScene(canvas, { reduced = false } = {}) {
     prepare, stop() { stopped = true; },
     jumpTo(round) { clue.clear(); travel(round); st.v = st.vT = 0; restBoulder(); },
     /** Too slow: draw fewer pixels, by as much as it's running over. False when there's no further to go. */
-    degrade(sec = 0.025) { const least = Math.min(0.66, dpr), next = Math.max(least, dpr * clamp(Math.sqrt(0.016 / sec), 0.6, 0.88)); if (dpr <= least + 0.01) return false; maxDpr = next; resize(); return true; },
+    degrade(sec = 0.025) { const least = Math.min(0.66, dpr), next = Math.max(least, dpr * clamp(Math.sqrt(0.016 / sec), 0.6, 0.88)); if (dpr <= least + 0.01) return false; was = spare; keep(spare * (next / dpr) ** 2); resize(); return true; },
+    /** Drawing less didn't help, so have the sharpness back. */ undo() { keep(was); resize(); },
+    /** A whole run without a slow patch: a little sharper next visit. */ easy() { keep(spare * 1.2); },
     setRound(round) { if (!worlds.is(ZONES[zoneIndex(round)].id)) travel(round); st.round = round; },
     update, draw,
     intro({ slam = true } = {}) {
@@ -270,7 +271,7 @@ export function createScene(canvas, { reduced = false } = {}) {
       if (st.b.mode !== "chase") { moveBoulder(gapFor(frac), 0.8, "smooth", "chase"); }
     },
     setTimer(frac) { st.frac = frac; if (st.b.mode === "move" && st.b.then === "chase") st.b.to = gapFor(frac); },
-    jolt() { if (!reduced) st.shake = 0.6; runner.once("stumble"); },
+    jolt() { if (!reduced) st.knock.v -= 1.4; runner.once("stumble"); },
     hold() {},
     async correct(nextRound) { clue.cancel();
       onEvent("retreat"); runner.setState("sprint");
@@ -290,7 +291,7 @@ export function createScene(canvas, { reduced = false } = {}) {
       moveBoulder(-12, reduced ? 0.5 : 1.0, "in", "away", true);
       await new Promise(r => { st.b.onPass = () => {
         onEvent("slam"); onHit(); runner.setState("crushed");
-        if (!reduced) st.shake = 3;
+        if (!reduced) st.knock.v -= 5;
         dust.ring(boulder.position, 50); after(0.16, () => { runner.group.visible = false; ride.show(false); });
         fadeColour(0, 0, 0); st.fadeTo = 0.9; st.fadeSpeed = 2.4; r();
       }; });

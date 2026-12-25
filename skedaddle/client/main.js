@@ -16,6 +16,7 @@ import { figureFor } from "../shared/figures.js";
 import { createScene as createFlat } from "./scene.js";
 import { createScene as createReal, supported as has3d } from "./scene3d.js";
 import { createAudio } from "./audio.js";
+import { createPacer, createGovernor } from "./motion.js";
 
 export const S = Object.freeze({
   LOADING: "LOADING", INTRO: "INTRO", COUNTDOWN: "COUNTDOWN", QUESTION_ACTIVE: "QUESTION_ACTIVE",
@@ -95,14 +96,13 @@ function setMute() {
 
 // ---------- the floor tag in the corner ----------
 function drawTrail(round, doneCount) {
-  const svg = $("trail");
-  const pts = Array.from({ length: CONFIG.ROUNDS }, (_, i) => [4 + i * 5.9, 9 + Math.sin(i * 1.3) * 4.5]);
-  let html = `<path class="route" d="M${pts.map(p => p.join(",")).join(" L")}"/>`;
-  pts.forEach(([x, y], i) => {
-    if (i === round - 1 && doneCount < CONFIG.ROUNDS) html += `<path class="x" d="M${x - 2.6},${y - 2.6} l5.2,5.2 M${x + 2.6},${y - 2.6} l-5.2,5.2"/>`;
-    else html += `<circle cx="${x}" cy="${y}" r="1.9" class="${i < doneCount ? "done" : ""}"/>`;
-  });
-  svg.innerHTML = html;
+  // Twenty rooms on a strip of floor plan, with a wall's gap between one hall and the next.
+  let x = 0, html = "";
+  for (let i = 0; i < CONFIG.ROUNDS; i++) {
+    if (i && scene.zoneFor(i + 1).name !== scene.zoneFor(i).name) x += 2.4;
+    html += `<rect x="${x.toFixed(1)}" y="1" width="4.2" height="6" rx=".8" class="${i < doneCount ? "done" : i === round - 1 ? "here" : ""}"/>`; x += 5.15;
+  }
+  $("trail").innerHTML = html;
 }
 function setChamber(round, done, animate = false) {
   $("chamber").textContent = round;
@@ -442,6 +442,8 @@ async function showResults(run) {
   input.blur();                                   // let the phone keyboard go
   audio.grindStop();
   showPlay(false);
+  if (frames > 900 && dropped < frames * .01 && scene.easy) scene.easy();   // not one slow patch: it can take a sharper picture
+  frames = dropped = 0;
   $("intro").hidden = true;
   const box = $("results");
   box.hidden = false;
@@ -746,7 +748,7 @@ function practiceUsed() {
 }
 function practiceLabels() {
   const left = Math.max(0, PRACTICE_PER_DAY - practiceUsed());
-  const text = left ? `Practice run (doesn't count) · ${left} left today` : "No practice runs left today";
+  const text = left ? `Practice run · ${left} left` : "No practice runs left today";
   for (const id of ["practice-start", "practice"]) { $(id).textContent = text; $(id).disabled = !left; }
 }
 
@@ -784,7 +786,7 @@ async function loadSession() {
 }
 
 // ---------- frame loop ----------
-let last = performance.now(), nextTick = 0, slow = 0, crawl = 0, crawled = 0, frames = 0, spent = 0;
+let last = performance.now(), nextTick = 0, crawl = 0, crawled = 0, frames = 0, dropped = 0; const pace = createPacer(), governor = createGovernor();
 const watchSpeed = !/[?&]trace\b/.test(location.search);   // the render tools run without a graphics card
 // ?fps shows how fast this device is drawing, for tracking down lag on phones we can't test.
 const meter = /[?&]fps\b/.test(location.search) && Object.assign(document.body.appendChild(document.createElement("pre")), { style: "position:fixed;left:8px;top:45%;z-index:99;margin:0;padding:6px;background:#000c;color:#7f7;font:12px monospace;pointer-events:none", n: 0, t: 0, worst: 0, js: 0 });
@@ -794,20 +796,24 @@ function measure(raw, js) {
   m.n = m.t = m.worst = m.js = 0;
 }
 function frame(now) {
+  requestAnimationFrame(frame);
+  if (governor.steady && now - last < 29) return;   // holding a steady 30
   const raw = (now - last) / 1000;
-  const dt = Math.min(0.05, raw);
   last = now;
   // If the device can't keep up (a third of frames dropped), render the scene at a lower scale.
-  if (document.visibilityState === "visible" && raw < 3 && isLit) { frames++; spent += raw; if (raw > 0.021) slow++; if (raw > 0.05) { crawl++; crawled += raw; } }
+  if (document.visibilityState === "visible" && raw < 3 && isLit) {
+    const say = watchSpeed && governor.frame(raw); frames++; if (raw > (governor.steady ? .045 : .024)) dropped++; if (raw > 0.05) { crawl++; crawled += raw; }
+    if (say === "undo") scene.undo && scene.undo(); else if (say === "less") { scene.degrade(governor.mean) || governor.floor(); } if (say) measureStage();
+  }
   const crawling = crawl >= 12 && crawled > 2;   // two whole seconds under 20 frames a second
-  if (frames >= 45 || crawling) {
-    if (slow > 15 || crawling) {
-      if (scene.degrade(spent / frames)) measureStage();
-      else if (crawling && !flat && watchSpeed) {   // at the lowest scale and still crawling: the drawn version from now on
+  if (crawling || frames % 45 === 0) {
+    if (crawling) {
+      if (scene.degrade(crawled / crawl)) measureStage();
+      else if (!flat && watchSpeed) {   // at the lowest scale and still crawling: the drawn version from now on
         try { localStorage.setItem(FLAT_KEY, "1"); if (state === S.INTRO) goDrawn(); } catch { /* private mode: stay in 3D */ }
       }
     }
-    frames = slow = crawl = crawled = spent = 0;
+    crawl = crawled = 0;
   }
   if (state === S.QUESTION_ACTIVE || state === S.ANSWER_PENDING) {
     const rem = Math.max(0, game.deadline - now);
@@ -837,10 +843,9 @@ function frame(now) {
   }
   fitViewport();
   // Keep to the real clock however slow the drawing is, or every change of scene stretches with the lag.
-  for (let left = Math.min(0.5, raw); left > 0.001; left -= 0.05) { scene.update(Math.min(0.05, left)); former && former.update(Math.min(0.05, left)); }   // the former scene may still owe someone the end of a move
+  for (let left = Math.min(0.5, pace(raw)); left > 0.001; left -= 0.05) { scene.update(Math.min(0.05, left)); former && former.update(Math.min(0.05, left)); }   // the former scene may still owe someone the end of a move
   scene.draw();
   if (meter) measure(raw, performance.now() - now);
-  requestAnimationFrame(frame);
 }
 
 // ---------- events ----------
