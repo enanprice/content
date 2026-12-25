@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "2027-01-17-r01",
+    "date": "2027-01-17",
+    "round": 1,
+    "difficulty": "easy",
+    "category": "everyday life",
+    "question": "A season of the year",
+    "answers": [
+      "spring",
+      "summer",
+      [
+        "autumn",
+        "fall"
+      ],
+      "winter"
+    ],
+    "reject": [
+      "monsoon",
+      "christmas",
+      "january",
+      "rainy"
+    ],
+    "explanation": "Spring, summer, autumn and winter.",
+    "source": "https://en.wikipedia.org/wiki/Season",
+    "bankId": "open-season-of-the-year",
+    "ease": 98
+  },
+  {
+    "id": "2027-01-17-r02",
+    "date": "2027-01-17",
+    "round": 2,
+    "difficulty": "easy",
+    "category": "food & drink",
+    "question": "A sandwich filling",
+    "answers": [
+      "ham",
+      [
+        "cheese",
+        "grated cheese",
+        "cheddar"
+      ],
+      [
+        "tuna",
+        "tuna mayo"
+      ],
+      [
+        "egg",
+        "egg mayo",
+        "egg mayonnaise",
+        "egg and cress"
+      ],
+      "chicken",
+      "bacon",
+      "jam",
+      [
+        "peanut butter",
+        "pb&j",
+        "peanut butter and jelly"
+      ],
+      [
+        "blt",
+        "bacon lettuce and tomato"
+      ],
+      "cucumber",
+      "turkey",
+      [
+        "beef",
+        "roast beef"
+      ],
+      "salami",
+      [
+        "prawn",
+        "prawn mayo",
+        "prawn mayonnaise",
+        "prawn cocktail"
+      ],
+      [
+        "salmon",
+        "smoked salmon"
+      ],
+      "lettuce",
+      "tomato",
+      [
+        "marmite",
+        "vegemite"
+      ],
+      [
+        "nutella",
+        "chocolate spread"
+      ],
+      [
+        "hummus",
+        "houmous"
+      ],
+      "pastrami",
+      "sausage",
+      "coronation chicken",
+      [
+        "pickle",
+        "branston pickle"
+      ],
+      "corned beef",
+      "chicken mayo",
+      [
+        "cream cheese",
+        "philadelphia"
+      ],
+      "butter",
+      "honey",
+      "lemon curd",
+      "avocado",
+      "falafel",
+      [
+        "pork",
+        "pulled pork"
+      ],
+      "mozzarella",
+      "brie",
+      "marmalade",
+      "banana",
+      "crisps",
+      [
+        "fish finger",
+        "fish fingers"
+      ],
+      "chorizo",
+      "halloumi",
+      "salad",
+      "steak",
+      [
+        "pate",
+        "paste"
+      ],
+      "spam",
+      "crab",
+      "lamb",
+      [
+        "mayo",
+        "mayonnaise"
+      ],
+      "chips",
+      "onion",
+      "ham and cheese",
+      "cheese and pickle",
+      "cheese and onion",
+      "egg and bacon",
+      "duck",
+      [
+        "meatball",
+        "meatballs"
+      ],
+      "tofu",
+      [
+        "ploughman's",
+        "ploughmans"
+      ],
+      "pepperoni",
+      "mortadella",
+      "jelly",
+      "beetroot",
+      "bacon and egg",
+      "club",
+      "cress",
+      "mustard",
+      "gherkin"
+    ],
+    "reject": [
+      "bread",
+      "soup",
+      "cereal",
+      "roll",
+      "rice"
+    ],
+    "explanation": "Answers include ham, cheese, tuna, egg, chicken, bacon and jam.",
+    "source": "https://en.wikipedia.org/wiki/List_of_sandwiches",
+    "bankId": "open-sandwich-filling",
+    "ease": 94
+  },
+  {
+    "id": "2027-01-17-r03",
+    "date": "2027-01-17",
+    "round": 3,
+    "difficulty": "easy",
+    "category": "science & body",
+    "question": "A state of matter",
+    "answers": [
+      "solid",
+      "liquid",
+      "gas",
+      "plasma",
+      [
+        "bose-einstein condensate",
+        "bose einstein condensate"
+      ],
+      "superfluid",
+      "supercritical fluid",
+      "liquid crystal",
+      "neutronium",
+      "quark-gluon plasma"
+    ],
+    "reject": [
+      "ice",
+      "water",
+      "steam",
+      "air",
+      "metal",
+      "energy"
+    ],
+    "explanation": "Answers include solid, liquid, gas, plasma, bose-einstein condensate, superfluid and supercritical fluid.",
+    "source": "https://en.wikipedia.org/wiki/State_of_matter",
+    "bankId": "open-state-of-matter",
+    "ease": 90
+  },
+  {
+    "id": "2027-01-17-r04",
+    "date": "2027-01-17",
+    "round": 4,
+    "difficulty": "easy",
+    "category": "animals & nature",
+    "question": "An animal with a shell",
+    "answers": [
+      "tortoise",
+      [
+        "turtle",
+        "terrapin",
+        "sea turtle"
+      ],
+      [
+        "snail",
+        "slug"
+      ],
+      [
+        "crab",
+        "hermit crab"
+      ],
+      "lobster",
+      "oyster",
+      "mussel",
+      "clam",
+      "scallop",
+      "cockle",
+      "limpet",
+      "whelk",
+      [
+        "winkle",
+        "periwinkle"
+      ],
+      "armadillo",
+      [
+        "prawn",
+        "shrimp"
+      ],
+      "crayfish",
+      "barnacle",
+      "nautilus",
+      "abalone",
+      "cowrie",
+      "razor clam",
+      "conch",
+      "sea snail",
+      "horseshoe crab",
+      "sea urchin",
+      "ammonite",
+      "krill",
+      "chiton",
+      "beetle",
+      "giant clam",
+      "ladybird"
+    ],
+    "reject": [
+      "octopus",
+      "jellyfish",
+      "squid",
+      "fish",
+      "frog",
+      "snake",
+      "hedgehog",
+      "pangolin"
+    ],
+    "explanation": "Answers include tortoise, turtle, snail, crab, lobster, oyster and mussel.",
+    "source": "https://en.wikipedia.org/wiki/Animal_shell",
+    "bankId": "open-animal-with-a-shell",
+    "ease": 88
+  },
+  {
+    "id": "2027-01-17-r05",
+    "date": "2027-01-17",
+    "round": 5,
+    "difficulty": "easy",
+    "category": "games & internet",
+    "question": "An AI chatbot or assistant",
+    "answers": [
+      [
+        "ChatGPT",
+        "chat gpt",
+        "gpt",
+        "openai"
+      ],
+      [
+        "Gemini",
+        "google gemini",
+        "bard"
+      ],
+      [
+        "Copilot",
+        "microsoft copilot",
+        "bing"
+      ],
+      "Claude",
+      "Grok",
+      "Siri",
+      "Alexa",
+      "Meta AI",
+      "Perplexity",
+      "DeepSeek",
+      [
+        "Character.AI",
+        "character ai"
+      ],
+      [
+        "Snapchat My AI",
+        "my ai",
+        "snapchat ai"
+      ],
+      "Google Assistant",
+      "Cortana",
+      "Bixby",
+      "Replika",
+      [
+        "Mistral",
+        "Le Chat"
+      ],
+      "Pi",
+      "Llama",
+      "Poe",
+      [
+        "Ernie Bot",
+        "ernie"
+      ],
+      "Kimi",
+      "Qwen",
+      "Jasper",
+      "ELIZA",
+      "Doubao",
+      "Cleverbot",
+      "Rufus",
+      "Duck.ai",
+      "Lumo",
+      "Manus",
+      "Gauth"
+    ],
+    "reject": [
+      "Google",
+      "YouTube",
+      "Wikipedia",
+      "TikTok",
+      "Photoshop",
+      "Netflix",
+      "Terminator"
+    ],
+    "explanation": "Answers include ChatGPT, Gemini, Copilot, Claude, Grok, Siri and Alexa.",
+    "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+    "bankId": "open-ai-chatbot-or-assistant",
+    "ease": 78
+  },
+  {
+    "id": "2027-01-17-r06",
+    "date": "2027-01-17",
+    "round": 6,
+    "difficulty": "medium",
+    "category": "words",
+    "question": "A colour of the rainbow with six letters",
+    "answers": [
+      "Orange",
+      "Yellow",
+      "Indigo",
+      [
+        "Violet",
+        "Purple"
+      ]
+    ],
+    "reject": [
+      "Red",
+      "Green",
+      "Blue",
+      "Pink",
+      "Magenta"
+    ],
+    "explanation": "Orange, yellow, indigo and violet.",
+    "source": "https://en.wikipedia.org/wiki/Rainbow",
+    "bankId": "open-colour-of-the-rainbow-with-six-letters",
+    "ease": 77.5
+  },
+  {
+    "id": "2027-01-17-r07",
+    "date": "2027-01-17",
+    "round": 7,
+    "difficulty": "medium",
+    "category": "food & drink",
+    "question": "A type of salad",
+    "answers": [
+      "caesar",
+      "greek",
+      "potato",
+      "fruit",
+      "coleslaw",
+      "pasta",
+      "waldorf",
+      [
+        "caprese",
+        "mozzarella and tomato",
+        "tomato and mozzarella"
+      ],
+      [
+        "nicoise",
+        "salad nicoise",
+        "tuna nicoise"
+      ],
+      "cobb",
+      "green",
+      "tuna",
+      "egg",
+      "chicken",
+      [
+        "bean",
+        "three-bean",
+        "three bean",
+        "mixed bean"
+      ],
+      "rice",
+      [
+        "tabbouleh",
+        "tabouleh"
+      ],
+      "couscous",
+      [
+        "garden",
+        "mixed",
+        "side"
+      ],
+      "fattoush",
+      [
+        "russian",
+        "olivier"
+      ],
+      "tomato",
+      "beetroot",
+      [
+        "som tam",
+        "papaya",
+        "green papaya"
+      ],
+      "crab",
+      "prawn",
+      "seafood",
+      "quinoa",
+      "feta",
+      "lentil",
+      "halloumi",
+      "rocket",
+      "cucumber",
+      "panzanella",
+      "ham",
+      "cheese",
+      [
+        "watermelon",
+        "watermelon and feta"
+      ],
+      "goat's cheese",
+      "kachumber",
+      "avocado",
+      "larb",
+      "noodle",
+      "chickpea",
+      "kale",
+      "wedge",
+      "chef",
+      "macaroni",
+      "taco",
+      "carrot",
+      "chinese chicken",
+      "spinach",
+      "caeser"
+    ],
+    "reject": [
+      "soup",
+      "burger",
+      "pizza",
+      "curry",
+      "stew",
+      "chips"
+    ],
+    "explanation": "Answers include caesar, greek, potato, fruit, coleslaw, pasta and waldorf.",
+    "source": "https://en.wikipedia.org/wiki/List_of_salads",
+    "bankId": "open-type-of-salad",
+    "ease": 77.0
+  },
+  {
+    "id": "2027-01-17-r08",
+    "date": "2027-01-17",
+    "round": 8,
+    "difficulty": "medium",
+    "category": "places",
+    "question": "A famous landmark in Rome",
+    "answers": [
+      [
+        "Colosseum",
+        "Coliseum"
+      ],
+      "Trevi Fountain",
+      "Pantheon",
+      [
+        "Roman Forum",
+        "Forum"
+      ],
+      "Spanish Steps",
+      [
+        "Vatican",
+        "Vatican City"
+      ],
+      [
+        "St Peter's Basilica",
+        "St. Peter's Basilica",
+        "St Peter's",
+        "Saint Peter's Basilica"
+      ],
+      [
+        "St Peter's Square",
+        "St. Peter's Square"
+      ],
+      "Sistine Chapel",
+      "Trajan's Column",
+      [
+        "Castel Sant'Angelo",
+        "Hadrian's Mausoleum"
+      ],
+      "Piazza Navona",
+      [
+        "Vatican Museums",
+        "Vatican Museum"
+      ],
+      "Circus Maximus",
+      "Arch of Constantine",
+      "Palatine Hill",
+      "Capitoline Hill",
+      [
+        "Appian Way",
+        "Via Appia"
+      ],
+      "Baths of Caracalla",
+      [
+        "Borghese Gallery",
+        "Villa Borghese",
+        "Galleria Borghese"
+      ],
+      [
+        "Victor Emmanuel II Monument",
+        "Altare della Patria",
+        "Vittoriano",
+        "Altar of the Fatherland"
+      ],
+      "Trajan's Market",
+      [
+        "Mouth of Truth",
+        "Bocca della Verita"
+      ],
+      [
+        "Catacombs",
+        "Catacombs of Rome"
+      ],
+      "Capitoline Museums",
+      [
+        "Campo de' Fiori",
+        "Campo de Fiori"
+      ],
+      "Arch of Titus",
+      "Trastevere",
+      [
+        "Tiber",
+        "River Tiber"
+      ],
+      "Ara Pacis",
+      "Domus Aurea",
+      "Santa Maria Maggiore",
+      [
+        "Stadio Olimpico",
+        "Olympic Stadium"
+      ],
+      "Piazza del Popolo",
+      "Aventine Hill",
+      "Temple of Saturn",
+      "Pyramid of Cestius",
+      "Column of Marcus Aurelius",
+      "Baths of Diocletian",
+      "Piazza Venezia"
+    ],
+    "reject": [
+      "Leaning Tower of Pisa",
+      "Acropolis",
+      "Duomo",
+      "Rialto Bridge",
+      "Pompeii",
+      "Parthenon",
+      "Uffizi",
+      "Eiffel Tower"
+    ],
+    "explanation": "Answers include Colosseum, Trevi Fountain, Pantheon, Roman Forum, Spanish Steps, Vatican and St Peter's Basilica.",
+    "source": "https://en.wikipedia.org/wiki/List_of_tourist_attractions_in_Rome",
+    "bankId": "open-famous-landmark-in-rome",
+    "ease": 70,
+    "figure": "trajan"
+  },
+  {
+    "id": "2027-01-17-r09",
+    "date": "2027-01-17",
+    "round": 9,
+    "difficulty": "medium",
+    "category": "science & body",
+    "question": "A type of nuclear radiation",
+    "answers": [
+      [
+        "alpha",
+        "alpha particle",
+        "alpha particles"
+      ],
+      [
+        "beta",
+        "beta particle",
+        "beta minus",
+        "beta plus"
+      ],
+      [
+        "gamma",
+        "gamma ray",
+        "gamma rays"
+      ],
+      [
+        "neutron",
+        "neutrons",
+        "neutron emission"
+      ]
+    ],
+    "reject": [
+      "delta",
+      "microwave",
+      "infrared",
+      "radio",
+      "ultraviolet",
+      "theta",
+      "light"
+    ],
+    "explanation": "Alpha, beta, gamma and neutron.",
+    "source": "https://en.wikipedia.org/wiki/Ionizing_radiation",
+    "bankId": "open-type-of-nuclear-radiation",
+    "ease": 60
+  },
+  {
+    "id": "2027-01-17-r10",
+    "date": "2027-01-17",
+    "round": 10,
+    "difficulty": "medium",
+    "category": "places",
+    "question": "A European country that still has a king, queen or other monarch",
+    "answers": [
+      [
+        "United Kingdom",
+        "UK",
+        "Britain",
+        "England",
+        "Great Britain"
+      ],
+      "Spain",
+      [
+        "Netherlands",
+        "Holland"
+      ],
+      "Belgium",
+      "Denmark",
+      "Norway",
+      "Sweden",
+      "Monaco",
+      "Luxembourg",
+      "Liechtenstein",
+      "Andorra",
+      [
+        "Vatican City",
+        "Vatican"
+      ]
+    ],
+    "reject": [
+      "France",
+      "Germany",
+      "Italy",
+      "Portugal",
+      "Greece",
+      "Ireland",
+      "Austria",
+      "Poland",
+      "Russia",
+      "Finland",
+      "Switzerland"
+    ],
+    "explanation": "Answers include United Kingdom, Spain, Netherlands, Belgium, Denmark, Norway and Sweden.",
+    "source": "https://en.wikipedia.org/wiki/Monarchies_in_Europe",
+    "bankId": "open-european-country-that-still-has-a-king-queen-or-other-monarc",
+    "ease": 59.5
+  },
+  {
+    "id": "2027-01-17-r11",
+    "date": "2027-01-17",
+    "round": 11,
+    "difficulty": "hard",
+    "category": "film, tv & music",
+    "question": "A UK music festival",
+    "answers": [
+      [
+        "Glastonbury",
+        "Glasto",
+        "Glastonbury Festival"
+      ],
+      [
+        "Reading",
+        "Reading Festival",
+        "Reading and Leeds",
+        "Reading & Leeds"
+      ],
+      [
+        "Leeds",
+        "Leeds Festival"
+      ],
+      [
+        "Download",
+        "Download Festival"
+      ],
+      [
+        "Isle of Wight Festival",
+        "Isle of Wight"
+      ],
+      "Creamfields",
+      "Parklife",
+      [
+        "Wireless",
+        "Wireless Festival"
+      ],
+      [
+        "BST Hyde Park",
+        "British Summer Time",
+        "BST"
+      ],
+      [
+        "Latitude",
+        "Latitude Festival"
+      ],
+      "Boardmasters",
+      [
+        "Green Man",
+        "Green Man Festival"
+      ],
+      "Bestival",
+      "Camp Bestival",
+      "T in the Park",
+      [
+        "V Festival",
+        "V Fest"
+      ],
+      [
+        "Radio 1's Big Weekend",
+        "Big Weekend",
+        "Radio 1 Big Weekend"
+      ],
+      "TRNSMT",
+      "Kendal Calling",
+      [
+        "Truck",
+        "Truck Festival"
+      ],
+      [
+        "Victorious",
+        "Victorious Festival"
+      ],
+      "All Points East",
+      [
+        "End of the Road",
+        "End of the Road Festival"
+      ],
+      [
+        "Cropredy",
+        "Fairport's Cropredy Convention"
+      ],
+      "WOMAD",
+      "Standon Calling",
+      [
+        "Love Supreme",
+        "Love Supreme Jazz Festival"
+      ],
+      "Lovebox",
+      "Field Day",
+      "Boomtown",
+      "Secret Garden Party",
+      [
+        "Y Not",
+        "Y Not Festival"
+      ],
+      [
+        "Tramlines",
+        "Tramlines Festival"
+      ],
+      "Neighbourhood Weekender",
+      [
+        "Slam Dunk",
+        "Slam Dunk Festival"
+      ],
+      "Bloodstock",
+      [
+        "2000trees",
+        "2000 Trees"
+      ],
+      "ArcTanGent",
+      "Rebellion",
+      "Mighty Hoopla",
+      "Lost Village",
+      "We Out Here",
+      "Shambala",
+      "Beautiful Days",
+      "Bluedot",
+      "Cambridge Folk Festival",
+      [
+        "Sidmouth Folk Festival",
+        "Sidmouth Folk Week"
+      ],
+      [
+        "Towersey",
+        "Towersey Festival"
+      ],
+      [
+        "Belladrum",
+        "Tartan Heart"
+      ],
+      "RockNess",
+      "Wickerman",
+      "Sundown",
+      [
+        "LeeFest",
+        "LeeStock"
+      ],
+      "Nozstock",
+      "Blissfields",
+      "Larmer Tree",
+      "Wilderness",
+      [
+        "Festival No.6",
+        "Festival Number 6"
+      ],
+      "Gottwood",
+      "Houghton",
+      "Lytham Festival",
+      "Let's Rock",
+      "Rewind",
+      "Godiva Festival",
+      "Party in the Park",
+      [
+        "Summertime Ball",
+        "Capital Summertime Ball"
+      ],
+      [
+        "Jingle Bell Ball",
+        "Capital Jingle Bell Ball"
+      ],
+      "Hammerfest",
+      "Sonisphere",
+      "Monsters of Rock",
+      "Knebworth",
+      "Homelands",
+      "Global Gathering",
+      "Phoenix Festival",
+      "Guilfest",
+      "Hop Farm",
+      [
+        "The Great Escape",
+        "Great Escape"
+      ],
+      [
+        "Sŵn",
+        "Swn"
+      ],
+      "Meltdown",
+      "Wychwood",
+      "Splendour",
+      "Glastonbudget",
+      "Bearded Theory",
+      "Steelhouse",
+      "Highest Point",
+      "Live at Leeds",
+      "Dot to Dot",
+      [
+        "The Proms",
+        "BBC Proms",
+        "Proms"
+      ],
+      "Celtic Connections",
+      [
+        "Eisteddfod",
+        "National Eisteddfod",
+        "Llangollen Eisteddfod"
+      ],
+      "Aldeburgh Festival",
+      "Three Choirs Festival",
+      "Glyndebourne",
+      "Cheltenham Jazz Festival",
+      "London Jazz Festival",
+      "Brecon Jazz",
+      "Mela",
+      "Strawberry Fair",
+      "Kelburn Garden Party",
+      "Camp Wildfire",
+      "Isle of Wight Pop Festival",
+      "Hardwick Live",
+      "Rock Oyster",
+      "Tennents Vital",
+      "Belsonic",
+      "Electric Fields",
+      "Doune the Rabbit Hole",
+      "Party at the Palace",
+      "Forbidden Forest",
+      "Off the Tracks",
+      "Long Division",
+      "Deer Shed",
+      "Moseley Folk",
+      "Ozzfest",
+      "Hevy",
+      "Infest",
+      "Damnation"
+    ],
+    "reject": [
+      "Coachella",
+      "Lollapalooza",
+      "Tomorrowland",
+      "Primavera",
+      "Primavera Sound",
+      "Rock in Rio",
+      "Electric Picnic",
+      "Roskilde",
+      "Burning Man",
+      "Sziget",
+      "Glastonbury Tor",
+      "Notting Hill Carnival",
+      "Edinburgh Fringe"
+    ],
+    "explanation": "Big UK music festivals include Glastonbury, Reading and Leeds, Download, the Isle of Wight Festival, Creamfields, Parklife, Wireless, Latitude, Boardmasters and TRNSMT.",
+    "source": "https://en.wikipedia.org/wiki/List_of_music_festivals_in_the_United_Kingdom",
+    "bankId": "open-uk-music-festival",
+    "ease": 47
+  },
+  {
+    "id": "2027-01-17-r12",
+    "date": "2027-01-17",
+    "round": 12,
+    "difficulty": "hard",
+    "category": "maths & logic",
+    "question": "A triangular number under 60",
+    "answers": [
+      [
+        "1",
+        "one"
+      ],
+      [
+        "3",
+        "three"
+      ],
+      [
+        "6",
+        "six"
+      ],
+      [
+        "10",
+        "ten"
+      ],
+      [
+        "15",
+        "fifteen"
+      ],
+      [
+        "21",
+        "twenty-one",
+        "twenty one"
+      ],
+      [
+        "28",
+        "twenty-eight",
+        "twenty eight"
+      ],
+      [
+        "36",
+        "thirty-six",
+        "thirty six"
+      ],
+      [
+        "45",
+        "forty-five",
+        "forty five"
+      ],
+      [
+        "55",
+        "fifty-five",
+        "fifty five"
+      ],
+      "0"
+    ],
+    "reject": [
+      "4",
+      "9",
+      "12",
+      "18",
+      "24",
+      "25",
+      "27",
+      "33",
+      "49",
+      "50"
+    ],
+    "explanation": "Answers include 1, 3, 6, 10, 15, 21 and 28.",
+    "source": "https://en.wikipedia.org/wiki/Triangular_number",
+    "bankId": "open-triangular-number-under-60",
+    "ease": 44
+  },
+  {
+    "id": "2027-01-17-r13",
+    "date": "2027-01-17",
+    "round": 13,
+    "difficulty": "hard",
+    "category": "animals & nature",
+    "question": "A kind of antelope",
+    "answers": [
+      "Impala",
+      [
+        "Gazelle",
+        "Thomson's gazelle",
+        "Tommie",
+        "Grant's gazelle",
+        "Dorcas gazelle",
+        "Goitered gazelle",
+        "Mongolian gazelle",
+        "Dama gazelle",
+        "Dama",
+        "Chinkara",
+        "Goa",
+        "Tibetan gazelle"
+      ],
+      [
+        "Springbok",
+        "Springbuck"
+      ],
+      [
+        "Wildebeest",
+        "Gnu",
+        "Blue wildebeest",
+        "Black wildebeest"
+      ],
+      [
+        "Oryx",
+        "Gemsbok",
+        "Arabian oryx",
+        "Scimitar oryx",
+        "Scimitar-horned oryx",
+        "Beisa"
+      ],
+      [
+        "Kudu",
+        "Greater kudu",
+        "Lesser kudu"
+      ],
+      [
+        "Eland",
+        "Giant eland",
+        "Common eland"
+      ],
+      [
+        "Nyala",
+        "Mountain nyala"
+      ],
+      "Bongo",
+      "Dik-dik",
+      "Duiker",
+      "Gerenuk",
+      [
+        "Sable antelope",
+        "Sable"
+      ],
+      [
+        "Roan antelope",
+        "Roan"
+      ],
+      [
+        "Hartebeest",
+        "Kongoni"
+      ],
+      [
+        "Topi",
+        "Tsessebe"
+      ],
+      [
+        "Blesbok",
+        "Bontebok"
+      ],
+      "Blackbuck",
+      [
+        "Nilgai",
+        "Blue bull"
+      ],
+      "Saiga",
+      "Addax",
+      "Klipspringer",
+      "Waterbuck",
+      "Lechwe",
+      "Reedbuck",
+      "Bushbuck",
+      "Sitatunga",
+      "Steenbok",
+      "Suni",
+      "Grysbok",
+      "Oribi",
+      "Royal antelope",
+      "Beira",
+      [
+        "Chiru",
+        "Tibetan antelope"
+      ],
+      [
+        "Four-horned antelope",
+        "Chousingha"
+      ],
+      "Puku",
+      [
+        "Kob",
+        "Uganda kob"
+      ],
+      [
+        "Rhebok",
+        "Grey rhebok"
+      ],
+      "Hirola",
+      "Pygmy antelope",
+      "Spiral-horned antelope",
+      "Bluebuck",
+      "Kirk's dik-dik"
+    ],
+    "reject": [
+      "Pronghorn",
+      "Chamois",
+      "Ibex",
+      "Musk ox",
+      "Deer",
+      "Goat",
+      "Saola",
+      "Reindeer",
+      "Moose",
+      "Elk",
+      "Okapi",
+      "Giraffe",
+      "Zebra",
+      "Buffalo",
+      "Bison",
+      "Gnome",
+      "Antelope",
+      "Jackalope"
+    ],
+    "explanation": "Impala, gazelle, springbok, wildebeest, oryx, kudu and eland are all antelopes; the American pronghorn is not a true antelope.",
+    "source": "https://en.wikipedia.org/wiki/Antelope",
+    "bankId": "open-kind-of-antelope",
+    "ease": 42
+  },
+  {
+    "id": "2027-01-17-r14",
+    "date": "2027-01-17",
+    "round": 14,
+    "difficulty": "hard",
+    "category": "food & drink",
+    "question": "A vegetable in the onion family, besides onions",
+    "answers": [
+      [
+        "Garlic",
+        "Elephant garlic",
+        "Black garlic",
+        "Smoked garlic",
+        "Garlic clove"
+      ],
+      "Leek",
+      [
+        "Shallot",
+        "Banana shallot",
+        "Echalion"
+      ],
+      [
+        "Chives",
+        "Garlic chives",
+        "Chinese chives"
+      ],
+      [
+        "Spring onion",
+        "Scallion",
+        "Green onion",
+        "Salad onion"
+      ],
+      [
+        "Wild garlic",
+        "Ramsons",
+        "Ramps",
+        "Wild leek"
+      ],
+      [
+        "Pearl onion",
+        "Silverskin",
+        "Cocktail onion",
+        "Baby onion",
+        "Button onion",
+        "Pickling onion"
+      ],
+      [
+        "Welsh onion",
+        "Japanese bunching onion",
+        "Negi"
+      ],
+      [
+        "Tree onion",
+        "Egyptian walking onion",
+        "Walking onion"
+      ],
+      [
+        "Cipollini",
+        "Cipolline"
+      ],
+      "Tropea onion",
+      "Vidalia",
+      "Walla Walla",
+      "Calçot",
+      [
+        "Potato onion",
+        "Multiplier onion"
+      ],
+      "Three-cornered leek",
+      "Crow garlic",
+      [
+        "Chinese onion",
+        "Rakkyo"
+      ],
+      "Nodding onion",
+      "Wild onion",
+      "Pickled onion",
+      "Onion chives",
+      "Babington's leek",
+      [
+        "Solo garlic",
+        "Single clove garlic"
+      ],
+      "Rocambole",
+      [
+        "Garlic scapes",
+        "Scapes"
+      ],
+      "Leek tops"
+    ],
+    "reject": [
+      "Onion",
+      "Red onion",
+      "White onion",
+      "Brown onion",
+      "Yellow onion",
+      "Spanish onion",
+      "Sweet onion",
+      "Leek and potato",
+      "Chicory",
+      "Celery",
+      "Fennel",
+      "Lemongrass",
+      "Ginger",
+      "Radish",
+      "Turnip",
+      "Asparagus"
+    ],
+    "explanation": "Onion, garlic, leek, shallot, chives and spring onion; wild garlic (ramsons) and elephant garlic too.",
+    "source": "https://en.wikipedia.org/wiki/Allium",
+    "bankId": "open-vegetable-in-the-onion-family-besides-onions",
+    "ease": 40
+  },
+  {
+    "id": "2027-01-17-r15",
+    "date": "2027-01-17",
+    "round": 15,
+    "difficulty": "hard",
+    "category": "people & history",
+    "question": "One of the Four Horsemen of the Apocalypse",
+    "answers": [
+      "War",
+      [
+        "Famine",
+        "Hunger"
+      ],
+      "Death",
+      [
+        "Conquest",
+        "Pestilence",
+        "Plague",
+        "Disease",
+        "Victory",
+        "The Antichrist"
+      ]
+    ],
+    "reject": [
+      "Destruction",
+      "Greed",
+      "Fire",
+      "Judgement",
+      "Satan",
+      "Peace",
+      "Chaos"
+    ],
+    "explanation": "War, Famine, Death and Conquest.",
+    "source": "https://en.wikipedia.org/wiki/Four_Horsemen_of_the_Apocalypse",
+    "bankId": "open-one-of-the-four-horsemen-of-the-apocalypse",
+    "ease": 35
+  },
+  {
+    "id": "2027-01-17-r16",
+    "date": "2027-01-17",
+    "round": 16,
+    "difficulty": "brutal",
+    "category": "science & body",
+    "question": "An igneous rock",
+    "answers": [
+      "granite",
+      "basalt",
+      "obsidian",
+      "pumice",
+      "gabbro",
+      "andesite",
+      "rhyolite",
+      [
+        "dolerite",
+        "diabase"
+      ],
+      "diorite",
+      "tuff",
+      "peridotite",
+      "scoria",
+      "pegmatite",
+      "dacite",
+      "kimberlite",
+      "syenite",
+      "trachyte",
+      "komatiite",
+      "dunite",
+      "porphyry",
+      "felsite",
+      "ignimbrite",
+      "tonalite",
+      "granodiorite",
+      "phonolite",
+      "anorthosite"
+    ],
+    "reject": [
+      "marble",
+      "slate",
+      "limestone",
+      "chalk",
+      "sandstone",
+      "clay",
+      "shale",
+      "gneiss",
+      "flint",
+      "quartzite",
+      "coal"
+    ],
+    "explanation": "Answers include granite, basalt, obsidian, pumice, gabbro, andesite and rhyolite.",
+    "source": "https://en.wikipedia.org/wiki/Igneous_rock",
+    "bankId": "open-igneous-rock",
+    "ease": 30
+  },
+  {
+    "id": "2027-01-17-r17",
+    "date": "2027-01-17",
+    "round": 17,
+    "difficulty": "brutal",
+    "category": "maths & logic",
+    "question": "A mathematician from ancient Greece",
+    "answers": [
+      "Pythagoras",
+      "Euclid",
+      "Archimedes",
+      "Thales",
+      "Eratosthenes",
+      "Hipparchus",
+      "Apollonius",
+      "Diophantus",
+      "Hypatia",
+      "Ptolemy",
+      [
+        "Zeno",
+        "Zeno of Elea"
+      ],
+      "Eudoxus",
+      [
+        "Heron",
+        "Hero of Alexandria"
+      ],
+      "Pappus",
+      "Archytas",
+      "Theaetetus",
+      "Menelaus",
+      "Nicomachus",
+      "Proclus",
+      "Hippocrates of Chios",
+      "Aristarchus",
+      "Democritus",
+      "Anaximander",
+      "Theon",
+      "Philolaus",
+      "Hippias",
+      "Dinostratus",
+      "Menaechmus",
+      "Autolycus",
+      "Conon",
+      "Nicomedes",
+      "Diocles",
+      "Zenodorus",
+      "Hypsicles",
+      "Theodosius",
+      "Sporus",
+      "Serenus",
+      "Eutocius"
+    ],
+    "reject": [
+      "Aristotle",
+      "Socrates",
+      "Newton",
+      "Fibonacci",
+      "Euler",
+      "Descartes",
+      "Homer",
+      "Hippocrates"
+    ],
+    "explanation": "Pythagoras, Euclid, Archimedes, Thales, Eratosthenes, Hypatia, Ptolemy, Diophantus and more.",
+    "source": "https://en.wikipedia.org/wiki/Greek_mathematics",
+    "bankId": "open-mathematician-from-ancient-greece",
+    "ease": 24
+  },
+  {
+    "id": "2027-01-17-r18",
+    "date": "2027-01-17",
+    "round": 18,
+    "difficulty": "brutal",
+    "category": "arts",
+    "question": "A character in the Tintin books",
+    "answers": [
+      [
+        "Snowy",
+        "Milou"
+      ],
+      [
+        "Captain Haddock",
+        "Haddock"
+      ],
+      [
+        "Professor Calculus",
+        "Calculus",
+        "Cuthbert Calculus"
+      ],
+      [
+        "Thomson",
+        "Thomson and Thompson"
+      ],
+      "Thompson",
+      [
+        "Bianca Castafiore",
+        "Castafiore"
+      ],
+      "Nestor",
+      [
+        "Chang",
+        "Chang Chong-Chen"
+      ],
+      [
+        "Rastapopoulos",
+        "Roberto Rastapopoulos"
+      ],
+      [
+        "General Alcazar",
+        "Alcazar"
+      ],
+      "Jolyon Wagg",
+      "Red Rackham",
+      "Sir Francis Haddock",
+      [
+        "Allan",
+        "Allan Thompson"
+      ],
+      "Abdullah",
+      [
+        "Emir Ben Kalish Ezab",
+        "Ben Kalish Ezab"
+      ],
+      [
+        "Dr Müller",
+        "Dr Muller",
+        "Doctor Muller",
+        "Muller"
+      ],
+      "Oliveira da Figueira",
+      [
+        "Cutts the Butcher",
+        "Cutts"
+      ],
+      [
+        "General Tapioca",
+        "Tapioca"
+      ],
+      [
+        "Laszlo Carreidas",
+        "Carreidas"
+      ],
+      [
+        "Piotr Skut",
+        "Skut"
+      ],
+      [
+        "Colonel Jorgen",
+        "Jorgen"
+      ],
+      [
+        "Colonel Sponsz",
+        "Sponsz"
+      ],
+      "Max Bird",
+      "Zorrino",
+      [
+        "Igor Wagner",
+        "Wagner"
+      ],
+      "Irma",
+      [
+        "Frank Wolff",
+        "Wolff"
+      ],
+      "Mitsuhirato",
+      [
+        "Hercules Tarragon",
+        "Tarragon"
+      ],
+      [
+        "Ivan Sakharine",
+        "Sakharine"
+      ],
+      "Tintin",
+      "Pablo",
+      "Peggy Alcazar",
+      "Blessed Lightning",
+      "Mr Baxter",
+      "Lazlo",
+      "Tharkey",
+      "Omar Ben Salaad"
+    ],
+    "reject": [
+      "Asterix",
+      "Obelix",
+      "Poirot",
+      "Dogmatix",
+      "Batman",
+      "Spirou",
+      "Lucky Luke",
+      "Watson"
+    ],
+    "explanation": "Answers include Snowy, Captain Haddock, Professor Calculus, Thomson, Thompson, Bianca Castafiore and Nestor.",
+    "source": "https://en.wikipedia.org/wiki/List_of_The_Adventures_of_Tintin_characters",
+    "bankId": "open-character-in-the-tintin-books",
+    "ease": 19
+  },
+  {
+    "id": "2027-01-17-r19",
+    "date": "2027-01-17",
+    "round": 19,
+    "difficulty": "brutal",
+    "category": "film, tv & music",
+    "question": "A film directed by Wes Anderson",
+    "answers": [
+      [
+        "The Grand Budapest Hotel",
+        "Grand Budapest Hotel"
+      ],
+      [
+        "Fantastic Mr. Fox",
+        "Fantastic Mr Fox"
+      ],
+      "Isle of Dogs",
+      "Moonrise Kingdom",
+      [
+        "The Royal Tenenbaums",
+        "Royal Tenenbaums"
+      ],
+      [
+        "The French Dispatch",
+        "French Dispatch"
+      ],
+      "Asteroid City",
+      [
+        "The Life Aquatic with Steve Zissou",
+        "The Life Aquatic",
+        "Life Aquatic"
+      ],
+      [
+        "The Darjeeling Limited",
+        "Darjeeling Limited"
+      ],
+      "Rushmore",
+      [
+        "The Phoenician Scheme",
+        "Phoenician Scheme"
+      ],
+      "Bottle Rocket",
+      [
+        "The Wonderful Story of Henry Sugar",
+        "Henry Sugar"
+      ],
+      "Hotel Chevalier",
+      "The Swan",
+      "The Rat Catcher",
+      "Poison"
+    ],
+    "reject": [
+      "Coraline",
+      "The Hotel Marigold",
+      "Little Miss Sunshine",
+      "Resident Evil",
+      "Amélie",
+      "Chicken Run",
+      "La La Land",
+      "Paddington",
+      "Juno"
+    ],
+    "explanation": "Answers include The Grand Budapest Hotel, Fantastic Mr. Fox, Isle of Dogs, Moonrise Kingdom, The Royal Tenenbaums, The French Dispatch and Asteroid City.",
+    "source": "https://en.wikipedia.org/wiki/Wes_Anderson_filmography",
+    "bankId": "open-film-directed-by-wes-anderson",
+    "ease": 14
+  },
+  {
+    "id": "2027-01-17-r20",
+    "date": "2027-01-17",
+    "round": 20,
+    "difficulty": "brutal",
+    "category": "places",
+    "question": "A country whose name contains another country's",
+    "answers": [
+      "Nigeria",
+      "Romania",
+      "Somalia",
+      "South Sudan",
+      "Equatorial Guinea",
+      "Guinea-Bissau",
+      [
+        "Papua New Guinea",
+        "PNG"
+      ],
+      "Dominican Republic",
+      [
+        "DR Congo",
+        "Democratic Republic of the Congo",
+        "DRC",
+        "Congo-Kinshasa"
+      ],
+      "Northern Ireland"
+    ],
+    "reject": [
+      "Niger",
+      "Oman",
+      "Mali",
+      "Sudan",
+      "Guinea",
+      "Dominica",
+      "Congo",
+      "Ireland",
+      "South Korea",
+      "North Korea",
+      "South Africa",
+      "Central African Republic"
+    ],
+    "explanation": "Nigeria hides Niger, Romania hides Oman, Somalia hides Mali, and there's Papua New Guinea, South Sudan and the Dominican Republic.",
+    "source": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+    "bankId": "open-country-whose-name-contains-another-countrys",
+    "ease": 10
+  }
+]

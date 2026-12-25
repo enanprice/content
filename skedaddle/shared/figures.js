@@ -8,7 +8,6 @@ export const FIGURES = {
   freud: "Sigmund Freud", washington: "George Washington", mozart: "Wolfgang Amadeus Mozart", ramesses: "Ramesses the Great",
   beethoven: "Ludwig van Beethoven", haydn: "Joseph Haydn", caligula: "Emperor Caligula", constantine: "Constantine the Great",
   plato: "Plato", nefertiti: "Queen Nefertiti", aurelius: "Marcus Aurelius",
-  // No question written for these yet: they fill in once the days above are used up.
   trajan: "Emperor Trajan",
   vespasian: "Emperor Vespasian", tiberius: "Emperor Tiberius", euripides: "Euripides", amenhotep: "Amenhotep III"
 };
