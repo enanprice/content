@@ -132,14 +132,14 @@ export function createScene(canvas, { reduced = false } = {}) {
   }
 
   function placeAll() {
-    const x = pathX(st.z), zb = st.z - st.b.gap;
-    runner.group.position.set(x, st.lift, st.z);
+    const zb = st.z - st.b.gap, zh = st.z + (st.caught ? Math.max(0, touchGap() - st.b.gap) : 0), x = pathX(zh);   // caught in something with wheels: the head shunts it along
+    runner.group.position.set(x, st.lift, zh);
     runner.group.rotation.set(0, Math.atan2(pathX(st.z + 0.6) - pathX(st.z - 0.6), 1.2) + st.turn, 0);
     boulder.position.set(pathX(zb), st.b.c + (world && world.bed || 0), zb);
     // It never quite runs true: it sways a little as it goes over.
     const sway = reduced || st.b.on !== null ? 0 : 1; boulder.rotation.set(st.b.roll, Math.atan2(pathX(zb + .6) - pathX(zb - .6), 1.2) + Math.sin(st.b.roll * .37) * .13 * sway, Math.sin(st.b.roll * .61 + 1) * .07 * sway + (reduced ? 0 : st.b.tilt));
     if (world) world.place(st.z);
-    ride.place(x, st.z, runner.group, st);
+    ride.place(x, zh, runner.group, st);
 
     airborne.t.value = st.t; airborne.at.value.set(x, 0, st.z); if (snow) { snow.t.value = st.t; snow.at.value.set(x, 0, st.z); snow.amount.value = world && !world.look.sky ? .25 : 1; }
     touch.ball.value.set(boulder.position.x, boulder.position.y, zb, R); touch.feet.value.set(x, st.lift, st.z);
@@ -227,7 +227,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   }
 
   function restBoulder() { st.wide = 0; Object.assign(st.b, { gap: gapFor(1), mode: "hold", c: reach(st.b.roll), rest: reach(st.b.roll), vy: 0, w: 0, tilt: 0, tv: 0, on: null, air: false, free: false }); plinth.visible = false; }
-  function resetLook() { timers.length = 0; st.turn = st.turnTo = st.wide = 0; st.fade = st.fadeTo = 0; st.lift = st.nose = st.climb = st.fly = 0; ride.show(true); st.crane = st.craneT = 0; st.knock.y = st.knock.v = 0; st.b.onPass = null; boulder.visible = true; runner.reset(); dust.clear(); if (log.obj) log.obj.visible = false; log.next = 3; }
+  function resetLook() { timers.length = 0; st.turn = st.turnTo = st.wide = 0; st.fade = st.fadeTo = 0; st.lift = st.nose = st.climb = st.fly = 0; st.caught = false; ride.show(true); st.crane = st.craneT = 0; st.knock.y = st.knock.v = 0; st.b.onPass = null; boulder.visible = true; runner.reset(); dust.clear(); if (log.obj) log.obj.visible = false; log.next = 3; }
   const fadeColour = (r, g, b) => post.final.uniforms.fadeCol.value.set(r, g, b);
 
   /** Go straight to a round's zone (resuming a run, or the preview). Shown as soon as it has loaded. */
@@ -292,8 +292,9 @@ export function createScene(canvas, { reduced = false } = {}) {
       await new Promise(r => { st.b.onPass = () => {
         onEvent("slam"); onHit(); runner.setState("crushed");
         if (!reduced) st.knock.v -= 5;
-        dust.ring(boulder.position, 50); after(0.16, () => { runner.group.visible = false; ride.show(false); });
-        fadeColour(0, 0, 0); st.fadeTo = 0.9; st.fadeSpeed = 2.4; r();
+        dust.ring(boulder.position, 50); st.caught = ride.wheels; if (!st.caught) after(0.16, () => { runner.group.visible = false; });
+        // Long enough to see it land before the lights go.
+        fadeColour(0, 0, 0); after(reduced ? 0 : 0.36, () => { st.fadeTo = 0.9; st.fadeSpeed = 2.6; }); after(1.2, () => { runner.group.visible = false; ride.show(false); }); r();
       }; });
       await wait(2.0);
     },
@@ -353,7 +354,7 @@ function createRunner(scene, onStep) {
   let want = "idle", mixer = null, info = {}, actions = {}, cur = null, curName = "", lastT = 0, one = null;
   let mode = "foot", seat = ""; const elbows = [];
   const play = (name, fade = 0.22) => {
-    if (mode === "seat") name = actions["sit_" + seat] ? "sit_" + seat : "sit"; else if (mode === "swim" && name !== "fall") name = "swim";
+    if (mode === "seat") name = actions["sit_" + seat] ? "sit_" + seat : "sit"; else if (mode === "swim") name = "swim";
     want = name; const a = actions[name] || actions.run; if (!a || a === cur) return;
     a.reset().setEffectiveWeight(1).fadeIn(fade).play();
     // Keep the feet in step between run and sprint.
