@@ -107,7 +107,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       #ifdef MOTION
       // Blur along the camera's movement, but leave the runner (who moves with the camera) sharp.
       vec3 W = (invView * vp).xyz; float keep = passing(W);
-      vec4 pc = prevVP * vec4(W, 1.0); vec2 vel = (vUv - (pc.xy / pc.w * .5 + .5)) * blurAmt * keep;
+      vec4 pc = prevVP * vec4(W, 1.0); vec2 vel = (vUv - (pc.xy / pc.w * .5 + .5)) * blurAmt * keep * step(z, 95.);   // stars and planets travel with him
       float vl = length(vel); vel *= min(1.0, .022 / max(vl, 1e-5));
       // One loop does two jobs: the streak of the passing world, and a touch of lens blur on the far wall. A tap that lands on something nearer is left out, so he never smears into the scenery.
       float far = smoothstep(focus * 1.7, focus * 4.5, z) * 2. * size.y / 720.; bool moving = vl > .0008;

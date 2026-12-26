@@ -8,7 +8,7 @@ import { heightAt } from "./gl-world.js";
     tall: changes for a phone held upright (yaw turns the camera further round; reach shortens the head's lead).
     back: how far behind the middle he sits; deck: how high the rails stand; raise: how far off the marked seat.
     lead: how far left of his usual spot he sits on screen, to leave room for what sticks out in front. */
-const RIDES = { buggy: { rear: 1.35, zoom: 1.4, lead: 0.12, tall: { lead: 0.17, reach: 0.45 }, bounce: 1.3 }, trolley: { rear: 1.2, zoom: 1.2, lead: 0.1, tall: { lead: 0.2, reach: 0.5 }, bounce: 0.25 }, flyer: { rear: 3.0, zoom: 1.75, lead: 0.1, tall: { lead: 0.24, reach: 0.6, yaw: -0.3 }, bounce: 0.5 }, swim: { rear: 0.9, zoom: 1.02, lead: 0.03, tall: { reach: 0.6, lead: 0.11 }, bounce: 0 } };
+const RIDES = { buggy: { rear: 1.35, zoom: 1.4, lead: 0.12, tall: { lead: 0.09, reach: 0.45 }, bounce: 1.3 }, trolley: { rear: 1.2, zoom: 1.2, lead: 0.1, tall: { lead: 0.04, reach: 0.5 }, bounce: 0.25 }, flyer: { rear: 3.0, zoom: 1.75, lead: 0.1, tall: { lead: 0.15, reach: 0.6, yaw: -0.3 }, bounce: 0.5 }, swim: { rear: 0.9, zoom: 1.02, lead: 0.03, tall: { reach: 0.6, lead: 0.02 }, bounce: 0 } };
 /** Which of his recorded seated poses suits each. */
 const POSE = { buggy: "jeep", trolley: "cart", flyer: "plane" };
 

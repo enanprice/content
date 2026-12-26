@@ -82,7 +82,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   let hull = { pts: [[0, -R, 0]], centre: [0, 0, 0], inertia: [1, 1, 1], rest: R };   // its real shape, once it has loaded
   const settle = () => { st.b.body = newHead(hull, st.b.on === null ? 0 : STAND); }; settle();
   const runner = createRunner(scene, s => { onEvent("step", s); if (!reduced) for (let i = 0; i < 3; i++) { dust.puff(runner.group.position.x + (Math.random() - .5) * .25, 0.05, st.z - .1, 0.26, 0.7); chips.throwUp(runner.group.position.x, 0.03, st.z - .1, 2.2, .5); } });
-  const dust = createDust(scene), chips = createChips(scene), shards = createChips(scene, 12, SHARD), airborne = createAir(scene), snow = xmas && !reduced ? createSnow(scene) : null, santa = xmas && !reduced ? createSleigh(scene) : null, clue = createClue(scene), ride = createRide(scene);
+  const dust = createDust(scene), chips = createChips(scene), shards = createChips(scene, 12, SHARD), airborne = createAir(scene), snow = xmas && !reduced ? createSnow() : null, santa = xmas && !reduced ? createSleigh(scene) : null, clue = createClue(scene), ride = createRide(scene);
   let cast = null;
   const worlds = createWorlds(renderer, scene, { phone, festive: xmas, sun, bounce, ride, target: post.thumb(), live: () => ready, stopped: () => stopped, actors: async () => { await cast; return scene.children.filter(o => !o.isLight && !o.isPoints && !(world && o === world.root)); } });
   const RUN = () => world ? world.look.speed : 6.8, touchGap = () => R + ride.rear;   // rear: how far what he's in sticks out behind him
@@ -107,7 +107,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   function setStage({ floor, height, show = 0 }) { floorY = floor; room = height; shown = show; }   // show: the height free for the whole statue before a run
   /** Where he stands across the screen (0 to 1), and how tall he is on it: small enough that the boulder is in the picture too. */
   const upright = () => W < H || W < 600, stand = () => upright() ? 0.76 - (ride.tall.lead ?? ride.lead) : 0.64 - ride.lead;
-  const NEAR = 2, half = -R * 0.6;   // at full time the boulder is at least this much further off than touching, and most of it is in shot
+  const NEAR = 1.8, half = -R * 0.45;   // at full time the boulder is at least this much further off than touching, and most of it is in shot
   const perMetre = () => rh / 1.82 / ride.zoom, shot = () => W * stand() / perMetre() + half;
   function fit() { rh = room * (upright() ? 0.98 : 1.05) / (1 + st.wide * (upright() ? .5 : .3)); rh += (Math.min(rh, (shown || floorY * .9) * 1.82 / 5.6) - rh) * st.wide; rh *= clamp((W * stand() / (NEAR + touchGap() - half)) / perMetre(), 0.62, 1); }   // wide: pulled back to take in the whole statue (5.6 m) before a run
 
@@ -146,7 +146,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (world) world.place(st.z);
     ride.place(x, zh, runner.group, st);
 
-    airborne.t.value = st.t; airborne.at.value.set(x, 0, st.z); if (snow) { snow.t.value = st.t; snow.at.value.set(x, 0, st.z); snow.amount.value = world && !world.look.sky ? .25 : 1; }
+    airborne.t.value = st.t; airborne.at.value.set(x, 0, st.z); if (snow) { snow.u.t.value = st.t; snow.u.at.value.set(x, 0, st.z); }
     touch.ball.value.set(boulder.position.x, boulder.position.y, zc, R); touch.feet.value.set(x, st.lift, st.z);
     for (const [i, n] of ["ball_l", "ball_r"].entries()) { const b = world && !world.look.ride && runner.bone(n), s = touch.soles.value[i]; if (b) { b.getWorldPosition(s); s.y -= .05; } else s.y = 9; }
     post.compose.uniforms.ball.value.copy(touch.ball.value);
@@ -232,6 +232,8 @@ export function createScene(canvas, { reduced = false } = {}) {
     placeAll();
     post.final.uniforms.fade.value = st.fade;
     post.render(scene, camera, sun, st.t);
+    // Snow falls outdoors only, and goes on last: drawn with the rest, the motion blur would drag every flake into a dash.
+    if (snow && world.look.sky && st.fade < .5) { snow.u.far.value = camera.position.distanceTo(runner.group.position); renderer.setRenderTarget(null); const c = renderer.autoClear; renderer.autoClear = false; renderer.render(snow.scene, camera); renderer.autoClear = c; }
   }
 
   function restBoulder() { st.wide = 0; Object.assign(st.b, { gap: gapFor(1), mode: "hold", on: null, free: false }); settle(); plinth.visible = false; }
@@ -302,9 +304,9 @@ export function createScene(canvas, { reduced = false } = {}) {
         if (!reduced) st.knock.v -= 5;
         dust.ring(boulder.position, 50); st.caught = ride.wheels; if (!st.caught) after(0.16, () => { runner.group.visible = false; });
         // Long enough to see it land before the lights go.
-        fadeColour(0, 0, 0); after(reduced ? 0 : 0.36, () => { st.fadeTo = 0.9; st.fadeSpeed = 2.6; }); after(1.2, () => { runner.group.visible = false; ride.show(false); }); r();
+        fadeColour(0, 0, 0); after(reduced ? 0 : 0.95, () => { st.fadeTo = 0.85; st.fadeSpeed = 1.8; }); after(1.9, () => { runner.group.visible = false; ride.show(false); }); r();
       }; });
-      await wait(2.0);
+      await wait(2.6);
     },
     async escape() {
       letGo(0, RUN() / 1.8);   // it slows to a stop behind him, and rocks
@@ -404,15 +406,15 @@ function createRunner(scene, onStep) {
 
 /** Motes in the sunlight and leaves coming down: they drift past close to the lens. */
 /** Falling snow: a box of flakes that travels with him and wraps round, each drifting its own way. */
-function createSnow(scene, N = 1100) {
+function createSnow(N = 420) {
   const geo = new T.BufferGeometry(), seed = new Float32Array(N * 3); for (let i = 0; i < N * 3; i++) seed[i] = Math.random();
   geo.setAttribute("position", new T.BufferAttribute(seed, 3));
-  const mat = new T.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { t: { value: 0 }, amount: { value: 1 }, at: { value: new T.Vector3() } },
-    vertexShader: `uniform float t, amount; uniform vec3 at; varying float a; void main(){ vec3 box = vec3(20., 9., 24.), p = position * box; float own = fract(position.x * 57.3 + position.z * 31.7);
+  const mat = new T.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { t: { value: 0 }, far: { value: 9 }, at: { value: new T.Vector3() } },
+    vertexShader: `uniform float t, far; uniform vec3 at; varying float a; void main(){ vec3 box = vec3(20., 9., 24.), p = position * box; float own = fract(position.x * 57.3 + position.z * 31.7);
       p.x += sin(t * (.5 + own) + own * 40.) * .5; p.z -= t * .7; p = mod(p - at, box) + at - box * vec3(.4, 0., .5); p.y = mod(position.y * 9. - t * (.7 + own * .7), 9.) - .3;
-      vec4 m = viewMatrix * vec4(p, 1.); a = smoothstep(1.2, 2.6, -m.z) * step(own, amount); gl_Position = projectionMatrix * m; gl_PointSize = max(3., projectionMatrix[1][1] * (4. + 8. * own * own) * 2.4 / -m.z); }`,
-    fragmentShader: `varying float a; void main(){ float d = smoothstep(.5, .12, length(gl_PointCoord - .5)); gl_FragColor = vec4(vec3(1.5, 1.6, 1.75), d * a * .8); if (gl_FragColor.a < .01) discard; }` });
-  const pts = new T.Points(geo, mat); pts.frustumCulled = false; scene.add(pts); return mat.uniforms;
+      vec4 m = viewMatrix * vec4(p, 1.); a = smoothstep(1.2, 2.6, -m.z) * max(step(-m.z, far - 1.2), step(3.4, p.y)) * (.45 + .55 * own); gl_Position = projectionMatrix * m; gl_PointSize = max(4., projectionMatrix[1][1] * (9. + 16. * own * own) * 2.4 / -m.z); }`,
+    fragmentShader: `varying float a; void main(){ float d = smoothstep(.5, .1, length(gl_PointCoord - .5)); gl_FragColor = vec4(vec3(.97, .98, 1.), d * a * .85); if (gl_FragColor.a < .01) discard; }` });
+  const pts = new T.Points(geo, mat); pts.frustumCulled = false; const scene = new T.Scene(); scene.add(pts); return { scene, u: mat.uniforms };
 }
 
 function createAir(scene, N = 150) {

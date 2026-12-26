@@ -233,8 +233,8 @@ export async function buildArmoury(scene) {
 }
 
 export async function buildStores(scene) {
-  const h = await hall(scene, { seed: 67, floor: "concrete", kits: ["stores", "statues", "egypt", "dino"], colour: 0xb4b0a6, scale: 3.2, wet: .7 }), wall = await surface("plaster", { color: 0x8c948c, s: 3 }), pipe = paint(0x7a3024, .5, .3), steel = paint(0x8c9296, .45, .6);
-  const W = 5.4, Y = 5.0; h.wall([[W, 0], [W, Y]], wall); h.wall([[W - .01, 0], [W - .01, 1.35]], paint(0x35524c, .55, 0, { side: T.DoubleSide }));
+  const h = await hall(scene, { seed: 67, floor: "concrete", kits: ["stores", "statues", "egypt", "dino"], colour: 0xb4b0a6, scale: 3.2, wet: .7 }), wall = await surface("plaster", { color: 0x8c948c, s: 3 }), pipe = paint(0x7a3024, .5, .3), steel = paint(0x8c9296, .45, .6), card = paint(0x8d6f4c, .9);
+  const W = 5.4, Y = 4.7; h.wall([[W, 0], [W, Y]], wall); h.wall([[W - .01, 0], [W - .01, 1.35]], paint(0x35524c, .55, 0, { side: T.DoubleSide }));
   for (const [y, r, m] of [[4.35, .07, pipe], [4.1, .05, steel], [3.95, .03, steel]]) h.wall(Array.from({ length: 9 }, (_, i) => [W - .2 + r * Math.cos(i / 8 * TAU), y + r * Math.sin(i / 8 * TAU)]), m);
   // Everything a museum owns and has no room to show: racks of crates, dust sheets, things with labels tied on.
   const sheet = (() => { const g = new T.SphereGeometry(1, 40, 26), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i), a = Math.atan2(z, x), down = T.MathUtils.clamp((.55 - y) / 1.2, 0, 1), k = 1 + down * (.10 + .10 * Math.sin(a * 9) + .06 * Math.sin(a * 17 + 2)); p.setXYZ(i, Math.sign(x) * Math.pow(Math.abs(x), .7) * k * .62, Math.max(0, y * .9 + .9) * 1.0, Math.sign(z) * Math.pow(Math.abs(z), .7) * k * .5); } g.computeVertexNormals(); return g; })();
@@ -249,10 +249,18 @@ export async function buildStores(scene) {
   }
   for (const z of [9, 37]) h.put("korean_fire_extinguisher_01", z, W - .2, { y: .9 });
   h.put("triceratops", 28, 4.3, { s: .8 });
-  h.own.tube = { scene: new T.Mesh(new T.CylinderGeometry(.022, .022, 1.5, 8).rotateX(H), new T.MeshBasicMaterial({ color: new T.Color(3.4, 4.1, 3.6) })) }; h.own.shade = { scene: new T.Mesh(merge([block(.3, .05, 1.66), block(.02, 1.2, .02, 0, .05, -.6), block(.02, 1.2, .02, 0, .05, .6)]), paint(0x56605c, .5, .4, { side: T.DoubleSide })) };
-  for (let i = 0; i < 7; i++) { const z = i * 8 + 4; for (const o of [-.07, .07]) h.put("tube", z, 2.4 + o, { y: 3.72, ry: 0 }); h.put("shade", z, 2.4, { y: 3.76, ry: 0 }); h.lamp(z, 2.3, 3.5, W, { tone: [.22, .27, .23], w: 5, hgt: 5 }); }
-  ceiling(h, Y, 4, [1.7, 2.2], paint(0x4a4d49, .95), { bars: [2, 2] });
-  return finish(h, { power: 40, colour: 0xe6f4e2, reach: 11 });
+  h.own.tube = { scene: new T.Mesh(new T.CylinderGeometry(.022, .022, 1.5, 8).rotateX(H), new T.MeshBasicMaterial({ color: new T.Color(4.4, 3.9, 3.0) })) }; h.own.shade = { scene: new T.Mesh(merge([block(.3, .05, 1.66), block(.02, 1.2, .02, 0, .05, -.6), block(.02, 1.2, .02, 0, .05, .6)]), paint(0x56605c, .5, .4, { side: T.DoubleSide })) };
+  for (let i = 0; i < 7; i++) { const z = i * 8 + 4; for (const o of [-.07, .07]) h.put("tube", z, 2.4 + o, { y: 3.72, ry: 0 }); h.put("shade", z, 2.4, { y: 3.76, ry: 0 }); h.lamp(z, 2.3, 3.4, W, { tone: [.36, .29, .18], w: 4.4, hgt: 5 }); }
+  // Overhead: joists, a fat silver duct, pipes and a tray of cables, all running his way.
+  h.own.joist = { scene: new T.Mesh(merge([block(18, .34, .07, -2), block(18, .05, .26, -2), block(18, .05, .26, -2, .32)]), paint(0x5d3a2c, .6, .3)) }; for (let i = 0; i < 20; i++) h.put("joist", i * 2.8 + .6, 0, { y: Y - .4, ry: 0 });
+  const round = (d, y, r, m) => h.wall(Array.from({ length: 13 }, (_, i) => [d + r * Math.cos(i / 12 * TAU), y + r * Math.sin(i / 12 * TAU)]), m);
+  round(.7, Y - .72, .27, paint(0xa9adab, .35, .8)); round(3.7, Y - .55, .08, pipe); round(3.45, Y - .55, .05, steel); round(-1.5, Y - .6, .09, pipe); round(-1.8, Y - .55, .05, steel); h.wall([[-.6, Y - .42], [-.6, Y - .55], [-.15, Y - .55], [-.15, Y - .42]], paint(0x33383a, .6, .5));
+  h.own.collar = { scene: new T.Mesh(new T.CylinderGeometry(.3, .3, .06, 24, 1).rotateX(H), steel) }; for (let i = 0; i < 28; i++) h.put("collar", i * 2 + 1, .7, { y: Y - .72, ry: 0 });
+  // A second tier on the racks, right up to the pipes.
+  h.own.shelf2 = { scene: new T.Mesh(merge([block(.62, .05, 2.3), block(.05, 1.0, .05, -.29, 0, -1.12), block(.05, 1.0, .05, -.29, 0, 1.12)]), paint(0x4c5a60, .5, .5)) }; h.own.carton = { scene: new T.Mesh(merge([block(.46, .42, .5), block(.47, .425, .07)]), card) };
+  for (let i = 0; i < 24; i++) { const z = i * LEN / 24 + 1; h.put("shelf2", z, 4.95, { y: 2.78, ry: 0 }); for (let j = 0; j < 4; j++) if (h.rnd() < .75) h.put("carton", z - .85 + j * .56, 4.95, { y: 2.83, ry: h.R(-.12, .12), s: h.R(.8, 1.1), sy: h.R(.7, 1.6) }); }
+  ceiling(h, Y, 4, [1.7, 2.2], paint(0x3b3d3a, .95), { bars: [2, 2] });
+  return finish(h, { power: 46, colour: 0xffe9c4, reach: 10 });
 }
 
 // ---- the aquarium: he has fallen in the big tank ----
@@ -261,7 +269,7 @@ export async function buildAquarium(scene) {
   const h = await hall(scene, { seed: 83, floor: "sand", kits: ["sea"], colour: 0x9ab4b0, scale: 2.6, wet: 1.2, height: sandy }), { G, tile, rnd, R } = h, W = 11;
   // The surface from below: bright where the lamps come through, folding all the time.
   const top = new T.MeshBasicMaterial({ color: 0x0a3440, side: T.DoubleSide, fog: false }); top.onBeforeCompile = s => { s.uniforms.t = wind; s.vertexShader = "varying vec3 vW;\n" + s.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvW = (modelMatrix * vec4(transformed, 1.)).xyz;");
-    s.fragmentShader = `varying vec3 vW; uniform float t; ${CAUSTIC}\n` + s.fragmentShader.replace("#include <opaque_fragment>", "float c = caustic(vW.xz * .55, t); outgoingLight = vec3(.03, .22, .26) + vec3(.75, 1.25, 1.2) * pow(c, 1.6) * 1.5;\n#include <opaque_fragment>"); };
+    s.fragmentShader = `varying vec3 vW; uniform float t; ${CAUSTIC}\n` + s.fragmentShader.replace("#include <opaque_fragment>", "float off = length(vW - cameraPosition), c = caustic(vW.xz * 1.15, t) * smoothstep(26., 4., off); outgoingLight = mix(vec3(.02, .17, .22), vec3(.01, .085, .12), smoothstep(5., 22., off)) + vec3(.45, .95, .95) * c * c * .55;\n#include <opaque_fragment>"); };
   G.forEach(g => { const m = new T.Mesh(new T.PlaneGeometry(44, LEN).rotateX(-H).translate(3, 5.2, LEN / 2), top); m.frustumCulled = false; g.add(m); });
   // Beyond the rocks, the glass: the dark visitors' gallery, with its lamps left on.
   h.wall([[W, -2], [W, 6]], paint(0x04222b, .15)); h.own.bar = { scene: new T.Mesh(block(.3, 8, .5, 0, -2), paint(0x0b161a, .5)) }; for (let i = 0; i < 7; i++) h.put("bar", i * 8, W - .1, { ry: 0 });
@@ -273,21 +281,21 @@ export async function buildAquarium(scene) {
   const fan = (col, sp) => { const p = [], n = [], grow = (x, y, a, l, w, d) => { const X = x + Math.sin(a) * l, Y = y + Math.cos(a) * l, u = Math.cos(a) * w, v = -Math.sin(a) * w; for (const [ax, ay, az] of [[x - u, y - v, 0], [x + u, y + v, 0], [X + u * .7, Y + v * .7, 0], [x - u, y - v, 0], [X + u * .7, Y + v * .7, 0], [X - u * .7, Y - v * .7, 0]]) { p.push(ax, ay, az + Math.sin(ax * 9) * .05); n.push(0, .3, 1); } if (d) for (const s of d > 4 ? [-sp, 0, sp] : [-sp, sp]) grow(X, Y, a + s * (.7 + rnd() * .6), l * .80, w * .72, d - 1); }; grow(0, 0, 0, .16, .022, 6); const g = new T.BufferGeometry(); g.setAttribute("position", new T.Float32BufferAttribute(p, 3)); g.setAttribute("normal", new T.Float32BufferAttribute(n, 3)); return { scene: new T.Mesh(g, foliage(paint(col, .8), { sway: 1.2, height: 1, glow: .4 })) }; };
   Object.assign(h.own, { kelp0: kelp(), kelp1: kelp(), fan0: fan(0xb03a4a, .5), fan1: fan(0xd08a2a, .42), fan2: fan(0x7a4aa0, .55) });
   const at = (n, z, d, o = {}) => h.put(n, z, d, { ry: rnd() * TAU, ...o, y: sandy(pathX(z) + d, z) + (o.y || 0) });
-  for (let i = 0; i < 26; i++) { const z = (i + rnd()) * LEN / 26, d = R(3.4, 9.5), s = R(.35, 1.3); at("rock" + i % 3, z, d, { s }); for (let k = 0; k < 2; k++) at(rnd() < .5 ? "fan" + (i + k) % 3 : "kelp" + k, z + R(-.7, .7), d - R(.2, .9) * s, { s: R(.6, 1.1), y: .1, ry: R(-.6, .6) - H }); }
-  for (let i = 0; i < 20; i++) at("kelp" + i % 2, (i + rnd()) * LEN / 20, R(4.2, 10), { s: R(.8, 1.4) });
+  for (let i = 0; i < 26; i++) { const z = (i + rnd()) * LEN / 26, d = R(4.4, 9.5), s = R(.35, 1.3); at("rock" + i % 3, z, d, { s }); for (let k = 0; k < 2; k++) at(rnd() < .5 ? "fan" + (i + k) % 3 : "kelp" + k, z + R(-.7, .7), d - R(.2, .9) * s, { s: R(.6, 1.1), y: .1, ry: R(-.6, .6) - H }); }
+  for (let i = 0; i < 20; i++) at("kelp" + i % 2, (i + rnd()) * LEN / 20, R(5.6, 10), { s: R(.8, 1.4) });
   for (let i = 0; i < 16; i++) at("fan" + i % 3, (i + rnd()) * LEN / 16, R(2.2, 3.4), { s: R(.35, .6), ry: -H + R(-.5, .5) });
   h.put("dutch_ship_large_01", 30, 7.6, { y: -.8, ry: .5, s: .17, tilt: .22 });
   h.done();
   // The fish: each swims its own slow line across the back of the tank, against or along with him.
   const swim = [], add = (n, count, spec) => { const p = h.find(n); if (!p) return; for (let i = 0; i < count; i++) { const o = p.scene.clone(); o.traverse(m => { if (m.isMesh) { m.castShadow = true; m.frustumCulled = false; swimming(m.material, n); } }); o.position.set(0, 0, 0); o.rotation.set(0, 0, 0); const g = new T.Group(); g.add(o); tile.root.add(g); swim.push({ g, n, off: i * spec.gap + spec.at, v: spec.v * (1 + i * .13), d: spec.d + i * spec.dd, y: spec.y + i * spec.dy, s: spec.s }); } };
-  add("shark", 2, { at: 4, gap: 19, v: 1.7, d: 4.6, dd: 1.7, y: .1, dy: 1.0, s: 1.05 }); add("hammer", 1, { at: 16, gap: 0, v: 1.2, d: 6.6, dd: 0, y: 1.0, dy: 0, s: 1 }); add("turtle", 2, { at: 9, gap: 15, v: .9, d: 3.6, dd: 1.6, y: 1.3, dy: -.9, s: .9 }); add("whale", 1, { at: 26, gap: 0, v: .7, d: 9.0, dd: 0, y: .2, dy: 0, s: .55 });
+  add("shark", 2, { at: 4, gap: 19, v: 1.7, d: 5.4, dd: 1.4, y: 1.9, dy: .7, s: 1.05 }); add("hammer", 1, { at: 16, gap: 0, v: 1.2, d: 7, dd: 0, y: 2.6, dy: 0, s: 1 }); add("turtle", 2, { at: 9, gap: 15, v: .9, d: 4.2, dd: 1.6, y: 2.3, dy: .5, s: .9 }); add("whale", 1, { at: 26, gap: 0, v: .7, d: 9.0, dd: 0, y: .2, dy: 0, s: .55 });
   // A shoal, as one mesh: every little fish keeps its place and flicks its tail.
-  const N = 90, one1 = (() => { const g = new T.SphereGeometry(1, 10, 6), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const z = p.getZ(i); p.setXYZ(i, p.getX(i) * .018, p.getY(i) * .045 * (1 + (z < -.6 ? (-.6 - z) * 3 : 0)), z * .12); } g.computeVertexNormals(); return g; })(), shoal = new T.InstancedMesh(one1, paint(0xe8a23a, .35, .3), N), dum = new T.Object3D(), seat = Array.from({ length: N }, () => [R(-1, 1), R(-.6, .6), R(-2.4, 2.4), rnd() * TAU]); shoal.frustumCulled = false; tile.root.add(shoal);
+  const N = 170, one1 = (() => { const g = new T.SphereGeometry(1, 10, 6), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const z = p.getZ(i); p.setXYZ(i, p.getX(i) * .018, p.getY(i) * .045 * (1 + (z < -.6 ? (-.6 - z) * 3 : 0)), z * .12); } g.computeVertexNormals(); return g; })(), shoal = new T.InstancedMesh(one1, paint(0xe8a23a, .35, .3), N), dum = new T.Object3D(), seat = Array.from({ length: N }, () => [R(-1, 1), R(-.6, .6), R(-2.4, 2.4), rnd() * TAU]); shoal.frustumCulled = false; tile.root.add(shoal);
   let t = 0; tile.root.add(bubbles.mesh());
   return { ...tile, height: sandy, bed: -1.05, update(dt, st, { chips, dust, boulder }) {
     t += dt;
     for (const f of swim) { const z = st.z + ((f.off + t * f.v - st.z * .35) % 38 + 38) % 38 - 15, x = pathX(st.z) + f.d + Math.sin(t * .3 + f.off) * .5, w = Math.sin(t * 2.1 + f.off); f.g.position.set(x, f.y + Math.sin(t * .5 + f.off) * .25, z); f.g.rotation.set(0, (FACE[f.n] || 0) + w * .05, w * .04); f.g.scale.setScalar(f.s); }
-    const cz = st.z + ((t * .9 - st.z * .4) % 30 + 30) % 30 - 10; seat.forEach(([x, y, z, a], i) => { const c = Math.sin(t * .8 + a) * .25; dum.position.set(pathX(st.z) + 2.9 + x + c, .9 + y + Math.sin(t + a) * .1, cz + z + Math.cos(t * .7 + a) * .3); dum.rotation.set(0, Math.sin(t * 11 + a) * .22 + .1, 0); dum.scale.setScalar(.8 + (i % 5) * .12); dum.updateMatrix(); shoal.setMatrixAt(i, dum.matrix); }); shoal.instanceMatrix.needsUpdate = true;
+    const cz = st.z + ((t * .9 - st.z * .4) % 30 + 30) % 30 - 10; seat.forEach(([x, y, z, a], i) => { const c = Math.sin(t * .8 + a) * .25; const two = i % 2; dum.position.set(pathX(st.z) + 3.4 + two * 1.8 + x + c, 1.5 + two * 1.3 + y + Math.sin(t + a) * .1, cz + two * 9 + z + Math.cos(t * .7 + a) * .3); dum.rotation.set(0, Math.sin(t * 11 + a) * .22 + .1, 0); dum.scale.setScalar(.8 + (i % 5) * .12); dum.updateMatrix(); shoal.setMatrixAt(i, dum.matrix); }); shoal.instanceMatrix.needsUpdate = true;
     if (st.v > .5) { const b = boulder.position; if (Math.random() < dt * 24) dust.puff(b.x + (Math.random() - .5) * 2, sandy(b.x, b.z) + .3, b.z + (Math.random() - .3) * 2, .8, 1.6); bubbles.from(b.x + (Math.random() - .5) * 2.4, b.y + (Math.random() - .3) * 1.4, b.z + (Math.random() - .5) * 2.4, dt * 34); bubbles.from(pathX(st.z) + (Math.random() - .5) * .3, .35, st.z + .5 + Math.random() * .3, dt * 12); }
     bubbles.update(dt);
   } };
@@ -315,7 +323,7 @@ export async function buildSpace(scene) {
   const tile = tiles(scene), { G } = tile, rnd = mulberry32(1969), R = (a, b) => a + rnd() * (b - a);
   const [[g], [rocks], earthMap] = await Promise.all([kit("museum", ["space"]), kit("museum", ["rocks"]), ASSETS.tex("museum/earth.webp", { srgb: true }), ground(G, { dir: "museum/tex/", names: ["moon", "moon"], heights: false, height: lunar, scale: 3.2, colour: 0xb9b6b0, reach: 60, flat: 2.2, wet: 1.1 })]);
   const lots = tile.lots = {}, put = (n, z, d, { y = 0, ry = -H, s = 1, tilt = 0 } = {}) => { const x = pathX(z) + d; (lots[n] ||= []).push(mat(x, lunar(x, z) + y, z, ry, s, tilt)); }, own = {}, frame = paint(0x3a4046, .4, .7);
-  put("capsule", 9, 5.0, { y: -.05, ry: .6, s: 1.15 }); put("suit", 17.2, 3.4, { ry: -H + .3 }); put("suit", 22.4, 4.2, { ry: -H - .5 }); put("sputnik", 33, 4.6, { y: 1.5, ry: .4, s: .9 }); put("capsule", 47, 6.6, { y: -.05, ry: 2.4, s: 1.15 }); put("suit", 41, 3.6, { ry: -H + .1 });
+  put("capsule", 9, 5.0, { y: -.05, ry: .6, s: 1.15 }); put("suit", 17.2, 6.6, { ry: -H + .3 }); put("suit", 22.4, 7.6, { ry: -H - .5 }); put("sputnik", 33, 4.6, { y: 1.5, ry: .4, s: .9 }); put("capsule", 47, 6.6, { y: -.05, ry: 2.4, s: 1.15 }); put("suit", 41, 6.9, { ry: -H + .1 });
   tile.find = n => piece(g, n);
   const pole = new T.CylinderGeometry(.02, .02, 3.2, 8).translate(0, 1.6, 0); own.pole = { scene: new T.Mesh(pole, frame) }; put("pole", 33, 4.6);
   // The lights that make it day: a truss across the hall every fourteen metres, lamps burning.
@@ -348,9 +356,22 @@ export async function buildRoof(scene) {
   h.own.vent = { scene: new T.Mesh(merge([lathe([[.16, 0], [.16, .7], [.3, .72], [.3, .84], [0, .98]], 16)]), lead) }; h.own.stack = { scene: new T.Mesh(merge([block(.8, 1.7, 1.6, 0, 0, 0, 2.4), block(.95, .14, 1.75, 0, 1.7), ...[-.5, 0, .5].map(z => lathe([[.13, 1.84], [.11, 2.3], [.14, 2.32], [.14, 2.38]], 12).translate(0, 0, z))]), stone) };
   for (const z of [15.5, 33, 50]) { h.put("exterior_aircon_unit", z, 4.6, { y: .34, s: 1.2 }); h.put("vent", z + 2.6, 3.8); h.put("vent", z - 2.4, 4.9, { s: .8 }); } h.put("stack", 18.5, 5.4, { ry: 0 }); h.put("stack", 46.5, 5.4, { ry: 0 }); h.own.pole = group([lathe([[.07, 0], [.045, 5.2], [.09, 5.24], [.09, 5.34], [0, 5.4]], 12), white]); h.put("pole", 36, 5.6);
   // The city below: roofs and lit windows, thinning out towards the water.
-  const c = document.createElement("canvas"); c.width = c.height = 256; const x = c.getContext("2d"); x.fillStyle = "#6d6258"; x.fillRect(0, 0, 256, 256); for (let i = 0; i < 8; i++) for (let j = 0; j < 8; j++) { x.fillStyle = rnd() < .28 ? "#ffd890" : "#2c2f36"; x.fillRect(i * 32 + 9, j * 32 + 7, 14, 19); } const win = new T.CanvasTexture(c); win.wrapS = win.wrapT = T.RepeatWrapping; win.colorSpace = T.SRGBColorSpace;
-  const town = new T.MeshStandardMaterial({ map: win, emissiveMap: win, emissive: 0x3a2a18, roughness: .85 }), tops = paint(0x7a6a5c, .9), b1 = [], b2 = []; for (let i = 0; i < 44; i++) { const d = 16 + Math.pow(rnd(), 1.3) * 70, z = R(0, LEN), w = R(5, 11), t = -R(1, 6) - d * .10 + (rnd() < .3 ? R(8, 17) : 0); b1.push(block(w, 30, R(5, 10), d, t - 30, z, 13)); const pitched = rnd() < .5; b2.push(pitched ? new T.CylinderGeometry(.01, w * .72, 2.4, 4).rotateY(Math.PI / 4).translate(d, t + 1.2, z) : block(w * .5, 1.2, 2.5, d, t, z)); }
-  scatter(G, { scene: new T.Mesh(merge(b1), town) }, one, { cast: false }); scatter(G, { scene: new T.Mesh(merge(b2), tops) }, one, { cast: false });
+  const c = document.createElement("canvas"); c.width = c.height = 1024; const x = c.getContext("2d"); x.fillStyle = "#5b5049"; x.fillRect(0, 0, 1024, 1024);
+  for (let i = 0; i < 5200; i++) { x.fillStyle = `rgba(${rnd() < .5 ? "20,14,12" : "190,160,140"},.07)`; x.fillRect((rnd() * 128 | 0) * 8, (rnd() * 170 | 0) * 6, 16, 5); }   // brick
+  const gl = document.createElement("canvas"); gl.width = gl.height = 1024; const y2 = gl.getContext("2d"); y2.fillStyle = "#000"; y2.fillRect(0, 0, 1024, 1024);
+  for (let j = 0; j < 8; j++) { x.fillStyle = "#8a7c6c"; x.fillRect(0, j * 128 + 118, 1024, j % 4 ? 3 : 10); x.fillStyle = "rgba(0,0,0,.35)"; x.fillRect(0, j * 128 + (j % 4 ? 121 : 128), 1024, 4); for (let i = 0; i < 8; i++) {
+    const X = i * 128 + 36, Yy = j * 128 + 22, on = rnd() < .17, w = 54, hh = 84; x.fillStyle = "#9a8b79"; x.fillRect(X - 7, Yy - 10, w + 14, 9); x.fillRect(X - 9, Yy + hh, w + 18, 7); x.fillStyle = "rgba(0,0,0,.4)"; x.fillRect(X - 5, Yy + hh + 7, w + 10, 5);
+    const g = x.createLinearGradient(0, Yy, 0, Yy + hh); g.addColorStop(0, on ? "#ffd694" : "#2a3444"); g.addColorStop(1, on ? "#c98a45" : "#151a22"); x.fillStyle = g; x.fillRect(X, Yy, w, hh); if (on) { y2.fillStyle = rnd() < .5 ? "#a87236" : "#7a5630"; y2.fillRect(X, Yy, w, hh); }
+    if (rnd() < .5) for (const q of [x, on && y2]) if (q) { q.fillStyle = on ? "#7a4a26" : "#39404a"; q.fillRect(X, Yy, 12, hh); q.fillRect(X + w - 12, Yy, 12, hh); }   // curtains
+    for (const q of [x, y2]) { q.fillStyle = q === x ? "#d8cfc0" : "#000"; q.fillRect(X + w / 2 - 2, Yy, 4, hh); q.fillRect(X, Yy + hh / 2 - 2, w, 4); } } }
+  const texture = q => { const m = new T.CanvasTexture(q); m.wrapS = m.wrapT = T.RepeatWrapping; m.colorSpace = T.SRGBColorSpace; m.anisotropy = 4; return m; };
+  const town = new T.MeshStandardMaterial({ map: texture(c), emissiveMap: texture(gl), emissive: 0xffffff, emissiveIntensity: .8, roughness: .85 }), tops = paint(0x4d4a4c, .9), trim = paint(0x9c8f80, .85), b1 = [], b2 = [], b3 = [];
+  // Near roofs sit well below the parapet, so he always has open sky behind him; the skyline climbs further off.
+  for (let i = 0; i < 64; i++) { const d = 15 + Math.pow(rnd(), 1.2) * 74, z = R(0, LEN), w = R(6, 12), l = R(6, 11), t = d < 34 ? -R(3.5, 8) : -R(1, 6) - d * .06 + (rnd() < .3 ? R(5, 13) : 0);
+    b1.push(block(w, 30, l, d, t - 30, z, 13)); b3.push(block(w + .7, .35, l + .7, d, t - .1, z), block(w + .3, .5, l + .3, d, t + .25, z));
+    if (rnd() < .55) b2.push(new T.CylinderGeometry(.35 * w, .72 * w, 2.6, 4, 1).rotateY(Math.PI / 4).scale(1, 1, l / w).translate(d, t + 2, z)); else b2.push(block(w * .4, 1.6, 2.5, d, t + .6, z), lathe([[0, 0], [.9, 0], [.9, 1.5], [0, 2.1]], 12).translate(d + w * .25, t + 1.4, z + l * .25));
+    for (let k = 0; k < 2; k++) { const cz = z + (k ? .36 : -.36) * l; b3.push(block(1.1, 2.6, .8, d - w * .3, t + .6, cz)); for (const o of [-.28, .28]) b2.push(block(.24, .5, .24, d - w * .3 + o, t + 3.2, cz)); } }
+  for (const [geo, m] of [[b1, town], [b2, tops], [b3, trim]]) scatter(G, { scene: new T.Mesh(merge(geo), m) }, one, { cast: false });
   h.done(); const lights = lamps(tile, h.spots, { colour: 0xffc070, power: 14, reach: 7 });
   return { ...tile, far: await horizon(tile.root, "museum/dawn.webp", 1.15, 4, .35), height: (x, z) => x - pathX(z) > W ? -14 : 0, update(dt, st, { dust }) { lights(st.z); if (st.v > 4 && Math.random() < dt * 14) dust.puff(pathX(st.z) + (Math.random() - .5) * 1.4, .1, st.z - .8, .4, .9); } };
 }
