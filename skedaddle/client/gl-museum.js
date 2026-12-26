@@ -233,7 +233,7 @@ export async function buildArmoury(scene) {
 }
 
 export async function buildStores(scene) {
-  const h = await hall(scene, { seed: 67, floor: "concrete", kits: ["stores", "statues", "egypt", "dino"], colour: 0xb4b0a6, scale: 3.2, wet: .7 }), wall = await surface("plaster", { color: 0x8c948c, s: 3 }), pipe = paint(0x7a3024, .5, .3), steel = paint(0x8c9296, .45, .6), card = paint(0x8d6f4c, .9);
+  const h = await hall(scene, { seed: 67, floor: "concrete", kits: ["stores", "statues", "egypt", "dino"], colour: 0xb4b0a6, scale: 3.2, wet: .92 }), wall = await surface("plaster", { color: 0x8c948c, s: 3 }), pipe = paint(0x7a3024, .5, .3), steel = paint(0x8c9296, .45, .6), card = paint(0x8d6f4c, .9);
   const W = 5.4, Y = 4.7; h.wall([[W, 0], [W, Y]], wall); h.wall([[W - .01, 0], [W - .01, 1.35]], paint(0x35524c, .55, 0, { side: T.DoubleSide }));
   for (const [y, r, m] of [[4.35, .07, pipe], [4.1, .05, steel], [3.95, .03, steel]]) h.wall(Array.from({ length: 9 }, (_, i) => [W - .2 + r * Math.cos(i / 8 * TAU), y + r * Math.sin(i / 8 * TAU)]), m);
   // Everything a museum owns and has no room to show: racks of crates, dust sheets, things with labels tied on.

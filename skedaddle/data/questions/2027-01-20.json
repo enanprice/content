@@ -2536,33 +2536,49 @@
     "round": 19,
     "difficulty": "brutal",
     "category": "maths & logic",
-    "question": "A two-digit prime whose digits add up to 10",
+    "question": "One of the five Platonic solids (regular 3D shapes)",
     "answers": [
       [
-        "19",
-        "Nineteen"
+        "Cube",
+        "Hexahedron",
+        "Regular hexahedron"
       ],
       [
-        "37",
-        "Thirty-seven"
+        "Tetrahedron",
+        "Triangular pyramid",
+        "Triangle based pyramid",
+        "Regular tetrahedron"
       ],
       [
-        "73",
-        "Seventy-three"
+        "Octahedron",
+        "Regular octahedron"
+      ],
+      [
+        "Dodecahedron",
+        "Regular dodecahedron"
+      ],
+      [
+        "Icosahedron",
+        "Regular icosahedron"
       ]
     ],
     "reject": [
-      "91",
-      "55",
-      "28",
-      "46",
-      "64",
-      "82"
+      "Sphere",
+      "Cuboid",
+      "Cylinder",
+      "Cone",
+      "Prism",
+      "Square",
+      "Square pyramid",
+      "Triangle",
+      "Pentagon",
+      "Hexagon",
+      "Octagon"
     ],
-    "explanation": "Only three: 19, 37 and 73 (91 = 7 x 13).",
-    "source": "https://oeis.org/A000040",
-    "bankId": "open-two-digit-prime-whose-digits-add-up-to-10",
-    "ease": 14
+    "explanation": "Only five solids have identical regular faces meeting the same way at every corner: the tetrahedron, cube, octahedron, dodecahedron and icosahedron.",
+    "source": "https://en.wikipedia.org/wiki/Platonic_solid",
+    "bankId": "open-one-of-the-five-platonic-solids",
+    "ease": 16
   },
   {
     "id": "2027-01-20-r20",

@@ -118,7 +118,7 @@ function measureStage() {
   if ([S.LOADING, S.INTRO].includes(state) && !document.body.classList.contains("keys")) {   // the statue fills whatever the start screen's panels leave
     const beside = innerWidth >= 900 && innerWidth > innerHeight * 1.3, a = $("chart").getBoundingClientRect().bottom, b = $("intro-bottom").getBoundingClientRect().top;
     const show = beside ? innerHeight * .8 : b - a - 22, floor = beside ? innerHeight * .9 : b - top - 10;
-    if (show > 90) return scene.setStage({ floor, height: Math.min(r.height * 0.78, 190), show });
+    if (show > 50) return scene.setStage({ floor, height: Math.min(r.height * 0.78, 190), show });
   }
   scene.setStage({ floor: r.bottom - top - 6, height: Math.min(r.height * 0.78, 190) });
 }
@@ -298,7 +298,7 @@ async function onCorrect(res) {
   setState(S.ANSWER_CORRECT_TRANSITION);
   $("timer").classList.remove("show"); $("danger").style.opacity = 0;
   // Say when a typo was forgiven, so nobody wonders whether the game is being generous to others.
-  verdict("right", res.fuzzy ? `✓ Counted as ${res.answer} (typo forgiven)` : `✓ ${res.answer}`);
+  verdict("right", res.fuzzy ? `✓ Counted as ${upper(res.answer)} (typo forgiven)` : `✓ ${upper(res.answer)}`);
   audio.play("chime"); audio.grindStop();
   const run = res.run;
   flash(res, run);
@@ -385,9 +385,9 @@ async function expire() {
 async function resync(run) {
   let r = run;
   if (!r) {
-    const was = state, q = game.q;
+    const was = state, q = game.q, sent = game.lastSent;
     try { r = (await game.api.state()).run; } catch { return connectionLost(); }
-    if (was === S.QUESTION_ACTIVE && (state !== was || game.q !== q)) return;   // he answered while we asked: that reply settles it
+    if (was === S.QUESTION_ACTIVE && (state !== was || game.q !== q || game.lastSent !== sent)) return;   // he answered while we asked: that reply settles it
   }
   game.run = r;
   if (!r) return toIntro("new");
@@ -462,7 +462,7 @@ function renderReview(run) {
   for (const r of rows) {
     const li = document.createElement("li"), q = document.createElement("p"), a = document.createElement("p"), o = document.createElement("p"); li.className = r.correct ? "ok" : "no"; li.value = r.round;
     q.textContent = r.text; a.className = "rv-a"; a.textContent = r.correct ? `✓ ${upper(r.yours)}` : "✗ Caught"; if (r.correct) { const t = document.createElement("small"); t.textContent = secs(r.ms) + (r.misses ? ` · ${r.misses} wrong first` : ""); a.append(t); }
-    o.className = "rv-o"; o.textContent = r.others.length ? `Also: ${r.others.join(", ")}${r.more ? ` and ${r.more} more` : ""}` : ""; li.append(q, a, o); list.append(li);
+    o.className = "rv-o"; o.textContent = r.others.length ? `Also: ${r.others.map(upper).join(", ")}${r.more ? ` and ${r.more} more` : ""}` : ""; li.append(q, a, o); list.append(li);
   }
 }
 

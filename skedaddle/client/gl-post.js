@@ -108,7 +108,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       // Blur along the camera's movement, but leave the runner (who moves with the camera) sharp.
       vec3 W = (invView * vp).xyz; float keep = passing(W);
       vec4 pc = prevVP * vec4(W, 1.0); vec2 vel = (vUv - (pc.xy / pc.w * .5 + .5)) * blurAmt * keep * calm * step(z, 95.);   // stars and planets travel with him
-      float vl = length(vel); vel *= min(1.0, .022 / max(vl, 1e-5));
+      float vl = length(vel); vel *= min(1.0, .022 * calm / max(vl, 1e-5));
       // One loop does two jobs: the streak of the passing world, and a touch of lens blur on the far wall. A tap that lands on something nearer is left out, so he never smears into the scenery.
       float far = smoothstep(focus * 1.7, focus * 4.5, z) * 2. * size.y / 720.; bool moving = vl > .0008;
       if (moving) { float j = ign(gl_FragCoord.xy); vec3 s = col; float k = 1.; for (int i = 0; i < TAPS; i++) { float a = (float(i) + j) * 2.39996; vec2 o = vUv + vel * ((float(i) + j) / float(TAPS) - .5) + vec2(cos(a), sin(a)) * far * (float(i) + j) / float(TAPS) / size; float f = smoothstep(z * .90, z * .96, zAt(o)); s += min(texture2D(tColor, o).rgb, vec3(12.)) * f; k += f; } col = s / k; }

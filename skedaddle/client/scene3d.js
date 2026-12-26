@@ -83,7 +83,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   const settle = () => { st.b.body = newHead(hull, st.b.on === null ? 0 : STAND); }; settle();
   const runner = createRunner(scene, s => { onEvent("step", s); if (!reduced) for (let i = 0; i < 3; i++) { dust.puff(runner.group.position.x + (Math.random() - .5) * .25, 0.05, st.z - .1, 0.26, 0.7); chips.throwUp(runner.group.position.x, 0.03, st.z - .1, 2.2, .5); } });
   const dust = createDust(scene), chips = createChips(scene), shards = createChips(scene, 12, SHARD), loot = createChips(scene, 24, [.13, .09, .3]), airborne = createAir(scene), snow = xmas && !reduced ? createSnow() : null, santa = xmas && !reduced ? createSleigh(scene) : null, clue = createClue(scene), ride = createRide(scene);
-  const underHead = createPatch(scene, R * 2.3, R * 2.6), underHim = createPatch(scene, 1.3, 2.7);
+  const underHead = createPatch(scene, R * 2.8, R * 3.2), underHim = createPatch(scene, 1.3, 2.7);
   Object.assign(loot.mesh.material, { metalness: .85, roughness: .28 }); loot.colour(0xf0b030);
   let cast = null;
   const worlds = createWorlds(renderer, scene, { phone, festive: xmas, sun, bounce, ride, target: post.thumb(), live: () => ready, stopped: () => stopped, actors: async () => { await cast; return scene.children.filter(o => !o.isLight && !o.isPoints && !(world && o === world.root)); } });
@@ -149,7 +149,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     ride.place(x, zh, runner.group, st);
 
     airborne.t.value = st.t; airborne.at.value.set(x, 0, st.z); if (snow) { snow.u.t.value = st.t; snow.u.at.value.set(x, 0, st.z); }
-    const low = p[1] / R; underHead(boulder.position.x, heightAt(boulder.position.x, zc) + (world && world.bed || 0), zc, boulder.visible ? .9 * clamp(2.1 - low, 0, 1) : 0);
+    const low = p[1] / R; underHead(boulder.position.x, heightAt(boulder.position.x, zc) + (world && world.bed || 0), zc, boulder.visible ? clamp(2.2 - low, 0, 1) : 0);
     underHim(x, heightAt(x, st.z), st.z, ride.wheels ? .7 : 0);
     touch.ball.value.set(boulder.position.x, boulder.position.y, zc, R); touch.feet.value.set(x, st.lift, st.z);
     for (const [i, n] of ["ball_l", "ball_r"].entries()) { const b = world && !world.look.ride && runner.bone(n), s = touch.soles.value[i]; if (b) { b.getWorldPosition(s); s.y -= .05; } else s.y = 9; }

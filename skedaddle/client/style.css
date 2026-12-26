@@ -402,7 +402,7 @@ body.late .q-meta { color: var(--red-ink); }
 .sheet { padding: 22px 22px 24px; animation: sheet-in .45s cubic-bezier(.2,.9,.3,1) both; background: none; }
 @keyframes sheet-in { from { transform: translateY(24px) rotate(1deg); opacity: 0; } to { transform: none; opacity: 1; } }
 .r-kicker { font: 400 12.5px var(--font-label); letter-spacing: .08em; text-transform: none; color: var(--ink-soft); }
-.r-title { margin: 4px 0 2px; font: 400 clamp(27px, 7.4vw, 36px)/1.12 var(--font-display); color: var(--ink); }
+.r-title { margin: 4px 0 14px; font: 400 clamp(27px, 7.4vw, 36px)/1.12 var(--font-display); color: var(--ink); }
 .results.escaped .r-title { color: var(--leaf); text-shadow: none; }
 .sheet .route-map { margin: 4px 0 12px; }
 .r-score > div, .stats-grid div { background: rgba(20,26,44,.09); border: 1.5px solid rgba(20,26,44,.18); border-radius: 10px; }
@@ -729,3 +729,7 @@ body[data-state="LOADING"] #band, body[data-state="INTRO"] #band { display: none
 /* With the keyboard up there's little picture left: one small line, not a banner across the chase. */
 body.keys .flash strong, body.tight .flash strong { font-size: clamp(20px, 6vw, 26px); -webkit-text-stroke-width: 5px; }
 body.keys .flash small, body.tight .flash small { font-size: 12.5px; padding: 2px 9px; }
+@media (max-width: 899px) { body[data-state="INTRO"] .icon-btn, body[data-state="LOADING"] .icon-btn { width: 34px; height: 34px; margin-top: 12px; } body[data-state="INTRO"] .icon-btn::after { content: ""; position: absolute; inset: -6px; }
+  .chart .logo { width: min(86%, 400px); margin-top: 8px; } }
+@media (max-height: 640px) and (max-width: 899px) { .chart .logo { margin-top: 2px; } .chart { padding-top: 10px; } }
+@media (max-width: 340px) { .chart .logo { width: 78%; transform: translateX(-4%); } }

@@ -3,6 +3,7 @@
 import * as T from "./three.js";
 import { ASSETS } from "./gl-assets.js";
 import { heightAt } from "./gl-world.js";
+import { merge } from "./gl-museum.js";
 
 /** rear: metres of vehicle behind his hips (that's where the head hits). zoom: how much further back the camera sits.
     tall: changes for a phone held upright (yaw turns the camera further round; reach shortens the head's lead).
@@ -39,6 +40,11 @@ function buildBiplane() {
   add(rod(.03, 1.2), dark, 0, .325, .72, 0, 0, Math.PI / 2); add(rod(.03, .75), dark, 0, .72, -1.95, .35);
   const prop = new T.Group(); prop.name = "prop"; prop.position.set(0, 1.12, 1.58); g.add(prop);
   add(box(.13, 1.9, .04), wood, 0, 0, 0, 0, 0, 0, prop); add(new T.SphereGeometry(.12, 14, 10), brass, 0, 0, 0, 0, 0, 0, prop);
+  // One draw for each paint, not one for each strut: only the wheels and propeller move on their own.
+  for (const to of [g, ...g.children.filter(o => o.isGroup)]) {
+    const by = new Map(); for (const o of to.children.filter(o => o.isMesh)) { o.updateMatrix(); by.set(o.material, [...(by.get(o.material) || []), o.geometry.applyMatrix4(o.matrix)]); to.remove(o); }
+    for (const [m, list] of by) to.add(new T.Mesh(merge(list), m));
+  }
   return g;
 }
 
