@@ -32,8 +32,8 @@ export function stepHead(b, hull, moved, dt, { g = 9.81, edge = -Infinity, stand
   const n = Math.max(1, Math.round(dt / STEP)), h = dt / n, want = moved / dt, { p, v, w, q, m } = b, { pts, inertia: I, size = 1.6 } = hull; let worst = 0;
   const rolling = Math.abs(want) > .3, brisk = Math.max(1, want / 6.8) ** 2, hold = steady * brisk;
   for (let i = 0; i < n; i++) {
-    // shortcut: tons of marble at this speed would really sail over its bumps; braking it on the way up keeps the hops low and heavy.
-    v[1] -= g * h; if (b.air && v[1] > 0) v[1] *= Math.exp(-(10 + g) * h); v[0] -= (6 * brisk * p[0] + 4 * v[0]) * h; w[0] += push * h;
+    // shortcut: tons of marble at this speed would really sail over its bumps; braking it on the way up, and bringing it down fast, keeps it on the floor.
+    v[1] -= g * (b.air && edge === -Infinity ? 4 : 1) * h; if (b.air && v[1] > 0) v[1] *= Math.exp(-(10 + g) * h); v[0] -= (6 * brisk * p[0] + 4 * v[0]) * h; w[0] += push * h;
     if (rolling) { v[2] += ((want - v[2]) * 9 - p[2] * 40 * brisk) * h; w[0] += (want / size - w[0]) * 14 * h; }   // keeps turning even off a flat neck
     const slow = Math.exp(-(rolling ? .1 : 1.6) * h); for (let k = 0; k < 3; k++) w[k] *= slow;   // the floor takes a little out of every turn
     // Ears level, more or less.

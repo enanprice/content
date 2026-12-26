@@ -28,16 +28,17 @@ function remote(base = "") {
         if (token) headers["x-skedaddle-token"] = token;
         res = await fetch(base + path, {
           method, cache: "no-store", credentials: base ? "omit" : "same-origin",
-          headers, body: body ? JSON.stringify(body) : undefined
+          headers, body: body ? JSON.stringify(body) : undefined,
+          signal: AbortSignal.timeout ? AbortSignal.timeout(4000) : undefined   // a stalled signal must not hold up the chase
         });
-      } catch {
-        if (attempt < 2) { await sleep(350 * (attempt + 1)); continue; }
+      } catch (e) {
+        if (attempt < (e.name === "TimeoutError" ? 1 : 2)) { await sleep(350 * (attempt + 1)); continue; }
         throw new Error("offline");
       }
       const fresh = res.headers.get("x-skedaddle-token");
       if (fresh && fresh !== token) { token = fresh; try { localStorage.setItem(TOKEN_KEY, fresh); } catch { /* ignore */ } }
-      if (res.status === 429 && attempt < 3) { await sleep(450); continue; }
-      return res.json().catch(() => ({ error: "bad-response" }));
+      if (res.status === 429 || res.status >= 500) { if (attempt < 3) { await sleep(450); continue; } throw new Error("busy"); }
+      return res.json();   // garbage throws: treated as a lost connection, never as "no run"
     }
   }
   return {

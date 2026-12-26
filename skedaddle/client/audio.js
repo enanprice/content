@@ -24,7 +24,7 @@ export function createAudio() {
   let ctx = null, master = null, unlocked = false;
   let wantOn = store.get(MUTE_KEY) !== "1";
   const buffers = {};
-  let noise = null, grind = null, tune = null, mood = "menu";
+  let noise = null, grind = null, tune = null, mood = "menu", room = null, rolling = false;
 
   function init() {
     if (ctx) return ctx;
@@ -49,6 +49,7 @@ export function createAudio() {
     await Promise.all(names.filter(n => list[n] && !buffers[n]).map(async n => {
       const takes = buffers[n] = [];
       await Promise.all(list[n].files.map(async f => { try { takes.push(await dec.decodeAudioData(await (await fetch(new URL(f, SFX))).arrayBuffer())); } catch { /* synth fallback */ } }));
+      if (!takes.length) delete buffers[n];   // so it can be tried again
     }));
   }
   function loop(name) {
@@ -119,17 +120,17 @@ export function createAudio() {
     get on() { return wantOn && unlocked; },
     /** Call on the first user gesture. Turns sound on unless the player muted it before. */
     unlock() {
-      if (unlocked) return;
+      if (unlocked) return wake();
       unlocked = true;
-      if (init() && ctx.state === "suspended") ctx.resume();
-      applyGain(); music();
+      init(); wake(); applyGain(); music();
     },
     toggle() {
       wantOn = !(wantOn && unlocked);
-      if (!unlocked) { unlocked = true; init(); if (ctx && ctx.state === "suspended") ctx.resume(); }
+      unlocked = true; init(); wake();
       store.set(MUTE_KEY, wantOn ? "0" : "1");
       applyGain(); music();
-      if (!wantOn) { this.grindStop(); if (bed) { bed.stop(); bed = null; } }
+      if (!wantOn) { hushRoll(); if (bed) { bed.stop(); bed = null; } }
+      else { if (rolling) this.grindStart(); if (room) this.zone(room); }
       return wantOn;
     },
     /** The takes every run needs; each zone's own sounds load when it comes up. */
@@ -138,23 +139,25 @@ export function createAudio() {
     music,
     /** Cross-fade to a zone's ambience. */
     async zone(id) {
-      const [name, floor] = BEDS[id] || BEDS.dino; surface = floor;
+      const [name, floor] = BEDS[id] || BEDS.dino; surface = floor; room = id;
       if (!on() || (bed && bed.name === name)) return;
       await load([name, "step_" + floor]);
-      if (!on() || (bed && bed.name === name)) return;
+      if (!on() || room !== id || (bed && bed.name === name)) return;
       if (bed) bed.stop();
       bed = loop(name); if (bed) { bed.name = name; bed.g.gain.setTargetAtTime(bed.vol, ctx.currentTime, 0.8); }
     },
+    /** The run is over: the engine, river or room tone goes. */
+    leave() { room = null; if (bed) { bed.stop(); bed = null; } },
     play(name, arg) {
       if (name === "crush") scratch();
       if (!on()) return;
       const takes = name === "step" ? ["step_" + surface] : CUES[name] || [];
-      if (takes.map(n => playFile(n, name === "step" ? arg || 1 : name === "thud" ? .06 + arg * .3 : 1)).some(Boolean)) return;
+      if (takes.map(n => playFile(n, name === "step" ? arg || 1 : name === "thud" ? .06 + arg * .3 : 1, name === "thud" ? 1.12 - arg * .3 + Math.random() * .12 : undefined)).some(Boolean)) return;
       if (synth[name]) synth[name](arg);
     },
     /** The head: a recorded stone roll that swells as it closes in. */
     grindStart() {
-      music("chase");
+      rolling = true; music("chase");
       if (!on() || grind) return;
       const roll = loop("boulder_roll"); if (roll) { grind = { roll }; return; }
       const src = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain();
@@ -178,13 +181,16 @@ export function createAudio() {
       grind.hum.frequency.setTargetAtTime(38 + k * (frantic ? 60 : 40), t, 0.05);
       if (grind.src.playbackRate) grind.src.playbackRate.setTargetAtTime(1 + k * 0.6, t, 0.05);
     },
-    grindStop() {
+    grindStop() { rolling = false; hushRoll(); }
+  };
+  function hushRoll() {
       if (tune) tune.danger.g.gain.setTargetAtTime(0, ctx.currentTime, .4);
       if (!grind) return;
       const { roll, src, g, hum } = grind; grind = null;
       if (roll) return roll.stop();
       g.gain.setTargetAtTime(0, ctx.currentTime, 0.05);
       setTimeout(() => { try { src.stop(); hum.stop(); } catch { /* already stopped */ } }, 300);
-    }
-  };
+  }
+  /** Phones stop the sound for a call or an alarm, and some won't start it on the first touch: any tap or key brings it back. */
+  function wake() { if (ctx && ctx.state !== "running" && !document.hidden) Promise.resolve(ctx.resume()).catch(() => {}); }
 }
