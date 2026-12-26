@@ -223,8 +223,8 @@ export function createScene(canvas, { reduced = false } = {}) {
   }
   /** It lands: a jolt, dust and grit, all by how hard. */
   function thump(hit) {
-    const k = clamp((hit - 1.4) / 5, 0, 1); ride.kick(k); if (st.b.on !== null || st.b.mode === "topple") { onEvent("gate"); dust.ring(boulder.position, 34); } else onEvent("thud", k);
-    if (!reduced) st.knock.v -= .25 + k * 2.2;
+    const k = clamp((hit - 2) / 10, 0, 1); ride.kick(k); if (st.b.on !== null || st.b.mode === "topple") { onEvent("gate"); dust.ring(boulder.position, 34); } else if (k > .15 && st.t - (st.thud ?? -1) > .34) { st.thud = st.t; onEvent("thud", k); }   // one boom a turn, or they drown the music
+    if (!reduced) st.knock.v -= .25 + k * 2.6;
     for (let i = 0; i < 3 + k * 8; i++) { dust.puff(boulder.position.x + (Math.random() - .5) * 2, .1, boulder.position.z + .4 + Math.random() * .6, .7 + Math.random() * .6, 1.6); chips.throwUp(boulder.position.x + (Math.random() - .5) * 1.6, .05, boulder.position.z + .5, 3); }
   }
   function draw() {

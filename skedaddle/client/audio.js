@@ -57,7 +57,7 @@ export function createAudio() {
     return { src, g, vol: list[name].suggestedGain, stop() { g.gain.setTargetAtTime(0, ctx.currentTime, 0.3); setTimeout(() => { try { src.stop(); } catch { /* already */ } }, 1500); } };
   }
   // ---- the music: the caper tune, and strings and drums at exactly the same pace that rise as the head closes in ----
-  const LEVEL = { menu: .16, chase: .30 }, HUSH = { menu: 900, chase: 16000 };
+  const LEVEL = { menu: .22, chase: .52 }, HUSH = { menu: 900, chase: 16000 };
   function music(next = mood) {
     mood = next; if (!on() || !LEVEL[mood]) return;
     if (!tune) {
@@ -149,7 +149,7 @@ export function createAudio() {
       if (name === "crush") scratch();
       if (!on()) return;
       const takes = name === "step" ? ["step_" + surface] : CUES[name] || [];
-      if (takes.map(n => playFile(n, name === "step" ? arg || 1 : name === "thud" ? .12 + arg * .5 : 1)).some(Boolean)) return;
+      if (takes.map(n => playFile(n, name === "step" ? arg || 1 : name === "thud" ? .06 + arg * .3 : 1)).some(Boolean)) return;
       if (synth[name]) synth[name](arg);
     },
     /** The head: a recorded stone roll that swells as it closes in. */
@@ -172,7 +172,7 @@ export function createAudio() {
     /** k: 0 (walls wide open) to 1 (touching). */
     grindSet(k, frantic) {
       if (!grind) return;
-      const t = ctx.currentTime; if (tune) tune.danger.g.gain.setTargetAtTime(.38 * k * k, t, .25);
+      const t = ctx.currentTime; if (tune) tune.danger.g.gain.setTargetAtTime(.62 * k * k, t, .25);
       if (grind.roll) { grind.roll.g.gain.setTargetAtTime(grind.roll.vol * (0.22 + 1.1 * k * k), t, 0.08); grind.roll.src.playbackRate.setTargetAtTime(0.85 + k * 0.3, t, 0.1); return; }
       grind.f.frequency.setTargetAtTime(140 + k * k * (frantic ? 700 : 520), t, 0.05);
       grind.hum.frequency.setTargetAtTime(38 + k * (frantic ? 60 : 40), t, 0.05);
