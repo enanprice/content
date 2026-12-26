@@ -13,7 +13,10 @@
       "haddock",
       "goldfish",
       "shark",
-      "trout",
+      [
+        "trout",
+        "rainbow trout"
+      ],
       "plaice",
       "mackerel",
       "sardine",
@@ -45,7 +48,10 @@
       ],
       "piranha",
       "catfish",
-      "koi",
+      [
+        "koi",
+        "koi carp"
+      ],
       [
         "monkfish",
         "anglerfish",
@@ -131,7 +137,10 @@
       "goby",
       "blenny",
       "gurnard",
-      "john dory",
+      [
+        "john dory",
+        "dory"
+      ],
       "basa",
       [
         "mahi mahi",
@@ -178,7 +187,10 @@
       "mudskipper",
       "remora",
       "hagfish",
-      "dogfish"
+      "dogfish",
+      "kingfish",
+      "stone bass",
+      "plec"
     ],
     "reject": [
       "whale",
@@ -217,9 +229,18 @@
         "toes",
         "big toe"
       ],
-      "thigh",
-      "shin",
-      "calf",
+      [
+        "thigh",
+        "upper leg"
+      ],
+      [
+        "shin",
+        "lower leg"
+      ],
+      [
+        "calf",
+        "calf muscle"
+      ],
       "heel",
       "sole",
       [
@@ -240,7 +261,10 @@
         "shinbone"
       ],
       "fibula",
-      "arch",
+      [
+        "arch",
+        "bridge"
+      ],
       [
         "ball of the foot",
         "ball"
@@ -286,7 +310,15 @@
       [
         "glute",
         "glutes"
-      ]
+      ],
+      "foot",
+      "muscle",
+      "bone",
+      "ligament",
+      "tendon",
+      "cartilage",
+      "hair",
+      "sartorius"
     ],
     "reject": [
       "elbow",
@@ -311,7 +343,10 @@
     "category": "games & internet",
     "question": "A text or chat abbreviation, like LOL",
     "answers": [
-      "OMG",
+      [
+        "OMG",
+        "omfg"
+      ],
       "BRB",
       "IDK",
       "LMAO",
@@ -325,7 +360,10 @@
         "IMO",
         "IMHO"
       ],
-      "BFF",
+      [
+        "BFF",
+        "bffl"
+      ],
       "WTF",
       "OMW",
       "ILY",
@@ -336,7 +374,10 @@
       "GOAT",
       "AFK",
       "GG",
-      "DM",
+      [
+        "DM",
+        "dms"
+      ],
       "ASAP",
       "JK",
       "TMI",
@@ -414,7 +455,8 @@
       "AF",
       [
         "WBU",
-        "HBU"
+        "HBU",
+        "wby"
       ],
       "WFH",
       "HRU",
@@ -479,7 +521,41 @@
       "LYLAS",
       "PDA",
       "CTFU",
-      "WYSIWYG"
+      "WYSIWYG",
+      "tyt",
+      "icl",
+      "wdym",
+      "roflmao",
+      "aka",
+      "rip",
+      "faq",
+      "ts",
+      "pmo",
+      "sus",
+      "luv",
+      "bbl",
+      "ur",
+      "idgaf",
+      "gl",
+      "ong",
+      "otw",
+      "sybau",
+      "tgif",
+      "xx",
+      "2moro",
+      "cya",
+      "oomf",
+      "abt",
+      "msg",
+      "soz",
+      "def",
+      "prob",
+      "wbk",
+      "lms",
+      "wag1",
+      "wys",
+      "brt",
+      "tho"
     ],
     "reject": [
       "LOL",
@@ -531,7 +607,8 @@
         "sofa bed",
         "sofa",
         "pull-out",
-        "futon"
+        "futon",
+        "bed settee"
       ],
       [
         "four-poster",
@@ -539,7 +616,8 @@
       ],
       [
         "cot",
-        "crib"
+        "crib",
+        "travel cot"
       ],
       "hammock",
       [
@@ -606,7 +684,8 @@
       [
         "sun",
         "sun bed",
-        "sunbed"
+        "sunbed",
+        "tanning bed"
       ],
       [
         "small double",
@@ -620,10 +699,15 @@
         "fold-away",
         "folding"
       ],
-      "toddler",
+      [
+        "toddler",
+        "kids",
+        "childs bed"
+      ],
       [
         "race car",
-        "car"
+        "car",
+        "racing car bed"
       ],
       [
         "seabed",
@@ -640,7 +724,10 @@
       ],
       "canopy",
       "cradle",
-      "adjustable",
+      [
+        "adjustable",
+        "electric"
+      ],
       [
         "rollaway",
         "roll-away"
@@ -654,7 +741,15 @@
       "oyster bed",
       "deathbed",
       "stretcher",
-      "bassinet"
+      "bassinet",
+      "emperor",
+      "fold out",
+      "z bed",
+      "memory foam",
+      "metal",
+      "wooden",
+      "guest bed",
+      "round"
     ],
     "reject": [
       "chair",
@@ -732,12 +827,18 @@
       "Lynx Black",
       "Charlie",
       "Hugo Boss",
-      "Calvin Klein",
+      [
+        "Calvin Klein",
+        "ck"
+      ],
       "Nike",
       "Puma",
       "David Beckham",
       "Jean Paul Gaultier",
-      "Dior",
+      [
+        "Dior",
+        "sauvage"
+      ],
       "Chanel",
       "Paco Rabanne",
       "Armani",
@@ -767,7 +868,24 @@
       [
         "Dr Squatch",
         "Dr. Squatch"
-      ]
+      ],
+      "boots",
+      "superdrug",
+      "victorias secret",
+      "lush",
+      "sol de janeiro",
+      "vichy",
+      "joop",
+      "davidoff",
+      "tom ford",
+      "diesel",
+      "lacoste",
+      "versace",
+      "palmolive",
+      "bionsen",
+      "faith in nature",
+      "mennen",
+      "aesop"
     ],
     "reject": [
       "Febreze",
@@ -900,7 +1018,8 @@
       "Bonsoy",
       "Innocent",
       "Almond Breeze",
-      "Rice Dream"
+      "Rice Dream",
+      "nut milk"
     ],
     "reject": [
       "Goat's milk",
@@ -940,7 +1059,8 @@
         "Racer",
         "Road racing bicycle",
         "Endurance bike",
-        "Racing bicycle"
+        "Racing bicycle",
+        "road"
       ],
       "Tandem",
       [
@@ -952,14 +1072,17 @@
       [
         "Folding bike",
         "Brompton",
-        "Folding bicycle"
+        "Folding bicycle",
+        "fold up",
+        "foldable"
       ],
       [
         "Electric bike",
         "E-bike",
         "Electric bicycle",
         "Pedelec",
-        "Ebike"
+        "Ebike",
+        "motorised"
       ],
       [
         "Fixie",
@@ -1070,7 +1193,27 @@
       ],
       "Kids' bike",
       "Stunt bike",
-      "Aero bike"
+      "Aero bike",
+      "push bike",
+      "stunt",
+      "cargo",
+      "dirt",
+      "downhill",
+      "touring",
+      "cyclocross",
+      "time trial",
+      "triathlon",
+      "kids",
+      "trail",
+      "enduro",
+      "dutch",
+      "commuter",
+      "xc",
+      "city",
+      "raleigh",
+      "specialized",
+      "carrera",
+      "peloton"
     ],
     "reject": [
       "Unicycle",
@@ -1113,7 +1256,10 @@
         "Pulmonary trunk"
       ],
       "Pulmonary vein",
-      "Coronary artery",
+      [
+        "Coronary artery",
+        "coronary"
+      ],
       [
         "Carotid artery",
         "Carotid"
@@ -1124,13 +1270,17 @@
       ],
       [
         "Femoral artery",
-        "Femoral vein"
+        "Femoral vein",
+        "femoral"
       ],
       [
         "Subclavian artery",
         "Subclavian vein"
       ],
-      "Brachial artery",
+      [
+        "Brachial artery",
+        "brachial"
+      ],
       "Radial artery",
       "Ulnar artery",
       [
@@ -1146,7 +1296,8 @@
       "Mesenteric artery",
       [
         "Iliac artery",
-        "Iliac vein"
+        "Iliac vein",
+        "iliac"
       ],
       "Saphenous vein",
       "Popliteal artery",
@@ -1172,7 +1323,10 @@
         "Coeliac artery",
         "Celiac trunk"
       ],
-      "Varicose vein",
+      [
+        "Varicose vein",
+        "varicose"
+      ],
       [
         "Umbilical artery",
         "Umbilical vein"
@@ -1205,16 +1359,22 @@
       [
         "Sole",
         "Outsole",
-        "Midsole"
+        "Midsole",
+        "rubber",
+        "bottom"
       ],
       [
         "Insole",
         "Footbed",
         "Inner sole",
         "Sock liner",
-        "Sockliner"
+        "Sockliner",
+        "cushion"
       ],
-      "Heel",
+      [
+        "Heel",
+        "stiletto"
+      ],
       [
         "Heel counter",
         "Counter"
@@ -1226,11 +1386,15 @@
         "Shoelaces",
         "Shoe lace"
       ],
-      "Tongue",
+      [
+        "Tongue",
+        "flap"
+      ],
       [
         "Eyelet",
         "Eyelets",
-        "Lace holes"
+        "Lace holes",
+        "holes"
       ],
       [
         "Aglet",
@@ -1252,7 +1416,8 @@
       "Shank",
       [
         "Lining",
-        "Inner lining"
+        "Inner lining",
+        "inside"
       ],
       [
         "Collar",
@@ -1262,16 +1427,21 @@
       [
         "Heel tab",
         "Pull tab",
-        "Heel loop"
+        "Heel loop",
+        "tab"
       ],
       "Throat",
       [
         "Arch",
         "Arch support",
-        "Waist"
+        "Waist",
+        "instep"
       ],
       "Strap",
-      "Buckle",
+      [
+        "Buckle",
+        "clasp"
+      ],
       [
         "Velcro",
         "Hook and loop"
@@ -1325,7 +1495,8 @@
       "Wedge",
       [
         "Logo",
-        "Swoosh"
+        "Swoosh",
+        "tick"
       ],
       "Toe spring",
       "Foxing",
@@ -1335,7 +1506,9 @@
       "Puff",
       [
         "Last"
-      ]
+      ],
+      "leather",
+      "wheels"
     ],
     "reject": [
       "Sock",
@@ -1367,17 +1540,30 @@
         "poop deck",
         "quarterdeck",
         "top deck",
-        "lower deck"
+        "lower deck",
+        "sundeck",
+        "main deck",
+        "upper deck"
       ],
       "hull",
       [
         "bow",
         "prow"
       ],
-      "stern",
+      [
+        "stern",
+        "aft"
+      ],
       "rudder",
-      "cabin",
-      "bridge",
+      [
+        "cabin",
+        "crew quarters",
+        "berth"
+      ],
+      [
+        "bridge",
+        "control room"
+      ],
       [
         "port",
         "port side"
@@ -1409,7 +1595,8 @@
       ],
       [
         "engine room",
-        "engine"
+        "engine",
+        "boiler room"
       ],
       [
         "porthole",
@@ -1460,7 +1647,8 @@
       "gunwale",
       [
         "oars",
-        "oar"
+        "oar",
+        "paddle"
       ],
       "radar",
       [
@@ -1500,7 +1688,11 @@
       "fender",
       "davit",
       "halyard",
-      "stateroom"
+      "stateroom",
+      "bow thruster",
+      "helipad",
+      "turret",
+      "crane"
     ],
     "reject": [
       "wing",
@@ -1510,7 +1702,8 @@
       "tyre",
       "boot",
       "handlebars",
-      "dock"
+      "dock",
+      "captain"
     ],
     "explanation": "Answers include mast, sail, anchor, deck, hull, bow and stern.",
     "source": "https://en.wikipedia.org/wiki/Glossary_of_nautical_terms",
@@ -1530,7 +1723,8 @@
         "Re",
         "Amun-Ra",
         "Amun-Re",
-        "Ra-Horakhty"
+        "Ra-Horakhty",
+        "sun god"
       ],
       [
         "Amun",
@@ -1585,7 +1779,8 @@
       ],
       [
         "Khonsu",
-        "Khons"
+        "Khons",
+        "konshu"
       ],
       "Mut",
       "Montu",
@@ -1683,13 +1878,17 @@
       ],
       [
         "Jennie",
-        "Jennie Kim"
+        "Jennie Kim",
+        "jenny"
       ],
       [
         "Rose",
         "Rosé"
       ],
-      "Jisoo"
+      [
+        "Jisoo",
+        "jisu"
+      ]
     ],
     "reject": [
       "Jin",
@@ -1858,7 +2057,8 @@
       ],
       [
         "Morello",
-        "Sour cherry"
+        "Sour cherry",
+        "morello cherry"
       ],
       [
         "Pluot",
@@ -1905,7 +2105,10 @@
       [
         "Indian jujube",
         "Ber"
-      ]
+      ],
+      "pistachio",
+      "acai",
+      "elderberry"
     ],
     "reject": [
       "Apple",
@@ -1941,7 +2144,8 @@
         "Escargot",
         "Apple snail",
         "Pond snail",
-        "Ramshorn snail"
+        "Ramshorn snail",
+        "land snail"
       ],
       "Sea snail",
       [
@@ -1954,11 +2158,15 @@
         "Nudibranch"
       ],
       "Sea hare",
-      "Octopus",
+      [
+        "Octopus",
+        "blue ringed octopus"
+      ],
       [
         "Squid",
         "Vampire squid",
-        "Giant squid"
+        "Giant squid",
+        "colossal squid"
       ],
       "Cuttlefish",
       "Nautilus",
@@ -1968,7 +2176,9 @@
         "Zebra mussel",
         "Freshwater mussel",
         "Pearl mussel",
-        "Swan mussel"
+        "Swan mussel",
+        "muscle",
+        "muscles"
       ],
       [
         "Oyster",
@@ -2358,7 +2568,12 @@
       "Pupaphobia",
       "Papyrophobia",
       "Ophiophobia",
-      "Musicophobia"
+      "Musicophobia",
+      "photophobia",
+      "xylophobia",
+      "podophobia",
+      "genophobia",
+      "telephobia"
     ],
     "reject": [
       "Phobia",
@@ -2679,7 +2894,13 @@
       "Marcus du Sautoy",
       "Martin Gardner",
       "Johnny Ball",
-      "Ian Stewart"
+      "Ian Stewart",
+      "francois viete",
+      "carl jacobi",
+      "augustus de morgan",
+      "joan clarke",
+      "matt parker",
+      "carol vorderman"
     ],
     "reject": [
       "Isaac Newton",
@@ -2711,7 +2932,8 @@
     "answers": [
       [
         "The Sleeping Beauty",
-        "Sleeping Beauty"
+        "Sleeping Beauty",
+        "sleepy beauty"
       ],
       "Romeo and Juliet",
       "Cinderella",
@@ -2804,13 +3026,17 @@
         "Third man",
         "Short third man",
         "Fine third man",
-        "Deep third"
+        "Deep third",
+        "third"
       ],
       "Long on",
       "Long off",
       "Long leg",
       "Cow corner",
-      "Sweeper",
+      [
+        "Sweeper",
+        "sweeper cover"
+      ],
       "Silly point",
       "Silly mid-off",
       "Silly mid-on",
@@ -2831,7 +3057,9 @@
         "Keeper",
         "Wicket-keeper"
       ],
-      "Straight hit"
+      "Straight hit",
+      "deep backward square leg",
+      "short extra cover"
     ],
     "reject": [
       "Bowler",
@@ -2872,7 +3100,8 @@
         "Basel",
         "Basel City",
         "Basel-Landschaft",
-        "Basel-Country"
+        "Basel-Country",
+        "basel land"
       ],
       [
         "Lucerne",

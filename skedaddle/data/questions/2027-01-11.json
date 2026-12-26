@@ -7,26 +7,49 @@
     "category": "food & drink",
     "question": "A green vegetable",
     "answers": [
-      "broccoli",
+      [
+        "broccoli",
+        "tenderstem"
+      ],
       [
         "peas",
-        "pea"
+        "pea",
+        "garden peas",
+        "mushy peas",
+        "petit pois"
       ],
-      "cabbage",
-      "lettuce",
+      [
+        "cabbage",
+        "pointed cabbage"
+      ],
+      [
+        "lettuce",
+        "iceberg lettuce",
+        "iceberg",
+        "little gem",
+        "salad"
+      ],
       "spinach",
-      "cucumber",
+      [
+        "cucumber",
+        "gherkin",
+        "pickle"
+      ],
       [
         "green beans",
         "runner beans",
         "french beans",
         "beans"
       ],
-      "kale",
+      [
+        "kale",
+        "cale"
+      ],
       [
         "sprouts",
         "brussels sprouts",
-        "sprout"
+        "sprout",
+        "brussels"
       ],
       [
         "courgette",
@@ -40,13 +63,19 @@
       ],
       [
         "green pepper",
-        "pepper"
+        "pepper",
+        "bell pepper",
+        "capsicum"
       ],
       [
         "mangetout",
         "snow peas"
       ],
-      "sugar snap peas",
+      [
+        "sugar snap peas",
+        "sugarsnap",
+        "sugar snaps"
+      ],
       [
         "spring onion",
         "scallion"
@@ -75,7 +104,8 @@
       "broad beans",
       [
         "edamame",
-        "soya beans"
+        "soya beans",
+        "edamame beans"
       ],
       "savoy cabbage",
       [
@@ -89,14 +119,21 @@
       "romaine",
       "endive",
       "samphire",
-      "green chilli",
+      [
+        "green chilli",
+        "Chilli",
+        "Jalapeno"
+      ],
       "kohlrabi",
       "avocado",
       "olive",
       "sorrel",
       "seaweed",
       "romanesco",
-      "cavolo nero"
+      "cavolo nero",
+      "Greens",
+      "Mustard greens",
+      "Chicory"
     ],
     "reject": [
       "carrot",
@@ -128,12 +165,18 @@
     "answers": [
       [
         "football",
-        "soccer"
+        "soccer",
+        "walking football",
+        "seven a side"
       ],
       [
         "rugby",
         "rugby union",
-        "rugby league"
+        "rugby league",
+        "rugby sevens",
+        "touch rugby",
+        "sevens",
+        "rugger"
       ],
       "netball",
       "basketball",
@@ -151,7 +194,8 @@
       "rounders",
       [
         "american football",
-        "nfl"
+        "nfl",
+        "gridiron"
       ],
       "handball",
       "lacrosse",
@@ -162,10 +206,15 @@
       "curling",
       [
         "relay",
-        "relay race"
+        "relay race",
+        "relay running",
+        "4x100m relay"
       ],
       "tug of war",
-      "rowing",
+      [
+        "rowing",
+        "boat race"
+      ],
       "cheerleading",
       "kabaddi",
       [
@@ -180,7 +229,9 @@
         "aussie rules",
         "australian rules football",
         "australian football",
-        "afl"
+        "afl",
+        "aussie rules football",
+        "australian rules"
       ],
       [
         "bobsleigh",
@@ -223,7 +274,17 @@
       "goalball",
       "swimming relay",
       "sailing",
-      "buzkashi"
+      "buzkashi",
+      "Bowls",
+      "Wheelchair rugby",
+      "Wheelchair basketball",
+      "Padel",
+      "Bowling",
+      "Benchball",
+      [
+        "Underwater hockey",
+        "Octopush"
+      ]
     ],
     "reject": [
       "golf",
@@ -251,7 +312,8 @@
       [
         "Tie",
         "Clip-on tie",
-        "School tie"
+        "School tie",
+        "neck tie"
       ],
       [
         "Shirt",
@@ -262,12 +324,16 @@
         "Polo shirt",
         "Polo"
       ],
-      "Blouse",
+      [
+        "Blouse",
+        "white blouse"
+      ],
       [
         "Jumper",
         "Sweater",
         "V-neck jumper",
-        "Pullover"
+        "Pullover",
+        "logo jumper"
       ],
       "Sweatshirt",
       [
@@ -277,31 +343,42 @@
       [
         "Trousers",
         "Pants",
-        "School trousers"
+        "School trousers",
+        "black trousers",
+        "grey trousers"
       ],
       [
         "Skirt",
-        "Pleated skirt"
+        "Pleated skirt",
+        "grey skirt",
+        "black skirt"
       ],
       "Kilt",
       [
         "Shoes",
         "School shoes",
         "Black shoes",
-        "Leather shoes"
+        "Leather shoes",
+        "smart shoes"
       ],
       [
         "Socks",
         "Knee socks",
         "Knee-high socks",
-        "White socks"
+        "White socks",
+        "black socks",
+        "long socks"
       ],
-      "Tights",
+      [
+        "Tights",
+        "black tights"
+      ],
       [
         "Pinafore",
         "Pinafore dress",
         "Gymslip",
-        "Tunic"
+        "Tunic",
+        "pinny"
       ],
       [
         "Summer dress",
@@ -347,7 +424,8 @@
         "Beanie",
         "Sun hat",
         "Bucket hat",
-        "Beret"
+        "Beret",
+        "straw hat"
       ],
       "Scarf",
       "Gloves",
@@ -356,7 +434,8 @@
         "School badge",
         "Prefect badge",
         "Crest",
-        "Logo"
+        "Logo",
+        "name badge"
       ],
       "Belt",
       "Waistcoat",
@@ -370,7 +449,8 @@
         "School bag",
         "Bag",
         "Backpack",
-        "Rucksack"
+        "Rucksack",
+        "satchel"
       ],
       [
         "Hair bobble",
@@ -391,7 +471,21 @@
       ],
       "Smock",
       "Lanyard",
-      "Collar"
+      "Collar",
+      [
+        "T-shirt",
+        "T shirt",
+        "Tee shirt"
+      ],
+      "Polo neck",
+      "Vest",
+      "Gilet",
+      "Suit",
+      [
+        "Jogging bottoms",
+        "Joggers"
+      ],
+      "Hijab"
     ],
     "reject": [
       "Hoodie",
@@ -414,10 +508,22 @@
     "answers": [
       "who",
       "what",
-      "where",
+      [
+        "where",
+        "wear"
+      ],
       "when",
-      "why",
-      "how",
+      [
+        "why",
+        "y"
+      ],
+      [
+        "how",
+        "how many",
+        "how much",
+        "how long",
+        "how come"
+      ],
       "which",
       "whose",
       "whom",
@@ -456,11 +562,15 @@
       [
         "sofa",
         "settee",
-        "couch"
+        "couch",
+        "three piece"
       ],
       [
         "stool",
-        "bar stool"
+        "bar stool",
+        "bar",
+        "milking stool",
+        "milking"
       ],
       [
         "deckchair",
@@ -469,13 +579,20 @@
       [
         "office chair",
         "desk chair",
-        "swivel chair"
+        "swivel chair",
+        "desk",
+        "computer",
+        "spinning"
       ],
       [
         "high chair",
         "highchair"
       ],
-      "bench",
+      [
+        "bench",
+        "park bench",
+        "church pew"
+      ],
       "gaming chair",
       [
         "beanbag",
@@ -484,12 +601,23 @@
       [
         "recliner",
         "lazy boy",
-        "la-z-boy"
+        "la-z-boy",
+        "reclining",
+        "lazy"
       ],
-      "wheelchair",
-      "dining chair",
+      [
+        "wheelchair",
+        "wheel"
+      ],
+      [
+        "dining chair",
+        "dining room"
+      ],
       "throne",
-      "folding chair",
+      [
+        "folding chair",
+        "foldable"
+      ],
       [
         "sun lounger",
         "lounger",
@@ -505,21 +633,32 @@
         "car seat",
         "booster seat"
       ],
-      "camping chair",
+      [
+        "camping chair",
+        "camp"
+      ],
       [
         "chaise longue",
-        "chaise lounge"
+        "chaise lounge",
+        "chaise long"
       ],
       [
         "pouffe",
         "footstool",
-        "ottoman"
+        "ottoman",
+        "pouf"
       ],
       "massage chair",
-      "garden chair",
+      [
+        "garden chair",
+        "lawn"
+      ],
       "kitchen chair",
       "egg chair",
-      "stairlift",
+      [
+        "stairlift",
+        "stair"
+      ],
       [
         "swing chair",
         "hanging chair",
@@ -565,12 +704,45 @@
       "hammock",
       "chesterfield",
       "chair bed",
-      "musical chair"
+      "musical chair",
+      [
+        "Plane",
+        "Passenger"
+      ],
+      "Baby",
+      "Train",
+      "Bus",
+      "Bike",
+      "Cinema",
+      "School",
+      "Leather",
+      "Wooden",
+      "Front",
+      "Nursing",
+      "Commode",
+      "Carver",
+      "Tub",
+      "Cuddle",
+      "Shooting stick",
+      "Club",
+      [
+        "Rattan",
+        "Wicker"
+      ],
+      "Metal",
+      [
+        "Captain's",
+        "Captains"
+      ],
+      "Accent",
+      "Back",
+      "Bucket",
+      "Banquette",
+      "Child"
     ],
     "reject": [
       "table",
       "bed",
-      "desk",
       "cupboard",
       "lamp"
     ],
@@ -587,14 +759,24 @@
     "category": "film, tv & music",
     "question": "A book by Roald Dahl",
     "answers": [
-      "Charlie and the Chocolate Factory",
+      [
+        "Charlie and the Chocolate Factory",
+        "willy wonka",
+        "willy wonka and the chocolate factory",
+        "charlie",
+        "charlie chocolate factory"
+      ],
       "Matilda",
       [
         "The BFG",
         "BFG",
         "The Big Friendly Giant"
       ],
-      "James and the Giant Peach",
+      [
+        "James and the Giant Peach",
+        "james and the peach",
+        "giant peach"
+      ],
       [
         "The Twits",
         "Twits"
@@ -605,7 +787,8 @@
       ],
       [
         "Fantastic Mr Fox",
-        "Fantastic Mr. Fox"
+        "Fantastic Mr. Fox",
+        "mr fox"
       ],
       [
         "George's Marvellous Medicine",
@@ -614,23 +797,30 @@
       ],
       [
         "Danny the Champion of the World",
-        "Danny, the Champion of the World"
+        "Danny, the Champion of the World",
+        "danny champion of the world",
+        "danny the champion"
       ],
       "Esio Trot",
       [
         "The Enormous Crocodile",
         "Enormous Crocodile"
       ],
-      "Boy",
+      [
+        "Boy",
+        "boy tales of childhood"
+      ],
       "Going Solo",
       "Revolting Rhymes",
       [
         "The Giraffe and the Pelly and Me",
-        "Giraffe and the Pelly and Me"
+        "Giraffe and the Pelly and Me",
+        "the giraffe the pelly and me"
       ],
       [
         "Charlie and the Great Glass Elevator",
-        "Great Glass Elevator"
+        "Great Glass Elevator",
+        "charlie and the glass elevator"
       ],
       [
         "The Magic Finger",
@@ -686,7 +876,8 @@
         "Violin",
         "Fiddle",
         "First violin",
-        "Second violin"
+        "Second violin",
+        "1st violin"
       ],
       [
         "Viola"
@@ -725,15 +916,26 @@
         "James",
         "George",
         "Charles",
-        "Harry"
+        "Harry",
+        "hoover henry"
       ],
       "Hoover",
-      "Shark",
-      "Vax",
+      [
+        "Shark",
+        "ninja",
+        "shark ninja"
+      ],
+      [
+        "Vax",
+        "vaxx"
+      ],
       "Bissell",
       "Miele",
       "Electrolux",
-      "Gtech",
+      [
+        "Gtech",
+        "h-tech"
+      ],
       "Bosch",
       "Samsung",
       "LG",
@@ -830,7 +1032,16 @@
       "Henry Hoover",
       "Dyson Ball",
       "Polti",
-      "Rainbow"
+      "Rainbow",
+      "Tristar",
+      "Einhell",
+      "Parkside",
+      "Titan",
+      "Volta",
+      "Proline",
+      "Edward",
+      "Earlex",
+      "Halo"
     ],
     "reject": [
       "Fairy",
@@ -858,21 +1069,29 @@
         "a positive",
         "a negative",
         "a+",
-        "a-"
+        "a-",
+        "a pos",
+        "a rh positive",
+        "a rhesus negative",
+        "rhesus negative",
+        "rh negative",
+        "type a"
       ],
       [
         "B",
         "b positive",
         "b negative",
         "b+",
-        "b-"
+        "b-",
+        "b neg"
       ],
       [
         "AB",
         "ab positive",
         "ab negative",
         "ab+",
-        "ab-"
+        "ab-",
+        "ab neg"
       ],
       [
         "O",
@@ -880,7 +1099,19 @@
         "o negative",
         "o+",
         "o-",
-        "0"
+        "0",
+        "o neg",
+        "o rh negative",
+        "o rhesus negative",
+        "universal donor",
+        "o pos",
+        "type o",
+        "zero"
+      ],
+      [
+        "Rhesus positive",
+        "Rhesus",
+        "Rh"
       ]
     ],
     "reject": [
@@ -957,7 +1188,17 @@
       "Yamagata",
       "Kure",
       "Sakai",
-      "Atami"
+      "Atami",
+      [
+        "Okinawa City",
+        "Okinawa"
+      ],
+      "Suzuka",
+      "Asahikawa",
+      "Yokosuka",
+      "Fujisawa",
+      "Kofu",
+      "Kurashiki"
     ],
     "reject": [
       "Beijing",
@@ -987,7 +1228,8 @@
       [
         "Fairy",
         "Fairy Liquid",
-        "Fairy Platinum"
+        "Fairy Platinum",
+        "fairy non bio"
       ],
       [
         "Flash",
@@ -1000,11 +1242,13 @@
       ],
       [
         "Cif",
-        "Jif"
+        "Jif",
+        "sif"
       ],
       [
         "Mr Muscle",
-        "Mr. Muscle"
+        "Mr. Muscle",
+        "mister muscle"
       ],
       [
         "Persil",
@@ -1019,8 +1263,15 @@
       "Daz",
       "Surf",
       "Comfort",
-      "Lenor",
-      "Vanish",
+      [
+        "Lenor",
+        "unstoppables"
+      ],
+      [
+        "Vanish",
+        "oxi action",
+        "vanish oxi action"
+      ],
       "Zoflora",
       "Febreze",
       "Harpic",
@@ -1030,7 +1281,10 @@
       ],
       "Bloo",
       "Pledge",
-      "Mr Sheen",
+      [
+        "Mr Sheen",
+        "sheen"
+      ],
       "Method",
       "Ecover",
       "Finish",
@@ -1039,7 +1293,8 @@
       [
         "The Pink Stuff",
         "Pink Stuff",
-        "Stardrops"
+        "Stardrops",
+        "stardrops pink stuff"
       ],
       [
         "Jeyes Fluid",
@@ -1077,7 +1332,8 @@
       "Smol",
       [
         "Cillit Bang",
-        "Cillit"
+        "Cillit",
+        "bang"
       ],
       [
         "Easy-Off",
@@ -1110,11 +1366,41 @@
       "Duzzit",
       "Oust",
       "Neat",
-      "Delphis Eco",
-      "Dr Beckmann",
+      [
+        "Delphis Eco",
+        "Delphis"
+      ],
+      [
+        "Dr Beckmann",
+        "Stain devils"
+      ],
       "Swiffer",
       "Wet Ones",
-      "Purdy & Figg"
+      "Purdy & Figg",
+      "Ace",
+      "Spic and Span",
+      [
+        "Bio-D",
+        "Bio D"
+      ],
+      "Vim",
+      "Brasso",
+      "Palmolive",
+      [
+        "Muc-Off",
+        "Muc off"
+      ],
+      "Koh",
+      "Bissell",
+      [
+        "OceanSaver",
+        "Ocean saver"
+      ],
+      "Dawn",
+      "Sanytol",
+      "Neutradol",
+      "Frish",
+      "Dishmatic"
     ],
     "reject": [
       "Dyson",
@@ -1240,7 +1526,10 @@
       ],
       "Annatto",
       "Grape seed",
-      "Squash seed",
+      [
+        "Squash seed",
+        "butternut squash"
+      ],
       "Safflower seed",
       [
         "Canola",
@@ -1271,7 +1560,12 @@
         "Passion fruit seeds",
         "Passion fruit"
       ],
-      "Wattleseed"
+      "Wattleseed",
+      [
+        "Pine nut",
+        "Pine nuts"
+      ],
+      "Wattle"
     ],
     "reject": [
       "Peanut",
@@ -1306,11 +1600,13 @@
       ],
       [
         "Leatherback",
-        "Leatherback turtle"
+        "Leatherback turtle",
+        "leatherback sea turtle"
       ],
       [
         "Loggerhead",
-        "Loggerhead turtle"
+        "Loggerhead turtle",
+        "logger headed"
       ],
       [
         "Green turtle",
@@ -1318,7 +1614,8 @@
       ],
       [
         "Hawksbill",
-        "Hawksbill turtle"
+        "Hawksbill turtle",
+        "hawk billed"
       ],
       "Kemp's ridley",
       [
@@ -1343,7 +1640,9 @@
         "Red-eared slider",
         "Slider",
         "Red-eared terrapin",
-        "Yellow-bellied slider"
+        "Yellow-bellied slider",
+        "red eared",
+        "yellow bellied"
       ],
       [
         "Terrapin",
@@ -1379,7 +1678,11 @@
         "Fly River turtle"
       ],
       "Side-necked turtle",
-      "Snake-necked turtle",
+      [
+        "Snake-necked turtle",
+        "snake neck",
+        "long necked"
+      ],
       "Mary River turtle",
       "Big-headed turtle",
       [
@@ -1392,7 +1695,10 @@
         "Aldabra tortoise"
       ],
       "Pinta Island tortoise",
-      "Hermann's tortoise",
+      [
+        "Hermann's tortoise",
+        "mediterranean"
+      ],
       [
         "Spur-thighed tortoise",
         "Greek tortoise"
@@ -1400,7 +1706,9 @@
       "Leopard tortoise",
       [
         "Sulcata",
-        "African spurred tortoise"
+        "African spurred tortoise",
+        "african",
+        "african giant"
       ],
       [
         "Russian tortoise",
@@ -1410,11 +1718,16 @@
       "Gopher tortoise",
       [
         "Star tortoise",
-        "Indian star tortoise"
+        "Indian star tortoise",
+        "burmese star",
+        "indian"
       ],
       "Radiated tortoise",
       "Pancake tortoise",
-      "Red-footed tortoise",
+      [
+        "Red-footed tortoise",
+        "red foot"
+      ],
       "Marginated tortoise",
       "Egyptian tortoise",
       "Hingeback tortoise",
@@ -1433,7 +1746,9 @@
       ],
       "Reeves' turtle",
       "Chicken turtle",
-      "Spider tortoise"
+      "Spider tortoise",
+      "Giant sea",
+      "River"
     ],
     "reject": [
       "Turtle",
@@ -1454,7 +1769,7 @@
     "explanation": "Leatherback, loggerhead, green and hawksbill sea turtles, snapping turtles, terrapins and Galápagos giant tortoises all count.",
     "source": "https://en.wikipedia.org/wiki/Turtle",
     "bankId": "open-kind-of-turtle-or-tortoise",
-    "ease": 45.0
+    "ease": 45
   },
   {
     "id": "2027-01-11-r14",
@@ -1467,11 +1782,16 @@
       [
         "Assassin's Creed II",
         "Assassin's Creed 2",
-        "2"
+        "2",
+        "ac2",
+        "ac 2",
+        "ii",
+        "two"
       ],
       [
         "Brotherhood",
-        "Assassin's Creed Brotherhood"
+        "Assassin's Creed Brotherhood",
+        "ac brotherhood"
       ],
       [
         "Revelations",
@@ -1480,14 +1800,22 @@
       [
         "Assassin's Creed III",
         "Assassin's Creed 3",
-        "3"
+        "3",
+        "ac3",
+        "iii",
+        "three"
       ],
       [
         "Black Flag",
         "Assassin's Creed IV: Black Flag",
         "Assassin's Creed 4",
         "4",
-        "Assassin's Creed Black Flag"
+        "Assassin's Creed Black Flag",
+        "iv",
+        "ac4",
+        "4 black flag",
+        "black flag 4",
+        "pirates"
       ],
       [
         "Rogue",
@@ -1503,7 +1831,8 @@
       ],
       [
         "Origins",
-        "Assassin's Creed Origins"
+        "Assassin's Creed Origins",
+        "egypt"
       ],
       [
         "Odyssey",
@@ -1511,7 +1840,9 @@
       ],
       [
         "Valhalla",
-        "Assassin's Creed Valhalla"
+        "Assassin's Creed Valhalla",
+        "ac valhalla",
+        "vikings"
       ],
       [
         "Mirage",
@@ -1524,6 +1855,18 @@
       [
         "Liberation",
         "Assassin's Creed Liberation"
+      ],
+      [
+        "Assassin's Creed (2007)",
+        "Assassin's Creed",
+        "1",
+        "Assassin's Creed 1",
+        "AC1",
+        "The first one",
+        "First",
+        "Original",
+        "One",
+        "Altair"
       ]
     ],
     "reject": [
@@ -1556,7 +1899,10 @@
       "Montevideo",
       "Buenos Aires",
       "Cape Town",
-      "Santiago",
+      [
+        "Santiago",
+        "santiago de chile"
+      ],
       "Maseru",
       "Bloemfontein",
       "Lobamba",
@@ -1653,12 +1999,18 @@
         "Longship",
         "Viking ship",
         "Viking longship",
-        "Drakkar"
+        "Drakkar",
+        "longboat",
+        "long boat",
+        "viking long boat"
       ],
       "Trireme",
       "Bireme",
       "Quinquereme",
-      "Galley",
+      [
+        "Galley",
+        "roman galley"
+      ],
       [
         "Caravel",
         "Carvel"
@@ -1677,7 +2029,9 @@
       [
         "Ship of the line",
         "Man-of-war",
-        "Man o' war"
+        "Man o' war",
+        "warship",
+        "war ship"
       ],
       [
         "Clipper",
@@ -1706,7 +2060,8 @@
       "Galleass",
       [
         "Fluyt",
-        "Flute"
+        "Flute",
+        "dutch fluyt"
       ],
       "Pinnace",
       "Ketch",
@@ -1786,7 +2141,13 @@
       [
         "Three-master",
         "Three-masted ship"
-      ]
+      ],
+      [
+        "Merchant ship",
+        "Merchantman",
+        "Trading ship"
+      ],
+      "Barge"
     ],
     "reject": [
       "Titanic",
@@ -1817,16 +2178,22 @@
     "answers": [
       [
         "Boston Red Sox",
-        "Red Sox"
+        "Red Sox",
+        "boston",
+        "boston red socks",
+        "red socks"
       ],
       [
         "Los Angeles Dodgers",
         "LA Dodgers",
-        "Dodgers"
+        "Dodgers",
+        "la",
+        "brooklyn dodgers"
       ],
       [
         "Chicago Cubs",
-        "Cubs"
+        "Cubs",
+        "chicago"
       ],
       [
         "New York Mets",
@@ -1834,11 +2201,14 @@
       ],
       [
         "Chicago White Sox",
-        "White Sox"
+        "White Sox",
+        "white socks",
+        "chicago white socks"
       ],
       [
         "San Francisco Giants",
-        "Giants"
+        "Giants",
+        "san francisco"
       ],
       [
         "Houston Astros",
@@ -1846,11 +2216,13 @@
       ],
       [
         "Philadelphia Phillies",
-        "Phillies"
+        "Phillies",
+        "philadelphia"
       ],
       [
         "Atlanta Braves",
-        "Braves"
+        "Braves",
+        "atlanta"
       ],
       [
         "St. Louis Cardinals",
@@ -1859,7 +2231,8 @@
       ],
       [
         "Toronto Blue Jays",
-        "Blue Jays"
+        "Blue Jays",
+        "toronto"
       ],
       [
         "Texas Rangers",
@@ -1880,7 +2253,8 @@
       [
         "Los Angeles Angels",
         "Angels",
-        "LA Angels"
+        "LA Angels",
+        "anaheim angels"
       ],
       [
         "Oakland Athletics",
@@ -1908,7 +2282,8 @@
       ],
       [
         "Cincinnati Reds",
-        "Reds"
+        "Reds",
+        "cincinnati red sox"
       ],
       [
         "Pittsburgh Pirates",
@@ -1928,7 +2303,8 @@
       ],
       [
         "Arizona Diamondbacks",
-        "Diamondbacks"
+        "Diamondbacks",
+        "arizona"
       ],
       [
         "Colorado Rockies",
@@ -1936,7 +2312,8 @@
       ],
       [
         "Washington Nationals",
-        "Nationals"
+        "Nationals",
+        "dc nationals"
       ]
     ],
     "reject": [
@@ -1973,12 +2350,18 @@
         "pancreatic amylase"
       ],
       "protease",
-      "lipase",
+      [
+        "lipase",
+        "pancreatic lipase"
+      ],
       "pepsin",
       "trypsin",
       "lactase",
       "maltase",
-      "sucrase",
+      [
+        "sucrase",
+        "invertase"
+      ],
       "chymotrypsin",
       [
         "peptidase",
@@ -2003,7 +2386,12 @@
         "enterokinase",
         "enteropeptidase"
       ],
-      "lysozyme"
+      "lysozyme",
+      [
+        "Glucosidase",
+        "Alpha-glucosidase"
+      ],
+      "Erepsin"
     ],
     "reject": [
       "insulin",
@@ -2044,7 +2432,8 @@
         "Warner Music",
         "Warner",
         "Warner Records",
-        "Warner Bros. Records"
+        "Warner Bros. Records",
+        "warner brothers"
       ],
       "EMI",
       [
@@ -2085,7 +2474,10 @@
       ],
       "Sub Pop",
       "Roc-A-Fella",
-      "Death Row",
+      [
+        "Death Row",
+        "death row records"
+      ],
       [
         "Top Dawg",
         "TDE"
@@ -2285,7 +2677,8 @@
       "Cherry Red",
       [
         "RAK",
-        "RAK Records"
+        "RAK Records",
+        "Ram"
       ],
       [
         "Beggars Banquet",
@@ -2297,7 +2690,51 @@
         "[PIAS]"
       ],
       "Sanctuary",
-      "300 Entertainment"
+      "300 Entertainment",
+      "PolyGram",
+      "PWL",
+      [
+        "London Records",
+        "London"
+      ],
+      "NCS",
+      "Fearless",
+      "Kemosabe",
+      "Maverick",
+      "CBS",
+      "Infectious",
+      "MCA",
+      "East West",
+      "Southern Fried",
+      "Telstar",
+      "FFRR",
+      "Casablanca",
+      [
+        "K-tel",
+        "Ktel",
+        "K tel"
+      ],
+      "DFA",
+      "Erased Tapes",
+      [
+        "Brainfeeder",
+        "Brain feeder"
+      ],
+      "Odd Future",
+      [
+        "Go! Beat",
+        "Go beat"
+      ],
+      "Grand Hustle",
+      "DGC",
+      [
+        "ABC Records",
+        "ABC"
+      ],
+      [
+        "Food Records",
+        "Food"
+      ]
     ],
     "reject": [
       "Spotify",
@@ -2328,12 +2765,17 @@
     "answers": [
       [
         "Madame Butterfly",
-        "Madama Butterfly"
+        "Madama Butterfly",
+        "butterfly"
       ],
-      "Tosca",
+      [
+        "Tosca",
+        "la tosca"
+      ],
       [
         "La boheme",
-        "La bohème"
+        "La bohème",
+        "boheme"
       ],
       "Turandot",
       "Gianni Schicchi",
@@ -2343,7 +2785,10 @@
         "The Girl of the Golden West"
       ],
       "La rondine",
-      "Il tabarro",
+      [
+        "Il tabarro",
+        "the cloak"
+      ],
       "Suor Angelica",
       "Il trittico",
       "Edgar",

@@ -11,16 +11,22 @@
         "sight",
         "seeing",
         "vision",
-        "see"
+        "see",
+        "eyesight",
+        "look",
+        "site"
       ],
       [
         "hearing",
         "hear",
-        "sound"
+        "sound",
+        "listen",
+        "listening"
       ],
       [
         "smell",
-        "smelling"
+        "smelling",
+        "scent"
       ],
       [
         "taste",
@@ -64,33 +70,61 @@
         "boa",
         "anaconda",
         "rattlesnake",
-        "grass snake"
+        "grass snake",
+        "boa constrictor",
+        "royal python",
+        "garter snake",
+        "milk snake"
       ],
-      "lizard",
+      [
+        "lizard",
+        "frilled lizard",
+        "common lizard"
+      ],
       [
         "crocodile",
         "croc"
       ],
       "alligator",
-      "tortoise",
+      [
+        "tortoise",
+        "giant tortoise"
+      ],
       [
         "turtle",
-        "terrapin"
+        "terrapin",
+        "sea turtle"
       ],
-      "gecko",
+      [
+        "gecko",
+        "leopard gecko",
+        "crested gecko"
+      ],
       "chameleon",
       "iguana",
-      "komodo dragon",
+      [
+        "komodo dragon",
+        "kimono dragon"
+      ],
       "monitor lizard",
-      "skink",
-      "bearded dragon",
+      [
+        "skink",
+        "blue tongue skink"
+      ],
+      [
+        "bearded dragon",
+        "bearded lizard"
+      ],
       [
         "slow worm",
         "slow-worm",
         "slowworm"
       ],
       "tuatara",
-      "caiman",
+      [
+        "caiman",
+        "caymen"
+      ],
       [
         "gharial",
         "gavial"
@@ -111,7 +145,11 @@
       ],
       "goanna",
       "corn snake",
-      "king cobra"
+      "king cobra",
+      "Asp",
+      "Anole",
+      "T. rex",
+      "Velociraptor"
     ],
     "reject": [
       "frog",
@@ -136,10 +174,26 @@
     "question": "A character in Frozen",
     "answers": [
       "Elsa",
-      "Anna",
-      "Olaf",
-      "Kristoff",
-      "Sven",
+      [
+        "Anna",
+        "princess anna"
+      ],
+      [
+        "Olaf",
+        "the snowman",
+        "snowman"
+      ],
+      [
+        "Kristoff",
+        "christoph",
+        "christof",
+        "christophe"
+      ],
+      [
+        "Sven",
+        "the reindeer",
+        "reindeer"
+      ],
       [
         "Hans",
         "Prince Hans"
@@ -147,7 +201,7 @@
       [
         "Duke of Weselton",
         "The Duke of Weselton",
-        "Duke of Weselton"
+        "weselton"
       ],
       "Marshmallow",
       [
@@ -173,7 +227,9 @@
       ],
       [
         "King Agnarr",
-        "Agnarr"
+        "Agnarr",
+        "king",
+        "the king"
       ],
       "Gale",
       [
@@ -183,6 +239,13 @@
       [
         "King Runeard",
         "Runeard"
+      ],
+      [
+        "Trolls",
+        "The trolls",
+        "Troll",
+        "The troll",
+        "Rock trolls"
       ]
     ],
     "reject": [
@@ -207,7 +270,11 @@
     "category": "games & internet",
     "question": "A Google app or service",
     "answers": [
-      "Google Search",
+      [
+        "Google Search",
+        "search",
+        "search engine"
+      ],
       [
         "Google Alerts",
         "Alerts"
@@ -320,7 +387,11 @@
         "Google Voice",
         "Voice"
       ],
-      "Gmail",
+      [
+        "Gmail",
+        "googlemail",
+        "email"
+      ],
       "GMail Drive",
       [
         "Google Account",
@@ -415,7 +486,8 @@
       "TensorFlow",
       [
         "Google Business Profile",
-        "Business Profile"
+        "Business Profile",
+        "Google Business"
       ],
       [
         "Google Workspace",
@@ -487,7 +559,8 @@
       "Chromium",
       [
         "Google Chrome",
-        "Chrome"
+        "Chrome",
+        "browser"
       ],
       [
         "Google Drive for desktop",
@@ -1063,7 +1136,16 @@
         "Antigravity"
       ],
       "Google AI Studio",
-      "Google Play Books"
+      "Google Play Books",
+      "Phone",
+      [
+        "Google Hotels",
+        "Hotels"
+      ],
+      [
+        "Google Weather",
+        "Weather"
+      ]
     ],
     "reject": [
       "Bing",
@@ -1114,17 +1196,24 @@
       [
         "L'Oréal",
         "Elvive",
-        "Elsève"
+        "Elsève",
+        "loreal elvive"
       ],
       "Aussie",
       "Alberto Balsam",
       "Batiste",
-      "OGX",
+      [
+        "OGX",
+        "ogx coconut"
+      ],
       "Schwarzkopf",
       "Gliss",
       "Syoss",
       "Nizoral",
-      "John Frieda",
+      [
+        "John Frieda",
+        "j frieda"
+      ],
       "Redken",
       "Kérastase",
       "Olaplex",
@@ -1136,7 +1225,13 @@
       "Clairol",
       "Vosene",
       "Wash & Go",
-      "Johnson's",
+      [
+        "Johnson's",
+        "johnson and johnson",
+        "baby shampoo",
+        "johnsons baby shampoo",
+        "no more tears"
+      ],
       "Original Source",
       "Faith in Nature",
       [
@@ -1207,7 +1302,10 @@
       "Wella Professionals",
       "Schwarzkopf Professional",
       "Got2b",
-      "Silvikrin",
+      [
+        "Silvikrin",
+        "Silvercrin"
+      ],
       "Timotei",
       "Finesse",
       "Suave",
@@ -1228,7 +1326,37 @@
       ],
       "label.m",
       "Selsun",
-      "Polytar"
+      "Polytar",
+      "Vidal Sassoon",
+      "Childs Farm",
+      "Sebastian",
+      "Monday",
+      [
+        "Mane 'n Tail",
+        "Mane and tail"
+      ],
+      "Revlon",
+      "Imperial Leather",
+      [
+        "The Body Shop",
+        "Body Shop"
+      ],
+      "Alterna",
+      "Love Beauty and Planet",
+      [
+        "Maui Moisture",
+        "Maui"
+      ],
+      "Nexxus",
+      [
+        "WOW Skin Science",
+        "Wow"
+      ],
+      "Baylis & Harding",
+      "Palmer's",
+      "Cream Silk",
+      "Dercos",
+      "Mark Hill"
     ],
     "reject": [
       "Colgate",
@@ -1251,14 +1379,28 @@
     "category": "maths & logic",
     "question": "A type of triangle",
     "answers": [
-      "equilateral",
-      "isosceles",
-      "scalene",
+      [
+        "equilateral",
+        "equal",
+        "regular"
+      ],
+      [
+        "isosceles",
+        "isoscolese",
+        "isosolese",
+        "isocolese"
+      ],
+      [
+        "scalene",
+        "irregular"
+      ],
       [
         "right-angled",
         "right angled",
         "right angle",
-        "right"
+        "right",
+        "right angular",
+        "90 degree"
       ],
       [
         "obtuse",
@@ -1316,7 +1458,10 @@
       "Dosh",
       "Dough",
       "Bread",
-      "Wonga",
+      [
+        "Wonga",
+        "wonger"
+      ],
       "Readies",
       [
         "Moolah",
@@ -1338,7 +1483,8 @@
       [
         "P's",
         "Ps",
-        "P"
+        "P",
+        "peas"
       ],
       "Bands",
       "Bag",
@@ -1353,7 +1499,8 @@
       ],
       [
         "Spondulicks",
-        "Spondoolies"
+        "Spondoolies",
+        "sponds"
       ],
       [
         "Folding",
@@ -1404,7 +1551,34 @@
         "Squid"
       ],
       "Coin",
-      "Large"
+      "Large",
+      "Bees and honey",
+      "Dollar",
+      "Bread and honey",
+      [
+        "Ching",
+        "Cha ching"
+      ],
+      [
+        "Skrilla",
+        "Scrilla"
+      ],
+      "Stacks",
+      [
+        "Beer tokens",
+        "Beer vouchers"
+      ],
+      "Shekels",
+      "Bunce",
+      [
+        "Sov",
+        "Sovereign"
+      ],
+      "Bag of sand",
+      "Commodore",
+      "Pavarotti",
+      "Scratch",
+      "Poppy"
     ],
     "reject": [
       "Money",
@@ -1434,13 +1608,15 @@
         "Caster",
         "Castor sugar",
         "Golden caster sugar",
-        "Superfine sugar"
+        "Superfine sugar",
+        "golden"
       ],
       [
         "Granulated sugar",
         "Granulated",
         "Table sugar",
-        "White sugar"
+        "White sugar",
+        "granular"
       ],
       [
         "Icing sugar",
@@ -1453,7 +1629,8 @@
         "Brown",
         "Soft brown sugar",
         "Light brown sugar",
-        "Dark brown sugar"
+        "Dark brown sugar",
+        "light"
       ],
       [
         "Demerara",
@@ -1518,7 +1695,10 @@
         "Fondant sugar",
         "Fondant icing sugar"
       ],
-      "Invert sugar",
+      [
+        "Invert sugar",
+        "Inverted"
+      ],
       "Golden granulated",
       "Molasses sugar",
       "Barbados sugar",
@@ -1566,7 +1746,25 @@
       "Arabinose",
       "Glucose syrup",
       "Vanilla sugar",
-      "Cinnamon sugar"
+      "Cinnamon sugar",
+      "Refined",
+      "Unrefined",
+      "Natural",
+      "Blood",
+      "Silver Spoon",
+      "Tate & Lyle",
+      "Spun",
+      "Monosaccharide",
+      "Disaccharide",
+      "Barley",
+      "Simple",
+      "Liquid",
+      "Nibbed",
+      [
+        "Sugarloaf",
+        "Sugar loaf",
+        "Loaf"
+      ]
     ],
     "reject": [
       "Honey",
@@ -1607,13 +1805,15 @@
       ],
       [
         "DuckDuckGo",
-        "Duck Duck Go"
+        "Duck Duck Go",
+        "duck duck"
       ],
       "Ecosia",
       [
         "Ask Jeeves",
         "Ask",
-        "Ask.com"
+        "Ask.com",
+        "jeeves"
       ],
       "Baidu",
       "Yandex",
@@ -1651,7 +1851,9 @@
       "Infoseek",
       "HotBot",
       "Wolfram Alpha",
-      "Seznam"
+      "Seznam",
+      "ChatGPT",
+      "You.com"
     ],
     "reject": [
       "Chrome",
@@ -1682,7 +1884,31 @@
         "Running",
         "Track and field",
         "Sprinting",
-        "Marathon"
+        "Marathon",
+        "100m",
+        "javelin",
+        "long jump",
+        "high jump",
+        "hurdles",
+        "hammer",
+        "hammer throw",
+        "relay",
+        "relay race",
+        "sprint",
+        "shot put",
+        "discus",
+        "pole vault",
+        "pole vaulting",
+        "100 metres",
+        "triple jump",
+        "100m sprint",
+        "200m",
+        "800m",
+        "10000m",
+        "track",
+        "steeplechase",
+        "mile",
+        "wheelchair racing"
       ],
       [
         "Swimming",
@@ -1695,7 +1921,10 @@
       [
         "Track cycling",
         "Cycling",
-        "Para cycling"
+        "Para cycling",
+        "keirin",
+        "track cycling sprint",
+        "para track cycling"
       ],
       "Netball",
       [
@@ -1707,7 +1936,9 @@
       [
         "Bowls",
         "Lawn bowls",
-        "Para bowls"
+        "Para bowls",
+        "bowling",
+        "crown green bowls"
       ],
       "Boxing",
       "Judo",
@@ -1751,7 +1982,10 @@
     "category": "words",
     "question": "A Latin phrase or saying used in English",
     "answers": [
-      "carpe diem",
+      [
+        "carpe diem",
+        "carpe deum"
+      ],
       [
         "et cetera",
         "etc",
@@ -1803,7 +2037,10 @@
         "et al",
         "et alia"
       ],
-      "et tu brute",
+      [
+        "et tu brute",
+        "et tu brutus"
+      ],
       "in memoriam",
       "ipso facto",
       "memento mori",
@@ -1843,7 +2080,8 @@
       ],
       [
         "rest in peace",
-        "requiescat in pace"
+        "requiescat in pace",
+        "rip"
       ],
       "annus horribilis",
       "annus mirabilis",
@@ -1942,7 +2180,10 @@
       "panem et circenses",
       "paterfamilias",
       "primus inter pares",
-      "reductio ad absurdum",
+      [
+        "reductio ad absurdum",
+        "Ad absurdum"
+      ],
       "res publica",
       "stabat mater",
       "vade mecum",
@@ -1950,7 +2191,32 @@
       [
         "via",
         "via dolorosa"
-      ]
+      ],
+      "Pro forma",
+      "Agenda",
+      "Veto",
+      "In camera",
+      "Emeritus",
+      "Honoris causa",
+      "Sui generis",
+      "Cum laude",
+      "Summa cum laude",
+      "Carpe noctem",
+      "Dei gratia",
+      "Acta non verba",
+      "Dum spiro spero",
+      "Citius altius fortius",
+      "Audere est facere",
+      "Fidei defensor",
+      "Pater noster",
+      "Semper paratus",
+      "Errare humanum est",
+      "Pro tempore",
+      "Nil satis nisi optimum",
+      "Arma virumque cano",
+      "Pecunia non olet",
+      "Moratorium",
+      "Ante"
     ],
     "reject": [
       "deja vu",
@@ -1982,16 +2248,26 @@
         "blood",
         "water to blood",
         "river of blood",
-        "water into blood"
+        "water into blood",
+        "nile turning to blood",
+        "red river",
+        "turning water into blood",
+        "blood in the nile",
+        "water turning to blood"
       ],
       [
         "frogs",
-        "frog"
+        "frog",
+        "raining frogs"
       ],
       [
         "lice",
         "gnats",
-        "gnat"
+        "gnat",
+        "nats",
+        "midges",
+        "fleas",
+        "mosquitoes"
       ],
       [
         "flies",
@@ -2004,11 +2280,19 @@
         "cattle disease",
         "pestilence",
         "diseased livestock",
-        "death of cattle"
+        "death of cattle",
+        "dead livestock",
+        "diseased cattle",
+        "cows dying",
+        "cattle dying",
+        "animals dying",
+        "cattle",
+        "death of animals"
       ],
       [
         "boils",
-        "boil"
+        "boil",
+        "sores"
       ],
       [
         "hail",
@@ -2022,7 +2306,8 @@
       ],
       [
         "darkness",
-        "dark"
+        "dark",
+        "3 days of darkness"
       ],
       [
         "death of the firstborn",
@@ -2030,7 +2315,14 @@
         "first born",
         "death of firstborn",
         "death of first born",
-        "killing of the firstborn"
+        "killing of the firstborn",
+        "first born son",
+        "killing first born sons",
+        "first born death",
+        "killing of the first born sons",
+        "death of the first born son",
+        "angel of death",
+        "eldest son dying"
       ]
     ],
     "reject": [
@@ -2070,7 +2362,8 @@
       [
         "Dr. No",
         "Doctor No",
-        "Julius No"
+        "Julius No",
+        "no"
       ],
       "Jaws",
       "Oddjob",
@@ -2079,7 +2372,11 @@
         "Francisco Scaramanga",
         "Man with the Golden Gun"
       ],
-      "Le Chiffre",
+      [
+        "Le Chiffre",
+        "shifre",
+        "le shiffre"
+      ],
       [
         "Silva",
         "Raoul Silva"
@@ -2117,7 +2414,8 @@
       [
         "Alec Trevelyan",
         "Trevelyan",
-        "Janus"
+        "Janus",
+        "006"
       ],
       [
         "Elliot Carver",
@@ -2163,7 +2461,10 @@
         "Brad Whitaker",
         "Whitaker"
       ],
-      "Nick Nack",
+      [
+        "Nick Nack",
+        "knick knack"
+      ],
       "Tee Hee",
       "Baron Samedi",
       [
@@ -2177,7 +2478,8 @@
       [
         "Mr. Wint and Mr. Kidd",
         "Mr. Wint",
-        "Mr. Kidd"
+        "Mr. Kidd",
+        "wint and kidd"
       ],
       "May Day",
       "Necros",
@@ -2308,22 +2610,44 @@
     "category": "everyday life",
     "question": "A university degree, by its letters",
     "answers": [
-      "BA",
+      [
+        "BA",
+        "ba hons",
+        "ba honours",
+        "ba (hons)",
+        "bachelor of arts",
+        "batchelor of arts",
+        "ba bsc"
+      ],
       [
         "BSc",
-        "BS"
+        "BS",
+        "bsc hons",
+        "bsc honours",
+        "bachelor of science"
       ],
-      "MA",
+      [
+        "MA",
+        "ma hons",
+        "ma cantab",
+        "master of arts",
+        "masters"
+      ],
       "MSc",
       [
         "PhD",
-        "DPhil"
+        "DPhil",
+        "doctorate",
+        "phd doctorate"
       ],
       "MBA",
       "LLB",
       "LLM",
       "MEng",
-      "BEng",
+      [
+        "BEng",
+        "beng hons"
+      ],
       "MPhil",
       "MD",
       [
@@ -2423,7 +2747,9 @@
         "MBioch"
       ],
       "MNurs",
-      "BPharm"
+      "BPharm",
+      "VetMB",
+      "MB"
     ],
     "reject": [
       "GCSE",
@@ -2451,14 +2777,15 @@
     "round": 15,
     "difficulty": "hard",
     "category": "places",
-    "question": "A city with over 10 million people",
+    "question": "A city with over 10 million people, counting its suburbs",
     "answers": [
       "Jakarta",
       "Dhaka",
       "Tokyo",
       [
         "Delhi",
-        "New Delhi"
+        "New Delhi",
+        "new dheli"
       ],
       "Shanghai",
       [
@@ -2545,7 +2872,8 @@
       "Dongguan",
       "Harbin",
       "Qingdao",
-      "Washington"
+      "Washington",
+      "Tehran"
     ],
     "reject": [
       "Birmingham",
@@ -2580,26 +2908,43 @@
       "Cointreau",
       [
         "Amaretto",
-        "Disaronno"
+        "Disaronno",
+        "disaronno amaretto"
       ],
       "Kahlua",
       "Tia Maria",
       "Limoncello",
       "Chambord",
       "Grand Marnier",
-      "Jagermeister",
-      "Sambuca",
-      "Triple sec",
+      [
+        "Jagermeister",
+        "jager"
+      ],
+      [
+        "Sambuca",
+        "black sambuca"
+      ],
+      [
+        "Triple sec",
+        "orange"
+      ],
       "Drambuie",
       "Malibu",
       "Aperol",
       "Campari",
-      "Frangelico",
+      [
+        "Frangelico",
+        "hazelnut"
+      ],
       "Benedictine",
       "Chartreuse",
       "Midori",
       "Creme de menthe",
-      "Creme de cassis",
+      [
+        "Creme de cassis",
+        "cassis",
+        "black currant"
+      ],
       [
         "Curacao",
         "Blue curacao"
@@ -2620,7 +2965,8 @@
       ],
       [
         "Archers",
-        "Peach schnapps"
+        "Peach schnapps",
+        "archers peach schnapps"
       ],
       "Creme de cacao",
       "Amarula",
@@ -2632,7 +2978,10 @@
         "Fernet-Branca",
         "Fernet Branca"
       ],
-      "Schnapps",
+      [
+        "Schnapps",
+        "butterscotch schnapps"
+      ],
       [
         "Apple sourz",
         "Sourz"
@@ -2669,6 +3018,27 @@
         "Heering",
         "Cherry Heering",
         "Cherry brandy"
+      ],
+      [
+        "Patrón XO Cafe",
+        "Cafe Patron"
+      ],
+      "Coole Swan",
+      "Dooley's",
+      "Opal Nera",
+      "Taboo",
+      "Apricot brandy",
+      [
+        "Mandarine Napoléon",
+        "Mandarine Napoleon"
+      ],
+      "Corky's",
+      "Italicus",
+      "Aftershock",
+      "Damson gin",
+      [
+        "RumChata",
+        "Rum chata"
       ]
     ],
     "reject": [
@@ -2702,7 +3072,8 @@
     "answers": [
       [
         "Maria Sharapova",
-        "Sharapova"
+        "Sharapova",
+        "sharapova maria"
       ],
       [
         "Amelie Mauresmo",
@@ -2731,7 +3102,8 @@
       [
         "Ashleigh Barty",
         "Ash Barty",
-        "Barty"
+        "Barty",
+        "ashley barty"
       ],
       [
         "Elena Rybakina",
@@ -2747,7 +3119,9 @@
       ],
       [
         "Iga Swiatek",
-        "Swiatek"
+        "Swiatek",
+        "igor swiatek",
+        "iga"
       ]
     ],
     "reject": [
@@ -2784,25 +3158,34 @@
       [
         "The Magic Flute",
         "Magic Flute",
-        "Die Zauberflote"
+        "Die Zauberflote",
+        "zauberflote",
+        "the magical flute"
       ],
       [
         "The Marriage of Figaro",
         "Marriage of Figaro",
         "Le nozze di Figaro",
-        "Figaro"
+        "Figaro",
+        "nozze di figaro",
+        "the wedding of figaro"
       ],
-      "Don Giovanni",
+      [
+        "Don Giovanni",
+        "don juan"
+      ],
       "Cosi fan tutte",
       [
         "The Abduction from the Seraglio",
         "Die Entfuhrung aus dem Serail",
-        "Il Seraglio"
+        "Il Seraglio",
+        "seraglio"
       ],
       "Idomeneo",
       [
         "La clemenza di Tito",
-        "The Clemency of Titus"
+        "The Clemency of Titus",
+        "clemenza di tito"
       ],
       [
         "Mitridate, re di Ponto",
@@ -2856,7 +3239,9 @@
       [
         "pipistrelle",
         "common pipistrelle",
-        "soprano pipistrelle"
+        "soprano pipistrelle",
+        "pip",
+        "pygmy pipistrelle"
       ],
       [
         "horseshoe",
@@ -2866,7 +3251,9 @@
       [
         "long-eared",
         "long eared",
-        "brown long-eared"
+        "brown long-eared",
+        "lesser long eared",
+        "grey"
       ],
       "noctule",
       [
@@ -2897,7 +3284,11 @@
         "little brown",
         "big brown"
       ],
-      "mouse-eared",
+      [
+        "mouse-eared",
+        "mouse",
+        "greater mouse eared"
+      ],
       "bechstein's",
       "whiskered",
       "bulldog",
@@ -2918,7 +3309,28 @@
       ],
       "tent-making",
       "disk-winged",
-      "tube-nosed"
+      "tube-nosed",
+      [
+        "Brown",
+        "Brown bat"
+      ],
+      [
+        "Big-eared",
+        "Big eared"
+      ],
+      "Spotted",
+      "False vampire",
+      [
+        "Long-nosed",
+        "Long nosed"
+      ],
+      "Painted",
+      "Evening",
+      [
+        "Fringe-lipped",
+        "Fringe lipped"
+      ],
+      "Microbat"
     ],
     "reject": [
       "vampire",

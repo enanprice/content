@@ -15,9 +15,13 @@
       [
         "english",
         "english language",
-        "english literature"
+        "english literature",
+        "literacy"
       ],
-      "science",
+      [
+        "science",
+        "triple science"
+      ],
       "history",
       "geography",
       [
@@ -28,7 +32,8 @@
         "pe",
         "physical education",
         "sport",
-        "gym"
+        "gym",
+        "games"
       ],
       "music",
       [
@@ -71,7 +76,8 @@
         "food and nutrition",
         "home economics",
         "home ec",
-        "cookery"
+        "cookery",
+        "food"
       ],
       [
         "dt",
@@ -151,7 +157,8 @@
         "mfl"
       ],
       "environmental science",
-      "criminology"
+      "criminology",
+      "topic"
     ],
     "reject": [
       "lunch",
@@ -248,7 +255,12 @@
       "chonky",
       "meaty",
       "elephantine",
-      "behemoth"
+      "behemoth",
+      "obese",
+      "thick",
+      "important",
+      "ample",
+      "macro"
     ],
     "reject": [
       "small",
@@ -276,7 +288,9 @@
         "tea",
         "cup of tea",
         "english breakfast tea",
-        "black tea"
+        "black tea",
+        "builders tea",
+        "yorkshire tea"
       ],
       [
         "coffee",
@@ -285,11 +299,15 @@
         "americano",
         "espresso",
         "flat white",
-        "mocha"
+        "mocha",
+        "decaf coffee",
+        "instant coffee",
+        "black coffee"
       ],
       [
         "hot chocolate",
-        "cocoa"
+        "cocoa",
+        "white hot chocolate"
       ],
       "green tea",
       "ovaltine",
@@ -308,7 +326,10 @@
         "chai latte"
       ],
       "bovril",
-      "hot ribena",
+      [
+        "hot ribena",
+        "hot vimto"
+      ],
       "malted milk",
       [
         "hot milk",
@@ -467,11 +488,17 @@
     "question": "An animal that comes out at night",
     "answers": [
       "owl",
-      "bat",
+      [
+        "bat",
+        "vampire bat"
+      ],
       "hedgehog",
       "fox",
       "badger",
-      "moth",
+      [
+        "moth",
+        "bug"
+      ],
       [
         "raccoon",
         "racoon"
@@ -502,7 +529,10 @@
       ],
       "kiwi",
       "wolf",
-      "leopard",
+      [
+        "leopard",
+        "panther"
+      ],
       "hyena",
       "skunk",
       "tarsier",
@@ -578,7 +608,15 @@
       "genet",
       "tapir",
       "lobster",
-      "octopus"
+      "octopus",
+      "sloth",
+      "snake",
+      "kangaroo",
+      "pine marten",
+      "weasel",
+      "stoat",
+      "earthworm",
+      "lemur"
     ],
     "reject": [
       "chicken",
@@ -605,7 +643,12 @@
         "Rain",
         "Acid rain",
         "Shower",
-        "Rain shower"
+        "Rain shower",
+        "rainfall",
+        "downpour",
+        "light rain",
+        "heavy rain",
+        "raindrops"
       ],
       [
         "Drizzle",
@@ -614,7 +657,8 @@
       [
         "Snow",
         "Snowflakes",
-        "Snow showers"
+        "Snow showers",
+        "blizzard"
       ],
       "Sleet",
       [
@@ -670,7 +714,8 @@
       ],
       [
         "Louis Tomlinson",
-        "Louis"
+        "Louis",
+        "lewis"
       ],
       [
         "Liam Payne",
@@ -678,7 +723,8 @@
       ],
       [
         "Zayn Malik",
-        "Zayn"
+        "Zayn",
+        "zane"
       ]
     ],
     "reject": [
@@ -714,7 +760,8 @@
       ],
       [
         "water vapour",
-        "water vapor"
+        "water vapor",
+        "steam"
       ],
       [
         "nitrous oxide",
@@ -734,7 +781,8 @@
       ],
       [
         "sulphur hexafluoride",
-        "sulfur hexafluoride"
+        "sulfur hexafluoride",
+        "sf6"
       ],
       [
         "fluorinated gases",
@@ -744,7 +792,8 @@
         "pfcs",
         "perfluorocarbons"
       ],
-      "nitrogen trifluoride"
+      "nitrogen trifluoride",
+      "halon"
     ],
     "reject": [
       "oxygen",
@@ -971,13 +1020,17 @@
     "category": "food & drink",
     "question": "A Korean dish or food",
     "answers": [
-      "Kimchi",
+      [
+        "Kimchi",
+        "kimchee"
+      ],
       "Bibimbap",
       "Bulgogi",
       [
         "Korean fried chicken",
         "Yangnyeom chicken",
-        "Chikin"
+        "Chikin",
+        "fried chicken"
       ],
       [
         "Tteokbokki",
@@ -994,7 +1047,10 @@
         "Ramyeon",
         "Ramyun",
         "Korean ramen",
-        "Shin Ramyun"
+        "Shin Ramyun",
+        "noodles",
+        "instant noodles",
+        "spicy noodles"
       ],
       [
         "Buldak",
@@ -1010,11 +1066,14 @@
         "Galbi",
         "Kalbi",
         "Korean BBQ",
-        "Korean barbecue"
+        "Korean barbecue",
+        "bbq",
+        "barbecue"
       ],
       [
         "Mandu",
-        "Korean dumplings"
+        "Korean dumplings",
+        "dumplings"
       ],
       [
         "Jjajangmyeon",
@@ -1041,7 +1100,8 @@
         "Pajeon",
         "Haemul pajeon",
         "Korean pancake",
-        "Jeon"
+        "Jeon",
+        "pancakes"
       ],
       "Gochujang",
       [
@@ -1050,7 +1110,8 @@
       ],
       [
         "Korean corn dog",
-        "Corn dog"
+        "Corn dog",
+        "cheese corn dog"
       ],
       "Dakgalbi",
       [
@@ -1164,7 +1225,10 @@
       "Rabokki",
       "Gukbap",
       "Dolsot bibimbap",
-      "Hanwoo"
+      "Hanwoo",
+      "tofu stew",
+      "rice",
+      "seaweed"
     ],
     "reject": [
       "Sushi",
@@ -1573,7 +1637,8 @@
       ],
       [
         "Miklagard"
-      ]
+      ],
+      "lygos"
     ],
     "reject": [
       "Ankara",

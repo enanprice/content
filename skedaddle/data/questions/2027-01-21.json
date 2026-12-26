@@ -7,21 +7,46 @@
     "category": "food & drink",
     "question": "A fruit juice you can drink",
     "answers": [
-      "orange",
-      "apple",
+      [
+        "orange",
+        "orange and mango",
+        "oj",
+        "innocent"
+      ],
+      [
+        "apple",
+        "apple and mango",
+        "cloudy apple",
+        "apple and raspberry",
+        "apple and blackcurrant"
+      ],
       "pineapple",
       "cranberry",
       "tomato",
       "grapefruit",
       "mango",
-      "grape",
+      [
+        "grape",
+        "red grape",
+        "white grape"
+      ],
       [
         "lemon",
         "lemonade"
       ],
       "pomegranate",
-      "tropical",
-      "blackcurrant",
+      [
+        "tropical",
+        "mixed fruit",
+        "fruit punch",
+        "um bongo",
+        "five alive",
+        "capri sun"
+      ],
+      [
+        "blackcurrant",
+        "ribena"
+      ],
       "cherry",
       "lime",
       "pear",
@@ -55,8 +80,23 @@
       "apricot",
       "papaya",
       "multifruit",
-      "beetroot",
-      "carrot"
+      [
+        "beetroot",
+        "beet"
+      ],
+      "carrot",
+      "mixed berry",
+      "dragon fruit",
+      "elderflower",
+      "smoothie",
+      "melon",
+      "plum",
+      "cucumber",
+      "celery",
+      "noni",
+      "rhubarb",
+      "aloe vera",
+      "j2o"
     ],
     "reject": [
       "milk",
@@ -159,12 +199,19 @@
     "answers": [
       [
         "tomato",
-        "cream of tomato"
+        "cream of tomato",
+        "tomato and basil",
+        "heinz tomato",
+        "tomato basil",
+        "tomato and red pepper",
+        "heinz"
       ],
       [
         "chicken",
         "chicken noodle",
-        "cream of chicken"
+        "cream of chicken",
+        "chicken and vegetable",
+        "chicken and mushroom"
       ],
       [
         "mushroom",
@@ -172,28 +219,40 @@
       ],
       [
         "vegetable",
-        "veg"
+        "veg",
+        "vegetable broth",
+        "winter vegetable",
+        "spring vegetable"
       ],
       [
         "leek and potato",
         "potato",
         "potato and leek",
-        "vichyssoise"
+        "vichyssoise",
+        "leek"
       ],
       "minestrone",
       [
         "pea",
         "pea and ham",
-        "split pea"
+        "split pea",
+        "ham and pea"
       ],
-      "lentil",
+      [
+        "lentil",
+        "spicy lentil",
+        "red lentil",
+        "lentil and bacon",
+        "bacon and lentil"
+      ],
       [
         "carrot",
         "carrot and coriander"
       ],
       [
         "onion",
-        "french onion"
+        "french onion",
+        "french"
       ],
       [
         "butternut squash",
@@ -204,11 +263,15 @@
       [
         "broccoli and stilton",
         "broccoli",
-        "broccoli and cheese"
+        "broccoli and cheese",
+        "cheese and broccoli"
       ],
       "oxtail",
       "ramen",
-      "gazpacho",
+      [
+        "gazpacho",
+        "cold"
+      ],
       "borscht",
       [
         "clam chowder",
@@ -230,14 +293,22 @@
         "chicken and sweetcorn"
       ],
       "hot and sour",
-      "wonton",
+      [
+        "wonton",
+        "chinese"
+      ],
       "pho",
-      "tom yum",
+      [
+        "tom yum",
+        "thai"
+      ],
       "alphabet",
       "noodle",
       [
         "scotch broth",
-        "broth"
+        "broth",
+        "chicken broth",
+        "stock"
       ],
       "mulligatawny",
       "goulash",
@@ -252,7 +323,8 @@
       ],
       [
         "red pepper",
-        "pepper"
+        "pepper",
+        "roasted red pepper"
       ],
       [
         "bean",
@@ -281,7 +353,20 @@
       "stracciatella",
       "garlic",
       "cucumber",
-      "bird's nest"
+      "bird's nest",
+      "seafood",
+      "crab",
+      "celeriac",
+      "cup a soup",
+      "kale",
+      "cawl",
+      "sausage",
+      "moroccan",
+      "lamb",
+      "cheese",
+      "duck",
+      "italian wedding",
+      "primordial"
     ],
     "reject": [
       "gravy",
@@ -292,7 +377,7 @@
     "explanation": "Answers include tomato, chicken, mushroom, vegetable, leek and potato, minestrone and pea.",
     "source": "https://en.wikipedia.org/wiki/List_of_soups",
     "bankId": "open-kind-of-soup",
-    "ease": 93.0
+    "ease": 93
   },
   {
     "id": "2027-01-21-r04",
@@ -361,7 +446,8 @@
       ],
       [
         "5 Gum",
-        "5"
+        "5",
+        "five"
       ],
       "Trident",
       "Bazooka",
@@ -395,7 +481,37 @@
         "Uncle Joe's"
       ],
       "Everton Mints",
-      "Campino"
+      "Campino",
+      "haribo",
+      "mint imperials/imperial mints",
+      "fruit salad",
+      "humbugs",
+      "barley sugar",
+      "nerds",
+      "love hearts",
+      "refreshers",
+      "soothers",
+      "stimorol",
+      "bassetts",
+      "after eight",
+      "freedent",
+      "simpkins",
+      "black jacks",
+      "swizzels",
+      "sherbet lemons",
+      "anglo bubbly",
+      "excel",
+      "cola cubes",
+      "kopiko",
+      "pear drops",
+      "rhubarb and custard",
+      "cavendish and harvey",
+      "bon bons",
+      "warheads",
+      "parma violets",
+      "airheads",
+      "maynards",
+      "fruitella"
     ],
     "reject": [
       "Mars",
@@ -429,11 +545,26 @@
         "boeing",
         "airbus",
         "jumbo jet",
-        "private jet"
+        "private jet",
+        "boeing 747",
+        "boeing 737",
+        "airbus a380",
+        "private plane",
+        "passenger plane",
+        "passenger jet",
+        "commercial plane",
+        "light aircraft",
+        "propeller plane",
+        "ryanair",
+        "easyjet",
+        "bomber",
+        "jumbo",
+        "wings"
       ],
       [
         "helicopter",
-        "chopper"
+        "chopper",
+        "private helicopter"
       ],
       [
         "hot air balloon",
@@ -445,7 +576,9 @@
         "rocket",
         "spaceship",
         "space shuttle",
-        "spacecraft"
+        "spacecraft",
+        "rocket ship",
+        "space rocket"
       ],
       [
         "hang glider",
@@ -453,9 +586,14 @@
       ],
       [
         "paraglider",
-        "paragliding"
+        "paragliding",
+        "paraplane"
       ],
-      "parachute",
+      [
+        "parachute",
+        "sky diving",
+        "skydiving"
+      ],
       [
         "jetpack",
         "jet pack"
@@ -513,7 +651,12 @@
       [
         "dragon",
         "pegasus"
-      ]
+      ],
+      "catapult",
+      "trapeze",
+      "ufo",
+      "flying car",
+      "ski lift"
     ],
     "reject": [
       "car",
@@ -538,25 +681,41 @@
     "category": "animals & nature",
     "question": "An animal the ancient Egyptians linked with a god",
     "answers": [
-      "cat",
+      [
+        "cat",
+        "black cat"
+      ],
       [
         "jackal",
-        "dog"
+        "dog",
+        "hound"
       ],
       [
         "falcon",
-        "hawk"
+        "hawk",
+        "eagle",
+        "kestrel"
       ],
-      "crocodile",
-      "ibis",
+      [
+        "crocodile",
+        "croc",
+        "alligator"
+      ],
+      [
+        "ibis",
+        "bird"
+      ],
       "cow",
       [
         "lion",
-        "lioness"
+        "lioness",
+        "sphinx"
       ],
       [
         "snake",
-        "cobra"
+        "cobra",
+        "asp",
+        "serpent"
       ],
       [
         "hippo",
@@ -575,8 +734,14 @@
       "vulture",
       "baboon",
       "frog",
-      "scorpion",
-      "bull",
+      [
+        "scorpion",
+        "spider"
+      ],
+      [
+        "bull",
+        "ox"
+      ],
       "goose",
       [
         "fish",
@@ -584,7 +749,11 @@
       ],
       "monkey",
       "wolf",
-      "heron",
+      [
+        "heron",
+        "bennu",
+        "phoenix"
+      ],
       "hare",
       "eel",
       "pig",
@@ -600,14 +769,23 @@
       "centipede",
       "kite",
       "turtle",
-      "shrew",
+      [
+        "shrew",
+        "mouse"
+      ],
       "lizard",
-      "gazelle",
+      [
+        "gazelle",
+        "antelope"
+      ],
       "donkey",
       "hedgehog",
       "bee",
       "ostrich",
-      "swallow"
+      "swallow",
+      "cheetah",
+      "bat",
+      "catfish"
     ],
     "reject": [
       "camel",
@@ -632,12 +810,21 @@
     "category": "words",
     "question": "The word for 'yes' in a language other than English",
     "answers": [
-      "oui",
+      [
+        "oui",
+        "wee",
+        "we",
+        "wi"
+      ],
       [
         "si",
         "sí"
       ],
-      "ja",
+      [
+        "ja",
+        "jaa",
+        "jawohl"
+      ],
       "da",
       "hai",
       "sim",
@@ -687,7 +874,10 @@
       "jo",
       "já",
       "yebo",
-      "ae",
+      [
+        "ae",
+        "ia"
+      ],
       "dui",
       "oo",
       "hoon",
@@ -703,7 +893,12 @@
         "baleh"
       ],
       "io",
-      "áno"
+      "áno",
+      "tha",
+      "taip",
+      "cie",
+      "aiwa",
+      "yes"
     ],
     "reject": [
       "no",
@@ -731,7 +926,10 @@
     "answers": [
       "Venus",
       "Mars",
-      "Uranus"
+      [
+        "Uranus",
+        "uranas"
+      ]
     ],
     "reject": [
       "Pluto",
@@ -829,7 +1027,10 @@
         "Pekka"
       ],
       "Prince",
-      "Baby Dragon",
+      [
+        "Baby Dragon",
+        "dragon"
+      ],
       [
         "Skeleton Army",
         "Skarmy"
@@ -853,7 +1054,8 @@
       ],
       [
         "Barbarians",
-        "Elite Barbarians"
+        "Elite Barbarians",
+        "e barbs"
       ],
       "Mega Knight",
       "Electro Wizard",
@@ -960,7 +1162,11 @@
       "Goblin Curse",
       "Suspicious Bush",
       "Vines",
-      "Spirit Empress"
+      "Spirit Empress",
+      "king/queen",
+      "tower princess",
+      "dagger duchess",
+      "royal chef"
     ],
     "reject": [
       "Creeper",
@@ -989,7 +1195,10 @@
         "Niagara",
         "Niagara Falls",
         "Horseshoe",
-        "American"
+        "American",
+        "horseshoe falls",
+        "american falls",
+        "viagra falls"
       ],
       [
         "Victoria",
@@ -1032,7 +1241,10 @@
         "Hardraw Force"
       ],
       "Dettifoss",
-      "Plitvice",
+      [
+        "Plitvice",
+        "plitvice falls"
+      ],
       "Godafoss",
       [
         "Bridal Veil",
@@ -1091,7 +1303,21 @@
       "Gavarnie",
       "Vettisfossen",
       "Seven Sisters",
-      "Hraunfossar"
+      "Hraunfossar",
+      "cauldron snout",
+      "ingleton",
+      "fairy pools",
+      "thomson falls",
+      "henrhyd falls",
+      "janets foss",
+      "melincourt",
+      "eas mor",
+      "athabasca falls",
+      "grey mares tail",
+      "scale force",
+      "huka falls",
+      "trummelbach falls",
+      "gaping gill"
     ],
     "reject": [
       "Everest",
@@ -1117,7 +1343,8 @@
     "answers": [
       [
         "New Zealand",
-        "All Blacks"
+        "All Blacks",
+        "nz"
       ],
       [
         "South Africa",
@@ -1160,7 +1387,8 @@
       [
         "Samwise Gamgee",
         "Sam",
-        "Samwise"
+        "Samwise",
+        "sam gamgee"
       ],
       [
         "Gandalf",
@@ -1176,7 +1404,8 @@
       [
         "Merry",
         "Merry Brandybuck",
-        "Meriadoc Brandybuck"
+        "Meriadoc Brandybuck",
+        "meriadoc"
       ],
       [
         "Pippin",
@@ -1234,12 +1463,21 @@
     "question": "One of the Musketeers in The Three Musketeers",
     "answers": [
       "Athos",
-      "Porthos",
-      "Aramis",
+      [
+        "Porthos",
+        "porthus",
+        "pathos"
+      ],
+      [
+        "Aramis",
+        "aramus"
+      ],
       [
         "D'Artagnan",
         "Dartagnan",
-        "D Artagnan"
+        "D Artagnan",
+        "dartanian",
+        "dartanion"
       ]
     ],
     "reject": [
@@ -1248,8 +1486,7 @@
       "Milady",
       "Quasimodo",
       "Zorro",
-      "Eros",
-      "Pathos"
+      "Eros"
     ],
     "explanation": "Athos, Porthos, Aramis and D'Artagnan.",
     "source": "https://en.wikipedia.org/wiki/The_Three_Musketeers",
@@ -1267,16 +1504,21 @@
       "iceberg",
       [
         "romaine",
-        "cos"
+        "cos",
+        "caesar"
       ],
       [
         "little gem",
-        "gem"
+        "gem",
+        "baby gem",
+        "red gem"
       ],
       [
         "lollo rosso",
         "lollo rossa",
-        "lollo"
+        "lollo",
+        "lola rosa",
+        "lola rossa"
       ],
       [
         "butterhead",
@@ -1295,10 +1537,15 @@
       [
         "oak leaf",
         "oakleaf",
-        "red oak leaf"
+        "red oak leaf",
+        "oak"
       ],
       "batavia",
-      "round",
+      [
+        "round",
+        "english",
+        "flat"
+      ],
       [
         "leaf",
         "green leaf",
@@ -1317,13 +1564,24 @@
       "sweet gem",
       [
         "living",
-        "curly"
+        "curly",
+        "curly kale"
       ],
       "salanova",
       "tom thumb",
       "winter density",
       "marvel of four seasons",
-      "green"
+      "green",
+      "frisee",
+      "endive",
+      "webbs/webbs wonder",
+      "salad bowl",
+      "sweetheart",
+      "chicory",
+      "all the year round",
+      "escarole",
+      "winter",
+      "chinese"
     ],
     "reject": [
       "cabbage",
@@ -1349,20 +1607,42 @@
     "category": "sport & games",
     "question": "A piece of archery equipment, besides a bow and arrow",
     "answers": [
-      "quiver",
-      "target",
+      [
+        "quiver",
+        "arrow holder",
+        "holder"
+      ],
+      [
+        "target",
+        "target board",
+        "bullseye",
+        "face"
+      ],
       [
         "glove",
-        "gloves"
+        "gloves",
+        "leather glove"
       ],
       [
         "arm guard",
         "armguard",
-        "bracer"
+        "bracer",
+        "wrist guard",
+        "hand guard",
+        "arm brace",
+        "arm protector",
+        "vambrace",
+        "gauntlet",
+        "wrist strap",
+        "arm band"
       ],
       [
         "finger tab",
-        "tab"
+        "tab",
+        "finger guard",
+        "finger protector",
+        "finger glove",
+        "finger sling"
       ],
       [
         "bowstring",
@@ -1374,7 +1654,8 @@
       ],
       [
         "stabiliser",
-        "stabilizer"
+        "stabilizer",
+        "dampener"
       ],
       [
         "chest guard",
@@ -1389,16 +1670,20 @@
         "fletching",
         "fletchings",
         "feathers",
-        "flights"
+        "flights",
+        "fletch",
+        "quill"
       ],
       [
         "arrowhead",
         "arrow point",
-        "broadhead"
+        "broadhead",
+        "arrow tip"
       ],
       [
         "release aid",
-        "release"
+        "release",
+        "trigger"
       ],
       "clicker",
       "riser",
@@ -1406,7 +1691,11 @@
         "limb",
         "limbs"
       ],
-      "boss",
+      [
+        "boss",
+        "straw bale",
+        "butt"
+      ],
       "thumb ring",
       "hat",
       [
@@ -1421,7 +1710,10 @@
         "stand",
         "bow stand"
       ],
-      "scope",
+      [
+        "scope",
+        "range finder"
+      ],
       "peep sight",
       [
         "spotting scope",
@@ -1432,7 +1724,12 @@
         "case"
       ],
       "crossbow",
-      "bolt"
+      "bolt",
+      "grip",
+      "net",
+      "arrow puller",
+      "stringer",
+      "shaft"
     ],
     "reject": [
       "bow",
@@ -1462,7 +1759,8 @@
     "answers": [
       [
         "William Wordsworth",
-        "Wordsworth"
+        "Wordsworth",
+        "wordsmith"
       ],
       [
         "John Keats",
@@ -1488,7 +1786,9 @@
       ],
       [
         "Robert Burns",
-        "Burns"
+        "Burns",
+        "robbie burns",
+        "rabbie burns"
       ],
       [
         "John Clare",
@@ -1593,7 +1893,9 @@
       "Mary Shelley",
       "Mary Tighe",
       "Joanna Baillie",
-      "Mihai Eminescu"
+      "Mihai Eminescu",
+      "letitia landon",
+      "anna barbauld"
     ],
     "reject": [
       "William Shakespeare",
@@ -1624,7 +1926,8 @@
         "mandible",
         "jawbone",
         "jaw",
-        "lower jaw"
+        "lower jaw",
+        "chin"
       ],
       [
         "maxilla",
@@ -1632,15 +1935,20 @@
       ],
       [
         "frontal",
-        "frontal bone"
+        "frontal bone",
+        "forehead",
+        "forehead bone",
+        "brow"
       ],
       [
         "parietal",
-        "parietal bone"
+        "parietal bone",
+        "crown"
       ],
       [
         "temporal",
-        "temporal bone"
+        "temporal bone",
+        "temple"
       ],
       [
         "occipital",
@@ -1651,11 +1959,18 @@
         "zygomatic bone",
         "cheekbone",
         "cheek bone",
-        "zygoma"
+        "zygoma",
+        "eye socket",
+        "eye sockets",
+        "orbital",
+        "orbit",
+        "eye bone",
+        "zygomatic arch"
       ],
       [
         "nasal",
-        "nasal bone"
+        "nasal bone",
+        "nose bone"
       ],
       [
         "sphenoid",
@@ -1673,7 +1988,10 @@
         "palatine",
         "palatine bone"
       ],
-      "vomer",
+      [
+        "vomer",
+        "septum"
+      ],
       "inferior nasal concha",
       [
         "malleus",
@@ -1685,7 +2003,8 @@
       ],
       [
         "stapes",
-        "stirrup"
+        "stirrup",
+        "ear bone"
       ],
       "hyoid"
     ],

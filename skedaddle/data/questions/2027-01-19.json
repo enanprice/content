@@ -23,7 +23,10 @@
         "hare"
       ],
       "dragon",
-      "snake",
+      [
+        "snake",
+        "serpent"
+      ],
       "horse",
       [
         "goat",
@@ -35,7 +38,8 @@
         "rooster",
         "chicken",
         "cockerel",
-        "cock"
+        "cock",
+        "hen"
       ],
       "dog",
       [
@@ -83,12 +87,17 @@
       ],
       [
         "laptop",
-        "macbook"
+        "macbook",
+        "macbook pro",
+        "chromebook"
       ],
       [
         "computer",
         "pc",
-        "monitor"
+        "monitor",
+        "mac",
+        "imac",
+        "desktop"
       ],
       [
         "tablet",
@@ -98,7 +107,8 @@
       [
         "smartwatch",
         "apple watch",
-        "watch"
+        "watch",
+        "digital watch"
       ],
       [
         "games console",
@@ -106,17 +116,27 @@
         "switch",
         "game boy",
         "nintendo ds",
-        "gameboy"
+        "gameboy",
+        "ps5",
+        "playstation",
+        "xbox",
+        "gaming console",
+        "handheld console"
       ],
       [
         "cash machine",
-        "atm"
+        "atm",
+        "cash point"
       ],
-      "camera",
+      [
+        "camera",
+        "digital camera"
+      ],
       [
         "car",
         "sat nav",
-        "satnav"
+        "satnav",
+        "car dashboard"
       ],
       [
         "kindle",
@@ -149,7 +169,10 @@
       "vr headset",
       "ticket machine",
       "baby monitor",
-      "treadmill",
+      [
+        "treadmill",
+        "peloton"
+      ],
       "printer",
       [
         "fridge",
@@ -173,7 +196,8 @@
       [
         "window",
         "door",
-        "fly screen"
+        "fly screen",
+        "mosquito net"
       ],
       "fitbit",
       [
@@ -187,7 +211,18 @@
       "thermostat",
       "tamagotchi",
       "fireplace",
-      "photocopier"
+      "photocopier",
+      "ds",
+      "psp",
+      "steam deck",
+      "microwave",
+      "oven",
+      "windscreen",
+      "vending machine",
+      "ultrasound",
+      "parking meter",
+      "electric scooter",
+      "vape"
     ],
     "reject": [
       "book",
@@ -214,16 +249,21 @@
       [
         "cheese",
         "cheese slice",
-        "cheddar"
+        "cheddar",
+        "american cheese"
       ],
-      "lettuce",
+      [
+        "lettuce",
+        "lettuce leaf"
+      ],
       [
         "tomato",
         "tomatoes"
       ],
       [
         "ketchup",
-        "tomato sauce"
+        "tomato sauce",
+        "red sauce"
       ],
       [
         "onion",
@@ -244,11 +284,16 @@
         "beef",
         "beef patty",
         "meat",
-        "burger"
+        "burger",
+        "veggie burger",
+        "mince",
+        "plant based patty"
       ],
       [
         "mayo",
-        "mayonnaise"
+        "mayonnaise",
+        "truffle mayo",
+        "chipotle mayo"
       ],
       "mustard",
       [
@@ -258,7 +303,8 @@
       ],
       [
         "bbq sauce",
-        "barbecue sauce"
+        "barbecue sauce",
+        "bbq"
       ],
       [
         "egg",
@@ -335,7 +381,18 @@
         "seasoning"
       ],
       "sweet chilli sauce",
-      "caramelised onions"
+      "caramelised onions",
+      "brown sauce",
+      "black pudding",
+      "chutney",
+      "turkey",
+      "aubergine",
+      "salsa",
+      "ham",
+      "steak",
+      "sausage",
+      "garlic sauce",
+      "thousand island"
     ],
     "reject": [
       "custard",
@@ -350,7 +407,7 @@
     "explanation": "Answers include cheese, lettuce, tomato, ketchup, onion, gherkin and bacon.",
     "source": "https://en.wikipedia.org/wiki/Hamburger",
     "bankId": "open-something-people-put-in-a-burger-besides-the-bun",
-    "ease": 93.0
+    "ease": 93
   },
   {
     "id": "2027-01-19-r04",
@@ -369,18 +426,24 @@
       ],
       [
         "British Empire",
-        "British"
+        "British",
+        "english",
+        "great britain",
+        "british raj"
       ],
       [
         "Ottoman Empire",
         "Ottoman",
         "Ottomans",
-        "Turkish Empire"
+        "Turkish Empire",
+        "turks"
       ],
       [
         "Mongol Empire",
         "Mongol",
-        "Mongols"
+        "Mongols",
+        "mongolian",
+        "genghis khan"
       ],
       [
         "Persian Empire",
@@ -412,7 +475,8 @@
         "Mughal Empire",
         "Mughal",
         "Mughals",
-        "Mogul Empire"
+        "Mogul Empire",
+        "indian"
       ],
       [
         "Russian Empire",
@@ -429,7 +493,8 @@
         "German Empire",
         "German",
         "Second Reich",
-        "Kaiserreich"
+        "Kaiserreich",
+        "prussian"
       ],
       [
         "French Empire",
@@ -504,7 +569,9 @@
         "Macedonian",
         "Empire of Alexander the Great",
         "Greek Empire",
-        "Hellenistic Empire"
+        "Hellenistic Empire",
+        "alexander the great",
+        "macedon"
       ],
       [
         "Assyrian Empire",
@@ -751,7 +818,8 @@
       ],
       [
         "Third Reich",
-        "Nazi Germany"
+        "Nazi Germany",
+        "nazi"
       ],
       [
         "Neo-Sumerian Empire",
@@ -799,7 +867,15 @@
       [
         "Sui Empire",
         "Sui dynasty"
-      ]
+      ],
+      "islamic",
+      "saxon",
+      "anglo saxon",
+      "norman",
+      "spartan",
+      "celtic",
+      "polish",
+      "phoenician"
     ],
     "reject": [
       "Galactic Empire",
@@ -841,7 +917,8 @@
       "Tum",
       "Gob",
       "Ass",
-      "Mug"
+      "Mug",
+      "pit"
     ],
     "reject": [
       "Hand",
@@ -882,19 +959,31 @@
       ],
       "Fire",
       "Water",
-      "Grass",
+      [
+        "Grass",
+        "leaf",
+        "plant"
+      ],
       [
         "Electric",
-        "Lightning"
+        "Lightning",
+        "thunder",
+        "electricity"
       ],
       "Ice",
-      "Fighting",
+      [
+        "Fighting",
+        "fight"
+      ],
       "Poison",
       "Ground",
       "Flying",
       "Psychic",
       "Bug",
-      "Rock",
+      [
+        "Rock",
+        "stone"
+      ],
       "Ghost",
       "Dragon",
       [
@@ -912,7 +1001,6 @@
     "reject": [
       "Earth",
       "Light",
-      "Plant",
       "Insect",
       "Wind",
       "Sound",
@@ -937,7 +1025,8 @@
       "rouge",
       [
         "bleu",
-        "bleue"
+        "bleue",
+        "bleu clair"
       ],
       [
         "vert",
@@ -987,7 +1076,15 @@
       [
         "argenté",
         "argente"
-      ]
+      ],
+      "lilas",
+      "creme",
+      "azur",
+      "cyan",
+      "magenta",
+      "noisette",
+      "chocolat",
+      "blonde"
     ],
     "reject": [
       "red",
@@ -1014,23 +1111,49 @@
     "category": "film, tv & music",
     "question": "A song by Queen",
     "answers": [
-      "Bohemian Rhapsody",
-      "We Will Rock You",
-      "We Are the Champions",
-      "Don't Stop Me Now",
-      "Another One Bites the Dust",
-      "I Want to Break Free",
+      [
+        "Bohemian Rhapsody",
+        "bohemian"
+      ],
+      [
+        "We Will Rock You",
+        "rock you"
+      ],
+      [
+        "We Are the Champions",
+        "champions"
+      ],
+      [
+        "Don't Stop Me Now",
+        "dont stop me"
+      ],
+      [
+        "Another One Bites the Dust",
+        "bite the dust"
+      ],
+      [
+        "I Want to Break Free",
+        "want to break free",
+        "we want to break free"
+      ],
       [
         "Radio Ga Ga",
         "Radio Gaga"
       ],
       "Killer Queen",
-      "Somebody to Love",
+      [
+        "Somebody to Love",
+        "find me somebody to love"
+      ],
       "Under Pressure",
-      "Crazy Little Thing Called Love",
+      [
+        "Crazy Little Thing Called Love",
+        "crazy little thing"
+      ],
       [
         "A Kind of Magic",
-        "Kind of Magic"
+        "Kind of Magic",
+        "its a kind of magic"
       ],
       [
         "The Show Must Go On",
@@ -1039,7 +1162,10 @@
       "Who Wants to Live Forever",
       "You're My Best Friend",
       "Fat Bottomed Girls",
-      "Bicycle Race",
+      [
+        "Bicycle Race",
+        "bicycle"
+      ],
       "I Want It All",
       "Hammer to Fall",
       "One Vision",
@@ -1056,11 +1182,17 @@
       ],
       "Now I'm Here",
       "Tie Your Mother Down",
-      "Breakthru",
+      [
+        "Breakthru",
+        "breakthrough"
+      ],
       "The Miracle",
       "Innuendo",
       "Headlong",
-      "Princes of the Universe",
+      [
+        "Princes of the Universe",
+        "princes of universe"
+      ],
       "Friends Will Be Friends",
       "Play the Game",
       "Save Me",
@@ -1094,7 +1226,19 @@
       "Machines",
       "A Winter's Tale",
       "Jealousy",
-      "Liar"
+      "Liar",
+      "god save the queen",
+      "one year of love",
+      "ride the wild wind",
+      "lazing on a sunday afternoon",
+      "gimme the prize",
+      "long away",
+      "white queen",
+      "doing alright",
+      "sheer heart attack",
+      "dead on time",
+      "get down make love",
+      "i was born to love you"
     ],
     "reject": [
       "Imagine",
@@ -1130,7 +1274,10 @@
       "Faro",
       "Braga",
       "Coimbra",
-      "Funchal",
+      [
+        "Funchal",
+        "madeira"
+      ],
       "Albufeira",
       "Lagos",
       "Setubal",
@@ -1169,7 +1316,15 @@
       "Vila Real",
       "Portalegre",
       "Covilha",
-      "Queluz"
+      "Queluz",
+      "sagres",
+      "silves",
+      "carvoeiro",
+      "alvor",
+      "quarteira",
+      "figueira da foz",
+      "peniche",
+      "chaves"
     ],
     "reject": [
       "Madrid",
@@ -1234,7 +1389,9 @@
       [
         "eardrum",
         "ear drum",
-        "tympanic membrane"
+        "tympanic membrane",
+        "drum",
+        "tympanum"
       ],
       [
         "lobe",
@@ -1256,13 +1413,22 @@
       ],
       [
         "ear canal",
-        "auditory canal"
+        "auditory canal",
+        "canal",
+        "hole",
+        "ear hole",
+        "ear holes",
+        "lughole"
       ],
       [
         "auditory nerve",
-        "cochlear nerve"
+        "cochlear nerve",
+        "nerve"
       ],
-      "eustachian tube",
+      [
+        "eustachian tube",
+        "tube"
+      ],
       [
         "semicircular canals",
         "semicircular canal"
@@ -1270,12 +1436,27 @@
       [
         "pinna",
         "auricle",
-        "outer ear"
+        "outer ear",
+        "flap"
       ],
-      "ossicles",
-      "helix",
-      "tragus",
-      "concha",
+      [
+        "ossicles",
+        "bone",
+        "bones"
+      ],
+      [
+        "helix",
+        "upper lobe",
+        "top"
+      ],
+      [
+        "tragus",
+        "tragis"
+      ],
+      [
+        "concha",
+        "shell"
+      ],
       [
         "wax",
         "ear wax",
@@ -1285,12 +1466,24 @@
       "round window",
       "inner ear",
       "middle ear",
-      "hair cells",
+      [
+        "hair cells",
+        "hair",
+        "hairs",
+        "cilia",
+        "ear hair"
+      ],
       "vestibule",
       "cartilage",
       "antitragus",
       "antihelix",
-      "labyrinth"
+      "labyrinth",
+      "skin",
+      "piercing",
+      "daith",
+      "rook",
+      "utricle",
+      "organ of corti"
     ],
     "reject": [
       "iris",
@@ -1348,7 +1541,11 @@
       [
         "Sioux",
         "Lakota",
-        "Dakota"
+        "Dakota",
+        "souix",
+        "sue",
+        "oglala",
+        "oglala sioux"
       ],
       [
         "Navajo",
@@ -1439,7 +1636,11 @@
       "Tuscarora",
       "Catawba",
       "Natchez",
-      "Inuit",
+      [
+        "Inuit",
+        "eskimo",
+        "eskimos"
+      ],
       "Massachusett",
       "Narragansett",
       "Mojave",
@@ -1487,7 +1688,18 @@
       [
         "Yupik",
         "Yup'ik"
-      ]
+      ],
+      "red indian/indians/first nations",
+      "metis",
+      "anasazi",
+      "taino",
+      "flathead",
+      "arawak",
+      "ottawa",
+      "cayuse",
+      "spokane",
+      "walla walla",
+      "kwakiutl"
     ],
     "reject": [
       "Aztec",
@@ -1514,9 +1726,13 @@
     "answers": [
       [
         "belly",
-        "pork belly"
+        "pork belly",
+        "pancetta"
       ],
-      "loin",
+      [
+        "loin",
+        "loin steak"
+      ],
       [
         "chop",
         "chops",
@@ -1526,7 +1742,8 @@
         "shoulder",
         "boston butt",
         "butt",
-        "blade"
+        "blade",
+        "pulled pork"
       ],
       "leg",
       [
@@ -1534,15 +1751,21 @@
         "rib",
         "spare ribs",
         "spare rib",
-        "baby back ribs"
+        "baby back ribs",
+        "rack of ribs"
       ],
       [
         "tenderloin",
-        "fillet"
+        "fillet",
+        "medallion"
       ],
       [
         "gammon",
-        "ham"
+        "ham",
+        "gammon steak",
+        "gammon joint",
+        "prosciutto",
+        "parma ham"
       ],
       [
         "hock",
@@ -1551,14 +1774,23 @@
       ],
       [
         "cheek",
-        "cheeks"
+        "cheeks",
+        "pigs cheek",
+        "guanciale"
       ],
       [
         "trotter",
         "trotters",
-        "feet"
+        "feet",
+        "pigs trotters"
       ],
-      "bacon",
+      [
+        "bacon",
+        "back bacon",
+        "streaky bacon",
+        "bacon joint",
+        "bacon rasher"
+      ],
       "collar",
       "neck",
       "crackling",
@@ -1591,14 +1823,23 @@
       "liver",
       "streaky",
       "back",
-      "scratchings"
+      "scratchings",
+      "joint",
+      "snout",
+      "flank",
+      "tongue",
+      "cutlet",
+      "side",
+      "rib eye",
+      "picanha",
+      "presa",
+      "pluma"
     ],
     "reject": [
       "rack of lamb",
       "brisket",
       "drumstick",
       "sausage",
-      "ribeye",
       "wing",
       "breast",
       "sushi"
@@ -1622,7 +1863,8 @@
       ],
       [
         "piano",
-        "p"
+        "p",
+        "subito piano"
       ],
       [
         "fortissimo",
@@ -1642,15 +1884,24 @@
         "mp",
         "mezzo-piano"
       ],
-      "crescendo",
-      "diminuendo",
+      [
+        "crescendo",
+        "cresc"
+      ],
+      [
+        "diminuendo",
+        "dim"
+      ],
       "decrescendo",
       [
         "sforzando",
         "sforzato",
         "sfz"
       ],
-      "fortepiano",
+      [
+        "fortepiano",
+        "fp"
+      ],
       [
         "fortississimo",
         "fff"
@@ -1664,7 +1915,9 @@
       "mezza voce",
       "mezzo",
       "calando",
-      "morendo"
+      "morendo",
+      "al niente",
+      "dolce"
     ],
     "reject": [
       "allegro",
@@ -1692,22 +1945,45 @@
     "answers": [
       [
         "pine",
-        "scots pine"
+        "scots pine",
+        "scotch pine",
+        "stone pine",
+        "lodgepole pine",
+        "corsican pine",
+        "white pine",
+        "umbrella pine",
+        "black pine",
+        "aleppo pine",
+        "pinus sylvestris",
+        "scots fir"
       ],
       [
         "fir",
         "douglas fir",
-        "nordmann fir"
+        "nordmann fir",
+        "nordman",
+        "nordic fir",
+        "silver fir",
+        "noble fir",
+        "balsam fir",
+        "fraser fir",
+        "fur"
       ],
       [
         "spruce",
         "norway spruce",
-        "sitka spruce"
+        "sitka spruce",
+        "blue spruce",
+        "norwegian spruce"
       ],
-      "larch",
+      [
+        "larch",
+        "european larch"
+      ],
       [
         "cedar",
-        "cedar of lebanon"
+        "cedar of lebanon",
+        "lebanon cedar"
       ],
       "yew",
       [
@@ -1715,7 +1991,8 @@
         "giant redwood",
         "coast redwood",
         "sequoia",
-        "giant sequoia"
+        "giant sequoia",
+        "sequoia redwood"
       ],
       "juniper",
       [
@@ -1723,7 +2000,10 @@
         "leylandii",
         "leyland cypress"
       ],
-      "hemlock",
+      [
+        "hemlock",
+        "western hemlock"
+      ],
       [
         "monkey puzzle",
         "araucaria"
@@ -1737,7 +2017,8 @@
       "dawn redwood",
       [
         "thuja",
-        "western red cedar"
+        "western red cedar",
+        "red cedar"
       ],
       "norfolk island pine",
       "ponderosa pine",
@@ -1750,7 +2031,8 @@
       "she-oak",
       "totara",
       "rimu",
-      "arborvitae"
+      "arborvitae",
+      "conifer"
     ],
     "reject": [
       "oak",
@@ -1780,7 +2062,10 @@
       [
         "Nicholas II",
         "Nicholas",
-        "Nicholas I"
+        "Nicholas I",
+        "czar nicholas",
+        "nicholas romanov",
+        "czar nicholas ii"
       ],
       [
         "Peter the Great",
@@ -1804,7 +2089,8 @@
         "Alexander II",
         "Alexander",
         "Alexander I",
-        "Alexander III"
+        "Alexander III",
+        "alexander the liberator"
       ],
       [
         "Anna",
@@ -1812,7 +2098,8 @@
       ],
       [
         "Elizabeth",
-        "Elizabeth Petrovna"
+        "Elizabeth Petrovna",
+        "elizabeth of russia"
       ],
       [
         "Paul",
@@ -1890,7 +2177,8 @@
       ],
       [
         "The Prince and the Pauper",
-        "Prince and the Pauper"
+        "Prince and the Pauper",
+        "prince and pauper"
       ],
       [
         "A Connecticut Yankee in King Arthur's Court",
@@ -1910,19 +2198,33 @@
       "A Tramp Abroad",
       "The Gilded Age",
       "Following the Equator",
-      "The Celebrated Jumping Frog of Calaveras County",
+      [
+        "The Celebrated Jumping Frog of Calaveras County",
+        "celebrated jumping frog",
+        "the jumping frog"
+      ],
       "Tom Sawyer Abroad",
       "Tom Sawyer, Detective",
-      "Personal Recollections of Joan of Arc",
+      [
+        "Personal Recollections of Joan of Arc",
+        "joan of arc"
+      ],
       "The Mysterious Stranger",
       "Letters from the Earth",
       [
         "The Diaries of Adam and Eve",
-        "Eve's Diary"
+        "Eve's Diary",
+        "diary of eve"
       ],
       "King Leopold's Soliloquy",
       "The American Claimant",
-      "Autobiography of Mark Twain"
+      [
+        "Autobiography of Mark Twain",
+        "autobiography"
+      ],
+      "a dogs tale",
+      "what is man",
+      "1601"
     ],
     "reject": [
       "Little Women",
@@ -1950,20 +2252,56 @@
       [
         "axel",
         "triple axel",
-        "double axel"
+        "double axel",
+        "quad axel",
+        "quadruple axel",
+        "single axel",
+        "triple axis",
+        "trippel axel",
+        "triple",
+        "triple jump",
+        "double",
+        "quad"
       ],
-      "lutz",
-      "salchow",
+      [
+        "lutz",
+        "triple lutz",
+        "double lutz",
+        "quad lutz",
+        "quadruple lutz"
+      ],
+      [
+        "salchow",
+        "triple salchow",
+        "double salchow",
+        "triple salko",
+        "salko",
+        "sulkow",
+        "triple salcow"
+      ],
       [
         "toe loop",
         "toeloop",
-        "toe-loop"
+        "toe-loop",
+        "triple toe loop",
+        "double toe loop",
+        "toe jump",
+        "triple toe",
+        "triple toeloop",
+        "quadruple toe loop"
       ],
       [
         "loop",
-        "rittberger"
+        "rittberger",
+        "triple loop",
+        "double loop"
       ],
-      "flip",
+      [
+        "flip",
+        "triple flip",
+        "quad flip",
+        "half flip"
+      ],
       [
         "euler",
         "half loop"
@@ -1977,7 +2315,8 @@
       "mazurka",
       "falling leaf",
       "bunny hop",
-      "butterfly jump"
+      "butterfly jump",
+      "backflip"
     ],
     "reject": [
       "camel",
@@ -2019,7 +2358,8 @@
       ],
       [
         "Caelian",
-        "Caelian Hill"
+        "Caelian Hill",
+        "celio"
       ],
       [
         "Esquiline",

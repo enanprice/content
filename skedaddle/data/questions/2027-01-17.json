@@ -34,15 +34,26 @@
     "category": "food & drink",
     "question": "A sandwich filling",
     "answers": [
-      "ham",
+      [
+        "ham",
+        "ham salad",
+        "ham and pickle",
+        "ham and mustard"
+      ],
       [
         "cheese",
         "grated cheese",
-        "cheddar"
+        "cheddar",
+        "cheese and tomato",
+        "cheese salad",
+        "cheese savoury"
       ],
       [
         "tuna",
-        "tuna mayo"
+        "tuna mayo",
+        "tuna and sweetcorn",
+        "tuna mayonnaise",
+        "tuna melt"
       ],
       [
         "egg",
@@ -50,7 +61,13 @@
         "egg mayonnaise",
         "egg and cress"
       ],
-      "chicken",
+      [
+        "chicken",
+        "chicken and bacon",
+        "chicken salad",
+        "roast chicken",
+        "chicken tikka"
+      ],
       "bacon",
       "jam",
       [
@@ -66,7 +83,9 @@
       "turkey",
       [
         "beef",
-        "roast beef"
+        "roast beef",
+        "salt beef",
+        "beef and horseradish"
       ],
       "salami",
       [
@@ -94,7 +113,10 @@
         "houmous"
       ],
       "pastrami",
-      "sausage",
+      [
+        "sausage",
+        "sausage and egg"
+      ],
       "coronation chicken",
       [
         "pickle",
@@ -119,7 +141,10 @@
       "brie",
       "marmalade",
       "banana",
-      "crisps",
+      [
+        "crisps",
+        "wotsits"
+      ],
       [
         "fish finger",
         "fish fingers"
@@ -141,7 +166,10 @@
       ],
       "chips",
       "onion",
-      "ham and cheese",
+      [
+        "ham and cheese",
+        "cheese and ham"
+      ],
       "cheese and pickle",
       "cheese and onion",
       "egg and bacon",
@@ -163,7 +191,11 @@
       "club",
       "cress",
       "mustard",
-      "gherkin"
+      "gherkin",
+      "reuben",
+      "meat",
+      "spread",
+      "peppers"
     ],
     "reject": [
       "bread",
@@ -187,7 +219,10 @@
     "answers": [
       "solid",
       "liquid",
-      "gas",
+      [
+        "gas",
+        "gases"
+      ],
       "plasma",
       [
         "bose-einstein condensate",
@@ -220,7 +255,10 @@
     "category": "animals & nature",
     "question": "An animal with a shell",
     "answers": [
-      "tortoise",
+      [
+        "tortoise",
+        "giant tortoise"
+      ],
       [
         "turtle",
         "terrapin",
@@ -236,7 +274,10 @@
       ],
       "lobster",
       "oyster",
-      "mussel",
+      [
+        "mussel",
+        "muscle"
+      ],
       "clam",
       "scallop",
       "cockle",
@@ -266,7 +307,9 @@
       "chiton",
       "beetle",
       "giant clam",
-      "ladybird"
+      "ladybird",
+      "langoustine",
+      "woodlouse"
     ],
     "reject": [
       "octopus",
@@ -295,35 +338,50 @@
         "ChatGPT",
         "chat gpt",
         "gpt",
-        "openai"
+        "openai",
+        "chat"
       ],
       [
         "Gemini",
         "google gemini",
-        "bard"
+        "bard",
+        "ai mode"
       ],
       [
         "Copilot",
         "microsoft copilot",
         "bing"
       ],
-      "Claude",
+      [
+        "Claude",
+        "claude code"
+      ],
       "Grok",
       "Siri",
-      "Alexa",
+      [
+        "Alexa",
+        "amazon alexa"
+      ],
       "Meta AI",
       "Perplexity",
       "DeepSeek",
       [
         "Character.AI",
-        "character ai"
+        "character ai",
+        "c.ai"
       ],
       [
         "Snapchat My AI",
         "my ai",
-        "snapchat ai"
+        "snapchat ai",
+        "snap ai"
       ],
-      "Google Assistant",
+      [
+        "Google Assistant",
+        "hey google",
+        "ok google",
+        "google home"
+      ],
       "Cortana",
       "Bixby",
       "Replika",
@@ -348,7 +406,15 @@
       "Duck.ai",
       "Lumo",
       "Manus",
-      "Gauth"
+      "Gauth",
+      "jarvis",
+      "clippy",
+      "midjourney",
+      "dall e",
+      "sora",
+      "notebooklm",
+      "quillbot",
+      "polybuzz"
     ],
     "reject": [
       "Google",
@@ -400,17 +466,25 @@
     "category": "food & drink",
     "question": "A type of salad",
     "answers": [
-      "caesar",
+      [
+        "caesar",
+        "chicken caesar"
+      ],
       "greek",
       "potato",
       "fruit",
-      "coleslaw",
+      [
+        "coleslaw",
+        "slaw"
+      ],
       "pasta",
       "waldorf",
       [
         "caprese",
         "mozzarella and tomato",
-        "tomato and mozzarella"
+        "tomato and mozzarella",
+        "tricolore",
+        "mozzarella"
       ],
       [
         "nicoise",
@@ -418,7 +492,13 @@
         "tuna nicoise"
       ],
       "cobb",
-      "green",
+      [
+        "green",
+        "lettuce",
+        "leaf",
+        "leafy",
+        "iceberg"
+      ],
       "tuna",
       "egg",
       "chicken",
@@ -481,7 +561,27 @@
       "carrot",
       "chinese chicken",
       "spinach",
-      "caeser"
+      "caeser",
+      "bacon",
+      "house",
+      "warm",
+      "thai beef",
+      "salmon",
+      "tossed",
+      "chopped",
+      "vegetable",
+      "mango",
+      "crayfish",
+      "summer",
+      "turkey",
+      "mediterranean",
+      "vegan",
+      "superfood",
+      "italian",
+      "asian",
+      "duck",
+      "corn",
+      "steak"
     ],
     "reject": [
       "soup",
@@ -494,7 +594,7 @@
     "explanation": "Answers include caesar, greek, potato, fruit, coleslaw, pasta and waldorf.",
     "source": "https://en.wikipedia.org/wiki/List_of_salads",
     "bankId": "open-type-of-salad",
-    "ease": 77.0
+    "ease": 77
   },
   {
     "id": "2027-01-17-r08",
@@ -508,13 +608,19 @@
         "Colosseum",
         "Coliseum"
       ],
-      "Trevi Fountain",
+      [
+        "Trevi Fountain",
+        "trevi"
+      ],
       "Pantheon",
       [
         "Roman Forum",
         "Forum"
       ],
-      "Spanish Steps",
+      [
+        "Spanish Steps",
+        "spanish stairs"
+      ],
       [
         "Vatican",
         "Vatican City"
@@ -523,7 +629,8 @@
         "St Peter's Basilica",
         "St. Peter's Basilica",
         "St Peter's",
-        "Saint Peter's Basilica"
+        "Saint Peter's Basilica",
+        "st peters cathedral"
       ],
       [
         "St Peter's Square",
@@ -558,7 +665,10 @@
         "Victor Emmanuel II Monument",
         "Altare della Patria",
         "Vittoriano",
-        "Altar of the Fatherland"
+        "Altar of the Fatherland",
+        "victor emmanuel monument",
+        "vittorio emanuele monument",
+        "wedding cake"
       ],
       "Trajan's Market",
       [
@@ -628,7 +738,8 @@
         "beta",
         "beta particle",
         "beta minus",
-        "beta plus"
+        "beta plus",
+        "positron"
       ],
       [
         "gamma",
@@ -668,7 +779,10 @@
         "UK",
         "Britain",
         "England",
-        "Great Britain"
+        "Great Britain",
+        "scotland",
+        "wales",
+        "northern ireland"
       ],
       "Spain",
       [
@@ -735,9 +849,13 @@
       ],
       [
         "Isle of Wight Festival",
-        "Isle of Wight"
+        "Isle of Wight",
+        "isle of white"
       ],
-      "Creamfields",
+      [
+        "Creamfields",
+        "creamfields north"
+      ],
       "Parklife",
       [
         "Wireless",
@@ -762,7 +880,8 @@
       "T in the Park",
       [
         "V Festival",
-        "V Fest"
+        "V Fest",
+        "v"
       ],
       [
         "Radio 1's Big Weekend",
@@ -930,7 +1049,25 @@
       "Ozzfest",
       "Hevy",
       "Infest",
-      "Damnation"
+      "Damnation",
+      "edinburgh festival",
+      "sound city",
+      "terminal v",
+      "hay festival",
+      "warehouse project",
+      "big feastival",
+      "carfest",
+      "love saves the day",
+      "live aid",
+      "gala",
+      "forwards",
+      "outbreak",
+      "t4 on the beach",
+      "junction 2",
+      "project 6",
+      "bludfest",
+      "hideout",
+      "ally pally"
     ],
     "reject": [
       "Coachella",
@@ -1163,7 +1300,8 @@
       "Bison",
       "Gnome",
       "Antelope",
-      "Jackalope"
+      "Jackalope",
+      "white tailed deer"
     ],
     "explanation": "Impala, gazelle, springbok, wildebeest, oryx, kudu and eland are all antelopes; the American pronghorn is not a true antelope.",
     "source": "https://en.wikipedia.org/wiki/Antelope",
@@ -1294,16 +1432,22 @@
       "War",
       [
         "Famine",
-        "Hunger"
+        "Hunger",
+        "starvation"
       ],
-      "Death",
+      [
+        "Death",
+        "pale horse"
+      ],
       [
         "Conquest",
         "Pestilence",
         "Plague",
         "Disease",
         "Victory",
-        "The Antichrist"
+        "The Antichrist",
+        "white",
+        "sickness"
       ]
     ],
     "reject": [
@@ -1330,8 +1474,14 @@
     "answers": [
       "granite",
       "basalt",
-      "obsidian",
-      "pumice",
+      [
+        "obsidian",
+        "volcanic glass"
+      ],
+      [
+        "pumice",
+        "pumice stone"
+      ],
       "gabbro",
       "andesite",
       "rhyolite",
@@ -1340,7 +1490,10 @@
         "diabase"
       ],
       "diorite",
-      "tuff",
+      [
+        "tuff",
+        "volcanic ash"
+      ],
       "peridotite",
       "scoria",
       "pegmatite",
@@ -1356,7 +1509,8 @@
       "tonalite",
       "granodiorite",
       "phonolite",
-      "anorthosite"
+      "anorthosite",
+      "lava"
     ],
     "reject": [
       "marble",
@@ -1387,7 +1541,10 @@
       "Pythagoras",
       "Euclid",
       "Archimedes",
-      "Thales",
+      [
+        "Thales",
+        "thales of miletus"
+      ],
       "Eratosthenes",
       "Hipparchus",
       "Apollonius",
@@ -1427,7 +1584,9 @@
       "Theodosius",
       "Sporus",
       "Serenus",
-      "Eutocius"
+      "Eutocius",
+      "plato",
+      "hippasus"
     ],
     "reject": [
       "Aristotle",
@@ -1458,16 +1617,22 @@
       ],
       [
         "Captain Haddock",
-        "Haddock"
+        "Haddock",
+        "the captain",
+        "captain"
       ],
       [
         "Professor Calculus",
         "Calculus",
-        "Cuthbert Calculus"
+        "Cuthbert Calculus",
+        "professor tournesol"
       ],
       [
         "Thomson",
-        "Thomson and Thompson"
+        "Thomson and Thompson",
+        "thompson twins",
+        "the thompson twins",
+        "the thomson twins"
       ],
       "Thompson",
       [
@@ -1477,7 +1642,8 @@
       "Nestor",
       [
         "Chang",
-        "Chang Chong-Chen"
+        "Chang Chong-Chen",
+        "tchang"
       ],
       [
         "Rastapopoulos",
@@ -1557,7 +1723,9 @@
       "Mr Baxter",
       "Lazlo",
       "Tharkey",
-      "Omar Ben Salaad"
+      "Omar Ben Salaad",
+      "mr cutts the butcher",
+      "yeti"
     ],
     "reject": [
       "Asterix",
@@ -1584,7 +1752,9 @@
     "answers": [
       [
         "The Grand Budapest Hotel",
-        "Grand Budapest Hotel"
+        "Grand Budapest Hotel",
+        "budapest hotel",
+        "hotel budapest"
       ],
       [
         "Fantastic Mr. Fox",
@@ -1608,7 +1778,8 @@
       ],
       [
         "The Darjeeling Limited",
-        "Darjeeling Limited"
+        "Darjeeling Limited",
+        "the darjeeling express"
       ],
       "Rushmore",
       [

@@ -7,13 +7,24 @@
     "category": "science & body",
     "question": "A kind of metal",
     "answers": [
-      "iron",
+      [
+        "iron",
+        "corrugated iron",
+        "corrugated"
+      ],
       "gold",
       "silver",
-      "copper",
+      [
+        "copper",
+        "copper wire"
+      ],
       [
         "steel",
-        "stainless steel"
+        "stainless steel",
+        "galvanised steel",
+        "mild steel",
+        "stainless",
+        "galvanised"
       ],
       [
         "aluminium",
@@ -33,7 +44,10 @@
       "potassium",
       "calcium",
       "lithium",
-      "tungsten",
+      [
+        "tungsten",
+        "wolfram"
+      ],
       "cobalt",
       [
         "chromium",
@@ -95,7 +109,28 @@
         "tinfoil",
         "foil"
       ],
-      "sterling silver"
+      "sterling silver",
+      "Heavy",
+      "Precious",
+      "Scrap",
+      "Sheet",
+      [
+        "Alkali",
+        "Alkaline"
+      ],
+      "Base",
+      "Transition",
+      "Noble",
+      "Ferrous",
+      "Death",
+      "Thrash",
+      "Black",
+      "Nu",
+      "Speed",
+      [
+        "Gunmetal",
+        "Gun metal"
+      ]
     ],
     "reject": [
       "wood",
@@ -124,7 +159,8 @@
       "dragon",
       [
         "mermaid",
-        "merman"
+        "merman",
+        "mer people"
       ],
       "fairy",
       "phoenix",
@@ -133,19 +169,35 @@
       "giant",
       "vampire",
       "werewolf",
-      "centaur",
-      "minotaur",
+      [
+        "centaur",
+        "half man half horse"
+      ],
+      [
+        "minotaur",
+        "minator"
+      ],
       [
         "griffin",
         "gryphon"
       ],
       "cyclops",
-      "elf",
+      [
+        "elf",
+        "house elf"
+      ],
       "ogre",
-      "pegasus",
+      [
+        "pegasus",
+        "winged horse",
+        "flying horse"
+      ],
       "gnome",
       "dwarf",
-      "leprechaun",
+      [
+        "leprechaun",
+        "lepricorn"
+      ],
       [
         "bigfoot",
         "sasquatch"
@@ -171,7 +223,10 @@
       "basilisk",
       "chimera",
       "sphinx",
-      "cerberus",
+      [
+        "cerberus",
+        "three headed dog"
+      ],
       "siren",
       "pixie",
       "imp",
@@ -232,7 +287,28 @@
       "behemoth",
       "tengu",
       "baba yaga",
-      "ghoul"
+      "ghoul",
+      "Gargoyle",
+      "Boggart",
+      [
+        "Dryad",
+        "Wood nymph"
+      ],
+      "Naiad",
+      "Hippocampus",
+      "Oni",
+      "Simurgh",
+      "Scylla",
+      "Pan",
+      "Succubus",
+      "Skinwalker",
+      "Devil",
+      "Easter Bunny",
+      "Beast of Bodmin Moor",
+      [
+        "Jabberwocky",
+        "Jabberwock"
+      ]
     ],
     "reject": [
       "lion",
@@ -264,26 +340,42 @@
         "bough",
         "limb"
       ],
-      "trunk",
+      [
+        "trunk",
+        "log"
+      ],
       [
         "root",
         "roots"
       ],
       "bark",
-      "twig",
-      "fruit",
+      [
+        "twig",
+        "sticks",
+        "stick"
+      ],
+      [
+        "fruit",
+        "apple"
+      ],
       [
         "flower",
         "blossom"
       ],
       "seed",
-      "stem",
+      [
+        "stem",
+        "stalk"
+      ],
       "bud",
       [
         "crown",
         "canopy"
       ],
-      "sap",
+      [
+        "sap",
+        "syrup"
+      ],
       [
         "ring",
         "rings",
@@ -312,7 +404,18 @@
       "pith",
       "taproot",
       "resin",
-      "acorns"
+      "acorns",
+      "Conker",
+      "Shoot",
+      "Pollen",
+      "Stomata",
+      [
+        "Burr",
+        "Burl"
+      ],
+      "Hollow",
+      "Veins",
+      "Frond"
     ],
     "reject": [
       "petal",
@@ -333,25 +436,36 @@
     "answers": [
       [
         "Gru",
-        "Felonious Gru"
+        "Felonious Gru",
+        "baby gru"
       ],
       [
         "Lucy",
         "Lucy Wilde"
       ],
       "Margo",
-      "Edith",
+      [
+        "Edith",
+        "edith gru"
+      ],
       "Agnes",
       [
         "Dr. Nefario",
-        "Nefario"
+        "Nefario",
+        "doctor nefario",
+        "professor nefario"
       ],
       [
         "Minions",
-        "Minion"
+        "Minion",
+        "purple minion",
+        "evil minion"
       ],
       "Kevin",
-      "Stuart",
+      [
+        "Stuart",
+        "stewart"
+      ],
       "Bob",
       "Dave",
       "Jerry",
@@ -361,12 +475,18 @@
       "Mark",
       "Norbert",
       "Otto",
-      "Kyle",
+      [
+        "Kyle",
+        "the dog"
+      ],
       [
         "Vector",
         "Victor Perkins"
       ],
-      "Mr. Perkins",
+      [
+        "Mr. Perkins",
+        "perkins"
+      ],
       [
         "Marlena",
         "Marlena Gru",
@@ -380,11 +500,13 @@
       "Antonio",
       [
         "Silas Ramsbottom",
-        "Silas"
+        "Silas",
+        "mr ramsbottom"
       ],
       [
         "Balthazar Bratt",
-        "Bratt"
+        "Bratt",
+        "balthazar"
       ],
       "Dru",
       "Clive",
@@ -447,7 +569,8 @@
       [
         "Vicious 6",
         "Vicious Six"
-      ]
+      ],
+      "Mel"
     ],
     "reject": [
       "Shrek",
@@ -468,20 +591,33 @@
     "category": "words",
     "question": "A food that's also the name of a colour",
     "answers": [
-      "orange",
+      [
+        "orange",
+        "blood orange"
+      ],
       "peach",
       "plum",
       "lime",
       "olive",
-      "cherry",
+      [
+        "cherry",
+        "cherry red"
+      ],
       "raspberry",
       [
         "aubergine",
         "eggplant"
       ],
-      "chocolate",
+      [
+        "chocolate",
+        "milk chocolate",
+        "white chocolate"
+      ],
       "salmon",
-      "lemon",
+      [
+        "lemon",
+        "lemon yellow"
+      ],
       "cream",
       [
         "coffee",
@@ -527,7 +663,10 @@
       "coconut",
       "butter",
       "toffee",
-      "pea",
+      [
+        "pea",
+        "pea green"
+      ],
       "pear",
       "apple",
       "banana",
@@ -586,7 +725,20 @@
       "tuscan",
       "celery",
       "juniper",
-      "nutmeg"
+      "nutmeg",
+      "Mushroom",
+      "Mandarin",
+      "Butterscotch",
+      "Satsuma",
+      "Blackcurrant",
+      "Cantaloupe",
+      "Bisque",
+      "Duck egg",
+      "Fudge",
+      "Matcha",
+      "Brown sugar",
+      "Cappuccino",
+      "Rhubarb"
     ],
     "reject": [
       "blue",
@@ -633,7 +785,8 @@
         "Athletic Club",
         "Athletic Bilbao",
         "Bilbao",
-        "Athletic"
+        "Athletic",
+        "ath bilbao"
       ],
       [
         "Sevilla",
@@ -668,7 +821,8 @@
       "Osasuna",
       [
         "Rayo Vallecano",
-        "Rayo"
+        "Rayo",
+        "real vallecano"
       ],
       [
         "Alavés",
@@ -683,7 +837,8 @@
       [
         "Racing Santander",
         "Racing",
-        "Racing de Santander"
+        "Racing de Santander",
+        "santander"
       ],
       [
         "Deportivo La Coruña",
@@ -726,20 +881,36 @@
     "category": "food & drink",
     "question": "A spice used in cooking",
     "answers": [
-      "cinnamon",
+      [
+        "cinnamon",
+        "ground cinnamon",
+        "cinnamon stick"
+      ],
       [
         "paprika",
-        "smoked paprika"
+        "smoked paprika",
+        "hot paprika"
       ],
-      "cumin",
-      "turmeric",
-      "ginger",
+      [
+        "cumin",
+        "cumin seeds",
+        "ground cumin"
+      ],
+      [
+        "turmeric",
+        "turmeric powder"
+      ],
+      [
+        "ginger",
+        "ground ginger"
+      ],
       [
         "chilli",
         "chili",
         "chilli powder",
         "chilli flakes",
-        "chili powder"
+        "chili powder",
+        "chilli pepper"
       ],
       [
         "pepper",
@@ -760,9 +931,15 @@
       "saffron",
       [
         "coriander",
-        "coriander seed"
+        "coriander seed",
+        "ground coriander"
       ],
-      "garam masala",
+      [
+        "garam masala",
+        "tandoori",
+        "tikka",
+        "masala"
+      ],
       [
         "curry powder",
         "curry"
@@ -787,7 +964,9 @@
       "fenugreek",
       [
         "five spice",
-        "chinese five spice"
+        "chinese five spice",
+        "chinese 5 spice",
+        "5 spice"
       ],
       [
         "caraway",
@@ -801,7 +980,10 @@
         "peri peri",
         "peri-peri"
       ],
-      "juniper",
+      [
+        "juniper",
+        "juniper berries"
+      ],
       "mixed spice",
       "asafoetida",
       "tamarind",
@@ -839,7 +1021,18 @@
       "wasabi",
       "fajita",
       "old spice",
-      "sesame"
+      "sesame",
+      [
+        "Curry leaf",
+        "Curry leaves"
+      ],
+      "Chipotle",
+      "Sesame seeds",
+      "Old Bay",
+      [
+        "All-purpose seasoning",
+        "All purpose"
+      ]
     ],
     "reject": [
       "salt",
@@ -868,12 +1061,14 @@
       [
         "The Sun",
         "Sun",
-        "Sun on Sunday"
+        "Sun on Sunday",
+        "the scottish sun"
       ],
       [
         "Daily Mail",
         "Mail",
-        "The Mail"
+        "The Mail",
+        "scottish daily mail"
       ],
       "Mail on Sunday",
       [
@@ -916,7 +1111,8 @@
         "i",
         "The i",
         "i paper",
-        "inews"
+        "inews",
+        "i newspaper"
       ],
       [
         "Financial Times",
@@ -935,7 +1131,10 @@
         "People"
       ],
       "Morning Star",
-      "Daily Record",
+      [
+        "Daily Record",
+        "the record"
+      ],
       "Sunday Mail",
       [
         "The Herald",
@@ -999,7 +1198,9 @@
       "The New Day",
       "Daily News",
       "Wales on Sunday",
-      "Sunday Life"
+      "Sunday Life",
+      "Socialist Worker",
+      "First News"
     ],
     "reject": [
       "Evening Standard",
@@ -1036,12 +1237,14 @@
         "Amazon Music",
         "Amazon Music Unlimited",
         "Amazon Prime Music",
-        "Prime Music"
+        "Prime Music",
+        "amazon unlimited"
       ],
       [
         "YouTube Music",
         "YouTube Music Premium",
-        "YT Music"
+        "YT Music",
+        "youtube premium"
       ],
       "Deezer",
       "Tidal",
@@ -1052,7 +1255,10 @@
         "Rhapsody"
       ],
       "Qobuz",
-      "Google Play Music",
+      [
+        "Google Play Music",
+        "google music"
+      ],
       "Audiomack",
       "Anghami",
       "Boomplay",
@@ -1077,7 +1283,8 @@
       [
         "Groove Music",
         "Groove",
-        "Zune"
+        "Zune",
+        "xbox music"
       ],
       "Rdio",
       "Grooveshark",
@@ -1100,7 +1307,22 @@
       "Genie Music",
       "Flo",
       "Bugs",
-      "Myspace"
+      "Myspace",
+      [
+        "Blinkbox Music",
+        "Blinkbox"
+      ],
+      "We7",
+      "Beatport",
+      "Wynk",
+      "Trebel",
+      [
+        "Nokia Music",
+        "MixRadio"
+      ],
+      "Musi",
+      "Freegal",
+      "Presto Music"
     ],
     "reject": [
       "YouTube",
@@ -1132,7 +1354,8 @@
       [
         "Captain Cook",
         "James Cook",
-        "Cook"
+        "Cook",
+        "captain james cook"
       ],
       [
         "Francis Drake",
@@ -1148,7 +1371,10 @@
         "Captain Scott",
         "Scott",
         "Scott of the Antarctic",
-        "Robert Scott"
+        "Robert Scott",
+        "captain robert scott",
+        "captain robert falcon scott",
+        "scott of antarctic"
       ],
       "Marco Polo",
       [
@@ -1185,7 +1411,8 @@
       [
         "Hernan Cortes",
         "Cortes",
-        "Cortez"
+        "Cortez",
+        "hernando cortez"
       ],
       [
         "Francisco Pizarro",
@@ -1312,7 +1539,8 @@
       "Isabella Bird",
       [
         "John Hanning Speke",
-        "Speke"
+        "Speke",
+        "John Speke"
       ],
       "Alexander Mackenzie",
       [
@@ -1330,7 +1558,15 @@
         "William Baffin",
         "Baffin"
       ],
-      "Thor Heyerdahl"
+      "Thor Heyerdahl",
+      "Buzz Aldrin",
+      "William Dampier",
+      "Percy Fawcett",
+      "John Smith",
+      "Freya Stark",
+      "George Vancouver",
+      "Martin Frobisher",
+      "John Rae"
     ],
     "reject": [
       "Napoleon",
@@ -1356,7 +1592,9 @@
     "answers": [
       [
         "Augustus",
-        "Octavian"
+        "Octavian",
+        "augustus caesar",
+        "augustus ceasar"
       ],
       [
         "Tiberius"
@@ -1397,7 +1635,8 @@
       ],
       [
         "Marcus Aurelius",
-        "Aurelius"
+        "Aurelius",
+        "marcus"
       ],
       [
         "Lucius Verus"
@@ -1576,7 +1815,9 @@
       ],
       [
         "Nero"
-      ]
+      ],
+      "Claudius II",
+      "Hostilian"
     ],
     "reject": [
       "Julius Caesar",
@@ -1601,19 +1842,47 @@
     "category": "film, tv & music",
     "question": "An engine in Thomas & Friends (not Thomas)",
     "answers": [
-      "Edward",
-      "Henry",
-      "Gordon",
-      "James",
-      "Percy",
-      "Toby",
+      [
+        "Edward",
+        "edward the blue engine"
+      ],
+      [
+        "Henry",
+        "green henry",
+        "henry the green engine"
+      ],
+      [
+        "Gordon",
+        "gordon the big engine"
+      ],
+      [
+        "James",
+        "james the red engine",
+        "james the red"
+      ],
+      [
+        "Percy",
+        "percy the small engine"
+      ],
+      [
+        "Toby",
+        "toby the tram",
+        "toby the tram engine"
+      ],
       "Duck",
-      "Donald",
+      [
+        "Donald",
+        "donald and douglas",
+        "donald & douglas"
+      ],
       "Douglas",
       "Oliver",
       "Bill",
       "Ben",
-      "Bill and Ben",
+      [
+        "Bill and Ben",
+        "bill and ben the tank engine twins"
+      ],
       "Big City Engine",
       "Jinty",
       "Pug",
@@ -1625,8 +1894,14 @@
       "Wilbert",
       "Albert",
       "Walter",
-      "Diesel",
-      "Daisy",
+      [
+        "Diesel",
+        "devious diesel"
+      ],
+      [
+        "Daisy",
+        "daisy the diesel"
+      ],
       "BoCo",
       "Bear",
       "Diesel 199",
@@ -1806,7 +2081,8 @@
     "answers": [
       [
         "Ladybird",
-        "Ladybug"
+        "Ladybug",
+        "harlequin"
       ],
       [
         "Stag beetle",
@@ -1816,7 +2092,9 @@
       [
         "Scarab",
         "Scarab beetle",
-        "Sacred scarab"
+        "Sacred scarab",
+        "rainbow scarab",
+        "egyptian scarab"
       ],
       [
         "Weevil",
@@ -1859,8 +2137,14 @@
       ],
       "Japanese beetle",
       "Click beetle",
-      "Ground beetle",
-      "Longhorn beetle",
+      [
+        "Ground beetle",
+        "violet ground"
+      ],
+      [
+        "Longhorn beetle",
+        "asian longhorn"
+      ],
       "Tiger beetle",
       [
         "Diving beetle",
@@ -1887,7 +2171,10 @@
       ],
       "Larder beetle",
       "Carpet beetle",
-      "Flour beetle",
+      [
+        "Flour beetle",
+        "confused flour"
+      ],
       [
         "Darkling beetle",
         "Mealworm beetle"
@@ -1905,7 +2192,10 @@
       "Christmas beetle",
       "Asparagus beetle",
       "Rosemary beetle",
-      "Lily beetle",
+      [
+        "Lily beetle",
+        "scarlet lily"
+      ],
       "Mint beetle",
       "Bloody-nosed beetle",
       "Minotaur beetle",
@@ -1919,7 +2209,9 @@
       "Hister beetle",
       [
         "Rose chafer",
-        "Chafer"
+        "Chafer",
+        "shining leaf chafer",
+        "summer chafer"
       ],
       "Pollen beetle",
       "Elephant beetle",
@@ -1936,7 +2228,22 @@
         "Biscuit beetle"
       ],
       "Thick-legged flower beetle",
-      "Green tiger beetle"
+      "Green tiger beetle",
+      "Horned",
+      "Bess",
+      "Musk",
+      "Snout",
+      "Spider beetle",
+      [
+        "Powderpost",
+        "Powder post"
+      ],
+      "Hide",
+      "Museum",
+      "Skipjack",
+      "Diabolical ironclad",
+      "Pill",
+      "Black clock"
     ],
     "reject": [
       "Cockroach",
@@ -1972,21 +2279,54 @@
     "category": "games & internet",
     "question": "A plant in the original Plants vs. Zombies",
     "answers": [
-      "Peashooter",
+      [
+        "Peashooter",
+        "pea"
+      ],
       "Sunflower",
-      "Cherry Bomb",
+      [
+        "Cherry Bomb",
+        "cherry",
+        "cherries",
+        "bomb cherry",
+        "exploding cherries"
+      ],
       [
         "Wall-nut",
         "Walnut",
-        "Wallnut"
+        "Wallnut",
+        "nut"
       ],
-      "Potato Mine",
-      "Snow Pea",
-      "Chomper",
-      "Repeater",
+      [
+        "Potato Mine",
+        "potato",
+        "potato bomb"
+      ],
+      [
+        "Snow Pea",
+        "snow peashooter",
+        "icepea",
+        "ice pea",
+        "freeze pea",
+        "frozen pea",
+        "ice peashooter",
+        "blue peashooter",
+        "freeze peashooter"
+      ],
+      [
+        "Chomper",
+        "venus fly trap",
+        "flytrap",
+        "carnivorous plant"
+      ],
+      [
+        "Repeater",
+        "double peashooter"
+      ],
       [
         "Puff-shroom",
-        "Puffshroom"
+        "Puffshroom",
+        "mushroom"
       ],
       [
         "Sun-shroom",
@@ -2007,7 +2347,8 @@
       ],
       [
         "Ice-shroom",
-        "Iceshroom"
+        "Iceshroom",
+        "ice mushroom"
       ],
       [
         "Doom-shroom",
@@ -2018,11 +2359,18 @@
         "Lilypad"
       ],
       "Squash",
-      "Threepeater",
+      [
+        "Threepeater",
+        "triple peashooter"
+      ],
       "Tangle Kelp",
       [
         "Jalapeño",
-        "Jalapeno"
+        "Jalapeno",
+        "chilli",
+        "chili",
+        "chilli pepper",
+        "fire pepper"
       ],
       "Spikeweed",
       "Torchwood",
@@ -2047,13 +2395,17 @@
       [
         "Cabbage-pult",
         "Cabbage",
-        "Cabbage pult"
+        "Cabbage pult",
+        "cabbage thrower",
+        "catapult cabbage"
       ],
       "Flower Pot",
       [
         "Kernel-pult",
         "Corn",
-        "Kernel pult"
+        "Kernel pult",
+        "corn pult",
+        "corn cob"
       ],
       "Coffee Bean",
       "Garlic",
@@ -2062,7 +2414,9 @@
       [
         "Melon-pult",
         "Melon",
-        "Melon pult"
+        "Melon pult",
+        "watermelon",
+        "water melon"
       ],
       "Gatling Pea",
       "Twin Sunflower",
@@ -2718,11 +3072,19 @@
     "category": "brands & products",
     "question": "A car brand owned by a Chinese company (2026)",
     "answers": [
-      "BYD",
+      [
+        "BYD",
+        "build your dreams"
+      ],
       "Denza",
       "Yangwang",
       "Fangchengbao",
-      "MG",
+      [
+        "MG",
+        "mg motors",
+        "mg rover",
+        "morris garages"
+      ],
       "Roewe",
       [
         "Maxus",
@@ -2745,7 +3107,8 @@
       [
         "LEVC",
         "London EV Company",
-        "London Taxi"
+        "London Taxi",
+        "london electric vehicle company"
       ],
       "Geometry",
       "Radar",
@@ -2761,9 +3124,15 @@
       "Lepas",
       [
         "Great Wall",
-        "GWM"
+        "GWM",
+        "great wall motors",
+        "great wall motor",
+        "gwn"
       ],
-      "Ora",
+      [
+        "Ora",
+        "gwm ora"
+      ],
       "Haval",
       "Wey",
       "Tank",
@@ -2775,7 +3144,8 @@
       "Firefly",
       [
         "XPeng",
-        "Xpeng"
+        "Xpeng",
+        "xiaopeng"
       ],
       "Li Auto",
       "Leapmotor",
@@ -2785,7 +3155,10 @@
       "Hongqi",
       "FAW",
       "Bestune",
-      "Dongfeng",
+      [
+        "Dongfeng",
+        "dfm"
+      ],
       "Voyah",
       "Forthing",
       "Nammi",
@@ -2821,7 +3194,8 @@
       "Lifan",
       "Qoros",
       "Venucia",
-      "Austin"
+      "Austin",
+      "DFSK"
     ],
     "reject": [
       "Proton",
@@ -2861,7 +3235,10 @@
       "Germany",
       "Norway",
       "Japan",
-      "Spain"
+      [
+        "Spain",
+        "espana"
+      ]
     ],
     "reject": [
       "United States",
@@ -2892,13 +3269,20 @@
     "category": "science & body",
     "question": "A disease from lacking a vitamin or mineral (not scurvy)",
     "answers": [
-      "rickets",
+      [
+        "rickets",
+        "vitamin d deficiency",
+        "bow legs"
+      ],
       [
         "anaemia",
         "anemia",
         "iron deficiency",
         "iron-deficiency anaemia",
-        "pernicious anaemia"
+        "pernicious anaemia",
+        "megaloblastic anaemia",
+        "low iron",
+        "b12 deficiency"
       ],
       [
         "beriberi",
@@ -2907,10 +3291,17 @@
       "pellagra",
       [
         "goitre",
-        "goiter"
+        "goiter",
+        "iodine deficiency"
       ],
-      "night blindness",
-      "osteoporosis",
+      [
+        "night blindness",
+        "blindness"
+      ],
+      [
+        "osteoporosis",
+        "brittle bones"
+      ],
       "osteomalacia",
       [
         "cretinism",
@@ -2929,7 +3320,11 @@
         "hypocalcemia"
       ],
       "ariboflavinosis",
-      "kwashiorkor"
+      "kwashiorkor",
+      [
+        "Wernicke's",
+        "Wernicke's encephalopathy"
+      ]
     ],
     "reject": [
       "scurvy",
@@ -2959,7 +3354,10 @@
     "answers": [
       [
         "The Tenant of Wildfell Hall",
-        "Tenant of Wildfell Hall"
+        "Tenant of Wildfell Hall",
+        "wildfell hall",
+        "tenant of wildfell",
+        "the tenant of wildfell"
       ],
       "Agnes Grey",
       "Villette",
@@ -2997,11 +3395,14 @@
     "answers": [
       [
         "Georges Danton",
-        "Danton"
+        "Danton",
+        "jacques danton"
       ],
       [
         "Jean-Paul Marat",
-        "Marat"
+        "Marat",
+        "jean marat",
+        "marat jean paul"
       ],
       [
         "Louis Antoine de Saint-Just",
@@ -3014,7 +3415,8 @@
       ],
       [
         "Marquis de Lafayette",
-        "Lafayette"
+        "Lafayette",
+        "general lafayette"
       ],
       [
         "Comte de Mirabeau",
@@ -3060,7 +3462,10 @@
         "Jean-Sylvain Bailly",
         "Bailly"
       ],
-      "Philippe Egalite",
+      [
+        "Philippe Egalite",
+        "duke of orleans"
+      ],
       "Olympe de Gouges",
       "Madame Roland",
       [
@@ -3072,7 +3477,16 @@
         "Jean Tallien",
         "Tallien"
       ],
-      "Condorcet"
+      "Condorcet",
+      [
+        "Théroigne de Méricourt",
+        "Theroigne de Mericourt"
+      ],
+      [
+        "Antoine Barnave",
+        "Barnave"
+      ],
+      "Santerre"
     ],
     "reject": [
       "Maximilien Robespierre",

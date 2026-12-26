@@ -10,11 +10,29 @@
       [
         "beef",
         "steak",
-        "mince"
+        "mince",
+        "wagyu",
+        "wagu",
+        "rump steak",
+        "sirloin",
+        "sirloin steak",
+        "ribeye",
+        "minced beef",
+        "roast beef",
+        "cow"
       ],
       "chicken",
-      "pork",
-      "lamb",
+      [
+        "pork",
+        "chop",
+        "pork chop",
+        "pig",
+        "hog"
+      ],
+      [
+        "lamb",
+        "lamb chop"
+      ],
       "turkey",
       "ham",
       "bacon",
@@ -93,7 +111,14 @@
       "emu",
       "yak",
       "whale",
-      "fish"
+      "fish",
+      "Red",
+      "White",
+      "Poultry",
+      "Processed",
+      "Cured",
+      "Halal",
+      "Kidney"
     ],
     "reject": [
       "tofu",
@@ -118,12 +143,15 @@
       [
         "sun",
         "sunny",
-        "sunshine"
+        "sunshine",
+        "bright"
       ],
       [
         "rain",
         "rainy",
-        "raining"
+        "raining",
+        "torrential rain",
+        "rain storm"
       ],
       [
         "snow",
@@ -132,7 +160,8 @@
       ],
       [
         "wind",
-        "windy"
+        "windy",
+        "blustery"
       ],
       [
         "cloud",
@@ -146,14 +175,16 @@
       [
         "storm",
         "stormy",
-        "thunderstorm"
+        "thunderstorm",
+        "thunder and lightning"
       ],
       "thunder",
       "lightning",
       [
         "hail",
         "hailstones",
-        "hailing"
+        "hailing",
+        "hail storm"
       ],
       "sleet",
       [
@@ -164,7 +195,11 @@
         "drizzle",
         "drizzly"
       ],
-      "hot",
+      [
+        "hot",
+        "heat",
+        "scorching"
+      ],
       "cold",
       [
         "hurricane",
@@ -223,7 +258,10 @@
       "smog",
       "downpour",
       "gloomy",
-      "grey"
+      "grey",
+      "Tropical",
+      "Drought",
+      "Ice storm"
     ],
     "reject": [
       "earthquake",
@@ -248,12 +286,17 @@
       [
         "chips",
         "fries",
-        "french fries"
+        "french fries",
+        "chip butty",
+        "pommes frites"
       ],
       [
         "mash",
         "mashed potato",
-        "mashed potatoes"
+        "mashed potatoes",
+        "smash",
+        "bangers and mash",
+        "sausage and mash"
       ],
       [
         "roast potatoes",
@@ -262,7 +305,9 @@
       ],
       [
         "jacket potato",
-        "baked potato"
+        "baked potato",
+        "twice baked potato",
+        "jackets"
       ],
       "crisps",
       [
@@ -271,7 +316,8 @@
       ],
       [
         "hash browns",
-        "hash brown"
+        "hash brown",
+        "hash"
       ],
       "potato salad",
       "gnocchi",
@@ -279,7 +325,8 @@
         "dauphinoise",
         "potato dauphinoise",
         "gratin",
-        "potato gratin"
+        "potato gratin",
+        "dauphinois potatoes"
       ],
       [
         "waffles",
@@ -296,7 +343,10 @@
         "croquette",
         "potato croquettes"
       ],
-      "rosti",
+      [
+        "rosti",
+        "potato rosti"
+      ],
       [
         "boiled potatoes",
         "new potatoes"
@@ -336,7 +386,8 @@
       ],
       [
         "spanish omelette",
-        "tortilla"
+        "tortilla",
+        "tortilla espanola"
       ],
       [
         "latkes",
@@ -344,11 +395,15 @@
       ],
       [
         "loaded fries",
-        "cheesy chips"
+        "cheesy chips",
+        "dirty fries"
       ],
       "champ",
       "boxty",
-      "potato skins",
+      [
+        "potato skins",
+        "loaded skins"
+      ],
       [
         "fondant potatoes",
         "fondant potato"
@@ -356,7 +411,10 @@
       "curly fries",
       "vodka",
       "fish and chips",
-      "fish pie",
+      [
+        "fish pie",
+        "fishermans pie"
+      ],
       "lefse",
       "knish",
       "raclette",
@@ -371,7 +429,30 @@
       ],
       "batata vada",
       "aloo tikki",
-      "sweet potato fries"
+      "sweet potato fries",
+      "Potato pancake",
+      [
+        "Fishcakes",
+        "Fish cakes"
+      ],
+      "Corned beef hash",
+      "Scalloped potatoes",
+      "Pan haggerty",
+      "Scouse",
+      "Aligot",
+      [
+        "Potato bread",
+        "Potato farls"
+      ],
+      "Cheese and potato pie",
+      "Potato curry",
+      "Homity pie",
+      "Panackelty",
+      "Irish stew",
+      [
+        "Boulangère potatoes",
+        "Boulangere"
+      ]
     ],
     "reject": [
       "rice",
@@ -408,13 +489,17 @@
       [
         "equals",
         "equal",
-        "equals sign"
+        "equals sign",
+        "equals to",
+        "equality"
       ],
       [
         "times",
         "multiply",
         "multiplication",
-        "x"
+        "x",
+        "times by",
+        "multiplied by"
       ],
       [
         "divide",
@@ -435,7 +520,10 @@
         "square root",
         "root"
       ],
-      "pi",
+      [
+        "pi",
+        "pie"
+      ],
       "infinity",
       [
         "decimal point",
@@ -450,7 +538,8 @@
       [
         "approximately equal to",
         "approximately",
-        "approximately equals"
+        "approximately equals",
+        "approx"
       ],
       [
         "brackets",
@@ -465,14 +554,18 @@
       ],
       [
         "sigma",
-        "sum"
+        "sum",
+        "summation"
       ],
       [
         "fraction",
         "slash"
       ],
       "factorial",
-      "integral",
+      [
+        "integral",
+        "integration"
+      ],
       "greater than or equal to",
       "less than or equal to",
       "therefore",
@@ -528,7 +621,11 @@
       "there exists",
       "obelus",
       "subset",
-      "plus sign"
+      "plus sign",
+      "Congruent",
+      "Epsilon",
+      "Right angle",
+      "Recurring"
     ],
     "reject": [
       "ampersand",
@@ -555,7 +652,8 @@
     "answers": [
       [
         "Sherlock Holmes",
-        "Sherlock"
+        "Sherlock",
+        "holmes"
       ],
       [
         "Hercule Poirot",
@@ -575,7 +673,8 @@
         "Velma",
         "Shaggy",
         "Fred",
-        "Daphne"
+        "Daphne",
+        "mystery inc"
       ],
       "Columbo",
       [
@@ -608,7 +707,8 @@
       ],
       [
         "Inspector Rebus",
-        "Rebus"
+        "Rebus",
+        "john rebus"
       ],
       "Kojak",
       [
@@ -634,11 +734,14 @@
       ],
       [
         "Barnaby",
-        "Inspector Barnaby"
+        "Inspector Barnaby",
+        "tom barnaby",
+        "midsomer murders"
       ],
       [
         "Frost",
-        "Jack Frost"
+        "Jack Frost",
+        "di frost"
       ],
       [
         "Dalgliesh",
@@ -666,7 +769,8 @@
       ],
       [
         "Monk",
-        "Adrian Monk"
+        "Adrian Monk",
+        "mr monk"
       ],
       "Shawn Spencer",
       "Jessica Jones",
@@ -675,7 +779,10 @@
       "Amy Santiago",
       "Charles Boyle",
       "Terry Jeffords",
-      "Richard Castle",
+      [
+        "Richard Castle",
+        "castle"
+      ],
       "Kate Beckett",
       "Rust Cohle",
       [
@@ -701,7 +808,9 @@
       "Ellie Miller",
       [
         "Basil",
-        "Basil of Baker Street"
+        "Basil of Baker Street",
+        "basil the great mouse detective",
+        "the great mouse detective"
       ],
       "Tintin",
       "Hardy Boys",
@@ -720,7 +829,10 @@
       "Professor Layton",
       "Cagney",
       "Lacey",
-      "Starsky",
+      [
+        "Starsky",
+        "dave starsky"
+      ],
       "Hutch",
       "Somerset",
       "Mike Hammer",
@@ -749,7 +861,10 @@
       ],
       "Virgil Tibbs",
       "Popeye Doyle",
-      "Jimmy Perez",
+      [
+        "Jimmy Perez",
+        "shetland"
+      ],
       "Death in Paradise",
       "Ludwig",
       [
@@ -769,7 +884,75 @@
         "Jim Bergerac",
         "Bergerac"
       ],
-      "Charlie Chan"
+      "Charlie Chan",
+      [
+        "Gene Hunt",
+        "DCI Gene Hunt"
+      ],
+      "Dalziel",
+      "Pascoe",
+      "Axel Foley",
+      [
+        "Montalbano",
+        "Inspector Montalbano"
+      ],
+      [
+        "Detective Conan",
+        "Conan"
+      ],
+      [
+        "Cracker",
+        "Fitz"
+      ],
+      [
+        "Inspector Lynley",
+        "Lynley"
+      ],
+      "Rosemary and Thyme",
+      [
+        "Brunetti",
+        "Commissario Brunetti"
+      ],
+      "Richard Poole",
+      "Humphrey Goodman",
+      "Neville Parker",
+      "Scott and Bailey",
+      "Marcella",
+      [
+        "Roger Murtaugh",
+        "Murtaugh"
+      ],
+      "Horatio Caine",
+      "Frank Drebin",
+      "Sister Boniface",
+      [
+        "Wexford",
+        "Inspector Wexford"
+      ],
+      [
+        "Campion",
+        "Albert Campion"
+      ],
+      "Thomson and Thompson",
+      [
+        "Rockford",
+        "Jim Rockford"
+      ],
+      "Ironside",
+      "Baretta",
+      [
+        "Crockett",
+        "Crockett and Tubbs"
+      ],
+      [
+        "Duck-Tective",
+        "Ducktective"
+      ],
+      [
+        "Jake Gittes",
+        "JJ Gittes"
+      ],
+      "Charlie's Angels"
     ],
     "reject": [
       "James Bond",
@@ -797,21 +980,33 @@
     "answers": [
       [
         "kinetic",
-        "movement"
+        "movement",
+        "motion"
       ],
       "light",
       [
         "heat",
         "thermal"
       ],
-      "sound",
+      [
+        "sound",
+        "sonic"
+      ],
       [
         "electrical",
         "electric",
         "electricity"
       ],
-      "chemical",
-      "nuclear",
+      [
+        "chemical",
+        "chemical potential"
+      ],
+      [
+        "nuclear",
+        "atomic",
+        "fusion",
+        "fission"
+      ],
       [
         "gravitational potential",
         "gravitational",
@@ -819,9 +1014,14 @@
       ],
       [
         "elastic potential",
-        "elastic"
+        "elastic",
+        "strain",
+        "spring"
       ],
-      "potential",
+      [
+        "potential",
+        "stored"
+      ],
       "magnetic",
       [
         "electromagnetic",
@@ -829,13 +1029,20 @@
         "radiant"
       ],
       "mechanical",
-      "electrostatic",
+      [
+        "electrostatic",
+        "static"
+      ],
       "internal",
       "wave",
       "dark",
       "mass",
       "ionisation",
-      "rest"
+      "rest",
+      "Vibrational",
+      "Rotational",
+      "Binding",
+      "Activation"
     ],
     "reject": [
       "solar",
@@ -862,15 +1069,22 @@
     "answers": [
       [
         "Statue of Liberty",
-        "The Statue of Liberty"
+        "The Statue of Liberty",
+        "liberty statue",
+        "statton island",
+        "liberty island"
       ],
       [
         "Empire State Building",
-        "The Empire State Building"
+        "The Empire State Building",
+        "empire state"
       ],
       "Times Square",
       "Central Park",
-      "Brooklyn Bridge",
+      [
+        "Brooklyn Bridge",
+        "brooklyn"
+      ],
       [
         "Rockefeller Center",
         "Rockefeller Centre",
@@ -882,9 +1096,15 @@
         "World Trade Center",
         "9/11 Memorial",
         "Twin Towers",
-        "Ground Zero"
+        "Ground Zero",
+        "twin tower memorial",
+        "twin towers memorial",
+        "the memorial"
       ],
-      "Chrysler Building",
+      [
+        "Chrysler Building",
+        "chrysler"
+      ],
       [
         "Grand Central Station",
         "Grand Central",
@@ -892,7 +1112,9 @@
       ],
       [
         "Wall Street",
-        "Charging Bull"
+        "Charging Bull",
+        "the bull",
+        "bull"
       ],
       "Broadway",
       "Madison Square Garden",
@@ -979,7 +1201,33 @@
       "Hudson Yards",
       "Little Island",
       "Citi Field",
-      "Chinatown"
+      "Chinatown",
+      "Little Italy",
+      "Harlem",
+      "Hudson River",
+      "Macy's",
+      "Stonewall Inn",
+      "Barclays Center",
+      [
+        "Strawberry Fields",
+        "Imagine mosaic"
+      ],
+      "New York Stock Exchange",
+      "Bryant Park",
+      [
+        "Tiffany's",
+        "Tiffany & Co"
+      ],
+      "Chelsea Market",
+      [
+        "Katz's Deli",
+        "Katz deli"
+      ],
+      [
+        "Unisphere",
+        "The globe"
+      ],
+      "Ghostbusters firehouse"
     ],
     "reject": [
       "White House",
@@ -1010,7 +1258,8 @@
         "Alexandria"
       ],
       [
-        "Giza"
+        "Giza",
+        "gizeh"
       ],
       [
         "Luxor"
@@ -1019,7 +1268,8 @@
         "Aswan"
       ],
       [
-        "Port Said"
+        "Port Said",
+        "port side"
       ],
       [
         "Suez"
@@ -1027,7 +1277,8 @@
       [
         "Sharm El Sheikh",
         "Sharm el-Sheikh",
-        "Sharm"
+        "Sharm",
+        "sharm el shake"
       ],
       [
         "Hurghada"
@@ -1078,7 +1329,8 @@
       ],
       [
         "El Alamein",
-        "New Alamein"
+        "New Alamein",
+        "alamein"
       ],
       [
         "Shubra El Kheima"
@@ -1125,7 +1377,9 @@
       ],
       [
         "Memphis"
-      ]
+      ],
+      "El Gouna",
+      "Marsa Alam"
     ],
     "reject": [
       "Tripoli",
@@ -1154,7 +1408,12 @@
         "JPG",
         "Jpeg image"
       ],
-      "PNG",
+      [
+        "PNG",
+        "ping",
+        "p n g",
+        "portable network graphics"
+      ],
       [
         "GIF",
         "Animated GIF",
@@ -1287,23 +1546,41 @@
     "category": "sport & games",
     "question": "A punch or move in boxing",
     "answers": [
-      "jab",
+      [
+        "jab",
+        "jab cross",
+        "cross jab",
+        "double jab",
+        "left jab",
+        "right jab",
+        "1 2",
+        "jab jab cross"
+      ],
       [
         "hook",
         "left hook",
-        "right hook"
+        "right hook",
+        "lead hook"
       ],
-      "uppercut",
+      [
+        "uppercut",
+        "right uppercut",
+        "left uppercut",
+        "under cut"
+      ],
       [
         "cross",
         "straight right",
-        "straight"
+        "straight",
+        "right cross",
+        "left cross"
       ],
       "haymaker",
       [
         "body shot",
         "body",
-        "liver shot"
+        "liver shot",
+        "body blow"
       ],
       [
         "one-two",
@@ -1319,7 +1596,9 @@
       ],
       [
         "slip",
-        "slipping"
+        "slipping",
+        "dodge",
+        "swerve"
       ],
       [
         "bob and weave",
@@ -1328,7 +1607,11 @@
         "weave"
       ],
       "feint",
-      "clinch",
+      [
+        "clinch",
+        "hug",
+        "hold"
+      ],
       [
         "rope-a-dope",
         "rope a dope"
@@ -1353,7 +1636,10 @@
       "parry",
       "footwork",
       "check hook",
-      "southpaw",
+      [
+        "southpaw",
+        "southpaw stance"
+      ],
       "rabbit punch",
       "low blow",
       [
@@ -1370,7 +1656,14 @@
       "swing",
       "corkscrew",
       "pivot",
-      "sidestep"
+      "sidestep",
+      "Sway",
+      "Philly shell",
+      "Kidney punch",
+      [
+        "Ali shuffle",
+        "Shuffle"
+      ]
     ],
     "reject": [
       "kick",
@@ -1397,16 +1690,27 @@
     "question": "A kind of eagle",
     "answers": [
       "golden",
-      "bald",
+      [
+        "bald",
+        "bald headed",
+        "american bald",
+        "american"
+      ],
       [
         "white-tailed",
         "white tailed",
-        "sea"
+        "sea",
+        "white tailed sea",
+        "white tail"
       ],
-      "harpy",
+      [
+        "harpy",
+        "harpie"
+      ],
       [
         "fish",
-        "african fish"
+        "african fish",
+        "african"
       ],
       [
         "steller's sea",
@@ -1417,7 +1721,8 @@
       "martial",
       [
         "wedge-tailed",
-        "wedge tailed"
+        "wedge tailed",
+        "wedge tail"
       ],
       "philippine",
       "crowned",
@@ -1452,7 +1757,15 @@
         "hawk"
       ],
       "pallas's fish",
-      "monkey-eating"
+      "monkey-eating",
+      [
+        "Short-toed",
+        "Short toed"
+      ],
+      "Spanish imperial",
+      "Haast's",
+      "Crested",
+      "Little"
     ],
     "reject": [
       "bird",
@@ -1477,7 +1790,11 @@
     "category": "sport & games",
     "question": "A cue sport",
     "answers": [
-      "Snooker",
+      [
+        "Snooker",
+        "power snooker",
+        "6 red snooker"
+      ],
       [
         "Pool",
         "Eight-ball",
@@ -1494,7 +1811,12 @@
         "Chinese eight-ball",
         "Heyball",
         "Pool billiards",
-        "Bumper pool"
+        "Bumper pool",
+        "8 ball pool",
+        "9 ball pool",
+        "uk pool",
+        "us pool",
+        "american billiards"
       ],
       [
         "Billiards",
@@ -1506,7 +1828,10 @@
         "Three-cushion",
         "Balkline",
         "Straight rail",
-        "French billiards"
+        "French billiards",
+        "three cushion billiards",
+        "3 cushion billiards",
+        "carambole"
       ],
       [
         "Russian pyramid",
@@ -1531,6 +1856,10 @@
         "Italian billiards",
         "Goriziana",
         "Pin billiards"
+      ],
+      [
+        "10 ball",
+        "Ten ball"
       ]
     ],
     "reject": [
@@ -1558,14 +1887,18 @@
     "category": "people & history",
     "question": "A member country of OPEC at the start of 2025",
     "answers": [
-      "Saudi Arabia",
+      [
+        "Saudi Arabia",
+        "saudi"
+      ],
       "Iran",
       "Iraq",
       "Kuwait",
       "Venezuela",
       [
         "United Arab Emirates",
-        "UAE"
+        "UAE",
+        "emirates"
       ],
       "Nigeria",
       "Libya",
@@ -1573,7 +1906,10 @@
       "Gabon",
       [
         "Republic of the Congo",
-        "Congo"
+        "Congo",
+        "republic of congo",
+        "congo republic",
+        "congo brazzaville"
       ],
       "Equatorial Guinea"
     ],
@@ -1611,7 +1947,8 @@
       ],
       [
         "Bumblebee",
-        "B-127"
+        "B-127",
+        "bee"
       ],
       [
         "Megatron",
@@ -1902,7 +2239,20 @@
       "Endura",
       "Glenmuir",
       "Prostar",
-      "Rhino"
+      "Rhino",
+      [
+        "Surridge",
+        "Surrdige"
+      ],
+      "Carbrini",
+      "Muddy Fox",
+      "Oxen",
+      "Duncan Fearnley",
+      "Altura",
+      "Tikiboo",
+      "Dryrobe",
+      "AYBL",
+      "Samurai"
     ],
     "reject": [
       "Nike",
@@ -1945,11 +2295,14 @@
     "answers": [
       [
         "Red",
-        "Red bird"
+        "Red bird",
+        "the red one"
       ],
       [
         "Chuck",
-        "Yellow bird"
+        "Yellow bird",
+        "triangle",
+        "triangle bird"
       ],
       [
         "Bomb",
@@ -1971,12 +2324,14 @@
       [
         "Terence",
         "Big red bird",
-        "Big brother bird"
+        "Big brother bird",
+        "big bird"
       ],
       [
         "Hal",
         "Green bird",
-        "Boomerang bird"
+        "Boomerang bird",
+        "toucan"
       ],
       [
         "Bubbles",
@@ -1984,7 +2339,8 @@
       ],
       [
         "Stella",
-        "Pink bird"
+        "Pink bird",
+        "pinky"
       ],
       "Silver",
       [
@@ -1996,7 +2352,10 @@
         "Leonard",
         "King Leonard"
       ],
-      "Corporal Pig",
+      [
+        "Corporal Pig",
+        "helmet pig"
+      ],
       "Foreman Pig",
       "Chef Pig",
       "Professor Pig",
@@ -2004,7 +2363,9 @@
         "Minion Pig",
         "Minion Pigs",
         "Pig",
-        "Pigs"
+        "Pigs",
+        "green pig",
+        "minions"
       ],
       "Ross",
       "Zeta",
@@ -2070,7 +2431,8 @@
         "Grey heron",
         "Great blue heron",
         "Purple heron",
-        "Night heron"
+        "Night heron",
+        "blue heron"
       ],
       [
         "Egret",
@@ -2137,7 +2499,10 @@
         "Black-tailed godwit",
         "Bar-tailed godwit"
       ],
-      "Snipe",
+      [
+        "Snipe",
+        "jack snipe"
+      ],
       "Woodcock",
       "Dunlin",
       [
@@ -2289,7 +2654,20 @@
       ],
       "Komati",
       "Blood River",
-      "Umgeni"
+      "Umgeni",
+      "Kwando",
+      [
+        "Cross River",
+        "Cross"
+      ],
+      [
+        "Fish River",
+        "Fish"
+      ],
+      [
+        "Buffalo River",
+        "Buffalo"
+      ]
     ],
     "reject": [
       "Nile",
@@ -2319,10 +2697,19 @@
     "category": "science & body",
     "question": "A flavour of quark",
     "answers": [
-      "up",
+      [
+        "up",
+        "up quark"
+      ],
       "down",
-      "strange",
-      "charm",
+      [
+        "strange",
+        "strangeness"
+      ],
+      [
+        "charm",
+        "charmed"
+      ],
       [
         "top",
         "truth"
@@ -2359,19 +2746,29 @@
     "answers": [
       [
         "The Old Man and the Sea",
-        "Old Man and the Sea"
+        "Old Man and the Sea",
+        "old man in the sea",
+        "the old man in the sea",
+        "the old man of the sea"
       ],
       [
         "A Farewell to Arms",
         "Farewell to Arms"
       ],
-      "For Whom the Bell Tolls",
+      [
+        "For Whom the Bell Tolls",
+        "whom the bell tolls"
+      ],
       [
         "The Sun Also Rises",
         "Sun Also Rises",
-        "Fiesta"
+        "Fiesta",
+        "fiesta the sun also rises"
       ],
-      "To Have and Have Not",
+      [
+        "To Have and Have Not",
+        "to have or have not"
+      ],
       "Across the River and into the Trees",
       "Islands in the Stream",
       [
@@ -2382,7 +2779,8 @@
         "The Torrents of Spring",
         "Torrents of Spring"
       ],
-      "True at First Light"
+      "True at First Light",
+      "Under Kilimanjaro"
     ],
     "reject": [
       "The Great Gatsby",

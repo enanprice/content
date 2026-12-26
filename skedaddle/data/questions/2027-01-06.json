@@ -22,8 +22,14 @@
       "day",
       "week",
       "fortnight",
-      "month",
-      "year",
+      [
+        "month",
+        "lunar month"
+      ],
+      [
+        "year",
+        "yr"
+      ],
       "decade",
       "century",
       "millennium",
@@ -84,7 +90,12 @@
       [
         "petrol",
         "gasoline",
-        "unleaded"
+        "unleaded",
+        "lead free",
+        "unleaded petrol",
+        "super unleaded",
+        "premium",
+        "four star"
       ],
       "diesel",
       "coal",
@@ -152,7 +163,10 @@
       ],
       "food",
       "dung",
-      "vegetable oil",
+      [
+        "vegetable oil",
+        "cooking oil"
+      ],
       "acetylene",
       "hydrazine",
       "deuterium",
@@ -163,7 +177,12 @@
       "thorium",
       "shale gas",
       "liquid oxygen",
-      "red diesel"
+      "red diesel",
+      [
+        "Firelighters",
+        "Fire lighters"
+      ],
+      "Camping gas"
     ],
     "reject": [
       "water",
@@ -190,11 +209,15 @@
       [
         "olive",
         "olive oil",
-        "extra virgin olive oil"
+        "extra virgin olive oil",
+        "extra virgin",
+        "virgin"
       ],
       [
         "vegetable",
-        "vegetable oil"
+        "vegetable oil",
+        "veg oil",
+        "crisp n dry"
       ],
       [
         "sunflower",
@@ -211,7 +234,8 @@
       ],
       [
         "sesame",
-        "sesame oil"
+        "sesame oil",
+        "sesame seed"
       ],
       [
         "peanut",
@@ -274,7 +298,8 @@
       "hemp",
       "pumpkin seed",
       "macadamia",
-      "fish oil"
+      "fish oil",
+      "Nut"
     ],
     "reject": [
       "engine",
@@ -371,7 +396,10 @@
       "knuckleduster",
       "knickerbocker",
       "knish",
-      "knucklehead"
+      "knucklehead",
+      "Knickerbocker glory",
+      "Know-it-all",
+      "Knick"
     ],
     "reject": [
       "king",
@@ -399,17 +427,30 @@
     "question": "A character in The Lion King",
     "answers": [
       "Simba",
-      "Mufasa",
+      [
+        "Mufasa",
+        "simbas dad",
+        "mustafa"
+      ],
       "Scar",
       "Nala",
       "Timon",
       [
         "Pumbaa",
-        "Pumba"
+        "Pumba",
+        "poomba",
+        "warthog"
       ],
-      "Rafiki",
+      [
+        "Rafiki",
+        "the monkey",
+        "baboon"
+      ],
       "Zazu",
-      "Sarabi",
+      [
+        "Sarabi",
+        "simba's mum"
+      ],
       "Shenzi",
       "Banzai",
       "Ed",
@@ -421,7 +462,12 @@
       "Nuka",
       "Kion",
       "Taka",
-      "Kiros"
+      "Kiros",
+      [
+        "Hyenas",
+        "Hyena",
+        "The hyenas"
+      ]
     ],
     "reject": [
       "Baloo",
@@ -483,7 +529,10 @@
       ],
       "Darjeeling",
       "Assam",
-      "Ceylon",
+      [
+        "Ceylon",
+        "sri lankan"
+      ],
       [
         "Lapsang souchong",
         "Lapsang"
@@ -585,7 +634,10 @@
       ],
       "Butter tea",
       "Yorkshire Tea",
-      "PG Tips",
+      [
+        "PG Tips",
+        "pg"
+      ],
       "Tetley",
       "Typhoo",
       "Twinings",
@@ -637,7 +689,27 @@
       "Mariage Frères",
       "TWG",
       "Yorkshire Gold",
-      "Brooke Bond PG"
+      "Brooke Bond PG",
+      "Peach",
+      "Raspberry",
+      [
+        "Sleepy tea",
+        "Sleepy"
+      ],
+      "Loose leaf",
+      [
+        "Lemon and honey",
+        "Honey and lemon"
+      ],
+      [
+        "Red Label",
+        "Sainsbury's Red Label"
+      ],
+      "Cranberry",
+      "Lemon balm",
+      "Tick Tock",
+      "Strawberry",
+      "Valerian"
     ],
     "reject": [
       "Coffee",
@@ -675,7 +747,8 @@
       ],
       [
         "tasmanian tiger",
-        "thylacine"
+        "thylacine",
+        "tasmanian wolf"
       ],
       "great auk",
       "passenger pigeon",
@@ -694,9 +767,13 @@
       [
         "ground sloth",
         "giant sloth",
-        "megatherium"
+        "megatherium",
+        "giant ground sloth"
       ],
-      "moa",
+      [
+        "moa",
+        "giant moa"
+      ],
       "elephant bird",
       "irish elk",
       "trilobite",
@@ -721,7 +798,10 @@
       "giant beaver",
       "cave lion",
       "haast's eagle",
-      "baiji",
+      [
+        "baiji",
+        "yangtze river dolphin"
+      ],
       "pyrenean ibex",
       "terror bird",
       "bluebuck",
@@ -729,7 +809,21 @@
       "atlas bear",
       "laughing owl",
       "gigantopithecus",
-      "dunkleosteus"
+      "dunkleosteus",
+      [
+        "Western black rhino",
+        "West African black rhino"
+      ],
+      "Pinta Island tortoise",
+      "Bali tiger",
+      "Javan tiger",
+      "Gastric brooding frog",
+      [
+        "Indricotherium",
+        "Paraceratherium"
+      ],
+      "Huia",
+      "Cave hyena"
     ],
     "reject": [
       "t-rex",
@@ -758,12 +852,14 @@
     "answers": [
       [
         "Forehand",
-        "Forehand drive"
+        "Forehand drive",
+        "topspin forehand"
       ],
       [
         "Backhand",
         "Two-handed backhand",
-        "One-handed backhand"
+        "One-handed backhand",
+        "double handed backhand"
       ],
       [
         "Serve",
@@ -774,7 +870,10 @@
         "Kick serve",
         "Slice serve",
         "Topspin serve",
-        "Underarm serve"
+        "Underarm serve",
+        "overarm",
+        "underarm",
+        "under arm"
       ],
       "Volley",
       "Half-volley",
@@ -783,7 +882,8 @@
         "Smash",
         "Overhead smash",
         "Overhead",
-        "Jump smash"
+        "Jump smash",
+        "forehand smash"
       ],
       [
         "Drop shot",
@@ -807,7 +907,8 @@
       [
         "Tweener",
         "Between the legs",
-        "Hot dog"
+        "Hot dog",
+        "through the legs"
       ],
       "Moonball",
       "Drive",
@@ -831,7 +932,8 @@
       [
         "Angle",
         "Short angle"
-      ]
+      ],
+      "Block"
     ],
     "reject": [
       "Deuce",
@@ -859,15 +961,21 @@
     "category": "everyday life",
     "question": "A UK charity with shops on the high street",
     "answers": [
-      "Oxfam",
+      [
+        "Oxfam",
+        "oxfam books"
+      ],
       [
         "British Heart Foundation",
-        "BHF"
+        "BHF",
+        "heart foundation",
+        "british heart"
       ],
       [
         "Cancer Research UK",
         "Cancer Research",
-        "CRUK"
+        "CRUK",
+        "cancer"
       ],
       [
         "Barnardo's",
@@ -897,7 +1005,10 @@
       "RSPCA",
       "PDSA",
       "Dogs Trust",
-      "Save the Children",
+      [
+        "Save the Children",
+        "marys living and giving"
+      ],
       [
         "Air Ambulance",
         "Air Ambulance Service"
@@ -936,7 +1047,8 @@
       ],
       [
         "Chest Heart & Stroke Scotland",
-        "CHSS"
+        "CHSS",
+        "Chest heart and stroke"
       ],
       "Bernardo's",
       [
@@ -1018,7 +1130,22 @@
       "Zoe's Place",
       "Francis House",
       "Bluebell Wood",
-      "Derian House"
+      "Derian House",
+      "All Aboard",
+      "Octavia",
+      [
+        "Tŷ Hafan",
+        "Ty Hafan"
+      ],
+      [
+        "Royal Trinity Hospice",
+        "Trinity Hospice"
+      ],
+      [
+        "Myton Hospices",
+        "Myton"
+      ],
+      "Martlets"
     ],
     "reject": [
       "Cash Converters",
@@ -1052,7 +1179,8 @@
       [
         "The Hague",
         "Den Haag",
-        "Hague"
+        "Hague",
+        "the haag"
       ],
       "Utrecht",
       "Eindhoven",
@@ -1131,7 +1259,8 @@
         "Baby Spice",
         "Baby",
         "Emma Bunton",
-        "Emma"
+        "Emma",
+        "emma bunting"
       ],
       [
         "Scary Spice",
@@ -1152,14 +1281,17 @@
         "Ginger",
         "Geri Halliwell",
         "Geri Horner",
-        "Geri"
+        "Geri",
+        "jerry halliwell"
       ],
       [
         "Posh Spice",
         "Posh",
         "Victoria Beckham",
         "Victoria Adams",
-        "Victoria"
+        "Victoria",
+        "beckham",
+        "mrs beckham"
       ]
     ],
     "reject": [
@@ -1195,10 +1327,15 @@
         "Heuer"
       ],
       "Tissot",
-      "Patek Philippe",
+      [
+        "Patek Philippe",
+        "patek",
+        "philippe patek"
+      ],
       [
         "Audemars Piguet",
-        "AP"
+        "AP",
+        "audemars"
       ],
       "Breitling",
       "Longines",
@@ -1222,7 +1359,10 @@
       "Zenith",
       "Chopard",
       "Piaget",
-      "Baume & Mercier",
+      [
+        "Baume & Mercier",
+        "Baume et Mercier"
+      ],
       "Blancpain",
       "Breguet",
       "Ulysse Nardin",
@@ -1315,12 +1455,19 @@
     "answers": [
       [
         "Pad thai",
-        "Phad thai"
+        "Phad thai",
+        "chicken pad thai",
+        "thai noodles",
+        "noodles"
       ],
       [
         "Green curry",
         "Thai green curry",
-        "Gaeng keow wan"
+        "Gaeng keow wan",
+        "thai green chicken curry",
+        "green thai curry",
+        "green chicken curry",
+        "curry"
       ],
       [
         "Red curry",
@@ -1330,7 +1477,8 @@
       [
         "Massaman",
         "Massaman curry",
-        "Mussaman"
+        "Mussaman",
+        "beef massaman"
       ],
       [
         "Panang",
@@ -1342,7 +1490,8 @@
       [
         "Tom yum",
         "Tom yum goong",
-        "Tom yam"
+        "Tom yam",
+        "tom yum soup"
       ],
       [
         "Tom kha",
@@ -1369,11 +1518,15 @@
         "Pad kra pao",
         "Pad krapow",
         "Holy basil stir-fry",
-        "Kra pao"
+        "Kra pao",
+        "pad ka prao",
+        "thai basil beef"
       ],
       [
         "Khao pad",
-        "Thai fried rice"
+        "Thai fried rice",
+        "Fried rice",
+        "Egg fried rice"
       ],
       "Khao soi",
       [
@@ -1392,7 +1545,8 @@
       [
         "Thai fish cakes",
         "Tod mun pla",
-        "Tod mun"
+        "Tod mun",
+        "fish cakes"
       ],
       [
         "Thai spring rolls",
@@ -1506,7 +1660,23 @@
       ],
       "Khao kha moo",
       "Kanom jeen nam ngiao",
-      "Thai curry"
+      "Thai curry",
+      [
+        "Weeping tiger",
+        "Crying tiger"
+      ],
+      "Pineapple fried rice",
+      [
+        "Chicken and cashew nuts",
+        "Chicken cashew nut"
+      ],
+      "Coconut rice",
+      "Duck curry",
+      "Thai beef salad",
+      "Pad prik",
+      "Prawn crackers",
+      "Sweet chilli chicken",
+      "Prawn toast"
     ],
     "reject": [
       "Pho",
@@ -1531,13 +1701,19 @@
     "category": "places",
     "question": "An Indian state",
     "answers": [
-      "Kerala",
+      [
+        "Kerala",
+        "karela"
+      ],
       "Goa",
       "Punjab",
       "Rajasthan",
       "Gujarat",
       "Maharashtra",
-      "Tamil Nadu",
+      [
+        "Tamil Nadu",
+        "tamil"
+      ],
       "Karnataka",
       "West Bengal",
       "Uttar Pradesh",
@@ -1591,7 +1767,8 @@
     "answers": [
       [
         "Id",
-        "The id"
+        "The id",
+        "es"
       ],
       [
         "Ego",
@@ -1600,7 +1777,8 @@
       [
         "Superego",
         "Super-ego",
-        "The superego"
+        "The superego",
+        "uberich"
       ]
     ],
     "reject": [
@@ -1640,7 +1818,8 @@
         "Single-hung",
         "Sliding sash",
         "Yorkshire sash",
-        "Horizontal sliding sash"
+        "Horizontal sliding sash",
+        "sash and case"
       ],
       [
         "Casement window",
@@ -1663,7 +1842,8 @@
       ],
       [
         "Stained glass window",
-        "Stained glass"
+        "Stained glass",
+        "church"
       ],
       "Rose window",
       [
@@ -1739,7 +1919,8 @@
         "Double glazing",
         "Double-glazed window",
         "Triple glazing",
-        "Secondary glazing"
+        "Secondary glazing",
+        "double"
       ],
       [
         "Sliding window",
@@ -1758,7 +1939,9 @@
       [
         "Leaded window",
         "Leaded light",
-        "Leadlight"
+        "Leadlight",
+        "lead",
+        "lattice"
       ],
       [
         "Mullioned window",
@@ -1791,7 +1974,42 @@
       "Ribbon window",
       "Strip window",
       "Juliet balcony",
-      "Patio doors"
+      "Patio doors",
+      [
+        "Triple glazed",
+        "Triple"
+      ],
+      [
+        "Single glazed",
+        "Single pane",
+        "Single"
+      ],
+      "Car",
+      [
+        "Pop-up",
+        "Pop up"
+      ],
+      "Oval",
+      [
+        "uPVC",
+        "PVC"
+      ],
+      "Rear",
+      "Crittall",
+      "Front",
+      "Wooden",
+      "Georgian",
+      "Rectangular",
+      "Patio",
+      "Side",
+      "Electric",
+      "Square",
+      "Secondary glazed",
+      "Basement",
+      "Bifold",
+      "Computer",
+      "Overton",
+      "Aluminium"
     ],
     "reject": [
       "Windows 11",
@@ -1816,15 +2034,18 @@
     "answers": [
       [
         "Diddy Kong",
-        "Diddy"
+        "Diddy",
+        "diddie kong"
       ],
       [
         "Dixie Kong",
-        "Dixie"
+        "Dixie",
+        "dixey kong"
       ],
       [
         "Cranky Kong",
-        "Cranky"
+        "Cranky",
+        "grandpa kong"
       ],
       [
         "Funky Kong",
@@ -1840,7 +2061,8 @@
       ],
       [
         "Kiddy Kong",
-        "Kiddy"
+        "Kiddy",
+        "kiddie kong"
       ],
       [
         "Lanky Kong",
@@ -1869,7 +2091,9 @@
         "Baby DK"
       ],
       "Void Kong",
-      "Bluster Kong"
+      "Bluster Kong",
+      "Ninja Kong",
+      "Sumo Kong"
     ],
     "reject": [
       "Donkey Kong",
@@ -1895,8 +2119,14 @@
     "category": "science & body",
     "question": "A named star (not the Sun, Sirius or the North Star)",
     "answers": [
-      "Betelgeuse",
-      "Proxima Centauri",
+      [
+        "Betelgeuse",
+        "beetlejuice"
+      ],
+      [
+        "Proxima Centauri",
+        "proxima"
+      ],
       [
         "Alpha Centauri",
         "Rigil Kentaurus"
@@ -1938,7 +2168,10 @@
       "Merak",
       "Acrux",
       "Mimosa",
-      "Hadar",
+      [
+        "Hadar",
+        "beta centauri"
+      ],
       "Shaula",
       "Tau Ceti",
       "Epsilon Eridani",
@@ -1974,7 +2207,9 @@
       "Electra",
       "Maia",
       "Atlas",
-      "Zubenelgenubi"
+      "Zubenelgenubi",
+      "Sirius B",
+      "Sadr"
     ],
     "reject": [
       "Sirius",
@@ -2017,7 +2252,8 @@
       ],
       [
         "Jean Chretien",
-        "Chretien"
+        "Chretien",
+        "john chretien"
       ],
       [
         "Paul Martin",
@@ -2077,7 +2313,8 @@
       [
         "John A. Macdonald",
         "John A Macdonald",
-        "Macdonald"
+        "Macdonald",
+        "sir john macdonald"
       ],
       [
         "Alexander Mackenzie",
@@ -2126,7 +2363,10 @@
     "question": "A breed of sheep",
     "answers": [
       "Merino",
-      "Suffolk",
+      [
+        "Suffolk",
+        "suffolk down"
+      ],
       "Texel",
       "Jacob",
       "Herdwick",
@@ -2143,7 +2383,9 @@
       ],
       [
         "Welsh Mountain",
-        "Black Welsh Mountain"
+        "Black Welsh Mountain",
+        "mountain",
+        "Welsh black"
       ],
       "Shetland",
       "Soay",
@@ -2152,7 +2394,8 @@
         "Bluefaced Leicester",
         "Border Leicester",
         "Leicester Longwool",
-        "Leicester"
+        "Leicester",
+        "blue leicester"
       ],
       [
         "Lincoln Longwool",
@@ -2182,14 +2425,19 @@
         "Badger Face",
         "Badger Faced Welsh Mountain",
         "Torddu",
-        "Torwen"
+        "Torwen",
+        "badger"
       ],
       [
         "Manx Loaghtan",
         "Loaghtan"
       ],
       "Zwartbles",
-      "Valais Blacknose",
+      [
+        "Valais Blacknose",
+        "blacknose",
+        "black nose"
+      ],
       "Dorper",
       "Rough Fell",
       "Dalesbred",
@@ -2335,7 +2583,10 @@
       "Danish Landrace",
       "Debouillet",
       "Deutsches Bergschaf",
-      "Devon Longwoolled",
+      [
+        "Devon Longwoolled",
+        "Devon"
+      ],
       "Dohne Merino",
       "Drenth Heath Sheep",
       "Drysdale",
@@ -2581,6 +2832,10 @@
       [
         "Devon and Cornwall Longwool",
         "Devon & Cornwall Longwool"
+      ],
+      [
+        "Black headed",
+        "Blackhead"
       ]
     ],
     "reject": [

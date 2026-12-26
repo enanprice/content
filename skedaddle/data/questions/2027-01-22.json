@@ -7,18 +7,36 @@
     "category": "animals & nature",
     "question": "A kind of flower",
     "answers": [
-      "rose",
-      "daisy",
+      [
+        "rose",
+        "red rose",
+        "white rose"
+      ],
+      [
+        "daisy",
+        "ox eye daisy",
+        "oxeye daisy"
+      ],
       "tulip",
       [
         "daffodil",
-        "narcissus"
+        "narcissus",
+        "daffs"
       ],
       "sunflower",
-      "lily",
+      [
+        "lily",
+        "stargazer lily",
+        "calla lily",
+        "stargazer",
+        "lillies"
+      ],
       "poppy",
       "bluebell",
-      "orchid",
+      [
+        "orchid",
+        "bee orchid"
+      ],
       "carnation",
       "lavender",
       "pansy",
@@ -29,11 +47,20 @@
       "dandelion",
       "buttercup",
       "snowdrop",
-      "iris",
+      [
+        "iris",
+        "dutch iris"
+      ],
       "marigold",
-      "chrysanthemum",
+      [
+        "chrysanthemum",
+        "chrysanths"
+      ],
       "hyacinth",
-      "crocus",
+      [
+        "crocus",
+        "saffron"
+      ],
       "peony",
       "geranium",
       "foxglove",
@@ -67,10 +94,16 @@
       "azalea",
       "rhododendron",
       "honeysuckle",
-      "cherry blossom",
+      [
+        "cherry blossom",
+        "blossom"
+      ],
       "cornflower",
       "cowslip",
-      "anemone",
+      [
+        "anemone",
+        "japanese anemone"
+      ],
       [
         "snapdragon",
         "antirrhinum"
@@ -85,12 +118,16 @@
       "gardenia",
       [
         "impatiens",
-        "busy lizzie"
+        "busy lizzie",
+        "busy lizzy"
       ],
       "primula",
       "zinnia",
       "amaryllis",
-      "heather",
+      [
+        "heather",
+        "erica"
+      ],
       "allium",
       "nasturtium",
       "clematis",
@@ -140,7 +177,34 @@
         "camomile"
       ],
       "periwinkle",
-      "tiger lily"
+      "tiger lily",
+      "venus fly trap",
+      "sweet william",
+      "lily of the valley",
+      "african violet",
+      "wild flower",
+      "gorse",
+      "campion",
+      "osteospermum",
+      "buddleia",
+      "salvia",
+      "alyssum",
+      "wallflower",
+      "hebe",
+      "wild garlic",
+      "elder",
+      "speedwell",
+      "campanula",
+      "scabious",
+      "lisianthus",
+      "dianthus",
+      "meadowsweet",
+      "astilbe",
+      "geum",
+      "hosta",
+      "statice",
+      "rosemary",
+      "everlasting"
     ],
     "reject": [
       "grass",
@@ -164,17 +228,34 @@
     "question": "A colour of crewmate in Among Us",
     "answers": [
       "red",
-      "blue",
-      "green",
-      "pink",
+      [
+        "blue",
+        "dark blue"
+      ],
+      [
+        "green",
+        "dark green"
+      ],
+      [
+        "pink",
+        "light pink",
+        "hot pink"
+      ],
       "orange",
       "yellow",
       "black",
       "white",
       "purple",
       "brown",
-      "cyan",
-      "lime",
+      [
+        "cyan",
+        "light blue"
+      ],
+      [
+        "lime",
+        "light green",
+        "lime green"
+      ],
       "maroon",
       "rose",
       "banana",
@@ -183,7 +264,8 @@
         "gray"
       ],
       "tan",
-      "coral"
+      "coral",
+      "fortegreen"
     ],
     "reject": [
       "gold",
@@ -296,23 +378,36 @@
       "zebra",
       [
         "panda",
-        "giant panda"
+        "giant panda",
+        "panda bear"
       ],
       "penguin",
       [
         "cow",
-        "friesian cow"
+        "friesian cow",
+        "belted galloway",
+        "friesian"
       ],
       "badger",
       "skunk",
       [
         "orca",
-        "killer whale"
+        "killer whale",
+        "whale"
       ],
-      "magpie",
+      [
+        "magpie",
+        "bird"
+      ],
       [
         "dalmatian",
-        "dog"
+        "dog",
+        "jack russell",
+        "boston terrier",
+        "french bulldog",
+        "old english sheepdog",
+        "springer spaniel",
+        "spaniel"
       ],
       [
         "lemur",
@@ -329,7 +424,8 @@
       ],
       [
         "colobus monkey",
-        "colobus"
+        "colobus",
+        "monkey"
       ],
       "snowy owl",
       "ostrich",
@@ -340,7 +436,11 @@
       "oystercatcher",
       "cat",
       "rabbit",
-      "horse",
+      [
+        "horse",
+        "pony",
+        "piebald horse"
+      ],
       "avocet",
       "humbug fish",
       "honey badger",
@@ -357,7 +457,31 @@
       "zebra finch",
       "moth",
       "barnacle goose",
-      "humpback whale"
+      "humpback whale",
+      "sheep",
+      "husky",
+      "great white shark",
+      "humbug damselfish",
+      "mouse",
+      "guinea pig",
+      "hamster",
+      "white tiger",
+      "raccoon",
+      "seagull",
+      "saddleback pig",
+      "goat",
+      "butterfly",
+      "porcupine",
+      "zorse",
+      "woodpecker",
+      "dolphin",
+      "pigeon",
+      "osprey",
+      "chicken",
+      "spider",
+      "snake",
+      "llama",
+      "rat"
     ],
     "reject": [
       "tiger",
@@ -372,7 +496,7 @@
     "explanation": "Answers include zebra, panda, penguin, cow, badger, skunk and orca.",
     "source": "https://en.wikipedia.org/wiki/Disruptive_coloration",
     "bankId": "open-black-and-white-animal",
-    "ease": 90.0
+    "ease": 90
   },
   {
     "id": "2027-01-22-r05",
@@ -387,7 +511,10 @@
         "Navy blue",
         "French navy"
       ],
-      "Royal blue",
+      [
+        "Royal blue",
+        "regal"
+      ],
       [
         "Sky blue",
         "Sky"
@@ -425,7 +552,8 @@
       "Electric blue",
       [
         "Denim",
-        "Denim blue"
+        "Denim blue",
+        "jeans"
       ],
       "Steel blue",
       [
@@ -487,7 +615,8 @@
       [
         "Klein blue",
         "International Klein Blue",
-        "IKB"
+        "IKB",
+        "yves klein"
       ],
       "Bondi blue",
       "Celeste",
@@ -559,7 +688,33 @@
       ],
       "Han blue",
       "Hague blue",
-      "Stiffkey blue"
+      "Stiffkey blue",
+      "bright",
+      "topaz",
+      "mid",
+      "deep",
+      "delphinium",
+      "crystal",
+      "tropical",
+      "deep sea",
+      "iris",
+      "chambray",
+      "space",
+      "school",
+      "water",
+      "viridian",
+      "glacier",
+      "china blue",
+      "tardis",
+      "nhs",
+      "manchester city",
+      "eton",
+      "coral blue",
+      "facebook",
+      "smurf",
+      "greek",
+      "dull",
+      "cool"
     ],
     "reject": [
       "Blue",
@@ -592,24 +747,32 @@
       ],
       [
         "hola",
-        "buenos dias"
+        "buenos dias",
+        "olla",
+        "buenas tardes",
+        "buenas noches"
       ],
       [
         "ciao",
         "buongiorno",
-        "salve"
+        "salve",
+        "bonjorno"
       ],
       [
         "hallo",
-        "guten tag"
+        "guten tag",
+        "guten morgen",
+        "guten abend"
       ],
       [
         "konnichiwa",
-        "konichiwa"
+        "konichiwa",
+        "ohayo"
       ],
       [
         "ni hao",
-        "nihao"
+        "nihao",
+        "nihow"
       ],
       [
         "namaste",
@@ -641,7 +804,8 @@
         "annyeong",
         "annyeonghaseyo",
         "anyoung",
-        "anyeong"
+        "anyeong",
+        "anyong haseyo"
       ],
       "merhaba",
       "aloha",
@@ -670,7 +834,8 @@
       [
         "shwmae",
         "helo",
-        "s'mae"
+        "s'mae",
+        "bore da"
       ],
       [
         "dia dhuit",
@@ -687,7 +852,8 @@
       "halló",
       [
         "goddag",
-        "god dag"
+        "god dag",
+        "god morgen"
       ],
       "vanakkam",
       [
@@ -715,7 +881,26 @@
       "sveiki",
       "tungjatjeta",
       "mingalaba",
-      "sabaidee"
+      "sabaidee",
+      "ave",
+      "moshi moshi",
+      "dobar dan",
+      "kem cho",
+      "molo",
+      "pryvit",
+      "saluton",
+      "gruezi",
+      "moin",
+      "mhoro",
+      "goedendag",
+      "buna ziua",
+      "moien",
+      "mirëdita",
+      "hyvaa paivaa",
+      "hafa adai",
+      "bok",
+      "zdravei",
+      "terve"
     ],
     "reject": [
       "hi",
@@ -751,11 +936,15 @@
         "Peppermint",
         "Spearmint"
       ],
-      "Parsley",
+      [
+        "Parsley",
+        "flat leaf parsley"
+      ],
       [
         "Coriander",
         "Cilantro",
-        "Coriander seed"
+        "Coriander seed",
+        "ground coriander"
       ],
       "Rosemary",
       [
@@ -765,7 +954,10 @@
       "Oregano",
       "Sage",
       "Dill",
-      "Chives",
+      [
+        "Chives",
+        "spring onion"
+      ],
       "Tarragon",
       "Marjoram",
       [
@@ -803,7 +995,8 @@
         "White pepper",
         "Peppercorn",
         "Peppercorns",
-        "Pink peppercorns"
+        "Pink peppercorns",
+        "salt and pepper"
       ],
       [
         "Sichuan pepper",
@@ -816,14 +1009,21 @@
       [
         "Paprika",
         "Smoked paprika",
-        "Pimentón"
+        "Pimentón",
+        "sweet paprika",
+        "hot paprika"
       ],
       [
         "Cumin",
-        "Jeera"
+        "Jeera",
+        "cumin seeds",
+        "ground cumin"
       ],
       "Turmeric",
-      "Ginger",
+      [
+        "Ginger",
+        "ginger powder"
+      ],
       "Nutmeg",
       "Mace",
       [
@@ -837,18 +1037,27 @@
         "Red pepper flakes",
         "Chipotle",
         "Chili",
-        "Chili powder"
+        "Chili powder",
+        "hot chilli powder",
+        "red chilli",
+        "chilli pepper"
       ],
       [
         "Cayenne",
-        "Cayenne pepper"
+        "Cayenne pepper",
+        "red pepper"
       ],
       [
         "Garlic",
         "Garlic powder",
-        "Garlic granules"
+        "Garlic granules",
+        "garlic salt",
+        "wild garlic"
       ],
-      "Onion powder",
+      [
+        "Onion powder",
+        "onion"
+      ],
       "Saffron",
       [
         "Cardamom",
@@ -857,7 +1066,8 @@
       [
         "Star anise",
         "Anise",
-        "Aniseed"
+        "Aniseed",
+        "star of anise"
       ],
       [
         "Allspice",
@@ -906,15 +1116,19 @@
         "Sesame seeds"
       ],
       [
-        "Garam masala"
+        "Garam masala",
+        "masala"
       ],
       [
-        "Curry powder"
+        "Curry powder",
+        "curry"
       ],
       [
         "Five-spice",
         "Chinese five spice",
-        "Five spice"
+        "Five spice",
+        "chinese 5 spice",
+        "5 spice"
       ],
       [
         "Mixed spice",
@@ -928,7 +1142,8 @@
       [
         "Herbes de Provence",
         "Italian seasoning",
-        "Mixed herbs"
+        "Mixed herbs",
+        "italian herbs"
       ],
       [
         "Cajun",
@@ -997,7 +1212,11 @@
       ],
       [
         "Marigold"
-      ]
+      ],
+      "peri peri",
+      "cocoa",
+      "harissa",
+      "hyssop"
     ],
     "reject": [
       "Salt",
@@ -1026,23 +1245,53 @@
         "radii"
       ],
       "diameter",
-      "circumference",
+      [
+        "circumference",
+        "perimeter",
+        "outside"
+      ],
       [
         "centre",
-        "center"
+        "center",
+        "middle",
+        "centre point",
+        "midpoint",
+        "middle point",
+        "origin"
       ],
-      "arc",
+      [
+        "arc",
+        "arch",
+        "minor arc",
+        "major arc",
+        "curve"
+      ],
       "chord",
-      "sector",
-      "segment",
+      [
+        "sector",
+        "minor sector",
+        "major sector"
+      ],
+      [
+        "segment",
+        "minor segment",
+        "major segment"
+      ],
       "tangent",
       [
         "semicircle",
-        "semi-circle"
+        "semi-circle",
+        "half"
       ],
-      "quadrant",
+      [
+        "quadrant",
+        "quarter"
+      ],
       "area",
-      "edge"
+      "edge",
+      "secant",
+      "degree",
+      "angle"
     ],
     "reject": [
       "corner",
@@ -1069,7 +1318,9 @@
       "Belize",
       [
         "Bosnia and Herzegovina",
-        "Herzegovina"
+        "Herzegovina",
+        "bosnia",
+        "bosnia herzegovina"
       ],
       "Brazil",
       [
@@ -1112,7 +1363,10 @@
     "answers": [
       "Granite",
       "Basalt",
-      "Limestone",
+      [
+        "Limestone",
+        "cotswold stone"
+      ],
       "Sandstone",
       "Chalk",
       "Marble",
@@ -1152,8 +1406,14 @@
         "Serpentinite",
         "Serpentine"
       ],
-      "Soapstone",
-      "Conglomerate",
+      [
+        "Soapstone",
+        "talc"
+      ],
+      [
+        "Conglomerate",
+        "puddingstone"
+      ],
       [
         "Breccia",
         "Brecchia"
@@ -1174,7 +1434,10 @@
         "Halite"
       ],
       "Gypsum",
-      "Ironstone",
+      [
+        "Ironstone",
+        "iron ore"
+      ],
       "Oil shale",
       "Marl",
       "Loess",
@@ -1230,7 +1493,23 @@
       "Norite",
       "Dunite",
       "Carbonatite",
-      "Tillite"
+      "Tillite",
+      "volcanic",
+      "bedrock",
+      "bluestone",
+      "salt/rock salt",
+      "calcite",
+      "meteorite",
+      "moon",
+      "onyx",
+      "jet",
+      "blue john",
+      "peat",
+      "soft rock",
+      "hard rock",
+      "haematite",
+      "fluorite",
+      "amber"
     ],
     "reject": [
       "Igneous",
@@ -1263,33 +1542,65 @@
     "category": "sport & games",
     "question": "A poker hand",
     "answers": [
-      "royal flush",
-      "straight flush",
+      [
+        "royal flush",
+        "royal",
+        "straight royal flush"
+      ],
+      [
+        "straight flush",
+        "running flush"
+      ],
       [
         "four of a kind",
-        "quads"
+        "quads",
+        "4 of a kind"
       ],
-      "full house",
+      [
+        "full house",
+        "house",
+        "boat"
+      ],
       "flush",
       "straight",
       [
         "three of a kind",
         "trips",
-        "set"
+        "set",
+        "3 of a kind",
+        "3 of kind",
+        "triple"
       ],
       [
         "two pair",
-        "two pairs"
+        "two pairs",
+        "2 pair",
+        "2 pairs",
+        "dead mans hand"
       ],
       [
         "pair",
-        "one pair"
+        "one pair",
+        "pocket aces",
+        "aces",
+        "pair of aces",
+        "pocket rockets",
+        "twos",
+        "double"
       ],
-      "high card",
-      "five of a kind"
+      [
+        "high card",
+        "ace high",
+        "aces high",
+        "king high",
+        "high"
+      ],
+      [
+        "five of a kind",
+        "5 of a kind"
+      ]
     ],
     "reject": [
-      "ace",
       "snap",
       "blackjack",
       "joker",
@@ -1313,9 +1624,18 @@
     "category": "science & body",
     "question": "A metal in Group 1 of the periodic table",
     "answers": [
-      "lithium",
-      "sodium",
-      "potassium",
+      [
+        "lithium",
+        "li"
+      ],
+      [
+        "sodium",
+        "na"
+      ],
+      [
+        "potassium",
+        "k"
+      ],
       "rubidium",
       [
         "caesium",
@@ -1354,17 +1674,22 @@
         "Shirley Bassey",
         "Bassey"
       ],
-      "Tina Turner",
+      [
+        "Tina Turner",
+        "tina"
+      ],
       "Sam Smith",
       "Tom Jones",
       [
         "Paul McCartney",
         "Wings",
-        "McCartney"
+        "McCartney",
+        "macca"
       ],
       [
         "Duran Duran",
-        "Simon Le Bon"
+        "Simon Le Bon",
+        "duran"
       ],
       "Madonna",
       [
@@ -1384,7 +1709,10 @@
       ],
       "Gladys Knight",
       "Carly Simon",
-      "Sheena Easton",
+      [
+        "Sheena Easton",
+        "sheena eastern"
+      ],
       "Rita Coolidge",
       "Nancy Sinatra",
       "Lulu",
@@ -1407,7 +1735,8 @@
       "Dua Lipa",
       "Robbie Williams",
       "Daniel Craig",
-      "Lana Del Rey"
+      "Lana Del Rey",
+      "skunk anansie"
     ],
     "explanation": "Answers include Adele, Billie Eilish, Shirley Bassey, Tina Turner, Sam Smith, Tom Jones and Paul McCartney.",
     "source": "https://en.wikipedia.org/wiki/James_Bond_music",
@@ -1471,14 +1800,18 @@
         "Nubian",
         "Somali"
       ],
-      "North American",
+      [
+        "North American",
+        "american"
+      ],
       "South American",
       "Antarctic",
       [
         "Indo-Australian",
         "Indian",
         "Australian",
-        "Indo Australian"
+        "Indo Australian",
+        "indian ocean"
       ],
       "Nazca",
       "Cocos",
@@ -1491,13 +1824,19 @@
       ],
       "Arabian",
       "Scotia",
-      "Anatolian",
+      [
+        "Anatolian",
+        "turkish"
+      ],
       "Gorda",
       "Burma",
       "Sunda",
       "Rivera",
       "Okhotsk",
-      "Amurian",
+      [
+        "Amurian",
+        "amur"
+      ],
       [
         "Aegean",
         "Hellenic"
@@ -1576,12 +1915,20 @@
       [
         "Nvidia",
         "GeForce",
-        "RTX"
+        "RTX",
+        "invidia",
+        "nivida",
+        "gtx",
+        "rtx 4090",
+        "3090",
+        "founders edition"
       ],
       [
         "AMD",
         "Radeon",
-        "ATI"
+        "ATI",
+        "ryzen",
+        "amd radeon"
       ],
       [
         "Intel",
@@ -1662,7 +2009,12 @@
       "Tseng Labs",
       "Rendition",
       "Trident",
-      "Cirrus Logic"
+      "Cirrus Logic",
+      "bfg",
+      "sis",
+      "alienware",
+      "nzxt",
+      "sony"
     ],
     "reject": [
       "Corsair",
@@ -1676,7 +2028,8 @@
       "Western Digital",
       "Kingston",
       "Crucial",
-      "RGB"
+      "RGB",
+      "cyberpower"
     ],
     "explanation": "Nvidia, AMD and Intel design the chips; Asus, MSI, Gigabyte, Zotac, Sapphire, PNY and XFX build cards.",
     "source": "https://en.wikipedia.org/wiki/Graphics_card",
@@ -1691,25 +2044,43 @@
     "category": "food & drink",
     "question": "A kind of mustard",
     "answers": [
-      "dijon",
+      [
+        "dijon",
+        "maille",
+        "grey poupon",
+        "dijonaise"
+      ],
       [
         "english",
         "colman's",
-        "colmans"
+        "colmans",
+        "norwich"
       ],
       [
         "wholegrain",
         "whole grain",
         "grain",
-        "stone ground"
+        "stone ground",
+        "mustard seed",
+        "whole seed",
+        "wholeseed",
+        "seed",
+        "coarse grain",
+        "coarse",
+        "course grain"
       ],
       [
         "american",
         "yellow",
         "french's",
-        "frenchs"
+        "frenchs",
+        "burger",
+        "ballpark"
       ],
-      "honey",
+      [
+        "honey",
+        "honey dijon"
+      ],
       [
         "german",
         "bavarian",
@@ -1718,14 +2089,16 @@
       "french",
       [
         "brown",
-        "spicy brown"
+        "spicy brown",
+        "spicy"
       ],
       "black",
       "white",
       [
         "powder",
         "dry",
-        "mustard powder"
+        "mustard powder",
+        "powdered"
       ],
       "hot",
       "creole",
@@ -1745,7 +2118,19 @@
       "bordeaux",
       "horseradish",
       "seeded",
-      "hot dog"
+      "hot dog",
+      "keens",
+      "heinz",
+      "swedish",
+      "chinese",
+      "irish stout",
+      "whisky",
+      "green",
+      "polish",
+      "russian",
+      "spanish",
+      "field",
+      "jalapeno"
     ],
     "reject": [
       "ketchup",
@@ -1805,7 +2190,12 @@
     "category": "sport & games",
     "question": "A race in US horse racing's Triple Crown",
     "answers": [
-      "Kentucky Derby",
+      [
+        "Kentucky Derby",
+        "the derby",
+        "kentucky",
+        "derby"
+      ],
       [
         "Preakness",
         "Preakness Stakes"
@@ -1818,7 +2208,6 @@
     "reject": [
       "Grand National",
       "Epsom Derby",
-      "Derby",
       "Breeders' Cup",
       "Melbourne Cup",
       "Prix de l'Arc de Triomphe",

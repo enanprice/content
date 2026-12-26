@@ -14,7 +14,8 @@
       [
         "Femur",
         "Thigh bone",
-        "Thighbone"
+        "Thighbone",
+        "leg bone"
       ],
       [
         "Tibia",
@@ -23,7 +24,8 @@
       ],
       [
         "Fibula",
-        "Calf bone"
+        "Calf bone",
+        "fibia"
       ],
       [
         "Patella",
@@ -53,7 +55,10 @@
         "Pubis",
         "Pubic bone"
       ],
-      "Sacrum",
+      [
+        "Sacrum",
+        "sacral"
+      ],
       [
         "Coccyx",
         "Tailbone",
@@ -68,7 +73,9 @@
         "Vertebral column",
         "Cervical vertebra",
         "Thoracic vertebra",
-        "Lumbar vertebra"
+        "Lumbar vertebra",
+        "spinal",
+        "spinal cord"
       ],
       "Atlas",
       "Axis",
@@ -93,9 +100,13 @@
       ],
       [
         "Humerus",
-        "Upper arm bone"
+        "Upper arm bone",
+        "arm bone"
       ],
-      "Radius",
+      [
+        "Radius",
+        "radial"
+      ],
       "Ulna",
       [
         "Carpal",
@@ -233,16 +244,23 @@
       [
         "butter",
         "margarine",
-        "spread"
+        "spread",
+        "lurpak",
+        "flora",
+        "clover",
+        "benecol",
+        "olive spread"
       ],
       [
         "jam",
         "marmalade",
-        "strawberry jam"
+        "strawberry jam",
+        "raspberry jam"
       ],
       [
         "beans",
-        "baked beans"
+        "baked beans",
+        "beans on toast"
       ],
       [
         "egg",
@@ -255,13 +273,15 @@
       [
         "cheese",
         "cheese on toast",
-        "melted cheese"
+        "melted cheese",
+        "cheddar"
       ],
       "peanut butter",
       [
         "nutella",
         "chocolate spread",
-        "hazelnut spread"
+        "hazelnut spread",
+        "chocolate"
       ],
       [
         "marmite",
@@ -271,7 +291,8 @@
       [
         "avocado",
         "smashed avocado",
-        "avo"
+        "avo",
+        "guacamole"
       ],
       "honey",
       [
@@ -292,7 +313,10 @@
         "pate",
         "pâté"
       ],
-      "bacon",
+      [
+        "bacon",
+        "egg and bacon"
+      ],
       [
         "sardines",
         "mackerel",
@@ -300,12 +324,15 @@
       ],
       [
         "spaghetti hoops",
-        "spaghetti"
+        "spaghetti",
+        "hoops"
       ],
       "ham",
       [
         "cream cheese",
-        "philadelphia"
+        "philadelphia",
+        "cheese spread",
+        "dairylea"
       ],
       "lemon curd",
       "banana",
@@ -333,7 +360,10 @@
       ],
       "strawberries",
       "black pudding",
-      "ketchup",
+      [
+        "ketchup",
+        "tomato ketchup"
+      ],
       [
         "golden syrup",
         "syrup"
@@ -353,7 +383,17 @@
         "anchovies",
         "gentleman's relish"
       ],
-      "caviar"
+      "caviar",
+      "jelly",
+      "apple butter",
+      "salt",
+      "brown sauce",
+      "ricotta",
+      "coconut oil",
+      "almond butter",
+      "kippers",
+      "toast topper",
+      "spam"
     ],
     "reject": [
       "milk",
@@ -378,10 +418,15 @@
     "question": "An animal with stripes or spots",
     "answers": [
       "zebra",
-      "tiger",
+      [
+        "tiger",
+        "bengal tiger"
+      ],
       [
         "leopard",
-        "snow leopard"
+        "snow leopard",
+        "panther",
+        "clouded leopard"
       ],
       "cheetah",
       "giraffe",
@@ -419,7 +464,8 @@
       "skunk",
       [
         "cat",
-        "tabby cat"
+        "tabby cat",
+        "bengal cat"
       ],
       [
         "snake",
@@ -445,12 +491,17 @@
       ],
       [
         "frog",
-        "poison dart frog"
+        "poison dart frog",
+        "toad"
       ],
-      "chipmunk",
+      [
+        "chipmunk",
+        "squirrel"
+      ],
       [
         "lizard",
-        "gecko"
+        "gecko",
+        "leopard gecko"
       ],
       "ocelot",
       "serval",
@@ -504,7 +555,19 @@
         "civet"
       ],
       "mosquito",
-      "humbug"
+      "humbug",
+      "red panda",
+      "zebra finch",
+      "woodpecker",
+      "jellyfish",
+      "wild boar",
+      "aardwolf",
+      "eland",
+      "puffer fish",
+      "starling",
+      "pike",
+      "rabbit",
+      "chicken"
     ],
     "reject": [
       "elephant",
@@ -532,7 +595,9 @@
       [
         "Levi's",
         "Levis",
-        "Levi"
+        "Levi",
+        "levi strauss",
+        "501"
       ],
       "Wrangler",
       "Lee",
@@ -545,7 +610,8 @@
       [
         "Tommy Hilfiger",
         "Tommy Jeans",
-        "Tommy"
+        "Tommy",
+        "hilfiger"
       ],
       "Superdry",
       [
@@ -553,7 +619,10 @@
         "H and M"
       ],
       "Zara",
-      "Primark",
+      [
+        "Primark",
+        "denim co"
+      ],
       "Hollister",
       [
         "Abercrombie & Fitch",
@@ -606,7 +675,11 @@
         "Emporio Armani"
       ],
       "Firetrap",
-      "7 For All Mankind",
+      [
+        "7 For All Mankind",
+        "seven",
+        "7 jeans"
+      ],
       [
         "American Eagle",
         "American Eagle Outfitters"
@@ -663,7 +736,70 @@
       [
         "Lyle & Scott",
         "Lyle and Scott"
-      ]
+      ],
+      "m&s/marks and spencer",
+      "lee cooper",
+      "jack wills",
+      "george",
+      "matalan",
+      "versace",
+      "dr denim",
+      "gucci",
+      "puma",
+      "evisu",
+      "rock and republic",
+      "denim tears",
+      "amiri",
+      "under armour",
+      "gymshark",
+      "fcuk",
+      "french connection",
+      "dorothy perkins",
+      "henri lloyd",
+      "f&f",
+      "tu",
+      "off white",
+      "burberry",
+      "mustang",
+      "voi",
+      "criminal damage",
+      "miss sixty",
+      "lucky brand",
+      "tk maxx",
+      "reebok",
+      "minimum",
+      "burton",
+      "crew clothing",
+      "seasalt",
+      "hoodrich",
+      "the north face",
+      "weird fish",
+      "crocs",
+      "duck and cover",
+      "dolce and gabbana",
+      "monsoon",
+      "lucy and yak",
+      "moncler",
+      "louis vuitton",
+      "paul smith",
+      "big star",
+      "mountain warehouse",
+      "regatta",
+      "ecko",
+      "converse",
+      "jordan",
+      "jnco",
+      "sweaty betty",
+      "warehouse",
+      "oasis",
+      "animal",
+      "quiksilver",
+      "billabong",
+      "timberland",
+      "columbia",
+      "nautica",
+      "gant",
+      "white fox"
     ],
     "reject": [
       "Samsung",
@@ -732,11 +868,13 @@
     "answers": [
       [
         "Neil Armstrong",
-        "Armstrong"
+        "Armstrong",
+        "neil"
       ],
       [
         "Buzz Aldrin",
-        "Aldrin"
+        "Aldrin",
+        "buzz"
       ],
       [
         "Yuri Gagarin",
@@ -744,7 +882,8 @@
       ],
       [
         "Tim Peake",
-        "Peake"
+        "Peake",
+        "tim peek"
       ],
       [
         "Michael Collins",
@@ -752,7 +891,8 @@
       ],
       [
         "Valentina Tereshkova",
-        "Tereshkova"
+        "Tereshkova",
+        "valentina"
       ],
       [
         "Sally Ride",
@@ -776,7 +916,8 @@
       ],
       [
         "Jim Lovell",
-        "Lovell"
+        "Lovell",
+        "james lovell"
       ],
       [
         "Mae Jemison",
@@ -954,7 +1095,15 @@
       "Mark Shuttleworth",
       "Wally Funk",
       "Michael Strahan",
-      "Laika"
+      "Laika",
+      "dave scott",
+      "guy bluford",
+      "nick hague",
+      "lisa nowak",
+      "amanda nguyen",
+      "bill nelson",
+      "shubhanshu shukla",
+      "sergei krikalev"
     ],
     "reject": [
       "Elon Musk",
@@ -981,27 +1130,33 @@
         "Mr. Incredible",
         "Mr Incredible",
         "Bob Parr",
-        "Bob"
+        "Bob",
+        "robert parr"
       ],
       [
         "Elastigirl",
         "Helen Parr",
         "Helen",
         "Mrs Incredible",
-        "Mrs. Incredible"
+        "Mrs. Incredible",
+        "mom",
+        "stretchy girl"
       ],
       [
         "Violet Parr",
-        "Violet"
+        "Violet",
+        "invisible girl"
       ],
       [
         "Dash Parr",
-        "Dash"
+        "Dash",
+        "flash"
       ],
       [
         "Jack-Jack Parr",
         "Jack-Jack",
-        "Jack Jack"
+        "Jack Jack",
+        "the baby"
       ],
       [
         "Frozone",
@@ -1010,7 +1165,8 @@
       ],
       [
         "Edna Mode",
-        "Edna"
+        "Edna",
+        "edna moad"
       ],
       [
         "Syndrome",
@@ -1061,7 +1217,8 @@
         "Bernie Kropp",
         "Bernie"
       ],
-      "Gazerbeam"
+      "Gazerbeam",
+      "raccoon"
     ],
     "reject": [
       "Superman",
@@ -1125,11 +1282,23 @@
         "post",
         "mail",
         "postcard",
-        "letters"
+        "letters",
+        "by post",
+        "letter in the post",
+        "by letter",
+        "royal mail",
+        "post office",
+        "written letter",
+        "letter writing",
+        "pen and paper",
+        "pen pal",
+        "writing",
+        "postman"
       ],
       [
         "telegram",
-        "telegraph"
+        "telegraph",
+        "wire"
       ],
       [
         "morse code",
@@ -1139,7 +1308,11 @@
         "carrier pigeon",
         "pigeon",
         "pigeons",
-        "homing pigeon"
+        "homing pigeon",
+        "messenger pigeon",
+        "passenger pigeon",
+        "bird",
+        "dove"
       ],
       [
         "smoke signal",
@@ -1151,7 +1324,11 @@
         "phone box",
         "landline",
         "house phone",
-        "payphone"
+        "payphone",
+        "phone",
+        "home phone",
+        "telephone box",
+        "public phone"
       ],
       [
         "fax",
@@ -1168,7 +1345,9 @@
         "horseback",
         "horse",
         "pony express",
-        "messenger on horseback"
+        "messenger on horseback",
+        "by hand",
+        "by horse"
       ],
       [
         "radio",
@@ -1178,7 +1357,8 @@
       ],
       [
         "email",
-        "e-mail"
+        "e-mail",
+        "computer"
       ],
       [
         "message in a bottle",
@@ -1188,7 +1368,8 @@
         "beacon",
         "beacons",
         "bonfire",
-        "fire"
+        "fire",
+        "signal fire"
       ],
       [
         "pager",
@@ -1207,8 +1388,16 @@
         "notes",
         "passing notes"
       ],
-      "scroll",
-      "tin can phone",
+      [
+        "scroll",
+        "parchment"
+      ],
+      [
+        "tin can phone",
+        "cup and string",
+        "cups and string",
+        "tin can and string"
+      ],
       "signal lamp",
       "heliograph",
       [
@@ -1226,7 +1415,8 @@
       "horn",
       [
         "msn",
-        "aol"
+        "aol",
+        "msn messenger"
       ],
       [
         "raven",
@@ -1235,13 +1425,19 @@
       "stagecoach",
       "courier",
       "invisible ink",
-      "word of mouth",
+      [
+        "word of mouth",
+        "talking",
+        "in person"
+      ],
       "singing telegram",
       [
         "bells",
         "church bells"
       ],
-      "lighthouse"
+      "lighthouse",
+      "flares",
+      "hand signals"
     ],
     "reject": [
       "text message",
@@ -1277,11 +1473,14 @@
       ],
       [
         "Novak Djokovic",
-        "Djokovic"
+        "Djokovic",
+        "joker",
+        "novak"
       ],
       [
         "Andy Murray",
-        "Murray"
+        "Murray",
+        "andrew murray"
       ],
       [
         "Carlos Alcaraz",
@@ -1301,7 +1500,8 @@
       ],
       [
         "Goran Ivanisevic",
-        "Ivanisevic"
+        "Ivanisevic",
+        "goran"
       ]
     ],
     "reject": [
@@ -1332,27 +1532,39 @@
       "Achilles",
       [
         "Helen",
-        "Helen of Troy"
+        "Helen of Troy",
+        "helen of sparta"
       ],
-      "Hector",
+      [
+        "Hector",
+        "prince hector"
+      ],
       [
         "Paris",
-        "Alexandros"
+        "Alexandros",
+        "prince paris"
       ],
       [
         "Odysseus",
         "Ulysses"
       ],
       "Agamemnon",
-      "Menelaus",
+      [
+        "Menelaus",
+        "king of sparta"
+      ],
       "Ajax",
       [
         "Priam",
-        "King Priam"
+        "King Priam",
+        "king of troy"
       ],
       "Patroclus",
       "Cassandra",
-      "Aphrodite",
+      [
+        "Aphrodite",
+        "venus"
+      ],
       [
         "Athena",
         "Athene"
@@ -1381,7 +1593,10 @@
       "Clytemnestra",
       "Penelope",
       "Poseidon",
-      "Ares",
+      [
+        "Ares",
+        "mars"
+      ],
       "Memnon",
       "Troilus",
       "Chryseis",
@@ -1407,7 +1622,14 @@
       "Rhesus",
       "Dolon",
       "Oenone",
-      "Euryalus"
+      "Euryalus",
+      "telemachus",
+      "homer",
+      "circe",
+      "polyphemus",
+      "thersites",
+      "cressida",
+      "trojan horse"
     ],
     "reject": [
       "Hercules",
@@ -1438,20 +1660,26 @@
         "Louvre",
         "The Louvre"
       ],
-      "Natural History Museum",
+      [
+        "Natural History Museum",
+        "national history museum"
+      ],
       "Science Museum",
       [
         "Tate Modern",
         "Tate",
         "Tate Britain",
         "Tate Liverpool",
-        "Tate St Ives"
+        "Tate St Ives",
+        "tait",
+        "tait modern"
       ],
       [
         "V&A",
         "Victoria and Albert Museum",
         "V and A",
-        "Victoria and Albert"
+        "Victoria and Albert",
+        "young v&a"
       ],
       [
         "National Gallery",
@@ -1496,15 +1724,25 @@
       ],
       [
         "Vatican Museums",
-        "Vatican Museum"
+        "Vatican Museum",
+        "sistine chapel"
       ],
-      "Imperial War Museum",
-      "Madame Tussauds",
+      [
+        "Imperial War Museum",
+        "war museum"
+      ],
+      [
+        "Madame Tussauds",
+        "wax museum"
+      ],
       [
         "Ashmolean",
         "Ashmolean Museum"
       ],
-      "Egyptian Museum",
+      [
+        "Egyptian Museum",
+        "cairo museum"
+      ],
       "Grand Egyptian Museum",
       "Acropolis Museum",
       "Anne Frank House",
@@ -1563,7 +1801,10 @@
         "Museum of London",
         "London Museum"
       ],
-      "Wallace Collection",
+      [
+        "Wallace Collection",
+        "wallace"
+      ],
       [
         "Courtauld",
         "Courtauld Gallery"
@@ -1597,7 +1838,10 @@
         "National Air and Space Museum",
         "Air and Space Museum"
       ],
-      "National Museum Cardiff",
+      [
+        "National Museum Cardiff",
+        "national museum of wales"
+      ],
       "Ulster Museum",
       "Mori Art Museum",
       "Bardo",
@@ -1623,7 +1867,28 @@
         "Soane Museum"
       ],
       "Walker Art Gallery",
-      "Burrell Collection"
+      "Burrell Collection",
+      "the lowry",
+      "whitworth",
+      "black country living museum",
+      "yorkshire sculpture park",
+      "thyssen",
+      "wellcome collection",
+      "ripleys",
+      "field museum",
+      "frida kahlo museum",
+      "auschwitz",
+      "bletchley park",
+      "borghese gallery",
+      "louvre abu dhabi",
+      "neues museum",
+      "churchill war rooms",
+      "raf museum",
+      "national football museum",
+      "tank museum",
+      "dulwich picture gallery",
+      "the hepworth",
+      "mary rose museum"
     ],
     "reject": [
       "Eiffel Tower",
@@ -1675,9 +1940,13 @@
     "answers": [
       [
         "Beetlejuice",
-        "Beetlejuice Beetlejuice"
+        "Beetlejuice Beetlejuice",
+        "beetlejuice 2"
       ],
-      "Edward Scissorhands",
+      [
+        "Edward Scissorhands",
+        "scissorhands"
+      ],
       "Charlie and the Chocolate Factory",
       [
         "Corpse Bride",
@@ -1746,7 +2015,10 @@
         "Tangier",
         "Tangiers"
       ],
-      "Agadir",
+      [
+        "Agadir",
+        "agadeer"
+      ],
       "Essaouira",
       "Meknes",
       "Chefchaouen",
@@ -1779,7 +2051,9 @@
       "Errachidia",
       "Guelmim",
       "Tiznit",
-      "Midelt"
+      "Midelt",
+      "taghazout",
+      "imsouane"
     ],
     "reject": [
       "Cairo",
@@ -1806,24 +2080,39 @@
     "answers": [
       [
         "Around the World in Eighty Days",
-        "Around the World in 80 Days"
+        "Around the World in 80 Days",
+        "80 days",
+        "80 days around the world"
       ],
       [
         "Twenty Thousand Leagues Under the Sea",
         "20,000 Leagues Under the Sea",
         "Twenty Thousand Leagues Under the Seas",
-        "20000 Leagues Under the Sea"
+        "20000 Leagues Under the Sea",
+        "leagues under the sea",
+        "20000 leagues",
+        "10000 leagues under the sea",
+        "1000 leagues under the sea",
+        "a thousand leagues under the sea"
       ],
       [
         "Journey to the Center of the Earth",
         "Journey to the Centre of the Earth",
-        "A Journey to the Centre of the Earth"
+        "A Journey to the Centre of the Earth",
+        "centre of the earth",
+        "journey to centre of the earth",
+        "journey to the center of earth",
+        "voyage to the centre of the earth"
       ],
       [
         "The Mysterious Island",
         "Mysterious Island"
       ],
-      "From the Earth to the Moon",
+      [
+        "From the Earth to the Moon",
+        "journey to the moon",
+        "trip to the moon"
+      ],
       "Five Weeks in a Balloon",
       "Michael Strogoff",
       "Around the Moon",
@@ -1849,7 +2138,8 @@
       "The Green Ray",
       [
         "Dick Sand, A Captain at Fifteen",
-        "Dick Sand"
+        "Dick Sand",
+        "a captain at fifteen"
       ],
       "The Purchase of the North Pole",
       "Propeller Island",
@@ -1857,7 +2147,8 @@
       "An Antarctic Mystery",
       "Eight Hundred Leagues on the Amazon",
       "Two Years' Vacation",
-      "The Carpathian Castle"
+      "The Carpathian Castle",
+      "black indies"
     ],
     "reject": [
       "The Time Machine",
@@ -1901,7 +2192,10 @@
       ],
       "Streatley",
       "Pangbourne",
-      "Whitchurch-on-Thames",
+      [
+        "Whitchurch-on-Thames",
+        "whitchurch"
+      ],
       "Reading",
       "Caversham",
       "Sonning",
@@ -1942,7 +2236,8 @@
       "Hampton",
       [
         "East Molesey",
-        "Molesey"
+        "Molesey",
+        "hampton court"
       ],
       "Thames Ditton",
       [
@@ -2069,20 +2364,34 @@
     "category": "everyday life",
     "question": "A piece of tack or equipment a ridden horse wears",
     "answers": [
-      "saddle",
-      "bridle",
+      [
+        "saddle",
+        "side saddle",
+        "english saddle"
+      ],
+      [
+        "bridle",
+        "bridal"
+      ],
       [
         "reins",
         "rein"
       ],
       [
         "stirrups",
-        "stirrup"
+        "stirrup",
+        "stirrup irons",
+        "leathers"
       ],
-      "bit",
+      [
+        "bit",
+        "mouthpiece",
+        "mouth piece"
+      ],
       [
         "girth",
-        "cinch"
+        "cinch",
+        "girth strap"
       ],
       [
         "halter",
@@ -2094,8 +2403,14 @@
         "horseshoes",
         "shoes"
       ],
-      "noseband",
-      "martingale",
+      [
+        "noseband",
+        "cavesson"
+      ],
+      [
+        "martingale",
+        "running martingale"
+      ],
       [
         "blinkers",
         "blinders"
@@ -2104,7 +2419,10 @@
       [
         "saddle pad",
         "saddlecloth",
-        "saddle cloth"
+        "saddle cloth",
+        "pad",
+        "bareback pad",
+        "sheepskin"
       ],
       "browband",
       [
@@ -2116,12 +2434,18 @@
       [
         "rug",
         "blanket",
-        "horse blanket"
+        "horse blanket",
+        "exercise sheet"
       ],
       [
         "boots",
         "brushing boots",
-        "overreach boots"
+        "overreach boots",
+        "tendon boots",
+        "hoof boots",
+        "leg wraps",
+        "wraps",
+        "leg bandages"
       ],
       "bandages",
       [
@@ -2140,13 +2464,17 @@
       [
         "fly mask",
         "fly veil",
-        "ear net"
+        "ear net",
+        "ear cover",
+        "ears",
+        "bonnet"
       ],
       "side reins",
       "draw reins",
       [
         "lead rope",
-        "lead rein"
+        "lead rein",
+        "rope"
       ],
       "curb chain",
       [
@@ -2163,7 +2491,14 @@
       "hood",
       "gel pad",
       "collar",
-      "barding"
+      "barding",
+      "lunge rein",
+      "headpiece",
+      "tail bandage",
+      "whip",
+      "saddle bag",
+      "straps",
+      "hi vis"
     ],
     "reject": [
       "hoof",

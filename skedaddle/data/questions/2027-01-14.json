@@ -10,13 +10,17 @@
       "TikTok",
       [
         "Instagram",
-        "Insta"
+        "Insta",
+        "ig"
       ],
       [
         "Snapchat",
         "Snap"
       ],
-      "Facebook",
+      [
+        "Facebook",
+        "fb"
+      ],
       [
         "X",
         "Twitter"
@@ -146,7 +150,12 @@
       "Whisper",
       "VSCO",
       "Behance",
-      "Weverse"
+      "Weverse",
+      "msn",
+      "omegle",
+      "monkey",
+      "zoom",
+      "facetime"
     ],
     "reject": [
       "Google",
@@ -176,7 +185,11 @@
       "Alaska",
       "Arizona",
       "Arkansas",
-      "California",
+      [
+        "California",
+        "cali",
+        "ca"
+      ],
       "Colorado",
       "Connecticut",
       "Delaware",
@@ -203,7 +216,10 @@
       "New Hampshire",
       "New Jersey",
       "New Mexico",
-      "New York",
+      [
+        "New York",
+        "ny"
+      ],
       "North Carolina",
       "North Dakota",
       "Ohio",
@@ -214,7 +230,10 @@
       "South Carolina",
       "South Dakota",
       "Tennessee",
-      "Texas",
+      [
+        "Texas",
+        "tx"
+      ],
       "Utah",
       "Vermont",
       "Virginia",
@@ -417,7 +436,10 @@
       "Choral",
       "Chamber music",
       "Minimalism",
-      "Musical theatre",
+      [
+        "Musical theatre",
+        "musicals"
+      ],
       [
         "Soundtrack",
         "Film score"
@@ -578,7 +600,11 @@
       "Darkwave",
       "Folk punk",
       "Skate punk",
-      "Trad"
+      "Trad",
+      "world music",
+      "christmas",
+      "acoustic",
+      "brass band"
     ],
     "reject": [
       "Music",
@@ -637,7 +663,8 @@
       "pomegranate",
       [
         "melon",
-        "watermelon"
+        "watermelon",
+        "honeydew melon"
       ],
       "durian",
       "fig",
@@ -687,7 +714,9 @@
       "tamarillo",
       "noni",
       "cantaloupe",
-      "langsat"
+      "langsat",
+      "tangerine",
+      "mandarin"
     ],
     "reject": [
       "apple",
@@ -843,21 +872,29 @@
       [
         "right",
         "right angle",
-        "90 degrees"
+        "90 degrees",
+        "quarter turn"
       ],
-      "acute",
+      [
+        "acute",
+        "45 degrees"
+      ],
       "obtuse",
       "reflex",
       [
         "straight",
         "straight line",
-        "180 degrees"
+        "180 degrees",
+        "180",
+        "half turn"
       ],
       [
         "full",
         "full turn",
         "360 degrees",
-        "full rotation"
+        "full rotation",
+        "360",
+        "whole turn"
       ],
       "alternate",
       "corresponding",
@@ -957,7 +994,9 @@
       [
         "B&M",
         "B and M",
-        "B&M Bargains"
+        "B&M Bargains",
+        "bm",
+        "bm bargains"
       ],
       "Home Bargains",
       "Poundland",
@@ -991,7 +1030,10 @@
         "Original Factory Shop",
         "The Factory Shop"
       ],
-      "Yorkshire Trading Company",
+      [
+        "Yorkshire Trading Company",
+        "yorkshire trading"
+      ],
       "Poundworld",
       [
         "99p Stores",
@@ -1025,7 +1067,11 @@
       "Boyes",
       "Wynsors",
       "Bargain Booze",
-      "Homesense"
+      "Homesense",
+      "one below",
+      "sports direct",
+      "trago mills",
+      "company shop"
     ],
     "reject": [
       "Aldi",
@@ -1061,7 +1107,8 @@
         "Normandy landings",
         "Battle of Normandy",
         "Operation Overlord",
-        "Omaha Beach"
+        "Omaha Beach",
+        "d-day landings"
       ],
       [
         "Battle of Britain",
@@ -1100,7 +1147,8 @@
       ],
       [
         "Berlin",
-        "Battle of Berlin"
+        "Battle of Berlin",
+        "fall of berlin"
       ],
       [
         "Arnhem",
@@ -1246,7 +1294,9 @@
       "Juno Beach",
       "Sword Beach",
       "Gold Beach",
-      "Khalkhin Gol"
+      "Khalkhin Gol",
+      "dambusters raid",
+      "operation torch"
     ],
     "reject": [
       "Somme",
@@ -1275,10 +1325,15 @@
     "question": "A kind of government whose name ends in '-cracy' or '-archy'",
     "answers": [
       [
-        "Democracy"
+        "Democracy",
+        "direct democracy",
+        "parliamentary democracy",
+        "social democracy"
       ],
       [
-        "Monarchy"
+        "Monarchy",
+        "constitutional monarchy",
+        "absolute monarchy"
       ],
       [
         "Aristocracy"
@@ -1385,7 +1440,8 @@
       [
         "west highland white",
         "westie",
-        "west highland"
+        "west highland",
+        "highland"
       ],
       "border",
       [
@@ -1394,7 +1450,8 @@
       ],
       [
         "bull",
-        "english bull"
+        "english bull",
+        "miniature bull"
       ],
       "boston",
       "airedale",
@@ -1450,7 +1507,8 @@
       "american hairless",
       "english toy",
       "jagdterrier",
-      "cesky"
+      "cesky",
+      "plummer"
     ],
     "reject": [
       "labrador",
@@ -1516,7 +1574,8 @@
       "Audiologist",
       [
         "Psychologist",
-        "Clinical psychologist"
+        "Clinical psychologist",
+        "sports psychologist"
       ],
       "Neonatologist",
       "Virologist",
@@ -1597,7 +1656,8 @@
       "Theologist",
       "Criminologist",
       "Biologist",
-      "Mycologist"
+      "Mycologist",
+      "phlebotomist"
     ],
     "explanation": "Cardiologist (heart), neurologist (brain), dermatologist (skin), oncologist (cancer) and radiologist (scans) all count.",
     "source": "https://en.wikipedia.org/wiki/Medical_specialty",
@@ -1613,7 +1673,10 @@
     "question": "A form or type of poem",
     "answers": [
       "haiku",
-      "sonnet",
+      [
+        "sonnet",
+        "petrarchan sonnet"
+      ],
       "limerick",
       "acrostic",
       "ballad",
@@ -1641,7 +1704,8 @@
       "tanka",
       [
         "lyric",
-        "lyric poem"
+        "lyric poem",
+        "lyrical"
       ],
       [
         "dramatic monologue",
@@ -1660,7 +1724,8 @@
       [
         "slam",
         "performance poetry",
-        "spoken word"
+        "spoken word",
+        "slam poetry"
       ],
       "clerihew",
       "epitaph",
@@ -1684,7 +1749,13 @@
         "ruba'i",
         "rubaiyat"
       ],
-      "eulogy"
+      "eulogy",
+      "list poem",
+      "diamante",
+      "satire",
+      "war poem",
+      "romantic",
+      "performance poem"
     ],
     "reject": [
       "novel",
@@ -1760,7 +1831,10 @@
         "Manual",
         "Nose manual"
       ],
-      "Grind",
+      [
+        "Grind",
+        "rail grind"
+      ],
       [
         "50-50",
         "Fifty-fifty",
@@ -1788,7 +1862,10 @@
       "Suski",
       "Willy grind",
       "Overcrook",
-      "Boardslide",
+      [
+        "Boardslide",
+        "slide"
+      ],
       "Lipslide",
       "Tailslide",
       "Noseslide",
@@ -1878,7 +1955,12 @@
         "Carving"
       ],
       "Firecracker",
-      "Fingerflip"
+      "Fingerflip",
+      "rail slide",
+      "coffin",
+      "720",
+      "1080",
+      "handstand"
     ],
     "reject": [
       "Backflip",
@@ -2061,7 +2143,8 @@
       "Miao dao",
       "Zanbatō",
       "Hwando",
-      "Seax"
+      "Seax",
+      "double edged"
     ],
     "reject": [
       "Dagger",
@@ -2087,7 +2170,10 @@
     "answers": [
       "Burma",
       "Siam",
-      "Persia",
+      [
+        "Persia",
+        "persian empire"
+      ],
       "Ceylon",
       [
         "Rhodesia",
@@ -2167,7 +2253,11 @@
       "Malaya",
       "Trucial States",
       "Hellas",
-      "New Spain"
+      "New Spain",
+      "austria hungary",
+      "serbia and montenegro",
+      "union of south africa",
+      "britannia"
     ],
     "reject": [
       "Turkey",
@@ -2256,7 +2346,10 @@
         "Glera",
         "Prosecco"
       ],
-      "Garganega",
+      [
+        "Garganega",
+        "soave"
+      ],
       "Marsanne",
       "Roussanne",
       [
@@ -2309,7 +2402,8 @@
       "Aligote",
       "Malvasia",
       "Catarratto",
-      "Grillo"
+      "Grillo",
+      "sultana"
     ],
     "reject": [
       "Chardonnay",
@@ -2401,7 +2495,8 @@
       "They Do It with Mirrors",
       [
         "Hallowe'en Party",
-        "Halloween Party"
+        "Halloween Party",
+        "a haunting in venice"
       ],
       "Appointment with Death",
       "Murder in Mesopotamia",

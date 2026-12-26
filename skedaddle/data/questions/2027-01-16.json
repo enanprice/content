@@ -10,7 +10,10 @@
       "English",
       "French",
       "Spanish",
-      "German",
+      [
+        "German",
+        "swiss german"
+      ],
       "Italian",
       "Portuguese",
       [
@@ -56,7 +59,10 @@
       "Macedonian",
       "Belarusian",
       "Luxembourgish",
-      "Scots",
+      [
+        "Scots",
+        "scottish"
+      ],
       "Latin",
       "Romani",
       "Yiddish",
@@ -76,7 +82,9 @@
       "Azerbaijani",
       "Arabic",
       "Tatar",
-      "Occitan"
+      "Occitan",
+      "british sign language",
+      "esperanto"
     ],
     "reject": [
       "Mandarin",
@@ -102,16 +110,22 @@
     "category": "food & drink",
     "question": "A kind of pie",
     "answers": [
-      "apple",
+      [
+        "apple",
+        "blackberry and apple"
+      ],
       [
         "chicken",
         "chicken and mushroom",
-        "chicken pot"
+        "chicken pot",
+        "butter chicken"
       ],
       [
         "steak",
         "steak and kidney",
-        "steak and ale"
+        "steak and ale",
+        "steak and gravy",
+        "steak and cheese"
       ],
       [
         "shepherd's",
@@ -121,20 +135,29 @@
       "cherry",
       "pumpkin",
       "pork",
-      "fish",
+      [
+        "fish",
+        "fishermans"
+      ],
       [
         "mince",
         "mince pie",
         "meat"
       ],
-      "lemon meringue",
+      [
+        "lemon meringue",
+        "lemon"
+      ],
       "blackberry",
       "blueberry",
       "key lime",
       "banoffee",
       "pecan",
       "rhubarb",
-      "custard",
+      [
+        "custard",
+        "egg custard"
+      ],
       [
         "cheese and onion",
         "cheese"
@@ -173,8 +196,18 @@
       "scotch",
       "homity",
       "turkey",
-      "beef",
-      "balti",
+      [
+        "beef",
+        "cow",
+        "cow pie",
+        "beef and onion",
+        "minced beef",
+        "minced beef and onion"
+      ],
+      [
+        "balti",
+        "chicken balti"
+      ],
       "sweet potato",
       "chocolate",
       [
@@ -184,7 +217,10 @@
       "treacle",
       "boston cream",
       "stilton",
-      "vegetable",
+      [
+        "vegetable",
+        "veg"
+      ],
       "egg and bacon",
       "squirrel",
       "whoopie",
@@ -192,7 +228,22 @@
       "fidget",
       "peanut butter",
       "bacon and egg",
-      "macaroni"
+      "macaroni",
+      "humble",
+      "corned beef",
+      "mushroom",
+      "gala",
+      "american",
+      "cumberland",
+      "lamb",
+      "fruit",
+      "rabbit",
+      "banana cream",
+      "turkey and ham",
+      "chicken and ham",
+      "curry",
+      "venison",
+      "spinach"
     ],
     "reject": [
       "quiche",
@@ -223,7 +274,10 @@
         "easy jet"
       ],
       "Ryanair",
-      "Jet2",
+      [
+        "Jet2",
+        "jet 2 holidays"
+      ],
       "TUI",
       "Emirates",
       [
@@ -319,7 +373,10 @@
       "Virgin Australia",
       "Jetstar",
       "Etihad Airways",
-      "Saudia",
+      [
+        "Saudia",
+        "saudi airlines"
+      ],
       "EgyptAir",
       "Royal Air Maroc",
       [
@@ -362,7 +419,8 @@
       "Oman Air",
       [
         "PIA",
-        "Pakistan International Airlines"
+        "Pakistan International Airlines",
+        "pakistan airlines"
       ],
       "Air China",
       "China Southern",
@@ -392,7 +450,10 @@
       "Philippine Airlines",
       "Cebu Pacific",
       "Play",
-      "Wow Air",
+      [
+        "Wow Air",
+        "wow"
+      ],
       "Condor",
       "Air Europa",
       "BA CityFlyer",
@@ -407,7 +468,16 @@
         "airBaltic",
         "Air Baltic"
       ],
-      "Allegiant"
+      "Allegiant",
+      "asiana airlines",
+      "bmi",
+      "eastern airways",
+      "kuwait airways",
+      "cityjet",
+      "xl airways",
+      "tunisair",
+      "middle east airlines",
+      "buddha air"
     ],
     "reject": [
       "Boeing",
@@ -436,11 +506,20 @@
         "cover",
         "front cover",
         "back cover",
-        "book cover"
+        "book cover",
+        "hardback",
+        "hardcover",
+        "front",
+        "back",
+        "inside cover"
       ],
       [
         "page",
-        "pages"
+        "pages",
+        "first page",
+        "last page",
+        "back page",
+        "front page"
       ],
       "spine",
       [
@@ -457,7 +536,10 @@
         "chapter",
         "chapters"
       ],
-      "blurb",
+      [
+        "blurb",
+        "synopsis"
+      ],
       "glossary",
       [
         "introduction",
@@ -470,11 +552,15 @@
         "illustrations",
         "illustration",
         "pictures",
-        "picture"
+        "picture",
+        "image",
+        "diagram"
       ],
       [
         "words",
-        "text"
+        "text",
+        "letters",
+        "letter"
       ],
       [
         "dust jacket",
@@ -519,7 +605,10 @@
         "ending",
         "end"
       ],
-      "heading",
+      [
+        "heading",
+        "sub heading"
+      ],
       "half title",
       "frontispiece",
       "hinge",
@@ -548,7 +637,24 @@
       "references",
       "leaf",
       "quote",
-      "ribbon"
+      "ribbon",
+      "section",
+      "passage",
+      "body",
+      "subtitle",
+      "conclusion",
+      "middle",
+      "plot",
+      "setting",
+      "climax",
+      "characters",
+      "ink",
+      "glue",
+      "part",
+      "corner",
+      "volume",
+      "about the author",
+      "dog ear"
     ],
     "reject": [
       "shelf",
@@ -575,7 +681,9 @@
       [
         "bar",
         "bar chart",
-        "bar graph"
+        "bar graph",
+        "block graph",
+        "column"
       ],
       [
         "pie",
@@ -584,7 +692,9 @@
       [
         "line",
         "line graph",
-        "line chart"
+        "line chart",
+        "linear",
+        "x y"
       ],
       [
         "scatter",
@@ -621,7 +731,8 @@
       ],
       [
         "flow chart",
-        "flowchart"
+        "flowchart",
+        "flow diagram"
       ],
       [
         "frequency polygon",
@@ -712,7 +823,23 @@
         "choropleth map"
       ],
       "eye chart",
-      "conversion graph"
+      "conversion graph",
+      "exponential",
+      "polar",
+      "spider diagram",
+      "star chart",
+      "music chart",
+      "flip chart",
+      "birth chart",
+      "reward chart",
+      "wall chart",
+      "reciprocal",
+      "sine wave",
+      "cubic",
+      "pareto",
+      "logarithmic",
+      "frequency table",
+      "mind map"
     ],
     "reject": [
       "ruler",
@@ -777,7 +904,9 @@
         "Motorbike racing",
         "Grand Prix motorcycle racing",
         "Moto2",
-        "Moto3"
+        "Moto3",
+        "bike",
+        "dirt bike"
       ],
       [
         "Superbikes",
@@ -800,27 +929,36 @@
         "Karting",
         "Go-karting",
         "Go karts",
-        "Go-karts"
+        "Go-karts",
+        "karts"
       ],
       "Drag racing",
-      "Drifting",
+      [
+        "Drifting",
+        "drift"
+      ],
       [
         "Endurance racing",
         "Le Mans",
         "24 Hours of Le Mans",
         "WEC",
         "Sports car racing",
-        "IMSA"
+        "IMSA",
+        "24 hour",
+        "le mans 24 hour"
       ],
       [
         "Touring car racing",
         "BTCC",
         "Touring cars",
-        "DTM"
+        "DTM",
+        "british touring cars",
+        "british touring car championship"
       ],
       [
         "GT racing",
-        "GT3"
+        "GT3",
+        "gt"
       ],
       [
         "Banger racing",
@@ -843,7 +981,9 @@
       [
         "Isle of Man TT",
         "TT races",
-        "Road racing"
+        "Road racing",
+        "tt",
+        "isle of man"
       ],
       "Sidecar racing",
       [
@@ -893,7 +1033,11 @@
         "Historic racing",
         "Classic car racing"
       ],
-      "Formula racing"
+      "Formula racing",
+      "street racing",
+      "circuit racing",
+      "car racing",
+      "dirt track racing"
     ],
     "reject": [
       "Cycling",
@@ -923,7 +1067,8 @@
       [
         "Alexander Graham Bell",
         "Bell",
-        "Graham Bell"
+        "Graham Bell",
+        "alexander bell"
       ],
       [
         "Nikola Tesla",
@@ -975,7 +1120,8 @@
       ],
       [
         "John Logie Baird",
-        "Baird"
+        "Baird",
+        "logie baird"
       ],
       [
         "Guglielmo Marconi",
@@ -1036,7 +1182,8 @@
       ],
       [
         "Joseph Swan",
-        "Swan"
+        "Swan",
+        "josef swan"
       ],
       [
         "Rudolf Diesel",
@@ -1180,7 +1327,15 @@
         "Hero of Alexandria",
         "Heron"
       ],
-      "Robert Boyle"
+      "Robert Boyle",
+      "louis pasteur",
+      "tommy flowers",
+      "steve wozniak",
+      "henry bessemer",
+      "alessandro volta",
+      "king camp gillette",
+      "earl tupper",
+      "robert watson watt"
     ],
     "reject": [
       "Shakespeare",
@@ -1220,7 +1375,9 @@
       ],
       [
         "Saxophone",
-        "Sax"
+        "Sax",
+        "baritone sax",
+        "soprano sax"
       ],
       [
         "Alto saxophone",
@@ -1328,7 +1485,8 @@
       [
         "Baroque flute",
         "Traverso"
-      ]
+      ],
+      "organ pipe"
     ],
     "reject": [
       "Trumpet",
@@ -1387,10 +1545,14 @@
     "category": "film, tv & music",
     "question": "A song by Eminem",
     "answers": [
-      "Lose Yourself",
+      [
+        "Lose Yourself",
+        "one shot"
+      ],
       [
         "The Real Slim Shady",
-        "Real Slim Shady"
+        "Real Slim Shady",
+        "slim shady"
       ],
       "Without Me",
       "Stan",
@@ -1406,7 +1568,8 @@
       "When I'm Gone",
       [
         "Cleanin' Out My Closet",
-        "Cleaning Out My Closet"
+        "Cleaning Out My Closet",
+        "closet"
       ],
       "Just Lose It",
       [
@@ -1507,7 +1670,14 @@
       "Greatest",
       "Gnat",
       "Higher",
-      "Alfred's Theme"
+      "Alfred's Theme",
+      "8 mile",
+      "97 bonnie and clyde",
+      "homicide",
+      "mosh",
+      "bagpipes from baghdad",
+      "puke",
+      "on fire"
     ],
     "reject": [
       "In da Club",
@@ -1537,7 +1707,9 @@
       [
         "Daiquiri",
         "Strawberry daiquiri",
-        "Hemingway daiquiri"
+        "Hemingway daiquiri",
+        "frozen daiquiri",
+        "banana daiquiri"
       ],
       [
         "Pina colada",
@@ -1551,7 +1723,9 @@
       ],
       [
         "Cuba Libre",
-        "Rum and Coke"
+        "Rum and Coke",
+        "malibu and coke",
+        "captain morgan and coke"
       ],
       [
         "Long Island Iced Tea",
@@ -1607,7 +1781,13 @@
       "Hotel Nacional",
       "Tom and Jerry",
       "Rum Runner",
-      "Three Dots and a Dash"
+      "Three Dots and a Dash",
+      "malibu and pineapple",
+      "treasure island",
+      "rum old fashioned",
+      "rum sour",
+      "fish house punch",
+      "bay breeze"
     ],
     "reject": [
       "Margarita",
@@ -1689,13 +1869,15 @@
     "answers": [
       [
         "tuberculosis",
-        "tb"
+        "tb",
+        "bovine tb"
       ],
       "cholera",
       [
         "plague",
         "bubonic plague",
-        "black death"
+        "black death",
+        "black plague"
       ],
       [
         "typhoid",
@@ -1719,10 +1901,17 @@
       "chlamydia",
       [
         "meningitis",
-        "bacterial meningitis"
+        "bacterial meningitis",
+        "meningococcal"
       ],
-      "pneumonia",
-      "scarlet fever",
+      [
+        "pneumonia",
+        "chest infection"
+      ],
+      [
+        "scarlet fever",
+        "scarlatina"
+      ],
       "diphtheria",
       "anthrax",
       [
@@ -1760,14 +1949,18 @@
       "cellulitis",
       "campylobacter",
       "brucellosis",
-      "sepsis",
+      [
+        "sepsis",
+        "septicaemia"
+      ],
       [
         "dysentery",
         "shigellosis"
       ],
       [
         "necrotising fasciitis",
-        "necrotizing fasciitis"
+        "necrotizing fasciitis",
+        "flesh eating disease"
       ],
       "gangrene",
       "q fever",
@@ -1775,10 +1968,15 @@
       "conjunctivitis",
       "rheumatic fever",
       "trench fever",
-      "cat scratch disease",
+      [
+        "cat scratch disease",
+        "cat scratch fever"
+      ],
       [
         "stomach ulcer",
-        "stomach ulcers"
+        "stomach ulcers",
+        "ulcers",
+        "helicobacter pylori"
       ],
       [
         "tularemia",
@@ -1788,7 +1986,20 @@
         "leptospirosis",
         "weil's disease"
       ],
-      "acne"
+      "acne",
+      "uti",
+      "gum disease",
+      "tooth decay",
+      "peritonitis",
+      "mastitis",
+      "toxic shock syndrome",
+      "cystitis",
+      "boils",
+      "stye",
+      "yaws",
+      "bacterial vaginosis",
+      "gastroenteritis",
+      "ear infection"
     ],
     "reject": [
       "flu",
@@ -1827,7 +2038,9 @@
         "Henry IV Part 1",
         "Henry IV Part 2",
         "Henry IV, Part 1",
-        "Henry IV, Part 2"
+        "Henry IV, Part 2",
+        "henry 4 part 1",
+        "henry the fourth part one"
       ],
       [
         "Henry VI",
@@ -1874,7 +2087,8 @@
         "Heilan coo",
         "Kyloe",
         "Highland cattle",
-        "Hairy cow"
+        "Hairy cow",
+        "scottish highland"
       ],
       [
         "Aberdeen Angus",
@@ -1889,8 +2103,14 @@
         "Holstein",
         "Holstein Friesian"
       ],
-      "Jersey",
-      "Guernsey",
+      [
+        "Jersey",
+        "jersey cow"
+      ],
+      [
+        "Guernsey",
+        "guernsey cow"
+      ],
       [
         "Longhorn",
         "English Longhorn"
@@ -1935,7 +2155,10 @@
       "Kerry",
       "British White",
       "White Park",
-      "Gloucester",
+      [
+        "Gloucester",
+        "old gloucester"
+      ],
       "Red Poll",
       "Lincoln Red",
       "Blonde d'Aquitaine",
@@ -2361,7 +2584,8 @@
       "Madura",
       "Selembu",
       "Żubroń",
-      "North Devon"
+      "North Devon",
+      "dutch belted"
     ],
     "reject": [
       "Bison",
@@ -2382,7 +2606,8 @@
       "Aurochs",
       "Highland pony",
       "Jersey Royal",
-      "Guernsey sweater"
+      "Guernsey sweater",
+      "dairy cow"
     ],
     "explanation": "Highland, Aberdeen Angus, Hereford, Friesian, Jersey and Wagyu all count, as do Belted Galloway and Texas Longhorn.",
     "source": "https://en.wikipedia.org/wiki/List_of_cattle_breeds",
@@ -2403,7 +2628,8 @@
       ],
       [
         "Tears of the Kingdom",
-        "TOTK"
+        "TOTK",
+        "tears of a kingdom"
       ],
       [
         "Ocarina of Time",
@@ -2450,7 +2676,8 @@
       "Spirit Tracks",
       [
         "A Link Between Worlds",
-        "Link Between Worlds"
+        "Link Between Worlds",
+        "between worlds"
       ],
       [
         "Tri Force Heroes",
@@ -2545,15 +2772,22 @@
       [
         "New Guinea",
         "Papua",
-        "West Papua"
+        "West Papua",
+        "western new guinea",
+        "irian jaya"
       ],
       "Flores",
       "Komodo",
-      "Timor",
+      [
+        "Timor",
+        "west timor"
+      ],
       [
         "Gili Trawangan",
         "Gili Islands",
-        "Gili"
+        "Gili",
+        "gili air",
+        "gili meno"
       ],
       "Sumba",
       "Sumbawa",
@@ -2585,7 +2819,11 @@
       "Tanimbar",
       "Simeulue",
       "Misool",
-      "Waigeo"
+      "Waigeo",
+      "raja ampat",
+      "nusa ceningan",
+      "lembata",
+      "padar"
     ],
     "reject": [
       "Bali",
@@ -2615,13 +2853,20 @@
     "answers": [
       [
         "Indira Gandhi",
-        "Gandhi"
+        "Gandhi",
+        "ghandi",
+        "indira ghandi",
+        "mrs gandhi"
       ],
       [
         "Jawaharlal Nehru",
-        "Nehru"
+        "Nehru",
+        "pandit nehru"
       ],
-      "Rajiv Gandhi",
+      [
+        "Rajiv Gandhi",
+        "rajiv ghandi"
+      ],
       [
         "Manmohan Singh",
         "Singh"
@@ -2702,7 +2947,8 @@
       ],
       [
         "Antoninus Pius",
-        "Antoninus"
+        "Antoninus",
+        "pius"
       ]
     ],
     "reject": [
@@ -2730,7 +2976,8 @@
         "Pieta",
         "Pietà",
         "Rondanini Pieta",
-        "Florentine Pieta"
+        "Florentine Pieta",
+        "la pieta"
       ],
       [
         "The Last Judgment",
@@ -2750,7 +2997,10 @@
         "The Torment of Saint Anthony",
         "Torment of Saint Anthony"
       ],
-      "Madonna of Bruges",
+      [
+        "Madonna of Bruges",
+        "bruges madonna"
+      ],
       [
         "The Crucifixion of Saint Peter",
         "Crucifixion of St Peter"
@@ -2787,12 +3037,19 @@
       [
         "Laurentian Library",
         "St Peter's Basilica dome",
-        "St Peter's Dome"
+        "St Peter's Dome",
+        "st peters basilica",
+        "st peters"
       ],
       "Cupid",
       "Crouching Boy",
       "Brutus",
-      "Risen Christ"
+      "Risen Christ",
+      "tomb of julius ii",
+      "awakening slave",
+      "manchester madonna",
+      "angel",
+      "piazza del campidoglio"
     ],
     "reject": [
       "David",
