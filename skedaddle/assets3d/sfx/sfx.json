@@ -288,5 +288,27 @@
   "peakDb": -2.7,
   "suggestedGain": 0.85,
   "note": "Hook: gate. Battering ram on a heavy door + stone drop."
+ },
+ "music_caper": {
+  "files": [
+   "music_caper.mp3"
+  ],
+  "loop": true,
+  "duration": 42.039,
+  "suggestedGain": 1,
+  "note": "The chase tune, in D minor. Always playing. Made by scripts/make-music.py.",
+  "loopStart": 0.1,
+  "loopEnd": 41.83913
+ },
+ "music_danger": {
+  "files": [
+   "music_danger.mp3"
+  ],
+  "loop": true,
+  "duration": 42.039,
+  "suggestedGain": 1,
+  "note": "Strings and drums at the same pace, faded up as the head closes in. Made by scripts/make-music.py.",
+  "loopStart": 0.1,
+  "loopEnd": 41.83913
  }
 }

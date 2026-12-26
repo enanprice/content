@@ -11,7 +11,7 @@ import { ZONES, WIPES, zoneIndex } from "./zones.js";
 import { ASSETS } from "./gl-assets.js";
 import { createSleigh } from "./gl-sleigh.js";
 import { createClue } from "./gl-clue.js";
-import { rollHead, spring } from "./motion.js";
+import { hullOf, newHead, stepHead, spring } from "./motion.js";
 import { festive } from "./festive.js";
 import { londonDate } from "../shared/date.js";
 import { figureFor } from "../shared/figures.js";
@@ -23,6 +23,7 @@ const R = 1.6;                        // the head: half its size, on average. Ho
 const STAND = 1.4, EDGE = .8, BASE = .45;    // how high the neck is, half its depth, and the height of the base
 const TOUCH = R + 0.42, REACH = 5.2;   // gap between the centres when caught, and the extra at full time
 const HURRY = 1.32;                   // how much faster he goes right after a correct answer
+const SHARD = [.62, .1, .22];           // a splintered piece of bench
 const SPARE_KEY = "skedaddle-detail";   // how many pixels this device draws comfortably, as a share of the usual
 const STATE = { idle: "idle", ready: "ready", run: "run", sprint: "sprint", escape: "cheer", crushed: "fall" };
 
@@ -70,24 +71,25 @@ export function createScene(canvas, { reduced = false } = {}) {
   let spare = first, was = first; try { spare = clamp(+localStorage.getItem(SPARE_KEY) || first, .4, phone ? 1.7 : 1); } catch { /* private mode */ }
   const keep = v => { spare = clamp(v, .4, phone ? 1.7 : 1); try { localStorage.setItem(SPARE_KEY, spare.toFixed(2)); } catch { /* private mode */ } };
   let onEvent = () => {}, world = null, ready = false, contextLost = false, stopped = false;
-  const st = { t: 0, z: 0, v: 0, vT: 0, vEase: 3, round: 1, frac: 1, b: { gap: TOUCH + REACH, mode: "hold", c: R, vy: 0, roll: 0, rest: R, on: null, w: 0, tilt: 0, tv: 0, air: false }, knock: { y: 0, v: 0 }, danger: 0, fade: 0, fadeTo: 0, fadeSpeed: 2, lift: 0, crane: 0, craneT: 0, turn: 0, turnTo: 0, wide: 0, fov: 0, jump: 0 };
+  const st = { t: 0, z: 0, v: 0, vT: 0, vEase: 3, round: 1, frac: 1, b: { gap: TOUCH + REACH, mode: "hold", on: null, body: null }, knock: { y: 0, v: 0 }, danger: 0, fade: 0, fadeTo: 0, fadeSpeed: 2, lift: 0, crane: 0, craneT: 0, turn: 0, turnTo: 0, wide: 0, fov: 0, jump: 0 };
   const timers = [];
   const after = (sec, fn) => timers.push({ at: st.t + sec, fn });
   const wait = sec => new Promise(r => after(sec, r));
 
   // ---- actors ----
-  const boulder = new T.Group(); boulder.rotation.order = "YXZ"; scene.add(boulder);
+  const boulder = new T.Group(); scene.add(boulder);
   const plinth = new T.Group(); plinth.visible = false; scene.add(plinth);
-  let reach = () => R;   // how far its lowest point is below its middle, at each angle
+  let hull = { pts: [[0, -R, 0]], centre: [0, 0, 0], inertia: [1, 1, 1], rest: R };   // its real shape, once it has loaded
+  const settle = () => { st.b.body = newHead(hull, st.b.on === null ? 0 : STAND); }; settle();
   const runner = createRunner(scene, s => { onEvent("step", s); if (!reduced) for (let i = 0; i < 3; i++) { dust.puff(runner.group.position.x + (Math.random() - .5) * .25, 0.05, st.z - .1, 0.26, 0.7); chips.throwUp(runner.group.position.x, 0.03, st.z - .1, 2.2, .5); } });
-  const dust = createDust(scene), chips = createChips(scene), airborne = createAir(scene), snow = xmas && !reduced ? createSnow(scene) : null, santa = xmas && !reduced ? createSleigh(scene) : null, clue = createClue(scene), ride = createRide(scene);
+  const dust = createDust(scene), chips = createChips(scene), shards = createChips(scene, 12, SHARD), airborne = createAir(scene), snow = xmas && !reduced ? createSnow(scene) : null, santa = xmas && !reduced ? createSleigh(scene) : null, clue = createClue(scene), ride = createRide(scene);
   let cast = null;
   const worlds = createWorlds(renderer, scene, { phone, festive: xmas, sun, bounce, ride, target: post.thumb(), live: () => ready, stopped: () => stopped, actors: async () => { await cast; return scene.children.filter(o => !o.isLight && !o.isPoints && !(world && o === world.root)); } });
   const RUN = () => world ? world.look.speed : 6.8, touchGap = () => R + ride.rear;   // rear: how far what he's in sticks out behind him
 
   async function prepare() {
     resize();
-    cast = Promise.all([head(figure.id), runner.load(), pedestal(figure)]).then(([h, , p]) => { boulder.add(h.mesh); reach = h.reach; plinth.add(p); });
+    cast = Promise.all([head(figure.id), runner.load(), pedestal(figure)]).then(([h, , p]) => { boulder.add(h.mesh); hull = h.hull; settle(); plinth.add(p); });
     const [w] = await Promise.all([worlds.load(ZONES[zoneIndex(st.round)].id), cast, post.warm()]); if (stopped || contextLost) throw new Error("stopped");
     enter(w); update(0); draw();   // the first picture is the slow one: get it over with behind the loading note
     ready = true; if (worlds.is(ZONES[zoneIndex(st.round)].id)) ahead(); else travel(st.round);   // a run being resumed may have moved on meanwhile
@@ -110,10 +112,14 @@ export function createScene(canvas, { reduced = false } = {}) {
   function fit() { rh = room * (upright() ? 0.98 : 1.05) / (1 + st.wide * (upright() ? .5 : .3)); rh += (Math.min(rh, floorY * .9 * 1.82 / 5.6) - rh) * st.wide; rh *= clamp((W * stand() / (NEAR + touchGap() - half)) / perMetre(), 0.62, 1); }   // wide: pulled back to take in the whole statue (5.6 m) before a run
 
   const gapFor = frac => touchGap() + clamp(shot() - touchGap(), NEAR, REACH) * clamp(frac, 0, 1), AWAY = TOUCH + REACH + 9;
-  const moveBoulder = (to, dur, ease, then, free = false) =>   // free: the boulder does the moving, not him
-    Object.assign(st.b, { mode: "move", from: st.b.gap, to, t: 0, dur, ease, then, free });
+  const moveBoulder = (to, dur, ease, then) =>
+    Object.assign(st.b, { mode: "move", from: st.b.gap, to, t: 0, dur, ease, then, free: false });
 
-  const camPos = new T.Vector3(), look = new T.Vector3(), up = new T.Vector3(), right = new T.Vector3(), tmp = new T.Vector3();
+  const letGo = (goal, brake) => Object.assign(st.b, { mode: "loose", speed: RUN(), goal, brake, free: true });
+  /** How hard it's pulled down: lighter under water, and harder in the fast rooms, where it would spend its time in the air. */
+  const weight = () => world && world.look.ride === "swim" ? 6 : 13 * Math.max(1, RUN() / 6.8) ** 1.6;
+
+  const camPos = new T.Vector3(), look = new T.Vector3(), up = new T.Vector3(), right = new T.Vector3(), tmp = new T.Vector3(), quat = new T.Quaternion();
   // ---- a fallen log across the path: the explorer hurdles it, the boulder smashes it to splinters ----
   const log = { obj: null, z: -99, next: 3, jumped: false, bits: [] };
   function updateLog(dt) {
@@ -126,7 +132,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (log.obj.visible) {
       if (!log.jumped && log.z - st.z < st.v * runner.jumpLead) { log.jumped = true; if (log.z > st.z) { runner.once("jump"); onEvent("jump"); } }
       const zb = st.z - st.b.gap;
-      if (log.z < zb + R * .8) { log.obj.visible = false; log.next = 4 + Math.random() * 4; dust.ring(log.obj.position, 30); for (let i = 0; i < 26; i++) chips.throwUp(log.obj.position.x + (Math.random() - .5) * 3, .3, log.z, 7, 1.6); onEvent("smash"); }
+      if (log.z < zb + R * .8) { log.obj.visible = false; log.next = 4 + Math.random() * 4; dust.ring(log.obj.position, 30); for (let i = 0; i < 26; i++) chips.throwUp(log.obj.position.x + (Math.random() - .5) * 3, .3, log.z, 7, 1.6); for (let i = 0; i < 12; i++) shards.throwUp(log.obj.position.x + (i / 11 - .5) * 3, .45, log.z, 9, 1); onEvent("smash"); }
       else if (log.z < st.z - 34) { log.obj.visible = false; log.next = 3; }
     }
   }
@@ -134,15 +140,14 @@ export function createScene(canvas, { reduced = false } = {}) {
   function placeAll() {
     const zb = st.z - st.b.gap, zh = st.z + (st.caught ? Math.max(0, touchGap() - st.b.gap) : 0), x = pathX(zh);   // caught in something with wheels: the head shunts it along
     runner.group.position.set(x, st.lift, zh);
-    runner.group.rotation.set(0, Math.atan2(pathX(st.z + 0.6) - pathX(st.z - 0.6), 1.2) + st.turn, 0);
-    boulder.position.set(pathX(zb), st.b.c + (world && world.bed || 0), zb);
-    // It never quite runs true: it sways a little as it goes over.
-    const sway = reduced || st.b.on !== null ? 0 : 1; boulder.rotation.set(st.b.roll, Math.atan2(pathX(zb + .6) - pathX(zb - .6), 1.2) + Math.sin(st.b.roll * .37) * .13 * sway, Math.sin(st.b.roll * .61 + 1) * .07 * sway + (reduced ? 0 : st.b.tilt));
+    runner.group.rotation.set(ride.wheels ? 0 : st.lean || 0, Math.atan2(pathX(st.z + 0.6) - pathX(st.z - 0.6), 1.2) + st.turn, 0);
+    const { p, q: way } = st.b.body, zc = zb + p[2]; boulder.position.set(pathX(zc) + p[0], p[1] + (world && world.bed || 0), zc);
+    boulder.quaternion.setFromAxisAngle(up.set(0, 1, 0), Math.atan2(pathX(zc + .6) - pathX(zc - .6), 1.2)).multiply(quat.set(...way));
     if (world) world.place(st.z);
     ride.place(x, zh, runner.group, st);
 
     airborne.t.value = st.t; airborne.at.value.set(x, 0, st.z); if (snow) { snow.t.value = st.t; snow.at.value.set(x, 0, st.z); snow.amount.value = world && !world.look.sky ? .25 : 1; }
-    touch.ball.value.set(boulder.position.x, boulder.position.y, zb, R); touch.feet.value.set(x, st.lift, st.z);
+    touch.ball.value.set(boulder.position.x, boulder.position.y, zc, R); touch.feet.value.set(x, st.lift, st.z);
     for (const [i, n] of ["ball_l", "ball_r"].entries()) { const b = world && !world.look.ride && runner.bone(n), s = touch.soles.value[i]; if (b) { b.getWorldPosition(s); s.y -= .05; } else s.y = 9; }
     post.compose.uniforms.ball.value.copy(touch.ball.value);
     // Camera: alongside, turned back enough to keep the boulder in shot. Distance is set so the explorer
@@ -181,27 +186,30 @@ export function createScene(canvas, { reduced = false } = {}) {
     dt = Math.min(dt, 0.05); st.t += dt;
     for (let i = timers.length - 1; i >= 0; i--) if (timers[i].at <= st.t) timers.splice(i, 1)[0].fn();
     const b = st.b, before = st.z - b.gap;   // where the boulder is on the ground, before anything moves this frame
-    const lead = b.gap;
+    const lead = b.gap; let push = 0;
     st.v = damp(st.v, st.vT, st.vEase, dt);
     if (b.mode === "chase") b.gap = damp(b.gap, gapFor(st.frac), 10, dt);
     else if (b.mode === "move") {
       b.t += dt; const k = clamp(b.t / b.dur, 0, 1), e = b.ease === "smooth" ? smooth(k) : b.ease === "in" ? k * k : 1 - (1 - k) * (1 - k);
       b.gap = b.from + (b.to - b.from) * e;
-      if (b.onPass && b.gap < touchGap()) { const f = b.onPass; b.onPass = null; f(); }
       if (k >= 1) b.mode = b.then;
+    } else if (b.mode === "loose") {   // nobody to chase any more: it carries on at its own speed, slowing down
+      b.speed += clamp(b.goal - b.speed, -b.brake * dt, b.brake * dt); b.gap += (st.v - b.speed) * dt;
     } else if (b.mode === "topple") {   // off its plinth: rocks, tips, drops, and comes after him
-      b.t += dt; const rock = b.t < 1;
-      b.speed = rock ? 0 : Math.min(b.speed + 5 * dt, b.gap > gapFor(1) ? Math.max(3, st.v) : 5.5); if (rock) b.roll = Math.sin(b.t * 9) * .05 * b.t;
+      b.t += dt; const rock = b.t < 1; push = !rock && b.t < 1.6 ? 9 : 0;
+      b.speed = rock ? 0 : Math.min(b.speed + 5 * dt, b.gap > gapFor(1) ? Math.max(3, st.v) : 5.5);
       b.gap += (st.v - b.speed) * dt;
     }
+    if (b.onPass && b.gap < touchGap()) { const f = b.onPass; b.onPass = null; f(); }
     // The boulder rolls at one steady speed; he is the one who sprints clear and tires. Only once he's caught, or away for good, does it do its own thing.
-    const run = Math.max(0, st.v * dt + (b.free ? 0 : b.gap - lead)); st.z += run; st.pace = damp(st.pace || 0, dt ? run / dt : 0, 12, dt);
+    const run = Math.max(0, st.v * dt + (b.free ? 0 : b.gap - lead)); st.z += run; const pace = st.pace || 0; st.pace = damp(pace, dt ? run / dt : 0, 12, dt); st.push = damp(st.push || 0, dt ? clamp((st.pace - pace) / dt, -14, 14) : 0, 8, dt); st.lean = reduced ? 0 : st.push * .022;   // into it as he speeds up, back on his heels as he stops
     const moved = (st.z - b.gap) - before;
-    // It isn't round, so it turns by however far it is from its middle to the floor just then: it rides up over the chin,
-    // leaves the ground for a moment if it goes over fast enough, and comes down hard.
-    if (b.on !== null && st.z - b.gap > b.on + EDGE) b.on = null;
-    const hit = rollHead(b, moved, dt, reach, b.on === null ? 0 : STAND); if (hit > 1.6) thump(hit);
-    if (!b.air && Math.abs(moved) > 0.02) {
+    if (b.on !== null && st.z - b.gap > b.on + 3) b.on = null;
+    // On its plinth it only rocks as he tugs; from the moment it goes, it's on its own.
+    const perched = b.on !== null && !(b.mode === "topple" && b.t >= 1), a = perched && b.mode === "topple" ? Math.sin(b.t * 9) * .06 * b.t : 0;
+    if (perched) { b.body.q = [Math.sin(a / 2), 0, 0, Math.cos(a / 2)]; b.body.p[1] = hull.rest + STAND + Math.abs(a) * .6; b.body.w[0] = 0; }
+    const hit = perched ? 0 : stepHead(b.body, hull, moved, dt, { g: weight(), steady: reduced ? 4 : 1, push, ...(b.on !== null && { stand: STAND, edge: b.on + EDGE - (st.z - b.gap) + moved }) }); if (hit > 1.6) thump(hit);
+    if (!b.body.air && Math.abs(moved) > 0.02) {
       const near = moved / dt; for (let i = 0; i < 2; i++) if (Math.random() < dt * 34) dust.puff(boulder.position.x + (Math.random() - .5) * 2.2, 0.12, boulder.position.z - 0.3 + Math.random() * 1.2, 0.75 + Math.random() * .7, 1.7);
       if (Math.random() < dt * 30) chips.throwUp(boulder.position.x + (Math.random() - .5) * 1.8, 0.05, boulder.position.z + 0.5, near); }
     spring(st.knock, dt); st.danger = damp(st.danger, b.mode === "chase" ? clamp(1 - (b.gap - touchGap()) / REACH, 0, 1) : 0, 2, dt);
@@ -211,11 +219,11 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (b.mode === "chase" && (st.glance = (st.glance ?? 2.5) - dt) <= 0) { st.glance = 4 + Math.random() * 3; if (!(log.obj && log.obj.visible)) runner.once("lookback"); onEvent("breath"); }
     // Take-off: the nose comes up, the ground lets go, and the climb eases in.
     if (st.fly) { st.climb = damp(st.climb, st.t - st.fly > 0.7 ? 3.4 : 0, 1.1, dt); st.lift += st.climb * dt; st.nose = damp(st.nose, -0.17, 1.6, dt); }
-    updateLog(dt); if (world) clue.update(st, world.id, world.height); runner.update(dt, st.pace); dust.update(dt); chips.update(dt); santa && santa.update(st, world && world.look.sky, W < H); ride.update(dt, st.pace, st.t); world && world.update && world.update(dt, st, { dust, chips, boulder }); worlds.update(dt);
+    updateLog(dt); if (world) clue.update(st, world.id, world.height); runner.update(dt, st.pace); dust.update(dt); chips.update(dt); shards.update(dt); santa && santa.update(st, world && world.look.sky, W < H); ride.update(dt, st.pace, st.z, st.push); world && world.update && world.update(dt, st, { dust, chips, boulder }); worlds.update(dt);
   }
   /** It lands: a jolt, dust and grit, all by how hard. */
   function thump(hit) {
-    const k = clamp((hit - 1.4) / 5, 0, 1); if (hit > 4.5) { onEvent("gate"); dust.ring(boulder.position, 34); } else onEvent("thud", k);
+    const k = clamp((hit - 1.4) / 5, 0, 1); ride.kick(k); if (st.b.on !== null || st.b.mode === "topple") { onEvent("gate"); dust.ring(boulder.position, 34); } else onEvent("thud", k);
     if (!reduced) st.knock.v -= .25 + k * 2.2;
     for (let i = 0; i < 3 + k * 8; i++) { dust.puff(boulder.position.x + (Math.random() - .5) * 2, .1, boulder.position.z + .4 + Math.random() * .6, .7 + Math.random() * .6, 1.6); chips.throwUp(boulder.position.x + (Math.random() - .5) * 1.6, .05, boulder.position.z + .5, 3); }
   }
@@ -226,7 +234,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     post.render(scene, camera, sun, st.t);
   }
 
-  function restBoulder() { st.wide = 0; Object.assign(st.b, { gap: gapFor(1), mode: "hold", c: reach(st.b.roll), rest: reach(st.b.roll), vy: 0, w: 0, tilt: 0, tv: 0, on: null, air: false, free: false }); plinth.visible = false; }
+  function restBoulder() { st.wide = 0; Object.assign(st.b, { gap: gapFor(1), mode: "hold", on: null, free: false }); settle(); plinth.visible = false; }
   function resetLook() { timers.length = 0; st.turn = st.turnTo = st.wide = 0; st.fade = st.fadeTo = 0; st.lift = st.nose = st.climb = st.fly = 0; st.caught = false; ride.show(true); st.crane = st.craneT = 0; st.knock.y = st.knock.v = 0; st.b.onPass = null; boulder.visible = true; runner.reset(); dust.clear(); if (log.obj) log.obj.visible = false; log.next = 3; }
   const fadeColour = (r, g, b) => post.final.uniforms.fadeCol.value.set(r, g, b);
 
@@ -257,7 +265,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     intro({ slam = true } = {}) {
       resetLook(); st.v = st.vT = 0; runner.setState("idle"); restBoulder();
       // Before a run the head is still on its plinth, with him right under its chin.
-      if (slam) { const b = st.b; b.roll = 0; b.gap = 2.5; b.on = st.z - b.gap; b.c = b.rest = reach(0) + STAND; plinth.position.set(pathX(b.on), 0, b.on - EDGE); plinth.visible = true; st.turn = st.turnTo = Math.PI; st.wide = 1; }
+      if (slam) { const b = st.b; b.gap = 2.5; b.on = st.z - b.gap; settle(); plinth.position.set(pathX(b.on), 0, b.on - EDGE); plinth.visible = true; st.turn = st.turnTo = Math.PI; st.wide = 1; }
     },
     /** He reaches up and tugs at the head; it rocks, tips and drops where he was standing, and he's off. */
     countdown() {
@@ -288,7 +296,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     /** Out of time: the boulder reaches the explorer, then fills the lens. */
     async crush(onHit = () => {}) { clue.cancel();
       st.vT = 0; st.vEase = 5;
-      moveBoulder(-12, reduced ? 0.5 : 1.0, "in", "away", true);
+      letGo(RUN() * .3, RUN() * .4);
       await new Promise(r => { st.b.onPass = () => {
         onEvent("slam"); onHit(); runner.setState("crushed");
         if (!reduced) st.knock.v -= 5;
@@ -299,7 +307,7 @@ export function createScene(canvas, { reduced = false } = {}) {
       await wait(2.0);
     },
     async escape() {
-      moveBoulder(st.b.gap + RUN() * HURRY * .72, 1.6, "in", "away", true);   // it slows to a stop behind him
+      letGo(0, RUN() / 1.8);   // it slows to a stop behind him, and rocks
       runner.setState("sprint"); st.vT = RUN() * HURRY * 1.1; st.craneT = 1;
       const flying = ride.flies && !reduced; if (flying) st.fly = st.t;
       await wait(reduced ? 0.3 : 1.8); onEvent("daylight");
@@ -313,7 +321,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     },
     clearFade() { resetLook(); st.v = st.vT = 0; restBoulder(); runner.setState("idle"); }
   };
-  if (q.has("trace")) window.__scene = { st, api, camera, scene, renderer, post, sun, runner, T, get world() { return world; }, worlds, enter, log };
+  if (q.has("trace")) window.__scene = { get hull() { return hull; }, st, api, camera, scene, renderer, post, sun, runner, T, get world() { return world; }, worlds, enter, log };
   return api;
 }
 
@@ -329,14 +337,13 @@ function rim(m) {
 const BRONZE = [[.36, .20, .09], .85], CREAM = [[.76, .66, .53], 0], GREY = [[.29, .30, .31], 0], DARK = [[.09, .10, .11], 0];
 const STUFF = { franklin: BRONZE, freud: BRONZE, mozart: BRONZE, haydn: BRONZE, aurelius: BRONZE, caesar: CREAM, homer: CREAM, shakespeare: CREAM, davinci: CREAM, hadrian: CREAM, plato: CREAM, euripides: CREAM, socrates: GREY, vespasian: GREY, beethoven: DARK, amenhotep: DARK, nefertiti: [[.60, .44, .26], 0], ramesses: [[.55, .31, .24], 0] };
 const stuff = id => STUFF[id] || [[.78, .78, .78], 0];
-/** The day's head, and how far below its middle its lowest point is at each angle it can roll to. */
+/** The day's head, and its shape for the physics. */
 async function head(id) {
   const [g, arm] = await Promise.all([ASSETS.glb(`heads/${id}.glb`), ASSETS.tex(`heads/${id}_arm.webp`, { aniso: 8 })]), mesh = new T.Group(); mesh.add(g.scene); mesh.updateMatrixWorld(true);
-  const N = 360, low = new Float32Array(N), v = new T.Vector3();
+  const at = [], v = new T.Vector3();
   g.scene.traverse(o => { if (!o.isMesh) return; o.castShadow = o.receiveShadow = true; Object.assign(o.material, { aoMap: arm, roughnessMap: arm, roughness: 1, metalness: stuff(id)[1] }); if (!STUFF[id]) o.material.color.setRGB(.78, .78, .78); /* white marble in full sun burns out */ o.material.aoMapIntensity = .8; const p = o.geometry.attributes.position;
-    for (let i = 0; i < p.count; i += 2) { v.fromBufferAttribute(p, i).applyMatrix4(o.matrixWorld); for (let k = 0; k < N; k += 4) { const a = k / N * 2 * Math.PI; low[k] = Math.max(low[k], v.z * Math.sin(a) - v.y * Math.cos(a)); } } });
-  for (let k = 0; k < N; k++) { const a = k & ~3, t = (k - a) / 4; if (t) low[k] = low[a] * (1 - t) + low[(a + 4) % N] * t; }
-  return { mesh, reach: a => { const k = (a / (2 * Math.PI) % 1 + 1) % 1 * N, i = k | 0; return low[i] + (low[(i + 1) % N] - low[i]) * (k - i); } };
+    for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i).applyMatrix4(o.matrixWorld); at.push(v.x, v.y, v.z); } });
+  const hull = hullOf(at); mesh.position.set(...hull.centre).negate(); return { mesh, hull };
 }
 /** What stays behind when the head snaps off: the shoulders, on a base with a brass plate. The origin is on the floor under the front edge of the neck. */
 async function pedestal({ id, name }) {
@@ -362,7 +369,7 @@ function createRunner(scene, onStep) {
     if (cur) cur.fadeOut(fade); cur = a; curName = name; lastT = a.time;
   };
   return {
-    group, jumpLead: 0.5, info: () => info, bone: n => group.getObjectByName(n),
+    group, jumpLead: 0.7, info: () => info, bone: n => group.getObjectByName(n),
     /** Which vehicle he sits in: each has its own grip. */
     set seat(name) { seat = name; }, set mode(m) { if (m === mode) return; mode = m; one = null; play("run", 0); mixer && mixer.update(0); }, get mode() { return mode; },
     async load() {
@@ -380,7 +387,9 @@ function createRunner(scene, onStep) {
     update(dt, v) {
       if (!mixer) return;
       const m = info[curName];
-      if (cur && m && m.speed > 0.5) cur.timeScale = clamp(v / m.speed, 0.55, 1.6); else if (mode === "swim") cur.timeScale = 0.6 + v * 0.35;
+      if (cur && m && m.speed > 0.5) { cur.timeScale = clamp(v / m.speed, 0.55, 1.6);
+        if (curName === "jump") cur.timeScale += (.8 - cur.timeScale) * clamp((cur.time - .44) / .08, 0, 1) * clamp((1.14 - cur.time) / .06, 0, 1); }   // off the ground he falls like anyone else, however fast he was running
+      else if (mode === "swim") cur.timeScale = 0.6 + v * 0.35;
       mixer.update(dt);
       if (mode === "swim" && curName === "swim" && dt) for (const [b, q] of elbows) b.quaternion.slerp(q, .7);   // a long, straight reach: a folded arm hides his face
       if (one && cur.time >= one.end) { const b = one.back; one = null; play(b, 0.18); }
@@ -441,19 +450,19 @@ function createDust(scene, N = 160) {
 }
 
 /** Clods and stones kicked up by the boulder and by his boots: thrown, spun, bounced, left behind. */
-function createChips(scene, N = 90) {
-  const geo = new T.SphereGeometry(1, 6, 5), p = geo.attributes.position;
-  for (let i = 0; i < p.count; i++) { const h = Math.sin(p.getX(i) * 9 + p.getY(i) * 7 + p.getZ(i) * 11) * .28 + 1; p.setXYZ(i, p.getX(i) * h, p.getY(i) * h * .7, p.getZ(i) * h * .85); }
+function createChips(scene, N = 90, shard) {
+  const geo = shard ? new T.BoxGeometry(...shard) : new T.SphereGeometry(1, 6, 5), p = geo.attributes.position;
+  if (!shard) for (let i = 0; i < p.count; i++) { const h = Math.sin(p.getX(i) * 9 + p.getY(i) * 7 + p.getZ(i) * 11) * .28 + 1; p.setXYZ(i, p.getX(i) * h, p.getY(i) * h * .7, p.getZ(i) * h * .85); }
   geo.computeVertexNormals();
   const mesh = new T.InstancedMesh(geo, new T.MeshStandardMaterial({ color: 0x4a3423, roughness: 1 }), N), o = new T.Object3D(), list = [];
   mesh.castShadow = mesh.receiveShadow = true; mesh.frustumCulled = false; o.scale.setScalar(0); o.updateMatrix(); for (let i = 0; i < N; i++) mesh.setMatrixAt(i, o.matrix); scene.add(mesh);
   let k = 0;
   return { mesh,
     colour(c) { mesh.material.color.set(c); },
-    throwUp(x, y, z, v, size = 1) { list[k++ % N] = { x, y, z, vx: (Math.random() - .5) * 2.4, vy: 1 + Math.random() * v * .5, vz: v * (.3 + Math.random() * .6), s: (.012 + Math.random() ** 2 * .05) * size, r: Math.random() * 6, w: Math.random() * 20 }; },
+    throwUp(x, y, z, v, size = 1) { list[k++ % N] = { x, y, z, vx: (Math.random() - .5) * 2.4, vy: 1 + Math.random() * v * .5, vz: v * (.3 + Math.random() * .6), s: shard ? .6 + Math.random() * .7 : (.012 + Math.random() ** 2 * .05) * size, r: Math.random() * 6, w: Math.random() * 20 }; },
     update(dt) {
       list.forEach((c, i) => { c.vy -= 9.81 * dt; c.x += c.vx * dt; c.y += c.vy * dt; c.z += c.vz * dt; c.r += c.w * dt;
-        const g = heightAt(c.x, c.z) + c.s * .5; if (c.y < g) { c.y = g; c.vy = Math.abs(c.vy) * .3; c.vx *= .5; c.vz *= .5; c.w *= .4; }
+        const g = heightAt(c.x, c.z) + c.s * (shard ? .06 : .5); if (c.y < g) { c.y = g; c.vy = Math.abs(c.vy) * .3; c.vx *= .5; c.vz *= .5; c.w *= .4; }
         o.position.set(c.x, c.y, c.z); o.rotation.set(c.r, c.r * .7, i); o.scale.setScalar(c.s); o.updateMatrix(); mesh.setMatrixAt(i, o.matrix); });
       mesh.instanceMatrix.needsUpdate = true;
     }

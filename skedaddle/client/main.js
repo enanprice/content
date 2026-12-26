@@ -440,7 +440,7 @@ function shareText(run) {
 async function showResults(run) {
   setState(S.RESULTS);
   input.blur();                                   // let the phone keyboard go
-  audio.grindStop();
+  audio.grindStop(); audio.music("menu");
   showPlay(false);
   if (frames > 900 && dropped < frames * .01 && scene.easy) scene.easy();   // not one slow patch: it can take a sharper picture
   frames = dropped = 0;
@@ -733,7 +733,7 @@ async function tour() {
   audio.grindStop();
   await scene.crush();
   await sleep(900);
-  scene.clearFade(); showPlay(false);
+  scene.clearFade(); showPlay(false); audio.music("menu");
   await loadSession();
 }
 

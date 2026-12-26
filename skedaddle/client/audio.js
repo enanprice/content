@@ -24,7 +24,7 @@ export function createAudio() {
   let ctx = null, master = null, unlocked = false;
   let wantOn = store.get(MUTE_KEY) !== "1";
   const buffers = {};
-  let noise = null, grind = null;
+  let noise = null, grind = null, tune = null, mood = "menu";
 
   function init() {
     if (ctx) return ctx;
@@ -56,6 +56,23 @@ export function createAudio() {
     const src = ctx.createBufferSource(), g = ctx.createGain(); src.buffer = b; src.loop = true; src.loopStart = list[name].loopStart || 0; src.loopEnd = list[name].loopEnd || 0; g.gain.value = 0; src.connect(g).connect(master); src.start();
     return { src, g, vol: list[name].suggestedGain, stop() { g.gain.setTargetAtTime(0, ctx.currentTime, 0.3); setTimeout(() => { try { src.stop(); } catch { /* already */ } }, 1500); } };
   }
+  // ---- the music: the caper tune, and strings and drums at exactly the same pace that rise as the head closes in ----
+  const LEVEL = { menu: .16, chase: .30 }, HUSH = { menu: 900, chase: 16000 };
+  function music(next = mood) {
+    mood = next; if (!on() || !LEVEL[mood]) return;
+    if (!tune) {
+      const caper = loop("music_caper"), danger = caper && loop("music_danger"); if (!danger) { if (caper) caper.stop(); return; }   // still on its way
+      const f = ctx.createBiquadFilter(); f.type = "lowpass"; f.frequency.value = HUSH.menu; caper.g.disconnect(); caper.g.connect(f).connect(master); tune = { caper, danger, f };
+    }
+    const t = ctx.currentTime; tune.caper.g.gain.setTargetAtTime(LEVEL[mood], t, .5); tune.f.frequency.setTargetAtTime(HUSH[mood], t, .35); if (mood !== "chase") tune.danger.g.gain.setTargetAtTime(0, t, .4);
+  }
+  /** Caught: it winds down like a record with a thumb on it. */
+  function scratch() {
+    mood = "off"; if (!tune) return; const t = ctx.currentTime;
+    for (const s of [tune.caper, tune.danger]) { s.src.playbackRate.setTargetAtTime(.3, t, .22); s.g.gain.setTargetAtTime(0, t + .15, .2); s.src.stop(t + 1.6); } tune = null;
+  }
+  addEventListener("visibilitychange", () => { if (ctx && unlocked) document.hidden ? ctx.suspend() : ctx.resume(); });   // nobody wants a tune from a tab they can't see
+
   function playFile(name, vol = 1, rate = 0.95 + Math.random() * 0.1) {
     const takes = buffers[name]; if (!takes || !takes.length) return false;
     const b = takes[Math.floor(Math.random() * takes.length)]; vol *= list[name].suggestedGain;
@@ -105,18 +122,20 @@ export function createAudio() {
       if (unlocked) return;
       unlocked = true;
       if (init() && ctx.state === "suspended") ctx.resume();
-      applyGain();
+      applyGain(); music();
     },
     toggle() {
       wantOn = !(wantOn && unlocked);
       if (!unlocked) { unlocked = true; init(); if (ctx && ctx.state === "suspended") ctx.resume(); }
       store.set(MUTE_KEY, wantOn ? "0" : "1");
-      applyGain();
+      applyGain(); music();
       if (!wantOn) { this.grindStop(); if (bed) { bed.stop(); bed = null; } }
       return wantOn;
     },
     /** The takes every run needs; each zone's own sounds load when it comes up. */
-    preload() { return load([...new Set([...Object.values(CUES).flat(), "boulder_roll"])]); },
+    async preload() { await load([...new Set([...Object.values(CUES).flat(), "boulder_roll"])]); await load(["music_caper", "music_danger"]); music(); },
+    /** "menu": soft, as if from the next room. "chase": in the room with you. */
+    music,
     /** Cross-fade to a zone's ambience. */
     async zone(id) {
       const [name, floor] = BEDS[id] || BEDS.dino; surface = floor;
@@ -127,6 +146,7 @@ export function createAudio() {
       bed = loop(name); if (bed) { bed.name = name; bed.g.gain.setTargetAtTime(bed.vol, ctx.currentTime, 0.8); }
     },
     play(name, arg) {
+      if (name === "crush") scratch();
       if (!on()) return;
       const takes = name === "step" ? ["step_" + surface] : CUES[name] || [];
       if (takes.map(n => playFile(n, name === "step" ? arg || 1 : name === "thud" ? .12 + arg * .5 : 1)).some(Boolean)) return;
@@ -134,6 +154,7 @@ export function createAudio() {
     },
     /** The head: a recorded stone roll that swells as it closes in. */
     grindStart() {
+      music("chase");
       if (!on() || grind) return;
       const roll = loop("boulder_roll"); if (roll) { grind = { roll }; return; }
       const src = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain();
@@ -151,13 +172,14 @@ export function createAudio() {
     /** k: 0 (walls wide open) to 1 (touching). */
     grindSet(k, frantic) {
       if (!grind) return;
-      const t = ctx.currentTime;
+      const t = ctx.currentTime; if (tune) tune.danger.g.gain.setTargetAtTime(.38 * k * k, t, .25);
       if (grind.roll) { grind.roll.g.gain.setTargetAtTime(grind.roll.vol * (0.22 + 1.1 * k * k), t, 0.08); grind.roll.src.playbackRate.setTargetAtTime(0.85 + k * 0.3, t, 0.1); return; }
       grind.f.frequency.setTargetAtTime(140 + k * k * (frantic ? 700 : 520), t, 0.05);
       grind.hum.frequency.setTargetAtTime(38 + k * (frantic ? 60 : 40), t, 0.05);
       if (grind.src.playbackRate) grind.src.playbackRate.setTargetAtTime(1 + k * 0.6, t, 0.05);
     },
     grindStop() {
+      if (tune) tune.danger.g.gain.setTargetAtTime(0, ctx.currentTime, .4);
       if (!grind) return;
       const { roll, src, g, hum } = grind; grind = null;
       if (roll) return roll.stop();

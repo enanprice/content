@@ -14,7 +14,8 @@ const POSE = { buggy: "jeep", trolley: "cart", flyer: "plane" };
 
 export function createRide(scene) {
   const loaded = new Map(), body = new T.Group(), hip = new T.Vector3();
-  let now = null, spec = null, y = 0, pitch = 0, roll = 0, spin = 0, sitY = null;
+  let now = null, spec = null, y = 0, vy = 0, pitch = 0, vp = 0, roll = 0, spin = 0, sitY = null;
+  const road = z => Math.sin(z * 1.31) * .6 + Math.sin(z * 2.9 + 1) * .3 + Math.sin(z * 5.3) * .16;   // bumps, in the same place each time he crosses them
   scene.add(body);
   const load = async name => {
     if (!name || name === "swim" || loaded.has(name)) return;
@@ -40,12 +41,17 @@ export function createRide(scene) {
       if (now) body.add(now.g);
     },
     show(on) { body.visible = on; }, get wheels() { return Boolean(now); }, get flies() { return Boolean(now) && spec === RIDES.flyer; },
-    update(dt, v, t) {
+    kick(k) { vy += k * .5; vp -= k * .12; },   // the floor jumps when the head lands
+    /** z: how far along he is. push: how fast he's speeding up. */
+    update(dt, v, z, push) {
       if (!now) return;
       spin += v * dt;
       for (const p of now.parts) if (/^prop/.test(p.name)) p.rotation.z += dt * (8 + v * 4); else p.rotation.x = spin / now.info.wheelRadius;
-      const k = Math.min(1, v / 8) * spec.bounce;
-      y = (Math.abs(Math.sin(t * 9.1)) * 0.03 + Math.sin(t * 23) * 0.008) * k; pitch = (Math.sin(t * 7.3) * 0.014 + Math.sin(t * 17) * 0.006) * k; roll = Math.sin(t * 5.1) * 0.012 * k;
+      // On its springs: each axle follows the road, the body lags and settles, squats when it pulls away and dips when it slows.
+      const f = road(z + .9), r = road(z - .9), a = .02 * spec.bounce, n = Math.max(1, Math.ceil(dt * 120)), h = dt / n;
+      for (let i = 0; i < n; i++) { vy += (((f + r) * a - y) * 170 - vy * 9) * h; y += vy * h; vp += (((r - f) * a * .55 - push * .005 - pitch) * 120 - vp * 8) * h; pitch += vp * h; }
+      roll = Math.sin(z * .83) * .008 * spec.bounce;
+      for (const p of now.parts) if (!/^prop/.test(p.name)) p.position.y = (p.userData.y ??= p.position.y) - y + pitch * p.position.z;   // the wheels stay on the ground while the body moves
     },
     /** Put the vehicle on the ground under him, and him in its seat. */
     place(x, z, him, st) {

@@ -74,8 +74,11 @@ Taken in the game itself.
 ## Lettering (fonts/)
 - Bowlby One by Vernon Adams and Archivo by Omnibus-Type, SIL Open Font License 1.1.
 
+## Music (sfx/music_*.mp3)
+- Written for this game (scripts/make-music.py), played with the FluidR3 GM soundfont by Frank Wen, MIT licence.
+
 ## Sounds (sfx/*.mp3)
-All CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), licence read from each archive.org item. Author: USC Cinema / Sunset Editorial sound effects collection, digitised by Craig Smith (USC); individual recordists not named. All files trimmed, filtered, level-matched and encoded to MP3, plus the edits listed.
+All CC0 1.0 except the music above (https://creativecommons.org/publicdomain/zero/1.0/), licence read from each archive.org item. Author: USC Cinema / Sunset Editorial sound effects collection, digitised by Craig Smith (USC); individual recordists not named. All files trimmed, filtered, level-matched and encoded to MP3, plus the edits listed.
 - boulder_roll.mp3: "G43-08-Large Rock Rolls Down Hill", https://archive.org/details/GOLD_TAPE_43_Seismic_Effects; "G43-02-Thunderous Rockslide", https://archive.org/details/GOLD_TAPE_43_Seismic_Effects; "NATDAval_Boulders crashing down mountain [two speeds]_CS_USC", https://archive.org/details/SSE_Library_NATURAL_DISASTER. Changed: layered, slowed, filtered, evened out, looped.
 - boulder_impact_1.mp3, boulder_impact_2.mp3: "ROCKCrsh_Heavy stone falling onto stone_CS_USC", https://archive.org/details/SSE_Library_ROCKS; "NATDAval_Boulders fall down mountain and crash explosively_CS_USC", https://archive.org/details/SSE_Library_NATURAL_DISASTER; "NATDAval_Rocks falling_CS_USC", https://archive.org/details/SSE_Library_NATURAL_DISASTER; "DIRTMvmt_Falling rock & dirt debris_CS_USC", https://archive.org/details/SSE_Library_DIRT_SAND. Changed: layered, slowed.
 - crush.mp3: "ROCKCrsh_Heavy stone falling onto stone_CS_USC", https://archive.org/details/SSE_Library_ROCKS; "NATDAval_Boulders fall down mountain and crash explosively_CS_USC", https://archive.org/details/SSE_Library_NATURAL_DISASTER; "NATDAval_Rocks falling_CS_USC", https://archive.org/details/SSE_Library_NATURAL_DISASTER; "DIRTMvmt_Falling rock & dirt debris_CS_USC", https://archive.org/details/SSE_Library_DIRT_SAND. Changed: layered, slowed.

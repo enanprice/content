@@ -1,20 +1,20 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { rollHead, spring, createPacer, createGovernor } from "../client/motion.js";
+import { hullOf, newHead, stepHead, spring, createPacer, createGovernor } from "../client/motion.js";
 
-const egg = a => 1.6 + .28 * Math.cos(a) + .12 * Math.cos(2 * a + 1);
-const fresh = () => ({ roll: 0, c: egg(0), vy: 0, w: 0, tilt: 0, tv: 0, air: false, rest: egg(0) });
-const run = (fps, secs = 8, v = 6.8) => { const b = fresh(); let top = 0, low = 9, hits = 0; for (let i = 0; i < fps * secs; i++) { if (rollHead(b, v / fps, 1 / fps, egg) > 1.6) hits++; top = Math.max(top, b.c); low = Math.min(low, b.c - egg(b.roll)); } return { b, top, low, hits }; };
+// A rough head: taller than it's wide, a jutting nose and a flat neck.
+const shape = []; for (let i = 0; i < 3000; i++) { const y = 1 - 2 * (i + .5) / 3000, r = Math.sqrt(1 - y * y), a = i * 2.4; shape.push(1.1 * r * Math.cos(a), Math.max(-1.35, 1.65 * y), 1.35 * r * Math.sin(a) + (Math.abs(y) < .12 && Math.abs(Math.cos(a)) < .2 && Math.sin(a) > 0 ? .25 : 0)); }
+const hull = hullOf(shape), low = b => Math.min(...hull.pts.map(a => b.p[1] + b.m[3] * a[0] + b.m[4] * a[1] + b.m[5] * a[2]));
+const roll = (fps, v, secs = 12) => { const b = newHead(hull); let turns = 0, sunk = 0, hits = 0, off = 0; for (let i = 0; i < fps * secs; i++) { if (stepHead(b, hull, v / fps, 1 / fps, { g: 13 }) > 1.6) hits++; turns += b.w[0] / fps / 6.283; if (i > fps * 2) { sunk = Math.min(sunk, low(b)); off = Math.max(off, Math.abs(b.p[2]), Math.abs(b.p[0])); } } return { b, turns, sunk, hits, off }; };
 
-test("the head rolls the same at 30, 60 and 120 frames a second", () => {
-  const [a, b, c] = [30, 60, 120].map(f => run(f));
-  for (const o of [a, c]) assert.ok(Math.abs(o.b.roll - b.b.roll) < .05, `${o.b.roll} against ${b.b.roll}`);
+test("the head rolls because it grips: about one turn for every length of its outline, at any speed and frame rate", () => {
+  for (const v of [2.7, 6.8, 15]) for (const fps of [30, 60, 120]) { const o = roll(fps, v), fair = v * 12 / (6.283 * hull.size); assert.ok(o.turns > fair * .8 && o.turns < fair * 1.15, `${v} m/s at ${fps}: ${o.turns} turns, not ${fair}`); }
 });
-test("it never sinks into the floor, lumps up and down, and settles when it stops", () => {
-  const { b, top, low } = run(60);
-  assert.ok(low > -1e-6); assert.ok(top > 1.8);
-  for (let i = 0; i < 180; i++) rollHead(b, 0, 1 / 60, egg);
-  assert.ok(!b.air); assert.ok(Math.abs(b.tilt) < .002); assert.equal(rollHead(b, 0, 1 / 60, egg), 0);
+test("it stays on the floor and on course, and thumps as it goes over", () => { const o = roll(60, 6.8); assert.ok(o.sunk > -.02, `${o.sunk}`); assert.ok(o.off < .6, `${o.off}`); assert.ok(o.hits > 5); });
+test("left alone it rocks to a stop", () => { const { b } = roll(60, 6.8); for (let i = 0; i < 600; i++) stepHead(b, hull, 0, 1 / 60, { g: 13 }); assert.ok(Math.hypot(...b.w) < .15, `${b.w}`); assert.ok(Math.abs(low(b)) < .02); });
+test("pulled off its plinth it falls to the floor", () => {
+  const b = newHead(hull, 1.4); let edge = .8, hardest = 0; for (let i = 0; i < 180; i++) { const d = Math.min(6, i * .08) / 60; hardest = Math.max(hardest, stepHead(b, hull, d, 1 / 60, { g: 13, push: i < 36 ? 9 : 0, stand: 1.4, edge })); edge -= d; }
+  assert.ok(hardest > 3, `${hardest}`); assert.ok(b.p[1] < 2.3 && b.p.every(Number.isFinite));
 });
 test("a knock to the camera dies away", () => { const s = { y: 0, v: 1 }; for (let i = 0; i < 40; i++) spring(s, 1 / 60); assert.ok(Math.abs(s.y) < .001); });
 test("the pacer evens out frames without losing time", () => {
