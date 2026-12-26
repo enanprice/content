@@ -7,25 +7,37 @@
     "category": "everyday life",
     "question": "A vehicle with wheels",
     "answers": [
-      "car",
+      [
+        "car",
+        "land rover",
+        "sports car",
+        "race car"
+      ],
       [
         "bus",
-        "coach"
+        "coach",
+        "double decker bus"
       ],
       [
         "bike",
-        "bicycle"
+        "bicycle",
+        "push bike"
       ],
       [
         "lorry",
-        "truck"
+        "truck",
+        "articulated lorry"
       ],
       "van",
       [
         "motorbike",
         "motorcycle"
       ],
-      "train",
+      [
+        "train",
+        "steam train",
+        "tube"
+      ],
       [
         "scooter",
         "moped",
@@ -84,7 +96,10 @@
         "cart",
         "horse and cart"
       ],
-      "carriage",
+      [
+        "carriage",
+        "horse drawn carriage"
+      ],
       [
         "rickshaw",
         "tuk tuk",
@@ -92,7 +107,8 @@
       ],
       [
         "digger",
-        "excavator"
+        "excavator",
+        "jcb"
       ],
       [
         "forklift",
@@ -118,7 +134,8 @@
       ],
       [
         "pickup truck",
-        "pick-up truck"
+        "pick-up truck",
+        "pickup"
       ],
       "trolley",
       "trailer",
@@ -165,7 +182,9 @@
       "trolleybus",
       "convertible",
       "recumbent",
-      "balance bike"
+      "balance bike",
+      "Shopping trolley",
+      "Cement mixer"
     ],
     "reject": [
       "boat",
@@ -204,7 +223,10 @@
         "Green pen",
         "Handwriting pen",
         "Erasable pen",
-        "Click pen"
+        "Click pen",
+        "pen lid",
+        "berol",
+        "bic"
       ],
       [
         "Felt tips",
@@ -364,7 +386,9 @@
         "Fidget spinner"
       ],
       "Mini whiteboard",
-      "Dice"
+      "Dice",
+      "Maths set",
+      "Stickers"
     ],
     "reject": [
       "Pencil",
@@ -398,24 +422,39 @@
         "milk",
         "semi-skimmed milk",
         "skimmed milk",
-        "whole milk"
+        "whole milk",
+        "chocolate milk",
+        "goats milk",
+        "semi skimmed",
+        "cows milk"
       ],
       [
         "cheese",
         "cheddar",
-        "mozzarella"
+        "mozzarella",
+        "cheese string",
+        "goats cheese",
+        "philadelphia",
+        "blue cheese"
       ],
-      "butter",
+      [
+        "butter",
+        "lurpak"
+      ],
       [
         "yoghurt",
         "yogurt",
-        "greek yoghurt"
+        "greek yoghurt",
+        "petit filous",
+        "frube"
       ],
       [
         "cream",
         "double cream",
         "single cream",
-        "whipped cream"
+        "whipped cream",
+        "squirty cream",
+        "whipping cream"
       ],
       "ice cream",
       "custard",
@@ -442,7 +481,10 @@
         "powdered milk",
         "milk powder"
       ],
-      "whey",
+      [
+        "whey",
+        "whey protein"
+      ],
       "gelato",
       [
         "frozen yoghurt",
@@ -466,7 +508,9 @@
       "custard tart",
       "dulce de leche",
       "casein",
-      "labneh"
+      "labneh",
+      "Yakult",
+      "Rice pudding"
     ],
     "reject": [
       "eggs",
@@ -494,9 +538,16 @@
       [
         "swing",
         "swings",
-        "tyre swing"
+        "tyre swing",
+        "baby swing",
+        "tyres"
       ],
-      "slide",
+      [
+        "slide",
+        "death slide",
+        "helter skelter",
+        "chute"
+      ],
       [
         "seesaw",
         "see-saw",
@@ -512,7 +563,10 @@
         "climbing frame",
         "jungle gym"
       ],
-      "monkey bars",
+      [
+        "monkey bars",
+        "bars"
+      ],
       [
         "sandpit",
         "sand pit",
@@ -534,7 +588,10 @@
         "springer",
         "rocker",
         "bouncy animal",
-        "spring rocker"
+        "spring rocker",
+        "rocking horse",
+        "horse",
+        "springy horse"
       ],
       "trampoline",
       [
@@ -545,7 +602,8 @@
       [
         "fireman's pole",
         "firemans pole",
-        "pole"
+        "pole",
+        "fire pole"
       ],
       [
         "balance beam",
@@ -579,15 +637,23 @@
       [
         "goalposts",
         "goal",
-        "goals"
+        "goals",
+        "football goal"
       ],
       [
         "basketball hoop",
         "hoop"
       ],
       "witch's hat",
-      "rope swing",
-      "splash pad"
+      [
+        "rope swing",
+        "rope",
+        "climbing rope"
+      ],
+      "splash pad",
+      "Parallel bars",
+      "Wobble board",
+      "Skate ramp"
     ],
     "reject": [
       "bench",
@@ -619,14 +685,19 @@
       ],
       [
         "brown bear",
-        "brown"
+        "brown",
+        "european brown",
+        "russian"
       ],
       [
         "black bear",
         "american black bear",
         "black",
         "asian black bear",
-        "moon bear"
+        "moon bear",
+        "american",
+        "asiatic",
+        "himalayan"
       ],
       [
         "panda",
@@ -654,7 +725,8 @@
         "kermode bear"
       ],
       "cave bear",
-      "honey bear"
+      "honey bear",
+      "Short-faced"
     ],
     "reject": [
       "koala",
@@ -689,7 +761,8 @@
       "Egypt",
       [
         "United Arab Emirates",
-        "UAE"
+        "UAE",
+        "emirates"
       ],
       "Qatar",
       [
@@ -736,12 +809,20 @@
         "napoletana",
         "napolitana",
         "marinara",
-        "neapolitan"
+        "neapolitan",
+        "tomato and mascarpone",
+        "red",
+        "passata",
+        "pomodoro",
+        "sun dried tomato"
       ],
       [
         "bolognese",
         "ragu",
-        "bolognaise"
+        "bolognaise",
+        "lasagne",
+        "spag bol",
+        "spaghetti bolognese"
       ],
       [
         "pesto",
@@ -751,7 +832,8 @@
       "carbonara",
       [
         "arrabbiata",
-        "arrabiata"
+        "arrabiata",
+        "chilli"
       ],
       "alfredo",
       [
@@ -759,7 +841,8 @@
         "cheesy",
         "four cheese",
         "mac and cheese",
-        "quattro formaggi"
+        "quattro formaggi",
+        "macaroni cheese"
       ],
       "puttanesca",
       "cacio e pepe",
@@ -783,7 +866,10 @@
         "cream",
         "creamy"
       ],
-      "mushroom",
+      [
+        "mushroom",
+        "creamy mushroom"
+      ],
       [
         "vongole",
         "clam",
@@ -793,9 +879,17 @@
         "tomato and basil",
         "basil"
       ],
-      "garlic",
+      [
+        "garlic",
+        "garlic butter",
+        "creamy garlic",
+        "roasted garlic"
+      ],
       "meat",
-      "butter",
+      [
+        "butter",
+        "burro"
+      ],
       "nduja",
       "primavera",
       [
@@ -808,7 +902,21 @@
       "creamy tomato",
       "sausage",
       "genovese",
-      "gricia"
+      "gricia",
+      [
+        "Pink sauce",
+        "Pink"
+      ],
+      "Dolmio",
+      "Loyd Grossman",
+      "Homepride",
+      "Sacla",
+      "Mascarpone",
+      "Seafood",
+      "Roasted vegetable",
+      "Olive oil",
+      "Lemon",
+      "Meatball"
     ],
     "reject": [
       "ketchup",
@@ -837,7 +945,8 @@
       [
         "Costa",
         "Costa Coffee",
-        "Costa Express"
+        "Costa Express",
+        "cafe costa"
       ],
       "Starbucks",
       [
@@ -868,7 +977,8 @@
         "Coffee#1",
         "Coffee Number One",
         "Coffee 1",
-        "Coffee No 1"
+        "Coffee No 1",
+        "coffee number 1"
       ],
       [
         "Esquires",
@@ -961,7 +1071,13 @@
         "WatchHouse"
       ],
       "Origin Coffee",
-      "Butlers Chocolate Cafe"
+      "Butlers Chocolate Cafe",
+      [
+        "BB's Coffee and Muffins",
+        "BB's",
+        "BBs"
+      ],
+      "200 Degrees"
     ],
     "reject": [
       "Nescafé",
@@ -1127,7 +1243,10 @@
         "Exakta",
         "Ihagee"
       ],
-      "Bell & Howell"
+      "Bell & Howell",
+      "Tapo",
+      "VTech",
+      "Philips"
     ],
     "reject": [
       "Snapchat",
@@ -1155,7 +1274,9 @@
         "Shrek",
         "Shrek 2",
         "Shrek the Third",
-        "Shrek Forever After"
+        "Shrek Forever After",
+        "shrek 3",
+        "shrek 4"
       ],
       [
         "Kung Fu Panda",
@@ -1166,12 +1287,15 @@
       [
         "How to Train Your Dragon",
         "How to Train Your Dragon 2",
-        "The Hidden World"
+        "The Hidden World",
+        "how to train a dragon",
+        "httyd"
       ],
       [
         "Madagascar",
         "Madagascar 2",
-        "Madagascar 3"
+        "Madagascar 3",
+        "madagascar escape 2 africa"
       ],
       [
         "Puss in Boots",
@@ -1214,7 +1338,10 @@
         "Mr Peabody and Sherman",
         "Mr. Peabody & Sherman"
       ],
-      "Captain Underpants",
+      [
+        "Captain Underpants",
+        "captain underpants the first epic movie"
+      ],
       "Abominable",
       [
         "The Bad Guys",
@@ -1235,7 +1362,8 @@
       [
         "Wallace and Gromit",
         "Curse of the Were-Rabbit",
-        "The Curse of the Were-Rabbit"
+        "The Curse of the Were-Rabbit",
+        "wallace and gromit curse of the were rabbit"
       ],
       [
         "The Road to El Dorado",
@@ -1323,7 +1451,8 @@
         "Poison oak"
       ],
       [
-        "Poison sumac"
+        "Poison sumac",
+        "sumac"
       ],
       [
         "Laburnum"
@@ -1366,11 +1495,13 @@
         "Datura",
         "Jimsonweed",
         "Thornapple",
-        "Jimson weed"
+        "Jimson weed",
+        "devils trumpet"
       ],
       [
         "Autumn crocus",
-        "Colchicum"
+        "Colchicum",
+        "Crocus"
       ],
       [
         "Hyacinth"
@@ -1467,6 +1598,10 @@
       [
         "Sago palm",
         "Cycad"
+      ],
+      [
+        "Poppy",
+        "Opium poppy"
       ]
     ],
     "reject": [
@@ -1559,7 +1694,9 @@
         "Fire engine red",
         "Pillar box red",
         "Post box red",
-        "Letter box red"
+        "Letter box red",
+        "fire",
+        "fire truck"
       ],
       [
         "Poppy",
@@ -1643,7 +1780,12 @@
       "Fuchsia",
       "Copper red",
       "Pomegranate",
-      "Plum red"
+      "Plum red",
+      "Rouge",
+      [
+        "Cadmium red",
+        "Cadmium"
+      ]
     ],
     "reject": [
       "Red",
@@ -1678,7 +1820,10 @@
         "COD 4",
         "COD4",
         "MW",
-        "MW1"
+        "MW1",
+        "call of duty 4",
+        "4",
+        "cod mw2"
       ],
       [
         "Black Ops",
@@ -1708,22 +1853,32 @@
       "Vanguard",
       [
         "Ghosts",
-        "Call of Duty: Ghosts"
+        "Call of Duty: Ghosts",
+        "cod ghosts"
       ],
       "Advanced Warfare",
       "Infinite Warfare",
       [
         "WWII",
         "WW2",
-        "Call of Duty: WWII"
+        "Call of Duty: WWII",
+        "world war 2",
+        "cod ww2"
       ],
       [
         "Call of Duty Mobile",
         "Mobile",
-        "CODM"
+        "CODM",
+        "cod mobile"
       ],
-      "Call of Duty 2",
-      "Call of Duty 3",
+      [
+        "Call of Duty 2",
+        "2"
+      ],
+      [
+        "Call of Duty 3",
+        "3"
+      ],
       [
         "Call of Duty",
         "Call of Duty 1"
@@ -1746,7 +1901,8 @@
       [
         "Call of Duty Online",
         "Online"
-      ]
+      ],
+      "Modern Warfare Remastered"
     ],
     "reject": [
       "Battlefield",
@@ -1774,18 +1930,29 @@
     "question": "A character in KPop Demon Hunters",
     "answers": [
       "Rumi",
-      "Mira",
-      "Zoey",
-      "Jinu",
+      [
+        "Mira",
+        "meera"
+      ],
+      [
+        "Zoey",
+        "zoi"
+      ],
+      [
+        "Jinu",
+        "jinoo"
+      ],
       "Celine",
       [
         "Gwi-Ma",
-        "Gwima"
+        "Gwima",
+        "demon king"
       ],
       "Bobby",
       [
         "Healer Han",
-        "Han"
+        "Han",
+        "dr han"
       ],
       [
         "Romance",
@@ -1797,7 +1964,8 @@
       ],
       [
         "Abby",
-        "Abby Saja"
+        "Abby Saja",
+        "abs"
       ],
       [
         "Baby",
@@ -1806,12 +1974,14 @@
       [
         "Derpy",
         "Derpy the tiger",
-        "Tiger"
+        "Tiger",
+        "derpy tiger"
       ],
       [
         "Sussie",
         "Sussie the magpie",
-        "Magpie"
+        "Magpie",
+        "bird"
       ]
     ],
     "reject": [
@@ -1875,11 +2045,20 @@
       [
         "Joseph and the Amazing Technicolor Dreamcoat",
         "Joseph",
-        "Joseph and the Technicolour Dreamcoat"
+        "Joseph and the Technicolour Dreamcoat",
+        "technicolor dreamcoat",
+        "joseph and his amazing technicolour dreamcoat",
+        "joseph and his technicolour dreamcoat"
       ],
       "Evita",
-      "Jesus Christ Superstar",
-      "Starlight Express",
+      [
+        "Jesus Christ Superstar",
+        "superstar"
+      ],
+      [
+        "Starlight Express",
+        "starlight"
+      ],
       "School of Rock",
       [
         "Sunset Boulevard",
@@ -1946,7 +2125,9 @@
       [
         "Toronto Maple Leafs",
         "Maple Leafs",
-        "Toronto"
+        "Toronto",
+        "the leafs",
+        "leafs"
       ],
       [
         "Montreal Canadiens",
@@ -1996,7 +2177,9 @@
       [
         "Anaheim Ducks",
         "Ducks",
-        "Mighty Ducks"
+        "Mighty Ducks",
+        "mighty ducks of anaheim",
+        "anaheim mighty ducks"
       ],
       [
         "Los Angeles Kings",
@@ -2013,14 +2196,16 @@
       ],
       [
         "Florida Panthers",
-        "Panthers"
+        "Panthers",
+        "florida"
       ],
       [
         "Vegas Golden Knights",
         "Golden Knights",
         "Las Vegas Golden Knights",
         "Vegas",
-        "Las Vegas"
+        "Las Vegas",
+        "knights"
       ],
       [
         "Seattle Kraken",
@@ -2120,7 +2305,10 @@
       [
         "fennec",
         "fennick",
-        "fennic"
+        "fennic",
+        "desert fox",
+        "desert",
+        "fenech"
       ],
       [
         "grey",
@@ -2133,7 +2321,10 @@
       "kit",
       "swift",
       "cape",
-      "corsac",
+      [
+        "corsac",
+        "steppe"
+      ],
       [
         "sand",
         "ruppell's"
@@ -2168,7 +2359,6 @@
       "arctic",
       "black",
       "brown",
-      "desert",
       "wolf",
       "dingo",
       "coyote",
@@ -2255,7 +2445,8 @@
       ],
       [
         "bet",
-        "beth"
+        "beth",
+        "vet"
       ],
       [
         "gimel",
@@ -2290,7 +2481,8 @@
       ],
       [
         "kaf",
-        "kaph"
+        "kaph",
+        "chaf"
       ],
       [
         "lamed",
@@ -2306,7 +2498,9 @@
       [
         "pe",
         "pei",
-        "peh"
+        "peh",
+        "fe",
+        "pey"
       ],
       [
         "tsadi",
@@ -2317,7 +2511,8 @@
       [
         "qof",
         "kuf",
-        "qoph"
+        "qoph",
+        "kof"
       ],
       [
         "resh",

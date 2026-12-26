@@ -15,15 +15,23 @@
         "shallow frying",
         "pan fry",
         "air frying",
-        "air fry"
+        "air fry",
+        "air fryer",
+        "deep fat fry",
+        "shallow fry"
       ],
       [
         "boiling",
-        "boil"
+        "boil",
+        "hob",
+        "on the hob"
       ],
       [
         "baking",
-        "bake"
+        "bake",
+        "oven",
+        "oven bake",
+        "in the oven"
       ],
       [
         "roasting",
@@ -33,7 +41,8 @@
         "grilling",
         "grill",
         "broiling",
-        "broil"
+        "broil",
+        "chargrill"
       ],
       [
         "steaming",
@@ -71,11 +80,13 @@
       [
         "stir-frying",
         "stir fry",
-        "stir frying"
+        "stir frying",
+        "stir"
       ],
       [
         "slow cooking",
-        "slow cook"
+        "slow cook",
+        "slow cooker"
       ],
       [
         "smoking",
@@ -147,7 +158,12 @@
         "brown"
       ],
       "pickling",
-      "curing"
+      "curing",
+      [
+        "Open fire",
+        "Campfire",
+        "Fire"
+      ]
     ],
     "reject": [
       "chopping",
@@ -174,7 +190,8 @@
     "answers": [
       [
         "joyful",
-        "joyous"
+        "joyous",
+        "joy"
       ],
       "glad",
       [
@@ -187,7 +204,10 @@
         "content",
         "contented"
       ],
-      "jolly",
+      [
+        "jolly",
+        "jolly good"
+      ],
       "merry",
       "ecstatic",
       "elated",
@@ -215,7 +235,10 @@
       "chirpy",
       "positive",
       "tickled pink",
-      "on cloud nine",
+      [
+        "on cloud nine",
+        "cloud nine"
+      ],
       "gay",
       "lively",
       "exuberant",
@@ -253,7 +276,8 @@
       "wonderful",
       "fantastic",
       "fulfilled",
-      "blithe"
+      "blithe",
+      "Happy-go-lucky"
     ],
     "reject": [
       "sad",
@@ -281,7 +305,11 @@
         "Digestive",
         "Chocolate digestive",
         "Caramel digestive",
-        "McVitie's Digestive"
+        "McVitie's Digestive",
+        "milk chocolate digestive",
+        "choc digestive",
+        "dark chocolate digestive",
+        "chocolate"
       ],
       [
         "Hobnob",
@@ -308,7 +336,12 @@
       [
         "Chocolate chip cookie",
         "Cookie",
-        "Choc chip cookie"
+        "Choc chip cookie",
+        "chocolate chip",
+        "maryland cookies",
+        "cookies",
+        "double chocolate",
+        "white chocolate"
       ],
       "Jaffa Cake",
       "Penguin",
@@ -325,7 +358,8 @@
       "Malted milk",
       [
         "Pink wafer",
-        "Wafer"
+        "Wafer",
+        "pink panther"
       ],
       "Nice",
       "Fig roll",
@@ -342,7 +376,8 @@
       ],
       [
         "Tunnock's Caramel Wafer",
-        "Caramel wafer"
+        "Caramel wafer",
+        "tunnocks"
       ],
       "Breakaway",
       [
@@ -351,7 +386,8 @@
       ],
       [
         "Shortcake",
-        "Fruit shortcake"
+        "Fruit shortcake",
+        "fruit"
       ],
       "Lincoln",
       "Morning Coffee",
@@ -386,7 +422,8 @@
       [
         "Crunch Cream",
         "Fox's Crunch Cream",
-        "Golden Crunch Cream"
+        "Golden Crunch Cream",
+        "golden crunch"
       ],
       "Lemon puff",
       "Coconut ring",
@@ -485,7 +522,14 @@
       ],
       "Ratafia",
       "Cornish fairing",
-      "Bahlsen"
+      "Bahlsen",
+      "Gold bar",
+      "Iced ring",
+      "Belvita",
+      "Oatmeal",
+      "Sports",
+      "BN",
+      "Arrowroot"
     ],
     "reject": [
       "Cream cracker",
@@ -511,8 +555,16 @@
     "answers": [
       "canoe",
       "kayak",
-      "yacht",
-      "ferry",
+      [
+        "yacht",
+        "superyacht",
+        "super yacht",
+        "motor yacht"
+      ],
+      [
+        "ferry",
+        "passenger ferry"
+      ],
       [
         "cruise ship",
         "cruise liner",
@@ -530,12 +582,18 @@
         "sailboat",
         "sail boat"
       ],
-      "submarine",
+      [
+        "submarine",
+        "u-boat"
+      ],
       [
         "rowing boat",
         "rowboat"
       ],
-      "dinghy",
+      [
+        "dinghy",
+        "rubber dinghy"
+      ],
       [
         "barge",
         "canal boat",
@@ -560,7 +618,8 @@
       "raft",
       [
         "warship",
-        "battleship"
+        "battleship",
+        "naval ship"
       ],
       "aircraft carrier",
       "gondola",
@@ -574,7 +633,10 @@
         "oil tanker",
         "tanker"
       ],
-      "houseboat",
+      [
+        "houseboat",
+        "house"
+      ],
       [
         "steamboat",
         "steamer",
@@ -589,7 +651,9 @@
       "frigate",
       [
         "pedalo",
-        "pedal boat"
+        "pedal boat",
+        "paddle boat",
+        "swan pedalo"
       ],
       "punt",
       "galleon",
@@ -634,7 +698,24 @@
       "water taxi",
       "bumper boat",
       "swan boat",
-      "banger"
+      "banger",
+      [
+        "Gunboat",
+        "Gun boat"
+      ],
+      [
+        "Merchant ship",
+        "Merchant"
+      ],
+      "Pilot boat",
+      "Cog",
+      "Patrol boat",
+      "Research vessel",
+      "Slave ship",
+      [
+        "Passenger ship",
+        "Passenger"
+      ]
     ],
     "reject": [
       "car",
@@ -668,15 +749,22 @@
       "Wonder Woman",
       [
         "The Flash",
-        "Flash"
+        "Flash",
+        "barry allen"
       ],
       "Aquaman",
-      "Green Lantern",
+      [
+        "Green Lantern",
+        "hal jordan"
+      ],
       "Robin",
       "Cyborg",
       "Supergirl",
       "Batgirl",
-      "Green Arrow",
+      [
+        "Green Arrow",
+        "arrow"
+      ],
       "Nightwing",
       [
         "Shazam",
@@ -740,7 +828,11 @@
       "Animal Man",
       "Deadman",
       "Etrigan",
-      "Superwoman"
+      "Superwoman",
+      [
+        "Doctor Manhattan",
+        "Dr Manhattan"
+      ]
     ],
     "reject": [
       "Spider-Man",
@@ -781,7 +873,10 @@
       "Tunisia",
       "Libya",
       "Malta",
-      "Cyprus",
+      [
+        "Cyprus",
+        "north cyprus"
+      ],
       "Croatia",
       "Albania",
       "Montenegro",
@@ -843,13 +938,16 @@
         "4x4",
         "four by four",
         "off-roader",
-        "crossover"
+        "crossover",
+        "off road",
+        "sport utility vehicle"
       ],
       [
         "convertible",
         "cabriolet",
         "soft top",
-        "open top"
+        "open top",
+        "cabrio"
       ],
       "coupe",
       [
@@ -882,7 +980,8 @@
       [
         "city car",
         "supermini",
-        "microcar"
+        "microcar",
+        "smart car"
       ],
       [
         "minibus",
@@ -894,7 +993,10 @@
         "motorhome"
       ],
       "muscle car",
-      "station wagon",
+      [
+        "station wagon",
+        "wagon"
+      ],
       "hot rod",
       "jeep",
       "hot hatch",
@@ -908,7 +1010,9 @@
       ],
       "truck",
       "taxi",
-      "shooting brake"
+      "shooting brake",
+      "Compact",
+      "Hardtop"
     ],
     "reject": [
       "estate",
@@ -944,7 +1048,10 @@
       ],
       "Hollyoaks",
       "Doctors",
-      "Brookside",
+      [
+        "Brookside",
+        "brookside close"
+      ],
       "Crossroads",
       "River City",
       "Pobol y Cwm",
@@ -981,7 +1088,8 @@
       "Triangle",
       "London Bridge",
       "Machair",
-      "Brookie"
+      "Brookie",
+      "Echo Beach"
     ],
     "reject": [
       "Neighbours",
@@ -1012,7 +1120,9 @@
       [
         "USB",
         "USB-A",
-        "USB port"
+        "USB port",
+        "usb 2.0",
+        "usb3"
       ],
       [
         "USB-C",
@@ -1034,7 +1144,8 @@
         "Ethernet",
         "RJ45",
         "LAN",
-        "Network port"
+        "Network port",
+        "internet"
       ],
       "VGA",
       "DVI",
@@ -1052,7 +1163,9 @@
         "Aux",
         "Headphone port",
         "Audio port",
-        "Jack"
+        "Jack",
+        "phone jack",
+        "speaker"
       ],
       [
         "Microphone jack",
@@ -1065,7 +1178,8 @@
         "SD card",
         "Card reader",
         "SD slot",
-        "MicroSD"
+        "MicroSD",
+        "sd"
       ],
       [
         "PS/2",
@@ -1091,7 +1205,9 @@
         "Charging port",
         "DC jack",
         "Power socket",
-        "Barrel jack"
+        "Barrel jack",
+        "charge",
+        "charger"
       ],
       "eSATA",
       "SATA",
@@ -1126,6 +1242,10 @@
         "Composite",
         "S-Video",
         "RCA"
+      ],
+      [
+        "Microphone",
+        "Mic"
       ]
     ],
     "reject": [
@@ -1150,8 +1270,16 @@
     "category": "sport & games",
     "question": "A Grand Slam tennis tournament",
     "answers": [
-      "Wimbledon",
-      "US Open",
+      [
+        "Wimbledon",
+        "wimbledon championships",
+        "the championships"
+      ],
+      [
+        "US Open",
+        "american open",
+        "flushing meadows"
+      ],
       [
         "French Open",
         "Roland Garros"
@@ -1160,7 +1288,8 @@
         "Australian Open",
         "Aus Open",
         "Aussie Open",
-        "Australia Open"
+        "Australia Open",
+        "oz open"
       ]
     ],
     "reject": [
@@ -1192,7 +1321,8 @@
       ],
       [
         "Peeta Mellark",
-        "Peeta"
+        "Peeta",
+        "peter"
       ],
       [
         "Gale Hawthorne",
@@ -1209,13 +1339,15 @@
       ],
       [
         "Effie Trinket",
-        "Effie"
+        "Effie",
+        "trinket"
       ],
       "Rue",
       [
         "Coriolanus Snow",
         "President Snow",
-        "Snow"
+        "Snow",
+        "coriolanus"
       ],
       [
         "Finnick Odair",
@@ -1233,7 +1365,8 @@
       [
         "Alma Coin",
         "President Coin",
-        "Coin"
+        "Coin",
+        "president alma coin"
       ],
       [
         "Lucy Gray Baird",
@@ -1285,7 +1418,19 @@
       "Madge",
       "Coral",
       "Jessup",
-      "Reaper"
+      "Reaper",
+      "Gloss",
+      "Cashmere",
+      [
+        "Rory Hawthorne",
+        "Rory"
+      ],
+      [
+        "Mrs Everdeen",
+        "Katniss mum"
+      ],
+      "Darius",
+      "Brutus"
     ],
     "reject": [
       "Bella",
@@ -1343,12 +1488,16 @@
         "Golden poison frog",
         "Strawberry poison frog",
         "Blue poison dart frog",
-        "Poison frog"
+        "Poison frog",
+        "golden poison dart",
+        "blue"
       ],
       "Glass frog",
       [
         "Horned frog",
-        "Pacman frog"
+        "Pacman frog",
+        "horned",
+        "ornate horned"
       ],
       "Goliath frog",
       [
@@ -1430,7 +1579,19 @@
       "Fire-bellied frog",
       "Yellow-bellied toad",
       "Fowler's toad",
-      "Asian toad"
+      "Asian toad",
+      [
+        "Amazon milk",
+        "Milk"
+      ],
+      "Leaf",
+      [
+        "Vietnamese mossy",
+        "Mossy"
+      ],
+      "African dwarf",
+      "Barking",
+      "Burrowing"
     ],
     "reject": [
       "Frog",
@@ -1471,7 +1632,8 @@
       [
         "Halo",
         "Halo Infinite",
-        "Halo Wars"
+        "Halo Wars",
+        "halo 3"
       ],
       [
         "Call of Duty",
@@ -1573,14 +1735,18 @@
       "Age of Mythology",
       [
         "Microsoft Flight Simulator",
-        "Flight Simulator"
+        "Flight Simulator",
+        "flight sim"
       ],
       "Sea of Thieves",
       [
         "Banjo-Kazooie",
         "Banjo"
       ],
-      "Conker",
+      [
+        "Conker",
+        "conkers bad fur day"
+      ],
       "Perfect Dark",
       [
         "Viva Piñata",
@@ -1760,7 +1926,9 @@
       [
         "Catherine the Great",
         "Catherine",
-        "Catherine II"
+        "Catherine II",
+        "catherine of russia",
+        "catherine the great of russia"
       ],
       [
         "Frederick the Great",
@@ -1769,7 +1937,8 @@
       ],
       [
         "Cyrus the Great",
-        "Cyrus"
+        "Cyrus",
+        "cyrus of persia"
       ],
       [
         "Darius the Great",
@@ -2094,7 +2263,8 @@
       [
         "Wayne Gretzky",
         "The Great One"
-      ]
+      ],
+      "Yu"
     ],
     "reject": [
       "Gatsby",
@@ -2137,9 +2307,15 @@
         "Figure-eight loop",
         "Figure of eight loop",
         "Figure 8",
-        "Figure 8 knot"
+        "Figure 8 knot",
+        "figure of 8",
+        "double figure of 8"
       ],
-      "Clove hitch",
+      [
+        "Clove hitch",
+        "clove",
+        "clove knot"
+      ],
       [
         "Sheet bend",
         "Weaver's knot"
@@ -2151,7 +2327,9 @@
       [
         "Half hitch",
         "Two half hitches",
-        "Round turn and two half hitches"
+        "Round turn and two half hitches",
+        "hitch",
+        "half"
       ],
       "Sheepshank",
       [
@@ -2226,7 +2404,10 @@
         "Anchor bend",
         "Fisherman's bend"
       ],
-      "Running bowline",
+      [
+        "Running bowline",
+        "running"
+      ],
       "Spanish bowline",
       "Double bowline",
       [
@@ -2262,7 +2443,9 @@
       "Wall knot",
       "Tom fool's knot",
       "Handcuff knot",
-      "Lanyard knot"
+      "Lanyard knot",
+      "Barrel",
+      "Marlinspike"
     ],
     "reject": [
       "Celtic knot",
@@ -2330,7 +2513,13 @@
         "pitcher plant",
         "pitcher",
         "nepenthes",
-        "monkey cup"
+        "monkey cup",
+        "purple pitcher plant",
+        "parrot pitcher",
+        "picture plant",
+        "jug plant",
+        "pitcher trap",
+        "trumpet"
       ],
       [
         "sundew",
@@ -2347,7 +2536,9 @@
       [
         "cobra lily",
         "darlingtonia",
-        "california pitcher plant"
+        "california pitcher plant",
+        "cobra",
+        "cobra plant"
       ],
       [
         "sarracenia",
@@ -2413,7 +2604,8 @@
     "answers": [
       [
         "Down and Out in Paris and London",
-        "Down and Out"
+        "Down and Out",
+        "down and out in london and paris"
       ],
       "Homage to Catalonia",
       [
@@ -2421,7 +2613,10 @@
         "Road to Wigan Pier",
         "Wigan Pier"
       ],
-      "Keep the Aspidistra Flying",
+      [
+        "Keep the Aspidistra Flying",
+        "aspidistra"
+      ],
       "Burmese Days",
       "Coming Up for Air",
       [
@@ -2430,7 +2625,12 @@
       ],
       "Shooting an Elephant",
       "Inside the Whale",
-      "The Lion and the Unicorn"
+      "The Lion and the Unicorn",
+      "Why I Write",
+      "Politics and the English Language",
+      "Notes on Nationalism",
+      "Such, Such Were the Joys",
+      "Books v. Cigarettes"
     ],
     "reject": [
       "Animal Farm",
@@ -2463,7 +2663,8 @@
         "Neanderthal",
         "Homo neanderthalensis",
         "Neanderthals",
-        "Neanderthal man"
+        "Neanderthal man",
+        "homo neanderthal"
       ],
       [
         "Homo erectus",
@@ -2473,7 +2674,8 @@
       ],
       [
         "Homo habilis",
-        "Habilis"
+        "Habilis",
+        "homo habilus"
       ],
       [
         "Homo floresiensis",
@@ -2490,7 +2692,8 @@
         "Australopithecus afarensis",
         "Lucy",
         "Australopithecus africanus",
-        "Australopithecus sediba"
+        "Australopithecus sediba",
+        "lucy australopithecus"
       ],
       [
         "Homo heidelbergensis",

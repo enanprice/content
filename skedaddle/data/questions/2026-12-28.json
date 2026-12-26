@@ -18,7 +18,10 @@
         "Pepsi",
         "Pepsi Max"
       ],
-      "Fanta",
+      [
+        "Fanta",
+        "fanta orange"
+      ],
       "Sprite",
       [
         "7 Up",
@@ -129,7 +132,14 @@
       "Quatro",
       "Corona",
       "Moxie",
-      "Cheerwine"
+      "Cheerwine",
+      "Rio",
+      "Orangina",
+      "Club Orange",
+      "Dash",
+      "Trip",
+      "SodaStream",
+      "Aqua Libra"
     ],
     "reject": [
       "Oasis",
@@ -273,7 +283,8 @@
       [
         "Heatproof mat",
         "Heat-resistant mat",
-        "Heat mat"
+        "Heat mat",
+        "mat"
       ],
       [
         "Clamp stand",
@@ -310,7 +321,10 @@
         "Balance",
         "Scales",
         "Top-pan balance",
-        "Electronic balance"
+        "Electronic balance",
+        "weighing scales",
+        "digital scales",
+        "electronic scales"
       ],
       [
         "Stopwatch",
@@ -475,7 +489,12 @@
       "Nichrome wire",
       "Pipette filler",
       "Measuring tape",
-      "Litmus paper"
+      "Litmus paper",
+      "Gas tap",
+      [
+        "Battery",
+        "Cell"
+      ]
     ],
     "reject": [
       "Universal indicator",
@@ -768,7 +787,11 @@
     "category": "food & drink",
     "question": "A coffee drink you can order in a café",
     "answers": [
-      "Latte",
+      [
+        "Latte",
+        "skinny latte",
+        "oat milk latte"
+      ],
       "Cappuccino",
       [
         "Espresso",
@@ -797,7 +820,8 @@
       [
         "Iced coffee",
         "Iced latte",
-        "Iced americano"
+        "Iced americano",
+        "iced caramel latte"
       ],
       "Cold brew",
       "Ristretto",
@@ -932,7 +956,10 @@
         "Brah",
         "Brudda"
       ],
-      "Bestie",
+      [
+        "Bestie",
+        "besty"
+      ],
       [
         "Best friend",
         "BFF",
@@ -1038,7 +1065,9 @@
       "Bra",
       "Well-wisher",
       "Supporter",
-      "Paisano"
+      "Paisano",
+      "Peer",
+      "Schoolmate"
     ],
     "reject": [
       "Friend",
@@ -1761,7 +1790,8 @@
       ],
       [
         "Green Goblin",
-        "Norman Osborn"
+        "Norman Osborn",
+        "goblin"
       ],
       [
         "Doctor Octopus",
@@ -1866,7 +1896,8 @@
       [
         "Red Hulk",
         "Thaddeus Ross",
-        "Thunderbolt Ross"
+        "Thunderbolt Ross",
+        "general ross"
       ],
       [
         "The Leader",
@@ -1895,7 +1926,8 @@
       ],
       [
         "Doctor Doom",
-        "Victor von Doom"
+        "Victor von Doom",
+        "dr doom"
       ],
       "Laufey",
       "Frost Giants",
@@ -2019,7 +2051,10 @@
     "question": "A car brand from Italy",
     "answers": [
       "Ferrari",
-      "Lamborghini",
+      [
+        "Lamborghini",
+        "lambo"
+      ],
       "Fiat",
       "Maserati",
       [
@@ -2120,7 +2155,8 @@
       ],
       [
         "Great Plague",
-        "Great Plague of London"
+        "Great Plague of London",
+        "plague of london"
       ],
       "Great Depression",
       "Great War",
@@ -2129,7 +2165,8 @@
       [
         "Great Famine",
         "Great Irish Famine",
-        "Great Hunger"
+        "Great Hunger",
+        "the great potato famine"
       ],
       [
         "Great Smog",
@@ -2490,7 +2527,9 @@
         "Out-half",
         "First five-eighth",
         "Five-eighth",
-        "Fly half"
+        "Fly half",
+        "10",
+        "number 10"
       ],
       [
         "Centre",
@@ -2502,7 +2541,11 @@
       [
         "Wing",
         "Winger",
-        "Wing three-quarter"
+        "Wing three-quarter",
+        "left wing",
+        "right wing",
+        "left winger",
+        "right winger"
       ],
       [
         "Full-back",
@@ -2549,16 +2592,21 @@
         "Plié",
         "Plie",
         "Demi-plié",
-        "Grand plié"
+        "Grand plié",
+        "plea"
       ],
-      "Pirouette",
+      [
+        "Pirouette",
+        "spin"
+      ],
       "Arabesque",
       [
         "Jeté",
         "Jete",
         "Grand jeté",
         "Grand jete",
-        "Leap"
+        "Leap",
+        "split leap"
       ],
       [
         "Relevé",
@@ -2731,7 +2779,11 @@
         "Second position",
         "Third position",
         "Fourth position",
-        "Fifth position"
+        "Fifth position",
+        "1st position",
+        "2nd position",
+        "3rd position",
+        "5th position"
       ],
       [
         "Splits",
@@ -2758,7 +2810,8 @@
       "Emboîté sur les pointes",
       "Hortensia",
       "Pas de chasse",
-      "Fifth"
+      "Fifth",
+      "Lift"
     ],
     "reject": [
       "Tutu",
@@ -2793,11 +2846,13 @@
       ],
       [
         "Iron",
-        "Ferrum"
+        "Ferrum",
+        "fe"
       ],
       [
         "Silver",
-        "Argentum"
+        "Argentum",
+        "ag"
       ],
       [
         "Tin",
@@ -2813,7 +2868,8 @@
       ],
       [
         "Gold",
-        "Aurum"
+        "Aurum",
+        "au"
       ],
       [
         "Mercury",
@@ -2902,7 +2958,10 @@
         "Aaron the Moor"
       ],
       "Tamora",
-      "Don John",
+      [
+        "Don John",
+        "prince john"
+      ],
       [
         "Cornwall",
         "Duke of Cornwall"
@@ -2938,7 +2997,14 @@
       "Lucio",
       "Bertram",
       "Parolles",
-      "Queen Margaret"
+      "Queen Margaret",
+      [
+        "The Witches",
+        "Witches",
+        "Three witches",
+        "Witch",
+        "Weird Sisters"
+      ]
     ],
     "reject": [
       "Hamlet",

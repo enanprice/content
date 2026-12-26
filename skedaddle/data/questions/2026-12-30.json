@@ -12,7 +12,8 @@
         "French vanilla",
         "Madagascan vanilla",
         "Cornish vanilla",
-        "Cornish"
+        "Cornish",
+        "vanilla bean"
       ],
       [
         "Chocolate",
@@ -27,9 +28,13 @@
         "Mint choc chip",
         "Mint chocolate chip",
         "Mint",
-        "Mint choc"
+        "Mint choc",
+        "mint chocolate"
       ],
-      "Cookie dough",
+      [
+        "Cookie dough",
+        "cookie"
+      ],
       [
         "Cookies and cream",
         "Cookies & cream",
@@ -39,7 +44,8 @@
       [
         "Salted caramel",
         "Caramel",
-        "Dulce de leche"
+        "Dulce de leche",
+        "caramel chew chew"
       ],
       [
         "Toffee",
@@ -50,7 +56,8 @@
       [
         "Rum and raisin",
         "Rum & raisin",
-        "Rum raisin"
+        "Rum raisin",
+        "rum"
       ],
       "Pistachio",
       [
@@ -194,7 +201,20 @@
       "Avocado",
       "Pumpkin",
       "Eggnog",
-      "Ube"
+      "Ube",
+      [
+        "Kinder Bueno",
+        "Bueno"
+      ],
+      "Honey",
+      "Turkish delight",
+      "Apple",
+      "Liquorice",
+      [
+        "Rhubarb",
+        "Rhubarb and custard"
+      ],
+      "Gingerbread"
     ],
     "reject": [
       "Magnum",
@@ -227,7 +247,9 @@
         "Over medium",
         "Over hard",
         "Pan-fried",
-        "Frying"
+        "Frying",
+        "pan fry",
+        "easy over"
       ],
       [
         "Boiled",
@@ -237,7 +259,9 @@
         "Soft-boiled",
         "Dippy egg",
         "Egg and soldiers",
-        "Boiling"
+        "Boiling",
+        "runny",
+        "hard-boil"
       ],
       [
         "Scrambled",
@@ -291,7 +315,10 @@
       "Frittata",
       "Basted",
       "Shakshuka",
-      "Eggs Benedict",
+      [
+        "Eggs Benedict",
+        "benedict"
+      ],
       [
         "Egg in a hole",
         "Egg in a basket",
@@ -328,13 +355,18 @@
         "Jammy egg"
       ],
       "Onsen egg",
-      "Eggs Florentine",
+      [
+        "Eggs Florentine",
+        "Florentine"
+      ],
       "Eggs Royale",
       [
         "Turkish eggs",
         "Çılbır"
       ],
-      "Spanish omelette"
+      "Spanish omelette",
+      "Cloud eggs",
+      "Air fryer"
     ],
     "reject": [
       "Raw",
@@ -355,13 +387,18 @@
     "category": "brands & products",
     "question": "A brand of headphones",
     "answers": [
-      "Sony",
+      [
+        "Sony",
+        "sony xm5"
+      ],
       [
         "Beats",
         "Beats by Dre",
         "Powerbeats",
         "Beats Studio",
-        "Beats Solo"
+        "Beats Solo",
+        "dr dre",
+        "dre beats"
       ],
       [
         "Bose",
@@ -372,7 +409,9 @@
       "Sennheiser",
       [
         "Apple",
-        "AirPods"
+        "AirPods",
+        "earpods",
+        "airpods max"
       ],
       [
         "Samsung",
@@ -397,7 +436,8 @@
       "Technics",
       [
         "Bowers & Wilkins",
-        "B&W"
+        "B&W",
+        "bw"
       ],
       "Grado",
       "Focal",
@@ -505,7 +545,10 @@
       "Urbanista",
       "Jaybird",
       "Harman Kardon",
-      "Realme"
+      "Realme",
+      "Happy Plugs",
+      "Trust",
+      "Onn"
     ],
     "reject": [
       "Spotify",
@@ -531,10 +574,19 @@
         "Egyptian cotton",
         "Brushed cotton"
       ],
-      "Wool",
+      [
+        "Wool",
+        "merino wool"
+      ],
       "Silk",
-      "Polyester",
-      "Denim",
+      [
+        "Polyester",
+        "poly"
+      ],
+      [
+        "Denim",
+        "jean"
+      ],
       "Linen",
       "Leather",
       "Nylon",
@@ -815,7 +867,8 @@
         "Minimarket",
         "Bodega",
         "Off-licence",
-        "Offie"
+        "Offie",
+        "wine shop"
       ],
       [
         "Supermarket",
@@ -887,7 +940,8 @@
         "Boutique",
         "Fashion shop",
         "Outfitter",
-        "Outfitter's"
+        "Outfitter's",
+        "clothing"
       ],
       [
         "Tailor's",
@@ -1089,6 +1143,15 @@
       [
         "Health and beauty shop",
         "Perfumery"
+      ],
+      [
+        "Candlestick maker",
+        "Candlestick maker's"
+      ],
+      "Sandwich shop",
+      [
+        "Draper",
+        "Draper's"
       ]
     ],
     "reject": [
@@ -1815,7 +1878,8 @@
       ],
       [
         "Lieutenant",
-        "Lt"
+        "Lt",
+        "first lieutenant"
       ],
       [
         "Captain",
@@ -1831,7 +1895,8 @@
       ],
       [
         "Colonel",
-        "Col"
+        "Col",
+        "kernel"
       ],
       [
         "Brigadier",
@@ -1943,11 +2008,13 @@
       [
         "The Frog Prince",
         "Frog King",
-        "The Frog King, or Iron Henry"
+        "The Frog King, or Iron Henry",
+        "the princess and the frog"
       ],
       [
         "Town Musicians of Bremen",
-        "Bremen Town Musicians"
+        "Bremen Town Musicians",
+        "musicians of bremen"
       ],
       [
         "The Elves and the Shoemaker",
@@ -1970,7 +2037,8 @@
       "Thumbling's Travels",
       [
         "The Wolf and the Seven Young Goats",
-        "The Wolf and the Seven Little Kids"
+        "The Wolf and the Seven Little Kids",
+        "Wolf and the seven kids"
       ],
       "Snow-White and Rose-Red",
       "The Goose Girl",
@@ -2244,7 +2312,8 @@
         "Infrared",
         "IR",
         "Infrared radiation",
-        "Heat radiation"
+        "Heat radiation",
+        "infrared waves"
       ],
       [
         "Visible light",
@@ -2257,7 +2326,8 @@
         "UV",
         "UV light",
         "UVA",
-        "UVB"
+        "UVB",
+        "uv rays"
       ],
       [
         "X-ray",
@@ -2418,7 +2488,9 @@
       "Somatostatin",
       "Angiotensin",
       "Prostaglandin",
-      "Florigen"
+      "Florigen",
+      "Androgen",
+      "GLP-1"
     ],
     "reject": [
       "Adrenal",
@@ -2549,7 +2621,8 @@
       "To the Manor Born",
       [
         "Two Pints of Lager and a Packet of Crisps",
-        "Two Pints"
+        "Two Pints",
+        "two pints of lager"
       ],
       "Waiting for God",
       [
@@ -2685,7 +2758,25 @@
       "Girls on Top",
       "The Upper Hand",
       "Joking Apart",
-      "Only Fools"
+      "Only Fools",
+      "King Gary",
+      "Lee and Dean",
+      "Amandaland",
+      "White Gold",
+      "Trying",
+      "Campus",
+      "So Awkward",
+      "Time Gentlemen Please",
+      "Whites",
+      "In with the Flynns",
+      "Cradle to Grave",
+      "House of Fools",
+      "Kate & Koji",
+      "The League of Gentlemen",
+      "The Cockfields",
+      "The Smoking Room",
+      "Grownups",
+      "Coming of Age"
     ],
     "reject": [
       "Friends",
@@ -2731,19 +2822,23 @@
         "The Sirens"
       ],
       [
-        "Scylla"
+        "Scylla",
+        "scylla and charybdis",
+        "six headed monster"
       ],
       [
         "Charybdis"
       ],
       [
-        "Circe"
+        "Circe",
+        "cirque"
       ],
       [
         "Laestrygonians",
         "Laestrygonian",
         "Laestrygones"
-      ]
+      ],
+      "Antiphates"
     ],
     "reject": [
       "Medusa",
@@ -2828,7 +2923,8 @@
         "Tacking stitch",
         "Tacking",
         "Basting",
-        "Basting stitch"
+        "Basting stitch",
+        "tack"
       ],
       [
         "Zigzag stitch",
@@ -2894,11 +2990,16 @@
         "Knit",
         "Knit stitch",
         "Plain stitch",
-        "Plain"
+        "Plain",
+        "knit one"
       ],
       [
         "Purl",
-        "Purl stitch"
+        "Purl stitch",
+        "purl one",
+        "pearl stitch",
+        "pearl",
+        "pearl one"
       ],
       [
         "Stocking stitch",
@@ -3034,7 +3135,9 @@
       "Croatia",
       [
         "Bosnia and Herzegovina",
-        "Bosnia"
+        "Bosnia",
+        "herzegovina",
+        "bosnia herzegovina"
       ],
       "Serbia",
       "Montenegro",
@@ -3236,7 +3339,8 @@
         "thiamin"
       ],
       [
-        "riboflavin"
+        "riboflavin",
+        "riboflavin b2"
       ],
       [
         "niacin",
@@ -3266,7 +3370,8 @@
       ],
       [
         "ascorbic acid",
-        "ascorbate"
+        "ascorbate",
+        "ascorbic"
       ],
       [
         "calciferol",

@@ -253,7 +253,10 @@
         "Microsoft",
         "Xbox"
       ],
-      "Nintendo",
+      [
+        "Nintendo",
+        "nintendo switch"
+      ],
       "Sega",
       "Atari",
       [
@@ -400,7 +403,8 @@
       "AtGames",
       [
         "Sinclair",
-        "ZX Spectrum Vega"
+        "ZX Spectrum Vega",
+        "spectrum"
       ],
       "APF Electronics"
     ],
@@ -1141,7 +1145,8 @@
       [
         "Thunderstorm",
         "Electrical storm",
-        "Lightning storm"
+        "Lightning storm",
+        "thunder"
       ],
       "Hurricane",
       [
@@ -1172,7 +1177,8 @@
       "Rainstorm",
       [
         "Windstorm",
-        "Gale"
+        "Gale",
+        "Wind"
       ],
       "Tempest",
       "Supercell",
@@ -1181,7 +1187,10 @@
         "Squall",
         "Squall line"
       ],
-      "Firestorm",
+      [
+        "Firestorm",
+        "Fire"
+      ],
       [
         "Solar storm",
         "Geomagnetic storm",
@@ -1206,7 +1215,9 @@
       "Sand",
       "Hail",
       "Lightning",
-      "Rain"
+      "Rain",
+      "Meteor",
+      "Perfect storm"
     ],
     "reject": [
       "Brainstorm",
@@ -2035,7 +2046,8 @@
     "answers": [
       [
         "Gunners",
-        "Gooners"
+        "Gooners",
+        "the arsenal"
       ],
       [
         "Villans",
@@ -2099,7 +2111,8 @@
         "Lilywhites"
       ],
       "United",
-      "City"
+      "City",
+      "Forest"
     ],
     "reject": [
       "Hammers",
@@ -2134,7 +2147,9 @@
     "answers": [
       [
         "George Washington",
-        "Washington"
+        "Washington",
+        "george w",
+        "president washington"
       ],
       [
         "Thomas Jefferson",
@@ -2142,7 +2157,8 @@
       ],
       [
         "Abraham Lincoln",
-        "Lincoln"
+        "Lincoln",
+        "abe lincoln"
       ],
       [
         "Alexander Hamilton",
@@ -2214,7 +2230,10 @@
       "CF",
       "ST",
       "LF",
-      "RF"
+      "RF",
+      "SUB",
+      "LCB",
+      "RCB"
     ],
     "reject": [
       "SW",
@@ -2260,7 +2279,10 @@
         "Halfdan Ragnarsson",
         "Halfdan"
       ],
-      "Sigurd Snake-in-the-Eye",
+      [
+        "Sigurd Snake-in-the-Eye",
+        "sigurd"
+      ],
       "Lagertha",
       [
         "Rollo",
@@ -2584,13 +2606,19 @@
     "category": "arts",
     "question": "A Dutch or Flemish painter born before 1650",
     "answers": [
-      "Rembrandt",
+      [
+        "Rembrandt",
+        "rembrandt van rijn"
+      ],
       [
         "Vermeer",
         "Jan Vermeer",
         "Johannes Vermeer"
       ],
-      "Rubens",
+      [
+        "Rubens",
+        "peter paul rubens"
+      ],
       [
         "van Eyck",
         "Jan van Eyck"
@@ -2722,7 +2750,12 @@
       ],
       [
         "Carel Fabritius"
-      ]
+      ],
+      [
+        "Peter Lely",
+        "Lely"
+      ],
+      "Pieter Brueghel the Younger"
     ],
     "reject": [
       "van Gogh",
@@ -2745,7 +2778,10 @@
     "question": "A Knight of the Round Table",
     "answers": [
       "Lancelot",
-      "Gawain",
+      [
+        "Gawain",
+        "gwaine"
+      ],
       "Galahad",
       [
         "Percival",
@@ -2755,7 +2791,8 @@
       ],
       [
         "Bedivere",
-        "Bedwyr"
+        "Bedwyr",
+        "sir bedevere"
       ],
       [
         "Kay",
@@ -2853,8 +2890,14 @@
     "category": "arts",
     "question": "One of the classical orders of columns in architecture",
     "answers": [
-      "Doric",
-      "Ionic",
+      [
+        "Doric",
+        "dorian"
+      ],
+      [
+        "Ionic",
+        "ionian"
+      ],
       "Corinthian",
       "Tuscan",
       "Composite"
@@ -2902,11 +2945,13 @@
       ],
       [
         "ash",
-        "aesc"
+        "aesc",
+        "ae"
       ],
       [
         "ethel"
-      ]
+      ],
+      "Insular g"
     ],
     "reject": [
       "ampersand",

@@ -112,7 +112,8 @@
         "Sandwich toaster",
         "Toastie maker",
         "Sandwich maker",
-        "Panini press"
+        "Panini press",
+        "toasted sandwich maker"
       ],
       "Juicer",
       "Waffle maker",
@@ -131,7 +132,10 @@
       "Soup maker",
       "Milk frother",
       "Popcorn maker",
-      "Ice cream maker",
+      [
+        "Ice cream maker",
+        "ninja creami"
+      ],
       "Yoghurt maker",
       [
         "Ice maker",
@@ -205,7 +209,11 @@
         "Mini oven"
       ],
       "Steam oven",
-      "Food slicer"
+      "Food slicer",
+      [
+        "Kitchen scales",
+        "Scales"
+      ]
     ],
     "reject": [
       "Sink",
@@ -248,7 +256,10 @@
       ],
       "Fork",
       "Carving fork",
-      "Knife",
+      [
+        "Knife",
+        "sharp knife"
+      ],
       [
         "Chef's knife",
         "Cook's knife",
@@ -539,7 +550,9 @@
         "Spoon rest"
       ],
       "Pasta server",
-      "Fish kettle"
+      "Fish kettle",
+      "Cake slice",
+      "Honey dipper"
     ],
     "reject": [
       "Toaster",
@@ -737,7 +750,8 @@
         "Portuguese man o' war",
         "Man o' war",
         "Man of war",
-        "Bluebottle"
+        "Bluebottle",
+        "portugese man of war"
       ],
       [
         "Sea anemone",
@@ -864,7 +878,10 @@
         "Freddy Fox",
         "Freddy"
       ],
-      "Madame Gazelle",
+      [
+        "Madame Gazelle",
+        "mrs gazelle"
+      ],
       "Miss Rabbit",
       "Mr. Bull",
       "Mr. Potato",
@@ -872,7 +889,8 @@
       "Mrs. Zebra",
       [
         "Gerald Giraffe",
-        "Gerald"
+        "Gerald",
+        "gerald the giraffe"
       ],
       [
         "Wendy Wolf",
@@ -908,7 +926,8 @@
       "Cousin Chloé",
       [
         "Evie Pig",
-        "Evie"
+        "Evie",
+        "baby evie"
       ],
       "Captain Dog",
       "Grandad Dog",
@@ -990,7 +1009,15 @@
       [
         "Doctor Elephant",
         "Dr Elephant"
-      ]
+      ],
+      [
+        "Auntie Pig",
+        "Aunty Pig"
+      ],
+      "The Queen",
+      "Mummy Rabbit",
+      "Goldie",
+      "Mr Skinny Legs"
     ],
     "reject": [
       "Ben",
@@ -1021,7 +1048,8 @@
         "Slalom",
         "Giant slalom",
         "Super-G",
-        "Downhill skiing"
+        "Downhill skiing",
+        "ski"
       ],
       "Biathlon",
       [
@@ -1029,7 +1057,8 @@
         "Bobsled",
         "Bobsledding",
         "Monobob",
-        "Bob"
+        "Bob",
+        "four man bobsleigh"
       ],
       [
         "Cross-country skiing",
@@ -1111,7 +1140,8 @@
         "Down jacket",
         "Quilted jacket",
         "Bubble coat",
-        "Down coat"
+        "Down coat",
+        "padded"
       ],
       [
         "Parka",
@@ -1202,7 +1232,8 @@
         "Gilet",
         "Body warmer",
         "Bodywarmer",
-        "Puffer vest"
+        "Puffer vest",
+        "sleeveless"
       ],
       [
         "Windbreaker",
@@ -1288,7 +1319,11 @@
         "Life jacket",
         "Lifejacket"
       ],
-      "Straitjacket",
+      [
+        "Straitjacket",
+        "Straight jacket",
+        "Straight"
+      ],
       [
         "Duster",
         "Duster coat"
@@ -1350,6 +1385,26 @@
       ],
       [
         "Puffer gilet"
+      ],
+      "Winter",
+      "Long",
+      "Camel",
+      "Flying jacket",
+      [
+        "High vis",
+        "Hi vis"
+      ],
+      [
+        "Lumber jacket",
+        "Lumberjack"
+      ],
+      "Corduroy",
+      "Suede",
+      "Tracksuit",
+      [
+        "Dust jacket",
+        "Dust",
+        "Book"
       ]
     ],
     "reject": [
@@ -1382,7 +1437,8 @@
         "Canine",
         "Eye tooth",
         "Cuspid",
-        "Fang"
+        "Fang",
+        "k9"
       ],
       [
         "Premolar",
@@ -1435,7 +1491,8 @@
     "answers": [
       [
         "Aston Martin",
-        "Aston"
+        "Aston",
+        "austin martin"
       ],
       "McLaren",
       [
@@ -1473,7 +1530,10 @@
       "Morris",
       "Jensen",
       "Bristol",
-      "Reliant",
+      [
+        "Reliant",
+        "robin reliant"
+      ],
       "Sunbeam",
       "Hillman",
       "Riley",
@@ -1482,7 +1542,10 @@
       "Ginetta",
       "Radical",
       "Lister",
-      "AC",
+      [
+        "AC",
+        "ac cars"
+      ],
       [
         "Gordon Murray",
         "GMA"
@@ -1618,7 +1681,8 @@
       ],
       [
         "Lincolnshire",
-        "Lincolnshire sausage"
+        "Lincolnshire sausage",
+        "lincoln"
       ],
       "Chorizo",
       [
@@ -1627,7 +1691,8 @@
       ],
       [
         "Bratwurst",
-        "Brat"
+        "Brat",
+        "wurst"
       ],
       "Pepperoni",
       [
@@ -1753,7 +1818,10 @@
         "Beef sausage",
         "Beef"
       ],
-      "Pork and apple",
+      [
+        "Pork and apple",
+        "apple and pork"
+      ],
       "Pork and leek",
       "Venison sausage",
       "Lamb and mint",
@@ -1762,7 +1830,8 @@
         "Vegetarian sausage",
         "Vegan sausage",
         "Quorn sausage",
-        "Linda McCartney"
+        "Linda McCartney",
+        "veggie"
       ],
       "Richmond",
       "Wall's",
@@ -1815,7 +1884,10 @@
         "Pig in blanket",
         "Pigs in blankets"
       ],
-      "Smoked sausage",
+      [
+        "Smoked sausage",
+        "mattessons"
+      ],
       "Polony",
       "Red pudding",
       "Kishka",
@@ -1850,7 +1922,18 @@
       "Mumbar",
       "Chicken frankfurter",
       "Hot link",
-      "Lyoner"
+      "Lyoner",
+      "Wild boar",
+      "German",
+      "Lamb",
+      "Garlic",
+      "Turkey",
+      "Breakfast",
+      "Sage and onion",
+      [
+        "Caramelised onion",
+        "Pork and caramelised onion"
+      ]
     ],
     "reject": [
       "Haggis",
@@ -2358,7 +2441,11 @@
       "Buxar",
       "Jehanabad",
       "Greater Noida",
-      "Hinganghat"
+      "Hinganghat",
+      [
+        "Dharamsala",
+        "Dharamshala"
+      ]
     ],
     "reject": [
       "Goa",
@@ -2390,7 +2477,10 @@
     "category": "science & body",
     "question": "A prefix used with metric units",
     "answers": [
-      "Kilo",
+      [
+        "Kilo",
+        "k"
+      ],
       "Mega",
       "Giga",
       "Tera",
@@ -2407,7 +2497,11 @@
       ],
       "Deci",
       "Centi",
-      "Milli",
+      [
+        "Milli",
+        "mili",
+        "m"
+      ],
       "Micro",
       "Nano",
       "Pico",
@@ -2442,7 +2536,8 @@
     "question": "An Italian Renaissance artist, besides Leonardo da Vinci",
     "answers": [
       [
-        "Michelangelo"
+        "Michelangelo",
+        "michelangelo buonarroti"
       ],
       [
         "Raphael"
@@ -2589,7 +2684,8 @@
       [
         "Blackbeard",
         "Edward Teach",
-        "Edward Thatch"
+        "Edward Thatch",
+        "captain blackbeard"
       ],
       [
         "William Kidd",
@@ -2599,7 +2695,8 @@
       [
         "Henry Morgan",
         "Captain Morgan",
-        "Morgan"
+        "Morgan",
+        "captain henry morgan"
       ],
       [
         "Calico Jack",
@@ -2608,7 +2705,8 @@
       ],
       [
         "Anne Bonny",
-        "Bonny"
+        "Bonny",
+        "anne bonnie"
       ],
       [
         "Mary Read",
@@ -2642,7 +2740,8 @@
       [
         "Samuel Bellamy",
         "Black Sam Bellamy",
-        "Black Sam"
+        "Black Sam",
+        "sam bellamy"
       ],
       "Edward England",
       "Howell Davis",
@@ -2654,7 +2753,8 @@
       [
         "Ching Shih",
         "Zheng Yi Sao",
-        "Cheng I Sao"
+        "Cheng I Sao",
+        "madame cheng"
       ],
       [
         "Grace O'Malley",
@@ -2677,7 +2777,8 @@
         "Barbarossa",
         "Hayreddin Barbarossa",
         "Oruç Reis",
-        "Aruj"
+        "Aruj",
+        "redbeard"
       ],
       [
         "Klaus Störtebeker",
@@ -2792,7 +2893,8 @@
       [
         "Lop",
         "Lop-eared",
-        "Lop ear"
+        "Lop ear",
+        "floppy eared"
       ],
       "Mini Lop",
       "Holland Lop",
@@ -2818,10 +2920,15 @@
         "English Angora"
       ],
       "Dutch",
-      "Flemish Giant",
+      [
+        "Flemish Giant",
+        "giant flemish",
+        "flemish"
+      ],
       [
         "Continental Giant",
-        "Giant rabbit"
+        "Giant rabbit",
+        "continental"
       ],
       "Himalayan",
       "Harlequin",
@@ -2971,7 +3078,8 @@
       "Crème d'Argent",
       "Mini Satin",
       "Plush Lop",
-      "Sallander"
+      "Sallander",
+      "German Giant"
     ],
     "reject": [
       "Hare",
@@ -3044,13 +3152,17 @@
         "Lord of the Rings",
         "LOTR",
         "Lord of the Rings Return of the King",
-        "LOTR Return of the King"
+        "LOTR Return of the King",
+        "return of the king lord of the rings"
       ],
       "Million Dollar Baby",
       "Crash",
       "The Departed",
       "No Country for Old Men",
-      "Slumdog Millionaire",
+      [
+        "Slumdog Millionaire",
+        "slumdog"
+      ],
       "The Hurt Locker",
       "The King's Speech",
       "The Artist",
@@ -3136,7 +3248,13 @@
       "Putrajaya",
       "Palikir",
       "La Paz",
-      "New Delhi"
+      "New Delhi",
+      "Abu Dhabi",
+      "Port of Spain",
+      "Manila",
+      "San Marino",
+      "Cape Town",
+      "Bloemfontein"
     ],
     "reject": [
       "Sydney",

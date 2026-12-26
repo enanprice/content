@@ -29,7 +29,11 @@
         "Prosciutto",
         "Parma ham"
       ],
-      "Pineapple",
+      [
+        "Pineapple",
+        "hawaiian",
+        "ham and pineapple"
+      ],
       [
         "Mushroom",
         "Mushrooms"
@@ -216,6 +220,14 @@
       [
         "Pine nuts",
         "Walnuts"
+      ],
+      "Garlic butter",
+      "Haggis",
+      "Duck",
+      "Banana",
+      [
+        "Vegetables",
+        "Veg"
       ]
     ],
     "reject": [
@@ -254,7 +266,10 @@
       "Edam",
       "Gouda",
       "Halloumi",
-      "Red Leicester",
+      [
+        "Red Leicester",
+        "red lester"
+      ],
       "Wensleydale",
       [
         "Emmental",
@@ -558,7 +573,17 @@
       "Kraft Singles",
       "Philly",
       "Old Amsterdam",
-      "Délice de Bourgogne"
+      "Délice de Bourgogne",
+      [
+        "Cheese spread",
+        "Spreadable"
+      ],
+      [
+        "Vegan cheese",
+        "Vegan"
+      ],
+      "Hard cheese",
+      "Kraft"
     ],
     "reject": [
       "Cheesecake",
@@ -648,7 +673,8 @@
       [
         "Ty",
         "Beanie Babies",
-        "Beanie Boos"
+        "Beanie Boos",
+        "ty beanie"
       ],
       [
         "Build-A-Bear",
@@ -670,7 +696,10 @@
       "G.I. Joe",
       "Sindy",
       "Care Bears",
-      "Cabbage Patch Kids",
+      [
+        "Cabbage Patch Kids",
+        "cabbage patch"
+      ],
       "Beyblade",
       [
         "Baby Born",
@@ -793,7 +822,16 @@
       "Guess Who",
       "Twister",
       "Step2",
-      "Razor"
+      "Razor",
+      "Disney",
+      "Playskool",
+      "Micro Machines",
+      [
+        "Warhammer",
+        "Games Workshop"
+      ],
+      "Yoto",
+      "Trolls"
     ],
     "reject": [
       "Smyths",
@@ -817,11 +855,13 @@
     "answers": [
       [
         "Word",
-        "Microsoft Word"
+        "Microsoft Word",
+        "word document"
       ],
       [
         "Excel",
-        "Microsoft Excel"
+        "Microsoft Excel",
+        "spreadsheet"
       ],
       [
         "PowerPoint",
@@ -830,7 +870,8 @@
       ],
       [
         "Outlook",
-        "Microsoft Outlook"
+        "Microsoft Outlook",
+        "email"
       ],
       "OneNote",
       [
@@ -923,7 +964,8 @@
       [
         "Microsoft Editor",
         "Editor"
-      ]
+      ],
+      "Calendar"
     ],
     "reject": [
       "Paint",
@@ -1007,7 +1049,10 @@
         "Cuvier's beaked whale",
         "Bottlenose whale"
       ],
-      "Pygmy sperm whale",
+      [
+        "Pygmy sperm whale",
+        "pygmy whale"
+      ],
       "Dwarf sperm whale",
       [
         "Bottlenose dolphin",
@@ -1147,9 +1192,13 @@
     "answers": [
       [
         "Christmas Day",
-        "Christmas"
+        "Christmas",
+        "25th december"
       ],
-      "Boxing Day",
+      [
+        "Boxing Day",
+        "26th december"
+      ],
       [
         "New Year's Day",
         "New Year",
@@ -1177,7 +1226,9 @@
         "May Day bank holiday",
         "Early May",
         "May bank holiday",
-        "First Monday in May"
+        "First Monday in May",
+        "first of may",
+        "labour day"
       ],
       [
         "Spring bank holiday",
@@ -1190,7 +1241,8 @@
       [
         "Summer bank holiday",
         "August bank holiday",
-        "Late summer bank holiday"
+        "Late summer bank holiday",
+        "late august bank holiday"
       ],
       [
         "St Patrick's Day",
@@ -1202,7 +1254,8 @@
         "Orangemen's Day",
         "The Twelfth",
         "Twelfth of July",
-        "12th July"
+        "12th July",
+        "july 12th"
       ],
       [
         "St Andrew's Day",
@@ -1210,12 +1263,14 @@
       ],
       [
         "Coronation bank holiday",
-        "Coronation"
+        "Coronation",
+        "kings coronation"
       ],
       [
         "Jubilee bank holiday",
         "Jubilee",
-        "Platinum Jubilee"
+        "Platinum Jubilee",
+        "queens jubilee"
       ],
       [
         "State funeral",
@@ -1262,7 +1317,9 @@
       ],
       [
         "Deltoid",
-        "Delts"
+        "Delts",
+        "shoulder",
+        "rear delt"
       ],
       [
         "Pectorals",
@@ -1275,7 +1332,9 @@
         "Abdominals",
         "Abs",
         "Rectus abdominis",
-        "Six-pack"
+        "Six-pack",
+        "stomach",
+        "abb"
       ],
       [
         "Obliques",
@@ -1305,7 +1364,10 @@
         "Gluteus maximus",
         "Glutes",
         "Glute",
-        "Buttock muscle"
+        "Buttock muscle",
+        "bum",
+        "butt",
+        "bottom"
       ],
       "Gluteus medius",
       "Gluteus minimus",
@@ -1404,7 +1466,8 @@
       [
         "Quadratus lumborum",
         "QL"
-      ]
+      ],
+      "Forearm"
     ],
     "reject": [
       "Tendon",
@@ -1428,19 +1491,50 @@
     "category": "animals & nature",
     "question": "A collective noun for a group of animals",
     "answers": [
-      "Herd",
-      "Flock",
-      "Pack",
-      "School",
+      [
+        "Herd",
+        "herd of cows"
+      ],
+      [
+        "Flock",
+        "flock of sheep"
+      ],
+      [
+        "Pack",
+        "pack of wolves",
+        "pack of dogs"
+      ],
+      [
+        "School",
+        "school of fish"
+      ],
       "Shoal",
-      "Swarm",
-      "Pride",
-      "Colony",
+      [
+        "Swarm",
+        "swarm of bees"
+      ],
+      [
+        "Pride",
+        "pride of lions"
+      ],
+      [
+        "Colony",
+        "colony of ants"
+      ],
       "Pod",
-      "Gaggle",
+      [
+        "Gaggle",
+        "gaggle of geese"
+      ],
       "Skein",
-      "Murder",
-      "Parliament",
+      [
+        "Murder",
+        "murder of crows"
+      ],
+      [
+        "Parliament",
+        "parliament of owls"
+      ],
       "Troop",
       "Litter",
       "Brood",
@@ -2027,12 +2121,14 @@
       ],
       [
         "Porky Pig",
-        "Porky"
+        "Porky",
+        "porky the pig"
       ],
       [
         "Tweety",
         "Tweety Pie",
-        "Tweety Bird"
+        "Tweety Bird",
+        "tweetie pie"
       ],
       [
         "Sylvester",
@@ -2042,7 +2138,9 @@
       [
         "Wile E. Coyote",
         "Wile E Coyote",
-        "Coyote"
+        "Coyote",
+        "willy coyote",
+        "wylie coyote"
       ],
       [
         "Speedy Gonzales",
@@ -2050,7 +2148,8 @@
       ],
       [
         "Elmer Fudd",
-        "Elmer"
+        "Elmer",
+        "elma fudd"
       ],
       [
         "Yosemite Sam",
@@ -2062,15 +2161,19 @@
       ],
       [
         "Tasmanian Devil",
-        "Taz"
+        "Taz",
+        "tas"
       ],
       [
         "Pepé Le Pew",
-        "Pepe Le Pew"
+        "Pepe Le Pew",
+        "the skunk"
       ],
       [
         "Marvin the Martian",
-        "Marvin"
+        "Marvin",
+        "the martian",
+        "martian"
       ],
       [
         "Lola Bunny",
@@ -2302,7 +2405,8 @@
         "Hewlett-Packard",
         "LaserJet",
         "DeskJet",
-        "OfficeJet"
+        "OfficeJet",
+        "hp envy"
       ],
       [
         "Canon",
@@ -2323,7 +2427,10 @@
       "Kyocera",
       "Dell",
       "Sharp",
-      "Konica Minolta",
+      [
+        "Konica Minolta",
+        "konica"
+      ],
       "Oki",
       "Panasonic",
       "Pantum",
@@ -2493,7 +2600,8 @@
       [
         "Cable-stayed bridge",
         "Cable-stayed",
-        "Cable stayed"
+        "Cable stayed",
+        "cable"
       ],
       "Drawbridge",
       [
@@ -2554,7 +2662,8 @@
       "Toll bridge",
       [
         "Railway bridge",
-        "Rail bridge"
+        "Rail bridge",
+        "train"
       ],
       "Road bridge",
       "Packhorse bridge",
@@ -2625,7 +2734,12 @@
       "Stepping stones",
       "Duck board",
       "Chain bridge",
-      "Bascule drawbridge"
+      "Bascule drawbridge",
+      [
+        "Dental",
+        "Tooth"
+      ],
+      "Nose"
     ],
     "reject": [
       "Tower Bridge",
@@ -2755,7 +2869,8 @@
       ],
       [
         "pentadecagon",
-        "pentakaidecagon"
+        "pentakaidecagon",
+        "quindecagon"
       ],
       [
         "hexadecagon",
@@ -2824,7 +2939,10 @@
         "S&P 500",
         "S and P 500",
         "SP500",
-        "S&P"
+        "S&P",
+        "standard and poor's",
+        "standard and poors 500",
+        "standard and poor's 500"
       ],
       [
         "Nasdaq",
@@ -3021,7 +3139,8 @@
       "sostenuto",
       "vivo",
       "alla breve",
-      "agitato"
+      "agitato",
+      "Allegro vivace"
     ],
     "reject": [
       "forte",
@@ -3054,7 +3173,10 @@
     "question": "A lanthanide element",
     "answers": [
       "lanthanum",
-      "cerium",
+      [
+        "cerium",
+        "ce"
+      ],
       "praseodymium",
       "neodymium",
       "promethium",

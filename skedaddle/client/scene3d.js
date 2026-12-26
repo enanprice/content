@@ -231,9 +231,11 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (contextLost || !world) return;
     placeAll();
     post.final.uniforms.fade.value = st.fade;
+    // The further back the camera stands, the more hazy air it looks through: thin it to match, or a tall phone sees fog.
+    const back = camera.position.distanceTo(runner.group.position); post.air.uniforms.density.value = world.look.density * Math.min(1, 11 / back) ** 1.6;
     post.render(scene, camera, sun, st.t);
     // Snow falls outdoors only, and goes on last: drawn with the rest, the motion blur would drag every flake into a dash.
-    if (snow && world.look.sky && st.fade < .5) { snow.u.far.value = camera.position.distanceTo(runner.group.position); renderer.setRenderTarget(null); const c = renderer.autoClear; renderer.autoClear = false; renderer.render(snow.scene, camera); renderer.autoClear = c; }
+    if (snow && world.look.sky && st.fade < .5) { snow.u.far.value = back; renderer.setRenderTarget(null); const c = renderer.autoClear; renderer.autoClear = false; renderer.render(snow.scene, camera); renderer.autoClear = c; }
   }
 
   function restBoulder() { st.wide = 0; Object.assign(st.b, { gap: gapFor(1), mode: "hold", on: null, free: false }); settle(); plinth.visible = false; }

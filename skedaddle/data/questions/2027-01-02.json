@@ -107,7 +107,10 @@
         "Testes"
       ],
       "Prostate",
-      "Penis",
+      [
+        "Penis",
+        "willy"
+      ],
       "Vagina",
       "Placenta",
       [
@@ -187,7 +190,8 @@
         "Flight",
         "Flying",
         "Fly",
-        "Ability to fly"
+        "Ability to fly",
+        "power of flight"
       ],
       [
         "Invisibility",
@@ -205,7 +209,9 @@
         "Super speed",
         "Speed",
         "Superhuman speed",
-        "Super-speed"
+        "Super-speed",
+        "running fast",
+        "fast"
       ],
       [
         "Teleportation",
@@ -216,7 +222,10 @@
         "Telepathy",
         "Mind reading",
         "Reading minds",
-        "Mind-reading"
+        "Mind-reading",
+        "read minds",
+        "mind reader",
+        "psychic"
       ],
       [
         "Telekinesis",
@@ -235,7 +244,9 @@
         "Time manipulation",
         "Time stop",
         "Pausing time",
-        "Rewinding time"
+        "Rewinding time",
+        "stop time",
+        "control time"
       ],
       [
         "Shapeshifting",
@@ -248,7 +259,9 @@
       [
         "X-ray vision",
         "X ray vision",
-        "Seeing through walls"
+        "Seeing through walls",
+        "x ray",
+        "x-ray"
       ],
       [
         "Laser eyes",
@@ -283,7 +296,8 @@
         "Immortality",
         "Being immortal",
         "Living forever",
-        "Eternal life"
+        "Eternal life",
+        "longevity"
       ],
       [
         "Invulnerability",
@@ -303,7 +317,8 @@
         "Seeing the future",
         "Future sight",
         "Clairvoyance",
-        "Predicting the future"
+        "Predicting the future",
+        "predict the future"
       ],
       [
         "Shrinking",
@@ -328,7 +343,8 @@
       [
         "Web-slinging",
         "Web shooting",
-        "Shooting webs"
+        "Shooting webs",
+        "spider webs"
       ],
       [
         "Spider-sense",
@@ -347,7 +363,8 @@
         "Fire powers",
         "Fireballs",
         "Fire breathing",
-        "Firebending"
+        "Firebending",
+        "control fire"
       ],
       [
         "Ice powers",
@@ -405,7 +422,8 @@
         "Phasing",
         "Intangibility",
         "Walking through walls",
-        "Going through walls"
+        "Going through walls",
+        "walk through walls"
       ],
       [
         "Talking to animals",
@@ -554,7 +572,8 @@
       ],
       [
         "Super breath",
-        "Freeze breath"
+        "Freeze breath",
+        "ice breath"
       ],
       [
         "Energy absorption"
@@ -586,11 +605,20 @@
     "question": "A shape of pasta",
     "answers": [
       "Spaghetti",
-      "Penne",
+      [
+        "Penne",
+        "tube",
+        "tubes",
+        "quills"
+      ],
       [
         "Fusilli",
         "Twists",
-        "Spirals"
+        "Spirals",
+        "twirls",
+        "swirl",
+        "corkscrew",
+        "curly"
       ],
       [
         "Farfalle",
@@ -607,7 +635,8 @@
       ],
       [
         "Lasagne",
-        "Lasagna"
+        "Lasagna",
+        "sheets"
       ],
       "Tagliatelle",
       "Ravioli",
@@ -630,7 +659,10 @@
       "Cannelloni",
       "Pappardelle",
       "Gnocchi",
-      "Orecchiette",
+      [
+        "Orecchiette",
+        "ear"
+      ],
       "Tortiglioni",
       "Vermicelli",
       [
@@ -661,7 +693,8 @@
       [
         "Alphabet pasta",
         "Alphabetti",
-        "Alphabets"
+        "Alphabets",
+        "letters"
       ],
       [
         "Anelli",
@@ -812,7 +845,8 @@
         "Spaghetti alla chitarra",
         "Chitarra"
       ],
-      "Tonnarelli"
+      "Tonnarelli",
+      "Dinosaur"
     ],
     "reject": [
       "Pesto",
@@ -1031,7 +1065,8 @@
         "Hover mower",
         "Cylinder mower",
         "Rotary mower",
-        "Lawn mower"
+        "Lawn mower",
+        "grass cutter"
       ],
       [
         "Strimmer",
@@ -1049,7 +1084,8 @@
       [
         "Edger",
         "Lawn edger",
-        "Half-moon edger"
+        "Half-moon edger",
+        "half moon"
       ],
       [
         "Pruning saw",
@@ -1137,7 +1173,13 @@
         "Garden twine"
       ],
       "Cloche",
-      "Hand rake"
+      "Hand rake",
+      [
+        "Broom",
+        "Brush"
+      ],
+      "Bucket",
+      "Roller"
     ],
     "reject": [
       "Hammer",
@@ -1163,8 +1205,14 @@
     "question": "An emotion character in the Inside Out films",
     "answers": [
       "Joy",
-      "Sadness",
-      "Anger",
+      [
+        "Sadness",
+        "sad"
+      ],
+      [
+        "Anger",
+        "angry"
+      ],
       "Fear",
       "Disgust",
       "Anxiety",
@@ -1176,8 +1224,6 @@
     "reject": [
       "Happiness",
       "Happy",
-      "Sad",
-      "Angry",
       "Bing Bong",
       "Riley",
       "Love",
@@ -1230,7 +1276,8 @@
       ],
       [
         "House spider",
-        "Giant house spider"
+        "Giant house spider",
+        "common house spider"
       ],
       "Money spider",
       [
@@ -1243,12 +1290,14 @@
         "Orb-weaver spider",
         "Golden orb weaver",
         "Golden silk orb-weaver",
-        "Banana spider"
+        "Banana spider",
+        "orb"
       ],
       [
         "Funnel-web spider",
         "Funnel-web",
-        "Sydney funnel-web"
+        "Sydney funnel-web",
+        "funnel"
       ],
       [
         "Brown recluse",
@@ -1277,7 +1326,10 @@
       [
         "Goliath birdeater",
         "Bird-eating spider",
-        "Birdeater"
+        "Birdeater",
+        "goliath",
+        "goliath bird eating",
+        "bird"
       ],
       [
         "Brazilian wandering spider",
@@ -1299,7 +1351,10 @@
       "Woodlouse spider",
       "Ladybird spider",
       "Mouse spider",
-      "White-tailed spider",
+      [
+        "White-tailed spider",
+        "white tail"
+      ],
       "Sac spider",
       "Hobo spider",
       "Cardinal spider",
@@ -1395,13 +1450,19 @@
     "category": "everyday life",
     "question": "An imperial unit of measurement",
     "answers": [
-      "Inch",
+      [
+        "Inch",
+        "in"
+      ],
       [
         "Foot",
         "Feet",
         "ft"
       ],
-      "Yard",
+      [
+        "Yard",
+        "yd"
+      ],
       "Mile",
       "Furlong",
       "Chain",
@@ -1440,7 +1501,10 @@
       "Quart",
       "Gallon",
       "Gill",
-      "Fluid ounce",
+      [
+        "Fluid ounce",
+        "fl oz"
+      ],
       [
         "Fluid drachm",
         "Fluid dram"
@@ -1487,7 +1551,19 @@
       "Scruple",
       "Pottle",
       "Tod",
-      "Nail"
+      "Nail",
+      [
+        "Miles per hour",
+        "mph"
+      ],
+      [
+        "PSI",
+        "Pounds per square inch"
+      ],
+      [
+        "British thermal unit",
+        "BTU"
+      ]
     ],
     "reject": [
       "Metre",
@@ -1523,15 +1599,20 @@
     "category": "people & history",
     "question": "A character in the Robin Hood legend, apart from Robin",
     "answers": [
-      "Little John",
+      [
+        "Little John",
+        "john little"
+      ],
       [
         "Maid Marian",
         "Marian",
-        "Lady Marian"
+        "Lady Marian",
+        "maid marianne"
       ],
       [
         "Friar Tuck",
-        "Tuck"
+        "Tuck",
+        "friar"
       ],
       [
         "Will Scarlet",
@@ -1542,17 +1623,20 @@
         "Much",
         "Much the Miller's Son",
         "Midge",
-        "Midge the Miller"
+        "Midge the Miller",
+        "miller"
       ],
       [
         "Alan-a-Dale",
         "Allan a Dale",
-        "Allan"
+        "Allan",
+        "dale"
       ],
       [
         "Sheriff of Nottingham",
         "Sheriff",
-        "Vaisey"
+        "Vaisey",
+        "nottingham"
       ],
       [
         "Guy of Gisborne",
@@ -1655,7 +1739,9 @@
       [
         "Dolce & Gabbana",
         "D&G",
-        "Dolce and Gabbana"
+        "Dolce and Gabbana",
+        "dolce gabbana",
+        "dolce"
       ],
       "Fendi",
       "Valentino",
@@ -1666,7 +1752,10 @@
       "Bottega Veneta",
       "Miu Miu",
       "Missoni",
-      "Roberto Cavalli",
+      [
+        "Roberto Cavalli",
+        "cavalli"
+      ],
       [
         "Ferragamo",
         "Salvatore Ferragamo"
@@ -1704,7 +1793,10 @@
       "Elisabetta Franchi",
       "Blumarine",
       "Iceberg",
-      "Dsquared2",
+      [
+        "Dsquared2",
+        "dsquared"
+      ],
       "Benetton",
       "United Colors of Benetton",
       "Sisley",
@@ -1838,7 +1930,8 @@
         "Yeti crab",
         "Stone crab",
         "Mitten crab",
-        "Christmas Island red crab"
+        "Christmas Island red crab",
+        "soft shell crab"
       ],
       [
         "Coconut crab",
@@ -1890,7 +1983,8 @@
         "Pill bug",
         "Slater",
         "Roly-poly",
-        "Cheesy bug"
+        "Cheesy bug",
+        "woodlice"
       ],
       [
         "Isopod",
@@ -2042,7 +2136,11 @@
         "Lake Coniston"
       ],
       "Ullswater",
-      "Derwentwater",
+      [
+        "Derwentwater",
+        "derwent",
+        "lake derwent"
+      ],
       [
         "Bassenthwaite Lake",
         "Bassenthwaite"
@@ -2055,12 +2153,18 @@
       ],
       "Buttermere",
       "Crummock Water",
-      "Ennerdale Water",
+      [
+        "Ennerdale Water",
+        "ennerdale"
+      ],
       "Loweswater",
       "Grasmere",
       "Rydal Water",
       "Elter Water",
-      "Esthwaite Water",
+      [
+        "Esthwaite Water",
+        "esthwaite"
+      ],
       "Brotherswater",
       "Devoke Water",
       "Tarn Hows",
@@ -2170,7 +2274,8 @@
       "Draycote Water",
       [
         "Pitsford Water",
-        "Pitsford Reservoir"
+        "Pitsford Reservoir",
+        "Pitsford"
       ],
       "Eyebrook Reservoir",
       "Abberton Reservoir",
@@ -2306,7 +2411,11 @@
       "Loch Grannoch",
       "Loch Skerrow",
       "Loch Stroan",
-      "Loch Clatteringshaws"
+      "Loch Clatteringshaws",
+      [
+        "Roath Park Lake",
+        "Roath Park"
+      ]
     ],
     "reject": [
       "Lake District",
@@ -2361,7 +2470,8 @@
       [
         "Leipzig",
         "Battle of the Nations",
-        "Battle of Leipzig"
+        "Battle of Leipzig",
+        "battle of nations"
       ],
       [
         "Jena",
@@ -2436,7 +2546,8 @@
         "Corunna",
         "A Coruña",
         "Elviña",
-        "Battle of Corunna"
+        "Battle of Corunna",
+        "la coruna"
       ],
       [
         "Bussaco",
@@ -3003,7 +3114,10 @@
     "category": "film, tv & music",
     "question": "A singing voice type, like in a choir",
     "answers": [
-      "Soprano",
+      [
+        "Soprano",
+        "high soprano"
+      ],
       [
         "Mezzo-soprano",
         "Mezzo"
@@ -3014,7 +3128,10 @@
       "Tenor",
       "Baritone",
       "Bass-baritone",
-      "Bass",
+      [
+        "Bass",
+        "low bass"
+      ],
       [
         "Treble",
         "Boy soprano"
@@ -3089,7 +3206,11 @@
         "Strange quark",
         "Charm quark",
         "Top quark",
-        "Bottom quark"
+        "Bottom quark",
+        "strange",
+        "charm",
+        "up",
+        "down"
       ],
       [
         "Neutrino",
@@ -3112,7 +3233,8 @@
       "Z boson",
       [
         "Higgs boson",
-        "Higgs"
+        "Higgs",
+        "god particle"
       ],
       [
         "Boson",
@@ -3185,7 +3307,10 @@
     "question": "A figure of speech (not simile or metaphor)",
     "answers": [
       "alliteration",
-      "hyperbole",
+      [
+        "hyperbole",
+        "exaggeration"
+      ],
       "personification",
       "onomatopoeia",
       "oxymoron",
@@ -3236,10 +3361,25 @@
       "juxtaposition",
       "repetition",
       "pathetic fallacy",
-      "idiom",
+      [
+        "idiom",
+        "saying"
+      ],
       "analogy",
       "imagery",
-      "symbolism"
+      "symbolism",
+      [
+        "Tricolon",
+        "Rule of three",
+        "Power of three"
+      ],
+      "Allegory",
+      "Double entendre",
+      [
+        "Anthropomorphism",
+        "Anthropomorphise"
+      ],
+      "Zoomorphism"
     ],
     "reject": [
       "simile",
@@ -3264,7 +3404,8 @@
       "Canada",
       [
         "Denmark",
-        "Greenland"
+        "Greenland",
+        "kingdom of denmark"
       ],
       "Finland",
       "Iceland",
@@ -3276,7 +3417,8 @@
         "USA",
         "US",
         "America",
-        "Alaska"
+        "Alaska",
+        "the united states of america"
       ]
     ],
     "reject": [
@@ -3366,7 +3508,8 @@
       ],
       [
         "Scandinavian",
-        "Centre Counter"
+        "Centre Counter",
+        "scandinavian defence"
       ],
       [
         "Scotch"
@@ -3395,7 +3538,8 @@
       ],
       [
         "Vienna",
-        "Vienna Game"
+        "Vienna Game",
+        "vienna gambit"
       ],
       [
         "Petrov",
@@ -3443,7 +3587,8 @@
         "Najdorf"
       ],
       [
-        "Fried Liver"
+        "Fried Liver",
+        "fried liver attack"
       ],
       [
         "Two Knights"
@@ -3522,7 +3667,23 @@
       ],
       [
         "Scholar's Mate"
-      ]
+      ],
+      [
+        "King's pawn",
+        "e4",
+        "Pawn to e4",
+        "King's pawn opening"
+      ],
+      [
+        "Queen's pawn",
+        "d4",
+        "Queen's pawn opening"
+      ],
+      "Bongcloud",
+      "Nimzo-Larsen",
+      "Indian game",
+      "Cow",
+      "Wayward Queen"
     ],
     "reject": [
       "checkmate",
@@ -3557,9 +3718,16 @@
       ],
       "Cleanthes",
       "Chrysippus",
-      "Seneca",
+      [
+        "Seneca",
+        "seneca the younger"
+      ],
       "Epictetus",
-      "Marcus Aurelius",
+      [
+        "Marcus Aurelius",
+        "aurelius",
+        "marcus"
+      ],
       "Musonius Rufus",
       "Posidonius",
       "Panaetius",

@@ -157,7 +157,7 @@ function toIntro(kind, round = 1) {
   start.disabled = false;
   if (kind === "new") {
     start.textContent = "Start";
-    $("intro-note").textContent = game.mode === "practice" ? "Practice run: nothing is saved." : `Run of ${niceDate(game.session.date)}`;
+    $("intro-note").textContent = game.mode === "practice" ? "Practice run: nothing is saved." : "";
   } else {
     start.textContent = `Continue: stage ${round}`;
     $("intro-note").textContent = "Your run is still going. The clock starts when the next stage begins.";
