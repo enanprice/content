@@ -915,18 +915,23 @@
       "Wrist",
       [
         "Knuckle",
-        "Finger joint"
+        "Finger joint",
+        "Finger"
       ],
       [
         "Toe joint",
-        "Big toe joint"
+        "Big toe joint",
+        "Toe"
       ],
       [
         "Jaw",
         "Temporomandibular joint",
         "TMJ"
       ],
-      "Thumb joint",
+      [
+        "Thumb joint",
+        "Thumb"
+      ],
       [
         "Ball and socket joint",
         "Ball and socket"
@@ -957,7 +962,13 @@
       "Cartilaginous joint",
       [
         "Facet joint",
-        "Intervertebral joint"
+        "Intervertebral joint",
+        "Neck",
+        "Neck joint",
+        "Spine",
+        "Spinal joint",
+        "Back",
+        "Vertebrae"
       ],
       "Sacroiliac joint",
       [
@@ -976,13 +987,11 @@
       "Carpometacarpal joint"
     ],
     "reject": [
-      "Neck",
       "Ligament",
       "Tendon",
       "Cartilage",
       "Kneecap",
-      "Waist",
-      "Spine"
+      "Waist"
     ],
     "explanation": "Knee, elbow, shoulder, hip, ankle, wrist and knuckle are joints; the hip is a ball and socket joint.",
     "source": "https://en.wikipedia.org/wiki/Joint",
@@ -1546,7 +1555,10 @@
       "Giant Banana",
       [
         "Green Shell",
-        "Triple Green Shells"
+        "Triple Green Shells",
+        "Shell",
+        "Shells",
+        "Triple Shells"
       ],
       [
         "Red Shell",
@@ -1730,12 +1742,17 @@
       [
         "Gauntlets",
         "Gauntlet",
-        "Gloves"
+        "Gloves",
+        "Hand armour"
       ],
       [
         "Greaves",
         "Greave",
-        "Shin guard"
+        "Shin guard",
+        "Leg armour",
+        "Leg armor",
+        "Shin pads",
+        "Leg guards"
       ],
       [
         "Sabatons",
@@ -1747,7 +1764,9 @@
       [
         "Pauldrons",
         "Pauldron",
-        "Shoulder plate"
+        "Shoulder plate",
+        "Shoulder pads",
+        "Shoulder armour"
       ],
       [
         "Spaulders",
@@ -1832,7 +1851,8 @@
       "Culet",
       "Gardbrace",
       "Grand guard",
-      "Coat of plates"
+      "Coat of plates",
+      "Knee pads"
     ],
     "reject": [
       "Sword",
@@ -2305,7 +2325,13 @@
       [
         "Heron",
         "Lava heron"
-      ]
+      ],
+      "Dolphin",
+      "Whale",
+      "Snake",
+      "Owl",
+      "Ray",
+      "Octopus"
     ],
     "reject": [
       "Komodo dragon",
@@ -2871,7 +2897,11 @@
       "Ryder Cup",
       "Webb Ellis Cup",
       "Jules Rimet Trophy",
-      "Vince Lombardi Trophy",
+      [
+        "Vince Lombardi Trophy",
+        "Lombardi Trophy",
+        "Lombardi"
+      ],
       "Larry O'Brien Trophy",
       "Heisman Trophy",
       "Grey Cup",
@@ -2915,7 +2945,11 @@
       "Solheim",
       "Laver",
       "Naismith",
-      "Sudirman"
+      "Sudirman",
+      "Puskás Award",
+      "Yashin Trophy",
+      "Kopa Trophy",
+      "Gerd Müller Trophy"
     ],
     "reject": [
       "World Cup",

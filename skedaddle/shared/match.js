@@ -170,6 +170,7 @@ export function slips(input, answer) {
     if (loose) return loose === 1 && sum === 0 && anchored ? 1 : null;
     return sum <= Math.max(1, tolerance(g.length)) ? sum : null;
   }
+  if (numbered(tw) !== numbered(gw)) return null;   // "Elizabeth I" is not "Elizabeth" with a slip
   // The spaces are somewhere else ("mc donald", "ulaanbatar"): allow one slip on top, no more.
   if (g.length < 4 || t.replace(/\D/g, "") !== g.replace(/\D/g, "")) return null;   // numbers in it must still be exact
   const plain = x => normalize(x).replace(/ /g, "");
@@ -289,6 +290,17 @@ export function shortForms(q) {
   for (const [k, v] of owner) if (v.o && !full.has(k)) out.set(v.o.answer, [...(out.get(v.o.answer) || []), v.short]);
   return out;
 }
+// Kings, popes and sequels: "George the Sixth", "George 6" and "King George VI" are all "George VI".
+const ROMAN = ["", "i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii", "xiii", "xiv", "xv", "xvi", "xvii", "xviii", "xix", "xx", "xxi", "xxii", "xxiii"];
+const NTH = ["", "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth", "eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth", "sixteenth"];
+const TITLES = new Set(["king", "queen", "pope", "emperor", "empress", "tsar"]);
+const regnal = a => /^\S.* [IVX]+$/.test(a);
+function toRoman(w) {
+  const last = w.at(-1), n = /^\d{1,2}(st|nd|rd|th)?$/.test(last) ? parseInt(last, 10) : NTH.indexOf(last);
+  if (w.length < 2 || !(n > 0 && ROMAN[n])) return w;
+  const name = w.slice(0, -1); if (name.length > 1 && name.at(-1) === "the") name.pop();
+  return [...name, ROMAN[n]];
+}
 // Words players tack on that aren't part of the name: "pug dog", "thames river", "nike brand".
 const FILLER = new Set(["dog", "dogs", "breed", "cat", "bird", "fish", "tree", "flower", "plant", "river", "mountain", "lake",
   "city", "town", "country", "island", "brand", "company", "film", "movie", "game", "band", "group", "team", "club", "car", "sport", "fc"]);
@@ -310,7 +322,16 @@ function prep(q) {
   const exact = new Map();
   opts.forEach(o => { if (!o.numeric) for (const f of [o.answer, ...o.accept]) { const k = squash(normalize(f)); if (k && !exact.has(k)) exact.set(k, o); } });
   const bad = new Set((q.reject || []).map(b => squash(normalize(b))).filter(Boolean));
-  p = { opts, exact, bad, named: new Set(normalize(q.question || "").split(" ").filter(x => x.length >= 3)) };
+  const asked = normalize(q.question || "").split(" ").filter(x => x.length >= 3), named = new Set([...asked, ...asked.map(stem)]);
+  // The question already said "knot", so "reef" is as good as "reef knot"; and a king's name does without his number.
+  const less = a => { const w = normalize(a).split(" ").filter(Boolean); let n = w.length; while (n > 1 && (named.has(w[n - 1]) || named.has(stem(w[n - 1])))) n--; return n < w.length ? w.slice(0, n).join(" ") : null; };
+  for (const b of q.reject || []) { const s = less(b), k = s && squash(s); if (k && k.length >= 3 && !exact.has(k)) bad.add(k); }
+  const crown = PEOPLE.test(q.question || "");
+  for (const o of opts) if (!o.numeric) for (const f of [o.answer, ...o.accept]) for (const s of [less(f), crown && regnal(f) ? f.replace(/ [IVX]+$/, "") : null]) {
+    const k = s && squash(normalize(s)); if (!k || k.length < 3 || exact.has(k) || bad.has(k)) continue;
+    exact.set(k, o); if (k.length >= 5) o.forms.push({ f: s, len: k.length });
+  }
+  p = { opts, exact, bad, named, regnal: opts.some(o => [o.answer, ...o.accept].some(regnal)) };
   prepared.set(q, p);
   return p;
 }
@@ -323,21 +344,25 @@ export function judgeAny(input, q) {
   const tries = [input];
   const w = normalize(input).split(" ").filter(Boolean), cut = trimWords(w, FILLER, FILLER);
   if (cut.length < w.length && cut.join("").length >= 3) tries.push(cut.join(" "));
-  const ABBR = { utd: "united", mt: "mount", st: "saint", ft: "fort", pt: "port", intl: "international", univ: "university" };
+  const ABBR = { utd: "united", mt: "mount", st: "saint", ft: "fort", pt: "port", intl: "international", univ: "university", ms: "microsoft" };
   if (w.some(x => x in ABBR)) tries.push(w.map(x => ABBR[x] || x).join(" "));
-  const unprefixed = trimWords(w, P.named, new Set());   // "Ford Fiesta" when the question already says Ford
-  if (unprefixed.length < w.length && unprefixed.join("").length >= 3) tries.push(unprefixed.join(" "));
+  const said = new Set([...P.named, "of"]);
+  for (const x of [trimWords(w, said, new Set()), trimWords(w, said, said)])   // "Ford Fiesta" when the question already says Ford, "cheese sauce" when it says sauce
+    if (x.length < w.length && x.join("").length >= 3) tries.push(x.join(" "));
+  const crowned = P.regnal ? toRoman(w) : w, plain = trimWords(crowned, TITLES, new Set()).join(" ");
+  if (plain !== w.join(" ")) tries.push(crowned.join(" "), plain);
   const bare = trimWords(w, LEAD, TRAIL);   // "Mt Everest" -> "Everest", which the trimmed answers accept
   if (bare.length < w.length && bare.join("").length >= 4) tries.push(bare.join(" "));
   const seen = new Set();
   for (let i = tries.length - 1; i >= 0; i--) { const k = squash(normalize(tries[i])); if (seen.has(k)) tries.splice(i, 1); else seen.add(k); }
   for (const t of tries.slice(1)) {
     const k = squash(normalize(t));
-    if (P.exact.has(k) && !P.bad.has(k)) return { correct: true, exact: true, matched: P.exact.get(k).answer };
+    if (P.bad.has(k)) return { correct: false, exact: true, matched: null };
+    if (P.exact.has(k)) return { correct: true, exact: true, matched: P.exact.get(k).answer };
   }
   // Typos are forgiven on what was typed (and with filler words like "dog" removed), not on the
   // abbreviated or trimmed rewrites, which must match exactly: stacking both lets "Jane" become St James's.
-  const fuzzyTries = [input, ...(cut.length < w.length && cut.join("").length >= 3 ? [cut.join(" ")] : [])];
+  const fuzzyTries = [input, ...(cut.length < w.length && cut.join("").length >= 3 ? [cut.join(" ")] : []), ...(plain !== w.join(" ") ? [plain] : [])];
   for (const t of fuzzyTries) {
     const len = squash(normalize(t)).length;
     let best = null;

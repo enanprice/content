@@ -1201,7 +1201,12 @@
       "Tropical depression",
       "Thundersnow",
       "Winter storm",
-      "Electric storm"
+      "Electric storm",
+      "Snow",
+      "Sand",
+      "Hail",
+      "Lightning",
+      "Rain"
     ],
     "reject": [
       "Brainstorm",
@@ -1312,7 +1317,11 @@
         "Box",
         "Rectangular cuboid"
       ],
-      "Sphere",
+      [
+        "Sphere",
+        "Ball",
+        "Globe"
+      ],
       [
         "Hemisphere",
         "Half-sphere",
@@ -1340,7 +1349,8 @@
         "Triangular prism",
         "Pentagonal prism",
         "Hexagonal prism",
-        "Octagonal prism"
+        "Octagonal prism",
+        "Triangle prism"
       ],
       "Octahedron",
       "Dodecahedron",
@@ -1779,7 +1789,9 @@
       "Cats",
       [
         "Joseph and the Amazing Technicolor Dreamcoat",
-        "Joseph"
+        "Joseph",
+        "Joseph and the Technicolour Dreamcoat",
+        "Joseph and his Technicolour Dreamcoat"
       ],
       "Mary Poppins",
       "Chicago",
@@ -2379,7 +2391,8 @@
       "Ivar Vidfamne",
       "Ohthere",
       "Hvitserk",
-      "Harald Klak"
+      "Harald Klak",
+      "Canute the Great"
     ],
     "reject": [
       "Eivor",
@@ -2574,7 +2587,11 @@
     "question": "A Dutch or Flemish painter born before 1650",
     "answers": [
       "Rembrandt",
-      "Vermeer",
+      [
+        "Vermeer",
+        "Jan Vermeer",
+        "Johannes Vermeer"
+      ],
       "Rubens",
       [
         "van Eyck",
@@ -2587,7 +2604,10 @@
       [
         "Bruegel",
         "Brueghel",
-        "Breugel"
+        "Breugel",
+        "Pieter Bruegel the Elder",
+        "Pieter Bruegel",
+        "Bruegel the Elder"
       ],
       [
         "Hals",

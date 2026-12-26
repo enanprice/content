@@ -1129,7 +1129,10 @@
       "Needed Me",
       "Kiss It Better",
       "Love on the Brain",
-      "Bitch Better Have My Money",
+      [
+        "Bitch Better Have My Money",
+        "BBHMM"
+      ],
       [
         "FourFiveSeconds",
         "Four Five Seconds"
@@ -1257,12 +1260,15 @@
       ],
       [
         "Sieving",
-        "Sifting"
+        "Sifting",
+        "Sieve"
       ],
       [
         "Magnetic separation",
         "Using a magnet",
-        "Magnet"
+        "Magnet",
+        "Magnetism",
+        "Magnets"
       ],
       [
         "Centrifugation",
@@ -1639,7 +1645,7 @@
     "explanation": "Answers include Oliver Twist, A Christmas Carol, Great Expectations, David Copperfield, A Tale of Two Cities, Bleak House and Hard Times.",
     "source": "https://en.wikipedia.org/wiki/Charles_Dickens_bibliography",
     "bankId": "open-novel-by-charles-dickens",
-    "ease": 45.0
+    "ease": 45
   },
   {
     "id": "2027-01-05-r14",
@@ -2212,7 +2218,10 @@
     "category": "animals & nature",
     "question": "A breed of chicken",
     "answers": [
-      "rhode island red",
+      [
+        "rhode island red",
+        "rhode island"
+      ],
       "leghorn",
       [
         "orpington",

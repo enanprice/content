@@ -649,3 +649,37 @@ body.tight .plaque .q-meta::after { display: none; }
 .board-tabs { border-radius: 7px; box-shadow: inset 0 1px 3px rgba(70,50,20,.3); } .board-tabs button { border-radius: 5px; }
 .board-list li, .poll, .poll-row, .spread, .sharebox, .tip-link { border-radius: 6px; }
 .route-map { filter: drop-shadow(0 1px 0 #fff); }
+
+/* ---- third pass: less in the way, and a win that feels like one ---- */
+body[data-state="LOADING"] .map, body[data-state="INTRO"] .map { visibility: hidden; }
+body[data-state="LOADING"] .hud, body[data-state="INTRO"] .hud { height: 0; padding-top: 0; }
+body[data-state="LOADING"] .hud-right, body[data-state="INTRO"] .hud-right { align-self: start; margin-top: calc(10px + var(--safe-t)); }
+.chart { padding: 18px 20px 13px; margin-top: 4px; }
+.chart .logo { width: min(100%, 400px); margin-inline: auto; }
+.tagline, .intro-sub, .r-title { text-wrap: balance; }
+.intro-note { text-shadow: 0 1px 2px #000, 0 0 10px #000, 0 0 18px #000; }
+@media (max-width: 899px) { .chart { padding-right: 20px; } .chart-kicker { padding-inline: 44px; } }
+@media (min-width: 900px) and (min-aspect-ratio: 13/10) {   /* room beside the statue: the panels stand to one side of it */
+  .intro { max-width: 440px; margin: 0 0 0 clamp(20px, 5vw, 90px); grid-template-rows: 1fr auto auto 1fr; }
+  .intro::before { grid-row: 1; } .intro-top { grid-row: 2; } .intro-bottom { grid-row: 3; }
+}
+.hud { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+.map { grid-template-columns: minmax(0, auto) auto; max-width: 100%; }
+.map-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.map-of { letter-spacing: 0; }
+@media (max-width: 480px) { .map { padding-inline: 10px; } .map-label { font-size: 10px; letter-spacing: .03em; } .trail { width: 100%; max-width: 120px; } }
+.timer span { margin-top: 0; }
+.timer.warm:not(.urgent) { --f-ink: #b8621b; } .timer.warm:not(.urgent) span { color: #a4500f; }
+.timer.warm:not(.urgent) .timer-ring { background: conic-gradient(#c8701c calc(var(--f, 1) * 360deg), rgba(160,90,20,.18) 0); }
+.r-score { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.r-score > div { flex-wrap: nowrap; position: relative; padding-bottom: 28px; }
+.r-score strong { font-size: 28px; white-space: nowrap; } .r-score strong i { font-style: normal; font-size: 16px; margin-left: 2px; }
+.r-score small { position: absolute; left: 2px; right: 2px; bottom: 7px; margin: 0; line-height: 1.1; }
+.grid { word-break: normal; text-wrap: balance; }
+.next strong { font: 700 16px var(--font-read); color: var(--ink); }
+.r-stamp { width: max-content; margin: 8px auto 6px; padding: 5px 16px 4px; font: 400 21px/1.1 var(--font-display); letter-spacing: .06em; text-transform: uppercase; color: #b32214;
+  border: 3px solid #b32214; border-radius: 6px; transform: rotate(-4deg); opacity: .88; animation: thump .38s cubic-bezier(.3,1.5,.5,1) .55s both; }
+@keyframes thump { from { transform: rotate(-12deg) scale(2.2); opacity: 0; } to { transform: rotate(-4deg); opacity: .88; } }
+.confetti { position: fixed; inset: 0; z-index: 30; overflow: hidden; pointer-events: none; }
+.confetti i { position: absolute; top: -20px; width: 9px; height: 14px; border-radius: 1px; animation: fall var(--t) cubic-bezier(.3,.1,.7,1) var(--d) both; }
+@keyframes fall { from { transform: none; } to { transform: translate(var(--x), 108vh) rotate(var(--r)) rotateX(720deg); } }

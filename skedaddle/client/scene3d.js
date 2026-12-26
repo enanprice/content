@@ -65,7 +65,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (log.obj) { scene.remove(log.obj); log.obj = null; } log.next = 3;
     if (w.mirror) { w.mirror.envMap = w.env; w.mirror.envMapIntensity = 2.6; }
   }
-  let W = 390, H = 664, floorY = 520, rh = 190, dpr = 1, maxDpr = q.has("dpr") ? +q.get("dpr") : phone ? 1.25 : 1.5, room = 0;
+  let W = 390, H = 664, floorY = 520, rh = 190, dpr = 1, maxDpr = q.has("dpr") ? +q.get("dpr") : phone ? 1.25 : 1.5, room = 0, shown = 0;
   const BUDGET = phone ? 0.5e6 : 2.2e6;   // most pixels to draw per frame, however big the screen, until this device has shown what it can do
   const first = phone ? .85 : 1;   // a phone starts a touch light and earns sharpness by keeping up
   let spare = first, was = first; try { spare = clamp(+localStorage.getItem(SPARE_KEY) || first, .4, phone ? 1.7 : 1); } catch { /* private mode */ }
@@ -104,12 +104,12 @@ export function createScene(canvas, { reduced = false } = {}) {
     post.setSize(Math.round(W * dpr), Math.round(H * dpr));
     camera.aspect = W / H;
   }
-  function setStage({ floor, height }) { floorY = floor; room = height; }
+  function setStage({ floor, height, show = 0 }) { floorY = floor; room = height; shown = show; }   // show: the height free for the whole statue before a run
   /** Where he stands across the screen (0 to 1), and how tall he is on it: small enough that the boulder is in the picture too. */
   const upright = () => W < H || W < 600, stand = () => upright() ? 0.76 - (ride.tall.lead ?? ride.lead) : 0.64 - ride.lead;
   const NEAR = 2, half = -R * 0.6;   // at full time the boulder is at least this much further off than touching, and most of it is in shot
   const perMetre = () => rh / 1.82 / ride.zoom, shot = () => W * stand() / perMetre() + half;
-  function fit() { rh = room * (upright() ? 0.98 : 1.05) / (1 + st.wide * (upright() ? .5 : .3)); rh += (Math.min(rh, floorY * .9 * 1.82 / 5.6) - rh) * st.wide; rh *= clamp((W * stand() / (NEAR + touchGap() - half)) / perMetre(), 0.62, 1); }   // wide: pulled back to take in the whole statue (5.6 m) before a run
+  function fit() { rh = room * (upright() ? 0.98 : 1.05) / (1 + st.wide * (upright() ? .5 : .3)); rh += (Math.min(rh, (shown || floorY * .9) * 1.82 / 5.6) - rh) * st.wide; rh *= clamp((W * stand() / (NEAR + touchGap() - half)) / perMetre(), 0.62, 1); }   // wide: pulled back to take in the whole statue (5.6 m) before a run
 
   const gapFor = frac => touchGap() + clamp(shot() - touchGap(), NEAR, REACH) * clamp(frac, 0, 1), AWAY = TOUCH + REACH + 9;
   const moveBoulder = (to, dur, ease, then) =>
@@ -254,7 +254,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     set onEvent(fn) { onEvent = fn; },
     resize, setStage, get ready() { return ready; },
     zoneFor: round => ZONES[zoneIndex(round)],
-    prepare, stop() { stopped = true; },
+    prepare, stop() { stopped = true; }, /** Give the graphics memory back. */ dispose() { renderer.dispose(); renderer.forceContextLoss(); },
     jumpTo(round) { clue.clear(); travel(round); st.v = st.vT = 0; restBoulder(); },
     /** Too slow: draw fewer pixels, by as much as it's running over. False when there's no further to go. */
     degrade(sec = 0.025) { const least = Math.min(0.66, dpr), next = Math.max(least, dpr * clamp(Math.sqrt(0.016 / sec), 0.6, 0.88)); if (dpr <= least + 0.01) return false; was = spare; keep(spare * (next / dpr) ** 2); resize(); return true; },

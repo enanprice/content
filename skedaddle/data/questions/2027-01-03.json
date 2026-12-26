@@ -678,7 +678,11 @@
     "category": "places",
     "question": "A country in the Middle East",
     "answers": [
-      "Saudi Arabia",
+      [
+        "Saudi Arabia",
+        "Saudi",
+        "KSA"
+      ],
       "Iran",
       "Iraq",
       "Israel",
@@ -1670,7 +1674,11 @@
         "MW2",
         "MW3",
         "Call of Duty: Modern Warfare",
-        "Modern Warfare 4"
+        "Modern Warfare 4",
+        "COD 4",
+        "COD4",
+        "MW",
+        "MW1"
       ],
       [
         "Black Ops",
@@ -1682,7 +1690,13 @@
         "Black Ops II",
         "Black Ops III",
         "Black Ops Cold War",
-        "Cold War"
+        "Cold War",
+        "BO1",
+        "BO2",
+        "BO3",
+        "BO4",
+        "BO6",
+        "BO7"
       ],
       [
         "Warzone",
@@ -1860,7 +1874,8 @@
     "answers": [
       [
         "Joseph and the Amazing Technicolor Dreamcoat",
-        "Joseph"
+        "Joseph",
+        "Joseph and the Technicolour Dreamcoat"
       ],
       "Evita",
       "Jesus Christ Superstar",
@@ -1930,43 +1945,53 @@
     "answers": [
       [
         "Toronto Maple Leafs",
-        "Maple Leafs"
+        "Maple Leafs",
+        "Toronto"
       ],
       [
         "Montreal Canadiens",
-        "Canadiens"
+        "Canadiens",
+        "Montreal"
       ],
       [
         "Boston Bruins",
-        "Bruins"
+        "Bruins",
+        "Boston"
       ],
       [
         "New York Rangers",
-        "Rangers"
+        "Rangers",
+        "New York"
       ],
       [
         "Chicago Blackhawks",
-        "Blackhawks"
+        "Blackhawks",
+        "Chicago"
       ],
       [
         "Detroit Red Wings",
-        "Red Wings"
+        "Red Wings",
+        "Detroit"
       ],
       [
         "Edmonton Oilers",
-        "Oilers"
+        "Oilers",
+        "Edmonton"
       ],
       [
         "Vancouver Canucks",
-        "Canucks"
+        "Canucks",
+        "Vancouver"
       ],
       [
         "Calgary Flames",
-        "Flames"
+        "Flames",
+        "Calgary"
       ],
       [
         "Pittsburgh Penguins",
-        "Penguins"
+        "Penguins",
+        "Pittsburgh"
       ],
       [
         "Anaheim Ducks",
@@ -1976,11 +2001,15 @@
       [
         "Los Angeles Kings",
         "LA Kings",
-        "Kings"
+        "Kings",
+        "Los Angeles",
+        "LA"
       ],
       [
         "Tampa Bay Lightning",
-        "Lightning"
+        "Lightning",
+        "Tampa Bay",
+        "Tampa"
       ],
       [
         "Florida Panthers",
@@ -1989,7 +2018,9 @@
       [
         "Vegas Golden Knights",
         "Golden Knights",
-        "Las Vegas Golden Knights"
+        "Las Vegas Golden Knights",
+        "Vegas",
+        "Las Vegas"
       ],
       [
         "Seattle Kraken",
@@ -2086,7 +2117,11 @@
     "category": "animals & nature",
     "question": "A kind of fox (not red or arctic)",
     "answers": [
-      "fennec",
+      [
+        "fennec",
+        "fennick",
+        "fennic"
+      ],
       [
         "grey",
         "gray"

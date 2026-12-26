@@ -739,7 +739,8 @@
       "Oracle",
       "Animal Man",
       "Deadman",
-      "Etrigan"
+      "Etrigan",
+      "Superwoman"
     ],
     "reject": [
       "Spider-Man",
@@ -934,7 +935,8 @@
       "EastEnders",
       [
         "Coronation Street",
-        "Corrie"
+        "Corrie",
+        "Coronation St"
       ],
       [
         "Emmerdale",
@@ -997,7 +999,7 @@
     "explanation": "EastEnders, Coronation Street, Emmerdale, Hollyoaks and Doctors are all British soaps.",
     "source": "https://en.wikipedia.org/wiki/List_of_British_soap_operas",
     "bankId": "open-british-tv-soap-opera",
-    "ease": 67.0
+    "ease": 67
   },
   {
     "id": "2027-01-04-r09",
@@ -1154,7 +1156,12 @@
         "French Open",
         "Roland Garros"
       ],
-      "Australian Open"
+      [
+        "Australian Open",
+        "Aus Open",
+        "Aussie Open",
+        "Australia Open"
+      ]
     ],
     "reject": [
       "Queen's",
@@ -1784,7 +1791,9 @@
         "Ramesses the Great",
         "Ramesses II",
         "Ramesses",
-        "Ramses"
+        "Ramses",
+        "Ramses II",
+        "Rameses"
       ],
       [
         "Pompey the Great",
@@ -2409,7 +2418,8 @@
       "Homage to Catalonia",
       [
         "The Road to Wigan Pier",
-        "Road to Wigan Pier"
+        "Road to Wigan Pier",
+        "Wigan Pier"
       ],
       "Keep the Aspidistra Flying",
       "Burmese Days",
@@ -2458,13 +2468,18 @@
       [
         "Homo erectus",
         "Java Man",
-        "Peking Man"
+        "Peking Man",
+        "Erectus"
       ],
-      "Homo habilis",
+      [
+        "Homo habilis",
+        "Habilis"
+      ],
       [
         "Homo floresiensis",
         "Hobbit",
-        "Flores Man"
+        "Flores Man",
+        "Floresiensis"
       ],
       [
         "Denisovan",
@@ -2479,9 +2494,13 @@
       ],
       [
         "Homo heidelbergensis",
-        "Heidelberg Man"
+        "Heidelberg Man",
+        "Heidelbergensis"
       ],
-      "Homo naledi",
+      [
+        "Homo naledi",
+        "Naledi"
+      ],
       "Homo ergaster",
       "Homo antecessor",
       "Homo luzonensis",

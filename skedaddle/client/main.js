@@ -66,13 +66,14 @@ function say(msg, urgent = false) {
   const el = $(urgent ? "alert" : "live");
   el.textContent = ""; requestAnimationFrame(() => { el.textContent = msg; });
 }
-const secs = ms => (ms / 1000).toFixed(1) + " s";
+const secs = ms => (ms / 1000).toFixed(1) + "\u00a0s";
 function hms(ms) {
   const s = Math.max(0, Math.ceil(ms / 1000)), h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60;
   return [h, m, s % 60].map(v => String(v).padStart(2, "0")).join(":");
 }
-/** Whose head is loose today. */
-const FIGURE = figureFor(londonDate());
+/** Whose head is loose today. Fixed when the page loads, so a page left open overnight reloads (see newDay). */
+const DAY = londonDate(), FIGURE = figureFor(DAY);
+const newDay = () => londonDate() !== DAY;
 function niceDate(iso) {
   const [y, m, d] = iso.split("-").map(Number);
   return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -84,8 +85,6 @@ function applyBranding() {
   for (const el of document.querySelectorAll(".logo-word, .fatal-screen h2")) el.textContent = GAME_NAME;
   document.querySelector(".tagline").textContent = GAME_TAGLINE;
   $("figure").textContent = FIGURE.name;
-  $("rules").textContent = `Stages 1–${CONFIG.LATE_ROUND_START - 1}: ${CONFIG.TIMER_EARLY} seconds each. ` +
-    `${CONFIG.LATE_ROUND_START}–${CONFIG.ROUNDS}: ${CONFIG.TIMER_LATE}. Every prompt has lots of right answers ("A country that borders Germany"): type any one. Wrong guesses are free, so keep guessing; only the clock kills you.`;
 }
 
 function setMute() {
@@ -117,6 +116,11 @@ function setChamber(round, done, animate = false) {
 // ---------- stage measurement: the canvas puts the runner where the layout left room ----------
 function measureStage() {
   const r = $("runner-space").getBoundingClientRect(), top = $("scene").getBoundingClientRect().top;
+  if ([S.LOADING, S.INTRO].includes(state) && !document.body.classList.contains("keys")) {   // the statue fills whatever the start screen's panels leave
+    const beside = innerWidth >= 900 && innerWidth > innerHeight * 1.3, a = $("chart").getBoundingClientRect().bottom, b = $("intro-bottom").getBoundingClientRect().top;
+    const show = beside ? innerHeight * .8 : b - a - 22, floor = beside ? innerHeight * .9 : b - top - 10;
+    if (show > 90) return scene.setStage({ floor, height: Math.min(r.height * 0.78, 190), show });
+  }
   scene.setStage({ floor: r.bottom - top - 6, height: Math.min(r.height * 0.78, 190) });
 }
 function onResize() { scene.resize(); measureStage(); }
@@ -131,7 +135,7 @@ function showPlay(on) {
 // stages. Instead the form is marked locked and submissions are ignored outside a live question.
 function resetAnswer() {
   form.classList.remove("pending", "right", "wrong", "nope", "locked");
-  input.value = ""; note.textContent = HINT;
+  input.value = ""; note.textContent = !game.q || game.q.round <= 2 ? HINT : "";   // said twice is enough
 }
 function lockAnswer() { form.classList.add("locked"); }
 function verdict(kind, text) {
@@ -149,7 +153,6 @@ function toIntro(kind, round = 1) {
   scene.intro({ slam: kind === "new" });
   $("intro").classList.toggle("slam", kind === "new");
   setChamber(round, round - 1);
-  drawRoute($("route-map"), { reached: kind === "new" ? 0 : round });
   $("chart-kicker").textContent = (game.mode === "practice" ? "Practice: " : "Today's statue: ") + FIGURE.name;
   const start = $("start");
   start.disabled = false;
@@ -187,16 +190,17 @@ async function onStart() {
   if (r.run.status === "crushed" || r.run.status === "escaped") return route(r.run);
   if (r.run.question) { $("intro").hidden = true; return beginQuestion(r.run, {}); }
   $("intro").hidden = true;
-  setState(S.COUNTDOWN);
+  setState(S.COUNTDOWN); measureStage();
   scene.countdown();
   const cd = $("countdown");
-  showPlay(true); $("play").classList.add("away");
+  showPlay(true); $("timer").classList.remove("show"); $("play").classList.add("away");
   for (const n of ["3", "2", "1"]) {
     cd.textContent = n; cd.classList.remove("pop"); void cd.offsetWidth; cd.classList.add("pop");
     say(n); audio.play("tick");
     await sleep(1000);
   }
   cd.textContent = ""; audio.play("go");
+  while (document.hidden) await sleep(200);   // looked away during 3-2-1: the clock waits to start
   await serveNext();
 }
 
@@ -219,6 +223,7 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   // Half the round trip had already passed on the server's clock when the reply left.
   game.deadline = performance.now() + run.remainingMs - rtt / 2;
   $("intro").hidden = true; $("results").hidden = true;
+  tickClock(performance.now());                   // the right number before anyone sees the dial
   showPlay(true);
   $("q-text").textContent = q.text;
   $("q-tier").textContent = q.difficulty;
@@ -318,9 +323,9 @@ async function onCorrect(res) {
 function answerLine(last) {
   const all = last.answers;
   if (!all || all.length < 2) return `Answer: ${last.answer}`;
-  const shown = all.length <= 12 ? all : all.slice(0, 10);
+  const shown = all.length <= 7 ? all : all.slice(0, 5);
   const more = all.length - shown.length;
-  return `Any of these would have done: ${shown.join(", ")}${more ? `, and ${more} more` : ""}`;
+  return `${shown.join(", ")}${more ? `, or ${more} others` : ""} would have done.`;
 }
 
 async function onCrushed(res) {
@@ -407,7 +412,7 @@ async function connectionLost() {
   game.offline = true;
   toast(`Lost the connection. ${FIGURE.possessive} head doesn't wait, so reconnect quickly.`, 4000);
   for (let i = 0; i < 60; i++) {
-    await sleep(2000);
+    await Promise.race([sleep(2000), new Promise(r => addEventListener("online", r, { once: true }))]);
     try {
       const s = await game.api.state();
       game.offline = false;
@@ -437,10 +442,18 @@ function shareText(run) {
   return lines.join("\n");
 }
 
+/** All twenty: paper falls, once. */
+function confetti() {
+  if (REDUCED) return;
+  const box = document.createElement("div"); box.className = "confetti"; box.setAttribute("aria-hidden", "true");
+  box.innerHTML = Array.from({ length: 70 }, () => { const r = Math.random; return `<i style="left:${r() * 100}%;--d:${(r() * 1.6).toFixed(2)}s;--t:${(2.6 + r() * 2).toFixed(2)}s;--x:${(r() * 160 - 80) | 0}px;--r:${(r() * 1400 - 700) | 0}deg;background:${["#c3281a", "#e9b949", "#fffdf7", "#24305a", "#1c7040"][(r() * 5) | 0]}"></i>`; }).join("");
+  document.body.append(box); setTimeout(() => box.remove(), 6500);
+}
+
 async function showResults(run) {
   setState(S.RESULTS);
   input.blur();                                   // let the phone keyboard go
-  audio.grindStop(); audio.music("menu");
+  audio.grindStop(); audio.leave(); audio.music("menu");
   showPlay(false);
   if (frames > 900 && dropped < frames * .01 && scene.easy) scene.easy();   // not one slow patch: it can take a sharper picture
   frames = dropped = 0;
@@ -451,15 +464,17 @@ async function showResults(run) {
   const practice = game.mode === "practice";
   $("r-kicker").textContent = practice ? "Practice run" : `Run of ${niceDate(run.date)}`;
   const reason = run.last && run.last.reason;
-  $("r-title").textContent = run.status === "escaped" ? `You escaped ${GAME_NAME}`
+  $("r-title").textContent = run.status === "escaped" ? `You escaped ${FIGURE.name}!`
     : reason === "timeout" || reason === "late" ? `${FIGURE.name} got you in stage\u00a0${run.last.round}`
     : reason === "abandoned" ? `You stopped running in stage ${run.round}`
     : `Caught in stage ${run.last ? run.last.round : run.round}`;
+  $("r-stamp").hidden = run.status !== "escaped";
+  if (run.status === "escaped") confetti();
   $("r-score").textContent = run.score;
   game.rank = null; $("r-rank").hidden = true;
   const endedAt = run.status === "escaped" ? CONFIG.ROUNDS : run.last ? run.last.round : run.round;
   drawRoute($("log-map"), { reached: endedAt, ended: run.status === "escaped" ? "escaped" : "crushed" });
-  $("r-avg").textContent = run.averageMs ? secs(run.averageMs) : "–";
+  $("r-avg").innerHTML = run.averageMs ? `${(run.averageMs / 1000).toFixed(1)}<i>s</i>` : "–";
   const fatalBox = $("fatal");
   if (run.last) {
     fatalBox.hidden = false;
@@ -733,7 +748,7 @@ async function tour() {
   audio.grindStop();
   await scene.crush();
   await sleep(900);
-  scene.clearFade(); showPlay(false); audio.music("menu");
+  scene.clearFade(); showPlay(false); audio.leave(); audio.music("menu");
   await loadSession();
 }
 
@@ -748,7 +763,7 @@ function practiceUsed() {
 }
 function practiceLabels() {
   const left = Math.max(0, PRACTICE_PER_DAY - practiceUsed());
-  const text = left ? `Practice run · ${left} left` : "No practice runs left today";
+  const text = left ? `Practice · ${left} left` : "No practice runs left today";
   for (const id of ["practice-start", "practice"]) { $(id).textContent = text; $(id).disabled = !left; }
 }
 
@@ -795,6 +810,14 @@ function measure(raw, js) {
   m.textContent = `${Math.round(m.n / m.t)} fps\nworst ${Math.round(m.worst * 1000)} ms\ncode ${(m.js / m.n).toFixed(1)} ms\n${$("scene").width}x${$("scene").height} ${flat ? "drawn" : "3D"}\n${scene.zoneFor(game.q ? game.q.round : 1).id}`;
   m.n = m.t = m.worst = m.js = 0;
 }
+/** The dial. Gives the number of seconds back if it has just changed. */
+function tickClock(now) {
+  const rem = Math.max(0, game.deadline - now), shown = Math.ceil(rem / 1000), num = $("timer-num"), t = $("timer");
+  t.style.setProperty("--f", (rem / game.limit).toFixed(2));
+  t.classList.toggle("warm", rem <= 5000 && game.limit > 5000); t.classList.toggle("urgent", rem <= 3000);
+  if (num.textContent === String(shown)) return null;
+  num.textContent = shown; return shown;
+}
 function frame(now) {
   requestAnimationFrame(frame);
   if (governor.steady && now - last < 29) return;   // holding a steady 30
@@ -816,29 +839,22 @@ function frame(now) {
     crawl = crawled = 0;
   }
   if (state === S.QUESTION_ACTIVE || state === S.ANSWER_PENDING) {
-    const rem = Math.max(0, game.deadline - now);
-    const frac = rem / game.limit;
+    const rem = Math.max(0, game.deadline - now), frac = rem / game.limit, shown = tickClock(now);
     scene.setTimer(frac, rem);
-    $("timer").style.setProperty("--f", frac.toFixed(2));
-    const shown = Math.ceil(rem / 1000);
-    const num = $("timer-num");
-    if (num.textContent !== String(shown)) {
-      num.textContent = shown;
-      if (shown <= 3 && shown > 0 && state === S.QUESTION_ACTIVE) audio.play("tick");
-    }
-    $("timer").classList.toggle("urgent", rem <= 3000);
+    if (shown <= 3 && shown > 0 && state === S.QUESTION_ACTIVE) audio.play("tick");
     audio.grindSet(1 - frac, game.q && game.q.round >= CONFIG.LATE_ROUND_START);
     if (state === S.QUESTION_ACTIVE) {
       if (rem <= 5000 && game.limit > 5000 && !game.warned[5]) { game.warned[5] = true; say("5 seconds", true); }
       if (rem <= 3000 && !game.warned[3]) { game.warned[3] = true; say("3 seconds", true); }
-      if (rem <= 0) expire();
+      // Time's up: whatever's in the box goes in as the last guess, as if they'd pressed Go.
+      if (rem <= 0) { const text = input.value.trim(); if (text && !game.expiring && !game.tried.has(normalize(text))) submit(); else expire(); }
     }
-  } else if ($("timer").classList.contains("urgent")) $("timer").classList.remove("urgent");
+  } else if ($("timer").classList.contains("warm")) $("timer").classList.remove("warm", "urgent");
 
   if (state === S.RESULTS && game.mode === "daily" && now > nextTick) {
     nextTick = now + 250;
     const left = game.nextAt - now;
-    if (left > 0) $("next").innerHTML = `Next run in <b>${hms(left)}</b>`;
+    if (left > 0) $("next").innerHTML = `Tomorrow: <strong>${figureFor(addDays(DAY, 1)).name}</strong> is after you<br><b>${hms(left)}</b>`;
     else { $("next").textContent = "The next run is open."; $("new-day").hidden = false; }
   }
   fitViewport();
@@ -866,7 +882,7 @@ $("back-daily").addEventListener("click", backToDaily);
 $("share").addEventListener("click", shareResult);
 $("board-today").addEventListener("click", () => loadBoard("today"));
 $("board-yday").addEventListener("click", () => loadBoard("yday"));
-$("new-day").addEventListener("click", () => { scene.clearFade(); loadSession(); });
+$("new-day").addEventListener("click", () => location.reload());   // a new head to load as well as new questions
 $("mute").addEventListener("click", () => { audio.toggle(); setMute(); });
 form.addEventListener("submit", e => { e.preventDefault(); submit(); });
 input.addEventListener("input", () => form.classList.remove("wrong", "nope"));   // the note stays, the red goes
@@ -877,14 +893,15 @@ document.addEventListener("keydown", e => {
   if (k === "m" && !typing) { audio.toggle(); setMute(); }
 });
 // First tap or key anywhere turns the sound on (unless muted before).
-for (const ev of ["pointerdown", "keydown"]) window.addEventListener(ev, () => { audio.unlock(); setMute(); }, { once: true });
+// Kept up for good: a phone call or an alarm can stop the sound, and the next tap should bring it back.
+for (const ev of ["pointerup", "click", "keydown"]) window.addEventListener(ev, () => { audio.unlock(); setMute(); }, { capture: true, passive: true });
 // A hidden tab still loses time: when it comes back, ask the server what happened.
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState !== "visible") return;
   last = performance.now();
-  if ([S.QUESTION_ACTIVE, S.ANSWER_PENDING].includes(state)) resync();
+  if (newDay() && [S.INTRO, S.RESULTS].includes(state)) return location.reload();
+  if (state === S.QUESTION_ACTIVE) resync();   // with an answer on its way, the reply settles it
 });
-window.addEventListener("online", () => { if (game.offline) toast("Back online. Reconnecting…"); });
 addEventListener("resize", onResize);
 // Keep the answer box above the on-screen keyboard: size the page to the visible area.
 // iOS slides that area over a full-height page and doesn't always say so, hence the check every frame (see frame()).
@@ -920,6 +937,7 @@ function goDrawn() {
     old.replaceWith(canvas); flat = true; scene = createFlat(canvas, { reduced: REDUCED }); scene.onEvent = onEvent;
     scene.resize(); measureStage(); const round = game.q ? game.q.round : game.run ? game.run.round || 1 : 1; scene.jumpTo(round);
     await scene.prepare(); show();
+    setTimeout(() => { former && former.dispose && former.dispose(); former = null; }, 5000);   // by then nobody is waiting on it
     if (state === S.QUESTION_ACTIVE || state === S.ANSWER_PENDING) { const rem = Math.max(0, game.deadline - performance.now()); scene.setRound(game.q.round); scene.question(rem / game.limit, rem); }
     else if (state === S.INTRO) scene.intro({ slam: false });
   })();

@@ -828,7 +828,9 @@
       "Grandpa Pig",
       [
         "Suzy Sheep",
-        "Suzy"
+        "Suzy",
+        "Susie",
+        "Susie Sheep"
       ],
       [
         "Danny Dog",
@@ -1431,12 +1433,16 @@
     "category": "brands & products",
     "question": "A car brand that started in Britain (whoever owns it now)",
     "answers": [
-      "Aston Martin",
+      [
+        "Aston Martin",
+        "Aston"
+      ],
       "McLaren",
       [
         "Jaguar",
         "Jaguar Land Rover",
-        "JLR"
+        "JLR",
+        "Jag"
       ],
       [
         "Land Rover",
@@ -1449,7 +1455,10 @@
         "Rolls"
       ],
       "Bentley",
-      "Mini",
+      [
+        "Mini",
+        "Mini Cooper"
+      ],
       "Lotus",
       "MG",
       "Vauxhall",
@@ -2560,7 +2569,8 @@
       "Van Gogh",
       "Rembrandt",
       "Monet",
-      "Leonardo da Vinci"
+      "Leonardo da Vinci",
+      "Bernini"
     ],
     "explanation": "Michelangelo, Raphael, Donatello, Botticelli and Titian are the best known. Leonardo died in 1519, a year before Raphael.",
     "source": "https://en.wikipedia.org/wiki/Italian_Renaissance_painting",
@@ -3031,7 +3041,10 @@
       [
         "The Lord of the Rings: The Return of the King",
         "Return of the King",
-        "Lord of the Rings"
+        "Lord of the Rings",
+        "LOTR",
+        "Lord of the Rings Return of the King",
+        "LOTR Return of the King"
       ],
       "Million Dollar Baby",
       "Crash",
@@ -3042,7 +3055,10 @@
       "The King's Speech",
       "The Artist",
       "Argo",
-      "12 Years a Slave",
+      [
+        "12 Years a Slave",
+        "Twelve Years a Slave"
+      ],
       "Birdman",
       "Spotlight",
       "Moonlight",
@@ -3089,7 +3105,12 @@
     "answers": [
       "Canberra",
       "Ottawa",
-      "Washington",
+      [
+        "Washington",
+        "Washington DC",
+        "DC",
+        "Washington D.C."
+      ],
       "Brasília",
       "Ankara",
       "Abuja",
@@ -3114,7 +3135,8 @@
       "Ngerulmud",
       "Putrajaya",
       "Palikir",
-      "La Paz"
+      "La Paz",
+      "New Delhi"
     ],
     "reject": [
       "Sydney",
