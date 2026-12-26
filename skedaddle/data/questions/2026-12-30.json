@@ -214,7 +214,8 @@
         "Rhubarb",
         "Rhubarb and custard"
       ],
-      "Gingerbread"
+      "Gingerbread",
+      "99"
     ],
     "reject": [
       "Magnum",
@@ -2811,13 +2812,22 @@
     "round": 14,
     "difficulty": "hard",
     "category": "arts",
-    "question": "A monster, giant or witch in Homer's Odyssey",
+    "question": "A character in Homer's Odyssey",
     "answers": [
+      [
+        "Odysseus",
+        "Ulysses"
+      ],
+      "Penelope",
+      [
+        "Telemachus",
+        "Telemachos"
+      ],
       [
         "Cyclops",
         "Polyphemus",
-        "Cyclopes",
-        "The Cyclops"
+        "The Cyclops",
+        "Cyclopes"
       ],
       [
         "Siren",
@@ -2825,35 +2835,113 @@
         "The Sirens"
       ],
       [
-        "Scylla",
-        "scylla and charybdis",
-        "six headed monster"
-      ],
-      [
-        "Charybdis"
-      ],
-      [
         "Circe",
-        "cirque"
+        "Circi"
+      ],
+      [
+        "Calypso",
+        "Kalypso"
+      ],
+      [
+        "Poseidon",
+        "Neptune"
+      ],
+      [
+        "Athena",
+        "Athene",
+        "Minerva"
+      ],
+      [
+        "Zeus",
+        "Jupiter"
+      ],
+      [
+        "Hermes",
+        "Mercury"
+      ],
+      [
+        "Scylla",
+        "Scylla and Charybdis"
+      ],
+      "Charybdis",
+      [
+        "Argos",
+        "Argus",
+        "Odysseus's dog"
+      ],
+      "Eumaeus",
+      [
+        "Tiresias",
+        "Teiresias"
+      ],
+      [
+        "Nausicaa",
+        "Nausicaä"
+      ],
+      "Antinous",
+      "Eurymachus",
+      [
+        "Aeolus",
+        "Aiolos"
+      ],
+      [
+        "Helios",
+        "Hyperion"
       ],
       [
         "Laestrygonians",
-        "Laestrygonian",
-        "Laestrygones"
+        "Laestrygonian"
       ],
-      "Antiphates"
+      [
+        "Menelaus"
+      ],
+      [
+        "Helen",
+        "Helen of Troy"
+      ],
+      "Nestor",
+      "Laertes",
+      "Eurycleia",
+      "Alcinous",
+      "Arete",
+      "Achilles",
+      "Agamemnon",
+      "Ajax",
+      "Anticlea",
+      "Eurylochus",
+      "Elpenor",
+      [
+        "The suitors",
+        "Suitors",
+        "Suitor"
+      ],
+      [
+        "Lotus eaters",
+        "Lotus-eaters",
+        "Lotophagi"
+      ],
+      "Melanthius",
+      "Mentor",
+      "Ino",
+      "Proteus",
+      "Demodocus"
     ],
     "reject": [
       "Medusa",
       "Minotaur",
-      "Hydra",
-      "Kraken",
-      "Odysseus",
-      "Penelope"
+      "Hercules",
+      "Paris",
+      "Hector",
+      "Jason",
+      "Perseus",
+      "Theseus",
+      "Homer",
+      "Marge",
+      "Bart"
     ],
-    "explanation": "Odysseus gets past Polyphemus the Cyclops, the Laestrygonian giants, Circe, the Sirens, Scylla and Charybdis on his way home.",
+    "explanation": "Odysseus spends ten years getting home to Penelope and Telemachus, past the Cyclops, the Sirens, Circe and Calypso.",
     "source": "https://en.wikipedia.org/wiki/Odyssey",
-    "bankId": "open-a-monster-giant-or-witch-in-homer-s-odyssey",
+    "bankId": "open-a-character-in-homer-s-odyssey",
     "ease": 40,
     "figure": "homer"
   },

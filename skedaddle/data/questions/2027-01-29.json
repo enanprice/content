@@ -7,23 +7,35 @@
     "category": "animals & nature",
     "question": "An animal you might see on safari in Africa",
     "answers": [
-      "lion",
-      "elephant",
+      [
+        "lion",
+        "lioness"
+      ],
+      [
+        "elephant",
+        "african elephant"
+      ],
       "giraffe",
       "zebra",
       [
         "rhino",
-        "rhinoceros"
+        "rhinoceros",
+        "black rhino",
+        "white rhino"
       ],
       [
         "hippo",
         "hippopotamus"
       ],
-      "leopard",
+      [
+        "leopard",
+        "panther"
+      ],
       "cheetah",
       [
         "buffalo",
-        "cape buffalo"
+        "cape buffalo",
+        "water buffalo"
       ],
       [
         "antelope",
@@ -35,16 +47,26 @@
         "springbok",
         "gemsbok",
         "waterbuck",
-        "topi"
+        "topi",
+        "deer"
       ],
       [
         "wildebeest",
         "gnu"
       ],
       "hyena",
-      "warthog",
-      "crocodile",
-      "ostrich",
+      [
+        "warthog",
+        "wild boar"
+      ],
+      [
+        "crocodile",
+        "nile crocodile"
+      ],
+      [
+        "ostrich",
+        "bird"
+      ],
       [
         "monkey",
         "vervet monkey"
@@ -60,7 +82,8 @@
       [
         "wild dog",
         "african wild dog",
-        "painted dog"
+        "painted dog",
+        "cape hunting dog"
       ],
       "flamingo",
       "vulture",
@@ -91,14 +114,26 @@
         "dik dik"
       ],
       "aardwolf",
-      "bat-eared fox",
+      [
+        "bat-eared fox",
+        "fox"
+      ],
       "termite",
       "dung beetle",
       "guinea fowl",
       [
         "marabou stork",
         "stork"
-      ]
+      ],
+      "bongo",
+      "hyrax",
+      "nyala",
+      "hartebeest",
+      "spider",
+      "scorpion",
+      "steenbok",
+      "klipspringer",
+      "crane"
     ],
     "reject": [
       "tiger",
@@ -140,7 +175,12 @@
       ],
       [
         "brake",
-        "break"
+        "break",
+        "windbreak",
+        "teabreak",
+        "tea break",
+        "firebreak",
+        "lunch break"
       ],
       [
         "stake",
@@ -161,7 +201,11 @@
       [
         "ache",
         "headache",
-        "toothache"
+        "toothache",
+        "stomach ache",
+        "tummy ache",
+        "belly ache",
+        "backache"
       ],
       "jake",
       "blake",
@@ -190,7 +234,17 @@
       "teak",
       "beefsteak",
       "namesake",
-      "outtake"
+      "outtake",
+      "fruitcake/teacake/fishcake",
+      "beefcake",
+      "crake",
+      "clambake",
+      "betake",
+      "uptake",
+      "kittiwake",
+      "oatcake",
+      "heartache",
+      "hake"
     ],
     "reject": [
       "cook",
@@ -309,7 +363,8 @@
         "Congo DR",
         "Congo",
         "DRC",
-        "Congo-Kinshasa"
+        "Congo-Kinshasa",
+        "democratic republic of congo"
       ],
       "New Zealand"
     ],
@@ -415,7 +470,8 @@
       ],
       [
         "Caribbean Sea",
-        "Caribbean"
+        "Caribbean",
+        "carib"
       ],
       "North Sea",
       "Red Sea",
@@ -431,7 +487,11 @@
         "Caspian"
       ],
       "Aral Sea",
-      "Sea of Galilee",
+      [
+        "Sea of Galilee",
+        "galilee",
+        "tiberius"
+      ],
       "Salton Sea",
       "Celtic Sea",
       [
@@ -439,7 +499,10 @@
         "Hebrides Sea"
       ],
       "Wadden Sea",
-      "Sea of Azov",
+      [
+        "Sea of Azov",
+        "azov"
+      ],
       [
         "Sea of Marmara",
         "Marmara Sea"
@@ -459,11 +522,16 @@
       "Alboran Sea",
       "Arabian Sea",
       "Andaman Sea",
-      "South China Sea",
+      [
+        "South China Sea",
+        "china"
+      ],
       "East China Sea",
       [
         "Sea of Japan",
-        "East Sea"
+        "East Sea",
+        "japan",
+        "japanese"
       ],
       "Yellow Sea",
       "Coral Sea",
@@ -490,13 +558,19 @@
       "Laptev Sea",
       "East Siberian Sea",
       "White Sea",
-      "Sea of Okhotsk",
+      [
+        "Sea of Okhotsk",
+        "okhotsk"
+      ],
       "Scotia Sea",
       "Amundsen Sea",
       "Bellingshausen Sea",
       "Solomon Sea",
       "Bismarck Sea",
-      "Sea of Crete",
+      [
+        "Sea of Crete",
+        "cretan"
+      ],
       "Libyan Sea",
       "Levantine Sea",
       "Thracian Sea",
@@ -551,7 +625,9 @@
       "Davis Sea",
       "D'Urville Sea",
       "King Haakon VII Sea",
-      "Lazarev Sea"
+      "Lazarev Sea",
+      "Sea Of Tranquility",
+      "Sea Of Tranquillity"
     ],
     "reject": [
       "Atlantic",
@@ -585,53 +661,89 @@
     "answers": [
       [
         "korma",
-        "chicken korma"
+        "chicken korma",
+        "lamb korma",
+        "vegetable korma"
       ],
       [
         "tikka masala",
-        "chicken tikka masala"
+        "chicken tikka masala",
+        "masala"
       ],
       [
         "madras",
-        "chicken madras"
+        "chicken madras",
+        "beef madras",
+        "lamb madras",
+        "prawn madras",
+        "madrass"
       ],
-      "vindaloo",
+      [
+        "vindaloo",
+        "chicken vindaloo",
+        "lamb vindaloo",
+        "tindaloo"
+      ],
       [
         "jalfrezi",
         "chicken jalfrezi"
       ],
-      "balti",
+      [
+        "balti",
+        "chicken balti",
+        "lamb balti"
+      ],
       [
         "bhuna",
-        "bhoona"
+        "bhoona",
+        "lamb bhuna",
+        "chicken bhuna"
       ],
-      "rogan josh",
-      "dopiaza",
+      [
+        "rogan josh",
+        "lamb rogan josh",
+        "rogan"
+      ],
+      [
+        "dopiaza",
+        "chicken dopiaza"
+      ],
       "dhansak",
-      "biryani",
+      [
+        "biryani",
+        "lamb biryani"
+      ],
       [
         "butter chicken",
-        "murgh makhani"
+        "murgh makhani",
+        "makhani",
+        "butter",
+        "haandi"
       ],
       [
         "thai green",
         "thai green curry",
-        "green"
+        "green",
+        "green thai",
+        "thai"
       ],
       [
         "thai red",
         "red",
-        "thai red curry"
+        "thai red curry",
+        "red thai"
       ],
       [
         "katsu",
         "chicken katsu",
-        "katsu curry"
+        "katsu curry",
+        "japanese"
       ],
       "massaman",
       [
         "passanda",
-        "pasanda"
+        "pasanda",
+        "chicken pasanda"
       ],
       [
         "phaal",
@@ -647,19 +759,24 @@
         "dal",
         "daal",
         "dhal",
-        "tarka dal"
+        "tarka dal",
+        "dal makhani"
       ],
       "pathia",
       [
         "chana masala",
-        "chickpea"
+        "chickpea",
+        "chana"
       ],
       [
         "goan fish",
         "goan",
         "fish"
       ],
-      "karahi",
+      [
+        "karahi",
+        "korai"
+      ],
       "keema",
       "aloo gobi",
       [
@@ -675,7 +792,8 @@
       ],
       [
         "yellow",
-        "thai yellow"
+        "thai yellow",
+        "yellow thai"
       ],
       [
         "rendang",
@@ -705,7 +823,24 @@
       "laksa",
       "xacuti",
       "malabar",
-      "kadai"
+      "kadai",
+      "tandoori/tandoori chicken",
+      "garlic chicken/garlic chilli chicken/south indian garlic chilli chicken/chilli chicken",
+      "naga",
+      "chasni",
+      "beef/beef curry",
+      "ceylon",
+      "bombay aloo",
+      "methi",
+      "coconut",
+      "achari",
+      "afghani",
+      "mughlai/moglai",
+      "kerala",
+      "shashlik",
+      "jungle",
+      "mushroom",
+      "pilau"
     ],
     "reject": [
       "lasagne",
@@ -730,19 +865,36 @@
     "category": "film, tv & music",
     "question": "An Ed Sheeran song",
     "answers": [
-      "Shape of You",
-      "Perfect",
+      [
+        "Shape of You",
+        "shape of u",
+        "shape"
+      ],
+      [
+        "Perfect",
+        "perfect symphony",
+        "perfect duet"
+      ],
       "Thinking Out Loud",
-      "Castle on the Hill",
+      [
+        "Castle on the Hill",
+        "castle on a hill"
+      ],
       "Bad Habits",
       "Shivers",
       [
         "The A Team",
         "A Team"
       ],
-      "Galway Girl",
+      [
+        "Galway Girl",
+        "galway"
+      ],
       "Photograph",
-      "Lego House",
+      [
+        "Lego House",
+        "lego home"
+      ],
       "Sing",
       "Don't",
       "Bloodstream",
@@ -800,7 +952,10 @@
       "Life Goes On",
       "Curtains",
       "Autumn Leaves",
-      "Wake Me Up",
+      [
+        "Wake Me Up",
+        "wake me up when its over"
+      ],
       "Hearts Don't Break Around Here",
       "Tides",
       "First Times",
@@ -809,7 +964,40 @@
       "Magical",
       "Drive",
       "Symmetry",
-      "A Little More"
+      "A Little More",
+      "Save Myself",
+      "All Of The Stars",
+      "Everything Has Changed",
+      "Grade 8",
+      "End Game",
+      "Bibia Be Ye Ye",
+      "Love In Slow Motion",
+      "Im A Mess",
+      "The Man",
+      "This",
+      "Gold Rush",
+      "Collide",
+      "Stop The Rain",
+      "Sunburn",
+      "Wild Rose",
+      "The Hills Of Aberfeldy",
+      "Be Right Now",
+      "Remember The Name",
+      "Even My Dad Does Sometimes",
+      "Leave Your Life",
+      "Cold Coffee",
+      "Little Bird",
+      "U N I",
+      "City/the City",
+      "Dusty",
+      "Vega",
+      "Saltwater",
+      "In Other Words",
+      "Make It Rain",
+      "Peru",
+      "Wayfaring Stranger",
+      "I Was Made For Loving You",
+      "Heaven"
     ],
     "reject": [
       "Someone Like You",
@@ -842,9 +1030,15 @@
         "Dominican Republic",
         "DR"
       ],
-      "Puerto Rico",
+      [
+        "Puerto Rico",
+        "porto rico"
+      ],
       "Barbados",
-      "Trinidad",
+      [
+        "Trinidad",
+        "trinidad tobago"
+      ],
       "Tobago",
       "Trinidad and Tobago",
       [
@@ -949,8 +1143,7 @@
       "Grand Turk",
       "Bahamas",
       [
-        "New Providence",
-        "Nassau"
+        "New Providence"
       ],
       "Grand Bahama",
       "Andros",
@@ -1401,7 +1594,9 @@
       "Islas Los Frailes",
       "Caracas Islands",
       "Los Hermanos Archipelago",
-      "Los Testigos Islands"
+      "Los Testigos Islands",
+      "Paradise Island",
+      "Windward Islands"
     ],
     "reject": [
       "Bermuda",
@@ -1439,7 +1634,21 @@
         "nan",
         "garlic naan",
         "peshwari naan",
-        "keema naan"
+        "keema naan",
+        "plain naan",
+        "peshwari",
+        "cheese naan",
+        "garlic and coriander naan",
+        "keema",
+        "coriander naan",
+        "butter naan",
+        "tandoori naan",
+        "plain nan",
+        "paneer naan",
+        "pesh naan",
+        "cheese nan",
+        "chilli naan",
+        "kulcha naan"
       ],
       [
         "chapati",
@@ -1447,10 +1656,18 @@
         "chappati"
       ],
       "roti",
-      "paratha",
+      [
+        "paratha",
+        "aloo paratha",
+        "stuffed paratha",
+        "lachha paratha"
+      ],
       [
         "puri",
-        "poori"
+        "poori",
+        "puree",
+        "pani puri",
+        "pain puri"
       ],
       "bhatura",
       [
@@ -1479,7 +1696,8 @@
       "bhakri",
       "bhakhri",
       "puran poli",
-      "khakhra"
+      "khakhra",
+      "flatbread/flat bread"
     ],
     "reject": [
       "pitta",
@@ -1494,7 +1712,7 @@
     "explanation": "Answers include naan, chapati, roti, paratha, puri, bhatura and papadum.",
     "source": "https://en.wikipedia.org/wiki/Indian_bread",
     "bankId": "open-indian-bread",
-    "ease": 63.0
+    "ease": 63
   },
   {
     "id": "2027-01-29-r10",
@@ -1612,24 +1830,36 @@
       [
         "rockhopper",
         "southern rockhopper",
-        "northern rockhopper"
+        "northern rockhopper",
+        "crested",
+        "northern",
+        "rock hopping"
       ],
       "macaroni",
       "gentoo",
       "adelie",
       "chinstrap",
-      "humboldt",
+      [
+        "humboldt",
+        "peruvian"
+      ],
       "magellanic",
       [
         "african",
         "jackass",
-        "black-footed"
+        "black-footed",
+        "african jackass",
+        "south african",
+        "banded"
       ],
       [
         "little",
         "fairy",
         "blue",
-        "little blue"
+        "little blue",
+        "small",
+        "white flippered",
+        "blue fairy"
       ],
       "galapagos",
       "royal",
@@ -1678,12 +1908,21 @@
       [
         "Samuel",
         "1 Samuel",
-        "2 Samuel"
+        "2 Samuel",
+        "first samuel",
+        "second samuel",
+        "i samuel",
+        "ii samuel",
+        "samuel 1"
       ],
       [
         "Kings",
         "1 Kings",
-        "2 Kings"
+        "2 Kings",
+        "first kings",
+        "second kings",
+        "i kings",
+        "kings 1"
       ],
       [
         "Chronicles",
@@ -1702,7 +1941,9 @@
       "Ecclesiastes",
       [
         "Song of Songs",
-        "Song of Solomon"
+        "Song of Solomon",
+        "solomon",
+        "solomans song"
       ],
       "Isaiah",
       "Jeremiah",
@@ -1757,37 +1998,64 @@
     "category": "food & drink",
     "question": "A variety of potato",
     "answers": [
-      "maris piper",
+      [
+        "maris piper",
+        "maris"
+      ],
       "king edward",
       [
         "jersey royal",
-        "jersey royals"
+        "jersey royals",
+        "jersey",
+        "royal jersey",
+        "jersey new"
       ],
       "charlotte",
       [
         "desiree",
-        "désirée"
+        "désirée",
+        "red desiree"
       ],
       "maris peer",
-      "rooster",
+      [
+        "rooster",
+        "red rooster"
+      ],
       [
         "russet",
         "russet burbank",
         "idaho"
       ],
-      "yukon gold",
+      [
+        "yukon gold",
+        "yukon"
+      ],
       "estima",
       "anya",
       "marfona",
-      "pink fir apple",
+      [
+        "pink fir apple",
+        "pink fir"
+      ],
       [
         "new",
-        "baby"
+        "baby",
+        "new potatoes",
+        "baby new",
+        "baby potatoes",
+        "earlies",
+        "first earlies"
       ],
-      "red",
+      [
+        "red",
+        "red skinned"
+      ],
       "rocket",
       "arran pilot",
-      "sweet",
+      [
+        "sweet",
+        "sweet potatoes"
+      ],
       "saxon",
       "melody",
       "pentland javelin",
@@ -1854,7 +2122,28 @@
       "blue danube",
       "sante",
       "lumper",
-      "osprey"
+      "osprey",
+      "salad",
+      "king charles",
+      "sebago",
+      "cyprus",
+      "purple majesty",
+      "vale's emerald",
+      "marabel",
+      "romano",
+      "blue",
+      "orla",
+      "arran victory",
+      "ayrshire",
+      "ayrshires",
+      "epicure",
+      "violet",
+      "all rounder",
+      "linda",
+      "waxy",
+      "chippies choice",
+      "white potato",
+      "baked"
     ],
     "reject": [
       "granny smith",
@@ -1881,30 +2170,38 @@
     "answers": [
       [
         "Venus de Milo",
-        "Aphrodite of Milos"
+        "Aphrodite of Milos",
+        "venus"
       ],
       [
         "Winged Victory of Samothrace",
         "Winged Victory",
-        "Nike of Samothrace"
+        "Nike of Samothrace",
+        "victory of samothrace"
       ],
       [
         "Liberty Leading the People",
-        "Liberty"
+        "Liberty",
+        "delacroix"
       ],
       [
         "The Raft of the Medusa",
-        "Raft of the Medusa"
+        "Raft of the Medusa",
+        "the medusa",
+        "medusa"
       ],
       [
         "The Coronation of Napoleon",
-        "Coronation of Napoleon"
+        "Coronation of Napoleon",
+        "consecration of the emperor napoleon",
+        "the coronation"
       ],
       [
         "The Wedding at Cana",
         "The Wedding Feast at Cana",
         "Wedding at Cana",
-        "Wedding Feast at Cana"
+        "Wedding Feast at Cana",
+        "the marriage at cana"
       ],
       [
         "Virgin of the Rocks",
@@ -1936,7 +2233,8 @@
       ],
       [
         "Grande Odalisque",
-        "La Grande Odalisque"
+        "La Grande Odalisque",
+        "une odalisque"
       ],
       [
         "Oath of the Horatii",
@@ -1944,7 +2242,8 @@
       ],
       [
         "Psyche Revived by Cupid's Kiss",
-        "Cupid and Psyche"
+        "Cupid and Psyche",
+        "psyche and cupid"
       ],
       [
         "Great Sphinx of Tanis",
@@ -1957,11 +2256,13 @@
       ],
       [
         "Code of Hammurabi",
-        "The Code of Hammurabi"
+        "The Code of Hammurabi",
+        "stele of hammurabi"
       ],
       [
         "Dying Slave",
-        "The Dying Slave"
+        "The Dying Slave",
+        "captive slave"
       ],
       [
         "Rebellious Slave",
@@ -1980,7 +2281,8 @@
       ],
       [
         "The Cardsharp with the Ace of Diamonds",
-        "The Card Sharp"
+        "The Card Sharp",
+        "the cheat with the ace of diamonds"
       ],
       [
         "Death of the Virgin",
@@ -2021,7 +2323,11 @@
       [
         "Gabrielle d'Estrées and one of her sisters",
         "Gabrielle d'Estrees"
-      ]
+      ],
+      "Gilles",
+      "Pierrot",
+      "Bathsheba",
+      "Rembrandt Self Portrait"
     ],
     "reject": [
       "Mona Lisa",
@@ -2053,7 +2359,10 @@
       "Pirelli",
       "Goodyear",
       "Dunlop",
-      "Continental",
+      [
+        "Continental",
+        "conti"
+      ],
       "Bridgestone",
       "Hankook",
       "Firestone",
@@ -2064,7 +2373,8 @@
       "Falken",
       [
         "BFGoodrich",
-        "BF Goodrich"
+        "BF Goodrich",
+        "goodrich"
       ],
       "Cooper",
       "Nexen",
@@ -2108,7 +2418,34 @@
       "Metzeler",
       "Zeetex",
       "Tourador",
-      "Blackcircles"
+      "Blackcircles",
+      "Kleber",
+      "Fulda",
+      "Sava",
+      "Mitas",
+      "Jinyu",
+      "Rapid",
+      "Nitto",
+      "Federal",
+      "Prinx",
+      "Debica",
+      "Rovelo",
+      "Riken",
+      "Tigar",
+      "Infinity",
+      "Blacklion",
+      "Tracmax",
+      "Imperial",
+      "Hifly",
+      "Atlas",
+      "Mastersteel",
+      "Trelleborg",
+      "Hutchinson",
+      "Panaracer",
+      "Marshal",
+      "Sunny",
+      "Wanli",
+      "Starmaxx"
     ],
     "reject": [
       "Ferrari",
@@ -2140,7 +2477,8 @@
       ],
       [
         "Malmö",
-        "Malmo"
+        "Malmo",
+        "malmur"
       ],
       "Uppsala",
       "Kiruna",
@@ -2242,7 +2580,10 @@
       "Trelleborg",
       "Hudiksvall",
       "Haparanda",
-      "Vimmerby"
+      "Vimmerby",
+      "Angelholm",
+      "Gallivare",
+      "Abisko"
     ],
     "reject": [
       "Stockholm",
@@ -2274,11 +2615,17 @@
         "Red Dead Redemption 2",
         "RDR2",
         "Red Dead",
-        "Red Dead Revolver"
+        "Red Dead Revolver",
+        "rdr",
+        "red dead 2",
+        "red dead redemption two",
+        "undead nightmare",
+        "red dead online"
       ],
       [
         "Bully",
-        "Canis Canem Edit"
+        "Canis Canem Edit",
+        "bully scholarship edition"
       ],
       [
         "L.A. Noire",
@@ -2293,7 +2640,13 @@
         "Manhunt",
         "Manhunt 2"
       ],
-      "Midnight Club",
+      [
+        "Midnight Club",
+        "midnight club la",
+        "midnight club 3",
+        "midnight club los angeles",
+        "midnight club 2"
+      ],
       [
         "The Warriors",
         "Warriors"
@@ -2341,10 +2694,19 @@
     "category": "science & body",
     "question": "A metamorphic rock",
     "answers": [
-      "marble",
+      [
+        "marble",
+        "marble stone",
+        "white marble",
+        "connemara marble"
+      ],
       "slate",
       "quartzite",
-      "gneiss",
+      [
+        "gneiss",
+        "nice",
+        "gneis"
+      ],
       "schist",
       "phyllite",
       "hornfels",
@@ -2371,7 +2733,8 @@
       "talc schist",
       "verdite",
       "cataclasite",
-      "metapelite"
+      "metapelite",
+      "jade"
     ],
     "reject": [
       "granite",
@@ -2410,14 +2773,24 @@
         "Der Ring des Nibelungen",
         "Ring Cycle",
         "The Ring",
-        "Ring of the Nibelung"
+        "Ring of the Nibelung",
+        "ring of nibelungen",
+        "the ring of nibelung",
+        "niebelungen",
+        "nibelungen",
+        "the ring trilogy"
       ],
       [
         "Die Walküre",
         "Die Walkure",
         "The Valkyrie",
         "The Valkyries",
-        "Valkyrie"
+        "Valkyrie",
+        "ride of the valkyries",
+        "flight of the valkyries",
+        "the ride of the valkyries",
+        "walkure",
+        "die valkyrie"
       ],
       [
         "Das Rheingold",
@@ -2432,9 +2805,14 @@
       ],
       [
         "Tristan und Isolde",
-        "Tristan and Isolde"
+        "Tristan and Isolde",
+        "tristan",
+        "tristan and iseult"
       ],
-      "Parsifal",
+      [
+        "Parsifal",
+        "percival"
+      ],
       "Lohengrin",
       [
         "Tannhäuser",
@@ -2451,7 +2829,8 @@
         "Die Meistersinger",
         "The Mastersingers of Nuremberg",
         "The Mastersingers",
-        "Meistersinger"
+        "Meistersinger",
+        "der meistersinger"
       ],
       "Rienzi",
       [

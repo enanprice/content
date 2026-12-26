@@ -832,7 +832,9 @@
         "Games Workshop"
       ],
       "Yoto",
-      "Trolls"
+      "Trolls",
+      "Sylvanians",
+      "LOL"
     ],
     "reject": [
       "Smyths",
@@ -3170,46 +3172,44 @@
     "date": "2026-12-29",
     "round": 20,
     "difficulty": "brutal",
-    "category": "science & body",
-    "question": "A lanthanide element",
+    "category": "places",
+    "question": "An African capital city beginning with A",
     "answers": [
-      "lanthanum",
+      "Accra",
+      "Abuja",
       [
-        "cerium",
-        "ce"
+        "Algiers",
+        "Algier"
       ],
-      "praseodymium",
-      "neodymium",
-      "promethium",
-      "samarium",
-      "europium",
-      "gadolinium",
-      "terbium",
-      "dysprosium",
-      "holmium",
-      "erbium",
-      "thulium",
-      "ytterbium",
-      "lutetium"
+      [
+        "Addis Ababa",
+        "Addis",
+        "Adis Ababa"
+      ],
+      [
+        "Antananarivo",
+        "Tananarive"
+      ],
+      [
+        "Asmara",
+        "Asmera"
+      ]
     ],
     "reject": [
-      "uranium",
-      "plutonium",
-      "thorium",
-      "actinium",
-      "yttrium",
-      "scandium",
-      "radium",
-      "titanium",
-      "tungsten",
-      "lithium",
-      "iridium",
-      "osmium",
-      "rare earth"
+      "Alexandria",
+      "Abidjan",
+      "Cairo",
+      "Nairobi",
+      "Ankara",
+      "Athens",
+      "Amman",
+      "Abu Dhabi",
+      "Agadir",
+      "Angola"
     ],
-    "explanation": "Lanthanum, cerium, praseodymium, neodymium, promethium, samarium, europium, gadolinium, terbium, dysprosium, holmium, erbium, thulium, ytterbium and lutetium.",
-    "source": "https://en.wikipedia.org/wiki/Lanthanide",
-    "bankId": "open-lanthanide-element",
-    "ease": 10
+    "explanation": "Accra (Ghana), Abuja (Nigeria), Algiers (Algeria), Addis Ababa (Ethiopia), Antananarivo (Madagascar) and Asmara (Eritrea).",
+    "source": "https://en.wikipedia.org/wiki/List_of_national_capitals",
+    "bankId": "open-an-african-capital-city-beginning-with-a",
+    "ease": 14
   }
 ]

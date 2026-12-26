@@ -252,14 +252,14 @@ export async function buildStores(scene) {
   h.own.tube = { scene: new T.Mesh(new T.CylinderGeometry(.022, .022, 1.5, 8).rotateX(H), new T.MeshBasicMaterial({ color: new T.Color(4.4, 3.9, 3.0) })) }; h.own.shade = { scene: new T.Mesh(merge([block(.3, .05, 1.66), block(.02, 1.2, .02, 0, .05, -.6), block(.02, 1.2, .02, 0, .05, .6)]), paint(0x56605c, .5, .4, { side: T.DoubleSide })) };
   for (let i = 0; i < 7; i++) { const z = i * 8 + 4; for (const o of [-.07, .07]) h.put("tube", z, 2.4 + o, { y: 3.72, ry: 0 }); h.put("shade", z, 2.4, { y: 3.76, ry: 0 }); h.lamp(z, 2.3, 3.4, W, { tone: [.36, .29, .18], w: 4.4, hgt: 5 }); }
   // Overhead: joists, a fat silver duct, pipes and a tray of cables, all running his way.
-  h.own.joist = { scene: new T.Mesh(merge([block(18, .34, .07, -2), block(18, .05, .26, -2), block(18, .05, .26, -2, .32)]), paint(0x5d3a2c, .6, .3)) }; for (let i = 0; i < 20; i++) h.put("joist", i * 2.8 + .6, 0, { y: Y - .4, ry: 0 });
+  h.own.joist = { scene: new T.Mesh(merge([block(18, .34, .07, -2), block(18, .05, .26, -2), block(18, .05, .26, -2, .32)]), paint(0x9a5a3e, .6, .1, { emissive: 0x3a1f14, emissiveIntensity: .8 })) }; for (let i = 0; i < 20; i++) h.put("joist", i * 2.8 + .6, 0, { y: Y - .4, ry: 0 });
   const round = (d, y, r, m) => h.wall(Array.from({ length: 13 }, (_, i) => [d + r * Math.cos(i / 12 * TAU), y + r * Math.sin(i / 12 * TAU)]), m);
   round(.7, Y - .72, .27, paint(0xa9adab, .35, .8)); round(3.7, Y - .55, .08, pipe); round(3.45, Y - .55, .05, steel); round(-1.5, Y - .6, .09, pipe); round(-1.8, Y - .55, .05, steel); h.wall([[-.6, Y - .42], [-.6, Y - .55], [-.15, Y - .55], [-.15, Y - .42]], paint(0x33383a, .6, .5));
   h.own.collar = { scene: new T.Mesh(new T.CylinderGeometry(.3, .3, .06, 24, 1).rotateX(H), steel) }; for (let i = 0; i < 28; i++) h.put("collar", i * 2 + 1, .7, { y: Y - .72, ry: 0 });
   // A second tier on the racks, right up to the pipes.
   h.own.shelf2 = { scene: new T.Mesh(merge([block(.62, .05, 2.3), block(.05, 1.0, .05, -.29, 0, -1.12), block(.05, 1.0, .05, -.29, 0, 1.12)]), paint(0x4c5a60, .5, .5)) }; h.own.carton = { scene: new T.Mesh(merge([block(.46, .42, .5), block(.47, .425, .07)]), card) };
   for (let i = 0; i < 24; i++) { const z = i * LEN / 24 + 1; h.put("shelf2", z, 4.95, { y: 2.78, ry: 0 }); for (let j = 0; j < 4; j++) if (h.rnd() < .75) h.put("carton", z - .85 + j * .56, 4.95, { y: 2.83, ry: h.R(-.12, .12), s: h.R(.8, 1.1), sy: h.R(.7, 1.6) }); }
-  ceiling(h, Y, 4, [1.7, 2.2], paint(0x3b3d3a, .95), { bars: [2, 2] });
+  ceiling(h, Y, 4, [1.7, 2.2], paint(0x6d706a, .95, 0, { emissive: 0x2a2620, emissiveIntensity: .7 }), { bars: [2, 2] });
   return finish(h, { power: 46, colour: 0xffe9c4, reach: 10 });
 }
 
@@ -281,7 +281,7 @@ export async function buildAquarium(scene) {
   const fan = (col, sp) => { const p = [], n = [], grow = (x, y, a, l, w, d) => { const X = x + Math.sin(a) * l, Y = y + Math.cos(a) * l, u = Math.cos(a) * w, v = -Math.sin(a) * w; for (const [ax, ay, az] of [[x - u, y - v, 0], [x + u, y + v, 0], [X + u * .7, Y + v * .7, 0], [x - u, y - v, 0], [X + u * .7, Y + v * .7, 0], [X - u * .7, Y - v * .7, 0]]) { p.push(ax, ay, az + Math.sin(ax * 9) * .05); n.push(0, .3, 1); } if (d) for (const s of d > 4 ? [-sp, 0, sp] : [-sp, sp]) grow(X, Y, a + s * (.7 + rnd() * .6), l * .80, w * .72, d - 1); }; grow(0, 0, 0, .16, .022, 6); const g = new T.BufferGeometry(); g.setAttribute("position", new T.Float32BufferAttribute(p, 3)); g.setAttribute("normal", new T.Float32BufferAttribute(n, 3)); return { scene: new T.Mesh(g, foliage(paint(col, .8), { sway: 1.2, height: 1, glow: .4 })) }; };
   Object.assign(h.own, { kelp0: kelp(), kelp1: kelp(), fan0: fan(0xb03a4a, .5), fan1: fan(0xd08a2a, .42), fan2: fan(0x7a4aa0, .55) });
   const at = (n, z, d, o = {}) => h.put(n, z, d, { ry: rnd() * TAU, ...o, y: sandy(pathX(z) + d, z) + (o.y || 0) });
-  for (let i = 0; i < 26; i++) { const z = (i + rnd()) * LEN / 26, d = R(4.4, 9.5), s = R(.35, 1.3); at("rock" + i % 3, z, d, { s }); for (let k = 0; k < 2; k++) at(rnd() < .5 ? "fan" + (i + k) % 3 : "kelp" + k, z + R(-.7, .7), d - R(.2, .9) * s, { s: R(.6, 1.1), y: .1, ry: R(-.6, .6) - H }); }
+  for (let i = 0; i < 26; i++) { const z = (i + rnd()) * LEN / 26, d = R(4.4, 9.5), s = R(.35, 1.3); at("rock" + i % 3, z, d, { s }); for (let k = 0; k < 2; k++) at(rnd() < .5 || d < 6.5 ? "fan" + (i + k) % 3 : "kelp" + k, z + R(-.7, .7), d - R(.2, .9) * s, { s: R(.6, 1.1), y: .1, ry: R(-.6, .6) - H }); }
   for (let i = 0; i < 20; i++) at("kelp" + i % 2, (i + rnd()) * LEN / 20, R(5.6, 10), { s: R(.8, 1.4) });
   for (let i = 0; i < 16; i++) at("fan" + i % 3, (i + rnd()) * LEN / 16, R(2.2, 3.4), { s: R(.35, .6), ry: -H + R(-.5, .5) });
   h.put("dutch_ship_large_01", 30, 7.6, { y: -.8, ry: .5, s: .17, tilt: .22 });
@@ -365,7 +365,7 @@ export async function buildRoof(scene) {
     if (rnd() < .5) for (const q of [x, on && y2]) if (q) { q.fillStyle = on ? "#7a4a26" : "#39404a"; q.fillRect(X, Yy, 12, hh); q.fillRect(X + w - 12, Yy, 12, hh); }   // curtains
     for (const q of [x, y2]) { q.fillStyle = q === x ? "#d8cfc0" : "#000"; q.fillRect(X + w / 2 - 2, Yy, 4, hh); q.fillRect(X, Yy + hh / 2 - 2, w, 4); } } }
   const texture = q => { const m = new T.CanvasTexture(q); m.wrapS = m.wrapT = T.RepeatWrapping; m.colorSpace = T.SRGBColorSpace; m.anisotropy = 4; return m; };
-  const town = new T.MeshStandardMaterial({ map: texture(c), emissiveMap: texture(gl), emissive: 0xffffff, emissiveIntensity: .8, roughness: .85 }), tops = paint(0x4d4a4c, .9), trim = paint(0x9c8f80, .85), b1 = [], b2 = [], b3 = [];
+  const town = new T.MeshStandardMaterial({ map: texture(c), emissiveMap: texture(gl), emissive: 0xffffff, emissiveIntensity: .8, roughness: .85, color: 0x6c7088 }), tops = paint(0x343644, .9), trim = paint(0x5c5c6c, .85), b1 = [], b2 = [], b3 = [];
   // Near roofs sit well below the parapet, so he always has open sky behind him; the skyline climbs further off.
   for (let i = 0; i < 64; i++) { const d = 15 + Math.pow(rnd(), 1.2) * 74, z = R(0, LEN), w = R(6, 12), l = R(6, 11), t = d < 34 ? -R(3.5, 8) : -R(1, 6) - d * .06 + (rnd() < .3 ? R(5, 13) : 0);
     b1.push(block(w, 30, l, d, t - 30, z, 13)); b3.push(block(w + .7, .35, l + .7, d, t - .1, z), block(w + .3, .5, l + .3, d, t + .25, z));

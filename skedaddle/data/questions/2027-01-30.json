@@ -7,13 +7,28 @@
     "category": "words",
     "question": "A word for moving on foot, like 'walk'",
     "answers": [
-      "run",
-      "jog",
+      [
+        "run",
+        "running"
+      ],
+      [
+        "jog",
+        "jogging"
+      ],
       "sprint",
-      "skip",
+      [
+        "skip",
+        "skipping"
+      ],
       "hop",
-      "stroll",
-      "march",
+      [
+        "stroll",
+        "strolling"
+      ],
+      [
+        "march",
+        "marching"
+      ],
       [
         "tiptoe",
         "tip-toe"
@@ -27,8 +42,14 @@
       "dash",
       "race",
       "wander",
-      "hike",
-      "stride",
+      [
+        "hike",
+        "hiking"
+      ],
+      [
+        "stride",
+        "striding"
+      ],
       "strut",
       "amble",
       "trot",
@@ -48,7 +69,10 @@
       "plod",
       "waddle",
       "step",
-      "ramble",
+      [
+        "ramble",
+        "rambling"
+      ],
       [
         "stagger",
         "stumble"
@@ -109,7 +133,27 @@
       "zoom",
       "bounce",
       "scramble",
-      "perambulate"
+      "perambulate",
+      "walking/fast walk",
+      "wade",
+      "tramp",
+      "sashay",
+      "ambulate",
+      "yomp",
+      "trundle",
+      "shimmy",
+      "lunge",
+      "on foot",
+      "lollop",
+      "walkabout",
+      "constitutional",
+      "slink",
+      "footslog",
+      "rove",
+      "pad",
+      "pootle",
+      "nip",
+      "shanks pony"
     ],
     "reject": [
       "swim",
@@ -140,21 +184,40 @@
         "blue whale",
         "killer whale",
         "orca",
-        "humpback"
+        "humpback",
+        "sperm whale",
+        "humpback whale",
+        "beluga whale",
+        "pilot whale",
+        "minke whale",
+        "fin whale",
+        "baleen whale",
+        "beluga"
       ],
-      "dolphin",
-      "octopus",
+      [
+        "dolphin",
+        "bottlenose dolphin"
+      ],
+      [
+        "octopus",
+        "blue ringed octopus",
+        "dumbo octopus"
+      ],
       [
         "crab",
-        "hermit crab"
+        "hermit crab",
+        "horseshoe crab"
       ],
       [
         "turtle",
-        "sea turtle"
+        "sea turtle",
+        "turtoise"
       ],
       [
         "seal",
-        "sea lion"
+        "sea lion",
+        "elephant seal",
+        "leopard seal"
       ],
       [
         "jellyfish",
@@ -176,9 +239,15 @@
         "mantis shrimp"
       ],
       "walrus",
-      "sea urchin",
+      [
+        "sea urchin",
+        "urchin"
+      ],
       "oyster",
-      "mussel",
+      [
+        "mussel",
+        "muscle"
+      ],
       "clam",
       "coral",
       [
@@ -198,7 +267,8 @@
       ],
       [
         "manatee",
-        "dugong"
+        "dugong",
+        "sea cow"
       ],
       "narwhal",
       "krill",
@@ -209,7 +279,8 @@
       "sea snake",
       [
         "sea slug",
-        "sea snail"
+        "sea snail",
+        "snail"
       ],
       "cockle",
       "whelk",
@@ -230,7 +301,21 @@
       ],
       "puffin",
       "sea spider",
-      "kraken"
+      "kraken",
+      "mollusc/mollusk",
+      "seagull",
+      "crustacean",
+      "winkle",
+      "conch",
+      "langoustine",
+      "crayfish",
+      "sand dollar",
+      "brittle star",
+      "nudibranch",
+      "albatross",
+      "isopod",
+      "copepod",
+      "sea squirt"
     ],
     "reject": [
       "shark",
@@ -258,7 +343,9 @@
       [
         "goalkeeper",
         "keeper",
-        "goalie"
+        "goalie",
+        "gk",
+        "goal"
       ],
       [
         "striker",
@@ -267,14 +354,21 @@
         "attacker",
         "number 9",
         "cf",
-        "st"
+        "st",
+        "target man",
+        "poacher",
+        "9",
+        "front",
+        "inside forward"
       ],
       [
         "midfielder",
         "midfield",
         "central midfielder",
         "centre mid",
-        "cm"
+        "cm",
+        "mid",
+        "centre"
       ],
       [
         "defender",
@@ -286,13 +380,21 @@
         "right winger",
         "left wing",
         "right wing",
-        "wing"
+        "wing",
+        "rw",
+        "lw",
+        "outside right",
+        "wide midfielder"
       ],
       [
         "centre back",
         "center back",
         "centre half",
-        "cb"
+        "cb",
+        "back",
+        "central defender",
+        "stopper",
+        "right centre back"
       ],
       [
         "left back",
@@ -308,19 +410,33 @@
         "attacking midfielder",
         "cam",
         "attacking mid",
-        "number 10"
+        "number 10",
+        "am",
+        "centre attacking midfield",
+        "central attacking midfielder",
+        "no 10",
+        "10",
+        "trequartista"
       ],
       [
         "defensive midfielder",
         "cdm",
         "holding midfielder",
-        "defensive mid"
+        "defensive mid",
+        "dm",
+        "centre defensive midfield",
+        "holding mid",
+        "sitting midfielder",
+        "anchor man",
+        "regista"
       ],
       [
         "wing back",
         "wingback",
         "left wing back",
-        "right wing back"
+        "right wing back",
+        "lwb",
+        "rwb"
       ],
       [
         "sweeper",
@@ -330,7 +446,10 @@
         "false nine",
         "false 9"
       ],
-      "second striker",
+      [
+        "second striker",
+        "ss"
+      ],
       [
         "box-to-box midfielder",
         "box to box"
@@ -338,13 +457,25 @@
       "playmaker",
       [
         "left midfielder",
-        "left mid"
+        "left mid",
+        "lm"
       ],
       [
         "right midfielder",
-        "right mid"
+        "right mid",
+        "rm"
       ],
-      "substitute"
+      [
+        "substitute",
+        "sub",
+        "bench"
+      ],
+      "inside left",
+      "inside right",
+      "half back",
+      "left half",
+      "right half",
+      "wing half"
     ],
     "reject": [
       "scrum half",
@@ -376,7 +507,10 @@
       "Argentina",
       "Colombia",
       "Peru",
-      "Chile",
+      [
+        "Chile",
+        "chilli"
+      ],
       "Venezuela",
       "Ecuador",
       "Bolivia",
@@ -421,21 +555,29 @@
       [
         "Monster",
         "Monster Energy",
-        "Monster Ultra"
+        "Monster Ultra",
+        "purple monster",
+        "juiced monster",
+        "ultra"
       ],
       "Relentless",
       "Rockstar",
       "Boost",
       [
         "Lucozade",
-        "Lucozade Energy"
+        "Lucozade Energy",
+        "lucozade boost"
       ],
       [
         "Prime",
-        "Prime Energy"
+        "Prime Energy",
+        "prime hydration"
       ],
       "Celsius",
-      "Reign",
+      [
+        "Reign",
+        "reign storm"
+      ],
       "Ghost",
       "Bang",
       "NOS",
@@ -453,17 +595,30 @@
       "Hell",
       "Shark",
       "Venom",
-      "5-hour Energy",
+      [
+        "5-hour Energy",
+        "five hour energy"
+      ],
       "C4",
-      "Alani Nu",
+      [
+        "Alani Nu",
+        "alani"
+      ],
       [
         "G Fuel",
         "Gfuel"
       ],
       "Red Rooster",
-      "Rubicon Raw",
+      [
+        "Rubicon Raw",
+        "rubicon",
+        "rubicon energy"
+      ],
       "Lucozade Alert",
-      "KX",
+      [
+        "KX",
+        "tesco kx"
+      ],
       "Euro Shopper",
       "Monster Juice",
       "Java Monster",
@@ -486,7 +641,29 @@
       [
         "Amp",
         "Mountain Dew Amp"
-      ]
+      ],
+      "Blue Bolt",
+      "Kick",
+      "Sneak",
+      "Red Thunder",
+      "Big Shock",
+      "Pussy",
+      "Rio",
+      "Rio Energy",
+      "No Fear",
+      "Bullit",
+      "Jolt",
+      "V8",
+      "Cocaine",
+      "Crunk",
+      "Applied Nutrition",
+      "Phizz",
+      "Purdeys",
+      "Purdey's",
+      "Isostar",
+      "Red Devil",
+      "W Energy",
+      "Irn Bru Xtra"
     ],
     "reject": [
       "Gatorade",
@@ -523,7 +700,11 @@
         "Daisy",
         "Princess Daisy"
       ],
-      "Rosalina",
+      [
+        "Rosalina",
+        "princess rosalina",
+        "rosalina and luma"
+      ],
       [
         "Tanooki Mario",
         "Tanuki Mario"
@@ -533,7 +714,8 @@
       "Toad",
       [
         "Koopa Troopa",
-        "Koopa"
+        "Koopa",
+        "koopa trooper"
       ],
       "Shy Guy",
       "Lakitu",
@@ -554,13 +736,15 @@
       "Waluigi",
       [
         "Donkey Kong",
-        "DK"
+        "DK",
+        "donkey"
       ],
       "Bowser",
       "Dry Bones",
       [
         "Bowser Jr.",
-        "Bowser Junior"
+        "Bowser Junior",
+        "baby bowser"
       ],
       "Dry Bowser",
       [
@@ -600,19 +784,27 @@
       [
         "Inkling",
         "Inkling Girl",
-        "Inkling Boy"
+        "Inkling Boy",
+        "squid kid",
+        "squid"
       ],
       [
         "Villager",
         "Female Villager",
-        "Male Villager"
+        "Male Villager",
+        "villager girl"
       ],
       "Isabelle",
       [
         "Link",
-        "Champion's Tunic Link"
+        "Champion's Tunic Link",
+        "zelda"
       ],
-      "Mii",
+      [
+        "Mii",
+        "mii character",
+        "your mii"
+      ],
       "Birdo",
       "Petey Piranha",
       "Wiggler",
@@ -642,7 +834,8 @@
       "Spiny",
       "Blooper",
       "Chain Chomp",
-      "Bullet Bill"
+      "Bullet Bill",
+      "baby wario"
     ],
     "explanation": "Mario Kart 8 Deluxe has about 50 drivers: Mario, Luigi, Peach, Bowser, Yoshi, Toad, the Koopalings, Link and DLC racers like Birdo.",
     "source": "https://www.mariowiki.com/Mario_Kart_8_Deluxe",
@@ -660,33 +853,48 @@
       [
         "remote",
         "remote control",
-        "tv remote"
+        "tv remote",
+        "tv controller",
+        "tv remote control"
       ],
       [
         "torch",
-        "flashlight"
+        "flashlight",
+        "head torch",
+        "lantern"
       ],
       [
         "toy",
-        "toys"
+        "toys",
+        "kids toys",
+        "teddy",
+        "doll",
+        "bop it",
+        "train set"
       ],
       [
         "phone",
         "mobile phone",
         "mobile",
-        "smartphone"
+        "smartphone",
+        "iphone"
       ],
       [
         "clock",
         "wall clock",
-        "alarm clock"
+        "alarm clock",
+        "digital clock"
       ],
       "watch",
       [
         "game controller",
         "xbox controller",
         "controller",
-        "playstation controller"
+        "playstation controller",
+        "wii remote",
+        "ps5 controller",
+        "wii controller",
+        "wii remotes"
       ],
       [
         "car",
@@ -698,16 +906,24 @@
         "computer"
       ],
       "calculator",
-      "camera",
+      [
+        "camera",
+        "digital camera"
+      ],
       [
         "smoke alarm",
         "fire alarm",
-        "smoke detector"
+        "smoke detector",
+        "carbon monoxide alarm",
+        "burglar alarm",
+        "burgler alarm"
       ],
       [
         "wireless mouse",
         "mouse",
-        "keyboard"
+        "keyboard",
+        "computer mouse",
+        "wireless keyboard"
       ],
       [
         "headphones",
@@ -720,7 +936,10 @@
         "electric toothbrush",
         "toothbrush"
       ],
-      "radio",
+      [
+        "radio",
+        "portable radio"
+      ],
       [
         "scales",
         "kitchen scales"
@@ -764,7 +983,8 @@
       "pacemaker",
       [
         "car key",
-        "car keys"
+        "car keys",
+        "key fob"
       ],
       "fairy lights",
       "metal detector",
@@ -774,7 +994,8 @@
       ],
       [
         "drill",
-        "power drill"
+        "power drill",
+        "cordless drill"
       ],
       [
         "smartwatch",
@@ -792,7 +1013,8 @@
       "milk frother",
       [
         "razor",
-        "shaver"
+        "shaver",
+        "electric razor"
       ],
       "baby monitor",
       [
@@ -803,10 +1025,14 @@
         "wheelchair",
         "electric wheelchair"
       ],
-      "power bank",
+      [
+        "power bank",
+        "portable charger"
+      ],
       [
         "vacuum",
-        "hoover"
+        "hoover",
+        "vacuum cleaner"
       ],
       "thermostat",
       [
@@ -818,9 +1044,25 @@
       "fan",
       [
         "remote control car",
-        "rc car"
+        "rc car",
+        "remote controlled car"
       ],
-      "golf buggy"
+      "golf buggy",
+      "walkman/cd player/mp3 player",
+      "ds/nintendo",
+      "blood pressure monitor",
+      "portable speaker",
+      "metronome",
+      "garage door opener",
+      "milk whisk",
+      "mobility scooter",
+      "laser pen",
+      "vibrator",
+      "sex toy",
+      "stethoscope",
+      "xbox",
+      "train",
+      "solar panel"
     ],
     "reject": [
       "candle",
@@ -848,7 +1090,12 @@
         "Windows 1.0",
         "Windows 1",
         "1.0",
-        "1"
+        "1",
+        "professional",
+        "windows 10 pro",
+        "10x",
+        "home",
+        "ten"
       ],
       [
         "Windows 2.0",
@@ -867,7 +1114,8 @@
         "Windows 3.1",
         "3.1",
         "Windows 3.11",
-        "Windows for Workgroups"
+        "Windows for Workgroups",
+        "3.11"
       ],
       [
         "Windows 95",
@@ -881,7 +1129,9 @@
         "Windows ME",
         "ME",
         "Millennium",
-        "Windows Millennium Edition"
+        "Windows Millennium Edition",
+        "millennium edition",
+        "windows millenium"
       ],
       [
         "Windows 2000",
@@ -896,7 +1146,8 @@
       [
         "Windows XP",
         "XP",
-        "Windows XP Media Center Edition"
+        "Windows XP Media Center Edition",
+        "xp professional"
       ],
       [
         "Windows Vista",
@@ -922,7 +1173,10 @@
       [
         "Windows 11",
         "11",
-        "Windows 11 SE"
+        "Windows 11 SE",
+        "windows 11 pro",
+        "windows 11 home",
+        "eleven"
       ],
       [
         "Windows RT",
@@ -955,7 +1209,10 @@
       [
         "Windows IoT",
         "Windows 10 IoT"
-      ]
+      ],
+      "Server 2008/windows Server 2016/2008/2016/2003",
+      "Phone",
+      "365/windows 365"
     ],
     "reject": [
       "Windows 9",
@@ -983,12 +1240,27 @@
     "answers": [
       [
         "mean",
-        "arithmetic mean"
+        "arithmetic mean",
+        "arithmetic",
+        "estimated mean"
       ],
-      "median",
-      "mode",
-      "geometric mean",
-      "harmonic mean",
+      [
+        "median",
+        "medium",
+        "meridian"
+      ],
+      [
+        "mode",
+        "modal"
+      ],
+      [
+        "geometric mean",
+        "geometric"
+      ],
+      [
+        "harmonic mean",
+        "harmonic"
+      ],
       [
         "midrange",
         "mid-range"
@@ -1000,7 +1272,13 @@
       [
         "moving average",
         "rolling average"
-      ]
+      ],
+      "batting",
+      "bowling",
+      "root mean square",
+      "rms",
+      "truncated mean",
+      "grade point"
     ],
     "reject": [
       "range",
@@ -1025,44 +1303,64 @@
     "answers": [
       [
         "Colonel Mustard",
-        "Mustard"
+        "Mustard",
+        "col mustard",
+        "mr mustard",
+        "captain mustard",
+        "general mustard",
+        "major mustard",
+        "kernel mustard",
+        "professor mustard"
       ],
       [
         "Miss Scarlett",
         "Miss Scarlet",
         "Scarlett",
-        "Scarlet"
+        "Scarlet",
+        "ms scarlett",
+        "mrs scarlett"
       ],
       [
         "Professor Plum",
-        "Plum"
+        "Plum",
+        "prof plum",
+        "dr plum",
+        "doctor plum",
+        "mr plum"
       ],
       [
         "Reverend Green",
         "Green",
         "Mr Green",
-        "Mr. Green"
+        "Mr. Green",
+        "rev green",
+        "reverend mr green",
+        "vicar green"
       ],
       [
         "Mrs White",
         "Mrs. White",
         "White",
-        "Chef White"
+        "Chef White",
+        "miss white"
       ],
       [
         "Mrs Peacock",
         "Mrs. Peacock",
-        "Peacock"
+        "Peacock",
+        "miss peacock"
       ],
       [
         "Dr Black",
         "Doctor Black",
         "Mr Boddy",
-        "Black"
+        "Black",
+        "boddy"
       ],
       [
         "Dr Orchid",
-        "Orchid"
+        "Orchid",
+        "doctor orchid"
       ]
     ],
     "reject": [
@@ -1138,7 +1436,10 @@
         "Faroe Islands",
         "Faroes"
       ],
-      "Sao Tome",
+      [
+        "Sao Tome",
+        "sao tome and principe"
+      ],
       "Principe",
       [
         "Shetland",
@@ -1154,7 +1455,9 @@
         "Lewis",
         "Isle of Lewis",
         "Hebrides",
-        "Outer Hebrides"
+        "Outer Hebrides",
+        "harris",
+        "lewis and harris"
       ],
       "Martha's Vineyard",
       "Nantucket",
@@ -1200,12 +1503,38 @@
         "Cape Breton Island"
       ],
       "Key West",
-      "Trinidad",
+      [
+        "Trinidad",
+        "trinidad and tobago"
+      ],
       "Baffin Island",
       "Surtsey",
       "Heimaey",
       "Isle of Wight",
-      "Isle of Man"
+      "Isle of Man",
+      "St Lucia",
+      "Haiti",
+      "Grenada",
+      "Dominica",
+      "Martinique",
+      "St Kitts",
+      "Dominican Republic",
+      "Pico",
+      "Faial",
+      "Graciosa",
+      "Sao Vicente",
+      "Gough Island",
+      "South Sandwich Islands",
+      "Aran Islands",
+      "Barra",
+      "Jura",
+      "Arran",
+      "Valentia",
+      "Lundy",
+      "Staten Island",
+      "Tierra Del Fuego",
+      "Saint Pierre And Miquelon",
+      "Virgin Islands"
     ],
     "reject": [
       "Hawaii",
@@ -1235,15 +1564,32 @@
     "category": "science & body",
     "question": "A type of chemical bond",
     "answers": [
-      "ionic",
+      [
+        "ionic",
+        "ion",
+        "giant ionic",
+        "electrovalent"
+      ],
       [
         "covalent",
         "polar covalent",
         "double",
         "single",
-        "triple"
+        "triple",
+        "non polar covalent",
+        "giant covalent",
+        "simple covalent",
+        "coordinate covalent",
+        "molecular",
+        "non polar",
+        "saturated",
+        "unsaturated"
       ],
-      "metallic",
+      [
+        "metallic",
+        "metal",
+        "delocalised"
+      ],
       [
         "hydrogen",
         "hydrogen bonding"
@@ -1253,7 +1599,12 @@
         "coordinate",
         "dative covalent"
       ],
-      "van der waals",
+      [
+        "van der waals",
+        "london forces",
+        "london dispersion forces",
+        "intermolecular"
+      ],
       "peptide",
       [
         "disulfide",
@@ -1265,9 +1616,14 @@
       "ester",
       [
         "dipole-dipole",
-        "dipole dipole"
+        "dipole dipole",
+        "dipole"
       ],
-      "polar"
+      "polar",
+      "phosphodiester",
+      "electrostatic",
+      "aromatic",
+      "carbon carbon"
     ],
     "reject": [
       "james",
@@ -1295,7 +1651,8 @@
         "Wild boar",
         "Boar",
         "Eurasian wild boar",
-        "Wild pig"
+        "Wild pig",
+        "wild hog"
       ],
       [
         "Warthog",
@@ -1320,12 +1677,20 @@
       [
         "Gloucestershire Old Spot",
         "Gloucester Old Spot",
-        "Old Spot"
+        "Old Spot",
+        "gloucester",
+        "gloucester spotted",
+        "gloucester spot",
+        "old gloucester",
+        "gloucestershire"
       ],
       "Tamworth",
       [
         "Large White",
-        "Yorkshire"
+        "Yorkshire",
+        "white",
+        "long white",
+        "british white"
       ],
       "Middle White",
       "Berkshire",
@@ -1337,7 +1702,8 @@
       ],
       [
         "Kunekune",
-        "Kune kune"
+        "Kune kune",
+        "new zealand kune kune"
       ],
       [
         "Pot-bellied pig",
@@ -1347,7 +1713,8 @@
       [
         "Mangalica",
         "Mangalitsa",
-        "Woolly pig"
+        "Woolly pig",
+        "hairy"
       ],
       [
         "Iberian pig",
@@ -1357,7 +1724,8 @@
       [
         "Landrace",
         "British Landrace",
-        "Danish Landrace"
+        "Danish Landrace",
+        "danish"
       ],
       "Pietrain",
       "Hampshire",
@@ -1367,22 +1735,33 @@
       ],
       [
         "Large Black",
-        "Cornish Black"
+        "Cornish Black",
+        "black",
+        "black pig"
       ],
       [
         "British Lop",
-        "Lop"
+        "Lop",
+        "lop eared"
       ],
       [
         "Oxford Sandy and Black",
         "Plum pudding pig",
-        "OSB"
+        "OSB",
+        "oxford sandy",
+        "oxford",
+        "sandy",
+        "sandy and black",
+        "oxford and sandy black"
       ],
       "Meishan",
       [
         "Micro pig",
         "Mini pig",
-        "Teacup pig"
+        "Teacup pig",
+        "miniature",
+        "minature",
+        "small"
       ],
       "Lincolnshire Curly Coat",
       "Ossabaw",
@@ -1457,7 +1836,10 @@
         "Danish Protest pig"
       ],
       "Huntingdon Black",
-      "Iberian",
+      [
+        "Iberian",
+        "pata negra"
+      ],
       "Iron Age pig",
       "Italian Landrace",
       "Japanese Landrace",
@@ -1509,12 +1891,21 @@
       "Ukrainian Spotted Steppe",
       "Ukrainian White Steppe",
       "Urzhum",
-      "Vietnamese Pot-Bellied",
+      [
+        "Vietnamese Pot-Bellied",
+        "vietnamese",
+        "vietnamese potbelly",
+        "vietnamese pot belly"
+      ],
       "West French White",
       "Windsnyer",
       "Wuzishan",
       "Yanan",
-      "Yorkshire Blue and White"
+      "Yorkshire Blue and White",
+      "Pygmy/pigmy",
+      "Bush",
+      "Gottingen",
+      "Choctaw"
     ],
     "reject": [
       "Pig",
@@ -1564,7 +1955,8 @@
       "domain",
       [
         "species",
-        "subspecies"
+        "subspecies",
+        "specie"
       ],
       "tribe",
       "division",
@@ -1577,7 +1969,21 @@
       "variety",
       "subphylum",
       "superorder",
-      "clade"
+      "clade",
+      "subclass",
+      "sub class",
+      "subkingdom",
+      "sub kingdom",
+      "infraclass",
+      "superkingdom",
+      "super kingdom",
+      "cohort",
+      "section",
+      "series",
+      "strain",
+      "cultivar",
+      "subtribe",
+      "taxon"
     ],
     "reject": [
       "group",
@@ -1604,7 +2010,8 @@
     "answers": [
       [
         "bee",
-        "be"
+        "be",
+        "bea"
       ],
       [
         "sea",
@@ -1619,7 +2026,8 @@
       "ell",
       [
         "oh",
-        "owe"
+        "owe",
+        "eau"
       ],
       [
         "pea",
@@ -1627,9 +2035,13 @@
       ],
       [
         "queue",
-        "cue"
+        "cue",
+        "kew"
       ],
-      "are",
+      [
+        "are",
+        "ar"
+      ],
       [
         "tea",
         "tee"
@@ -1656,8 +2068,14 @@
       "vee",
       "zed",
       "double you",
-      "quay",
-      "el"
+      "el",
+      "cee",
+      "aitch",
+      "kaye",
+      "ji",
+      "geez",
+      "zee",
+      "elle"
     ],
     "reject": [
       "tree",
@@ -1708,7 +2126,8 @@
       ],
       [
         "Gian Lorenzo Bernini",
-        "Bernini"
+        "Bernini",
+        "lorenzo bernini"
       ],
       [
         "Alberto Giacometti",
@@ -1807,7 +2226,8 @@
       ],
       [
         "Jean Arp",
-        "Arp"
+        "Arp",
+        "hans arp"
       ],
       [
         "Umberto Boccioni",
@@ -1906,7 +2326,24 @@
       "Nicola Pisano",
       "Simone Leigh",
       "Ai Weiwei",
-      "Edmonia Lewis"
+      "Edmonia Lewis",
+      "Dali",
+      "Salvador Dali",
+      "Modigliani",
+      "Brunelleschi",
+      "Madame Tussaud",
+      "Tussaud",
+      "Landseer",
+      "Edwin Landseer",
+      "Alfred Gilbert",
+      "Cornelia Parker",
+      "Sarah Lucas",
+      "Thomas Schutte",
+      "Andy Scott",
+      "David Mach",
+      "Frederic Remington",
+      "Maggi Hambling",
+      "Grayson Perry"
     ],
     "reject": [
       "Van Gogh",
@@ -2015,7 +2452,8 @@
       [
         "bogo",
         "bogosort",
-        "bogo sort"
+        "bogo sort",
+        "quantum bogo"
       ],
       [
         "shell",
@@ -2033,7 +2471,8 @@
       ],
       [
         "tree sort",
-        "tree"
+        "tree",
+        "binary tree"
       ],
       [
         "cocktail",
@@ -2069,7 +2508,27 @@
       "strand sort",
       "patience sort",
       "smoothsort",
-      "block sort"
+      "block sort",
+      "cocktail shaker",
+      "sleep",
+      "pigeonhole/pigeon hole",
+      "stalin",
+      "strand",
+      "spaghetti",
+      "odd even",
+      "shuttle",
+      "shuttle sort",
+      "exchange",
+      "patience",
+      "gravity",
+      "bead",
+      "block",
+      "slowsort",
+      "slow",
+      "spreadsort",
+      "powersort",
+      "topological",
+      "library"
     ],
     "reject": [
       "binary",
@@ -2095,7 +2554,10 @@
     "category": "film, tv & music",
     "question": "A Bob Dylan song",
     "answers": [
-      "Like a Rolling Stone",
+      [
+        "Like a Rolling Stone",
+        "rolling stone"
+      ],
       [
         "Blowin' in the Wind",
         "Blowing in the Wind"
@@ -2107,13 +2569,20 @@
       [
         "The Times They Are a-Changin'",
         "The Times They Are a-Changing",
-        "The Times They Are A Changin"
+        "The Times They Are A Changin",
+        "the times are a changing",
+        "times are a changing"
       ],
       [
         "Mr. Tambourine Man",
-        "Mr Tambourine Man"
+        "Mr Tambourine Man",
+        "tambourine man",
+        "hey mr tambourine man"
       ],
-      "All Along the Watchtower",
+      [
+        "All Along the Watchtower",
+        "watchtower"
+      ],
       "Subterranean Homesick Blues",
       [
         "Make You Feel My Love",
@@ -2121,7 +2590,10 @@
       ],
       "Hurricane",
       "Tangled Up in Blue",
-      "Lay Lady Lay",
+      [
+        "Lay Lady Lay",
+        "lay lady"
+      ],
       [
         "Don't Think Twice, It's All Right",
         "Don't Think Twice"
@@ -2155,7 +2627,10 @@
       "Murder Most Foul",
       "Things Have Changed",
       "Not Dark Yet",
-      "Gotta Serve Somebody",
+      [
+        "Gotta Serve Somebody",
+        "you gotta serve somebody"
+      ],
       "Ballad of a Thin Man",
       "Jokerman",
       "If Not for You",
@@ -2175,7 +2650,35 @@
       [
         "It's Alright, Ma (I'm Only Bleeding)",
         "It's Alright Ma"
-      ]
+      ],
+      "Leopard Skin Pill Box Hat",
+      "With God On Our Side",
+      "Stuck Inside Of Mobile With The Memphis Blues Again",
+      "My Back Pages",
+      "Chimes Of Freedom",
+      "All I Really Want To Do",
+      "The Man In Me",
+      "Just Like Tom Thumbs Blues",
+      "Oxford Town",
+      "Tonight Ill Be Staying Here With You",
+      "Tomorrow Is A Long Time",
+      "On A Night Like This",
+      "One Of Us Must Know",
+      "Boots Of Spanish Leather",
+      "Love Minus Zero",
+      "Absolutely Sweet Marie",
+      "Duquesne Whistle",
+      "Youre Gonna Make Me Lonesome When You Go",
+      "If You See Her Say Hello",
+      "Lily Rosemary And The Jack Of Hearts",
+      "Mississippi",
+      "Man Gave Names To All The Animals",
+      "This Wheels On Fire",
+      "Corrina Corrina",
+      "Sara",
+      "Queen Jane Approximately",
+      "House Of The Rising Sun",
+      "Sooner Or Later"
     ],
     "reject": [
       "Imagine",
@@ -2232,7 +2735,9 @@
       "Can Tho",
       [
         "Ha Long",
-        "Halong"
+        "Halong",
+        "halong bay",
+        "ha long bay"
       ],
       "Vung Tau",
       "Dien Bien Phu",
@@ -2257,7 +2762,11 @@
       "Kon Tum",
       "Tam Ky",
       "Tuy Hoa",
-      "Hai Duong"
+      "Hai Duong",
+      "Mui Ne",
+      "Dong Ha",
+      "Vinh Long",
+      "Cu Chi"
     ],
     "reject": [
       "Bangkok",

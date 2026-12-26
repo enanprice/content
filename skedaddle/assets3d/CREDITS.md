@@ -59,7 +59,7 @@ Each is a scan or sculpt of a bust, cut at the neck, given a broken edge and re-
 - "Sputnik 1" by uperesito, https://sketchfab.com/3d-models/a9ae7f57c7cf4c0ca9119cf3b6ef4c2f , CC BY 4.0.
 - "Simple Platform Trolley" by Artem P, https://sketchfab.com/3d-models/6f1e3be806074833a31cf34aa18b4d73 , CC BY 4.0.
 - "female portrait statue" by Geoffrey Marchal, https://sketchfab.com/3d-models/43ac8972cc0045f181d8601650f2b811 , CC BY 4.0.
-- Triceratops, woolly mammoth, Bell X-1, Apollo 11 command module, 1903 Wright Flyer: Smithsonian Institution, https://3d.si.edu , CC0.
+- Triceratops, woolly mammoth, Bell X-1, Apollo 11 command module: Smithsonian Institution, https://3d.si.edu , CC0.
 - Paintings: Cleveland Museum of Art Open Access, https://www.clevelandart.org/open-access , CC0.
 - Earth: Natural Earth, https://www.naturalearthdata.com , public domain.
 - Floors, walls, stone, wood, metal, rocks and the dawn sky: Poly Haven, https://polyhaven.com , CC0.

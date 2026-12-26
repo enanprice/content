@@ -221,7 +221,7 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   game.tried = new Set((run.tries || []).map(normalize)); game.wrong = (run.tries || []).slice(); game.lastSent = 0;
   // Half the round trip had already passed on the server's clock when the reply left.
   game.deadline = performance.now() + run.remainingMs - rtt / 2;
-  $("intro").hidden = true; $("results").hidden = true;
+  $("intro").hidden = true; $("results").hidden = true; $("flash").classList.remove("go");
   tickClock(performance.now());                   // the right number before anyone sees the dial
   showPlay(true);
   $("q-text").textContent = q.text;
@@ -323,7 +323,7 @@ async function onCorrect(res) {
 const upper = s => s && s[0].toUpperCase() + s.slice(1);
 /** The right answer, large, over the scene, with a word for how it was done. */
 function flash(res, run) {
-  const r = run.results[run.results.length - 1] || {}, clean = run.results.length - 1 - run.results.findLastIndex(x => !x.correct || x.misses), box = $("flash"), left = game.limit - r.ms;
+  const r = run.results[run.results.length - 1] || {}, clean = run.results.length - 1 - run.results.map(x => !x.correct || x.misses > 0).lastIndexOf(true), box = $("flash"), left = game.limit - r.ms;
   box.firstElementChild.textContent = left < 2000 ? "Just in time!" : clean >= 3 ? `${clean} in a row, first guess` : r.ms < 3000 ? "Quick!" : r.misses ? "Got there" : "Got it";
   box.style.top = `${$("plaque").getBoundingClientRect().bottom + 10}px`;
   box.lastElementChild.textContent = upper(res.answer); box.classList.toggle("long", res.answer.length > 14);
@@ -385,7 +385,9 @@ async function expire() {
 async function resync(run) {
   let r = run;
   if (!r) {
+    const was = state, q = game.q;
     try { r = (await game.api.state()).run; } catch { return connectionLost(); }
+    if (was === S.QUESTION_ACTIVE && (state !== was || game.q !== q)) return;   // he answered while we asked: that reply settles it
   }
   game.run = r;
   if (!r) return toIntro("new");
@@ -920,7 +922,8 @@ document.addEventListener("keydown", e => {
 });
 // First tap or key anywhere turns the sound on (unless muted before).
 // Kept up for good: a phone call or an alarm can stop the sound, and the next tap should bring it back.
-for (const ev of ["pointerup", "click", "keydown"]) window.addEventListener(ev, () => { audio.unlock(); setMute(); }, { capture: true, passive: true });
+// The sound button and M are left out: they switch it themselves, and doing both would switch it straight back off.
+for (const ev of ["pointerup", "click", "keydown"]) window.addEventListener(ev, e => { if (e.target.closest?.("#mute") || (e.key || "").toLowerCase() === "m") return; audio.unlock(); setMute(); }, { capture: true, passive: true });
 // A hidden tab still loses time: when it comes back, ask the server what happened.
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState !== "visible") return;

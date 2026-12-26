@@ -88,20 +88,33 @@
       [
         "lemon",
         "lemon juice",
-        "lemon and sugar"
+        "lemon and sugar",
+        "sugar and lemon",
+        "sugar and lemon juice",
+        "jif lemon"
       ],
-      "sugar",
+      [
+        "sugar",
+        "caster sugar",
+        "brown sugar"
+      ],
       [
         "maple syrup",
         "syrup",
-        "golden syrup"
+        "golden syrup",
+        "lyles golden syrup",
+        "date syrup"
       ],
       [
         "nutella",
         "chocolate spread",
         "chocolate",
         "chocolate sauce",
-        "hazelnut spread"
+        "hazelnut spread",
+        "sauce",
+        "banana and nutella",
+        "lotus biscoff",
+        "chocolate syrup"
       ],
       [
         "strawberries",
@@ -113,17 +126,26 @@
       ],
       [
         "cream",
-        "whipped cream"
+        "whipped cream",
+        "squirty cream",
+        "clotted cream"
       ],
       "honey",
-      "bacon",
+      [
+        "bacon",
+        "bacon and maple syrup",
+        "bacon and syrup"
+      ],
       [
         "blueberries",
         "blueberry"
       ],
       "butter",
       "ice cream",
-      "jam",
+      [
+        "jam",
+        "strawberry jam"
+      ],
       "peanut butter",
       [
         "raspberries",
@@ -133,18 +155,29 @@
         "biscoff",
         "biscoff spread"
       ],
-      "cinnamon",
+      [
+        "cinnamon",
+        "cinnamon sugar"
+      ],
       [
         "caramel",
         "toffee sauce",
-        "dulce de leche"
+        "dulce de leche",
+        "salted caramel"
       ],
-      "cheese",
+      [
+        "cheese",
+        "ham and cheese"
+      ],
       "ham",
-      "sprinkles",
+      [
+        "sprinkles",
+        "hundreds and thousands"
+      ],
       [
         "yoghurt",
-        "yogurt"
+        "yogurt",
+        "greek yoghurt"
       ],
       [
         "fruit",
@@ -162,19 +195,46 @@
         "icing sugar",
         "powdered sugar"
       ],
-      "apple",
+      [
+        "apple",
+        "stewed apple"
+      ],
       "cherries",
-      "orange",
+      [
+        "orange",
+        "orange juice"
+      ],
       "custard",
       [
         "nuts",
         "pecans"
       ],
-      "agave",
+      [
+        "agave",
+        "agave nectar"
+      ],
       "coconut",
       "sausage",
       "salmon",
-      "creme fraiche"
+      "creme fraiche",
+      "marmite",
+      "treacle",
+      "salt",
+      "lemon curd",
+      "oreos",
+      "lime",
+      "chicken",
+      "peaches",
+      "raisins",
+      "sultanas",
+      "strawberry sauce",
+      "compote/fruit compote",
+      "marmalade",
+      "smoked salmon",
+      "hoisin sauce",
+      "duck",
+      "tuna",
+      "chilli"
     ],
     "reject": [
       "gravy",
@@ -197,40 +257,71 @@
     "category": "animals & nature",
     "question": "The name of an animal's home",
     "answers": [
-      "nest",
-      "den",
+      [
+        "nest",
+        "birds nest",
+        "ants nest",
+        "wasp nest",
+        "wasps nest",
+        "squirrels nest"
+      ],
+      [
+        "den",
+        "fox den",
+        "lions den"
+      ],
       [
         "burrow",
         "warren",
-        "rabbit hole"
+        "rabbit hole",
+        "rabbit warren"
       ],
       [
         "web",
-        "cobweb"
+        "cobweb",
+        "spiders web",
+        "spider web"
       ],
       [
         "hive",
         "beehive"
       ],
-      "sett",
-      "stable",
+      [
+        "sett",
+        "badger sett",
+        "badger set"
+      ],
+      [
+        "stable",
+        "horse box"
+      ],
       [
         "kennel",
         "doghouse"
       ],
       [
         "lodge",
-        "dam"
+        "dam",
+        "beaver dam"
       ],
-      "drey",
+      [
+        "drey",
+        "squirrel drey"
+      ],
       "lair",
       "holt",
       [
         "sty",
         "pigsty"
       ],
-      "shell",
-      "cave",
+      [
+        "shell",
+        "snail shell"
+      ],
+      [
+        "cave",
+        "bat cave"
+      ],
       [
         "tree",
         "tree hole"
@@ -239,13 +330,15 @@
       [
         "anthill",
         "ant hill",
-        "colony"
+        "colony",
+        "hill"
       ],
       [
         "aquarium",
         "fish tank",
         "tank",
-        "bowl"
+        "bowl",
+        "fishbowl"
       ],
       "cage",
       [
@@ -269,28 +362,45 @@
         "eyrie",
         "aerie"
       ],
-      "hutch",
-      "dovecote",
+      [
+        "hutch",
+        "rabbit hutch"
+      ],
+      [
+        "dovecote",
+        "cote"
+      ],
       [
         "termite mound",
         "mound"
       ],
       [
         "sea",
-        "ocean"
+        "ocean",
+        "water"
       ],
       "pond",
       [
         "reef",
-        "coral reef"
+        "coral reef",
+        "coral"
       ],
       "roost",
-      "field",
+      [
+        "field",
+        "pasture"
+      ],
       "cocoon",
       "form",
-      "pen",
+      [
+        "pen",
+        "sheep pen"
+      ],
       "paddock",
-      "fold",
+      [
+        "fold",
+        "sheepfold"
+      ],
       "hedge",
       "molehill",
       [
@@ -316,7 +426,14 @@
       "cattery",
       "aviary",
       "stall",
-      "tunnel"
+      "tunnel",
+      "bed",
+      "basket",
+      "log",
+      "crate",
+      "river",
+      "soil",
+      "vespiary"
     ],
     "reject": [
       "house",
@@ -350,8 +467,15 @@
         "corn",
         "corn on the cob"
       ],
-      "cheese",
-      "custard",
+      [
+        "cheese",
+        "cheddar",
+        "cheese slice"
+      ],
+      [
+        "custard",
+        "egg custard"
+      ],
       "pineapple",
       [
         "butter",
@@ -362,7 +486,8 @@
         "egg",
         "yolk",
         "scrambled egg",
-        "eggs"
+        "eggs",
+        "fried egg"
       ],
       [
         "yellow pepper",
@@ -371,13 +496,15 @@
       "mustard",
       [
         "chips",
-        "fries"
+        "fries",
+        "french fries"
       ],
       [
         "pasta",
         "macaroni cheese",
         "mac and cheese",
-        "macaroni"
+        "macaroni",
+        "spaghetti"
       ],
       "mango",
       "honey",
@@ -386,7 +513,11 @@
         "potatoes"
       ],
       "popcorn",
-      "crisps",
+      [
+        "crisps",
+        "tortilla chips",
+        "nachos"
+      ],
       [
         "squash",
         "butternut squash",
@@ -395,7 +526,8 @@
       "grapefruit",
       [
         "melon",
-        "honeydew melon"
+        "honeydew melon",
+        "galia melon"
       ],
       "omelette",
       [
@@ -408,7 +540,8 @@
       ],
       [
         "curry",
-        "korma"
+        "korma",
+        "chicken korma"
       ],
       [
         "apple",
@@ -426,7 +559,10 @@
         "plum",
         "mirabelle"
       ],
-      "vanilla ice cream",
+      [
+        "vanilla ice cream",
+        "ice cream"
+      ],
       "swede",
       "twinkie",
       "quince",
@@ -435,13 +571,45 @@
       "jackfruit",
       "durian",
       "papaya",
-      "sherbet lemon",
+      [
+        "sherbet lemon",
+        "lemon sherbet"
+      ],
       "lentils",
       "plantain",
       "madeira cake",
       "battenberg",
       "noodles",
-      "banana split"
+      "banana split",
+      "saffron rice/yellow rice",
+      "cornflakes/corn flakes",
+      "custard creams",
+      "lemon meringue",
+      "golden syrup",
+      "sponge cake",
+      "starburst",
+      "yellow split peas",
+      "lemon drizzle/lemon drizzle cake/lemon cake",
+      "yellow m&m",
+      "courgette",
+      "yam",
+      "lemon tart",
+      "dal/daal",
+      "mayonnaise",
+      "haribo",
+      "quiche",
+      "saffron cake",
+      "ginger",
+      "chicken nuggets",
+      "wotsits",
+      "banana milkshake",
+      "smoked haddock",
+      "yellow tomato",
+      "crumble",
+      "peach",
+      "laffy taffy",
+      "parsnip",
+      "crumpet"
     ],
     "reject": [
       "carrot",
@@ -474,7 +642,10 @@
       "Venus",
       "Mercury",
       "Neptune",
-      "Minerva",
+      [
+        "Minerva",
+        "sulis minerva"
+      ],
       "Apollo",
       "Diana",
       "Vulcan",
@@ -601,7 +772,8 @@
       "Abundantia",
       "Manes",
       "Juturna",
-      "Cardea"
+      "Cardea",
+      "Cloacina"
     ],
     "reject": [
       "Zeus",
@@ -641,13 +813,17 @@
       [
         "Manchester United",
         "Man Utd",
-        "Man United"
+        "Man United",
+        "man u"
       ],
       [
         "Manchester City",
         "Man City"
       ],
-      "Portsmouth",
+      [
+        "Portsmouth",
+        "pompey"
+      ],
       [
         "Wigan Athletic",
         "Wigan"
@@ -692,51 +868,116 @@
     "category": "film, tv & music",
     "question": "A character in The Jungle Book",
     "answers": [
-      "Mowgli",
-      "Baloo",
-      "Bagheera",
-      "Shere Khan",
-      "Kaa",
+      [
+        "Mowgli",
+        "mowglee"
+      ],
+      [
+        "Baloo",
+        "baloo the bear",
+        "bear",
+        "balu"
+      ],
+      [
+        "Bagheera",
+        "bagira",
+        "black panther",
+        "panther",
+        "bagheera the panther"
+      ],
+      [
+        "Shere Khan",
+        "shira khan",
+        "shaira khan",
+        "khan",
+        "kahn",
+        "tiger"
+      ],
+      [
+        "Kaa",
+        "snake",
+        "the snake"
+      ],
       [
         "King Louie",
-        "Louie"
+        "Louie",
+        "king lui",
+        "orangutan"
       ],
       "Raksha",
-      "Akela",
+      [
+        "Akela",
+        "wolf"
+      ],
       [
         "Colonel Hathi",
-        "Hathi"
+        "Hathi",
+        "elephant",
+        "the elephant",
+        "hathi the elephant",
+        "colonel"
       ],
       "Rama",
-      "Shanti",
-      "Junior",
+      [
+        "Shanti",
+        "girl",
+        "the girl"
+      ],
+      [
+        "Junior",
+        "baby elephant",
+        "hathi jr",
+        "hathi junior"
+      ],
       "Winifred",
       [
         "Grey Brother",
-        "Gray Brother"
+        "Gray Brother",
+        "grey"
       ],
       "Tabaqui",
       [
         "Rikki-Tikki-Tavi",
-        "Rikki Tikki Tavi"
+        "Rikki Tikki Tavi",
+        "rikki tikki"
       ],
       "Messua",
-      "Ikki",
-      "Chil",
+      [
+        "Ikki",
+        "sahi"
+      ],
+      [
+        "Chil",
+        "rann"
+      ],
       "Buldeo",
-      "Nag",
+      [
+        "Nag",
+        "cobra"
+      ],
       "Nagaina",
       [
         "Bandar-log",
-        "Bandar log"
+        "Bandar log",
+        "monkey",
+        "monkeys"
       ],
       "Kotick",
       "Father Wolf",
       "Mang",
-      "Buzzie",
+      [
+        "Buzzie",
+        "vulture",
+        "vultures"
+      ],
       "Ziggy",
       "Flaps",
-      "Dizzy"
+      "Dizzy",
+      "Toomai",
+      "Chuchundra",
+      "Darzee",
+      "Mao",
+      "Lala"
     ],
     "reject": [
       "Simba",
@@ -766,7 +1007,11 @@
         "Rio de Janeiro",
         "Rio"
       ],
-      "Sao Paulo",
+      [
+        "Sao Paulo",
+        "san paolo",
+        "sao paola"
+      ],
       "Brasilia",
       [
         "Salvador",
@@ -813,7 +1058,16 @@
       "Osasco",
       "Blumenau",
       "Ilheus",
-      "Paraty"
+      "Paraty",
+      "Rio Grande",
+      "Porto Seguro",
+      "Buzios",
+      "Maringa",
+      "Pelotas",
+      "Juiz De Fora",
+      "Caxias Do Sul",
+      "Santa Maria",
+      "Sao Jose Dos Campos"
     ],
     "reject": [
       "Buenos Aires",
@@ -887,7 +1141,10 @@
       "vertices",
       "matrices",
       "larvae",
-      "octopi",
+      [
+        "octopi",
+        "octopuses"
+      ],
       "hippopotami",
       "formulae",
       "syllabi",
@@ -908,7 +1165,8 @@
       "brethren",
       [
         "sons-in-law",
-        "mothers-in-law"
+        "mothers-in-law",
+        "sisters in law"
       ],
       [
         "passers-by",
@@ -941,7 +1199,6 @@
       "foci",
       "loci",
       "opuses",
-      "mongeese",
       "offspring",
       "cod",
       "kibbutzim",
@@ -957,7 +1214,47 @@
         "yourselves",
         "ourselves",
         "themselves"
-      ]
+      ],
+      "seraphim",
+      "buffalo",
+      "memoranda",
+      "strata",
+      "thesauri",
+      "roe",
+      "tuna",
+      "spectra",
+      "quizzes",
+      "attorneys general",
+      "ova",
+      "corpora",
+      "automata",
+      "elk",
+      "nebulae",
+      "plateaux",
+      "housewives",
+      "midwives",
+      "sheaves",
+      "courts martial",
+      "genii",
+      "mackerel",
+      "stigmata",
+      "werewolves",
+      "penknives",
+      "bases",
+      "ellipses",
+      "emphases",
+      "parentheses",
+      "minutiae",
+      "supernovae",
+      "tempi",
+      "virtuosi",
+      "tableaux",
+      "paparazzi",
+      "spaghetti",
+      "cattle",
+      "agenda",
+      "berries",
+      "cherries"
     ],
     "reject": [
       "cats",
@@ -983,11 +1280,13 @@
       [
         "Johannesburg",
         "Joburg",
-        "Jo'burg"
+        "Jo'burg",
+        "jhb"
       ],
       [
         "Durban",
-        "eThekwini"
+        "eThekwini",
+        "durbs"
       ],
       [
         "Pretoria",
@@ -1039,7 +1338,13 @@
       "Ladysmith",
       "Richards Bay",
       "Mossel Bay",
-      "Queenstown"
+      "Queenstown",
+      "Hermanus",
+      "Plettenberg Bay",
+      "Franschhoek",
+      "Witbank",
+      "Umhlanga",
+      "Randburg"
     ],
     "reject": [
       "Nairobi",
@@ -1068,18 +1373,29 @@
         "Elphaba",
         "Elphaba Thropp",
         "Wicked Witch of the West",
-        "Wicked Witch"
+        "Wicked Witch",
+        "green witch",
+        "the witch",
+        "wicked witch of west",
+        "alphaba",
+        "ephelba"
       ],
       [
         "Glinda",
         "Galinda",
         "Glinda the Good",
-        "Glinda Upland"
+        "Glinda Upland",
+        "good witch",
+        "the good witch",
+        "glinda the good witch",
+        "good witch of the north"
       ],
       [
         "Fiyero",
         "Fiyero Tigelaar",
-        "Scarecrow"
+        "Scarecrow",
+        "prince fiyero",
+        "theyro"
       ],
       [
         "Nessarose",
@@ -1088,7 +1404,8 @@
       ],
       [
         "Boq",
-        "Tin Man"
+        "Tin Man",
+        "bok"
       ],
       [
         "Madame Morrible",
@@ -1104,7 +1421,10 @@
       [
         "Doctor Dillamond",
         "Dr Dillamond",
-        "Dillamond"
+        "Dillamond",
+        "the goat",
+        "goat",
+        "professor dillamond"
       ],
       "Pfannee",
       "ShenShen",
@@ -1113,7 +1433,8 @@
         "Frex",
         "Frexspar",
         "Governor Thropp",
-        "Elphaba's father"
+        "Elphaba's father",
+        "father"
       ],
       "Melena",
       [
@@ -1129,11 +1450,16 @@
       "Avaric",
       [
         "Flying monkeys",
-        "Winged monkeys"
+        "Winged monkeys",
+        "monkey",
+        "the monkey"
       ],
       "Elphie",
       "Galinda Upland",
-      "Dulcibear",
+      [
+        "Dulcibear",
+        "bear"
+      ],
       "Tin Woodman",
       "Nanny",
       "Yackle",
@@ -1168,11 +1494,13 @@
     "answers": [
       [
         "George Washington",
-        "Washington"
+        "Washington",
+        "george w"
       ],
       [
         "Thomas Jefferson",
-        "Jefferson"
+        "Jefferson",
+        "tom jefferson"
       ],
       [
         "Alexander Hamilton",
@@ -1301,7 +1629,10 @@
         "John Laurens",
         "Laurens"
       ],
-      "Peyton Randolph"
+      "Peyton Randolph",
+      "Benjamin Harrison",
+      "Charles Thomson",
+      "Josiah Bartlett"
     ],
     "reject": [
       "Abraham Lincoln",
@@ -1331,12 +1662,21 @@
         "rainforest",
         "tropical rainforest",
         "jungle",
-        "temperate rainforest"
+        "temperate rainforest",
+        "tropical",
+        "tropics",
+        "tropical forest",
+        "amazon",
+        "amazon rainforest",
+        "monsoon forest",
+        "seasonal rainforest"
       ],
       [
         "desert",
         "hot desert",
-        "cold desert"
+        "cold desert",
+        "sahara",
+        "outback"
       ],
       [
         "tundra",
@@ -1345,19 +1685,25 @@
       [
         "savanna",
         "savannah",
-        "tropical grassland"
+        "tropical grassland",
+        "bush"
       ],
       [
         "taiga",
         "boreal forest",
         "coniferous forest",
-        "boreal"
+        "boreal",
+        "coniferous",
+        "evergreen forest"
       ],
       [
         "grassland",
         "temperate grassland",
         "steppe",
-        "prairie"
+        "prairie",
+        "plains",
+        "pampas",
+        "meadow"
       ],
       [
         "deciduous forest",
@@ -1365,42 +1711,67 @@
         "deciduous",
         "temperate deciduous forest",
         "woodland",
-        "forest"
+        "forest",
+        "temperate",
+        "deciduous woodland",
+        "wood"
       ],
       [
         "mediterranean",
-        "chaparral"
+        "chaparral",
+        "shrubland",
+        "scrubland"
       ],
       [
         "marine",
         "ocean",
-        "aquatic"
+        "aquatic",
+        "sea",
+        "deep ocean",
+        "water"
       ],
-      "freshwater",
+      [
+        "freshwater",
+        "lake",
+        "river",
+        "pond"
+      ],
       [
         "polar",
         "ice cap",
-        "ice sheet"
+        "ice sheet",
+        "arctic",
+        "antarctic",
+        "antarctica",
+        "polar ice",
+        "artic",
+        "ice"
       ],
       [
         "alpine",
-        "mountain"
+        "mountain",
+        "montane",
+        "mountainous"
       ],
       [
         "coral reef",
-        "reef"
+        "reef",
+        "coral"
       ],
       [
         "wetland",
         "wetlands",
-        "swamp"
+        "swamp",
+        "marsh"
       ],
       [
         "mangrove",
-        "mangroves"
+        "mangroves",
+        "mangrove swamp"
       ],
       "estuary",
-      "cloud forest"
+      "cloud forest",
+      "moorland"
     ],
     "reject": [
       "city",
@@ -1519,7 +1890,14 @@
       "flyby",
       "byrd",
       "myrrh",
-      "zloty"
+      "zloty",
+      "spryly",
+      "slym",
+      "lymph",
+      "wyrm",
+      "grr",
+      "grrr",
+      "ghyll"
     ],
     "reject": [
       "yes",
@@ -1545,7 +1923,10 @@
     "category": "places",
     "question": "A city in Belgium",
     "answers": [
-      "Brussels",
+      [
+        "Brussels",
+        "bruxelles"
+      ],
       "Bruges",
       "Antwerp",
       "Ghent",
@@ -1561,23 +1942,36 @@
       "Mechelen",
       "Namur",
       "Mons",
-      "Ostend",
+      [
+        "Ostend",
+        "oostende"
+      ],
       [
         "Ypres",
-        "Ieper"
+        "Ieper",
+        "leper"
       ],
-      "Kortrijk",
+      [
+        "Kortrijk",
+        "courtrai"
+      ],
       "Genk",
       "Hasselt",
       "Tournai",
       "Aalst",
       "Dinant",
-      "Spa",
+      [
+        "Spa",
+        "spa francorchamps"
+      ],
       "Bastogne",
       "Waterloo",
       "Louvain-la-Neuve",
       "La Louviere",
-      "Sint-Niklaas",
+      [
+        "Sint-Niklaas",
+        "st niklaas"
+      ],
       "Seraing",
       "Roeselare",
       "Verviers",
@@ -1592,7 +1986,30 @@
       "Eupen",
       "Wavre",
       "Tongeren",
-      "Huy"
+      "Huy",
+      "Anderlecht",
+      "Durbuy",
+      "Passchendaele",
+      "Poperinge",
+      "Halle",
+      "Geel",
+      "Menin",
+      "Nivelles",
+      "Blankenberge",
+      "Beveren",
+      "Malmedy",
+      "Tienen",
+      "Lokeren",
+      "Diest",
+      "Aarschot",
+      "Oudenaarde",
+      "Rochefort",
+      "Stavelot",
+      "Veurne",
+      "Chimay",
+      "Molenbeek",
+      "Ath",
+      "Bouillon"
     ],
     "reject": [
       "Amsterdam",
@@ -1631,9 +2048,13 @@
       ],
       [
         "Acorn",
-        "Acorn squash"
+        "Acorn squash",
+        "table queen"
       ],
-      "Spaghetti squash",
+      [
+        "Spaghetti squash",
+        "vegetable spaghetti"
+      ],
       [
         "Kabocha",
         "Japanese pumpkin"
@@ -1646,7 +2067,11 @@
       [
         "Patty pan",
         "Pattypan",
-        "Scallop squash"
+        "Scallop squash",
+        "patty",
+        "custard marrow",
+        "custard",
+        "cushion"
       ],
       [
         "Crookneck",
@@ -1746,7 +2171,8 @@
         "Hokkaido",
         "Hokkaido pumpkin"
       ],
-      "Golden nugget"
+      "Golden nugget",
+      "Straight neck"
     ],
     "reject": [
       "Pumpkin",
@@ -1780,7 +2206,8 @@
       ],
       [
         "Jermaine",
-        "Jermaine Jackson"
+        "Jermaine Jackson",
+        "germaine"
       ],
       [
         "Marlon",
@@ -1926,7 +2353,6 @@
         "Raymond Aron",
         "Aron"
       ],
-      "Claude Lévi-Strauss",
       [
         "Bruno Latour",
         "Latour"
@@ -1977,10 +2403,6 @@
       ],
       "Olympe de Gouges",
       [
-        "Bernard-Henri Lévy",
-        "Bernard-Henri Levy"
-      ],
-      [
         "Marquis de Sade",
         "de Sade"
       ],
@@ -2002,9 +2424,9 @@
         "Girard"
       ],
       "Louis de Bonald",
-      "Luce Irigaray",
       "Alain Badiou",
-      "Jean-Luc Nancy"
+      "Jean-Luc Nancy",
+      "Emilie Du Chatelet"
     ],
     "reject": [
       "Friedrich Nietzsche",
@@ -2111,7 +2533,10 @@
         "Kyoto Protocol",
         "Kyoto"
       ],
-      "Paris Agreement",
+      [
+        "Paris Agreement",
+        "paris climate agreement"
+      ],
       [
         "Geneva Convention",
         "Geneva Conventions",
@@ -2123,7 +2548,10 @@
       ],
       "Antarctic Treaty",
       "Outer Space Treaty",
-      "North Atlantic Treaty",
+      [
+        "North Atlantic Treaty",
+        "nato"
+      ],
       [
         "Amiens",
         "Treaty of Amiens"
@@ -2143,7 +2571,8 @@
       ],
       [
         "Union",
-        "Treaty of Union"
+        "Treaty of Union",
+        "act of union"
       ],
       [
         "Portsmouth",
@@ -2202,7 +2631,8 @@
       [
         "SALT",
         "START",
-        "New START"
+        "New START",
+        "salt i"
       ],
       [
         "Minsk Agreements",
@@ -2211,7 +2641,36 @@
       "Karlowitz",
       "Adams-Onis Treaty",
       "Anglo-Irish Treaty",
-      "Abraham Accords"
+      "Abraham Accords",
+      "Treaty Of London",
+      "Treaty Of Berlin",
+      "Armistice",
+      "1918 Armistice",
+      "Treaty Of Vienna",
+      "Congress Of Vienna",
+      "Yalta",
+      "Treaty Of Madrid",
+      "Treaty Of Wedmore",
+      "Peace Of Augsburg",
+      "Treaty Of Adrianople",
+      "Treaty Of Cateau Cambresis",
+      "Treaty Of Cordoba",
+      "Treaty Of Aix La Chapelle",
+      "Potsdam Agreement",
+      "Potsdam",
+      "Treaty Of Limerick",
+      "Triple Alliance",
+      "Treaty Of Vereeniging",
+      "Treaty Of Verona",
+      "Treaty Of Wallingford",
+      "Treaty Of Perth",
+      "Rome Statute",
+      "Peace Of Nicias",
+      "Treaty Of San Francisco",
+      "Treaty Of Edinburgh",
+      "Nafta",
+      "Sykes Picot Agreement",
+      "Triple Entente"
     ],
     "reject": [
       "Magna Carta",
@@ -2238,17 +2697,27 @@
       [
         "Tess of the d'Urbervilles",
         "Tess of the D'Urbervilles",
-        "Tess"
+        "Tess",
+        "tess of d'urbervilles",
+        "tess durbeyfield"
       ],
-      "Far from the Madding Crowd",
+      [
+        "Far from the Madding Crowd",
+        "madding crowd"
+      ],
       [
         "The Mayor of Casterbridge",
-        "Mayor of Casterbridge"
+        "Mayor of Casterbridge",
+        "casterbridge"
       ],
-      "Jude the Obscure",
+      [
+        "Jude the Obscure",
+        "jude"
+      ],
       [
         "The Return of the Native",
-        "Return of the Native"
+        "Return of the Native",
+        "the native"
       ],
       "Under the Greenwood Tree",
       [

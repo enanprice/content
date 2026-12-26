@@ -128,8 +128,7 @@
       "paint brush",
       "flash cards",
       "money",
-      "phone",
-      "note"
+      "phone"
     ],
     "reject": [
       "book",
@@ -151,7 +150,7 @@
     "round": 2,
     "difficulty": "easy",
     "category": "games & internet",
-    "question": "A video game that's been played by millions",
+    "question": "A video game",
     "answers": [
       "Minecraft",
       "Fortnite",
@@ -380,7 +379,10 @@
       "runescape",
       "need for speed",
       "wii fit",
-      "dota 2",
+      [
+        "dota 2",
+        "dota"
+      ],
       "palworld",
       "wordle",
       "metal gear solid",
@@ -390,7 +392,10 @@
       "brain training",
       "nintendogs",
       "bloodborne",
-      "garrys mod",
+      [
+        "garrys mod",
+        "gmod"
+      ],
       "starcraft",
       "hades",
       "phasmophobia",
@@ -759,7 +764,10 @@
       "google cloud",
       "google weather",
       "sites",
-      "pixel camera",
+      [
+        "pixel camera",
+        "camera"
+      ],
       "waymo",
       "allo",
       "calculator"
@@ -1452,11 +1460,20 @@
       "chopsticks",
       "tofu",
       "teriyaki",
-      "chicken katsu",
+      [
+        "chicken katsu",
+        "katsu"
+      ],
       "chicken",
       "gyoza",
-      "mayo",
-      "vegetable",
+      [
+        "mayo",
+        "sriracha mayo"
+      ],
+      [
+        "vegetable",
+        "veggie"
+      ],
       "crunchy roll",
       "volcano roll",
       "daikon",

@@ -10,14 +10,23 @@
       "Luigi",
       [
         "Princess Peach",
-        "Peach"
+        "Peach",
+        "princess",
+        "the princess"
       ],
       [
         "Bowser",
         "King Koopa"
       ],
-      "Yoshi",
-      "Toad",
+      [
+        "Yoshi",
+        "dinosaur"
+      ],
+      [
+        "Toad",
+        "blue toad",
+        "red toad"
+      ],
       "Toadette",
       "Toadsworth",
       "Captain Toad",
@@ -30,7 +39,8 @@
       "Rosalina",
       [
         "Donkey Kong",
-        "DK"
+        "DK",
+        "kong"
       ],
       "Diddy Kong",
       "Dixie Kong",
@@ -39,15 +49,21 @@
       "Candy Kong",
       [
         "Bowser Jr.",
-        "Bowser Junior"
+        "Bowser Junior",
+        "baby bowser"
       ],
       [
         "Koopa Troopa",
-        "Koopa"
+        "Koopa",
+        "koopa trooper",
+        "turtle"
       ],
       "Goomba",
       "Shy Guy",
-      "Boo",
+      [
+        "Boo",
+        "big boo"
+      ],
       "King Boo",
       "Birdo",
       "Kamek",
@@ -55,7 +71,10 @@
       "Dry Bones",
       "Dry Bowser",
       "Chain Chomp",
-      "Piranha Plant",
+      [
+        "Piranha Plant",
+        "plant"
+      ],
       "Petey Piranha",
       "Pauline",
       [
@@ -88,9 +107,15 @@
       ],
       "Koopalings",
       "Blooper",
-      "Bullet Bill",
+      [
+        "Bullet Bill",
+        "bill"
+      ],
       "Banzai Bill",
-      "Hammer Bro",
+      [
+        "Hammer Bro",
+        "hammer brother"
+      ],
       "Wiggler",
       "Thwomp",
       "Whomp",
@@ -111,7 +136,11 @@
         "Luma",
         "Lumalee"
       ],
-      "Bob-omb",
+      [
+        "Bob-omb",
+        "king bomb",
+        "bomb"
+      ],
       "Pianta",
       "Noki",
       [
@@ -201,7 +230,12 @@
       [
         "Koopa Paratroopa",
         "Paratroopa"
-      ]
+      ],
+      "Mushroom",
+      "Star",
+      "King K Rool",
+      "Peachette",
+      "Super Star"
     ],
     "reject": [
       "Mario",
@@ -233,7 +267,17 @@
         "puffer jacket",
         "puffer",
         "parka",
-        "anorak"
+        "anorak",
+        "big coat",
+        "puffer coat",
+        "overcoat",
+        "fur coat",
+        "duffel coat",
+        "sheepskin coat",
+        "trench coat",
+        "raincoat",
+        "rain coat",
+        "down jacket"
       ],
       "scarf",
       [
@@ -244,12 +288,19 @@
         "hat",
         "woolly hat",
         "beanie",
-        "bobble hat"
+        "bobble hat",
+        "wool hat",
+        "trapper hat"
       ],
       [
         "jumper",
         "sweater",
-        "pullover"
+        "pullover",
+        "woolly jumper",
+        "wooly jumper",
+        "christmas jumper",
+        "big jumper",
+        "sweatshirt"
       ],
       [
         "hoodie",
@@ -258,18 +309,31 @@
       [
         "boots",
         "wellies",
-        "ugg boots"
+        "ugg boots",
+        "snow boots",
+        "uggs",
+        "wellington boots"
       ],
       [
         "socks",
         "thick socks",
-        "thermal socks"
+        "thermal socks",
+        "woollen socks",
+        "woolly socks",
+        "wool socks",
+        "fluffy socks",
+        "bed socks"
       ],
       [
         "thermals",
         "thermal underwear",
         "long johns",
-        "thermal vest"
+        "thermal vest",
+        "base layer",
+        "undershirt",
+        "thermal top",
+        "thermal leggings",
+        "heat tech"
       ],
       "fleece",
       [
@@ -318,7 +382,23 @@
         "turtleneck"
       ],
       "shawl",
-      "cloak"
+      "cloak",
+      "layers",
+      "long sleeve top",
+      "pyjamas",
+      "jeans",
+      "duvet",
+      "tracksuit",
+      "trackies",
+      "joggers",
+      "wool",
+      "fur",
+      "hot water bottle",
+      "tweed",
+      "corduroys",
+      "t shirt",
+      "shirt",
+      "shoes"
     ],
     "reject": [
       "swimsuit",
@@ -342,19 +422,35 @@
     "category": "food & drink",
     "question": "A red fruit",
     "answers": [
-      "strawberry",
+      [
+        "strawberry",
+        "wild strawberry"
+      ],
       [
         "apple",
-        "red apple"
+        "red apple",
+        "pink lady",
+        "red delicious",
+        "gala apple",
+        "pinklady"
       ],
-      "cherry",
-      "raspberry",
+      [
+        "cherry",
+        "black cherry"
+      ],
+      [
+        "raspberry",
+        "red berries",
+        "red berry"
+      ],
       "tomato",
       "pomegranate",
       "cranberry",
       [
         "redcurrant",
-        "red currant"
+        "red currant",
+        "currant",
+        "currants"
       ],
       "watermelon",
       "plum",
@@ -365,11 +461,13 @@
       "blood orange",
       [
         "pepper",
-        "red pepper"
+        "red pepper",
+        "bell pepper"
       ],
       [
         "chilli",
-        "red chilli"
+        "red chilli",
+        "chilli pepper"
       ],
       [
         "dragon fruit",
@@ -388,7 +486,19 @@
       "fig",
       "prickly pear",
       "rosehip",
-      "rhubarb"
+      "rhubarb",
+      "hawthorn berry",
+      "hawthorn",
+      "holly berry",
+      "rowan berry",
+      "tayberry",
+      "red banana",
+      "red pear",
+      "red gooseberry",
+      "pink grapefruit",
+      "grapefruit",
+      "lingonberry",
+      "pear"
     ],
     "reject": [
       "banana",
@@ -402,7 +512,7 @@
     "explanation": "Answers include strawberry, apple, cherry, raspberry, tomato, pomegranate and cranberry.",
     "source": "https://en.wikipedia.org/wiki/List_of_culinary_fruits",
     "bankId": "open-red-fruit",
-    "ease": 93.0
+    "ease": 93
   },
   {
     "id": "2027-01-25-r04",
@@ -414,7 +524,12 @@
     "answers": [
       [
         "toilet",
-        "loo"
+        "loo",
+        "bog",
+        "lavatory",
+        "urinal",
+        "cistern",
+        "flush"
       ],
       [
         "sink",
@@ -434,7 +549,10 @@
       [
         "towel",
         "towels",
-        "flannel"
+        "flannel",
+        "hand towel",
+        "bath towel",
+        "face cloth"
       ],
       [
         "soap",
@@ -449,27 +567,33 @@
       [
         "toilet roll",
         "toilet paper",
-        "loo roll"
+        "loo roll",
+        "bog roll"
       ],
       [
         "shampoo",
         "conditioner",
-        "shower gel"
+        "shower gel",
+        "body wash"
       ],
       [
         "tap",
-        "taps"
+        "taps",
+        "hot tap",
+        "cold tap"
       ],
       "bidet",
       "toilet brush",
       [
         "bath mat",
-        "mat"
+        "mat",
+        "shower mat"
       ],
       [
         "cabinet",
         "cupboard",
-        "medicine cabinet"
+        "medicine cabinet",
+        "medicine"
       ],
       [
         "scales",
@@ -489,10 +613,15 @@
         "towel rack",
         "radiator"
       ],
-      "rubber duck",
+      [
+        "rubber duck",
+        "duck"
+      ],
       [
         "plug",
-        "plughole"
+        "plughole",
+        "bath plug",
+        "sink plug"
       ],
       "mouthwash",
       [
@@ -500,7 +629,10 @@
         "hairbrush"
       ],
       "bin",
-      "tiles",
+      [
+        "tiles",
+        "wall"
+      ],
       [
         "bubble bath",
         "bath bomb"
@@ -524,13 +656,45 @@
       "toilet seat",
       "bleach",
       "air freshener",
-      "laundry basket",
+      [
+        "laundry basket",
+        "washing basket"
+      ],
       [
         "shaving foam",
         "shaving cream"
       ],
       "cotton buds",
-      "tissues"
+      "tissues",
+      "lock",
+      "soap dish",
+      "door",
+      "toiletries",
+      "shower cap",
+      "tampons",
+      "washing machine",
+      "nail clippers",
+      "people",
+      "cleaning products",
+      "drain",
+      "plunger",
+      "perfume",
+      "poo",
+      "poop",
+      "water",
+      "sanitary towels",
+      "light switch",
+      "spider",
+      "spiders",
+      "floor",
+      "bath robe",
+      "wet wipes",
+      "mould",
+      "moisturiser",
+      "dressing gown",
+      "plants",
+      "aftershave",
+      "scrub"
     ],
     "reject": [
       "oven",
@@ -581,7 +745,11 @@
         "Athletics track",
         "Walking",
         "Shot",
-        "Throwing"
+        "Throwing",
+        "100m",
+        "100m sprint",
+        "100 metres",
+        "long distance running"
       ],
       "Badminton",
       [
@@ -617,13 +785,16 @@
         "Road race",
         "Sprint cycling",
         "Cycle racing",
-        "Bike racing"
+        "Bike racing",
+        "cycle",
+        "omnium"
       ],
       [
         "Diving",
         "Springboard diving",
         "Platform diving",
-        "High diving"
+        "High diving",
+        "synchronised diving"
       ],
       [
         "Equestrian",
@@ -632,7 +803,8 @@
         "Eventing",
         "Horse riding",
         "Jumping",
-        "Equestrianism"
+        "Equestrianism",
+        "horse jumping"
       ],
       [
         "Fencing",
@@ -651,7 +823,10 @@
         "Artistic gymnastics",
         "Rhythmic gymnastics",
         "Trampoline",
-        "Trampolining"
+        "Trampolining",
+        "floor gymnastics",
+        "floor",
+        "tumbling"
       ],
       "Handball",
       [
@@ -674,7 +849,9 @@
       [
         "Rugby sevens",
         "Rugby",
-        "Sevens"
+        "Sevens",
+        "rugby 7s",
+        "7s"
       ],
       [
         "Sailing",
@@ -692,17 +869,22 @@
         "Skeet",
         "Rifle shooting",
         "Pistol shooting",
-        "Sport shooting"
+        "Sport shooting",
+        "skeet shooting"
       ],
       "Skateboarding",
       [
         "Sport climbing",
         "Climbing",
         "Bouldering",
-        "Rock climbing"
+        "Rock climbing",
+        "speed climbing"
       ],
       "Surfing",
-      "Swimming",
+      [
+        "Swimming",
+        "swim"
+      ],
       [
         "Artistic swimming",
         "Synchronised swimming"
@@ -720,7 +902,10 @@
         "Indoor volleyball"
       ],
       "Water polo",
-      "Weightlifting",
+      [
+        "Weightlifting",
+        "weights"
+      ],
       [
         "Wrestling",
         "Greco-Roman wrestling",
@@ -743,7 +928,8 @@
       "Skiing",
       "Polo",
       "Bowling",
-      "American football"
+      "American football",
+      "curling"
     ],
     "explanation": "Paris 2024 had 32 sports, from swimming, athletics and football to breaking, surfing and skateboarding.",
     "source": "https://en.wikipedia.org/wiki/2024_Summer_Olympics",
@@ -761,22 +947,39 @@
       [
         "clock",
         "alarm clock",
-        "wall clock"
+        "wall clock",
+        "analogue clock",
+        "analog clock",
+        "church clock",
+        "kitchen clock",
+        "mantel clock",
+        "town hall clock",
+        "alarm"
       ],
       [
         "watch",
         "wristwatch",
-        "wrist watch"
+        "wrist watch",
+        "digital watch",
+        "rolex",
+        "casio",
+        "casio watch",
+        "analogue watch",
+        "chronograph",
+        "g shock"
       ],
       [
         "sundial",
-        "sun dial"
+        "sun dial",
+        "shadow",
+        "shadows"
       ],
       [
         "phone",
         "mobile phone",
         "mobile",
-        "smartphone"
+        "smartphone",
+        "iphone"
       ],
       [
         "stopwatch",
@@ -796,9 +999,13 @@
         "hourglass",
         "sand timer",
         "egg timer",
-        "timer"
+        "timer",
+        "kitchen timer"
       ],
-      "big ben",
+      [
+        "big ben",
+        "clock tower"
+      ],
       [
         "computer",
         "laptop",
@@ -833,7 +1040,10 @@
         "pendulum clock",
         "pendulum"
       ],
-      "candle clock",
+      [
+        "candle clock",
+        "candle"
+      ],
       [
         "church bell",
         "bell"
@@ -844,7 +1054,16 @@
         "obelisk"
       ],
       "astrolabe",
-      "car"
+      "car",
+      "cockerel",
+      "rooster",
+      "moon",
+      "stars",
+      "google",
+      "tide",
+      "stonehenge",
+      "town crier",
+      "teletext"
     ],
     "reject": [
       "compass",
@@ -868,22 +1087,43 @@
     "category": "film, tv & music",
     "question": "A song by Adele",
     "answers": [
-      "Hello",
-      "Someone Like You",
+      [
+        "Hello",
+        "hello from the other side"
+      ],
+      [
+        "Someone Like You",
+        "someone like u",
+        "someone like me"
+      ],
       "Rolling in the Deep",
-      "Set Fire to the Rain",
+      [
+        "Set Fire to the Rain",
+        "set fire to rain",
+        "rain",
+        "fire to the rain"
+      ],
       "Skyfall",
       "Easy on Me",
       "When We Were Young",
-      "Make You Feel My Love",
+      [
+        "Make You Feel My Love",
+        "to make you feel my love"
+      ],
       "Chasing Pavements",
-      "Hometown Glory",
+      [
+        "Hometown Glory",
+        "home town"
+      ],
       [
         "Send My Love (To Your New Lover)",
         "Send My Love"
       ],
       "Rumour Has It",
-      "Turning Tables",
+      [
+        "Turning Tables",
+        "tables"
+      ],
       "Water Under the Bridge",
       "Oh My God",
       "I Drink Wine",
@@ -920,7 +1160,13 @@
       "Love Is a Game",
       "Can't Let Go",
       "Lay Me Down",
-      "Why Do You Love Me"
+      "Why Do You Love Me",
+      "Many Shades Of Black",
+      "Painting Pictures",
+      "If It Hadnt Been For Love",
+      "Now And Then",
+      "That's It I Quit",
+      "That's It I Quit I'm Movin' On"
     ],
     "reject": [
       "Shallow",
@@ -950,7 +1196,13 @@
       [
         "Apollo 11",
         "Apollo",
-        "Apollo 13"
+        "Apollo 13",
+        "apollo 1",
+        "apollo eleven",
+        "apollo 12",
+        "apollo 8",
+        "apollo 10",
+        "apollo 17"
       ],
       [
         "International Space Station",
@@ -962,20 +1214,36 @@
       ],
       [
         "Saturn V",
-        "Saturn 5"
+        "Saturn 5",
+        "saturn"
       ],
       [
         "Falcon 9",
         "Falcon Heavy",
-        "Falcon"
+        "Falcon",
+        "space x",
+        "spacex",
+        "falcon nine"
       ],
       "Starship",
-      "Challenger",
-      "Columbia",
+      [
+        "Challenger",
+        "challenger 5",
+        "space shuttle challenger"
+      ],
+      [
+        "Columbia",
+        "space shuttle columbia",
+        "columbia space shuttle",
+        "columbia shuttle"
+      ],
       "Discovery",
       "Atlantis",
       "Endeavour",
-      "Enterprise",
+      [
+        "Enterprise",
+        "starship enterprise"
+      ],
       [
         "Space Shuttle",
         "Shuttle"
@@ -983,7 +1251,8 @@
       [
         "Voyager",
         "Voyager 1",
-        "Voyager 2"
+        "Voyager 2",
+        "voyager one"
       ],
       "Soyuz",
       [
@@ -995,32 +1264,50 @@
       [
         "Dragon",
         "Crew Dragon",
-        "SpaceX Dragon"
+        "SpaceX Dragon",
+        "dragon capsule"
       ],
       "Orion",
       [
         "Artemis",
         "Artemis I",
-        "Artemis II"
+        "Artemis II",
+        "artemis 3"
       ],
-      "Eagle",
-      "Cassini",
+      [
+        "Eagle",
+        "lunar module",
+        "lunar lander"
+      ],
+      [
+        "Cassini",
+        "cassini huygens"
+      ],
       "Juno",
       "New Horizons",
       "Rosetta",
       "Philae",
-      "Gemini",
+      [
+        "Gemini",
+        "gemini 8"
+      ],
       [
         "Mercury",
         "Friendship 7"
       ],
-      "Tiangong",
+      [
+        "Tiangong",
+        "tianhe"
+      ],
       [
         "Ariane",
         "Ariane 5",
         "Ariane 6"
       ],
-      "New Shepard",
+      [
+        "New Shepard",
+        "blue origin"
+      ],
       "New Glenn",
       "Starliner",
       [
@@ -1037,7 +1324,10 @@
         "Delta IV",
         "Delta"
       ],
-      "Salyut",
+      [
+        "Salyut",
+        "salyut 1"
+      ],
       [
         "Luna 9",
         "Luna 2",
@@ -1052,8 +1342,14 @@
       "Giotto",
       "Messenger",
       "Parker Solar Probe",
-      "Beagle 2",
-      "Chandrayaan",
+      [
+        "Beagle 2",
+        "beagle"
+      ],
+      [
+        "Chandrayaan",
+        "chandrayaan 3"
+      ],
       "Sputnik 2",
       "Mars Express",
       [
@@ -1062,7 +1358,8 @@
       ],
       [
         "Hubble",
-        "Hubble Space Telescope"
+        "Hubble Space Telescope",
+        "hubble telescope"
       ],
       "Voskhod",
       "Shenzhou",
@@ -1078,14 +1375,32 @@
       ],
       [
         "James Webb",
-        "James Webb Space Telescope"
+        "James Webb Space Telescope",
+        "james webb telescope"
       ],
       "Progress",
       "Zarya",
       [
         "Clipper",
         "Europa Clipper"
-      ]
+      ],
+      "Curiosity",
+      "Perseverance",
+      "Opportunity",
+      "Spirit",
+      "Virgin Galactic",
+      "Freedom 7",
+      "Starlab",
+      "Axiom",
+      "Pioneer 11",
+      "Explorer",
+      "Lunar Gateway",
+      "Starhopper",
+      "Spacelab",
+      "Space Lab",
+      "Electron",
+      "Rocket Lab",
+      "Spaceshiptwo"
     ],
     "reject": [
       "Titanic",
@@ -1139,7 +1454,12 @@
     "category": "sport & games",
     "question": "A property on the classic UK Monopoly board",
     "answers": [
-      "Old Kent Road",
+      [
+        "Old Kent Road",
+        "old kent rd",
+        "old kent",
+        "kent road"
+      ],
       [
         "Whitechapel Road",
         "Whitechapel"
@@ -1147,25 +1467,54 @@
       [
         "The Angel Islington",
         "The Angel",
-        "Angel Islington"
+        "Angel Islington",
+        "islington"
       ],
-      "Euston Road",
-      "Pentonville Road",
+      [
+        "Euston Road",
+        "euston"
+      ],
+      [
+        "Pentonville Road",
+        "pentonville"
+      ],
       "Pall Mall",
       "Whitehall",
-      "Northumberland Avenue",
-      "Bow Street",
-      "Marlborough Street",
+      [
+        "Northumberland Avenue",
+        "northumberland"
+      ],
+      [
+        "Bow Street",
+        "bow st"
+      ],
+      [
+        "Marlborough Street",
+        "great marlborough street"
+      ],
       "Vine Street",
       [
         "Strand",
         "The Strand"
       ],
       "Fleet Street",
-      "Trafalgar Square",
-      "Leicester Square",
-      "Coventry Street",
-      "Piccadilly",
+      [
+        "Trafalgar Square",
+        "trafalgar"
+      ],
+      [
+        "Leicester Square",
+        "lester square"
+      ],
+      [
+        "Coventry Street",
+        "coventry"
+      ],
+      [
+        "Piccadilly",
+        "piccadilly circus",
+        "picadilly circus"
+      ],
       "Regent Street",
       "Oxford Street",
       "Bond Street",
@@ -1173,7 +1522,9 @@
       "Mayfair",
       [
         "King's Cross Station",
-        "King's Cross"
+        "King's Cross",
+        "train station",
+        "station"
       ],
       [
         "Marylebone Station",
@@ -1185,15 +1536,19 @@
       ],
       [
         "Liverpool Street Station",
-        "Liverpool Street"
+        "Liverpool Street",
+        "liverpool st station"
       ],
       [
         "Electric Company",
-        "Electricity Company"
+        "Electricity Company",
+        "electric works",
+        "electric"
       ],
       [
         "Water Works",
-        "Waterworks"
+        "Waterworks",
+        "water company"
       ]
     ],
     "reject": [
@@ -1295,7 +1650,21 @@
       "Fort McMurray",
       "Moose Jaw",
       "Nelson",
-      "Jasper"
+      "Jasper",
+      "Gander",
+      "Prince George",
+      "Cornwall",
+      "North Bay",
+      "Dawson Creek",
+      "Dawson City",
+      "Dawson",
+      "Sault Ste Marie",
+      "Brandon",
+      "Swift Current",
+      "Bathurst",
+      "Cambridge",
+      "Aurora",
+      "Churchill"
     ],
     "reject": [
       "Seattle",
@@ -1323,16 +1692,33 @@
     "category": "science & body",
     "question": "An SI unit named after a scientist",
     "answers": [
-      "Newton",
-      "Joule",
-      "Watt",
+      [
+        "Newton",
+        "kilonewton"
+      ],
+      [
+        "Joule",
+        "kilojoule",
+        "j"
+      ],
+      [
+        "Watt",
+        "kilowatt",
+        "megawatt"
+      ],
       "Volt",
       "Ohm",
-      "Hertz",
+      [
+        "Hertz",
+        "hz",
+        "megahertz",
+        "kilohertz"
+      ],
       "Pascal",
       [
         "Ampere",
-        "Amp"
+        "Amp",
+        "milliamp"
       ],
       "Kelvin",
       "Coulomb",
@@ -1346,7 +1732,8 @@
       "Sievert",
       [
         "Degree Celsius",
-        "Celsius"
+        "Celsius",
+        "centigrade"
       ]
     ],
     "reject": [
@@ -1375,8 +1762,14 @@
     "question": "A dragon or kind of dragon in How to Train Your Dragon",
     "answers": [
       "Toothless",
-      "Night Fury",
-      "Light Fury",
+      [
+        "Night Fury",
+        "night fire"
+      ],
+      [
+        "Light Fury",
+        "white fury"
+      ],
       "Stormfly",
       "Meatlug",
       "Hookfang",
@@ -1391,21 +1784,35 @@
         "Deadly Nadder",
         "Nadder"
       ],
-      "Monstrous Nightmare",
+      [
+        "Monstrous Nightmare",
+        "nightmare",
+        "the nightmare",
+        "nightmares"
+      ],
       [
         "Hideous Zippleback",
         "Zippleback"
       ],
       "Terrible Terror",
-      "Red Death",
+      [
+        "Red Death",
+        "green death"
+      ],
       "Bewilderbeast",
       "Whispering Death",
       "Skrill",
       "Stormcutter",
-      "Thunderdrum",
+      [
+        "Thunderdrum",
+        "thunder"
+      ],
       "Timberjack",
       "Scauldron",
-      "Deathgripper",
+      [
+        "Deathgripper",
+        "death grip"
+      ],
       "Skullcrusher",
       "Rumblehorn",
       "Changewing",
@@ -1420,7 +1827,10 @@
       "Screaming Death",
       "Flightmare",
       "Triple Stryke",
-      "Speed Stinger",
+      [
+        "Speed Stinger",
+        "stinger"
+      ],
       "Windshear",
       "Smothering Smokebreath",
       "Valka's dragon",
@@ -1430,7 +1840,19 @@
       "Death Song",
       "Thornado",
       "Snaptrapper",
-      "Eruptodon"
+      "Eruptodon",
+      "Night Light",
+      "Fireworm",
+      "Seashocker",
+      "Scuttleclaw",
+      "Hobgobbler",
+      "Hobgobler",
+      "Woolly Howl",
+      "Sharpshot",
+      "Pouncer",
+      "Catastrophic Quaken",
+      "Torch",
+      "Dart"
     ],
     "reject": [
       "Smaug",
@@ -1458,7 +1880,10 @@
     "question": "A US university in the Ivy League",
     "answers": [
       "Harvard",
-      "Yale",
+      [
+        "Yale",
+        "yail"
+      ],
       "Princeton",
       "Columbia",
       "Brown",
@@ -1498,32 +1923,44 @@
     "answers": [
       [
         "Michelle Obama",
-        "Obama"
+        "Obama",
+        "mrs obama",
+        "michelle"
       ],
       [
         "Melania Trump",
         "Melania",
-        "Trump"
+        "Trump",
+        "mrs trump"
       ],
       [
         "Jill Biden",
-        "Biden"
+        "Biden",
+        "jill"
       ],
       [
         "Hillary Clinton",
         "Hilary Clinton",
-        "Clinton"
+        "Clinton",
+        "hilary",
+        "hillary"
       ],
       [
         "Laura Bush",
         "Barbara Bush",
-        "Bush"
+        "Bush",
+        "laura"
       ],
       [
         "Jackie Kennedy",
         "Jacqueline Kennedy",
         "Jackie Onassis",
-        "Kennedy"
+        "Kennedy",
+        "jackie o",
+        "jackie",
+        "jacquie kennedy",
+        "jacky kennedy",
+        "jackie kennedy onassis"
       ],
       [
         "Nancy Reagan",
@@ -1564,11 +2001,13 @@
       [
         "Lady Bird Johnson",
         "Johnson",
-        "Eliza Johnson"
+        "Eliza Johnson",
+        "lady bird"
       ],
       [
         "Pat Nixon",
-        "Nixon"
+        "Nixon",
+        "patricia nixon"
       ],
       [
         "Mamie Eisenhower",
@@ -1653,7 +2092,10 @@
       "Harriet Lane",
       "Angelica Van Buren",
       "Emily Donelson",
-      "Martha Jefferson Randolph"
+      [
+        "Martha Jefferson Randolph",
+        "martha jefferson"
+      ]
     ],
     "reject": [
       "Kamala Harris",
@@ -1678,26 +2120,37 @@
     "category": "maths & logic",
     "question": "An irrational number",
     "answers": [
-      "pi",
+      [
+        "pi",
+        "pie"
+      ],
       [
         "e",
-        "euler's number"
+        "euler's number",
+        "2.718"
       ],
       [
         "root 2",
         "square root of 2",
         "√2",
-        "root two"
+        "root two",
+        "square root of two",
+        "square root 2",
+        "sqrt 2",
+        "sqrt2",
+        "sqrt(2)"
       ],
       [
         "golden ratio",
-        "phi"
+        "phi",
+        "1.618"
       ],
       [
         "root 3",
         "square root of 3",
         "√3",
-        "root three"
+        "root three",
+        "square root of three"
       ],
       [
         "root 5",
@@ -1735,7 +2188,11 @@
       "cube root of 2",
       "log 2",
       "silver ratio",
-      "apery's constant"
+      "apery's constant",
+      "surd/a surd",
+      "square root of 13",
+      "square root of 17",
+      "root 17"
     ],
     "reject": [
       "infinity",
@@ -1866,7 +2323,10 @@
         "Marisol",
         "Marisol Escobar"
       ],
-      "Sister Corita Kent",
+      [
+        "Sister Corita Kent",
+        "corita kent"
+      ],
       "Evelyne Axell",
       "Martial Raysse",
       "Mr. Brainwash",
@@ -1890,7 +2350,10 @@
         "R. B. Kitaj",
         "Kitaj"
       ],
-      "Burton Morris"
+      "Burton Morris",
+      "Julian Opie",
+      "Michael Craig Martin",
+      "Shepard Fairey"
     ],
     "reject": [
       "Picasso",
@@ -1955,7 +2418,8 @@
       "Tortilla Flat",
       [
         "The Winter of Our Discontent",
-        "Winter of Our Discontent"
+        "Winter of Our Discontent",
+        "winter of discontent"
       ],
       [
         "Travels with Charley",
@@ -1987,7 +2451,10 @@
       "To a God Unknown",
       "Burning Bright",
       "The Short Reign of Pippin IV",
-      "The Acts of King Arthur and His Noble Knights",
+      [
+        "The Acts of King Arthur and His Noble Knights",
+        "the acts of king arthur"
+      ],
       [
         "The Log from the Sea of Cortez",
         "Sea of Cortez"
@@ -2026,12 +2493,14 @@
     "answers": [
       [
         "Magnus Carlsen",
-        "Carlsen"
+        "Carlsen",
+        "magnus"
       ],
       [
         "Garry Kasparov",
         "Kasparov",
-        "Gary Kasparov"
+        "Gary Kasparov",
+        "boris kasparov"
       ],
       [
         "Bobby Fischer",
@@ -2063,7 +2532,8 @@
         "Gukesh",
         "D Gukesh",
         "D. Gukesh",
-        "Dommaraju"
+        "Dommaraju",
+        "dommaraju gukesh"
       ],
       [
         "Mikhail Tal",
@@ -2071,7 +2541,8 @@
       ],
       [
         "Jose Raul Capablanca",
-        "Capablanca"
+        "Capablanca",
+        "jose capablanca"
       ],
       [
         "Alexander Alekhine",

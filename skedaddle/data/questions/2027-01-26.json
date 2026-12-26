@@ -10,7 +10,12 @@
       [
         "flour",
         "self-raising flour",
-        "plain flour"
+        "plain flour",
+        "flower",
+        "corn flour",
+        "self raising",
+        "gluten free flour",
+        "wholemeal flour"
       ],
       [
         "eggs",
@@ -19,28 +24,43 @@
       [
         "sugar",
         "caster sugar",
-        "brown sugar"
+        "brown sugar",
+        "granulated sugar",
+        "demerara sugar",
+        "muscovado sugar"
       ],
       "butter",
       "milk",
-      "baking powder",
+      [
+        "baking powder",
+        "raising agent"
+      ],
       [
         "vanilla",
         "vanilla extract",
-        "vanilla essence"
+        "vanilla essence",
+        "vanilla pod"
       ],
       [
         "chocolate",
         "cocoa",
         "cocoa powder",
-        "chocolate chips"
+        "chocolate chips",
+        "cooking chocolate",
+        "nutella"
       ],
       "salt",
       [
         "oil",
-        "vegetable oil"
+        "vegetable oil",
+        "sunflower oil"
       ],
-      "margarine",
+      [
+        "margarine",
+        "marge",
+        "stork",
+        "vegan butter"
+      ],
       [
         "bicarbonate of soda",
         "baking soda",
@@ -49,12 +69,16 @@
       [
         "icing",
         "icing sugar",
-        "frosting"
+        "frosting",
+        "fondant",
+        "royal icing"
       ],
       "jam",
       [
         "cream",
-        "buttercream"
+        "buttercream",
+        "double cream",
+        "whipped cream"
       ],
       [
         "carrot",
@@ -70,7 +94,9 @@
         "raisins",
         "sultanas",
         "dried fruit",
-        "cherries"
+        "cherries",
+        "mixed fruit",
+        "glace cherries"
       ],
       "cinnamon",
       [
@@ -97,16 +123,53 @@
         "golden syrup"
       ],
       "food colouring",
-      "sprinkles",
+      [
+        "sprinkles",
+        "hundreds and thousands"
+      ],
       "treacle",
-      "coconut",
+      [
+        "coconut",
+        "desiccated coconut"
+      ],
       "cream cheese",
       [
         "strawberries",
         "strawberry"
       ],
       "yeast",
-      "orange"
+      [
+        "orange",
+        "orange zest"
+      ],
+      "marzipan",
+      "currants",
+      "mixed spice",
+      "dates",
+      "brandy",
+      "polenta",
+      "xanthan gum",
+      "beetroot",
+      "cake mix",
+      "nutmeg",
+      "courgette",
+      "apple",
+      "mascarpone",
+      "blueberries",
+      "sour cream",
+      "cannabis",
+      "sponge",
+      "whisky",
+      "stout",
+      "guinness",
+      "saffron",
+      "oats",
+      "lard",
+      "cream of tartar",
+      "mayonnaise",
+      "rum",
+      "gelatine",
+      "cocoa butter"
     ],
     "reject": [
       "gravy",
@@ -134,17 +197,20 @@
       [
         "Ned Flanders",
         "Flanders",
-        "Ned"
+        "Ned",
+        "mr flanders"
       ],
       [
         "Mr. Burns",
         "Mr Burns",
         "Burns",
-        "Montgomery Burns"
+        "Montgomery Burns",
+        "monty burns"
       ],
       [
         "Smithers",
-        "Waylon Smithers"
+        "Waylon Smithers",
+        "mr smithers"
       ],
       [
         "Krusty",
@@ -156,13 +222,22 @@
       ],
       [
         "Barney",
-        "Barney Gumble"
+        "Barney Gumble",
+        "barnie"
       ],
-      "Apu",
-      "Milhouse",
+      [
+        "Apu",
+        "apu nahasapeemapetilon",
+        "nahasapeemapetilon"
+      ],
+      [
+        "Milhouse",
+        "milhouse van houten"
+      ],
       [
         "Chief Wiggum",
-        "Wiggum"
+        "Wiggum",
+        "chief wigam"
       ],
       [
         "Ralph",
@@ -175,7 +250,8 @@
       [
         "Principal Skinner",
         "Skinner",
-        "Seymour Skinner"
+        "Seymour Skinner",
+        "mr skinner"
       ],
       [
         "Grampa",
@@ -184,15 +260,26 @@
         "Abe"
       ],
       "Sideshow Bob",
-      "Santa's Little Helper",
-      "Snowball",
+      [
+        "Santa's Little Helper",
+        "dog",
+        "the dog"
+      ],
+      [
+        "Snowball",
+        "snowball 2",
+        "snowball ii"
+      ],
       "Lenny",
       "Carl",
       [
         "Groundskeeper Willie",
         "Willie"
       ],
-      "Patty",
+      [
+        "Patty",
+        "patty and selma"
+      ],
       "Selma",
       [
         "Edna Krabappel",
@@ -216,16 +303,23 @@
         "Maude Flanders",
         "Maude"
       ],
-      "Itchy",
+      [
+        "Itchy",
+        "itchy and scratchy"
+      ],
       "Scratchy",
-      "Otto",
+      [
+        "Otto",
+        "bus driver"
+      ],
       [
         "Dr. Hibbert",
         "Dr Hibbert"
       ],
       [
         "Dr. Nick",
-        "Dr Nick"
+        "Dr Nick",
+        "dr nick riviera"
       ],
       "Fat Tony",
       "Cletus",
@@ -246,14 +340,60 @@
       "Sideshow Mel",
       "Bumblebee Man",
       "Jimbo",
-      "Agnes Skinner",
+      [
+        "Agnes Skinner",
+        "mrs skinner"
+      ],
       [
         "Superintendent Chalmers",
         "Chalmers"
       ],
       "Snake",
       "Lionel Hutz",
-      "Kent Brockman"
+      "Kent Brockman",
+      "Rainier Wolfcastle/mcbain",
+      "Sherri",
+      "Terri",
+      "Sherri And Terri",
+      "Kearney",
+      "Dolph",
+      "Hans Moleman",
+      "Crazy Cat Lady",
+      "Spider Pig/plopper",
+      "Gil",
+      "Uter",
+      "Frank Grimes",
+      "Manjula",
+      "Wendell",
+      "Ruth Powers",
+      "Radioactive Man",
+      "Poochie",
+      "Luanne Van Houten",
+      "Kirk Van Houten",
+      "Mona Simpson",
+      "Brandine",
+      "Squeaky Voiced Teen",
+      "Bleeding Gums Murphy",
+      "Herb",
+      "Herman",
+      "Cookie Kwan",
+      "Lindsey Naegle",
+      "Jasper",
+      "Judge Snyder",
+      "Artie Ziff",
+      "Eddie",
+      "Lou",
+      "Sea Captain",
+      "Jebediah Springfield",
+      "Dewey Largo",
+      "Marvin Monroe",
+      "Luigi",
+      "Akira",
+      "Elizabeth Hoover",
+      "Miss Hoover",
+      "Allison Taylor",
+      "Lurleen Lumpkin",
+      "Roger Meyers"
     ],
     "reject": [
       "Homer",
@@ -299,7 +439,8 @@
         "asked",
         "questioned",
         "enquired",
-        "inquired"
+        "inquired",
+        "queried"
       ],
       "spoke",
       "told",
@@ -317,7 +458,10 @@
       "stated",
       "explained",
       "called",
-      "talked",
+      [
+        "talked",
+        "talk"
+      ],
       "mentioned",
       "added",
       [
@@ -373,7 +517,10 @@
         "begged",
         "pleaded"
       ],
-      "boasted",
+      [
+        "boasted",
+        "bragged"
+      ],
       "blurted",
       "chatted",
       "chanted",
@@ -411,7 +558,31 @@
       "informed",
       "reported",
       "wondered",
-      "pronounced"
+      "pronounced",
+      "communicated",
+      "confirmed",
+      "advised",
+      "revealed",
+      "asserted",
+      "squealed",
+      "relayed",
+      "squeaked",
+      "stressed",
+      "boomed",
+      "implied",
+      "orated",
+      "was like",
+      "say/says/speak",
+      "gabbled",
+      "ranted",
+      "drawled",
+      "sneered",
+      "addressed",
+      "testified",
+      "lied",
+      "conversed",
+      "greeted",
+      "interjected"
     ],
     "reject": [
       "ran",
@@ -435,7 +606,11 @@
     "category": "science & body",
     "question": "A kind of object in space (not a planet)",
     "answers": [
-      "Star",
+      [
+        "Star",
+        "dying star",
+        "light"
+      ],
       "Sun",
       [
         "Moon",
@@ -445,12 +620,17 @@
         "Comet",
         "Halley's Comet"
       ],
-      "Asteroid",
+      [
+        "Asteroid",
+        "rock",
+        "space rock"
+      ],
       [
         "Meteor",
         "Shooting star",
         "Fireball",
-        "Bolide"
+        "Bolide",
+        "meteor shower"
       ],
       "Meteoroid",
       "Meteorite",
@@ -461,8 +641,15 @@
         "Spiral galaxy",
         "Elliptical galaxy"
       ],
-      "Nebula",
-      "Black hole",
+      [
+        "Nebula",
+        "gas",
+        "cloud"
+      ],
+      [
+        "Black hole",
+        "supermassive black hole"
+      ],
       [
         "Dwarf planet",
         "Pluto",
@@ -471,7 +658,8 @@
       ],
       [
         "Satellite",
-        "Artificial satellite"
+        "Artificial satellite",
+        "sputnik"
       ],
       [
         "Space station",
@@ -483,7 +671,11 @@
         "Probe",
         "Spacecraft",
         "Rocket",
-        "Space shuttle"
+        "Space shuttle",
+        "spaceship",
+        "space ship",
+        "starship",
+        "voyager"
       ],
       [
         "Space telescope",
@@ -491,11 +683,15 @@
         "Hubble Space Telescope",
         "James Webb",
         "James Webb Space Telescope",
-        "JWST"
+        "JWST",
+        "hubble telescope",
+        "telescope",
+        "james webb telescope"
       ],
       [
         "Space junk",
-        "Space debris"
+        "Space debris",
+        "debris"
       ],
       "Quasar",
       "Pulsar",
@@ -516,7 +712,10 @@
         "Gas cloud",
         "Dust cloud",
         "Molecular cloud",
-        "Cosmic dust"
+        "Cosmic dust",
+        "dust",
+        "space dust",
+        "stardust"
       ],
       "Magnetar",
       "Blazar",
@@ -526,7 +725,10 @@
       ],
       "Centaur",
       "Planetesimal",
-      "Asteroid belt",
+      [
+        "Asteroid belt",
+        "belt"
+      ],
       "Protostar",
       [
         "Supergiant",
@@ -554,7 +756,15 @@
       ],
       "Kilonova",
       "Yellow dwarf",
-      "Moonlet"
+      "Moonlet",
+      "Planetoid",
+      "Rings",
+      "Saturns rings",
+      "Solar system",
+      "Ice",
+      "Tesla",
+      "Mars rover",
+      "Black dwarf"
     ],
     "reject": [
       "Planet",
@@ -793,15 +1003,21 @@
     "category": "people & history",
     "question": "A title for a ruler, like 'tsar' (which comes from Caesar)",
     "answers": [
-      "king",
+      [
+        "king",
+        "king of kings",
+        "king and queen"
+      ],
       "queen",
       [
         "emperor",
-        "empress"
+        "empress",
+        "imperator"
       ],
       [
         "prime minister",
-        "pm"
+        "pm",
+        "minister"
       ],
       "president",
       "sultan",
@@ -812,10 +1028,15 @@
         "emir",
         "amir"
       ],
-      "khan",
+      [
+        "khan",
+        "khagan",
+        "great khan"
+      ],
       [
         "prince",
-        "princess"
+        "princess",
+        "crown prince"
       ],
       [
         "duke",
@@ -901,13 +1122,40 @@
       "tlatoani",
       "margrave",
       "elector",
-      "majesty",
+      [
+        "majesty",
+        "highness",
+        "your highness",
+        "royal highness",
+        "his majesty",
+        "your majesty"
+      ],
       "sir",
       "chairman",
-      "supreme leader",
+      [
+        "supreme leader",
+        "leader",
+        "ruler"
+      ],
       "khedive",
       "negus",
-      "high king"
+      "high king",
+      "dauphin",
+      "il duce",
+      "viscount",
+      "marquis",
+      "marquess",
+      "bey",
+      "dey",
+      "overlord",
+      "dame",
+      "countess",
+      "basileus",
+      "archon",
+      "nizam",
+      "warlord",
+      "dalai lama",
+      "sire"
     ],
     "reject": [
       "tsar",
@@ -956,7 +1204,8 @@
       "Atlas",
       [
         "Appalachians",
-        "Appalachian"
+        "Appalachian",
+        "blue ridge mountains"
       ],
       [
         "Carpathians",
@@ -970,8 +1219,14 @@
         "Eryri"
       ],
       "Karakoram",
-      "Hindu Kush",
-      "Sierra Nevada",
+      [
+        "Hindu Kush",
+        "kush"
+      ],
+      [
+        "Sierra Nevada",
+        "sierra"
+      ],
       "Caucasus",
       [
         "Balkans",
@@ -1004,7 +1259,8 @@
       ],
       [
         "Cuillin",
-        "Cuillins"
+        "Cuillins",
+        "black cuillin"
       ],
       "Zagros",
       [
@@ -1037,7 +1293,19 @@
       "Alaska Range",
       "Ghats",
       "MacGillycuddy's Reeks",
-      "Rwenzori"
+      "Rwenzori",
+      "Australian alps",
+      "Scottish highlands",
+      "Highlands",
+      "Rif",
+      "Wicklow mountains",
+      "Brooks range",
+      "Julian alps/high tatras",
+      "Massif central",
+      "Snowy mountains",
+      "Serra da estrela",
+      "Simien mountains",
+      "Tibesti"
     ],
     "reject": [
       "Everest",
@@ -1062,24 +1330,43 @@
     "category": "science & body",
     "question": "A part of the digestive system",
     "answers": [
-      "stomach",
-      "mouth",
+      [
+        "stomach",
+        "tummy",
+        "belly",
+        "tum",
+        "abdomen"
+      ],
+      [
+        "mouth",
+        "lips"
+      ],
       [
         "small intestine",
         "intestine",
-        "intestines"
+        "intestines",
+        "small bowel",
+        "upper intestine"
       ],
       [
         "large intestine",
         "bowel",
         "bowels",
-        "colon"
+        "colon",
+        "large bowel",
+        "lower bowel",
+        "large colon",
+        "lower colon",
+        "lower intestine",
+        "lower intestines",
+        "sigmoid colon"
       ],
       [
         "oesophagus",
         "esophagus",
         "gullet",
-        "food pipe"
+        "food pipe",
+        "food tube"
       ],
       "liver",
       "pancreas",
@@ -1088,7 +1375,16 @@
         "gallbladder"
       ],
       "rectum",
-      "anus",
+      [
+        "anus",
+        "bum",
+        "asshole",
+        "bum hole",
+        "arse",
+        "arsehole",
+        "bottom",
+        "anal"
+      ],
       "tongue",
       [
         "teeth",
@@ -1119,7 +1415,13 @@
       [
         "guts",
         "gut"
-      ]
+      ],
+      "stomach acid/acid",
+      "saliva",
+      "bile",
+      "enzymes",
+      "sphincter",
+      "pylorus"
     ],
     "reject": [
       "lungs",
@@ -1146,23 +1448,59 @@
       "Alice",
       [
         "Mad Hatter",
-        "Hatter"
+        "Hatter",
+        "hatta"
       ],
-      "White Rabbit",
+      [
+        "White Rabbit",
+        "rabbit"
+      ],
       [
         "Queen of Hearts",
-        "Red Queen"
+        "Red Queen",
+        "the queen",
+        "queen"
       ],
-      "Cheshire Cat",
-      "Caterpillar",
-      "March Hare",
+      [
+        "Cheshire Cat",
+        "cat",
+        "cheshire"
+      ],
+      [
+        "Caterpillar",
+        "blue caterpillar"
+      ],
+      [
+        "March Hare",
+        "hare"
+      ],
       "Dormouse",
-      "King of Hearts",
-      "Tweedledum",
+      [
+        "King of Hearts",
+        "the king",
+        "king"
+      ],
+      [
+        "Tweedledum",
+        "tweedle dum and tweedle dee",
+        "tweedledum and tweedledee",
+        "tweedles"
+      ],
       "Tweedledee",
-      "Mock Turtle",
-      "Gryphon",
-      "Knave of Hearts",
+      [
+        "Mock Turtle",
+        "the turtle",
+        "tortoise"
+      ],
+      [
+        "Gryphon",
+        "griffin"
+      ],
+      [
+        "Knave of Hearts",
+        "the jack of hearts",
+        "jack of hearts"
+      ],
       [
         "Duchess",
         "The Duchess"
@@ -1170,9 +1508,13 @@
       "Dodo",
       [
         "Bill the Lizard",
-        "Bill"
+        "Bill",
+        "lizard"
       ],
-      "Dinah",
+      [
+        "Dinah",
+        "dinah the cat"
+      ],
       "White Queen",
       "Humpty Dumpty",
       [
@@ -1186,7 +1528,10 @@
         "Jabberwocky",
         "Jabberwock"
       ],
-      "Walrus",
+      [
+        "Walrus",
+        "walrus and carpenter"
+      ],
       "Carpenter",
       "Duck",
       "Eaglet",
@@ -1201,9 +1546,21 @@
       "Absolem",
       "Red King",
       "Bandersnatch",
-      "Alice's sister",
+      [
+        "Alice's sister",
+        "sister"
+      ],
       "Three",
-      "Bayard"
+      "Bayard",
+      "Playing Cards/the Cards/cards/card/pack Of Cards/card Soldiers/soldiers/playing Card",
+      "Flamingo",
+      "Hedgehog",
+      "The Executioner",
+      "Father William",
+      "Oysters",
+      "Time",
+      "Lorina",
+      "Ilosovic Stayne"
     ],
     "reject": [
       "Dorothy",
@@ -1229,12 +1586,20 @@
     "category": "animals & nature",
     "question": "A kind of owl",
     "answers": [
-      "barn",
+      [
+        "barn",
+        "common barn"
+      ],
       "tawny",
-      "snowy",
+      [
+        "snowy",
+        "white"
+      ],
       [
         "eagle",
-        "eurasian eagle"
+        "eurasian eagle",
+        "european eagle",
+        "european"
       ],
       "little",
       [
@@ -1247,15 +1612,24 @@
       ],
       [
         "great horned",
-        "horned"
+        "horned",
+        "great horn"
       ],
-      "burrowing",
-      "screech",
+      [
+        "burrowing",
+        "burrow"
+      ],
+      [
+        "screech",
+        "western screech"
+      ],
       "elf",
       "pygmy",
       [
         "great grey",
-        "great gray"
+        "great gray",
+        "grey",
+        "great"
       ],
       "scops",
       "spectacled",
@@ -1265,7 +1639,10 @@
         "northern hawk"
       ],
       "spotted",
-      "boobook",
+      [
+        "boobook",
+        "morepork"
+      ],
       [
         "fish",
         "blakiston's fish"
@@ -1286,7 +1663,21 @@
       "masked",
       "wood",
       "sooty",
-      "tawny frogmouth"
+      "tawny frogmouth",
+      "barking",
+      "flammulated",
+      "oriental",
+      "stygian",
+      "desert",
+      "laughing",
+      "oriental scops",
+      "bengal eagle",
+      "black and white",
+      "brown fish",
+      "african wood",
+      "brown wood",
+      "milky eagle",
+      "verreauxs eagle"
     ],
     "reject": [
       "night",
@@ -1368,23 +1759,29 @@
     "answers": [
       [
         "Daleks",
-        "Dalek"
+        "Dalek",
+        "dalek sec",
+        "supreme dalek"
       ],
       [
         "Cybermen",
-        "Cyberman"
+        "Cyberman",
+        "cyber king",
+        "cyberleader"
       ],
       [
         "The Master",
         "Master",
-        "Harold Saxon"
+        "Harold Saxon",
+        "john simm"
       ],
       "Missy",
       "Davros",
       [
         "Weeping Angels",
         "Weeping Angel",
-        "Angels"
+        "Angels",
+        "statues"
       ],
       [
         "Sontarans",
@@ -1441,7 +1838,8 @@
       "Toclafane",
       [
         "Clockwork Droids",
-        "Clockwork men"
+        "Clockwork men",
+        "clockwork robots"
       ],
       "The Monks",
       "Kandyman",
@@ -1541,7 +1939,10 @@
         "Ashad"
       ],
       "Swarm and Azure",
-      "Meep",
+      [
+        "Meep",
+        "beep the meep"
+      ],
       "Wrarth Warriors",
       "Goblins",
       "Mr Ring-a-Ding",
@@ -1581,7 +1982,43 @@
       [
         "Eight Legs",
         "Spiders of Metebelis 3"
-      ]
+      ],
+      "Empty Child",
+      "Gas Mask Child",
+      "The Empty Child",
+      "Face Of Boe",
+      "Scarecrow/scarecrows",
+      "Headless Monks",
+      "Spiders/giant Spider",
+      "Werewolf",
+      "Jagrafess",
+      "Trickster/the Trickster",
+      "Draconian",
+      "Sensorites/sensorite",
+      "Menoptra",
+      "Vinvocci",
+      "Robots",
+      "Eternals",
+      "Hath",
+      "Drahvin",
+      "The Kerblam Men",
+      "Gangers",
+      "The Destroyer",
+      "Vampires",
+      "Cat People",
+      "Harmony Shoal",
+      "Peg Dolls",
+      "Mr Sin",
+      "The Flood",
+      "The Editor",
+      "The Hand Of Omega",
+      "The Siren",
+      "Giant Maggots",
+      "Bannakaffalatta",
+      "Sisters Of Plenitude",
+      "Vampires Of Venice",
+      "Bok",
+      "Zaroff"
     ],
     "reject": [
       "TARDIS",
@@ -1610,7 +2047,8 @@
     "answers": [
       [
         "Adolf Hitler",
-        "Hitler"
+        "Hitler",
+        "fuhrer"
       ],
       [
         "Joseph Stalin",
@@ -1618,7 +2056,8 @@
       ],
       [
         "Benito Mussolini",
-        "Mussolini"
+        "Mussolini",
+        "el duce"
       ],
       [
         "Francisco Franco",
@@ -1654,7 +2093,8 @@
       [
         "Francois Duvalier",
         "Papa Doc",
-        "Duvalier"
+        "Duvalier",
+        "papa doc duvalier"
       ],
       [
         "Juan Peron",
@@ -1667,7 +2107,8 @@
       ],
       [
         "Hideki Tojo",
-        "Tojo"
+        "Tojo",
+        "general tojo"
       ],
       [
         "Miklos Horthy",
@@ -1715,7 +2156,8 @@
       ],
       [
         "Mustafa Kemal Ataturk",
-        "Ataturk"
+        "Ataturk",
+        "kemal ataturk"
       ],
       "Park Chung Hee",
       "Abd al-Karim Qasim",
@@ -1744,7 +2186,11 @@
         "King Zog"
       ],
       "Georgi Dimitrov",
-      "Haile Selassie"
+      "Haile Selassie",
+      "Jozef Tiso",
+      "Ante Pavelic",
+      "Pavelic",
+      "Castillo Armas"
     ],
     "reject": [
       "Napoleon",
@@ -1773,33 +2219,55 @@
     "category": "food & drink",
     "question": "A variety of chilli pepper",
     "answers": [
-      "Jalapeño",
-      "Habanero",
-      "Scotch bonnet",
+      [
+        "Jalapeño",
+        "halapeno"
+      ],
+      [
+        "Habanero",
+        "haberno"
+      ],
+      [
+        "Scotch bonnet",
+        "bonnet",
+        "jamaican"
+      ],
       [
         "Bird's eye",
         "Thai chilli",
-        "Thai bird's eye"
+        "Thai bird's eye",
+        "thai red",
+        "thai green",
+        "birds"
       ],
       [
         "Ghost pepper",
         "Bhut jolokia",
-        "Ghost chilli"
+        "Ghost chilli",
+        "naga jolokia",
+        "jolokia"
       ],
       [
         "Carolina Reaper",
-        "Reaper"
+        "Reaper",
+        "carolina",
+        "california reaper",
+        "carolina ripper"
       ],
       "Cayenne",
       "Chipotle",
       "Poblano",
       "Ancho",
       "Serrano",
-      "Kashmiri",
+      [
+        "Kashmiri",
+        "kashmiri red"
+      ],
       [
         "Piri piri",
         "Peri peri",
-        "African bird's eye"
+        "African bird's eye",
+        "african devil"
       ],
       [
         "Naga",
@@ -1810,7 +2278,8 @@
       [
         "Trinidad Moruga Scorpion",
         "Trinidad Scorpion",
-        "Scorpion"
+        "Scorpion",
+        "trinidad"
       ],
       "Padrón",
       "Anaheim",
@@ -1849,7 +2318,10 @@
         "Cherry pepper",
         "Cherry bomb"
       ],
-      "Ají amarillo",
+      [
+        "Ají amarillo",
+        "aji"
+      ],
       [
         "Rocoto",
         "Manzano"
@@ -1909,8 +2381,14 @@
       "Goat pepper",
       "Seasoning pepper",
       "Apollo",
-      "Dragon's Breath",
-      "Komodo Dragon",
+      [
+        "Dragon's Breath",
+        "dragon"
+      ],
+      [
+        "Komodo Dragon",
+        "komodo"
+      ],
       "Infinity",
       "Butch T",
       "Lemon drop",
@@ -1942,7 +2420,26 @@
       "Onza",
       "Tuxtla",
       "Chipotle meco",
-      "Habanero red"
+      "Habanero red",
+      "Green/green chilli",
+      "Red/red chilli",
+      "Pepper x",
+      "Sweet",
+      "Romano",
+      "Yellow",
+      "Hot",
+      "Gochugaru",
+      "Big jim",
+      "Apache",
+      "Capsicum",
+      "Dutch",
+      "Espanola",
+      "Armageddon",
+      "Devils",
+      "Orange",
+      "Holland",
+      "Sweet red",
+      "Turkish"
     ],
     "reject": [
       "Bell pepper",
@@ -2005,7 +2502,11 @@
     "category": "places",
     "question": "A river that flows through France",
     "answers": [
-      "Seine",
+      [
+        "Seine",
+        "le seine",
+        "sienne"
+      ],
       "Loire",
       [
         "Rhône",
@@ -2015,9 +2516,16 @@
       "Dordogne",
       "Somme",
       "Marne",
-      "Rhine",
+      [
+        "Rhine",
+        "rein",
+        "rhein"
+      ],
       "Moselle",
-      "Meuse",
+      [
+        "Meuse",
+        "maas"
+      ],
       "Lot",
       [
         "Saône",
@@ -2123,7 +2631,9 @@
         "Tet"
       ],
       "Tech",
-      "Agly"
+      "Agly",
+      "Saar",
+      "Bidasoa"
     ],
     "reject": [
       "Danube",
@@ -2153,7 +2663,9 @@
         "Kirk",
         "James T. Kirk",
         "James Kirk",
-        "Captain Kirk"
+        "Captain Kirk",
+        "jim kirk",
+        "james tiberius kirk"
       ],
       [
         "Picard",
@@ -2162,11 +2674,13 @@
       ],
       [
         "Janeway",
-        "Kathryn Janeway"
+        "Kathryn Janeway",
+        "admiral janeway"
       ],
       [
         "Sisko",
-        "Benjamin Sisko"
+        "Benjamin Sisko",
+        "captain cisco"
       ],
       [
         "Archer",
@@ -2223,12 +2737,23 @@
         "The Crucible",
         "Crucible"
       ],
-      "Death of a Salesman",
+      [
+        "Death of a Salesman",
+        "death of the salesman",
+        "salesman"
+      ],
       [
         "A View from the Bridge",
-        "View from the Bridge"
+        "View from the Bridge",
+        "view from a bridge",
+        "a view from a bridge",
+        "view from bridge"
       ],
-      "All My Sons",
+      [
+        "All My Sons",
+        "all our sons",
+        "sons"
+      ],
       "The Price",
       "After the Fall",
       "Broken Glass",
@@ -2252,7 +2777,9 @@
       "The Archbishop's Ceiling",
       "Playing for Time",
       "No Villain",
-      "Danger: Memory!"
+      "Danger: Memory!",
+      "Everybody Wins",
+      "An Enemy Of The People"
     ],
     "reject": [
       "A Streetcar Named Desire",
@@ -2291,7 +2818,11 @@
       ],
       "Juvenal",
       "Catullus",
-      "Livy",
+      [
+        "Livy",
+        "titus livius",
+        "livius"
+      ],
       "Tacitus",
       "Suetonius",
       [
@@ -2350,7 +2881,10 @@
       "Celsus",
       "Claudian",
       "Naevius",
-      "Livius Andronicus"
+      "Livius Andronicus",
+      "St jerome",
+      "Jerome",
+      "Caecilius"
     ],
     "reject": [
       "Homer",

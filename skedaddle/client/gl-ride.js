@@ -8,9 +8,39 @@ import { heightAt } from "./gl-world.js";
     tall: changes for a phone held upright (yaw turns the camera further round; reach shortens the head's lead).
     back: how far behind the middle he sits; deck: how high the rails stand; raise: how far off the marked seat.
     lead: how far left of his usual spot he sits on screen, to leave room for what sticks out in front. */
-const RIDES = { buggy: { rear: 1.35, zoom: 1.4, lead: 0.12, tall: { lead: 0.09, reach: 0.45 }, bounce: 1.3 }, trolley: { rear: 1.2, zoom: 1.2, lead: 0.1, tall: { lead: 0.04, reach: 0.5 }, bounce: 0.25 }, flyer: { rear: 3.0, zoom: 1.75, lead: 0.1, tall: { lead: 0.15, reach: 0.6, yaw: -0.3 }, bounce: 0.5 }, swim: { rear: 0.9, zoom: 1.02, lead: 0.03, tall: { reach: 0.6, lead: 0.02 }, bounce: 0 } };
+const RIDES = { buggy: { rear: 1.35, zoom: 1.4, lead: 0.12, tall: { lead: 0.09, reach: 0.45 }, bounce: 1.3 }, trolley: { rear: 1.2, zoom: 1.2, lead: 0.1, tall: { lead: 0.04, reach: 0.5 }, bounce: 0.25 }, flyer: { rear: 2.6, zoom: 1.5, lead: 0.1, tall: { lead: 0.15, reach: 0.6, yaw: -0.3 }, bounce: 0.5 }, swim: { rear: 0.9, zoom: 1.02, lead: 0.03, tall: { reach: 0.6, lead: 0.02 }, bounce: 0 } };
 /** Which of his recorded seated poses suits each. */
 const POSE = { buggy: "jeep", trolley: "cart", flyer: "plane" };
+
+/** A stout red biplane off a museum ceiling: solid shapes, so it reads at a glance against the sky. Nose towards +z, wheels on y = 0. */
+function buildBiplane() {
+  const g = new T.Group(), paint = (color, roughness = .45, metalness = 0) => new T.MeshStandardMaterial({ color, roughness, metalness });
+  const red = paint(0xb8231c, .38), cream = paint(0xeadfc2, .7), wood = paint(0x7a4a26, .55), dark = paint(0x17171a, .8), brass = paint(0xc99a45, .3, .9);
+  const add = (geo, m, x, y, z, rx = 0, ry = 0, rz = 0, to = g) => { const o = new T.Mesh(geo, m); o.position.set(x, y, z); o.rotation.set(rx, ry, rz); to.add(o); return o; };
+  const box = (w, h, d) => new T.BoxGeometry(w, h, d), rod = (r, l) => new T.CylinderGeometry(r, r, l, 10);
+  const hull = [[.02, -2.4], [.09, -2.35], [.16, -1.9], [.28, -1.1], [.40, -.4], [.44, .3], [.45, 1.0]].map(([r, z]) => new T.Vector2(r, z));
+  add(new T.LatheGeometry(hull, 28), red, 0, 1.12, 0, Math.PI / 2);
+  add(new T.LatheGeometry([[.47, .95], [.49, 1.1], [.46, 1.38], [.30, 1.5], [.02, 1.52]].map(([r, z]) => new T.Vector2(r, z)), 28), brass, 0, 1.12, 0, Math.PI / 2);
+  add(new T.LatheGeometry([[.415, -.62], [.42, -.5]].map(([r, z]) => new T.Vector2(r, z)), 28), cream, 0, 1.12, 0, Math.PI / 2);   // a band round the tail
+  const pit = add(rod(.33, .1), dark, 0, 1.47, -.12); pit.scale.z = 1.35;
+  add(box(.5, .22, .03), paint(0xbfd4dc, .1), 0, 1.66, .5, -.5);
+  // Wings with a rounded leading edge; both sit ahead of him so nothing crosses his face.
+  const wing = (y, z, span) => { const a = add(rod(.5, span), cream, 0, y, z, 0, 0, Math.PI / 2); a.scale.set(.13, 1, 1.05); const tip = s => { const t = add(rod(.5, .3), red, s * (span / 2 - .16), y, z, 0, 0, Math.PI / 2); t.scale.set(.137, 1, 1.07); }; tip(1); tip(-1); };
+  wing(.86, .55, 4.2); wing(2.3, .8, 4.8);
+  for (const s of [-1, 1]) for (const [x, z] of [[1.7, .35], [1.7, .95], [.3, .5], [.3, 1]]) add(rod(.028, 1.42), wood, s * x, 1.58, z, .15);
+  const fin = new T.Shape(); fin.moveTo(0, 0); fin.quadraticCurveTo(-.15, .75, -.55, .8); fin.quadraticCurveTo(-.78, .5, -.7, 0);
+  add(new T.ExtrudeGeometry(fin, { depth: .05, bevelEnabled: false }), red, .025, 1.18, -1.7, 0, -Math.PI / 2);
+  const tail = add(rod(.4, 1.7), cream, 0, 1.18, -2.05, 0, 0, Math.PI / 2); tail.scale.set(.1, 1, .8);
+  for (const s of [-1, 1]) {
+    const w = new T.Group(); w.name = "wheel" + s; w.position.set(s * .58, .325, .72); g.add(w);
+    add(rod(.325, .13), dark, 0, 0, 0, 0, 0, Math.PI / 2, w); add(rod(.2, .15), cream, 0, 0, 0, 0, 0, Math.PI / 2, w); add(box(.16, .05, .3), wood, 0, 0, 0, 0, 0, 0, w);
+    add(rod(.03, .75), wood, s * .42, .6, .72, 0, 0, s * .42);
+  }
+  add(rod(.03, 1.2), dark, 0, .325, .72, 0, 0, Math.PI / 2); add(rod(.03, .75), dark, 0, .72, -1.95, .35);
+  const prop = new T.Group(); prop.name = "prop"; prop.position.set(0, 1.12, 1.58); g.add(prop);
+  add(box(.13, 1.9, .04), wood, 0, 0, 0, 0, 0, 0, prop); add(new T.SphereGeometry(.12, 14, 10), brass, 0, 0, 0, 0, 0, 0, prop);
+  return g;
+}
 
 export function createRide(scene) {
   const loaded = new Map(), body = new T.Group(), hip = new T.Vector3();
@@ -19,7 +49,7 @@ export function createRide(scene) {
   scene.add(body);
   const load = async name => {
     if (!name || name === "swim" || loaded.has(name)) return;
-    const [g, all] = await Promise.all([ASSETS.glb(`vehicles/${name}.glb`), ASSETS.json("vehicles/vehicles.json")]);
+    const [g, all] = await Promise.all([name === "flyer" ? { scene: buildBiplane() } : ASSETS.glb(`vehicles/${name}.glb`), ASSETS.json("vehicles/vehicles.json")]);
     g.scene.traverse(o => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; } });
     const parts = []; g.scene.traverse(o => { if (/^wheel/.test(o.name) || /^prop/.test(o.name)) parts.push(o); });
     // A spinning propeller is a shimmer, not three crisp blades.

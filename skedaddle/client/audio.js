@@ -156,7 +156,7 @@ export function createAudio() {
       if (name === "crush") scratch();
       if (!on()) return;
       const takes = name === "step" ? ["step_" + surface] : CUES[name] || [];
-      if (takes.map(n => playFile(n, name === "step" ? arg || 1 : name === "thud" ? .06 + arg * .3 : 1, name === "thud" ? 1.12 - arg * .3 + Math.random() * .12 : undefined)).some(Boolean)) return;
+      if (takes.map(n => playFile(n, name === "step" ? arg || 1 : name === "thud" ? .03 + .34 * arg ** 1.5 : 1, name === "thud" ? 1.12 - arg * .3 + Math.random() * .12 : undefined)).some(Boolean)) return;
       if (synth[name]) synth[name](arg);
     },
     /** The head: a recorded stone roll that swells as it closes in. */

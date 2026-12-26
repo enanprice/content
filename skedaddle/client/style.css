@@ -716,3 +716,16 @@ body[data-state="LOADING"] #band, body[data-state="INTRO"] #band { display: none
 .countdown { position: fixed; inset: 24% 0 auto; color: #fffaf0; -webkit-text-stroke: 9px #1a2342; paint-order: stroke fill; text-shadow: none; z-index: 6; }
 .countdown.pop { animation-duration: .95s; }
 @keyframes pop { 0% { transform: scale(1.5); opacity: 0; } 18%, 78% { transform: scale(1); opacity: 1; } 100% { transform: scale(.92); opacity: 0; } }
+
+/* ---- fifth pass ---- */
+@media (max-width: 480px) { .map .trail { display: none; } }
+.r-stamp { margin: 12px auto 18px; }
+/* Where the keyboard would be there's room to spare: lift the box, and the chase with it. */
+@media (max-width: 640px) and (min-height: 700px) { .play { padding-bottom: calc(clamp(14px, (100vh - 640px) * .62, 130px) + var(--safe-b)); } }
+@media (min-width: 900px) { .plaque .q-meta { font-size: 14px; } .map-label { font-size: 14px; } .answer-note { font-size: 17px; } .chart-kicker { font-size: 13.5px; } }
+/* On the start screen the sound button sits inside the plaque's corner. */
+@media (max-width: 899px) { body[data-state="INTRO"] .icon-btn, body[data-state="LOADING"] .icon-btn { width: 38px; height: 38px; margin: 15px 12px 0 0; border-width: 2px; } }
+@media (max-width: 400px) and (max-height: 640px) { .chart { padding: 14px 14px 8px; } .chart .logo { width: 82%; } .tagline { font-size: 13px; margin: 2px 0 0; } .intro-bottom > .name-form { padding: 7px 12px 9px; } .intro-bottom .btn.primary { min-height: 52px; padding-block: 8px; } .intro-bottom { gap: 7px; } .intro-bottom .privacy-link { min-height: 34px; } }
+/* With the keyboard up there's little picture left: one small line, not a banner across the chase. */
+body.keys .flash strong, body.tight .flash strong { font-size: clamp(20px, 6vw, 26px); -webkit-text-stroke-width: 5px; }
+body.keys .flash small, body.tight .flash small { font-size: 12.5px; padding: 2px 9px; }

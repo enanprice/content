@@ -188,7 +188,10 @@
       "osteospermum",
       "buddleia",
       "salvia",
-      "alyssum",
+      [
+        "alyssum",
+        "alysum"
+      ],
       "wallflower",
       "hebe",
       "wild garlic",
@@ -197,7 +200,11 @@
       "campanula",
       "scabious",
       "lisianthus",
-      "dianthus",
+      [
+        "dianthus",
+        "pinks",
+        "pink"
+      ],
       "meadowsweet",
       "astilbe",
       "geum",
@@ -466,9 +473,15 @@
       "guinea pig",
       "hamster",
       "white tiger",
-      "raccoon",
+      [
+        "raccoon",
+        "racoon"
+      ],
       "seagull",
-      "saddleback pig",
+      [
+        "saddleback pig",
+        "pig"
+      ],
       "goat",
       "butterfly",
       "porcupine",
@@ -476,7 +489,6 @@
       "woodpecker",
       "dolphin",
       "pigeon",
-      "osprey",
       "chicken",
       "spider",
       "snake",
@@ -695,26 +707,17 @@
       "deep",
       "delphinium",
       "crystal",
-      "tropical",
       "deep sea",
       "iris",
       "chambray",
-      "space",
-      "school",
       "water",
-      "viridian",
       "glacier",
       "china blue",
       "tardis",
       "nhs",
-      "manchester city",
       "eton",
       "coral blue",
-      "facebook",
-      "smurf",
-      "greek",
-      "dull",
-      "cool"
+      "smurf"
     ],
     "reject": [
       "Blue",
@@ -1213,7 +1216,10 @@
       [
         "Marigold"
       ],
-      "peri peri",
+      [
+        "peri peri",
+        "piri piri"
+      ],
       "cocoa",
       "harissa",
       "hyssop"
@@ -1289,9 +1295,7 @@
       ],
       "area",
       "edge",
-      "secant",
-      "degree",
-      "angle"
+      "secant"
     ],
     "reject": [
       "corner",
@@ -1501,15 +1505,9 @@
       "calcite",
       "meteorite",
       "moon",
-      "onyx",
-      "jet",
       "blue john",
       "peat",
-      "soft rock",
-      "hard rock",
-      "haematite",
-      "fluorite",
-      "amber"
+      "fluorite"
     ],
     "reject": [
       "Igneous",
@@ -2123,13 +2121,18 @@
       "heinz",
       "swedish",
       "chinese",
-      "irish stout",
-      "whisky",
+      [
+        "irish stout",
+        "irish"
+      ],
+      [
+        "whisky",
+        "whiskey"
+      ],
       "green",
       "polish",
       "russian",
       "spanish",
-      "field",
       "jalapeno"
     ],
     "reject": [

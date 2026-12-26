@@ -82,7 +82,23 @@
       "stalagmite",
       "fortnite",
       "fortnight",
-      "brite"
+      "brite",
+      "marmite",
+      "lite",
+      "meteorite",
+      "wight",
+      "termite",
+      "wright",
+      "eyesight",
+      "frostbite",
+      "snakebite",
+      "campsite",
+      "copyright",
+      "vegemite",
+      "alight",
+      "reunite",
+      "uptight",
+      "skylight"
     ],
     "reject": [
       "late",
@@ -121,7 +137,10 @@
         "suncream",
         "sunscreen",
         "sun lotion",
-        "sun block"
+        "sun block",
+        "suntan lotion",
+        "sun tan lotion",
+        "factor 50"
       ],
       [
         "sunglasses",
@@ -135,7 +154,9 @@
         "trunks",
         "swimwear",
         "swim shorts",
-        "bathing suit"
+        "bathing suit",
+        "swimming shorts",
+        "costume"
       ],
       [
         "umbrella",
@@ -158,20 +179,24 @@
         "flip flops",
         "sandals",
         "crocs",
-        "sliders"
+        "sliders",
+        "jelly shoes"
       ],
       [
         "water",
         "drinks",
         "water bottle",
-        "drink"
+        "drink",
+        "beer"
       ],
       [
         "food",
         "picnic",
         "sandwiches",
         "snacks",
-        "sandwich"
+        "sandwich",
+        "crisps",
+        "lunch"
       ],
       "ice cream",
       [
@@ -219,7 +244,11 @@
         "magazine"
       ],
       "frisbee",
-      "speaker",
+      [
+        "speaker",
+        "music",
+        "radio"
+      ],
       "wetsuit",
       [
         "net",
@@ -236,7 +265,8 @@
       ],
       [
         "blanket",
-        "mat"
+        "mat",
+        "picnic blanket"
       ],
       [
         "bag",
@@ -256,7 +286,17 @@
       [
         "friends",
         "family"
-      ]
+      ],
+      "kids",
+      "children",
+      "clothes",
+      "spare clothes",
+      "change of clothes",
+      "cricket set",
+      "barbecue",
+      "bbq",
+      "ice",
+      "clothes"
     ],
     "reject": [
       "snowboard",
@@ -295,7 +335,10 @@
         "Las Vegas",
         "Vegas"
       ],
-      "San Francisco",
+      [
+        "San Francisco",
+        "san fran"
+      ],
       "Boston",
       [
         "Washington DC",
@@ -305,7 +348,10 @@
       "Houston",
       "Dallas",
       "Seattle",
-      "Philadelphia",
+      [
+        "Philadelphia",
+        "philly"
+      ],
       "Atlanta",
       "Orlando",
       "Detroit",
@@ -461,7 +507,9 @@
       "Sarasota",
       "Eugene",
       "Olympia",
-      "Bismarck"
+      "Bismarck",
+      "Palo Alto",
+      "Princeton"
     ],
     "reject": [
       "California",
@@ -490,19 +538,31 @@
     "answers": [
       [
         "window",
-        "windows"
+        "windows",
+        "pane",
+        "skylight"
       ],
       "mirror",
       [
         "bottle",
         "milk bottle",
-        "wine bottle"
+        "wine bottle",
+        "beer bottle",
+        "perfume bottle",
+        "perfume"
       ],
       [
         "glass",
         "wine glass",
         "drinking glass",
-        "pint glass"
+        "pint glass",
+        "cup",
+        "tumbler",
+        "beer glass",
+        "champagne flute",
+        "champagne glass",
+        "shot glass",
+        "goblet"
       ],
       [
         "jar",
@@ -520,7 +580,8 @@
       [
         "light bulb",
         "lightbulb",
-        "bulb"
+        "bulb",
+        "light"
       ],
       [
         "test tube",
@@ -530,7 +591,9 @@
       [
         "lens",
         "contact lens",
-        "magnifying glass"
+        "magnifying glass",
+        "camera lens",
+        "contact lenses"
       ],
       [
         "windscreen",
@@ -538,7 +601,8 @@
       ],
       [
         "door",
-        "glass door"
+        "glass door",
+        "patio doors"
       ],
       [
         "table",
@@ -553,12 +617,16 @@
         "phone screen",
         "screen",
         "tv screen",
-        "television"
+        "television",
+        "tv",
+        "ipad",
+        "phone"
       ],
       "greenhouse",
       [
         "fish tank",
-        "aquarium"
+        "aquarium",
+        "tank"
       ],
       [
         "bauble",
@@ -569,7 +637,8 @@
       "chandelier",
       [
         "jug",
-        "pitcher"
+        "pitcher",
+        "measuring jug"
       ],
       "thermometer",
       "crystal ball",
@@ -581,7 +650,8 @@
       "hourglass",
       [
         "shower door",
-        "shower screen"
+        "shower screen",
+        "shower"
       ],
       [
         "slipper",
@@ -595,7 +665,8 @@
       ],
       [
         "bead",
-        "beads"
+        "beads",
+        "bracelet"
       ],
       "louvre pyramid",
       "paperweight",
@@ -616,11 +687,29 @@
         "optical fibre"
       ],
       "bong",
-      "candle holder",
+      [
+        "candle holder",
+        "candle"
+      ],
       "display case",
-      "picture frame",
+      [
+        "picture frame",
+        "photo frame"
+      ],
       "ashtray",
-      "pyrex"
+      "pyrex",
+      "lamp",
+      "eye",
+      "terrarium",
+      "watch face",
+      "fibre optics",
+      "chopping board",
+      "jewellery",
+      "door knob",
+      "disco ball",
+      "petri dish",
+      "louvre",
+      "tile"
     ],
     "reject": [
       "table leg",
@@ -634,7 +723,7 @@
     "explanation": "Answers include window, mirror, bottle, glass, jar, glasses and marble.",
     "source": "https://en.wikipedia.org/wiki/Glass",
     "bankId": "open-something-made-of-glass",
-    "ease": 93.0
+    "ease": 93
   },
   {
     "id": "2027-01-24-r05",
@@ -644,20 +733,30 @@
     "category": "science & body",
     "question": "A chemical element that's a gas at room temperature",
     "answers": [
-      "hydrogen",
+      [
+        "hydrogen",
+        "h"
+      ],
       "helium",
       [
         "oxygen",
-        "ozone"
+        "ozone",
+        "o2"
       ],
       "nitrogen",
       "neon",
       "argon",
       "krypton",
-      "xenon",
+      [
+        "xenon",
+        "zenon"
+      ],
       "radon",
       "fluorine",
-      "chlorine",
+      [
+        "chlorine",
+        "cl"
+      ],
       "oganesson"
     ],
     "reject": [
@@ -685,19 +784,29 @@
     "category": "film, tv & music",
     "question": "A song by ABBA",
     "answers": [
-      "Dancing Queen",
+      [
+        "Dancing Queen",
+        "dance queen"
+      ],
       "Mamma Mia",
       "Waterloo",
       "Super Trouper",
       [
         "Money, Money, Money",
-        "Money Money Money"
+        "Money Money Money",
+        "money",
+        "money money"
       ],
-      "Take a Chance on Me",
+      [
+        "Take a Chance on Me",
+        "take a chance"
+      ],
       "Fernando",
       [
         "Gimme! Gimme! Gimme! (A Man After Midnight)",
-        "Gimme Gimme Gimme"
+        "Gimme Gimme Gimme",
+        "gimme",
+        "man after midnight"
       ],
       [
         "Voulez-Vous",
@@ -706,14 +815,18 @@
       "SOS",
       [
         "Knowing Me, Knowing You",
-        "Knowing Me Knowing You"
+        "Knowing Me Knowing You",
+        "knowing me"
       ],
       [
         "The Winner Takes It All",
         "Winner Takes It All"
       ],
       "Lay All Your Love on Me",
-      "Chiquitita",
+      [
+        "Chiquitita",
+        "cheetita"
+      ],
       "Thank You for the Music",
       "I Have a Dream",
       "Does Your Mother Know",
@@ -774,7 +887,15 @@
       "Me and I",
       "Soldiers",
       "Little Things",
-      "Cassandra"
+      "Cassandra",
+      "If It Wasnt For The Nights",
+      "Watch Out",
+      "The Piper",
+      "Happy Hawaii",
+      "Move On",
+      "Lovelight",
+      "Elaine",
+      "Arrival"
     ],
     "reject": [
       "I Will Survive",
@@ -799,24 +920,55 @@
     "category": "food & drink",
     "question": "A spirit, like gin",
     "answers": [
-      "vodka",
+      [
+        "vodka",
+        "smirnoff",
+        "grey goose",
+        "crystal head"
+      ],
       [
         "whisky",
         "whiskey",
         "scotch",
-        "bourbon"
+        "bourbon",
+        "jack daniels",
+        "jim beam",
+        "johnnie walker",
+        "single malt",
+        "scotch whisky",
+        "irish whiskey",
+        "malt whisky",
+        "rye",
+        "drambuie"
       ],
-      "rum",
-      "tequila",
+      [
+        "rum",
+        "spiced rum",
+        "white rum",
+        "dark rum",
+        "coconut rum",
+        "captain morgan",
+        "malibu",
+        "rhum"
+      ],
+      [
+        "tequila",
+        "casa amigos"
+      ],
       [
         "brandy",
         "cognac",
-        "armagnac"
+        "armagnac",
+        "cherry brandy"
       ],
       "absinthe",
       "sambuca",
       "mezcal",
-      "schnapps",
+      [
+        "schnapps",
+        "archers",
+        "peach schnapps"
+      ],
       "grappa",
       "ouzo",
       "arak",
@@ -836,9 +988,16 @@
         "poteen"
       ],
       "shochu",
-      "pastis",
+      [
+        "pastis",
+        "pernod"
+      ],
       "kirsch",
-      "jagermeister",
+      [
+        "jagermeister",
+        "jager",
+        "jaeger"
+      ],
       "slivovitz",
       "limoncello",
       "triple sec",
@@ -851,7 +1010,24 @@
       [
         "genever",
         "jenever"
-      ]
+      ],
+      "baileys",
+      "amaretto",
+      "disaronno",
+      "campari",
+      "aperol",
+      "southern comfort",
+      "tia maria",
+      "kahlua",
+      "chartreuse",
+      "midori",
+      "apple sourz",
+      "sourz",
+      "blue curacao",
+      "aftershock",
+      "creme de menthe",
+      "advocaat",
+      "pimms"
     ],
     "reject": [
       "wine",
@@ -878,12 +1054,24 @@
     "question": "A song by Michael Jackson",
     "answers": [
       "Thriller",
-      "Billie Jean",
+      [
+        "Billie Jean",
+        "billy jean"
+      ],
       "Beat It",
-      "Bad",
-      "Smooth Criminal",
+      [
+        "Bad",
+        "whos bad"
+      ],
+      [
+        "Smooth Criminal",
+        "annie are you ok"
+      ],
       "Man in the Mirror",
-      "Black or White",
+      [
+        "Black or White",
+        "black and white"
+      ],
       [
         "The Way You Make Me Feel",
         "Way You Make Me Feel"
@@ -900,7 +1088,8 @@
       "You Are Not Alone",
       [
         "Wanna Be Startin' Somethin'",
-        "Wanna Be Startin Somethin"
+        "Wanna Be Startin Somethin",
+        "startin something"
       ],
       "Remember the Time",
       "Off the Wall",
@@ -911,7 +1100,10 @@
         "Pretty Young Thing"
       ],
       "Dirty Diana",
-      "Will You Be There",
+      [
+        "Will You Be There",
+        "free willy"
+      ],
       "Scream",
       "Jam",
       "In the Closet",
@@ -954,7 +1146,17 @@
       "Speed Demon",
       "Just Good Friends",
       "Streetwalker",
-      "Behind the Mask"
+      "Behind the Mask",
+      "Farewell My Summer Love",
+      "One Day In Your Life",
+      "We Are Here To Change The World",
+      "Tabloid Junkie",
+      "Aint No Sunshine",
+      "Get On The Floor",
+      "Invincible",
+      "Little Susie",
+      "Break Of Dawn",
+      "Sunset Driver"
     ],
     "reject": [
       "Purple Rain",
@@ -986,13 +1188,16 @@
         "Great Britain",
         "England",
         "UK",
-        "Scotland"
+        "Scotland",
+        "wales",
+        "british"
       ],
       "France",
       [
         "Netherlands",
         "Holland",
-        "Dutch Republic"
+        "Dutch Republic",
+        "dutch"
       ],
       [
         "Denmark",
@@ -1073,22 +1278,42 @@
     "category": "brands & products",
     "question": "A car brand from the USA",
     "answers": [
-      "Ford",
-      "Tesla",
+      [
+        "Ford",
+        "ford motors",
+        "ford f150",
+        "ford mustang",
+        "thunderbird"
+      ],
+      [
+        "Tesla",
+        "cybertruck"
+      ],
       [
         "Chevrolet",
-        "Chevy"
+        "Chevy",
+        "impala"
       ],
-      "Jeep",
+      [
+        "Jeep",
+        "wrangler"
+      ],
       "Cadillac",
-      "Dodge",
+      [
+        "Dodge",
+        "dodge viper",
+        "challenger",
+        "charger",
+        "dodge charger"
+      ],
       "Chrysler",
       "Lincoln",
       "Buick",
       "GMC",
       [
         "Ram",
-        "Ram Trucks"
+        "Ram Trucks",
+        "dodge ram"
       ],
       "Rivian",
       [
@@ -1099,7 +1324,10 @@
         "Hummer",
         "GMC Hummer"
       ],
-      "Pontiac",
+      [
+        "Pontiac",
+        "firebird"
+      ],
       "Oldsmobile",
       "Plymouth",
       "Mercury",
@@ -1186,7 +1414,10 @@
       "Zimmer",
       "Local Motors",
       "AM General",
-      "International Harvester"
+      "International Harvester",
+      "Mack",
+      "Peterbilt",
+      "Winnebago"
     ],
     "reject": [
       "Mustang",
@@ -1313,7 +1544,14 @@
       "Martigny",
       "Emmen",
       "Kloten",
-      "Wil"
+      "Wil",
+      "Brig",
+      "Engelberg",
+      "Sierre",
+      "Bulle",
+      "Lauterbrunnen",
+      "Saas fee",
+      "Crans montana"
     ],
     "reject": [
       "Vienna",
@@ -1339,7 +1577,10 @@
     "question": "A material for a traditional wedding anniversary",
     "answers": [
       "Paper",
-      "Cotton",
+      [
+        "Cotton",
+        "cloth"
+      ],
       "Leather",
       [
         "Linen",
@@ -1349,13 +1590,23 @@
       "Flowers",
       "Wood",
       "Sugar",
-      "Iron",
+      [
+        "Iron",
+        "metal"
+      ],
       "Wool",
       "Copper",
       "Bronze",
-      "Pottery",
+      [
+        "Pottery",
+        "ceramic",
+        "clay"
+      ],
       "Willow",
-      "Tin",
+      [
+        "Tin",
+        "tine"
+      ],
       [
         "Aluminium",
         "Aluminum"
@@ -1388,7 +1639,9 @@
         "Watches"
       ],
       "Salt",
-      "Amethyst"
+      "Amethyst",
+      "Brass",
+      "Opal"
     ],
     "reject": [
       "Titanium",
@@ -1410,17 +1663,42 @@
     "category": "science & body",
     "question": "A sedimentary rock",
     "answers": [
-      "sandstone",
-      "limestone",
-      "chalk",
+      [
+        "sandstone",
+        "york stone",
+        "red sandstone"
+      ],
+      [
+        "limestone",
+        "oolitic limestone",
+        "jurassic limestone",
+        "carboniferous limestone",
+        "portland stone",
+        "cotswold stone",
+        "bath stone",
+        "purbeck stone"
+      ],
+      [
+        "chalk",
+        "chalk stone"
+      ],
       [
         "clay",
         "claystone"
       ],
-      "shale",
+      [
+        "shale",
+        "oil shale"
+      ],
       "mudstone",
-      "coal",
-      "conglomerate",
+      [
+        "coal",
+        "anthracite"
+      ],
+      [
+        "conglomerate",
+        "puddingstone"
+      ],
       [
         "flint",
         "chert"
@@ -1435,7 +1713,8 @@
       "gypsum",
       [
         "rock salt",
-        "halite"
+        "halite",
+        "salt"
       ],
       "travertine",
       "oolite",
@@ -1455,7 +1734,9 @@
         "millstone grit"
       ],
       "amber",
-      "septarian nodule"
+      "septarian nodule",
+      "evaporite",
+      "bauxite"
     ],
     "reject": [
       "granite",
@@ -1486,7 +1767,10 @@
       "Frankfurt",
       "Hilversum",
       "Cannes",
-      "London",
+      [
+        "London",
+        "wembley"
+      ],
       "Luxembourg",
       "Copenhagen",
       "Naples",
@@ -1572,7 +1856,11 @@
     "answers": [
       [
         "frontal",
-        "frontal lobe"
+        "frontal lobe",
+        "prefrontal",
+        "pre frontal",
+        "prefrontal cortex",
+        "frontal cortex"
       ],
       [
         "temporal",
@@ -1594,7 +1882,8 @@
       [
         "limbic",
         "limbic lobe"
-      ]
+      ],
+      "olfactory"
     ],
     "reject": [
       "cerebellum",
@@ -1643,12 +1932,16 @@
       "Phoebe",
       [
         "Crius",
-        "Kreios"
+        "Kreios",
+        "crios"
       ],
       "Mnemosyne",
       "Themis",
       "Iapetus",
-      "Atlas",
+      [
+        "Atlas",
+        "atlass"
+      ],
       "Prometheus",
       "Epimetheus",
       "Menoetius",
@@ -1691,7 +1984,8 @@
     "answers": [
       [
         "Bradley Wiggins",
-        "Wiggins"
+        "Wiggins",
+        "wiggo"
       ],
       [
         "Chris Froome",
@@ -1699,12 +1993,14 @@
       ],
       [
         "Geraint Thomas",
-        "Thomas"
+        "Thomas",
+        "g thomas"
       ],
       [
         "Tadej Pogačar",
         "Tadej Pogacar",
-        "Pogacar"
+        "Pogacar",
+        "pogi"
       ],
       [
         "Jonas Vingegaard",
@@ -1716,7 +2012,9 @@
       ],
       [
         "Eddy Merckx",
-        "Merckx"
+        "Merckx",
+        "eddie merckx",
+        "eddie merx"
       ],
       [
         "Bernard Hinault",
@@ -1897,35 +2195,52 @@
         "Victoria",
         "Vicky",
         "Princess Royal",
-        "Empress Frederick"
+        "Empress Frederick",
+        "princess victoria"
       ],
       [
         "Edward VII",
         "Albert Edward",
         "Bertie",
         "Edward",
-        "Albert"
+        "Albert",
+        "prince albert",
+        "prince edward",
+        "prince of wales"
       ],
-      "Alice",
+      [
+        "Alice",
+        "princess alice"
+      ],
       [
         "Alfred",
-        "Affie"
+        "Affie",
+        "prince alfred"
       ],
       [
         "Helena",
         "Lenchen",
-        "Princess Christian"
+        "Princess Christian",
+        "princess helena"
       ],
-      "Louise",
+      [
+        "Louise",
+        "princess louise"
+      ],
       [
         "Arthur",
-        "Duke of Connaught"
+        "Duke of Connaught",
+        "prince arthur"
       ],
       [
         "Leopold",
-        "Duke of Albany"
+        "Duke of Albany",
+        "prince leopold"
       ],
-      "Beatrice"
+      [
+        "Beatrice",
+        "princess beatrice"
+      ]
     ],
     "reject": [
       "George V",

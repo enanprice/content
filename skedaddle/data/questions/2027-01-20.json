@@ -565,9 +565,7 @@
       "eland",
       "puffer fish",
       "starling",
-      "pike",
-      "rabbit",
-      "chicken"
+      "pike"
     ],
     "reject": [
       "elephant",
@@ -740,7 +738,10 @@
       "m&s/marks and spencer",
       "lee cooper",
       "jack wills",
-      "george",
+      [
+        "george",
+        "asda"
+      ],
       "matalan",
       "versace",
       "dr denim",
@@ -757,7 +758,10 @@
       "dorothy perkins",
       "henri lloyd",
       "f&f",
-      "tu",
+      [
+        "tu",
+        "sainsburys"
+      ],
       "off white",
       "burberry",
       "mustang",
@@ -776,7 +780,10 @@
       "weird fish",
       "crocs",
       "duck and cover",
-      "dolce and gabbana",
+      [
+        "dolce and gabbana",
+        "d&g"
+      ],
       "monsoon",
       "lucy and yak",
       "moncler",
@@ -1437,7 +1444,10 @@
       ],
       "lighthouse",
       "flares",
-      "hand signals"
+      "hand signals",
+      "Writing letters",
+      "Sending a letter",
+      "Phone call"
     ],
     "reject": [
       "text message",
@@ -1624,12 +1634,9 @@
       "Oenone",
       "Euryalus",
       "telemachus",
-      "homer",
-      "circe",
       "polyphemus",
       "thersites",
-      "cressida",
-      "trojan horse"
+      "cressida"
     ],
     "reject": [
       "Hercules",
@@ -1870,7 +1877,10 @@
       "Burrell Collection",
       "the lowry",
       "whitworth",
-      "black country living museum",
+      [
+        "black country living museum",
+        "black country museum"
+      ],
       "yorkshire sculpture park",
       "thyssen",
       "wellcome collection",
@@ -1884,7 +1894,10 @@
       "neues museum",
       "churchill war rooms",
       "raf museum",
-      "national football museum",
+      [
+        "national football museum",
+        "football museum"
+      ],
       "tank museum",
       "dulwich picture gallery",
       "the hepworth",
@@ -2170,7 +2183,7 @@
     "round": 17,
     "difficulty": "brutal",
     "category": "places",
-    "question": "A town or city on the River Thames, not London",
+    "question": "A town or place on the River Thames, outside central London",
     "answers": [
       "Kemble",
       "Cricklade",
@@ -2494,11 +2507,12 @@
       "barding",
       "lunge rein",
       "headpiece",
-      "tail bandage",
-      "whip",
+      [
+        "tail bandage",
+        "tail guard"
+      ],
       "saddle bag",
-      "straps",
-      "hi vis"
+      "straps"
     ],
     "reject": [
       "hoof",

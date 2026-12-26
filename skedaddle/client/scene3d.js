@@ -58,7 +58,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     worlds.show(w); world = w; touch.lamp.value.w = 0;
     SUN.set(...L.sun[0]).normalize(); sun.color.setRGB(...L.sun[1]); sun.intensity = L.sun[2];
     bounce.color.setRGB(...L.bounce[0]); bounce.intensity = L.bounce[1];
-    post.air.uniforms.sunDir.value.copy(SUN); post.air.uniforms.density.value = L.density;
+    post.air.uniforms.sunDir.value.copy(SUN); post.air.uniforms.density.value = L.density; post.compose.uniforms.calm.value = L.calm || 1;
     c.sunCol.value.copy(sun.color).multiplyScalar(L.beams); c.hazeCol.value.setRGB(...L.haze); post.final.uniforms.exposure.value = L.exposure;
     scene.environment = w.env; scene.environmentIntensity = L.env; scene.background = w.sky; scene.backgroundIntensity = L.skyGain ?? 1; scene.backgroundBlurriness = L.skyBlur ?? 0;
     dust.colour(...L.dust); chips.colour(L.clods); rimGain.value = L.rim ?? 1; post.compose.uniforms.heroBox.value.set(...ride.shield); airborne.leaves.value = L.leaves ? 1 : 0; airborne.motes.value = L.motes ?? 1; post.compose.uniforms.ripple.value = L.ripple ?? .015; post.compose.uniforms.road.value = ride.wheels ? 1 : 0;
@@ -82,7 +82,9 @@ export function createScene(canvas, { reduced = false } = {}) {
   let hull = { pts: [[0, -R, 0]], centre: [0, 0, 0], inertia: [1, 1, 1], rest: R };   // its real shape, once it has loaded
   const settle = () => { st.b.body = newHead(hull, st.b.on === null ? 0 : STAND); }; settle();
   const runner = createRunner(scene, s => { onEvent("step", s); if (!reduced) for (let i = 0; i < 3; i++) { dust.puff(runner.group.position.x + (Math.random() - .5) * .25, 0.05, st.z - .1, 0.26, 0.7); chips.throwUp(runner.group.position.x, 0.03, st.z - .1, 2.2, .5); } });
-  const dust = createDust(scene), chips = createChips(scene), shards = createChips(scene, 12, SHARD), airborne = createAir(scene), snow = xmas && !reduced ? createSnow() : null, santa = xmas && !reduced ? createSleigh(scene) : null, clue = createClue(scene), ride = createRide(scene);
+  const dust = createDust(scene), chips = createChips(scene), shards = createChips(scene, 12, SHARD), loot = createChips(scene, 24, [.13, .09, .3]), airborne = createAir(scene), snow = xmas && !reduced ? createSnow() : null, santa = xmas && !reduced ? createSleigh(scene) : null, clue = createClue(scene), ride = createRide(scene);
+  const underHead = createPatch(scene, R * 2.3, R * 2.6), underHim = createPatch(scene, 1.3, 2.7);
+  Object.assign(loot.mesh.material, { metalness: .85, roughness: .28 }); loot.colour(0xf0b030);
   let cast = null;
   const worlds = createWorlds(renderer, scene, { phone, festive: xmas, sun, bounce, ride, target: post.thumb(), live: () => ready, stopped: () => stopped, actors: async () => { await cast; return scene.children.filter(o => !o.isLight && !o.isPoints && !(world && o === world.root)); } });
   const RUN = () => world ? world.look.speed : 6.8, touchGap = () => R + ride.rear;   // rear: how far what he's in sticks out behind him
@@ -147,6 +149,8 @@ export function createScene(canvas, { reduced = false } = {}) {
     ride.place(x, zh, runner.group, st);
 
     airborne.t.value = st.t; airborne.at.value.set(x, 0, st.z); if (snow) { snow.u.t.value = st.t; snow.u.at.value.set(x, 0, st.z); }
+    const low = p[1] / R; underHead(boulder.position.x, heightAt(boulder.position.x, zc) + (world && world.bed || 0), zc, boulder.visible ? .9 * clamp(2.1 - low, 0, 1) : 0);
+    underHim(x, heightAt(x, st.z), st.z, ride.wheels ? .7 : 0);
     touch.ball.value.set(boulder.position.x, boulder.position.y, zc, R); touch.feet.value.set(x, st.lift, st.z);
     for (const [i, n] of ["ball_l", "ball_r"].entries()) { const b = world && !world.look.ride && runner.bone(n), s = touch.soles.value[i]; if (b) { b.getWorldPosition(s); s.y -= .05; } else s.y = 9; }
     post.compose.uniforms.ball.value.copy(touch.ball.value);
@@ -219,7 +223,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     if (b.mode === "chase" && (st.glance = (st.glance ?? 2.5) - dt) <= 0) { st.glance = 4 + Math.random() * 3; if (!(log.obj && log.obj.visible)) runner.once("lookback"); onEvent("breath"); }
     // Take-off: the nose comes up, the ground lets go, and the climb eases in.
     if (st.fly) { st.climb = damp(st.climb, st.t - st.fly > 0.7 ? 3.4 : 0, 1.1, dt); st.lift += st.climb * dt; st.nose = damp(st.nose, -0.17, 1.6, dt); }
-    updateLog(dt); if (world) clue.update(st, world.id, world.height); runner.update(dt, st.pace); dust.update(dt); chips.update(dt); shards.update(dt); santa && santa.update(st, world && world.look.sky, W < H); ride.update(dt, st.pace, st.z, st.push); world && world.update && world.update(dt, st, { dust, chips, boulder }); worlds.update(dt);
+    updateLog(dt); if (world) clue.update(st, world.id, world.height); runner.update(dt, st.pace); dust.update(dt); chips.update(dt); shards.update(dt); loot.update(dt); santa && santa.update(st, world && world.look.sky, W < H); ride.update(dt, st.pace, st.z, st.push); world && world.update && world.update(dt, st, { dust, chips, boulder }); worlds.update(dt);
   }
   /** It lands: a jolt, dust and grit, all by how hard. */
   function thump(hit) {
@@ -235,11 +239,11 @@ export function createScene(canvas, { reduced = false } = {}) {
     const back = camera.position.distanceTo(runner.group.position); post.air.uniforms.density.value = world.look.density * Math.min(1, 11 / back) ** 1.6;
     post.render(scene, camera, sun, st.t);
     // Snow falls outdoors only, and goes on last: drawn with the rest, the motion blur would drag every flake into a dash.
-    if (snow && world.look.sky && st.fade < .5) { snow.u.far.value = back; renderer.setRenderTarget(null); const c = renderer.autoClear; renderer.autoClear = false; renderer.render(snow.scene, camera); renderer.autoClear = c; }
+    if (snow && world.look.sky && st.fade < .5) { snow.u.far.value = back; snow.u.dim.value = 1 - st.fade * 2; renderer.setRenderTarget(null); const c = renderer.autoClear; renderer.autoClear = false; renderer.render(snow.scene, camera); renderer.autoClear = c; }
   }
 
   function restBoulder() { st.wide = 0; Object.assign(st.b, { gap: gapFor(1), mode: "hold", on: null, free: false }); settle(); plinth.visible = false; }
-  function resetLook() { timers.length = 0; st.turn = st.turnTo = st.wide = 0; st.fade = st.fadeTo = 0; st.lift = st.nose = st.climb = st.fly = 0; st.caught = false; ride.show(true); st.crane = st.craneT = 0; st.knock.y = st.knock.v = 0; st.b.onPass = null; boulder.visible = true; runner.reset(); dust.clear(); if (log.obj) log.obj.visible = false; log.next = 3; }
+  function resetLook() { timers.length = 0; st.turn = st.turnTo = st.wide = 0; st.fade = st.fadeTo = 0; st.lift = st.nose = st.climb = st.fly = 0; st.caught = false; ride.show(true); st.crane = st.craneT = 0; st.knock.y = st.knock.v = 0; st.b.onPass = null; boulder.visible = true; runner.reset(); dust.clear(); loot.clear(); if (log.obj) log.obj.visible = false; log.next = 3; }
   const fadeColour = (r, g, b) => post.final.uniforms.fadeCol.value.set(r, g, b);
 
   /** Go straight to a round's zone (resuming a run, or the preview). Shown as soon as it has loaded. */
@@ -304,6 +308,8 @@ export function createScene(canvas, { reduced = false } = {}) {
       await new Promise(r => { st.b.onPass = () => {
         onEvent("slam"); onHit(); runner.setState("crushed");
         if (!reduced) st.knock.v -= 5;
+        // His haul goes everywhere: gold bars, over the head and across the floor.
+        const at = runner.group.position; for (let i = 0; i < 22; i++) loot.throwUp(at.x - .4 + Math.random() * .8, .9 + Math.random() * .5, at.z + Math.random() * .5, 9);
         dust.ring(boulder.position, 50); st.caught = ride.wheels; if (!st.caught) after(0.16, () => { runner.group.visible = false; });
         // Long enough to see it land before the lights go.
         fadeColour(0, 0, 0); after(reduced ? 0 : 0.95, () => { st.fadeTo = 0.85; st.fadeSpeed = 1.8; }); after(1.9, () => { runner.group.visible = false; ride.show(false); }); r();
@@ -408,14 +414,23 @@ function createRunner(scene, onStep) {
 
 /** Motes in the sunlight and leaves coming down: they drift past close to the lens. */
 /** Falling snow: a box of flakes that travels with him and wraps round, each drifting its own way. */
+/** The dark patch under something heavy. The lamps' glow on the floor washes the real shadow out, and a head with no shadow floats. */
+function createPatch(scene, w, l) {
+  const m = new T.Mesh(new T.PlaneGeometry(w, l), new T.ShaderMaterial({ transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, uniforms: { k: { value: 1 } },
+    vertexShader: "varying vec2 q; void main(){ q = uv * 2. - 1.; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }",
+    fragmentShader: "uniform float k; varying vec2 q; void main(){ float d = 1. - min(1., length(q)); gl_FragColor = vec4(.01, .01, .015, k * d * d * (3. - 2. * d)); }" }));
+  m.rotation.x = -Math.PI / 2; m.renderOrder = 1; m.frustumCulled = false; scene.add(m);
+  return (x, y, z, k) => { m.visible = k > .02; m.position.set(x, y + .012, z); m.material.uniforms.k.value = k; };
+}
+
 function createSnow(N = 420) {
   const geo = new T.BufferGeometry(), seed = new Float32Array(N * 3); for (let i = 0; i < N * 3; i++) seed[i] = Math.random();
   geo.setAttribute("position", new T.BufferAttribute(seed, 3));
-  const mat = new T.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { t: { value: 0 }, far: { value: 9 }, at: { value: new T.Vector3() } },
+  const mat = new T.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { dim: { value: 1 }, t: { value: 0 }, far: { value: 9 }, at: { value: new T.Vector3() } },
     vertexShader: `uniform float t, far; uniform vec3 at; varying float a; void main(){ vec3 box = vec3(20., 9., 24.), p = position * box; float own = fract(position.x * 57.3 + position.z * 31.7);
       p.x += sin(t * (.5 + own) + own * 40.) * .5; p.z -= t * .7; p = mod(p - at, box) + at - box * vec3(.4, 0., .5); p.y = mod(position.y * 9. - t * (.7 + own * .7), 9.) - .3;
       vec4 m = viewMatrix * vec4(p, 1.); a = smoothstep(1.2, 2.6, -m.z) * max(step(-m.z, far - 1.2), step(3.4, p.y)) * (.45 + .55 * own); gl_Position = projectionMatrix * m; gl_PointSize = max(4., projectionMatrix[1][1] * (9. + 16. * own * own) * 2.4 / -m.z); }`,
-    fragmentShader: `varying float a; void main(){ float d = smoothstep(.5, .1, length(gl_PointCoord - .5)); gl_FragColor = vec4(vec3(.97, .98, 1.), d * a * .85); if (gl_FragColor.a < .01) discard; }` });
+    fragmentShader: `uniform float dim; varying float a; void main(){ float d = smoothstep(.5, .1, length(gl_PointCoord - .5)); gl_FragColor = vec4(vec3(.97, .98, 1.), d * a * .85 * dim); if (gl_FragColor.a < .01) discard; }` });
   const pts = new T.Points(geo, mat); pts.frustumCulled = false; const scene = new T.Scene(); scene.add(pts); return { scene, u: mat.uniforms };
 }
 
@@ -460,9 +475,9 @@ function createChips(scene, N = 90, shard) {
   geo.computeVertexNormals();
   const mesh = new T.InstancedMesh(geo, new T.MeshStandardMaterial({ color: 0x4a3423, roughness: 1 }), N), o = new T.Object3D(), list = [];
   mesh.castShadow = mesh.receiveShadow = true; mesh.frustumCulled = false; o.scale.setScalar(0); o.updateMatrix(); for (let i = 0; i < N; i++) mesh.setMatrixAt(i, o.matrix); scene.add(mesh);
-  let k = 0;
+  let k = 0; const none = new T.Matrix4().makeScale(0, 0, 0);
   return { mesh,
-    colour(c) { mesh.material.color.set(c); },
+    colour(c) { mesh.material.color.set(c); }, clear() { list.length = k = 0; for (let i = 0; i < N; i++) mesh.setMatrixAt(i, none); mesh.instanceMatrix.needsUpdate = true; },
     throwUp(x, y, z, v, size = 1) { list[k++ % N] = { x, y, z, vx: (Math.random() - .5) * 2.4, vy: 1 + Math.random() * v * .5, vz: v * (.3 + Math.random() * .6), s: shard ? .6 + Math.random() * .7 : (.012 + Math.random() ** 2 * .05) * size, r: Math.random() * 6, w: Math.random() * 20 }; },
     update(dt) {
       list.forEach((c, i) => { c.vy -= 9.81 * dt; c.x += c.vx * dt; c.y += c.vy * dt; c.z += c.vz * dt; c.r += c.w * dt;

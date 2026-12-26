@@ -12,7 +12,8 @@
         "paintings",
         "art",
         "artwork",
-        "picture"
+        "picture",
+        "portrait"
       ],
       [
         "statue",
@@ -26,40 +27,53 @@
         "dinosaur skeleton",
         "skeleton",
         "bones",
-        "t-rex"
+        "t-rex",
+        "skull",
+        "whale skeleton",
+        "animal skeletons"
       ],
       [
         "fossil",
-        "fossils"
+        "fossils",
+        "dinosaur fossil"
       ],
       [
         "mummy",
         "mummies",
         "egyptian mummy",
-        "sarcophagus"
+        "sarcophagus",
+        "coffin"
       ],
       [
         "coins",
         "coin",
-        "money"
+        "money",
+        "roman coins"
       ],
       [
         "pottery",
         "pot",
         "vase",
         "pots",
-        "vases"
+        "vases",
+        "urn",
+        "ancient pottery",
+        "roman pottery",
+        "clay pot"
       ],
       [
         "armour",
         "suit of armour",
-        "armor"
+        "armor",
+        "helmet"
       ],
       [
         "sword",
         "swords",
         "weapon",
-        "weapons"
+        "weapons",
+        "gun",
+        "spear"
       ],
       [
         "artefact",
@@ -67,7 +81,14 @@
         "artifact",
         "artifacts",
         "relic",
-        "relics"
+        "relics",
+        "antiques",
+        "antique",
+        "old things",
+        "old stuff",
+        "old objects",
+        "ancient artefacts",
+        "ancient artifacts"
       ],
       [
         "jewellery",
@@ -93,12 +114,15 @@
         "visitors",
         "people",
         "tourists",
-        "tour guide"
+        "tour guide",
+        "children",
+        "guide"
       ],
       [
         "stuffed animals",
         "taxidermy",
-        "animals"
+        "animals",
+        "dead animals"
       ],
       [
         "gems",
@@ -126,12 +150,14 @@
       [
         "clothes",
         "costumes",
-        "dress"
+        "dress",
+        "uniform"
       ],
       [
         "model",
         "models",
-        "waxwork"
+        "waxwork",
+        "wax figure"
       ],
       [
         "display case",
@@ -189,7 +215,18 @@
         "benches",
         "bench"
       ],
-      "audio guide"
+      "audio guide",
+      "curator",
+      "plaque",
+      "treasure",
+      "shield",
+      "cannon",
+      "masks",
+      "mosaic",
+      "throne",
+      "tank",
+      "dodo",
+      "history"
     ],
     "reject": [
       "swimming pool",
@@ -215,7 +252,12 @@
         "Enter",
         "Return"
       ],
-      "Shift",
+      [
+        "Shift",
+        "left shift",
+        "right shift",
+        "shift lock"
+      ],
       [
         "Space",
         "Spacebar",
@@ -241,7 +283,8 @@
       ],
       [
         "Backspace",
-        "Back space"
+        "Back space",
+        "back"
       ],
       [
         "Delete",
@@ -272,14 +315,18 @@
         "Down",
         "Left",
         "Right",
-        "Arrow key"
+        "Arrow key",
+        "up key"
       ],
       [
         "Function key",
         "Fn",
         "Function"
       ],
-      "F1",
+      [
+        "F1",
+        "f"
+      ],
       "F2",
       "F3",
       "F4",
@@ -308,7 +355,8 @@
         "Windows",
         "Win",
         "Start",
-        "Windows logo key"
+        "Windows logo key",
+        "windows button"
       ],
       [
         "Command",
@@ -327,9 +375,13 @@
         "Print Screen",
         "PrtSc",
         "Prt Sc",
-        "PrintScreen"
+        "PrintScreen",
+        "print"
       ],
-      "Scroll Lock",
+      [
+        "Scroll Lock",
+        "scroll"
+      ],
       [
         "Pause",
         "Break",
@@ -391,7 +443,8 @@
       ],
       [
         "Hash",
-        "Pound"
+        "Pound",
+        "hashtag"
       ],
       [
         "Hyphen",
@@ -476,7 +529,13 @@
       [
         "Euro",
         "Euro sign"
-      ]
+      ],
+      "Copy",
+      "Cancel",
+      "Multiply",
+      "Divide",
+      "Search",
+      "Symbol"
     ],
     "reject": [
       "Mouse",
@@ -501,7 +560,10 @@
       [
         "murder",
         "manslaughter",
-        "homicide"
+        "homicide",
+        "killing",
+        "serial killing",
+        "first degree murder"
       ],
       [
         "theft",
@@ -509,17 +571,31 @@
         "robbery",
         "burglary",
         "shoplifting",
-        "larceny"
+        "larceny",
+        "armed robbery",
+        "bank robbery",
+        "pickpocketing",
+        "thieving",
+        "thievery",
+        "petty theft",
+        "vehicle theft"
       ],
       [
         "assault",
         "gbh",
         "abh",
-        "battery"
+        "battery",
+        "grievous bodily harm",
+        "bodily harm",
+        "actual bodily harm",
+        "common assault",
+        "aggravated assault"
       ],
       [
         "fraud",
-        "identity theft"
+        "identity theft",
+        "tax fraud",
+        "scamming"
       ],
       "arson",
       [
@@ -548,7 +624,11 @@
         "counterfeiting"
       ],
       "smuggling",
-      "hacking",
+      [
+        "hacking",
+        "cyber crime",
+        "cybercrime"
+      ],
       [
         "drug dealing",
         "drugs",
@@ -592,10 +672,14 @@
       ],
       "poaching",
       "jaywalking",
-      "hate crime",
+      [
+        "hate crime",
+        "racism"
+      ],
       [
         "rape",
-        "sexual assault"
+        "sexual assault",
+        "sexual"
       ],
       "human trafficking",
       "contempt of court",
@@ -616,7 +700,31 @@
       "hit and run",
       "slavery",
       "animal cruelty",
-      "conspiracy"
+      "conspiracy",
+      "war crimes",
+      "war",
+      "abuse/child abuse/neglect",
+      "prostitution",
+      "shooting",
+      "violence/violent",
+      "anti social behaviour",
+      "paedophilia",
+      "insider trading",
+      "white collar",
+      "organised",
+      "joyriding",
+      "affray",
+      "trafficking/drug smuggling/drug possession",
+      "perverting the course of justice",
+      "indecent exposure",
+      "stolen goods",
+      "twocing",
+      "death by dangerous driving",
+      "war crime",
+      "petty",
+      "felony",
+      "online",
+      "passion"
     ],
     "reject": [
       "prison",
@@ -640,7 +748,11 @@
     "category": "everyday life",
     "question": "Something you'd take camping",
     "answers": [
-      "tent",
+      [
+        "tent",
+        "poles",
+        "shelter"
+      ],
       "sleeping bag",
       [
         "torch",
@@ -650,7 +762,14 @@
       [
         "stove",
         "camping stove",
-        "cooker"
+        "cooker",
+        "gas stove",
+        "primus stove",
+        "portable stove",
+        "burner",
+        "travel stove",
+        "camp stove",
+        "trangia"
       ],
       [
         "rucksack",
@@ -659,7 +778,8 @@
       ],
       [
         "matches",
-        "lighter"
+        "lighter",
+        "fire lighters"
       ],
       [
         "mallet",
@@ -674,7 +794,9 @@
         "airbed",
         "air bed",
         "air mattress",
-        "inflatable mattress"
+        "inflatable mattress",
+        "inflatable bed",
+        "blow up bed"
       ],
       "pillow",
       "blanket",
@@ -686,7 +808,10 @@
       [
         "food",
         "marshmallows",
-        "beans"
+        "beans",
+        "snacks",
+        "sausages",
+        "tins"
       ],
       [
         "water",
@@ -699,7 +824,8 @@
       [
         "first-aid kit",
         "first aid kit",
-        "plasters"
+        "plasters",
+        "first aid"
       ],
       "map",
       "compass",
@@ -710,7 +836,8 @@
       [
         "penknife",
         "knife",
-        "swiss army knife"
+        "swiss army knife",
+        "pocket knife"
       ],
       [
         "insect repellent",
@@ -729,7 +856,8 @@
       [
         "boots",
         "walking boots",
-        "wellies"
+        "wellies",
+        "hiking boots"
       ],
       [
         "cool box",
@@ -740,12 +868,16 @@
         "pan",
         "pans",
         "pots",
-        "saucepan"
+        "saucepan",
+        "pots and pans",
+        "cooking pot",
+        "cooking equipment"
       ],
       [
         "clothes",
         "warm clothes",
-        "socks"
+        "socks",
+        "spare clothes"
       ],
       [
         "sun cream",
@@ -759,7 +891,8 @@
       "toothbrush",
       [
         "firewood",
-        "wood"
+        "wood",
+        "fire"
       ],
       "groundsheet",
       [
@@ -787,7 +920,35 @@
       "binoculars",
       "towel",
       "hat",
-      "campervan"
+      [
+        "campervan",
+        "caravan"
+      ],
+      "bbq/barbecue",
+      "camp bed/bed/mattress",
+      "kettle",
+      "gazebo",
+      "beer/drinks/bottled water/alcohol",
+      "cards/games",
+      "fishing rod",
+      "wet wipes",
+      "guitar",
+      "dog",
+      "bike",
+      "football",
+      "toilet/portable toilet",
+      "family/friends",
+      "axe",
+      "camera",
+      "flask",
+      "bear spray",
+      "windbreak",
+      "generator",
+      "medicine",
+      "cup/mug",
+      "car",
+      "bivvy bag",
+      "bucket"
     ],
     "reject": [
       "sofa",
@@ -823,19 +984,27 @@
       [
         "Princess Leia",
         "Leia",
-        "Leia Organa"
+        "Leia Organa",
+        "princess leah"
       ],
-      "Han Solo",
+      [
+        "Han Solo",
+        "han"
+      ],
       [
         "Chewbacca",
-        "Chewie"
+        "Chewie",
+        "chewy"
       ],
       "Yoda",
       [
         "Obi-Wan Kenobi",
         "Obi-Wan",
         "Obi Wan",
-        "Obi Wan Kenobi"
+        "Obi Wan Kenobi",
+        "obi one",
+        "obi one kenobi",
+        "kenobi"
       ],
       [
         "R2-D2",
@@ -844,7 +1013,8 @@
       ],
       [
         "C-3PO",
-        "C3PO"
+        "C3PO",
+        "c3p0"
       ],
       [
         "Palpatine",
@@ -865,7 +1035,8 @@
       [
         "Padme Amidala",
         "Padme",
-        "Queen Amidala"
+        "Queen Amidala",
+        "amidala"
       ],
       "Mace Windu",
       [
@@ -907,7 +1078,10 @@
         "Captain Phasma",
         "Phasma"
       ],
-      "Snoke",
+      [
+        "Snoke",
+        "supreme leader snoke"
+      ],
       "Rose Tico",
       [
         "General Hux",
@@ -929,7 +1103,12 @@
         "Admiral Ackbar",
         "Ackbar"
       ],
-      "Wicket",
+      [
+        "Wicket",
+        "ewok",
+        "ewoks",
+        "wicket the ewok"
+      ],
       "Maz Kanata",
       "Owen Lars",
       "Beru",
@@ -938,7 +1117,34 @@
       "Wedge Antilles",
       "Orson Krennic",
       "Bail Organa",
-      "Shmi Skywalker"
+      "Shmi Skywalker",
+      "Stormtrooper/storm Trooper/storm Troopers",
+      "Clone Trooper",
+      "Tusken Raider",
+      "Jawa/jawas",
+      "Captain Rex/rex",
+      "Nute Gunray",
+      "Galen Erso",
+      "Uncle Owen",
+      "Commander Cody",
+      "Bib Fortuna",
+      "Porg",
+      "Dengar",
+      "Ig88",
+      "Plo Koon",
+      "Kit Fisto",
+      "Max Rebo",
+      "Biggs",
+      "Ponda Baba",
+      "Rancor",
+      "Zam Wesell",
+      "Bossk",
+      "Lobot",
+      "Salacious Crumb",
+      [
+        "Grogu",
+        "Baby Yoda"
+      ]
     ],
     "reject": [
       "Spock",
@@ -947,7 +1153,6 @@
       "Thanos",
       "Groot",
       "Picard",
-      "Grogu",
       "Ahsoka"
     ],
     "explanation": "Answers include Luke Skywalker, Darth Vader, Princess Leia, Han Solo, Chewbacca, Yoda and Obi-Wan Kenobi.",
@@ -964,10 +1169,23 @@
     "question": "A web address ending, other than .com",
     "answers": [
       ".uk",
-      ".org",
-      ".net",
-      ".co.uk",
-      ".gov",
+      [
+        ".org",
+        "dot org"
+      ],
+      [
+        ".net",
+        "dot net"
+      ],
+      [
+        ".co.uk",
+        "dot co dot uk",
+        "dot co uk"
+      ],
+      [
+        ".gov",
+        "dot gov"
+      ],
       ".edu",
       ".io",
       ".tv",
@@ -998,7 +1216,10 @@
       ".ac.uk",
       ".gov.uk",
       ".sch.uk",
-      ".nhs.uk",
+      [
+        ".nhs.uk",
+        ".nhs"
+      ],
       ".ltd.uk",
       ".plc.uk",
       ".me.uk",
@@ -2272,7 +2493,9 @@
       ".zm",
       ".zone",
       ".zuerich",
-      ".zw"
+      ".zw",
+      ".onion",
+      ".uk.com"
     ],
     "reject": [
       ".com",
@@ -2299,41 +2522,94 @@
     "answers": [
       [
         "protein",
-        "proteins"
+        "proteins",
+        "meat",
+        "fish",
+        "meat and fish",
+        "eggs",
+        "beans",
+        "pulses",
+        "legumes",
+        "nuts"
       ],
       [
         "carbohydrates",
         "carbohydrate",
-        "carbs"
+        "carbs",
+        "bread",
+        "cereal",
+        "starchy foods",
+        "wholegrain"
       ],
       [
         "fat",
         "fats",
-        "lipids"
+        "lipids",
+        "oils",
+        "oil",
+        "fatty acids",
+        "unsaturated fat",
+        "healthy fats",
+        "saturated fat",
+        "polyunsaturated fats",
+        "essential fatty acids",
+        "omega 6"
       ],
       [
         "vitamins",
         "vitamin",
         "vitamin c",
-        "vitamin d"
+        "vitamin d",
+        "vitamin b12",
+        "b12",
+        "folic acid",
+        "folate",
+        "niacin",
+        "riboflavin",
+        "thiamine",
+        "b vitamins",
+        "biotin",
+        "vitamin b6",
+        "vit c",
+        "vit d",
+        "beta carotene",
+        "vitamin a",
+        "vitamin b",
+        "vitamin k",
+        "vitamin e",
+        "vitimin c"
       ],
       [
         "minerals",
-        "mineral"
+        "mineral",
+        "phosphorus",
+        "selenium",
+        "copper",
+        "manganese",
+        "chromium",
+        "chloride"
       ],
       [
         "fibre",
-        "fiber"
+        "fiber",
+        "roughage"
       ],
       "water",
       "calcium",
       "iron",
-      "dairy",
+      [
+        "dairy",
+        "milk",
+        "cheese",
+        "dairy products"
+      ],
       [
         "fruit",
         "vegetables",
         "fruit and vegetables",
-        "fruit and veg"
+        "fruit and veg",
+        "veg",
+        "veggies"
       ],
       [
         "sugar",
@@ -2357,7 +2633,9 @@
         "grains",
         "grain"
       ],
-      "amino acids"
+      "amino acids",
+      "electrolytes",
+      "cholesterol"
     ],
     "reject": [
       "crisps",
@@ -2380,8 +2658,16 @@
     "category": "people & history",
     "question": "A famous ship, real or from history",
     "answers": [
-      "Titanic",
-      "Mary Rose",
+      [
+        "Titanic",
+        "rms titanic",
+        "ss titanic",
+        "hms titanic"
+      ],
+      [
+        "Mary Rose",
+        "marie rose"
+      ],
       [
         "HMS Victory",
         "Victory"
@@ -2393,9 +2679,15 @@
         "HMS Belfast",
         "Belfast"
       ],
-      "Lusitania",
+      [
+        "Lusitania",
+        "rms lusitania"
+      ],
       "Golden Hind",
-      "Santa Maria",
+      [
+        "Santa Maria",
+        "santa mary"
+      ],
       [
         "Endeavour",
         "HMS Endeavour"
@@ -2414,7 +2706,8 @@
       ],
       [
         "Britannia",
-        "Royal Yacht Britannia"
+        "Royal Yacht Britannia",
+        "hmy britannia"
       ],
       [
         "SS Great Britain",
@@ -2428,7 +2721,8 @@
       [
         "Queen Elizabeth",
         "HMS Queen Elizabeth",
-        "QE2"
+        "QE2",
+        "queen elizabeth 2"
       ],
       "Costa Concordia",
       [
@@ -2452,19 +2746,25 @@
         "Nina",
         "Niña"
       ],
-      "Potemkin",
+      [
+        "Potemkin",
+        "battleship potemkin"
+      ],
       "Graf Spee",
       "Tirpitz",
       "Vasa",
       "Yamato",
       [
         "Discovery",
-        "RRS Discovery"
+        "RRS Discovery",
+        "hms discovery"
       ],
       [
         "Windrush",
         "Empire Windrush",
-        "HMT Empire Windrush"
+        "HMT Empire Windrush",
+        "mv empire windrush",
+        "ss windrush"
       ],
       "Queen Anne's Revenge",
       [
@@ -2506,7 +2806,10 @@
         "RRS Sir David Attenborough"
       ],
       "Icon of the Seas",
-      "Ever Given",
+      [
+        "Ever Given",
+        "evergreen"
+      ],
       [
         "Kon-Tiki",
         "Kon Tiki"
@@ -2534,7 +2837,11 @@
       "Normandie",
       "Andrea Doria",
       "Wilhelm Gustloff",
-      "USS Enterprise",
+      [
+        "USS Enterprise",
+        "star ship enterprise",
+        "enterprise"
+      ],
       "Mauretania",
       "Black Pearl",
       "Amistad",
@@ -2552,7 +2859,34 @@
       [
         "Aurora",
         "Aurora cruiser"
-      ]
+      ],
+      "Pequod",
+      "Noahs Ark/noah's Ark",
+      "Hms Sheffield",
+      "Hispaniola",
+      "Poseidon",
+      "Dawn Treader",
+      "Hms Invincible",
+      "Edmund Fitzgerald",
+      "Uss Nimitz",
+      "Matthew",
+      "Waverley",
+      "Gypsy Moth",
+      "Orca",
+      "Sirius",
+      "Zong",
+      "Sultana",
+      "Resolute",
+      "Hms Sir Galahad/sir Galahad",
+      "Hms Royal Oak",
+      "Warspite",
+      "Pelican",
+      "Going Merry",
+      "Thousand Sunny",
+      "Uss Maine",
+      "Gorch Fock",
+      "Scharnhorst",
+      "Hms Victorious"
     ],
     "reject": [
       "Concorde",
@@ -2600,17 +2934,25 @@
       [
         "reproduction",
         "reproduce",
-        "reproducing"
+        "reproducing",
+        "sex",
+        "birth"
       ],
       [
         "excretion",
         "excrete",
-        "excreting"
+        "excreting",
+        "poo",
+        "pooping",
+        "weeing"
       ],
       [
         "nutrition",
         "eating",
-        "feeding"
+        "feeding",
+        "eat",
+        "food",
+        "nutrients"
       ]
     ],
     "reject": [
@@ -2635,8 +2977,14 @@
     "question": "A Greek island, besides Odysseus's home of Ithaca",
     "answers": [
       "Crete",
-      "Rhodes",
-      "Corfu",
+      [
+        "Rhodes",
+        "rodos"
+      ],
+      [
+        "Corfu",
+        "kerkyra"
+      ],
       [
         "Santorini",
         "Thira",
@@ -2708,7 +3056,8 @@
       "Folegandros",
       [
         "Kythira",
-        "Kythera"
+        "Kythera",
+        "cythera"
       ],
       "Sifnos",
       "Serifos",
@@ -2731,7 +3080,9 @@
       ],
       "Antikythera",
       "Astypalaia",
-      "Meganisi"
+      "Meganisi",
+      "Agistri",
+      "Telendos"
     ],
     "reject": [
       "Ithaca",
@@ -2763,7 +3114,10 @@
       [
         "Button mushroom",
         "White mushroom",
-        "Champignon"
+        "Champignon",
+        "closed cup",
+        "closed cup mushroom",
+        "baby button"
       ],
       [
         "Chestnut mushroom",
@@ -2776,12 +3130,16 @@
         "Portabella",
         "Portobello mushroom"
       ],
-      "Field mushroom",
+      [
+        "Field mushroom",
+        "common"
+      ],
       "Horse mushroom",
       "Shiitake",
       [
         "Oyster mushroom",
-        "Oyster"
+        "Oyster",
+        "pink oyster"
       ],
       [
         "King oyster",
@@ -2812,15 +3170,20 @@
         "Maitake",
         "Hen of the woods"
       ],
-      "Chicken of the woods",
+      [
+        "Chicken of the woods",
+        "chicken"
+      ],
       "Lion's mane",
       [
         "Puffball",
-        "Giant puffball"
+        "Giant puffball",
+        "giant"
       ],
       [
         "Fly agaric",
-        "Amanita"
+        "Amanita",
+        "red"
       ],
       "Death cap",
       "Destroying angel",
@@ -2845,7 +3208,8 @@
       [
         "Jelly ear",
         "Wood ear",
-        "Ear fungus"
+        "Ear fungus",
+        "jews ear"
       ],
       [
         "Bracket fungus",
@@ -2863,7 +3227,8 @@
       ],
       [
         "Magic mushroom",
-        "Liberty cap"
+        "Liberty cap",
+        "psychedelic"
       ],
       "Toadstool",
       [
@@ -2927,7 +3292,9 @@
       ],
       [
         "Horn of plenty",
-        "Black trumpet"
+        "Black trumpet",
+        "trumpet",
+        "black"
       ],
       [
         "Hedgehog mushroom",
@@ -2975,7 +3342,15 @@
       ],
       "False morel",
       "Blusher",
-      "Cloud ear"
+      "Cloud ear",
+      "Flat",
+      "Flat cap",
+      "Large flat",
+      "Wild",
+      "Corn smut",
+      "Edible",
+      "Poisonous",
+      "Flat"
     ],
     "reject": [
       "Mushroom",
@@ -3049,7 +3424,8 @@
         "Philadelphia 76ers",
         "76ers",
         "Sixers",
-        "Philadelphia"
+        "Philadelphia",
+        "philly"
       ],
       [
         "Toronto Raptors",
@@ -3113,7 +3489,9 @@
         "Oklahoma City Thunder",
         "Thunder",
         "OKC",
-        "Oklahoma City"
+        "Oklahoma City",
+        "oklahoma",
+        "oklahoma thunder"
       ],
       [
         "Portland Trail Blazers",
@@ -3246,7 +3624,8 @@
         "otter",
         "sea otter",
         "giant otter",
-        "river otter"
+        "river otter",
+        "european otter"
       ],
       [
         "badger",
@@ -3255,7 +3634,8 @@
       ],
       [
         "stoat",
-        "ermine"
+        "ermine",
+        "stote"
       ],
       "ferret",
       [
@@ -3322,13 +3702,21 @@
       [
         "Re",
         "Ra-Horakhty",
-        "Amun-Ra"
+        "Amun-Ra",
+        "ra",
+        "amun",
+        "amon",
+        "amon ra",
+        "amen ra"
       ],
       "Aten",
       "Khepri",
       "Atum",
       "Horus",
-      "Helios",
+      [
+        "Helios",
+        "helius"
+      ],
       [
         "Apollo",
         "Phoebus"
@@ -3336,7 +3724,8 @@
       "Hyperion",
       [
         "Sol",
-        "Sol Invictus"
+        "Sol Invictus",
+        "solis"
       ],
       "Sunna",
       "Surya",
@@ -3402,13 +3791,19 @@
       "Aruna",
       "Revanta",
       "Hemera",
-      "Eos",
+      [
+        "Eos",
+        "aurora"
+      ],
       "Usil",
       "Shapash",
       "Shams",
       "Dielli",
       "Päivätär",
-      "Beiwe",
+      [
+        "Beiwe",
+        "beaivi"
+      ],
       "Ekhi",
       "Guaraci",
       "Antü",
@@ -3461,8 +3856,17 @@
     "category": "film, tv & music",
     "question": "A Nirvana song",
     "answers": [
-      "Smells Like Teen Spirit",
-      "Come as You Are",
+      [
+        "Smells Like Teen Spirit",
+        "teen spirit",
+        "smells like teenage spirit",
+        "teenage spirit",
+        "smells like"
+      ],
+      [
+        "Come as You Are",
+        "come as u are"
+      ],
       [
         "Heart-Shaped Box",
         "Heart Shaped Box"
@@ -3499,7 +3903,10 @@
         "Endless, Nameless",
         "Endless Nameless"
       ],
-      "Frances Farmer Will Have Her Revenge on Seattle",
+      [
+        "Frances Farmer Will Have Her Revenge on Seattle",
+        "francis farmer"
+      ],
       "Been a Son",
       "Very Ape",
       "Where Did You Sleep Last Night",
@@ -3512,7 +3919,26 @@
       "Son of a Gun",
       "Swap Meet",
       "Big Cheese",
-      "Marigold"
+      "Marigold",
+      "Lake Of Fire",
+      "Plateau",
+      "Oh Me",
+      "Jesus Doesnt Want Me For A Sunbeam",
+      "Jesus Dont Want Me For A Sunbeam",
+      "Verse Chorus Verse",
+      "Downer",
+      "Sifting",
+      "Hairspray Queen",
+      "Do Re Mi",
+      "Mexican Seafood",
+      "Spank Thru",
+      "Even In His Youth",
+      "Oh The Guilt",
+      "Turnaround",
+      "Curmudgeon",
+      "Old Age",
+      "D7",
+      "I Hate Myself And I Want To Die"
     ],
     "reject": [
       "Creep",
@@ -3538,52 +3964,78 @@
     "category": "everyday life",
     "question": "A kind of hammer",
     "answers": [
-      "claw",
+      [
+        "claw",
+        "carpenters",
+        "carpenter",
+        "joiners"
+      ],
       [
         "sledge",
         "sledgehammer",
-        "sledge hammer"
+        "sledge hammer",
+        "big"
       ],
       [
         "mallet",
         "rubber mallet",
-        "wooden"
+        "wooden",
+        "rubber",
+        "croquet"
       ],
       [
         "ball-peen",
         "ball peen",
-        "ball pein"
+        "ball pein",
+        "ball",
+        "peen",
+        "pein"
       ],
       [
         "jack",
         "jackhammer",
         "pneumatic"
       ],
-      "war",
-      "gavel",
+      [
+        "war",
+        "warhammer",
+        "battle"
+      ],
+      [
+        "gavel",
+        "judges",
+        "auction"
+      ],
       [
         "lump",
-        "club"
+        "club",
+        "lumphammer"
       ],
       [
         "reflex",
         "knee",
         "patellar"
       ],
-      "tack",
+      [
+        "tack",
+        "small"
+      ],
       "yellow",
       "pin",
       [
         "geologist's",
         "rock",
-        "geological"
+        "geological",
+        "geology",
+        "pick"
       ],
       "toffee",
       "power",
       [
         "meat",
         "meat tenderiser",
-        "tenderiser"
+        "tenderiser",
+        "tenderising"
       ],
       "framing",
       [
@@ -3601,10 +4053,18 @@
       ],
       "throwing",
       "roofing",
-      "soft-faced",
+      [
+        "soft-faced",
+        "soft"
+      ],
       [
         "electric",
-        "demolition"
+        "demolition",
+        "hammer drill",
+        "breaker",
+        "breaking",
+        "kango",
+        "sds"
       ],
       "dead blow",
       "steam",
@@ -3612,7 +4072,10 @@
         "upholstery",
         "upholsterer's"
       ],
-      "steel",
+      [
+        "steel",
+        "metal"
+      ],
       "planishing",
       "piano",
       [
@@ -3625,7 +4088,12 @@
       ],
       "drywall",
       "ice",
-      "stonemason's",
+      [
+        "stonemason's",
+        "stone",
+        "mason",
+        "bush"
+      ],
       "emergency",
       "copper",
       "air",
@@ -3633,7 +4101,22 @@
       [
         "splitting maul",
         "maul"
-      ]
+      ],
+      "percussion",
+      "panel",
+      "toy",
+      "squeaky",
+      "slide",
+      "inflatable",
+      "plastic",
+      "hand",
+      "scutch",
+      "tent peg",
+      "scaling",
+      "slate",
+      "drop",
+      "cobblers/shoemakers",
+      "warrington"
     ],
     "reject": [
       "saw",
@@ -3663,7 +4146,9 @@
         "Pyotr Ilyich Tchaikovsky",
         "Tchaikovsky",
         "Tchaikowsky",
-        "Chaikovsky"
+        "Chaikovsky",
+        "pyotr tchaikovsky",
+        "peter tchaikovsky"
       ],
       [
         "Igor Stravinsky",
@@ -3680,7 +4165,8 @@
       ],
       [
         "Dmitri Shostakovich",
-        "Shostakovich"
+        "Shostakovich",
+        "chostakovich"
       ],
       [
         "Modest Mussorgsky",
@@ -3689,7 +4175,9 @@
       [
         "Nikolai Rimsky-Korsakov",
         "Rimsky-Korsakov",
-        "Rimsky Korsakov"
+        "Rimsky Korsakov",
+        "korsakov",
+        "rimsky"
       ],
       [
         "Alexander Borodin",
@@ -3775,7 +4263,8 @@
         "Denisov"
       ],
       "Tikhon Khrennikov",
-      "Vasily Kalinnikov"
+      "Vasily Kalinnikov",
+      "Weinberg"
     ],
     "reject": [
       "Chopin",
@@ -3802,21 +4291,42 @@
     "category": "places",
     "question": "A desert in Asia",
     "answers": [
-      "Gobi",
-      "Thar",
+      [
+        "Gobi",
+        "mongolian",
+        "mongolia",
+        "chinese"
+      ],
+      [
+        "Thar",
+        "great indian",
+        "great indian desert",
+        "indian",
+        "rajasthan",
+        "great thar",
+        "jaisalmer"
+      ],
       [
         "Taklamakan",
         "Taklimakan"
       ],
       [
         "Karakum",
-        "Kara Kum"
+        "Kara Kum",
+        "garagum",
+        "black sands"
       ],
       [
         "Kyzylkum",
         "Kyzyl Kum"
       ],
-      "Arabian",
+      [
+        "Arabian",
+        "saudi",
+        "saudi arabian",
+        "middle eastern",
+        "arab"
+      ],
       [
         "Rub' al Khali",
         "Empty Quarter",
@@ -3827,7 +4337,8 @@
       [
         "Dasht-e Kavir",
         "Great Salt Desert",
-        "Kavir"
+        "Kavir",
+        "persian"
       ],
       [
         "Dasht-e Lut",
@@ -3841,14 +4352,20 @@
       "Wahiba Sands",
       "Nefud",
       "An Nafud",
-      "Dahna",
+      [
+        "Dahna",
+        "ad dahna"
+      ],
       "Cholistan",
       "Registan",
       "Katpana",
       "Aralkum",
       "Betpak-Dala",
       "Ladakh",
-      "Sinai"
+      "Sinai",
+      "Wadi Rum",
+      "Maranjab",
+      "Rann Of Kutch"
     ],
     "reject": [
       "Sahara",
@@ -3878,7 +4395,13 @@
       [
         "The Thinker",
         "Thinker",
-        "Le Penseur"
+        "Le Penseur",
+        "thinking man",
+        "the thinking man",
+        "man thinking",
+        "the great thinker",
+        "the thinker statue",
+        "rodins thinker"
       ],
       [
         "The Kiss",
@@ -3887,19 +4410,24 @@
       ],
       [
         "The Gates of Hell",
-        "Gates of Hell"
+        "Gates of Hell",
+        "the gateway to hell"
       ],
       [
         "The Burghers of Calais",
-        "Burghers of Calais"
+        "Burghers of Calais",
+        "the burghers"
       ],
       [
         "Monument to Balzac",
-        "Balzac"
+        "Balzac",
+        "head of balzac",
+        "naked balzac"
       ],
       [
         "The Age of Bronze",
-        "Age of Bronze"
+        "Age of Bronze",
+        "the bronze age"
       ],
       [
         "The Walking Man",
@@ -3915,13 +4443,16 @@
       ],
       [
         "The Three Shades",
-        "Three Shades"
+        "Three Shades",
+        "the shade",
+        "the shades"
       ],
       [
         "Saint John the Baptist Preaching",
         "St John the Baptist Preaching",
         "St John the Baptist",
-        "Saint John the Baptist"
+        "Saint John the Baptist",
+        "john the baptist"
       ],
       "Eve",
       "Adam",
@@ -3988,7 +4519,13 @@
       "The Poet and the Muse",
       "Pallas with the Parthenon",
       "The Martyr",
-      "Nijinsky"
+      "Nijinsky",
+      "Crouching Woman",
+      "Man With A Broken Nose",
+      "Helmet Makers Wife",
+      "The Thought",
+      "The Secret",
+      "Gustav Mahler"
     ],
     "reject": [
       "David",
