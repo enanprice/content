@@ -17,6 +17,7 @@ const POSE = { buggy: "jeep", trolley: "cart", flyer: "plane" };
 function buildBiplane() {
   const g = new T.Group(), paint = (color, roughness = .45, metalness = 0) => new T.MeshStandardMaterial({ color, roughness, metalness });
   const red = paint(0xb8231c, .38), cream = paint(0xeadfc2, .7), wood = paint(0x7a4a26, .55), dark = paint(0x17171a, .8), brass = paint(0xc99a45, .3, .9);
+  cream.name = "cloth";   // the wings let the sun through, or he sits in the dark
   const add = (geo, m, x, y, z, rx = 0, ry = 0, rz = 0, to = g) => { const o = new T.Mesh(geo, m); o.position.set(x, y, z); o.rotation.set(rx, ry, rz); to.add(o); return o; };
   const box = (w, h, d) => new T.BoxGeometry(w, h, d), rod = (r, l) => new T.CylinderGeometry(r, r, l, 10);
   const hull = [[.02, -2.4], [.09, -2.35], [.16, -1.9], [.28, -1.1], [.40, -.4], [.44, .3], [.45, 1.0]].map(([r, z]) => new T.Vector2(r, z));
@@ -56,7 +57,7 @@ export function createRide(scene) {
   const load = async name => {
     if (!name || name === "swim" || loaded.has(name)) return;
     const [g, all] = await Promise.all([name === "flyer" ? { scene: buildBiplane() } : ASSETS.glb(`vehicles/${name}.glb`), ASSETS.json("vehicles/vehicles.json")]);
-    g.scene.traverse(o => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; } });
+    g.scene.traverse(o => { if (o.isMesh) { o.castShadow = o.material.name !== "cloth"; o.receiveShadow = true; } });
     const parts = []; g.scene.traverse(o => { if (/^wheel/.test(o.name) || /^prop/.test(o.name)) parts.push(o); });
     // A spinning propeller is a shimmer, not three crisp blades.
     for (const prop of parts.filter(p => /^prop/.test(p.name))) {

@@ -2536,48 +2536,77 @@
     "round": 19,
     "difficulty": "brutal",
     "category": "maths & logic",
-    "question": "One of the five Platonic solids (regular 3D shapes)",
+    "question": "A number over 10 in the Fibonacci sequence (1, 1, 2, 3...)",
     "answers": [
       [
-        "Cube",
-        "Hexahedron",
-        "Regular hexahedron"
+        "13",
+        "thirteen"
       ],
       [
-        "Tetrahedron",
-        "Triangular pyramid",
-        "Triangle based pyramid",
-        "Regular tetrahedron"
+        "21",
+        "twenty-one"
       ],
       [
-        "Octahedron",
-        "Regular octahedron"
+        "34",
+        "thirty-four"
       ],
       [
-        "Dodecahedron",
-        "Regular dodecahedron"
+        "55",
+        "fifty-five"
       ],
       [
-        "Icosahedron",
-        "Regular icosahedron"
-      ]
+        "89",
+        "eighty-nine"
+      ],
+      [
+        "144",
+        "one hundred and forty-four"
+      ],
+      "233",
+      "377",
+      "610",
+      "987",
+      "1597",
+      "2584",
+      "4181",
+      "6765",
+      "10946",
+      "17711",
+      "28657",
+      "46368",
+      "75025",
+      "121393",
+      "196418",
+      "317811",
+      "514229",
+      "832040",
+      "1346269",
+      "2178309",
+      "3524578",
+      "5702887",
+      "9227465"
     ],
     "reject": [
-      "Sphere",
-      "Cuboid",
-      "Cylinder",
-      "Cone",
-      "Prism",
-      "Square",
-      "Square pyramid",
-      "Triangle",
-      "Pentagon",
-      "Hexagon",
-      "Octagon"
+      "8",
+      "12",
+      "14",
+      "15",
+      "20",
+      "22",
+      "24",
+      "32",
+      "35",
+      "54",
+      "56",
+      "88",
+      "90",
+      "100",
+      "143",
+      "145"
     ],
-    "explanation": "Only five solids have identical regular faces meeting the same way at every corner: the tetrahedron, cube, octahedron, dodecahedron and icosahedron.",
-    "source": "https://en.wikipedia.org/wiki/Platonic_solid",
-    "bankId": "open-one-of-the-five-platonic-solids",
+    "explanation": "Each number is the two before it added together: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144 and so on.",
+    "source": "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+    "bankId": "open-a-number-over-10-in-the-fibonacci-sequence",
     "ease": 16
   },
   {
