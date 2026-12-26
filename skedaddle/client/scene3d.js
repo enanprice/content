@@ -306,7 +306,7 @@ export function createScene(canvas, { reduced = false } = {}) {
         // Long enough to see it land before the lights go.
         fadeColour(0, 0, 0); after(reduced ? 0 : 0.95, () => { st.fadeTo = 0.85; st.fadeSpeed = 1.8; }); after(1.9, () => { runner.group.visible = false; ride.show(false); }); r();
       }; });
-      await wait(2.6);
+      await wait(2.3);
     },
     async escape() {
       letGo(0, RUN() / 1.8);   // it slows to a stop behind him, and rocks

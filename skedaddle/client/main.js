@@ -11,7 +11,6 @@ import { normalize } from "../shared/match.js";
 import { londonDate, addDays } from "../shared/date.js";
 import { festive } from "./festive.js";
 import { connect, practice as makePractice } from "./api.js";
-import { drawRoute } from "./map.js";
 import { figureFor } from "../shared/figures.js";
 import { createScene as createFlat } from "./scene.js";
 import { createScene as createReal, supported as has3d } from "./scene3d.js";
@@ -153,7 +152,7 @@ function toIntro(kind, round = 1) {
   scene.intro({ slam: kind === "new" });
   $("intro").classList.toggle("slam", kind === "new");
   setChamber(round, round - 1);
-  $("chart-kicker").textContent = (game.mode === "practice" ? "Practice: " : "Today's statue: ") + FIGURE.name;
+  $("chart-kicker").textContent = (game.mode === "practice" ? "Practice: " : "Today: ") + FIGURE.name;
   const start = $("start");
   start.disabled = false;
   if (kind === "new") {
@@ -219,7 +218,7 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   const q = run.question;
   setState(S.QUESTION_ACTIVE);
   game.q = q; game.run = run; game.limit = run.timeLimitMs; game.expiring = false; game.warned = {};
-  game.tried = new Set((run.tries || []).map(normalize)); game.lastSent = 0;
+  game.tried = new Set((run.tries || []).map(normalize)); game.wrong = (run.tries || []).slice(); game.lastSent = 0;
   // Half the round trip had already passed on the server's clock when the reply left.
   game.deadline = performance.now() + run.remainingMs - rtt / 2;
   $("intro").hidden = true; $("results").hidden = true;
@@ -281,7 +280,8 @@ function onWrongGuess(res, text) {
   setState(S.QUESTION_ACTIVE);
   form.classList.remove("pending", "locked");
   if (input.value.trim() === text) input.value = "";   // keep anything typed while we waited
-  nope(`✗ Not “${text}”. Keep guessing.`, true);
+  game.wrong.push(text);
+  nope(game.wrong.length > 1 ? `✗ Not ${game.wrong.slice(-3).reverse().map(t => `“${t}”`).join(", ")}` : `✗ Not “${text}”. Keep guessing.`, true);
   say(`Not ${text}. Keep guessing.`);
   if (performance.now() >= game.deadline) expire();
 }
@@ -296,11 +296,12 @@ function nope(text, real) {
 
 async function onCorrect(res) {
   setState(S.ANSWER_CORRECT_TRANSITION);
-  $("timer").classList.remove("show");
+  $("timer").classList.remove("show"); $("danger").style.opacity = 0;
   // Say when a typo was forgiven, so nobody wonders whether the game is being generous to others.
   verdict("right", res.fuzzy ? `✓ Counted as ${res.answer} (typo forgiven)` : `✓ ${res.answer}`);
   audio.play("chime"); audio.grindStop();
   const run = res.run;
+  flash(res, run);
   if (run.status === "escaped") {
     say("Correct. That was the last stage.");
     await sleep(400);
@@ -319,6 +320,16 @@ async function onCorrect(res) {
   await serveNext();
 }
 
+const upper = s => s && s[0].toUpperCase() + s.slice(1);
+/** The right answer, large, over the scene, with a word for how it was done. */
+function flash(res, run) {
+  const r = run.results[run.results.length - 1] || {}, clean = run.results.length - 1 - run.results.findLastIndex(x => !x.correct || x.misses), box = $("flash"), left = game.limit - r.ms;
+  box.firstElementChild.textContent = left < 2000 ? "Just in time!" : clean >= 3 ? `${clean} in a row, first guess` : r.ms < 3000 ? "Quick!" : r.misses ? "Got there" : "Got it";
+  box.style.top = `${$("plaque").getBoundingClientRect().bottom + 10}px`;
+  box.lastElementChild.textContent = upper(res.answer); box.classList.toggle("long", res.answer.length > 14);
+  box.classList.remove("go"); void box.offsetWidth; box.classList.add("go");
+}
+
 /** "Answer: Tokyo", or for a name-one question, the answers that would have counted. */
 function answerLine(last) {
   const all = last.answers;
@@ -330,7 +341,7 @@ function answerLine(last) {
 
 async function onCrushed(res) {
   setState(S.CRUSHED);
-  $("timer").classList.remove("show");
+  $("timer").classList.remove("show"); $("danger").style.opacity = 0;
   audio.grindStop();
   lockAnswer();
   const last = res.run.last;
@@ -429,17 +440,28 @@ function fatal(msg) {
 }
 
 // ---------- results ----------
+/** The result to paste: the day, how it ended and where, two rows of ten squares, and the link. */
 function shareText(run) {
   const squares = Array.from({ length: CONFIG.ROUNDS }, (_, i) => {
     const r = run.results[i];
     // Green: first guess. Yellow: got there after wrong guesses. Red: the head won.
     return !r ? "⬛" : !r.correct ? "🟥" : r.misses ? "🟨" : "🟩";
-  }).join("");
-  const lines = [`${GAME_NAME} ${run.date}`, `${run.score}/${CONFIG.ROUNDS} ${squares}`];
-  lines.push(run.status === "escaped" ? `Escaped ${FIGURE.possessive} head in ${secs(run.totalMs)}` : run.averageMs ? `${secs(run.averageMs)} average answer` : "Caught in the first stage");
+  });
+  const out = run.status === "escaped", room = scene.zoneFor(run.last ? run.last.round : run.round).name;
+  const lines = [`${GAME_NAME} ${niceDate(run.date).replace(/(\d+ \w{3}).*/, "$1")}`, `${run.score}/${CONFIG.ROUNDS} · ${out ? `Escaped ${FIGURE.name}` : `${FIGURE.name} got me in the ${room.replace(/^the /i, "")}`}`,
+    squares.slice(0, 10).join(""), squares.slice(10).join("")];
   if (game.rank && game.rank.date === run.date && game.rank.beat != null) lines.push(`Ahead of ${game.rank.beat}% of today's runners`);
   lines.push(playLink());
   return lines.join("\n");
+}
+/** Every question the run reached: what you said, and what else would have done. */
+function renderReview(run) {
+  const list = $("review-list"), rows = run.results.filter(r => r.text); $("review").hidden = !rows.length; list.innerHTML = "";
+  for (const r of rows) {
+    const li = document.createElement("li"), q = document.createElement("p"), a = document.createElement("p"), o = document.createElement("p"); li.className = r.correct ? "ok" : "no"; li.value = r.round;
+    q.textContent = r.text; a.className = "rv-a"; a.textContent = r.correct ? `✓ ${upper(r.yours)}` : "✗ Caught"; if (r.correct) { const t = document.createElement("small"); t.textContent = secs(r.ms) + (r.misses ? ` · ${r.misses} wrong first` : ""); a.append(t); }
+    o.className = "rv-o"; o.textContent = r.others.length ? `Also: ${r.others.join(", ")}${r.more ? ` and ${r.more} more` : ""}` : ""; li.append(q, a, o); list.append(li);
+  }
 }
 
 /** All twenty: paper falls, once. */
@@ -472,8 +494,6 @@ async function showResults(run) {
   if (run.status === "escaped") confetti();
   $("r-score").textContent = run.score;
   game.rank = null; $("r-rank").hidden = true;
-  const endedAt = run.status === "escaped" ? CONFIG.ROUNDS : run.last ? run.last.round : run.round;
-  drawRoute($("log-map"), { reached: endedAt, ended: run.status === "escaped" ? "escaped" : "crushed" });
   $("r-avg").innerHTML = run.averageMs ? `${(run.averageMs / 1000).toFixed(1)}<i>s</i>` : "–";
   const fatalBox = $("fatal");
   if (run.last) {
@@ -484,15 +504,15 @@ async function showResults(run) {
     $("fatal-you").textContent = reason === "abandoned" ? ""
       : guesses.length ? `✗ Out of time. Your guess${guesses.length > 1 ? "es" : ""}: ${guesses.join(", ")}`
       : "✗ You ran out of time without a guess.";
+    const fair = $("fatal-fair"); fair.hidden = practice || !guesses.length;
+    fair.firstElementChild.href = `mailto:skedaddle.game@outlook.com?subject=${encodeURIComponent(`Should this count? ${run.date} stage ${run.last.round}`)}&body=${encodeURIComponent(`${run.last.text}\nI said: ${guesses.join(", ")}`)}`;
     const also = (run.last.accept || []).filter(a => /[a-z]/i.test(a));
     $("fatal-also").textContent = also.length ? `Also accepted: ${also.join(", ")}` : "";
     $("fatal-why").textContent = run.last.explanation;
   } else fatalBox.hidden = true;
 
-  // On screen the squares go in two rows of ten; the copied text keeps them on one line.
-  const [head, scoreLine, tail] = shareText(run).split("\n");
-  const squares = [...scoreLine.split(" ")[1]];
-  $("grid").textContent = [head, `${run.score}/${CONFIG.ROUNDS}`, squares.slice(0, 10).join(""), squares.slice(10).join(""), tail].join("\n");
+  $("grid").textContent = shareText(run).split("\n").slice(0, 4).join("\n");
+  renderReview(run); $("review").open = false;
   $("share-block").hidden = practice;
   $("sharebox").hidden = true;
   $("stats-block").hidden = practice;
@@ -523,10 +543,12 @@ async function showResults(run) {
     const rows = [
       ["Played", stats.played], ["Best", stats.bestScore != null ? `${stats.bestScore}/20` : "–"],
       ["Average", stats.averageScore != null ? stats.averageScore : "–"], ["Escapes", stats.escapes],
-      ["Streak", stats.currentStreak], ["Longest", stats.longestStreak],
+      ["Longest streak", stats.longestStreak],
       ["Fastest avg", stats.fastestAverageMs ? secs(stats.fastestAverageMs) : "–"]
     ];
     $("stats").innerHTML = rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
+    const away = [...new Set((stats.escapedOn || []).map(d => figureFor(d).name))];
+    if (away.length) { const p = document.createElement("div"); p.className = "stats-away"; p.textContent = `You've escaped: ${away.join(", ")}`; $("stats").append(p); }
   }
 }
 
@@ -637,7 +659,7 @@ async function vote(choice) {
 }
 
 // Your name goes in before the run, so everyone on the board has one. The server has the last word, and refuses before the run counts.
-const NAME_KEY = "skedaddle-name", NAME_HINT = "Not your full real name";
+const NAME_KEY = "skedaddle-name", NAME_HINT = "Nickname only";
 function nameForm(show) {
   $("name-form").hidden = !show;
   if (!show) return;
@@ -724,7 +746,7 @@ async function tour() {
       $("timer-num").textContent = Math.max(0, Math.ceil(15 * frac));
       await sleep(40);
     }
-    $("timer").classList.remove("show");
+    $("timer").classList.remove("show"); $("danger").style.opacity = 0;
   };
   scene.jumpTo(1); scene.countdown(); await sleep(800);
   for (let i = 0; i < TOUR_STOPS.length; i++) {
@@ -763,7 +785,7 @@ function practiceUsed() {
 }
 function practiceLabels() {
   const left = Math.max(0, PRACTICE_PER_DAY - practiceUsed());
-  const text = left ? `Practice · ${left} left` : "No practice runs left today";
+  const text = left ? `Practice · ${left}\u00a0left` : "No practice runs left today";
   for (const id of ["practice-start", "practice"]) { $(id).textContent = text; $(id).disabled = !left; }
 }
 
@@ -816,6 +838,8 @@ function tickClock(now) {
   t.style.setProperty("--f", (rem / game.limit).toFixed(2));
   t.classList.toggle("warm", rem <= 5000 && game.limit > 5000); t.classList.toggle("urgent", rem <= 3000);
   if (num.textContent === String(shown)) return null;
+  // The edges of the screen close in over the last five seconds.
+  $("danger").style.opacity = rem > 0 && shown <= 5 ? (6 - shown) / 5 : 0;
   num.textContent = shown; return shown;
 }
 function frame(now) {
@@ -884,6 +908,8 @@ $("board-today").addEventListener("click", () => loadBoard("today"));
 $("board-yday").addEventListener("click", () => loadBoard("yday"));
 $("new-day").addEventListener("click", () => location.reload());   // a new head to load as well as new questions
 $("mute").addEventListener("click", () => { audio.toggle(); setMute(); });
+const setBand = () => { $("band").setAttribute("aria-pressed", String(!audio.band)); $("band").setAttribute("aria-label", audio.band ? "Music is on. Turn music off" : "Music is off. Turn music on"); };
+$("band").addEventListener("click", () => { audio.toggleBand(); setBand(); }); setBand();
 form.addEventListener("submit", e => { e.preventDefault(); submit(); });
 input.addEventListener("input", () => form.classList.remove("wrong", "nope"));   // the note stays, the red goes
 document.addEventListener("keydown", e => {

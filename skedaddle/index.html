@@ -18,6 +18,7 @@
 </head>
 <body>
 <canvas id="scene" aria-hidden="true"></canvas>
+<div class="danger" id="danger" aria-hidden="true"></div>
 
 <div class="app" id="app">
   <header class="hud">
@@ -29,6 +30,9 @@
     <div class="timer" id="timer" aria-hidden="true"><i class="timer-ring"></i><span id="timer-num"></span></div>
     <div class="hud-right">
       <span class="badge" id="mode-badge" hidden></span>
+      <button class="icon-btn" id="band" type="button" aria-pressed="false" aria-label="Music is on. Turn music off">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle class="spk" cx="6.5" cy="18" r="2.5"/><circle class="spk" cx="16.5" cy="16" r="2.5"/><path class="off" d="M4 4l16 17"/></svg>
+      </button>
       <button class="icon-btn" id="mute" type="button" aria-pressed="true" aria-label="Sound is off. Turn sound on (M)">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path class="spk" d="M4 9h4l5-4v14l-5-4H4z"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M16 9l6 6M22 9l-6 6"/></svg>
       </button>
@@ -87,7 +91,6 @@
         <h2 class="r-title" id="r-title"></h2>
         <p class="r-stamp" id="r-stamp" hidden>Got clean away</p>
         <p class="r-rank" id="r-rank" hidden></p>
-        <svg class="route-map" id="log-map" role="img" aria-label="Where your run ended on the route"></svg>
         <div class="r-score">
           <div><strong id="r-score">0</strong><span>/20</span><small>stages survived</small></div>
           <div><strong id="r-avg">–</strong><small>average answer</small></div>
@@ -97,6 +100,7 @@
           <p class="fatal-q" id="fatal-q"></p>
           <p class="fatal-a"><span class="tick" aria-hidden="true">✓</span> <span id="fatal-a"></span></p>
           <p class="fatal-you" id="fatal-you"></p>
+          <p class="fatal-fair" id="fatal-fair" hidden><a href="#">Should your answer have counted? Tell us</a></p>
           <p class="fatal-why" id="fatal-why"></p>
           <p class="fatal-also" id="fatal-also"></p>
         </div>
@@ -105,22 +109,8 @@
           <button class="btn primary" id="share" type="button">Copy result</button>
           <textarea class="sharebox" id="sharebox" rows="4" readonly hidden aria-label="Result text to copy"></textarea>
         </div>
-        <section class="poll" id="poll" hidden aria-labelledby="poll-q">
-          <p class="poll-kicker">Quick question</p>
-          <h3 class="poll-q" id="poll-q"></h3>
-          <div class="poll-opts" id="poll-opts"></div>
-          <p class="poll-note" id="poll-note">Vote to see what everyone else said.</p>
-        </section>
         <p class="next" id="next" role="timer" aria-live="off"></p>
-        <p class="tip" id="tip" hidden>
-          <span>Enjoyed today's run?</span>
-          <a class="tip-link" id="tip-link" href="#" target="_blank" rel="noopener">Buy the burglar a coffee</a>
-        </p>
         <button class="btn" id="new-day" type="button" hidden>Start the new run</button>
-        <section class="stats" id="stats-block" aria-labelledby="stats-h">
-          <h3 id="stats-h">Your record</h3>
-          <dl class="stats-grid" id="stats"></dl>
-        </section>
         <section class="board" id="board-block" aria-labelledby="board-h">
           <div class="board-head">
             <h3 id="board-h">Leaderboard</h3>
@@ -138,6 +128,24 @@
           </figure>
           <p class="board-note" id="board-note"></p>
         </section>
+        <details class="review" id="review">
+          <summary>Your answers, stage by stage</summary>
+          <ol id="review-list"></ol>
+        </details>
+        <section class="stats" id="stats-block" aria-labelledby="stats-h">
+          <h3 id="stats-h">Your record</h3>
+          <dl class="stats-grid" id="stats"></dl>
+        </section>
+        <section class="poll" id="poll" hidden aria-labelledby="poll-q">
+          <p class="poll-kicker">Quick question</p>
+          <h3 class="poll-q" id="poll-q"></h3>
+          <div class="poll-opts" id="poll-opts"></div>
+          <p class="poll-note" id="poll-note">Vote to see what everyone else said.</p>
+        </section>
+        <p class="tip" id="tip" hidden>
+          <span>Enjoyed today's run?</span>
+          <a class="tip-link" id="tip-link" href="#" target="_blank" rel="noopener">Buy the burglar a coffee</a>
+        </p>
         <div class="r-actions">
           <button class="btn" id="practice" type="button">Practice run</button>
           <button class="btn" id="back-daily" type="button" hidden>Back to today's run</button>
@@ -154,6 +162,7 @@
 </div>
 
 <p class="demo-ribbon" id="demo-ribbon" hidden>Demo build: the game runs in your browser, so this run is stored on this device and isn't cheat-proof. The real game keeps answers and the clock on the server.</p>
+<div class="flash" id="flash" aria-hidden="true"><small></small><strong></strong></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="sr-only" id="live" aria-live="polite" aria-atomic="true"></div>
 <div class="sr-only" id="alert" aria-live="assertive" aria-atomic="true"></div>

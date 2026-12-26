@@ -142,7 +142,12 @@ export function publicView(run, questions, now) {
     view.tries = (run.tries || []).slice();     // your own wrong guesses, so a refresh can show them
   }
   if (isOver(run)) {
-    // Once the run is over it is safe to show the question that ended it, and its answer.
+    // Once the run is over it is safe to look back at every question it reached, with a few other answers that counted.
+    view.results.forEach((r, i) => {
+      const q = questions[r.round - 1], a = run.answers[i], opts = answerOptions(q).map(o => o.answer), mine = a.correct ? judgeAny(a.text || "", q).matched || a.text : null;
+      Object.assign(r, { text: q.question, yours: mine, others: opts.filter(o => o !== mine).slice(0, 3), more: Math.max(0, opts.length - (mine ? 1 : 0) - 3) });
+    });
+    // And the question that ended it, in full.
     const lastRound = run.status === STATUS.ESCAPED ? null : run.answers[run.answers.length - 1];
     if (lastRound) {
       const q = questions[lastRound.round - 1];
@@ -174,6 +179,7 @@ export function playerStats(runs, today) {
     bestScore: done.length ? Math.max(...done.map(r => r.score)) : null,
     averageScore: done.length ? Math.round((done.reduce((a, r) => a + r.score, 0) / done.length) * 10) / 10 : null,
     escapes: done.filter(r => r.status === STATUS.ESCAPED).length,
+    escapedOn: done.filter(r => r.status === STATUS.ESCAPED).map(r => r.date).sort(),
     currentStreak: current,
     longestStreak: longest,
     fastestAverageMs: avgs.length ? Math.min(...avgs) : null

@@ -14,7 +14,7 @@ const BEDS = {
   space: ["jeep_loop", "dirt"], armoury: ["amb_cave", "wood"], stores: ["minecart_loop", "stone"], roof: ["plane_loop", "stone"]
 };
 
-const MUTE_KEY = "skedaddle-muted";
+const MUTE_KEY = "skedaddle-muted", BAND_KEY = "skedaddle-no-music";
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch { /* private mode: fine */ } }
@@ -58,6 +58,7 @@ export function createAudio() {
     return { src, g, vol: list[name].suggestedGain, stop() { g.gain.setTargetAtTime(0, ctx.currentTime, 0.3); setTimeout(() => { try { src.stop(); } catch { /* already */ } }, 1500); } };
   }
   // ---- the music: the caper tune, and strings and drums at exactly the same pace that rise as the head closes in ----
+  let band = true; try { band = localStorage.getItem(BAND_KEY) !== "1"; } catch { /* private mode */ }
   const LEVEL = { menu: .22, chase: .52 }, HUSH = { menu: 900, chase: 16000 };
   function music(next = mood) {
     mood = next; if (!on() || !LEVEL[mood]) return;
@@ -65,7 +66,7 @@ export function createAudio() {
       const caper = loop("music_caper"), danger = caper && loop("music_danger"); if (!danger) { if (caper) caper.stop(); return; }   // still on its way
       const f = ctx.createBiquadFilter(); f.type = "lowpass"; f.frequency.value = HUSH.menu; caper.g.disconnect(); caper.g.connect(f).connect(master); tune = { caper, danger, f };
     }
-    const t = ctx.currentTime; tune.caper.g.gain.setTargetAtTime(LEVEL[mood], t, .5); tune.f.frequency.setTargetAtTime(HUSH[mood], t, .35); if (mood !== "chase") tune.danger.g.gain.setTargetAtTime(0, t, .4);
+    const t = ctx.currentTime; tune.caper.g.gain.setTargetAtTime(band ? LEVEL[mood] : 0, t, .5); tune.f.frequency.setTargetAtTime(HUSH[mood], t, .35); if (mood !== "chase") tune.danger.g.gain.setTargetAtTime(0, t, .4);
   }
   /** Caught: it winds down like a record with a thumb on it. */
   function scratch() {
@@ -118,6 +119,9 @@ export function createAudio() {
 
   return {
     get on() { return wantOn && unlocked; },
+    get band() { return band; },
+    /** Music on or off, leaving the effects alone. */
+    toggleBand() { band = !band; try { band ? localStorage.removeItem(BAND_KEY) : localStorage.setItem(BAND_KEY, "1"); } catch { /* private mode */ } if (tune) tune.danger.g.gain.setTargetAtTime(0, ctx.currentTime, .1); music(); },
     /** Call on the first user gesture. Turns sound on unless the player muted it before. */
     unlock() {
       if (unlocked) return wake();
@@ -175,7 +179,7 @@ export function createAudio() {
     /** k: 0 (walls wide open) to 1 (touching). */
     grindSet(k, frantic) {
       if (!grind) return;
-      const t = ctx.currentTime; if (tune) tune.danger.g.gain.setTargetAtTime(.62 * k * k, t, .25);
+      const t = ctx.currentTime; if (tune) tune.danger.g.gain.setTargetAtTime(band ? .62 * k * k : 0, t, .25);
       if (grind.roll) { grind.roll.g.gain.setTargetAtTime(grind.roll.vol * (0.22 + 1.1 * k * k), t, 0.08); grind.roll.src.playbackRate.setTargetAtTime(0.85 + k * 0.3, t, 0.1); return; }
       grind.f.frequency.setTargetAtTime(140 + k * k * (frantic ? 700 : 520), t, 0.05);
       grind.hum.frequency.setTargetAtTime(38 + k * (frantic ? 60 : 40), t, 0.05);
