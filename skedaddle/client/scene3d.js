@@ -41,7 +41,7 @@ export function createScene(canvas, { reduced = false } = {}) {
   renderer.toneMapping = T.NoToneMapping; renderer.outputColorSpace = T.LinearSRGBColorSpace;
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFShadowMap;
   const scene = new T.Scene(), camera = new T.PerspectiveCamera(38, 1, 0.15, 160);
-  const post = createPost(renderer, phone && !q.has("high") ? { samples: 0, steps: 10, aoSamples: 6, taps: 6, lens: 8, hops: 13, motion: !reduced } : { samples: 4, steps: 22, aoSamples: 12, motion: !reduced });
+  const post = createPost(renderer, phone && !q.has("high") ? { samples: 0, steps: 10, aoSamples: 6, hops: 13 } : { samples: 4, steps: 22, aoSamples: 12 });
 
   // ---- light: one sun, ahead of him and a little beyond, so it lights his face, rims the boulder and rakes the ground ----
   const SUN = new T.Vector3(), sun = new T.DirectionalLight();
@@ -58,16 +58,16 @@ export function createScene(canvas, { reduced = false } = {}) {
     worlds.show(w); world = w; touch.lamp.value.w = 0;
     SUN.set(...L.sun[0]).normalize(); sun.color.setRGB(...L.sun[1]); sun.intensity = L.sun[2];
     bounce.color.setRGB(...L.bounce[0]); bounce.intensity = L.bounce[1];
-    post.air.uniforms.sunDir.value.copy(SUN); post.air.uniforms.density.value = L.density; post.compose.uniforms.calm.value = L.calm || 1;
+    post.air.uniforms.sunDir.value.copy(SUN); post.air.uniforms.density.value = L.density;
     c.sunCol.value.copy(sun.color).multiplyScalar(L.beams); c.hazeCol.value.setRGB(...L.haze); post.final.uniforms.exposure.value = L.exposure;
     scene.environment = w.env; scene.environmentIntensity = L.env; scene.background = w.sky; scene.backgroundIntensity = L.skyGain ?? 1; scene.backgroundBlurriness = L.skyBlur ?? 0;
-    dust.colour(...L.dust); chips.colour(L.clods); rimGain.value = L.rim ?? 1; post.compose.uniforms.heroBox.value.set(...ride.shield); airborne.leaves.value = L.leaves ? 1 : 0; airborne.motes.value = L.motes ?? 1; post.compose.uniforms.ripple.value = L.ripple ?? .015; post.compose.uniforms.road.value = ride.wheels ? 1 : 0;
+    dust.colour(...L.dust); chips.colour(L.clods); rimGain.value = L.rim ?? 1; airborne.leaves.value = L.leaves ? 1 : 0; airborne.motes.value = L.motes ?? 1; post.compose.uniforms.ripple.value = L.ripple ?? .015;
     if (log.obj) { scene.remove(log.obj); log.obj = null; } log.next = 3;
     if (w.mirror) { w.mirror.envMap = w.env; w.mirror.envMapIntensity = 2.6; }
   }
-  let W = 390, H = 664, floorY = 520, rh = 190, dpr = 1, maxDpr = q.has("dpr") ? +q.get("dpr") : phone ? 1.25 : 1.5, room = 0, shown = 0;
-  const BUDGET = phone ? 0.5e6 : 2.2e6;   // most pixels to draw per frame, however big the screen, until this device has shown what it can do
-  const first = phone ? .85 : 1;   // a phone starts a touch light and earns sharpness by keeping up
+  let W = 390, H = 664, floorY = 520, rh = 190, dpr = 1, maxDpr = q.has("dpr") ? +q.get("dpr") : phone ? 1.6 : 1.75, room = 0, shown = 0;
+  const BUDGET = phone ? 0.64e6 : 2.6e6;   // most pixels to draw per frame, however big the screen, until this device has shown what it can do
+  const first = phone ? .76 : 1;   // a phone starts a touch light and earns sharpness by keeping up
   let spare = first, was = first; try { spare = clamp(+localStorage.getItem(SPARE_KEY) || first, .4, phone ? 1.7 : 1); } catch { /* private mode */ }
   const keep = v => { spare = clamp(v, .4, phone ? 1.7 : 1); try { localStorage.setItem(SPARE_KEY, spare.toFixed(2)); } catch { /* private mode */ } };
   let onEvent = () => {}, world = null, ready = false, contextLost = false, stopped = false;
@@ -103,7 +103,7 @@ export function createScene(canvas, { reduced = false } = {}) {
     W = canvas.clientWidth || innerWidth; H = canvas.clientHeight || innerHeight;
     dpr = Math.min(maxDpr * Math.max(1, Math.sqrt(spare)), devicePixelRatio || 1, Math.sqrt(BUDGET * spare / (W * H))); if (q.has("dpr")) dpr = +q.get("dpr");
     renderer.setPixelRatio(dpr); renderer.setSize(W, H, false);
-    post.setSize(Math.round(W * dpr), Math.round(H * dpr));
+    post.setSize(Math.round(W * dpr), Math.round(H * dpr)); post.final.uniforms.crisp.value = clamp(.2 * (devicePixelRatio || 1) / dpr, .2, .4);
     camera.aspect = W / H;
   }
   function setStage({ floor, height, show = 0 }) { floorY = floor; room = height; shown = show; }   // show: the height free for the whole statue before a run
@@ -153,7 +153,6 @@ export function createScene(canvas, { reduced = false } = {}) {
     underHim(x, heightAt(x, st.z), st.z, ride.wheels ? .7 : 0);
     touch.ball.value.set(boulder.position.x, boulder.position.y, zc, R); touch.feet.value.set(x, st.lift, st.z);
     for (const [i, n] of ["ball_l", "ball_r"].entries()) { const b = world && !world.look.ride && runner.bone(n), s = touch.soles.value[i]; if (b) { b.getWorldPosition(s); s.y -= .05; } else s.y = 9; }
-    post.compose.uniforms.ball.value.copy(touch.ball.value);
     // Camera: alongside, turned back enough to keep the boulder in shot. Distance is set so the explorer
     // fills the band the page layout left for them.
     fit(); const tall = upright(), fov = camera.fov = (tall ? 46 : 36) + st.fov * 5, tan = Math.tan(fov * Math.PI / 360);
@@ -183,7 +182,6 @@ export function createScene(canvas, { reduced = false } = {}) {
     tmp.addScaledVector(right, Math.round(a / size) * size - a).addScaledVector(up, Math.round(b / size) * size - b);
     sun.target.position.copy(tmp); sun.position.copy(tmp).addScaledVector(SUN, 40);
     bounce.target.position.set(x, 1, st.z); bounce.position.set(x - 5, 0.6, st.z + 3);
-    post.compose.uniforms.focus.value = dist; post.compose.uniforms.hero.value.set(x, 1 + st.lift, st.z);
   }
 
   function update(dt) {

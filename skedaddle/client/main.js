@@ -11,7 +11,6 @@ import { normalize } from "../shared/match.js";
 import { londonDate, addDays } from "../shared/date.js";
 import { festive } from "./festive.js";
 import { connect, practice as makePractice } from "./api.js";
-import { figureFor } from "../shared/figures.js";
 import { createScene as createFlat } from "./scene.js";
 import { createScene as createReal, supported as has3d } from "./scene3d.js";
 import { createAudio } from "./audio.js";
@@ -58,7 +57,9 @@ function setState(next) {
 // ---------- small UI helpers ----------
 let toastTimer;
 function toast(msg, ms = 2400) {
-  const t = $("toast"); t.textContent = msg; t.classList.add("show");
+  const t = $("toast"), playing = $("play").classList.contains("show"); t.textContent = msg;
+  t.style.top = playing ? `${$("plaque").getBoundingClientRect().bottom + 10}px` : ""; t.style.bottom = playing ? "auto" : "";   // mid-run, clear of the answer box
+  t.classList.add("show");
   clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), ms);
 }
 function say(msg, urgent = false) {
@@ -71,7 +72,7 @@ function hms(ms) {
   return [h, m, s % 60].map(v => String(v).padStart(2, "0")).join(":");
 }
 /** Whose head is loose today. Fixed when the page loads, so a page left open overnight reloads (see newDay). */
-const DAY = londonDate(), FIGURE = figureFor(DAY);
+const DAY = londonDate();
 const newDay = () => londonDate() !== DAY;
 function niceDate(iso) {
   const [y, m, d] = iso.split("-").map(Number);
@@ -83,7 +84,6 @@ function applyBranding() {
   document.title = GAME_NAME;
   for (const el of document.querySelectorAll(".logo-word, .fatal-screen h2")) el.textContent = GAME_NAME;
   document.querySelector(".tagline").textContent = GAME_TAGLINE;
-  $("figure").textContent = FIGURE.name;
 }
 
 function setMute() {
@@ -152,7 +152,7 @@ function toIntro(kind, round = 1) {
   scene.intro({ slam: kind === "new" });
   $("intro").classList.toggle("slam", kind === "new");
   setChamber(round, round - 1);
-  $("chart-kicker").textContent = (game.mode === "practice" ? "Practice: " : "Today: ") + FIGURE.name;
+  $("chart-kicker").textContent = game.mode === "practice" ? "Practice" : "Today's run";
   const start = $("start");
   start.disabled = false;
   if (kind === "new") {
@@ -238,7 +238,7 @@ function beginQuestion(run, { rtt = 0, resumed = false }) {
   audio.grindStart(); audio.zone(scene.zoneFor(game.q.round).id);
   const seconds = Math.round(rem / 1000);
   say(`Stage ${q.round} of ${CONFIG.ROUNDS}. ${seconds} seconds. ${q.text}`);
-  if (resumed) toast(`Back in stage ${q.round}. ${FIGURE.possessive} head kept rolling.`, 3000);
+  if (resumed) toast(`Back in stage ${q.round}. The head kept rolling.`, 3000);
   if (resumed && run.tries && run.tries.length) note.textContent = `Already tried: ${run.tries.join(", ")}`;
   if (document.activeElement !== input) input.focus({ preventScroll: true });
 }
@@ -353,7 +353,7 @@ async function onCrushed(res) {
   // The verdict lands with the head, not before it: nobody should read "out of time" while it's still rolling.
   await scene.crush(() => {
     verdict("wrong", timedOut ? `✗ Caught. ${reveal}` : `✗ ${reveal}`);
-    say(`${FIGURE.possessive} head got you. ${many ? `One answer was ${answer}` : `The answer was ${answer}`}.`, true);
+    say(`The head caught you. ${many ? `One answer was ${answer}` : `The answer was ${answer}`}.`, true);
   });
   showResults(res.run);
 }
@@ -423,7 +423,7 @@ function route(run) {
 async function connectionLost() {
   if (game.offline) return;
   game.offline = true;
-  toast(`Lost the connection. ${FIGURE.possessive} head doesn't wait, so reconnect quickly.`, 4000);
+  toast(`Connection lost. The clock is still running.`, 4000);
   for (let i = 0; i < 60; i++) {
     await Promise.race([sleep(2000), new Promise(r => addEventListener("online", r, { once: true }))]);
     try {
@@ -450,7 +450,7 @@ function shareText(run) {
     return !r ? "⬛" : !r.correct ? "🟥" : r.misses ? "🟨" : "🟩";
   });
   const out = run.status === "escaped", room = scene.zoneFor(run.last ? run.last.round : run.round).name;
-  const lines = [`${GAME_NAME} ${niceDate(run.date).replace(/(\d+ \w{3}).*/, "$1")}`, `${run.score}/${CONFIG.ROUNDS} · ${out ? `Escaped ${FIGURE.name}` : `${FIGURE.name} got me in the ${room.replace(/^the /i, "")}`}`,
+  const lines = [`${GAME_NAME} ${niceDate(run.date).replace(/(\d+ \w{3}).*/, "$1")}`, `${run.score}/${CONFIG.ROUNDS} · ${out ? "Clean getaway" : `Caught in the ${room.replace(/^the /i, "")}`}`,
     squares.slice(0, 10).join(""), squares.slice(10).join("")];
   if (game.rank && game.rank.date === run.date && game.rank.beat != null) lines.push(`Ahead of ${game.rank.beat}% of today's runners`);
   lines.push(playLink());
@@ -488,8 +488,7 @@ async function showResults(run) {
   const practice = game.mode === "practice";
   $("r-kicker").textContent = practice ? "Practice run" : `Run of ${niceDate(run.date)}`;
   const reason = run.last && run.last.reason;
-  $("r-title").textContent = run.status === "escaped" ? `You escaped ${FIGURE.name}!`
-    : reason === "timeout" || reason === "late" ? `${FIGURE.name} got you in stage\u00a0${run.last.round}`
+  $("r-title").textContent = run.status === "escaped" ? "You got away!"
     : reason === "abandoned" ? `You stopped running in stage ${run.round}`
     : `Caught in stage ${run.last ? run.last.round : run.round}`;
   $("r-stamp").hidden = run.status !== "escaped";
@@ -549,8 +548,6 @@ async function showResults(run) {
       ["Fastest avg", stats.fastestAverageMs ? secs(stats.fastestAverageMs) : "–"]
     ];
     $("stats").innerHTML = rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
-    const away = [...new Set((stats.escapedOn || []).map(d => figureFor(d).name))];
-    if (away.length) { const p = document.createElement("div"); p.className = "stats-away"; p.textContent = `You've escaped: ${away.join(", ")}`; $("stats").append(p); }
   }
 }
 
@@ -880,7 +877,7 @@ function frame(now) {
   if (state === S.RESULTS && game.mode === "daily" && now > nextTick) {
     nextTick = now + 250;
     const left = game.nextAt - now;
-    if (left > 0) $("next").innerHTML = `Tomorrow: <strong>${figureFor(addDays(DAY, 1)).name}</strong> is after you<br><b>${hms(left)}</b>`;
+    if (left > 0) $("next").innerHTML = `Next game in<br><b>${hms(left)}</b>`;
     else { $("next").textContent = "The next run is open."; $("new-day").hidden = false; }
   }
   fitViewport();
@@ -940,7 +937,7 @@ function fitViewport() {
   const root = document.documentElement.style;
   root.setProperty("--app-h", vv.height + "px");
   root.setProperty("--app-top", vv.offsetTop + "px");
-  document.body.classList.toggle("tight", vv.height < 600);
+  document.body.classList.toggle("tight", vv.height < 600); document.body.classList.toggle("tiny", vv.height < 360);
   // With the keyboard up the picture fills only what's left, so the chase is framed in it, not behind the keys.
   const keys = document.documentElement.clientHeight - vv.height > 120, sized = keys !== seen.keys || (keys && vv.height !== seen.h);
   Object.assign(seen, { h: vv.height, top: vv.offsetTop, keys });

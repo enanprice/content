@@ -1,8 +1,8 @@
 // Everything between "the 3D scene is drawn" and "it's on screen": contact shadows (ambient occlusion),
-// sun beams marched through the real shadow map, haze, motion blur, bloom and the film-style grade.
+// sun beams marched through the real shadow map, haze, bloom and the film-style grade.
 import {
   ShaderMaterial, OrthographicCamera, Mesh, PlaneGeometry, WebGLRenderTarget, HalfFloatType, DepthTexture,
-  UnsignedIntType, NearestFilter, LinearFilter, Vector2, Vector3, Vector4, Matrix4, Color, NoColorSpace
+  UnsignedIntType, NearestFilter, LinearFilter, Vector2, Vector3, Matrix4, Color, NoColorSpace
 } from "./three.js";
 
 const VERT = `varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }`;
@@ -11,7 +11,7 @@ precision highp float; precision highp sampler2D; precision highp sampler2DShado
 varying vec2 vUv;
 float ign(vec2 p){ return fract(52.9829189 * fract(dot(p, vec2(0.06711056, 0.00583715)))); }`;
 
-export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, taps = 8, lens = 16, hops = 18, half = 2, motion = true } = {}) {
+export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, hops = 18, half = 2 } = {}) {
   const cam = new OrthographicCamera(-1, 1, 1, -1, 0, 1);
   const quad = new Mesh(new PlaneGeometry(2, 2)); quad.frustumCulled = false;
   const pass = (fragmentShader, uniforms, defines = {}) => new ShaderMaterial({ vertexShader: VERT, fragmentShader: COMMON + fragmentShader, uniforms, defines, depthTest: false, depthWrite: false });
@@ -77,9 +77,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       gl_FragColor = vec4(s / w, c.a); }`, { tMap: u(null), dir: u(new Vector2()) });
 
   const compose = pass(`
-    uniform sampler2D tColor, tAir, tDepth; uniform mat4 invProj, invView, prevVP, viewProj; uniform float calm; uniform vec2 airPx; uniform float time, ripple; uniform vec3 camPos, sunCol, hazeCol, hero, heroBox; uniform vec4 ball; uniform float blurAmt, focus, road; uniform vec2 size;
-    /** 0 on the runner and the boulder, 1 on the passing world. */
-    float passing(vec3 W){ return max(road * (1. - smoothstep(.02, .12, W.y)), smoothstep(.75, 1.5, length((W - hero) * heroBox)) * smoothstep(ball.w * 1.02, ball.w * 1.12, length(W - ball.xyz))); }   // road: under wheels the ground streaks past right up to the tyres
+    uniform sampler2D tColor, tAir, tDepth; uniform mat4 invProj, invView, viewProj; uniform vec2 airPx; uniform float time, ripple; uniform vec3 camPos, sunCol, hazeCol;
     float zAt(vec2 uv){ vec4 p = invProj * vec4(0., 0., texture2D(tDepth, uv).x * 2. - 1., 1.); return -p.z / p.w; }
     float h2(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
     float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h2(i), h2(i+vec2(1,0)), f.x), mix(h2(i+vec2(0,1)), h2(i+vec2(1,1)), f.x), f.y) - .5; }
@@ -104,27 +102,12 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
     void main(){
       float d = texture2D(tDepth, vUv).x; vec4 vp = invProj * vec4(vec3(vUv, d) * 2.0 - 1.0, 1.0); vp /= vp.w; float z = -vp.z;
       vec4 px0 = texture2D(tColor, vUv); vec3 col = px0.rgb; float wetness = 1. - px0.a;   // wet ground leaves its shine in alpha
-      #ifdef MOTION
-      // Blur along the camera's movement, but leave the runner (who moves with the camera) sharp.
-      vec3 W = (invView * vp).xyz; float keep = passing(W);
-      vec4 pc = prevVP * vec4(W, 1.0); vec2 vel = (vUv - (pc.xy / pc.w * .5 + .5)) * blurAmt * keep * calm * step(z, 95.);   // stars and planets travel with him
-      float vl = length(vel); vel *= min(1.0, .022 * calm / max(vl, 1e-5));
-      // One loop does two jobs: the streak of the passing world, and a touch of lens blur on the far wall. A tap that lands on something nearer is left out, so he never smears into the scenery.
-      float far = smoothstep(focus * 1.7, focus * 4.5, z) * 2. * size.y / 720.; bool moving = vl > .0008;
-      if (moving) { float j = ign(gl_FragCoord.xy); vec3 s = col; float k = 1.; for (int i = 0; i < TAPS; i++) { float a = (float(i) + j) * 2.39996; vec2 o = vUv + vel * ((float(i) + j) / float(TAPS) - .5) + vec2(cos(a), sin(a)) * far * (float(i) + j) / float(TAPS) / size; float f = smoothstep(z * .90, z * .96, zAt(o)); s += min(texture2D(tColor, o).rgb, vec3(12.)) * f; k += f; } col = s / k; }
-      #else
-      const bool moving = false;
-      #endif
       if (wetness > .04) {
         vec3 P = (invView * vp).xyz, D = normalize(P - camPos); vec2 q = P.xz * vec2(5., 2.6);
         vec3 n = normalize(vec3((vn(q + time * 1.1) + vn(q * 2.7 - time * 1.7) * .5) * ripple, 1., (vn(q + 7.3 - time) + vn(q * 2.7 + 3.1 + time * 1.5) * .5) * ripple));
         n = normalize(mix(vec3(0., 1., 0.), n, 1. / (1. + z * z * .012)));   // far ripples are finer than a pixel: let them settle
         vec4 m = mirrored(P, D, normalize(mix(vec3(0., 1., 0.), n, ripple > .05 ? .22 : 1.))); col = mix(col, m.rgb, m.a * min(1., wetness) * (.05 + .95 * pow(1. - max(0., dot(-D, n)), 4.)));
       }
-      // A touch of lens blur on the far wall, so he stands off it.
-      float coc = smoothstep(focus * 1.7, focus * 4.5, z) * 3.2;
-      if (coc > .4 && !moving) { vec3 s = col; float k = 1.; for (int i = 0; i < LENS; i++) { float a = float(i) * 2.39996 + ign(gl_FragCoord.xy) * 6.28; vec2 o = vec2(cos(a), sin(a)) * sqrt((float(i) + .5) / float(LENS)) * coc / size * (size.y / 720.);
-        float od = texture2D(tDepth, vUv + o).x; vec4 q = invProj * vec4(vec3(vUv + o, od) * 2. - 1., 1.); float f = step(focus * 1.5, -q.z / q.w); s += min(texture2D(tColor, vUv + o).rgb, vec3(20.)) * f; k += f; } col = s / k; }
       vec3 a = vec3(0.); float w = 0.;
       for (int i = 0; i < 4; i++) { vec2 o = (vec2(i & 1, i >> 1) - .5) * airPx; vec4 t = texture2D(tAir, vUv + o); float k = 1.0 / (.02 + abs(t.a - z) / max(1., z * .1)); a += t.rgb * k; w += k; }
       a /= w;
@@ -132,7 +115,7 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       col *= mix(a.g, 1.0, clamp(lum * .35, 0., .55));   // contact shade fades out of direct sun
       col = col * exp(-a.b) + hazeCol * (1.0 - exp(-a.b)) + sunCol * a.r;
       gl_FragColor = vec4(min(col, vec3(60.)), 1.0);
-    }`, { ...shared, tColor: u(main.texture), tAir: u(null), calm: u(1), prevVP: u(new Matrix4()), viewProj: u(new Matrix4()), time: air.uniforms.time, ripple: u(.02), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), hero: u(new Vector3()), heroBox: u(new Vector3(1, .55, .8)), ball: u(new Vector4()), blurAmt: u(0.20), focus: u(6), road: u(0) }, { TAPS: taps, LENS: lens, HOPS: hops, GROW: hops > 14 ? "1.34" : "1.52", ...(motion && { MOTION: 1 }) });
+    }`, { ...shared, tColor: u(main.texture), tAir: u(null), viewProj: u(new Matrix4()), time: air.uniforms.time, ripple: u(.02), airPx: u(new Vector2()), sunCol: u(new Color()), hazeCol: u(new Color()), }, { HOPS: hops, GROW: hops > 14 ? "1.34" : "1.52" });
 
   const down = pass(`uniform sampler2D tMap; uniform vec2 px; uniform float first;
     void main(){ vec3 s = vec3(0.); for (int i = 0; i < 4; i++) { vec3 c = texture2D(tMap, vUv + (vec2(i & 1, i >> 1) * 2. - 1.) * px).rgb;
@@ -143,19 +126,19 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
   up.blending = 2; up.transparent = true;   // additive
 
   const final = pass(`
-    uniform sampler2D tMap, tBloom; uniform vec2 size; uniform float time, exposure, fade, bloom; uniform vec3 fadeCol;
+    uniform sampler2D tMap, tBloom; uniform vec2 size; uniform float time, exposure, fade, bloom, crisp; uniform vec3 fadeCol;
     vec3 fit(vec3 v){ vec3 a = v * (v + .0245786) - .000090537, b = v * (.983729 * v + .4329510) + .238081; return a / b; }
     vec3 aces(vec3 c){ c = mat3(.59719,.07600,.02840,.35458,.90834,.13383,.04823,.01566,.83777) * c; c = fit(c); return clamp(mat3(1.60475,-.10208,-.00327,-.53108,1.10813,-.07276,-.07367,-.00605,1.07602) * c, 0., 1.); }
     float lm(vec3 c){ return sqrt(dot(c / (1. + c), vec3(.3, .59, .11))); }
     void main(){
       vec2 q = vUv - .5; vec3 c = texture2D(tMap, vUv).rgb;
       vec2 px = 1.0 / size;
-      // Smooth the stair-steps the blur passes leave on outlines (FXAA).
+      // Smooth the stair-steps on outlines (FXAA).
       { float a = lm(texture2D(tMap, vUv + px * vec2(-1., 1.)).rgb), b = lm(texture2D(tMap, vUv + px).rgb), e = lm(texture2D(tMap, vUv - px).rgb), f = lm(texture2D(tMap, vUv + px * vec2(1., -1.)).rgb), m = lm(c);
         float lo = min(m, min(min(a, b), min(e, f))), hi = max(m, max(max(a, b), max(e, f)));
         if (hi - lo > max(.05, hi * .11)) { vec2 g = vec2(e + f - a - b, a + e - b - f); g = clamp(g / (min(abs(g.x), abs(g.y)) + max((a + b + e + f) * .03, .008)), -6., 6.) * px;
           vec3 s1 = .5 * (texture2D(tMap, vUv - g / 6.).rgb + texture2D(tMap, vUv + g / 6.).rgb), s2 = .5 * s1 + .25 * (texture2D(tMap, vUv - g * .5).rgb + texture2D(tMap, vUv + g * .5).rgb); float t = lm(s2); c = t < lo || t > hi ? s1 : s2; } } vec3 n = texture2D(tMap, vUv + vec2(px.x, 0.)).rgb + texture2D(tMap, vUv - vec2(px.x, 0.)).rgb + texture2D(tMap, vUv + vec2(0., px.y)).rgb + texture2D(tMap, vUv - vec2(0., px.y)).rgb;
-      c = max(vec3(0.), c + clamp((c - n * .25) * .2, -.06, .06));   // light sharpen
+      c = max(vec3(0.), c + clamp((c - n * .25) * crisp, -.09, .09));   // the fewer pixels a screen gets, the more it needs this
       c += texture2D(tBloom, vUv).rgb * bloom;
       c = aces(c * exposure);
       float l = dot(c, vec3(.2126, .7152, .0722));
@@ -164,10 +147,10 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       c = mix(12.92 * c, 1.055 * pow(max(c, 0.), vec3(1. / 2.4)) - .055, step(.0031308, c));
       c += (fract(sin(dot(gl_FragCoord.xy + fract(time) * 61., vec2(12.9898, 78.233))) * 43758.5453) - .5) * .014;
       gl_FragColor = vec4(mix(c, fadeCol, fade), 1.);
-    }`, { tMap: u(comp.texture), tBloom: u(blooms[0].texture), size: shared.size, time: air.uniforms.time, exposure: u(1), fade: u(0), bloom: u(0.5), fadeCol: u(new Vector3()) });
+    }`, { tMap: u(comp.texture), tBloom: u(blooms[0].texture), size: shared.size, time: air.uniforms.time, exposure: u(1), fade: u(0), crisp: u(.2), bloom: u(0.5), fadeCol: u(new Vector3()) });
 
   const run = (mat, to) => { quad.material = mat; renderer.setRenderTarget(to); renderer.render(quad, cam); };
-  const vp = new Matrix4(); let first = true;
+  const vp = new Matrix4();
   return {
     air, compose, final,
     /** A thumbnail of the buffer the scene is drawn into: same format, so what is warmed up against it is ready for the real one. */
@@ -178,7 +161,6 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       const hw = Math.ceil(w / half), hh = Math.ceil(h / half);
       airA.setSize(hw, hh); airB.setSize(hw, hh); compose.uniforms.airPx.value.set(1 / hw, 1 / hh);
       blooms.forEach((b, i) => b.setSize(Math.max(2, w >> (i + 1)), Math.max(2, h >> (i + 1))));
-      first = true;
     },
     render(scene, camera, light, time) {
       const auto = renderer.autoClear;
@@ -187,7 +169,6 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       shared.invView.value.copy(camera.matrixWorld); shared.camPos.value.setFromMatrixPosition(camera.matrixWorld);
       vp.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse);
       compose.uniforms.viewProj.value.copy(vp);
-      if (first) compose.uniforms.prevVP.value.copy(vp);
       air.uniforms.time.value = time; air.uniforms.tShadow.value = light.shadow.map.depthTexture; air.uniforms.shadowMat.value.copy(light.shadow.matrix);
       run(air, airA);
       blur.uniforms.tMap.value = airA.texture; blur.uniforms.dir.value.set(1 / airA.width, 0); run(blur, airB);
@@ -197,7 +178,6 @@ export function createPost(renderer, { samples = 4, steps = 18, aoSamples = 10, 
       for (const b of blooms) { down.uniforms.tMap.value = src.texture; down.uniforms.px.value.set(.5 / src.width, .5 / src.height); run(down, b); src = b; down.uniforms.first.value = 0; }
       for (let i = blooms.length - 1; i > 0; i--) { up.uniforms.tMap.value = blooms[i].texture; up.uniforms.px.value.set(1 / blooms[i].width, 1 / blooms[i].height); run(up, blooms[i - 1]); }
       run(final, null);
-      compose.uniforms.prevVP.value.copy(vp); first = false;
       renderer.autoClear = auto;
     }
   };

@@ -706,7 +706,7 @@ body[data-state="LOADING"] #band, body[data-state="INTRO"] #band { display: none
 .review .rv-a { font-weight: 800; color: var(--leaf); } .review .no .rv-a { color: var(--red-ink); } .rv-a small { margin-left: 8px; font: 500 13px var(--font-read); color: var(--ink-soft); }
 .review .rv-o { font-size: 14px; color: var(--ink-soft); } .rv-o:empty { display: none; }
 .fatal-fair a { color: var(--ink); font: 600 14px var(--font-read); }
-.stats-grid .stats-away { grid-column: 1 / -1; font: 500 14px/1.4 var(--font-read); color: var(--ink); text-align: left; padding: 9px 12px; }
+
 @media (max-width: 480px) { .map { grid-template-columns: auto 1fr; } .map .map-label { grid-column: 1 / -1; grid-row: 1; overflow: visible; } .map .map-count { grid-column: 1; grid-row: 2; } .map .trail { grid-column: 2; grid-row: 2; align-self: center; width: 64px; } }
 .intro-note:empty { display: none; }
 .chart-kicker { white-space: nowrap; }
@@ -733,3 +733,12 @@ body.keys .flash small, body.tight .flash small { font-size: 12.5px; padding: 2p
   .chart .logo { width: min(86%, 400px); margin-top: 8px; } }
 @media (max-height: 640px) and (max-width: 899px) { .chart .logo { margin-top: 2px; } .chart { padding-top: 10px; } }
 @media (max-width: 340px) { .chart .logo { width: 78%; transform: translateX(-4%); } }
+/* Nothing in play sits on anything else (checked by playing a run at every size and measuring the boxes). */
+.play:not(.show) .plaque { opacity: 0; transition: none; }   /* or a blank one flickers behind 3-2-1 */
+.countdown { font-size: clamp(56px, min(26vw, 24vh), 140px); }
+.flash { gap: 8px; }
+body.tight .play { padding-top: 11px; }
+body.tiny .play { grid-template-rows: auto minmax(44px, 1fr) auto; }
+body.tiny .flash strong { font-size: 17px; }
+@media (max-width: 340px) { .map .map-label { font-size: 8.5px; letter-spacing: 0; } }
+body.tiny .flash small { display: none; }

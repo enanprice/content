@@ -17,5 +17,5 @@ const IDS = Object.keys(FIGURES), DAY = 86400000;
 /** The figure for a "YYYY-MM-DD" day: one a day in the order above, then round again. */
 export function figureFor(date) {
   const n = Math.max(0, Math.round((Date.parse(date) - Date.parse(FIRST_DAY)) / DAY) || 0), id = IDS[n % IDS.length];
-  return { id, name: FIGURES[id], possessive: FIGURES[id] + (/s$/.test(FIGURES[id]) ? "'" : "'s") };
+  return { id, name: FIGURES[id] };
 }

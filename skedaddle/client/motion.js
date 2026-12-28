@@ -32,8 +32,9 @@ export function stepHead(b, hull, moved, dt, { g = 9.81, edge = -Infinity, stand
   const n = Math.max(1, Math.round(dt / STEP)), h = dt / n, want = moved / dt, { p, v, w, q, m } = b, { pts, inertia: I, size = 1.6 } = hull; let worst = 0;
   const rolling = Math.abs(want) > .3, brisk = Math.max(1, want / 6.8) ** 2, hold = steady * brisk;
   for (let i = 0; i < n; i++) {
-    // shortcut: tons of marble at this speed would really sail over its bumps; braking it on the way up, and bringing it down fast, keeps it on the floor.
-    v[1] -= g * (b.air && edge === -Infinity ? 4 : 1) * h; if (b.air && v[1] > 0) v[1] *= Math.exp(-(10 + g) * h); v[0] -= (6 * brisk * p[0] + 4 * v[0]) * h; w[0] += push * h;
+    // A lumpy stone at this speed leaves the floor over every brow and chin: skims mostly, a real hop now and then, and it falls as fast as anything does.
+    // shortcut: the way up is braked, or the biggest hops would take it out of the picture.
+    v[1] -= g * h; if (b.air && v[1] > 0) v[1] *= Math.exp(-14 * h); v[0] -= (6 * brisk * p[0] + 4 * v[0]) * h; w[0] += push * h;
     if (rolling) { v[2] += ((want - v[2]) * 9 - p[2] * 40 * brisk) * h; w[0] += (want / size - w[0]) * 14 * h; }   // keeps turning even off a flat neck
     const slow = Math.exp(-(rolling ? .1 : 1.6) * h); for (let k = 0; k < 3; k++) w[k] *= slow;   // the floor takes a little out of every turn
     // Ears level, more or less.
@@ -54,10 +55,10 @@ export function stepHead(b, hull, moved, dt, { g = 9.81, edge = -Infinity, stand
     p[1] -= low;
     const spin = cross(w, r), u = [v[0] + spin[0], v[1] + spin[1], v[2] + spin[2]]; if (u[1] >= 0) continue;
     if (-u[1] > worst) worst = -u[1];
-    // Stop it there (big stone barely bounces), and grip: as much sideways push as it takes, up to .7 of the weight on it.
+    // Stop it there, bar a small bounce (rock dropped on concrete gives back 0.3 to 0.7 of its speed: Wang et al. 2018, doi 10.5194/nhess-18-3045-2018; the low end for something this heavy), and grip: as much sideways push as it takes, up to .7 of the weight on it.
     const give = d => { const t = cross(r, d), a = [0, 1, 2].map(k => (m[k] * t[0] + m[3 + k] * t[1] + m[6 + k] * t[2]) / I[k]); return [0, 1, 2].map(k => m[k * 3] * a[0] + m[k * 3 + 1] * a[1] + m[k * 3 + 2] * a[2]); };
     const K = [[1, 0, 0], [0, 1, 0], [0, 0, 1]].map(d => { const e = cross(give(d), r); return [d[0] + e[0], d[1] + e[1], d[2] + e[2]]; });   // columns: how the touching point answers a push
-    const goal = [-u[0], -u[1] * (u[1] < -.9 ? 1.12 : 1), -u[2]], D = dot(K[0], cross(K[1], K[2])); let j = [dot(goal, cross(K[1], K[2])) / D, dot(K[0], cross(goal, K[2])) / D, dot(K[0], cross(K[1], goal)) / D];
+    const goal = [-u[0], -u[1] * (u[1] < -.9 ? 1.3 : 1), -u[2]], D = dot(K[0], cross(K[1], K[2])); let j = [dot(goal, cross(K[1], K[2])) / D, dot(K[0], cross(goal, K[2])) / D, dot(K[0], cross(K[1], goal)) / D];
     const side = Math.hypot(j[0], j[2]); if (j[1] <= 0 || side > .7 * j[1]) { const s = side || 1, d = [.7 * j[0] / s, 1, .7 * j[2] / s], up = d[0] * K[0][1] + K[1][1] + d[2] * K[2][1]; j = d.map(k => k * goal[1] / Math.max(.2, up)); }
     const dw = give(j); for (let k = 0; k < 3; k++) { v[k] += j[k]; w[k] += dw[k]; }
   }
